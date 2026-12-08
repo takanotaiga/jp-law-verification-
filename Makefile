@@ -6,7 +6,7 @@ ASOF ?= 2026-12-08
 .PHONY: railway-history-audit railway-permission-audit
 .PHONY: civil-modernization-audit civil-mortgage-priority-audit
 .PHONY: local-government-history-audit municipal-designation-audit local-government-transition-audit local-government-commencement-audit local-government-definition-audit
-.PHONY: local-government-preinaugural-audit
+.PHONY: local-government-preinaugural-audit local-government-early-commencement-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -274,6 +274,15 @@ local-government-preinaugural-audit: local-government-commencement-audit local-g
 		--output evidence/local-government-preinaugural.json \
 		--lean-output evidence/cases/PreInauguralHistoryCertificates.lean \
 		--proof-manifest evidence/local-government-preinaugural-certificates.json
+
+local-government-early-commencement-audit: local-government-preinaugural-audit
+	$(PYTHON) -m jplaw.early_commencement --verify \
+		--historical evidence/local-government-history.json \
+		--earlier evidence/local-government-preinaugural.json \
+		--review research/local-government-early-commencement.json \
+		--output evidence/local-government-early-commencement.json \
+		--lean-output evidence/cases/EarlyCommencementCertificates.lean \
+		--proof-manifest evidence/local-government-early-commencement-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes

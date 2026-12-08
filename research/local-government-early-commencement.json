@@ -1,0 +1,92 @@
+{
+  "0000048851": {
+    "witnesses": {
+      "1": {
+        "id": "0000048850",
+        "law_number": "昭和31年法律第162号",
+        "paragraph": "DA00243",
+        "publication": {
+          "archive": "ndl/house-enactments/9dc083e7af1c35c9f35eb436cb7103ed9b25fb76004b1d425339c74ac4eb3f4e.html",
+          "bytes": 56481,
+          "page_title": "法律第百六十二号（昭三一・六・三〇）",
+          "sha256": "ae4a4632e121bc816a6a071c00bc2170b4280eaa0641add3a240db26c9f53895",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02419560630162.htm"
+        },
+        "subject": "教育委員会の設置関係規定",
+        "title": "地方教育行政の組織及び運営に関する法律"
+      }
+    }
+  },
+  "0000084666": {
+    "coordinate": [
+      "supplement",
+      "条",
+      32
+    ],
+    "selectors": [
+      {
+        "applies": false,
+        "number": 1,
+        "reason": "The only cited supplementary article is Article 13.",
+        "sha256": "0253508a9112abd2092d6c5b17658d535f273e9f7fd145ebc188adcc0bb66c2e"
+      },
+      {
+        "applies": false,
+        "number": 2,
+        "reason": "The exception names main Chapter VIII, part of main Articles 61 and 69, and supplemental Article 34. The Local Autonomy Act amendment is supplemental Article 32.",
+        "sha256": "225ec1a2df0ed6f6c6ae27f73f77bdbdf1292bcdcf6b196c652bc603dc1652bd"
+      }
+    ]
+  },
+  "0000085401": {
+    "coordinate": [
+      "supplement",
+      "条",
+      16
+    ],
+    "selectors": [
+      {
+        "applies": true,
+        "number": 1,
+        "reason": "The closing list after 並びに次条 names supplemental Articles 9, 16 and 18. The day at the end of the line is 2000-01-01.",
+        "sha256": "3dff9b44095f45f9d813d0e3dec4338eb5c95ee18becab0631c692979c04098f"
+      },
+      {
+        "applies": false,
+        "number": 2,
+        "reason": "The earlier list specifies edits to the Local Tax Act. The final supplementary subjects are limited to parts of Articles 3, 5, 7, and 8.",
+        "sha256": "4b5f7e23784d5f2de6a39c12c0cb72c4d951c0f1ae744f5ad4350947085685b7"
+      },
+      {
+        "applies": false,
+        "number": 3,
+        "reason": "This clause identifies an inserted item of Article 586(2) of the Local Tax Act.",
+        "sha256": "4ce36fda140acd9096a49661b9b2525b37cd9b0349afe8d98145a410139f760e"
+      },
+      {
+        "applies": false,
+        "number": 4,
+        "reason": "The exception gives selected Local Tax Act edits and limits the separate supplementary operands to Article 10(4) and Article 13(3).",
+        "sha256": "04bb2c6ac3ee29d9717fdb5e61082289af599399bae2b91c6a96af4f410e1ad0"
+      },
+      {
+        "applies": false,
+        "number": 5,
+        "reason": "The opening elements modify existing Local Tax Act supplementary provisions. The final operative supplementary Articles 6 and 19 do not include Article 16.",
+        "sha256": "a781693659237b1ab05841bdf084d6fd4f428e62838ddbf57fd74765c2ab6ee1"
+      },
+      {
+        "applies": false,
+        "number": 6,
+        "reason": "The affected Local Tax Act amendments are for its Article 15(27) and (28). The closing supplementary operand is Article 8(15).",
+        "sha256": "156b33c1646b8dc902d51244e0fff668a139b38bd3754094d8a4c4b34a17e5db"
+      },
+      {
+        "applies": false,
+        "number": 7,
+        "reason": "The instruction adds a paragraph to the supplementary Article 15 of the Local Tax Act and does not cover supplemental Article 16 of this amending Act.",
+        "sha256": "f97f4f4b25671d7d0645c924bf1bd12ef64fffe9435a25de804eb1128f842baa"
+      }
+    ]
+  }
+}

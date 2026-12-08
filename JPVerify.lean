@@ -20,3 +20,4 @@ import JPVerify.RailwayPermissionTransition
 import JPVerify.CivilMortgagePriority
 import JPVerify.MunicipalDesignation
 import JPVerify.CommencementSchedule
+import JPVerify.EnactedCommencement
