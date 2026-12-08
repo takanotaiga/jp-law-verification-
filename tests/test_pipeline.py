@@ -11,6 +11,7 @@ import zipfile
 
 from jplaw.audit import independent
 from jplaw.cite import Titles, citations, key, legal_address_node, number
+from jplaw.history_evaluation import evaluation_dates
 from jplaw.history_lookup import date_candidates
 from jplaw.index import parse
 from jplaw.model_binding import verify, verify_file
@@ -21,6 +22,23 @@ from jplaw.transition_refs import amendment_key
 
 
 class HistoricalEditionTests(unittest.TestCase):
+    def test_evaluation_samples_dates_and_prior_days(self):
+        history = [
+            {"amendment_enforcement_date": day, "current_revision_status": status}
+            for day, status in (
+                ("2020-04-01", "PreviousEnforced"),
+                ("2021-04-01", "PreviousEnforced"),
+                ("2021-04-01", "PreviousEnforced"),
+                ("2022-04-01", "CurrentEnforced"),
+                ("2023-04-01", "UnEnforced"),
+                ("2025-04-01", "CurrentEnforced"),
+            )
+        ]
+        self.assertEqual(
+            evaluation_dates(history, 2, date(2024, 1, 1)),
+            [date(2020, 4, 1), date(2022, 3, 31), date(2022, 4, 1)],
+        )
+
     def test_amendment_number_matches_legacy_xml_spelling(self):
         self.assertEqual(amendment_key("令和三年四月二八日法律第二四号"),
                          amendment_key("令和三年法律第二十四号"))
