@@ -1,3 +1,4 @@
+from datetime import date
 import os
 from pathlib import Path
 import shutil
@@ -8,10 +9,31 @@ import zipfile
 
 from jplaw.audit import independent
 from jplaw.cite import Titles, citations, key, legal_address_node, number
+from jplaw.history_lookup import date_candidates
 from jplaw.index import parse
 from jplaw.prove import check
 from jplaw.semantic import signals
 from jplaw.source import manifest
+
+
+class HistoricalEditionTests(unittest.TestCase):
+    def test_same_day_editions_are_retained_and_future_editions_excluded(self):
+        revisions = [
+            {"law_revision_id": revision, "amendment_enforcement_date": day,
+             "current_revision_status": status}
+            for revision, day, status in (
+                ("first", "2020-04-01", "PreviousEnforced"),
+                ("same-day", "2020-04-01", "PreviousEnforced"),
+                ("earlier", "2019-04-01", "PreviousEnforced"),
+                ("later", "2021-04-01", "CurrentEnforced"),
+                ("scheduled", "2020-04-01", "UnEnforced"),
+                ("unknown", None, "PreviousEnforced"),
+            )
+        ]
+        result = date_candidates(revisions, date(2020, 4, 1))
+        self.assertEqual(result["latest_dated_candidates"], ["first", "same-day"])
+        self.assertEqual(result["excluded_or_unranked"], ["scheduled", "unknown"])
+        self.assertEqual(result["legal_applicability"], "unverified")
 
 
 class GrammarTests(unittest.TestCase):

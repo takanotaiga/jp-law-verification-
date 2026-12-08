@@ -27,3 +27,17 @@ Acquire raw sources and reconcile inventories. Build the lossless source store a
 The 2026-12-08 bulk and as-of API acquisition, full structural scan, source audit, and replay of the certified subset passed. All acquired inputs and all proof modules are content-addressed. The final [run report](evidence/RUN.md) records 10,955 indexed revisions, 9,549,006 extracted citation tokens, 125 verified propositions and eight XML structure observations.
 
 The historical-text, population-wide reference accuracy, independent semantic review and legal-defect precision/recall gates remain open. Historical metadata enumerates 43,480 revision IDs without indexed text. Independent source and proof audits establish the covered XML properties. The small annotated sample and finite model tests cannot satisfy the missing legal review gates.
+
+## 次の反復で着手した作業
+
+民法と特許法を先行対象とし、基準索引に含まれていなかった履歴本文59件を e-Gov API から取得した。取得処理は応答内の版IDを照合し、本文と対応する履歴メタデータの SHA-256 を保存する。保存済みデータのみを使う再実行と、独立した XML パーサーによる全59件の読込を確認した。
+
+再現コマンドは `python -m jplaw.history_text --law 129AC0000000089 --law 334AC0000000121 --output evidence/history-text-pilot.json`。今回の本文は基準索引とは別に `data/api/historical-text/` に保存した。次の受入項目は、参照先の版を絞り込む処理へ履歴本文を接続し、旧法参照の判定を原文に基づく評価データで測定すること。
+
+## 履歴本文を使った条項照合
+
+`history_lookup` で、基準索引と追加取得した履歴本文を横断して、本則の条・項・号を版ごとに照合できるようにした。施行日が判明している施行済みの版を日付で絞り込み、同日の版はすべて候補に残す。
+
+民法第95条第4項を37版で照合し、27版で存在、10版で不存在を確認した。独立した Expat パーサーから復元した条項の XML パスは37版すべてで一致した。2019年4月1日の候補1版では不存在、2021年4月1日の候補4版ではすべて存在した。Lean ビルドと統合テスト12件が通過した。
+
+再現コマンドは `python -m jplaw.history_lookup --law 129AC0000000089 --article 95 --paragraph 4 --asof 2019-04-01 --asof 2021-04-01 --output evidence/history-civil-95-4.json`。この照合結果は、引用文からの対象版の推定や経過措置の適用を検証する前段階に当たる。
