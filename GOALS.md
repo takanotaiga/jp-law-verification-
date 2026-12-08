@@ -644,3 +644,7 @@ Lean 4で、指定と個別事務の移譲が必要であること、および�
 `make local-government-definition-audit` は194件の公理依存ゼロのLean証明を再検査する。本則・附則の同じ条番号を区別し、原文で確認した範囲をもとに検査する。親法令の附則第53条を横切る範囲、親法令の公布日と異なる施行日、置換後の経過措置本文への変更を変異テストで拒否した。構文変換の適用範囲は原文に結び付けた審査箇所に限り、全国の参照精度や法的欠陥の精度は算出していない。 [証明の対応表](evidence/local-government-definition-certificates.json) · [試験と変異](tests/test_local_government_definition.py)
 
 1999年7月16日より前の200件では一般施行条項の解析済みが174件、未対応19件、記載不足7件。解析済みのうち定義の施行日である2000年4月1日以降に固定日・法定上限が及ぶ4件は平成10年法律第54号・第100号、平成11年法律第65号・第86号だった。平成10年法律第100号および平成11年法律第65号については、平成11年法律第87号附則第240条・第243条が追加した別表改正指示を確認したため、次に発効順と例外を追う。 [施行日の調査台帳](evidence/local-government-commencement.json) · [第240条による追加](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145087.htm#DA06928) · [第243条による追加](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145087.htm#DA06939)
+
+平成12年法律第71号の残る経路では、同法附則第4条が中央省庁等改革関係法施行法の第1307条と第1308条を改める。両条で参照する地方自治法の条項に第250条の9と第251条があり、これらの経過措置への変更を、地方自治法本則を改める同施行法第173条の指示と区別して検証する。別件の証券振替の施行日について、金融庁は株券電子化の実施日を2009年1月5日と記載する。親法令の附則第53条の施行日を確定するには、引き続き政令本文の照合を要する。 [平成12年法律第71号附則第4条](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h147071.htm#DA00027) · [中央省庁等改革関係法施行法](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h146160.htm) · [金融庁の公表資料](https://www.fsa.go.jp/ordinary/kabuken/index.html)
+
+空の保存先に公的資料982ファイルを取得し、地方自治法の目録と194件の証明を含む定義の監査を再検査した実行は92.87秒、子プロセスの最大RSSは404,272 KiBだった。 [再検査コマンド](Makefile)
