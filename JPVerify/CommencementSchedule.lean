@@ -4,6 +4,18 @@ structure Interval where
   first : Nat
   last : Nat
 
+/-- The rule beginning on the later of a fixed day and an independently bounded day. -/
+def Interval.laterOf (fixed : Nat) (window : Interval) : Interval :=
+  ⟨max fixed window.first, max fixed window.last⟩
+
+theorem Interval.laterOf_first_at_least (fixed : Nat) (window : Interval) :
+    fixed ≤ (window.laterOf fixed).first := by
+  change fixed ≤ max fixed window.first
+  rw [Nat.max_def]
+  by_cases h : fixed ≤ window.first
+  · exact (if_pos h).symm ▸ h
+  · exact (if_neg h).symm ▸ Nat.le_refl _
+
 structure Exception where
   supplementaryClauses : List Nat
   dates : Interval

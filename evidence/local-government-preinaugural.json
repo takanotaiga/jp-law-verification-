@@ -1,0 +1,2935 @@
+{
+  "counts": {
+    "general-window-ends-before-introduction": 170,
+    "general-window-reaches-introduction": 4,
+    "no-general-clause": 7,
+    "unsupported-general-clause": 19
+  },
+  "definition": {
+    "commencement": "2000-04-01",
+    "promulgated": "1999-07-16",
+    "publication": {
+      "archive": "ndl/house-enactments/ed4d89bcbfb19fff9d0662c732acc8e5960a761e39f61aedf0b9ed5e91039c51.html",
+      "bytes": 1499823,
+      "page_title": "地方分権の推進を図るための関係法律の整備等に関する法律",
+      "sha256": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145087.htm"
+    },
+    "source": {
+      "anchor": "CA00017",
+      "paragraph": 69,
+      "text": "一　法律又はこれに基づく政令により都道府県、市町村又は特別区が処理することとされる事務のうち、国が本来果たすべき役割に係るものであつて、国においてその適正な処理を特に確保する必要があるものとして法律又はこれに基づく政令に特に定めるもの（以下「第一号法定受託事務」という。）"
+    }
+  },
+  "findings": {
+    "0000084146": {
+      "commencement": {
+        "anchor": "DA00160",
+        "paragraph": 161,
+        "text": "第一条　この法律は、平成十二年四月一日から施行する。ただし、第一条中地方自治法別表第一から別表第四までの改正規定（別表第一中第八号の二を削り、第八号の三を第八号の二とし、第八号の四及び第九号の三を削り、第九号の四を第九号の三とし、第九号の五を第九号の四とする改正規定、同表第二十号の五の改正規定、別表第二第二号(十の三)の改正規定並びに別表第三第二号の改正規定を除く。）並びに附則第七条及び第九条の規定は、公布の日から施行する。"
+      },
+      "direct": {
+        "articles": [
+          [
+            5
+          ],
+          [
+            7
+          ],
+          [
+            9
+          ],
+          [
+            9,
+            3
+          ],
+          [
+            91
+          ],
+          [
+            281
+          ],
+          [
+            281,
+            2
+          ],
+          [
+            281,
+            3
+          ],
+          [
+            281,
+            4
+          ],
+          [
+            281,
+            5
+          ],
+          [
+            281,
+            6
+          ],
+          [
+            281,
+            7
+          ],
+          [
+            281,
+            8
+          ],
+          [
+            282
+          ],
+          [
+            282,
+            2
+          ],
+          [
+            283
+          ],
+          [
+            285
+          ],
+          [
+            287,
+            2
+          ],
+          [
+            734
+          ]
+        ],
+        "boundary": {
+          "anchor": "CA00074",
+          "paragraph": 75,
+          "text": "第二条　地方財政法（昭和二十三年法律第百九号）の一部を次のように改正する。"
+        },
+        "coordinate": [
+          "main",
+          "条",
+          1
+        ],
+        "exclusions": [
+          {
+            "anchor": "CA00012",
+            "paragraph": 13,
+            "reason": "Citation to old Article 2(6) in the payload of the new Article 281-2. CA00010 is the insertion directive.",
+            "text": "第二百八十一条の二　都は、特別区の存する区域において、特別区を包括する広域の地方公共団体として、第二条第六項において都道府県が処理するものとされている事務及び特別区に関する連絡調整に関する事務のほか、同条第四項本文において市町村が処理するものとされている事務のうち、人口が高度に集中する大都市地域における行政の一体性及び統一性の確保の観点から当該区域を通じて都が一体的に処理することが必要であると認められる事務を処理するものとする。"
+          },
+          {
+            "anchor": "CA00013",
+            "paragraph": 14,
+            "reason": "Citation to old Article 2(4) in paragraph 2 of the new Article 281-2. CA00010 is the insertion directive.",
+            "text": "２　特別区は、基礎的な地方公共団体として、前項において特別区の存する区域を通じて都が一体的に処理するものとされているものを除き、一般的に、第二条第四項において市町村が処理するものとされている事務を処理するものとする。"
+          }
+        ],
+        "global": [],
+        "kind": "body",
+        "opening": {
+          "anchor": "CA00003",
+          "paragraph": 4,
+          "text": "第一条　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+        },
+        "paragraphs": 71,
+        "qualification": "law-number",
+        "ranges": [],
+        "sha256": "037f8f37aa8a460b02f406f24386bf44c35d8b46225b1c995debfc14f3a1cae5"
+      },
+      "general_date": "2000-04-01",
+      "indirect": [
+        {
+          "anchor": "CA00134",
+          "paragraph": 135,
+          "text": "第十七条　地方自治法の一部を改正する法律（昭和四十九年法律第七十一号）の一部を次のように改正する。"
+        },
+        {
+          "anchor": "CA00135",
+          "paragraph": 136,
+          "text": "附則第二十四条を削る。"
+        }
+      ],
+      "indirect_boundary": {
+        "anchor": "CB00136",
+        "paragraph": 137,
+        "text": "（下水道の整備等に伴う一般廃棄物処理業等の合理化に関する特別措置法の一部改正）"
+      },
+      "kind": "same-date-separate-scope",
+      "parent_publication": {
+        "archive": "ndl/house-enactments/af20cfb74cd5c9ab0e136e4a0df1ff0235103f5243f10b1a97694ef86b480dcc.html",
+        "bytes": 115250,
+        "page_title": "法律第七十一号（昭四九・六・一）",
+        "sha256": "46bf03792cf5ba63bd34bfea8b7e09ddf7475961e81d958b1a1bdcf86ff31e3b",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/07219740601071.htm"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/404925b5098efa34ed6a689725dcbe2ebc704923276b71b6e502bfa6b69e917e.html",
+        "bytes": 42075,
+        "page_title": "地方自治法等の一部を改正する法律",
+        "sha256": "0f4171fe7f0b210256481feadabd3c95f18eeb528fd4659c75ba85b9826bd615",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h142054.htm"
+      },
+      "retired": {
+        "anchor": "DA00407",
+        "paragraph": 512,
+        "text": "第二十四条　前条の規定による改正後の廃棄物の処理及び清掃に関する法律第二十三条の二の規定の適用については、別に法律で定める日までの間は、同条中「第五条第二項及び第五項、第六条（一般廃棄物の収集及び運搬に関する部分に限る。）並びに」とあるのは、「第五条第五項及び」とする。"
+      },
+      "same_day_priority": "unverified"
+    },
+    "0000084316": {
+      "calendar_directive": {
+        "anchor": "DA06927",
+        "paragraph": 7680,
+        "text": "附則第一条中「第十二条まで」を「第十一条まで、第十二条」に改める。"
+      },
+      "carrier": {
+        "archive": "ndl/house-enactments/ed4d89bcbfb19fff9d0662c732acc8e5960a761e39f61aedf0b9ed5e91039c51.html",
+        "bytes": 1499823,
+        "page_title": "地方分権の推進を図るための関係法律の整備等に関する法律",
+        "sha256": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145087.htm"
+      },
+      "carrier_boundary": {
+        "anchor": "DB06931",
+        "paragraph": 7684,
+        "text": "（金融システム改革のための関係法律の整備等に関する法律の一部改正）"
+      },
+      "carrier_opening": {
+        "anchor": "DA06922",
+        "paragraph": 7675,
+        "text": "第二百四十条　建築基準法の一部を改正する法律（平成十年法律第百号）の一部を次のように改正する。"
+      },
+      "direct": [
+        {
+          "articles": [],
+          "boundary": {
+            "anchor": "DB00650",
+            "paragraph": 664,
+            "text": "（消防法の一部改正）"
+          },
+          "coordinate": [
+            "supplement",
+            "条",
+            11
+          ],
+          "exclusions": [],
+          "global": [],
+          "kind": "annex",
+          "opening": {
+            "anchor": "DA00648",
+            "paragraph": 662,
+            "text": "第十一条　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+          },
+          "paragraphs": 2,
+          "qualification": "law-number",
+          "ranges": [],
+          "sha256": "91f82c2a5000a11593b2fa4ba5bcc093fac1ce529381c5f805e67e0f89ccf141"
+        }
+      ],
+      "edits": [
+        {
+          "left": "第一条　この法律は、公布の日から起算して二年を超えない範囲内において政令で定める日から施行する。ただし、第一条の規定は公布の日から、第二条並びに次条から附則第六条まで、第八条から",
+          "new": "第十一条まで、第十二条",
+          "old": "第十二条まで",
+          "right": "、第十四条及び第十五条の規定は公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。"
+        }
+      ],
+      "inserted": [
+        {
+          "boundary": {
+            "anchor": "DB06931",
+            "paragraph": 7684,
+            "text": "（金融システム改革のための関係法律の整備等に関する法律の一部改正）"
+          },
+          "clause": [
+            11,
+            2
+          ],
+          "is_in_exception": false,
+          "opening": {
+            "anchor": "DA06929",
+            "paragraph": 7682,
+            "text": "第十一条の二　地方自治法の一部を次のように改正する。"
+          },
+          "operation": {
+            "anchor": "DA06930",
+            "paragraph": 7683,
+            "text": "別表第一建築基準法（昭和二十五年法律第二百一号）の項中「第七十七条の四十一」を「第七十七条の六十三」に改める。"
+          },
+          "payload": [],
+          "scope": {
+            "articles": [],
+            "exclusions": [],
+            "global": [],
+            "ranges": []
+          },
+          "sha256": "90e731ee5f06f4ec3a858a07614535b0899957281d3c6beb53d23c8a8c5a4baf",
+          "was_in_exception": true
+        }
+      ],
+      "insertion": {
+        "anchor": "DA06928",
+        "paragraph": 7681,
+        "text": "附則第十一条の次に次の一条を加える。"
+      },
+      "kind": "inserted-annex-schedule",
+      "new_exception_scope": {
+        "articles": [
+          [
+            12
+          ],
+          [
+            14
+          ],
+          [
+            15
+          ]
+        ],
+        "ranges": [
+          [
+            [
+              2
+            ],
+            [
+              6
+            ]
+          ],
+          [
+            [
+              8
+            ],
+            [
+              11
+            ]
+          ]
+        ]
+      },
+      "old_exception_scope": {
+        "articles": [
+          [
+            14
+          ],
+          [
+            15
+          ]
+        ],
+        "ranges": [
+          [
+            [
+              2
+            ],
+            [
+              6
+            ]
+          ],
+          [
+            [
+              8
+            ],
+            [
+              12
+            ]
+          ]
+        ]
+      },
+      "operative_application": "unverified",
+      "output": "第一条　この法律は、公布の日から起算して二年を超えない範囲内において政令で定める日から施行する。ただし、第一条の規定は公布の日から、第二条並びに次条から附則第六条まで、第八条から第十一条まで、第十二条、第十四条及び第十五条の規定は公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。",
+      "publication": {
+        "archive": "ndl/house-enactments/a7477e2cd35a5b4fc84c71490e84eaf37c04406254ab5c9512e3f5ebd296db42.html",
+        "bytes": 146789,
+        "page_title": "建築基準法の一部を改正する法律",
+        "sha256": "fbd7e9e1934f7f4caf7b0752a27a7536ffa248918de14dfaf8167a8282c71949",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h142100.htm"
+      },
+      "scheduled_exception": {
+        "earliest": "1998-06-12",
+        "kind": "statutory-deadline",
+        "latest": "1999-06-12"
+      },
+      "scheduled_general": {
+        "earliest": "1998-06-12",
+        "kind": "statutory-deadline",
+        "latest": "2000-06-12"
+      },
+      "source": {
+        "anchor": "DA00625",
+        "paragraph": 639,
+        "text": "第一条　この法律は、公布の日から起算して二年を超えない範囲内において政令で定める日から施行する。ただし、第一条の規定は公布の日から、第二条並びに次条から附則第六条まで、第八条から第十二条まで、第十四条及び第十五条の規定は公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。"
+      }
+    },
+    "0000085613": {
+      "calendar_directive": {
+        "anchor": "DA06940",
+        "paragraph": 7693,
+        "text": "附則第一条ただし書中「及び附則第四条」を「並びに附則第四条及び第十一条」に改める。"
+      },
+      "carrier": {
+        "archive": "ndl/house-enactments/ed4d89bcbfb19fff9d0662c732acc8e5960a761e39f61aedf0b9ed5e91039c51.html",
+        "bytes": 1499823,
+        "page_title": "地方分権の推進を図るための関係法律の整備等に関する法律",
+        "sha256": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145087.htm"
+      },
+      "carrier_boundary": {
+        "anchor": "DB06947",
+        "paragraph": 7703,
+        "text": "（総理府設置法の一部改正）"
+      },
+      "carrier_opening": {
+        "anchor": "DA06939",
+        "paragraph": 7692,
+        "text": "第二百四十三条　精神保健及び精神障害者福祉に関する法律等の一部を改正する法律（平成十一年法律第六十五号）の一部を次のように改正する。"
+      },
+      "direct": [],
+      "edits": [
+        {
+          "left": "第一条　この法律は、公布の日から起算して一年を超えない範囲内において政令で定める日から、施行する。ただし、第二条から第四条までの規定",
+          "new": "並びに附則第四条及び第十一条",
+          "old": "及び附則第四条",
+          "right": "の規定は、平成十四年四月一日から施行する。"
+        }
+      ],
+      "inserted": [
+        {
+          "boundary": {
+            "anchor": "DA06945",
+            "paragraph": 7701,
+            "text": "第十一条　地方自治法の一部を次のように改正する。"
+          },
+          "clause": [
+            10
+          ],
+          "is_in_exception": false,
+          "opening": {
+            "anchor": "DA06943",
+            "paragraph": 7696,
+            "text": "第十条　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+          },
+          "operation": {
+            "anchor": "DA06944",
+            "paragraph": 7697,
+            "text": "別表第一精神保健及び精神障害者福祉に関する法律（昭和二十五年法律第百二十三号）の項の下欄を次のように改める。"
+          },
+          "payload": [
+            {
+              "anchor": null,
+              "paragraph": 7698,
+              "text": "一　この法律（第一章から第三章まで、第十九条の二第四項、第十九条の七、第十九条の八、第十九条の九第一項、同条第二項（第三十三条の五において準用する場合を含む。）、第二十九条の七、第三十条第一項及び第三十一条、第五章第四節、第三十三条の四第一項及び第三項並びに第六章を除く。）の規定により都道府県が処理することとされている事務"
+            },
+            {
+              "anchor": null,
+              "paragraph": 7699,
+              "text": "二　この法律（第三十二条第三項及び第六章第二節を除く。）の規定により保健所を設置する市又は特別区が処理することとされている事務（保健所長に係るものに限る。）"
+            },
+            {
+              "anchor": null,
+              "paragraph": 7700,
+              "text": "三　第二十一条の規定により市町村が処理することとされている事務"
+            }
+          ],
+          "scope": {
+            "articles": [],
+            "exclusions": [],
+            "global": [],
+            "ranges": []
+          },
+          "sha256": "9d45820464c14c83cb622e753afe3f237ed1f7e9d6651b7e1c9e40d7efce7a5f",
+          "was_in_exception": false
+        },
+        {
+          "boundary": {
+            "anchor": "DB06947",
+            "paragraph": 7703,
+            "text": "（総理府設置法の一部改正）"
+          },
+          "clause": [
+            11
+          ],
+          "is_in_exception": true,
+          "opening": {
+            "anchor": "DA06945",
+            "paragraph": 7701,
+            "text": "第十一条　地方自治法の一部を次のように改正する。"
+          },
+          "operation": {
+            "anchor": "DA06946",
+            "paragraph": 7702,
+            "text": "別表第一精神保健及び精神障害者福祉に関する法律（昭和二十五年法律第百二十三号）の項中「第三十二条第三項及び」を削る。"
+          },
+          "payload": [],
+          "scope": {
+            "articles": [],
+            "exclusions": [],
+            "global": [],
+            "ranges": []
+          },
+          "sha256": "2a615c074a726eda8dd5e30fd973c20920b94271c7e7d78e906ca7f3d4137b6c",
+          "was_in_exception": false
+        }
+      ],
+      "insertion": {
+        "anchor": "DA06941",
+        "paragraph": 7694,
+        "text": "附則に次の二条を加える。"
+      },
+      "kind": "inserted-annex-schedule",
+      "new_exception_scope": {
+        "articles": [
+          [
+            4
+          ],
+          [
+            11
+          ]
+        ],
+        "ranges": []
+      },
+      "old_exception_scope": {
+        "articles": [
+          [
+            4
+          ]
+        ],
+        "ranges": []
+      },
+      "operative_application": "unverified",
+      "output": "第一条　この法律は、公布の日から起算して一年を超えない範囲内において政令で定める日から、施行する。ただし、第二条から第四条までの規定並びに附則第四条及び第十一条の規定は、平成十四年四月一日から施行する。",
+      "publication": {
+        "archive": "ndl/house-enactments/e0a2f4a1823b5c0eed529371611fdda89d1fdf096811c64c51241d4cc8a8bbb3.html",
+        "bytes": 40168,
+        "page_title": "精神保健及び精神障害者福祉に関する法律等の一部を改正する法律",
+        "sha256": "687769c6c5b5c75305a0cc73a89146cb739643826db78ec21209f773cb2f6620",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145065.htm"
+      },
+      "scheduled_exception": {
+        "earliest": "2002-04-01",
+        "kind": "fixed",
+        "latest": "2002-04-01"
+      },
+      "scheduled_general": {
+        "earliest": "1999-06-04",
+        "kind": "statutory-deadline",
+        "latest": "2000-06-04"
+      },
+      "source": {
+        "anchor": "DA00157",
+        "paragraph": 158,
+        "text": "第一条　この法律は、公布の日から起算して一年を超えない範囲内において政令で定める日から、施行する。ただし、第二条から第四条までの規定及び附則第四条の規定は、平成十四年四月一日から施行する。"
+      }
+    },
+    "0000085725": {
+      "annex_amendment": {
+        "articles": [],
+        "blocks": [
+          {
+            "clause": [
+              true,
+              4
+            ],
+            "following": {
+              "anchor": "DB00128",
+              "paragraph": 136,
+              "text": "（環境庁設置法の一部改正）"
+            },
+            "opening": {
+              "anchor": "DA00125",
+              "paragraph": 132,
+              "text": "第四条　地方自治法の一部を次のように改正する。"
+            },
+            "operations": [
+              {
+                "anchor": "DA00126",
+                "kind": "annex",
+                "paragraph": 133,
+                "payload": [
+                  {
+                    "anchor": "DA00127",
+                    "cell": [
+                      1,
+                      1,
+                      1
+                    ],
+                    "paragraph": 134,
+                    "text": "特定化学物質の環境への排出量の把握等及び管理の改善の促進に関する法律（平成十一年法律第八十六号）"
+                  },
+                  {
+                    "anchor": null,
+                    "cell": [
+                      1,
+                      1,
+                      2
+                    ],
+                    "paragraph": 135,
+                    "text": "第五条第三項前段の規定により都道府県が処理することとされている事務"
+                  }
+                ],
+                "table_payload": true,
+                "text": "別表第一に次のように加える。"
+              }
+            ]
+          }
+        ],
+        "kind": "direct-scope",
+        "ranges": []
+      },
+      "availability_after_introduction": "unverified",
+      "citation": {
+        "anchor": "CA00108",
+        "paragraph": 115,
+        "text": "第二十三条　第五条第三項前段の規定により都道府県が処理することとされている事務は、地方自治法（昭和二十二年法律第六十七号）第二条第九項第一号に規定する第一号法定受託事務とする。"
+      },
+      "exact_commencement": "unverified",
+      "fixed_floor": "2000-04-01",
+      "fourth": {
+        "anchor": "DA00119",
+        "date_text": "平成十二年四月一日又は前号に定める日のいずれか遅い日",
+        "paragraph": 126,
+        "selector_text": "第二十三条及び附則第四条の規定",
+        "text": "四　第二十三条及び附則第四条の規定　平成十二年四月一日又は前号に定める日のいずれか遅い日"
+      },
+      "general_clause": {
+        "anchor": "DA00115",
+        "paragraph": 122,
+        "text": "第一条　この法律は、公布の日から起算して九月を超えない範囲内において政令で定める日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+      },
+      "general_window": {
+        "earliest": "1999-07-13",
+        "kind": "statutory-deadline",
+        "latest": "2000-04-13"
+      },
+      "kind": "timed-forward-reference",
+      "publication": {
+        "archive": "ndl/house-enactments/7c726aa646256ed2a128b82783da3bffcdedb4c15d488704cbcbbbde40c9740b.html",
+        "bytes": 33771,
+        "page_title": "特定化学物質の環境への排出量の把握等及び管理の改善の促進に関する法律",
+        "sha256": "2cea702026b82909c29a6c46454f045c9fad4b0d5744c3bef31e5de79fd3c333",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145086.htm"
+      },
+      "published": "1999-07-13",
+      "resolved_bounds": {
+        "earliest": "2000-04-01",
+        "latest": "2002-01-13"
+      },
+      "third": {
+        "anchor": "DA00118",
+        "date_text": "公布の日から起算して二年六月を超えない範囲内において政令で定める日",
+        "paragraph": 125,
+        "selector_text": "第二章、第十九条、第二十条及び第二十四条（第一号に限る。）並びに次条の規定",
+        "text": "三　第二章、第十九条、第二十条及び第二十四条（第一号に限る。）並びに次条の規定　公布の日から起算して二年六月を超えない範囲内において政令で定める日"
+      },
+      "third_window": {
+        "earliest": "1999-07-13",
+        "kind": "statutory-deadline",
+        "latest": "2002-01-13"
+      }
+    }
+  },
+  "inputs": {
+    "commencement": "22b7fe88b7ee020139d90bace683ffbf13263a985039b4f6af9e5b5cdf80fbc8",
+    "definition": "a9237553b42511592f341508beced7576a62c328a90174ab8a181a67638d8739",
+    "historical": "6a8b3ab1636ff14c606d0fcddc311fc9b02ac2b016c8d86971fd6e8c4ed6ee6d",
+    "review": "b4318648a3f150ae741aba6ad62cd283853d1574150d21b7902c509bc131d1a0"
+  },
+  "law": "322AC0000000067",
+  "screen": [
+    {
+      "general_window": {
+        "earliest": "1948-01-01",
+        "kind": "fixed",
+        "latest": "1948-01-01"
+      },
+      "id": "0000039441",
+      "law_number": "昭和22年法律第169号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1947-12-12",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000039475",
+      "law_number": "昭和22年法律第196号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1947-12-17",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1948-03-31",
+        "kind": "on-publication",
+        "latest": "1948-03-31"
+      },
+      "id": "0000039964",
+      "law_number": "昭和23年法律第14号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1948-03-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1948-05-01",
+        "kind": "on-publication",
+        "latest": "1948-05-01"
+      },
+      "id": "0000040025",
+      "law_number": "昭和23年法律第32号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1948-05-01",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1948-06-03",
+        "kind": "on-publication",
+        "latest": "1948-06-03"
+      },
+      "id": "0000040077",
+      "law_number": "昭和23年法律第52号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1948-06-03",
+      "separate_application": "海上保安庁法施行の日（昭和二十三年五月一日）から、これを適用する。"
+    },
+    {
+      "general_window": null,
+      "id": "0000040175",
+      "law_number": "昭和23年法律第109号",
+      "priority": "no-general-clause",
+      "promulgated": "1948-07-07",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1948-07-15",
+        "kind": "on-publication",
+        "latest": "1948-07-15"
+      },
+      "id": "0000040243",
+      "law_number": "昭和23年法律第170号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1948-07-15",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1948-08-01",
+        "kind": "fixed",
+        "latest": "1948-08-01"
+      },
+      "id": "0000040286",
+      "law_number": "昭和23年法律第179号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1948-07-20",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1948-09-01",
+        "kind": "fixed",
+        "latest": "1948-09-01"
+      },
+      "id": "0000040287",
+      "law_number": "昭和23年法律第180号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1948-07-20",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000040319",
+      "law_number": "昭和23年法律第195号",
+      "priority": "no-general-clause",
+      "promulgated": "1948-07-29",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1948-12-01",
+        "kind": "on-publication",
+        "latest": "1948-12-01"
+      },
+      "id": "0000040578",
+      "law_number": "昭和23年法律第216号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1948-12-01",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1949-01-01",
+        "kind": "fixed",
+        "latest": "1949-01-01"
+      },
+      "id": "0000040696",
+      "law_number": "昭和23年法律第280号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1948-12-29",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1949-06-01",
+        "kind": "fixed",
+        "latest": "1949-06-01"
+      },
+      "id": "0000041507",
+      "law_number": "昭和24年法律第161号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1949-05-31",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000041468",
+      "law_number": "昭和24年法律第169号",
+      "priority": "no-general-clause",
+      "promulgated": "1949-05-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1949-06-10",
+        "kind": "on-publication",
+        "latest": "1949-06-10"
+      },
+      "id": "0000041572",
+      "law_number": "昭和24年法律第207号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1949-06-10",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000042426",
+      "law_number": "昭和25年法律第101号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1950-04-15",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000042504",
+      "law_number": "昭和25年法律第133号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1950-05-02",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1950-05-15",
+        "kind": "fixed",
+        "latest": "1950-05-15"
+      },
+      "id": "0000042525",
+      "law_number": "昭和25年法律第143号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1950-05-04",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1950-05-30",
+        "kind": "on-publication",
+        "latest": "1950-05-30"
+      },
+      "id": "0000042651",
+      "law_number": "昭和25年法律第210号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1950-05-30",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1951-06-01",
+        "kind": "fixed",
+        "latest": "1951-06-01"
+      },
+      "id": "0000043637",
+      "law_number": "昭和26年法律第160号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1951-05-28",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1951-06-07",
+        "kind": "on-publication",
+        "latest": "1951-06-07"
+      },
+      "id": "0000043726",
+      "law_number": "昭和26年法律第203号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1951-06-07",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1952-03-01",
+        "kind": "fixed",
+        "latest": "1952-03-01"
+      },
+      "id": "0000043724",
+      "law_number": "昭和26年法律第208号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1951-06-07",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000045086",
+      "law_number": "昭和27年法律第251号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1952-07-31",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000045065",
+      "law_number": "昭和27年法律第262号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1952-07-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1952-08-01",
+        "kind": "fixed",
+        "latest": "1952-08-01"
+      },
+      "id": "0000045095",
+      "law_number": "昭和27年法律第265号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1952-07-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1952-08-01",
+        "kind": "fixed",
+        "latest": "1952-08-01"
+      },
+      "id": "0000045025",
+      "law_number": "昭和27年法律第278号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1952-07-31",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000045103",
+      "law_number": "昭和27年法律第280号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1952-07-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1952-07-31",
+        "kind": "statutory-deadline",
+        "latest": "1953-01-31"
+      },
+      "id": "0000045068",
+      "law_number": "昭和27年法律第289号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1952-07-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1952-08-01",
+        "kind": "statutory-deadline",
+        "latest": "1953-02-01"
+      },
+      "id": "0000045121",
+      "law_number": "昭和27年法律第292号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1952-08-01",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1952-08-15",
+        "kind": "statutory-deadline",
+        "latest": "1952-11-15"
+      },
+      "id": "0000045158",
+      "law_number": "昭和27年法律第306号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1952-08-15",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1952-09-01",
+        "kind": "fixed",
+        "latest": "1952-09-01"
+      },
+      "id": "0000045164",
+      "law_number": "昭和27年法律第308号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1952-08-16",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1953-04-01",
+        "kind": "fixed",
+        "latest": "1953-04-01"
+      },
+      "id": "0000045481",
+      "law_number": "昭和27年法律第350号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1952-12-29",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1953-07-17",
+        "kind": "on-publication",
+        "latest": "1953-07-17"
+      },
+      "id": "0000045906",
+      "law_number": "昭和28年法律第64号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1953-07-17",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1953-08-01",
+        "kind": "fixed",
+        "latest": "1953-08-01"
+      },
+      "id": "0000046060",
+      "law_number": "昭和28年法律第161号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1953-08-01",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1953-08-15",
+        "kind": "on-publication",
+        "latest": "1953-08-15"
+      },
+      "id": "0000046166",
+      "law_number": "昭和28年法律第212号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1953-08-15",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1954-05-19",
+        "kind": "on-publication",
+        "latest": "1954-05-19"
+      },
+      "id": "0000046989",
+      "law_number": "昭和29年法律第115号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1954-05-19",
+      "separate_application": "昭和二十九年五月一日から適用する。"
+    },
+    {
+      "general_window": {
+        "earliest": "1954-06-09",
+        "kind": "statutory-deadline",
+        "latest": "1954-07-09"
+      },
+      "id": "0000047095",
+      "law_number": "昭和29年法律第164号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1954-06-09",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1954-07-20",
+        "kind": "fixed",
+        "latest": "1954-07-20"
+      },
+      "id": "0000047125",
+      "law_number": "昭和29年法律第185号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1954-06-15",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000047147",
+      "law_number": "昭和29年法律第193号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1954-06-22",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1954-12-15",
+        "kind": "on-publication",
+        "latest": "1954-12-15"
+      },
+      "id": "0000047458",
+      "law_number": "昭和29年法律第223号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1954-12-15",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000047604",
+      "law_number": "昭和30年法律第3号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1955-01-28",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1955-03-01",
+        "kind": "fixed",
+        "latest": "1955-03-01"
+      },
+      "id": "0000047603",
+      "law_number": "昭和30年法律第4号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1955-01-28",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1955-08-10",
+        "kind": "on-publication",
+        "latest": "1955-08-10"
+      },
+      "id": "0000047986",
+      "law_number": "昭和30年法律第154号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1955-08-10",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1955-09-19",
+        "kind": "fixed-elapsed-calendar-time",
+        "latest": "1955-09-19"
+      },
+      "id": "0000048019",
+      "law_number": "昭和30年法律第171号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1955-08-20",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1956-04-14",
+        "kind": "on-publication",
+        "latest": "1956-04-14"
+      },
+      "id": "0000048579",
+      "law_number": "昭和31年法律第71号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1956-04-14",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1956-06-12",
+        "kind": "statutory-deadline",
+        "latest": "1956-09-12"
+      },
+      "id": "0000048771",
+      "law_number": "昭和31年法律第147号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1956-06-12",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1956-10-01",
+        "kind": "fixed",
+        "latest": "1956-10-01"
+      },
+      "id": "0000048851",
+      "law_number": "昭和31年法律第163号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1956-06-30",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1957-08-01",
+        "kind": "fixed",
+        "latest": "1957-08-01"
+      },
+      "id": "0000049511",
+      "law_number": "昭和32年法律第131号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1957-05-27",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1957-05-31",
+        "kind": "on-publication",
+        "latest": "1957-05-31"
+      },
+      "id": "0000049539",
+      "law_number": "昭和32年法律第145号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1957-05-31",
+      "separate_application": "昭和三十二年四月一日から適用する。"
+    },
+    {
+      "general_window": {
+        "earliest": "1957-06-01",
+        "kind": "on-publication",
+        "latest": "1957-06-01"
+      },
+      "id": "0000049541",
+      "law_number": "昭和32年法律第154号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1957-06-01",
+      "separate_application": "附則第四十項及び附則第四十一項の規定を除くほか昭和三十二年四月一日から適用する。"
+    },
+    {
+      "general_window": {
+        "earliest": "1957-06-03",
+        "kind": "statutory-deadline",
+        "latest": "1957-09-03"
+      },
+      "id": "0000049574",
+      "law_number": "昭和32年法律第163号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1957-06-03",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1958-04-05",
+        "kind": "on-publication",
+        "latest": "1958-04-05"
+      },
+      "id": "0000050233",
+      "law_number": "昭和33年法律第53号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1958-04-05",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1958-06-01",
+        "kind": "fixed",
+        "latest": "1958-06-01"
+      },
+      "id": "0000050280",
+      "law_number": "昭和33年法律第75号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1958-04-22",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1958-04-23",
+        "kind": "statutory-deadline",
+        "latest": "1958-07-23"
+      },
+      "id": "0000050288",
+      "law_number": "昭和33年法律第76号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1958-04-23",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1958-08-01",
+        "kind": "fixed",
+        "latest": "1958-08-01"
+      },
+      "id": "0000050290",
+      "law_number": "昭和33年法律第78号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1958-04-24",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1958-04-25",
+        "kind": "on-publication",
+        "latest": "1958-04-25"
+      },
+      "id": "0000050292",
+      "law_number": "昭和33年法律第87号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1958-04-25",
+      "separate_application": "昭和三十三年四月一日から適用する。"
+    },
+    {
+      "general_window": {
+        "earliest": "1959-03-11",
+        "kind": "statutory-deadline",
+        "latest": "1959-06-11"
+      },
+      "id": "0000051019",
+      "law_number": "昭和34年法律第12号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1959-03-11",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1959-04-01",
+        "kind": "on-publication",
+        "latest": "1959-04-01"
+      },
+      "id": "0000051170",
+      "law_number": "昭和34年法律第87号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1959-04-01",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000051282",
+      "law_number": "昭和34年法律第148号",
+      "priority": "no-general-clause",
+      "promulgated": "1959-04-20",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1960-04-01",
+        "kind": "fixed",
+        "latest": "1960-04-01"
+      },
+      "id": "0000051932",
+      "law_number": "昭和35年法律第42号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1960-03-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1960-04-26",
+        "kind": "statutory-deadline",
+        "latest": "1960-07-26"
+      },
+      "id": "0000052029",
+      "law_number": "昭和35年法律第57号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1960-04-26",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1960-06-09",
+        "kind": "on-publication",
+        "latest": "1960-06-09"
+      },
+      "id": "0000052108",
+      "law_number": "昭和35年法律第93号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1960-06-09",
+      "separate_application": "別表第一から別表第七までの改正規定及び附則第二項から附則第四項までの規定は、昭和三十五年四月一日から適用する。"
+    },
+    {
+      "general_window": {
+        "earliest": "1960-07-01",
+        "kind": "fixed",
+        "latest": "1960-07-01"
+      },
+      "id": "0000052178",
+      "law_number": "昭和35年法律第113号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1960-06-30",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1960-12-22",
+        "kind": "on-publication",
+        "latest": "1960-12-22"
+      },
+      "id": "0000052392",
+      "law_number": "昭和35年法律第150号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1960-12-22",
+      "separate_application": "昭和三十五年十月一日から適用する。"
+    },
+    {
+      "general_window": null,
+      "id": "0000052990",
+      "law_number": "昭和36年法律第141号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1961-06-16",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1961-11-20",
+        "kind": "on-publication",
+        "latest": "1961-11-20"
+      },
+      "id": "0000053334",
+      "law_number": "昭和36年法律第235号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1961-11-20",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000053883",
+      "law_number": "昭和37年法律第109号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1962-05-08",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000053928",
+      "law_number": "昭和37年法律第132号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1962-05-15",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1962-05-15",
+        "kind": "on-publication",
+        "latest": "1962-05-15"
+      },
+      "id": "0000053926",
+      "law_number": "昭和37年法律第133号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1962-05-15",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1962-10-01",
+        "kind": "fixed",
+        "latest": "1962-10-01"
+      },
+      "id": "0000053931",
+      "law_number": "昭和37年法律第140号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1962-05-16",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1962-12-01",
+        "kind": "fixed",
+        "latest": "1962-12-01"
+      },
+      "id": "0000054169",
+      "law_number": "昭和37年法律第153号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1962-09-08",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1962-10-01",
+        "kind": "fixed",
+        "latest": "1962-10-01"
+      },
+      "id": "0000054192",
+      "law_number": "昭和37年法律第161号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1962-09-15",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1963-04-01",
+        "kind": "fixed",
+        "latest": "1963-04-01"
+      },
+      "id": "0000054653",
+      "law_number": "昭和38年法律第54号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1963-03-30",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000054871",
+      "law_number": "昭和38年法律第99号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1963-06-08",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1963-07-11",
+        "kind": "statutory-deadline",
+        "latest": "1963-08-11"
+      },
+      "id": "0000054981",
+      "law_number": "昭和38年法律第133号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1963-07-11",
+      "separate_application": "この法律による改正後の公職選挙法（昭和二十五年法律第百号）第四十九条の規定は、この法律の施行の日から起算して三箇月を経過した日後にその期日が公示され、又は告示される選挙から適用する。"
+    },
+    {
+      "general_window": {
+        "earliest": "1964-07-01",
+        "kind": "on-publication",
+        "latest": "1964-07-01"
+      },
+      "id": "0000055842",
+      "law_number": "昭和39年法律第129号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1964-07-01",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1964-07-02",
+        "kind": "on-publication",
+        "latest": "1964-07-02"
+      },
+      "id": "0000055851",
+      "law_number": "昭和39年法律第133号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1964-07-02",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1964-10-01",
+        "kind": "fixed",
+        "latest": "1964-10-01"
+      },
+      "id": "0000055881",
+      "law_number": "昭和39年法律第152号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1964-07-06",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1965-04-01",
+        "kind": "fixed",
+        "latest": "1965-04-01"
+      },
+      "id": "0000055908",
+      "law_number": "昭和39年法律第169号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1964-07-11",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1965-03-29",
+        "kind": "on-publication",
+        "latest": "1965-03-29"
+      },
+      "id": "0000056368",
+      "law_number": "昭和40年法律第6号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1965-03-29",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1965-07-15",
+        "kind": "fixed-elapsed-calendar-time",
+        "latest": "1965-07-15"
+      },
+      "id": "0000056505",
+      "law_number": "昭和40年法律第47号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1965-04-15",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1965-06-29",
+        "kind": "statutory-deadline",
+        "latest": "1965-09-29"
+      },
+      "id": "0000056759",
+      "law_number": "昭和40年法律第138号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1965-06-29",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1965-08-18",
+        "kind": "statutory-deadline",
+        "latest": "1966-02-18"
+      },
+      "id": "0000056847",
+      "law_number": "昭和40年法律第141号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1965-08-18",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1966-06-01",
+        "kind": "statutory-deadline",
+        "latest": "1967-02-01"
+      },
+      "id": "0000057486",
+      "law_number": "昭和41年法律第77号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1966-06-01",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1967-07-10",
+        "kind": "on-publication",
+        "latest": "1967-07-10"
+      },
+      "id": "0000058360",
+      "law_number": "昭和42年法律第53号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1967-07-10",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1967-07-25",
+        "kind": "statutory-deadline",
+        "latest": "1968-01-25"
+      },
+      "id": "0000058437",
+      "law_number": "昭和42年法律第81号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1967-07-25",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1967-12-22",
+        "kind": "on-publication",
+        "latest": "1967-12-22"
+      },
+      "id": "0000058786",
+      "law_number": "昭和42年法律第141号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1967-12-22",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1968-06-01",
+        "kind": "fixed",
+        "latest": "1968-06-01"
+      },
+      "id": "0000059123",
+      "law_number": "昭和43年法律第39号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1968-05-02",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1969-03-25",
+        "kind": "on-publication",
+        "latest": "1969-03-25"
+      },
+      "id": "0000059772",
+      "law_number": "昭和44年法律第2号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1969-03-25",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1969-07-20",
+        "kind": "fixed",
+        "latest": "1969-07-20"
+      },
+      "id": "0000059937",
+      "law_number": "昭和44年法律第30号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1969-05-16",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000059988",
+      "law_number": "昭和44年法律第38号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1969-06-03",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1970-03-12",
+        "kind": "on-publication",
+        "latest": "1970-03-12"
+      },
+      "id": "0000060472",
+      "law_number": "昭和45年法律第1号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1970-03-12",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1970-05-01",
+        "kind": "fixed",
+        "latest": "1970-05-01"
+      },
+      "id": "0000060499",
+      "law_number": "昭和45年法律第8号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1970-03-28",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1970-05-27",
+        "kind": "statutory-deadline",
+        "latest": "1971-03-27"
+      },
+      "id": "0000060761",
+      "law_number": "昭和45年法律第105号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1970-05-27",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1970-06-01",
+        "kind": "statutory-deadline",
+        "latest": "1971-06-01"
+      },
+      "id": "0000060781",
+      "law_number": "昭和45年法律第109号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1970-06-01",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1970-12-17",
+        "kind": "on-publication",
+        "latest": "1970-12-17"
+      },
+      "id": "0000061134",
+      "law_number": "昭和45年法律第119号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1970-12-17",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1970-12-25",
+        "kind": "statutory-deadline",
+        "latest": "1971-06-25"
+      },
+      "id": "0000061172",
+      "law_number": "昭和45年法律第141号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1970-12-25",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1972-06-26",
+        "kind": "on-publication",
+        "latest": "1972-06-26"
+      },
+      "id": "0000062668",
+      "law_number": "昭和47年法律第106号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1972-06-26",
+      "separate_application": "この法律による改正後の漁港法第二十条第二項の規定は、昭和四十七年度分の予算に係る国の負担金（昭和四十七年度に繰り越された昭和四十六年度の予算に係る国の負担金を除く。）から適用する。"
+    },
+    {
+      "general_window": {
+        "earliest": "1973-10-05",
+        "kind": "statutory-deadline",
+        "latest": "1974-10-05"
+      },
+      "id": "0000063824",
+      "law_number": "昭和48年法律第111号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1973-10-05",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1974-06-01",
+        "kind": "on-publication",
+        "latest": "1974-06-01"
+      },
+      "id": "0000064386",
+      "law_number": "昭和49年法律第71号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1974-06-01",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1975-03-31",
+        "kind": "on-publication",
+        "latest": "1975-03-31"
+      },
+      "id": "0000064946",
+      "law_number": "昭和50年法律第9号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1975-03-31",
+      "separate_application": "この法律による改正後の一般職の職員の給与に関する法律、地方自治法（昭和二十二年法律第六十七号）、市町村立学校職員給与負担法（昭和二十三年法律第百三十五号）、国家公務員災害補償法（昭和二十六年法律第百九十一号）及び地方公務員災害補償法（昭和四十二年法律第百二十一号）の規定は、昭和五十年一月一日から適用する。"
+    },
+    {
+      "general_window": {
+        "earliest": "1976-01-11",
+        "kind": "fixed-elapsed-calendar-time",
+        "latest": "1976-01-11"
+      },
+      "id": "0000065229",
+      "law_number": "昭和50年法律第59号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1975-07-11",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1975-07-15",
+        "kind": "statutory-deadline",
+        "latest": "1975-10-15"
+      },
+      "id": "0000065242",
+      "law_number": "昭和50年法律第63号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1975-07-15",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1976-01-01",
+        "kind": "fixed",
+        "latest": "1976-01-01"
+      },
+      "id": "0000065244",
+      "law_number": "昭和50年法律第64号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1975-07-15",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1977-05-27",
+        "kind": "on-publication",
+        "latest": "1977-05-27"
+      },
+      "id": "0000066613",
+      "law_number": "昭和52年法律第46号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1977-05-27",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1977-12-21",
+        "kind": "on-publication",
+        "latest": "1977-12-21"
+      },
+      "id": "0000066939",
+      "law_number": "昭和52年法律第88号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1977-12-21",
+      "separate_application": "改正後の一般職の職員の給与に関する法律（以下「改正後の法」という。）の規定（第十九条の二の規定及び附則第七項から第十一項までの規定を除く。）は昭和五十二年四月一日から、改正後の法附則第七項から第十一項までの規定並びに改正後の地方自治法（昭和二十二年法律第六十七号）及び市町村立学校職員給与負担法（昭和二十三年法律第百三十五号）の規定は昭和五十一年四月一日から適用する。"
+    },
+    {
+      "general_window": {
+        "earliest": "1980-03-31",
+        "kind": "statutory-deadline",
+        "latest": "1980-06-30"
+      },
+      "id": "0000068569",
+      "law_number": "昭和55年法律第13号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1980-03-31",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000068694",
+      "law_number": "昭和55年法律第40号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1980-05-06",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1981-04-01",
+        "kind": "fixed",
+        "latest": "1981-04-01"
+      },
+      "id": "0000069103",
+      "law_number": "昭和55年法律第85号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1980-11-19",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1982-04-01",
+        "kind": "fixed",
+        "latest": "1982-04-01"
+      },
+      "id": "0000069688",
+      "law_number": "昭和56年法律第79号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1981-06-11",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1982-10-01",
+        "kind": "fixed",
+        "latest": "1982-10-01"
+      },
+      "id": "0000070407",
+      "law_number": "昭和57年法律第66号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1982-07-16",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1982-08-24",
+        "kind": "on-publication",
+        "latest": "1982-08-24"
+      },
+      "id": "0000070488",
+      "law_number": "昭和57年法律第81号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1982-08-24",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1983-12-10",
+        "kind": "on-publication",
+        "latest": "1983-12-10"
+      },
+      "id": "0000071269",
+      "law_number": "昭和58年法律第83号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1983-12-10",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1984-07-01",
+        "kind": "fixed",
+        "latest": "1984-07-01"
+      },
+      "id": "0000071552",
+      "law_number": "昭和59年法律第25号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1984-05-08",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1984-07-01",
+        "kind": "fixed",
+        "latest": "1984-07-01"
+      },
+      "id": "0000071748",
+      "law_number": "昭和59年法律第51号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1984-06-30",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1984-08-10",
+        "kind": "statutory-deadline",
+        "latest": "1985-08-10"
+      },
+      "id": "0000071816",
+      "law_number": "昭和59年法律第67号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1984-08-10",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1985-04-01",
+        "kind": "fixed",
+        "latest": "1985-04-01"
+      },
+      "id": "0000072016",
+      "law_number": "昭和59年法律第87号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1984-12-25",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1985-07-12",
+        "kind": "on-publication",
+        "latest": "1985-07-12"
+      },
+      "id": "0000072522",
+      "law_number": "昭和60年法律第90号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1985-07-12",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1986-04-01",
+        "kind": "fixed",
+        "latest": "1986-04-01"
+      },
+      "id": "0000072753",
+      "law_number": "昭和60年法律第108号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1985-12-27",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1986-05-30",
+        "kind": "on-publication",
+        "latest": "1986-05-30"
+      },
+      "id": "0000073174",
+      "law_number": "昭和61年法律第75号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1986-05-30",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1987-04-01",
+        "kind": "fixed",
+        "latest": "1987-04-01"
+      },
+      "id": "0000073504",
+      "law_number": "昭和61年法律第93号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1986-12-04",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1986-12-26",
+        "kind": "on-publication",
+        "latest": "1986-12-26"
+      },
+      "id": "0000073568",
+      "law_number": "昭和61年法律第109号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1986-12-26",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1988-12-13",
+        "kind": "statutory-deadline",
+        "latest": "1989-06-13"
+      },
+      "id": "0000075231",
+      "law_number": "昭和63年法律第94号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1988-12-13",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1989-12-13",
+        "kind": "on-publication",
+        "latest": "1989-12-13"
+      },
+      "id": "0000076000",
+      "law_number": "平成1年法律第73号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1989-12-13",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1989-12-19",
+        "kind": "statutory-deadline",
+        "latest": "1990-06-19"
+      },
+      "id": "0000076036",
+      "law_number": "平成1年法律第80号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1989-12-19",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1991-01-01",
+        "kind": "fixed",
+        "latest": "1991-01-01"
+      },
+      "id": "0000076534",
+      "law_number": "平成2年法律第58号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1990-06-29",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1991-04-02",
+        "kind": "on-publication",
+        "latest": "1991-04-02"
+      },
+      "id": "0000077153",
+      "law_number": "平成3年法律第24号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1991-04-02",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1991-05-07",
+        "kind": "fixed-elapsed-calendar-time",
+        "latest": "1991-05-07"
+      },
+      "id": "0000077213",
+      "law_number": "平成3年法律第31号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1991-04-17",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1991-05-21",
+        "kind": "on-publication",
+        "latest": "1991-05-21"
+      },
+      "id": "0000077315",
+      "law_number": "平成3年法律第79号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1991-05-21",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1991-10-04",
+        "kind": "statutory-deadline",
+        "latest": "1992-10-04"
+      },
+      "id": "0000077611",
+      "law_number": "平成3年法律第90号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1991-10-04",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000077624",
+      "law_number": "平成3年法律第95号",
+      "priority": "no-general-clause",
+      "promulgated": "1991-10-05",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1991-12-24",
+        "kind": "on-publication",
+        "latest": "1991-12-24"
+      },
+      "id": "0000077779",
+      "law_number": "平成3年法律第102号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1991-12-24",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1992-04-01",
+        "kind": "fixed",
+        "latest": "1992-04-01"
+      },
+      "id": "0000077790",
+      "law_number": "平成3年法律第110号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1991-12-24",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1992-04-01",
+        "kind": "fixed",
+        "latest": "1992-04-01"
+      },
+      "id": "0000078018",
+      "law_number": "平成4年法律第7号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1992-03-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1992-04-02",
+        "kind": "statutory-deadline",
+        "latest": "1992-10-02"
+      },
+      "id": "0000078095",
+      "law_number": "平成4年法律第29号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1992-04-02",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1992-04-24",
+        "kind": "statutory-deadline",
+        "latest": "1992-10-24"
+      },
+      "id": "0000078179",
+      "law_number": "平成4年法律第31号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1992-04-24",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1992-10-01",
+        "kind": "fixed",
+        "latest": "1992-10-01"
+      },
+      "id": "0000078208",
+      "law_number": "平成4年法律第39号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1992-05-06",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1992-05-20",
+        "kind": "statutory-deadline",
+        "latest": "1993-11-20"
+      },
+      "id": "0000078241",
+      "law_number": "平成4年法律第51号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1992-05-20",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1992-06-01",
+        "kind": "statutory-deadline",
+        "latest": "1993-04-01"
+      },
+      "id": "0000078273",
+      "law_number": "平成4年法律第66号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1992-06-01",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1993-04-01",
+        "kind": "fixed",
+        "latest": "1993-04-01"
+      },
+      "id": "0000078284",
+      "law_number": "平成4年法律第67号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1992-06-03",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1992-07-01",
+        "kind": "fixed",
+        "latest": "1992-07-01"
+      },
+      "id": "0000078283",
+      "law_number": "平成4年法律第68号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1992-06-03",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1993-05-21",
+        "kind": "statutory-deadline",
+        "latest": "1993-08-21"
+      },
+      "id": "0000079212",
+      "law_number": "平成5年法律第51号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1993-05-21",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1993-05-26",
+        "kind": "statutory-deadline",
+        "latest": "1993-11-26"
+      },
+      "id": "0000079226",
+      "law_number": "平成5年法律第53号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1993-05-26",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1993-06-16",
+        "kind": "statutory-deadline",
+        "latest": "1993-12-16"
+      },
+      "id": "0000079280",
+      "law_number": "平成5年法律第70号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1993-06-16",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1993-06-18",
+        "kind": "on-publication",
+        "latest": "1993-06-18"
+      },
+      "id": "0000079291",
+      "law_number": "平成5年法律第73号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1993-06-18",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1993-06-18",
+        "kind": "statutory-deadline",
+        "latest": "1994-06-18"
+      },
+      "id": "0000079289",
+      "law_number": "平成5年法律第74号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1993-06-18",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1993-11-19",
+        "kind": "on-publication",
+        "latest": "1993-11-19"
+      },
+      "id": "0000079665",
+      "law_number": "平成5年法律第92号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1993-11-19",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1993-12-03",
+        "kind": "on-publication",
+        "latest": "1993-12-03"
+      },
+      "id": "0000079691",
+      "law_number": "平成5年法律第94号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1993-12-03",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1994-04-03",
+        "kind": "fixed-elapsed-calendar-time",
+        "latest": "1994-04-03"
+      },
+      "id": "0000079797",
+      "law_number": "平成6年法律第1号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1994-02-02",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000079798",
+      "law_number": "平成6年法律第2号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1994-02-04",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000079800",
+      "law_number": "平成6年法律第4号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1994-02-04",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1994-03-11",
+        "kind": "on-publication",
+        "latest": "1994-03-11"
+      },
+      "id": "0000079873",
+      "law_number": "平成6年法律第12号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1994-03-11",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000080209",
+      "law_number": "平成6年法律第48号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1994-06-29",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1994-10-01",
+        "kind": "fixed",
+        "latest": "1994-10-01"
+      },
+      "id": "0000080189",
+      "law_number": "平成6年法律第56号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1994-06-29",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1994-07-01",
+        "kind": "on-publication",
+        "latest": "1994-07-01"
+      },
+      "id": "0000080258",
+      "law_number": "平成6年法律第84号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1994-07-01",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1994-07-18",
+        "kind": "statutory-deadline",
+        "latest": "1994-10-18"
+      },
+      "id": "0000080295",
+      "law_number": "平成6年法律第87号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1994-07-18",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1994-11-11",
+        "kind": "on-publication",
+        "latest": "1994-11-11"
+      },
+      "id": "0000080538",
+      "law_number": "平成6年法律第97号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1994-11-11",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000080574",
+      "law_number": "平成6年法律第104号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1994-11-25",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1995-07-01",
+        "kind": "fixed",
+        "latest": "1995-07-01"
+      },
+      "id": "0000080639",
+      "law_number": "平成6年法律第117号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1994-12-16",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1995-04-01",
+        "kind": "fixed",
+        "latest": "1995-04-01"
+      },
+      "id": "0000081086",
+      "law_number": "平成7年法律第52号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1995-03-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1995-04-19",
+        "kind": "statutory-deadline",
+        "latest": "1995-10-19"
+      },
+      "id": "0000081150",
+      "law_number": "平成7年法律第66号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1995-04-19",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1995-04-19",
+        "kind": "statutory-deadline",
+        "latest": "1995-10-19"
+      },
+      "id": "0000081153",
+      "law_number": "平成7年法律第68号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1995-04-19",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1996-04-01",
+        "kind": "fixed",
+        "latest": "1996-04-01"
+      },
+      "id": "0000081156",
+      "law_number": "平成7年法律第71号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1995-04-21",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1995-07-01",
+        "kind": "fixed",
+        "latest": "1995-07-01"
+      },
+      "id": "0000081276",
+      "law_number": "平成7年法律第93号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1995-05-19",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1995-07-01",
+        "kind": "fixed",
+        "latest": "1995-07-01"
+      },
+      "id": "0000081278",
+      "law_number": "平成7年法律第94号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1995-05-19",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1996-05-24",
+        "kind": "fixed-elapsed-calendar-time",
+        "latest": "1996-05-24"
+      },
+      "id": "0000081295",
+      "law_number": "平成7年法律第101号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1995-05-24",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000081332",
+      "law_number": "平成7年法律第106号",
+      "priority": "unsupported-general-clause",
+      "promulgated": "1995-06-07",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000081372",
+      "law_number": "平成7年法律第109号",
+      "priority": "no-general-clause",
+      "promulgated": "1995-06-16",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1995-12-20",
+        "kind": "on-publication",
+        "latest": "1995-12-20"
+      },
+      "id": "0000081756",
+      "law_number": "平成7年法律第135号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1995-12-20",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1997-04-01",
+        "kind": "fixed",
+        "latest": "1997-04-01"
+      },
+      "id": "0000082003",
+      "law_number": "平成8年法律第14号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1996-03-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1996-03-31",
+        "kind": "statutory-deadline",
+        "latest": "1996-12-31"
+      },
+      "id": "0000082016",
+      "law_number": "平成8年法律第23号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1996-03-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1996-04-01",
+        "kind": "fixed",
+        "latest": "1996-04-01"
+      },
+      "id": "0000082038",
+      "law_number": "平成8年法律第28号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1996-03-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1996-05-24",
+        "kind": "statutory-deadline",
+        "latest": "1996-08-24"
+      },
+      "id": "0000082153",
+      "law_number": "平成8年法律第46号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1996-05-24",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1996-05-24",
+        "kind": "statutory-deadline",
+        "latest": "1996-11-24"
+      },
+      "id": "0000082148",
+      "law_number": "平成8年法律第48号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1996-05-24",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1996-05-31",
+        "kind": "statutory-deadline",
+        "latest": "1996-08-31"
+      },
+      "id": "0000082183",
+      "law_number": "平成8年法律第55号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1996-05-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1996-09-26",
+        "kind": "fixed-elapsed-calendar-time",
+        "latest": "1996-09-26"
+      },
+      "id": "0000082300",
+      "law_number": "平成8年法律第105号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1996-06-26",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1996-06-26",
+        "kind": "on-publication",
+        "latest": "1996-06-26"
+      },
+      "id": "0000082294",
+      "law_number": "平成8年法律第107号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1996-06-26",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1997-03-31",
+        "kind": "statutory-deadline",
+        "latest": "1997-06-30"
+      },
+      "id": "0000082929",
+      "law_number": "平成9年法律第18号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1997-03-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1997-05-14",
+        "kind": "statutory-deadline",
+        "latest": "1997-08-14"
+      },
+      "id": "0000083096",
+      "law_number": "平成9年法律第52号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1997-05-14",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1997-06-04",
+        "kind": "on-publication",
+        "latest": "1997-06-04"
+      },
+      "id": "0000083148",
+      "law_number": "平成9年法律第67号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1997-06-04",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1998-04-01",
+        "kind": "fixed",
+        "latest": "1998-04-01"
+      },
+      "id": "0000083178",
+      "law_number": "平成9年法律第74号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1997-06-11",
+      "separate_application": null
+    },
+    {
+      "general_window": null,
+      "id": "0000083223",
+      "law_number": "平成9年法律第85号",
+      "priority": "no-general-clause",
+      "promulgated": "1997-06-18",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1999-04-01",
+        "kind": "fixed",
+        "latest": "1999-04-01"
+      },
+      "id": "0000083211",
+      "law_number": "平成9年法律第92号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1997-06-18",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1997-12-10",
+        "kind": "on-publication",
+        "latest": "1997-12-10"
+      },
+      "id": "0000083643",
+      "law_number": "平成9年法律第112号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1997-12-10",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1998-04-01",
+        "kind": "fixed",
+        "latest": "1998-04-01"
+      },
+      "id": "0000084009",
+      "law_number": "平成10年法律第29号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1998-03-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1998-03-31",
+        "kind": "on-publication",
+        "latest": "1998-03-31"
+      },
+      "id": "0000083983",
+      "law_number": "平成10年法律第32号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1998-03-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1998-05-06",
+        "kind": "statutory-deadline",
+        "latest": "1999-05-06"
+      },
+      "id": "0000084134",
+      "law_number": "平成10年法律第47号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1998-05-06",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "2000-04-01",
+        "kind": "fixed",
+        "latest": "2000-04-01"
+      },
+      "id": "0000084146",
+      "law_number": "平成10年法律第54号",
+      "priority": "general-window-reaches-introduction",
+      "promulgated": "1998-05-08",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1998-05-08",
+        "kind": "statutory-deadline",
+        "latest": "1999-05-08"
+      },
+      "id": "0000084149",
+      "law_number": "平成10年法律第55号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1998-05-08",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1998-06-12",
+        "kind": "statutory-deadline",
+        "latest": "2000-06-12"
+      },
+      "id": "0000084316",
+      "law_number": "平成10年法律第100号",
+      "priority": "general-window-reaches-introduction",
+      "promulgated": "1998-06-12",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1999-04-01",
+        "kind": "fixed",
+        "latest": "1999-04-01"
+      },
+      "id": "0000084313",
+      "law_number": "平成10年法律第101号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1998-06-12",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1999-04-01",
+        "kind": "fixed",
+        "latest": "1999-04-01"
+      },
+      "id": "0000084643",
+      "law_number": "平成10年法律第110号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1998-09-28",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1999-04-01",
+        "kind": "fixed",
+        "latest": "1999-04-01"
+      },
+      "id": "0000084666",
+      "law_number": "平成10年法律第114号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1998-10-02",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1998-10-19",
+        "kind": "on-publication",
+        "latest": "1998-10-19"
+      },
+      "id": "0000084727",
+      "law_number": "平成10年法律第135号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1998-10-19",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1998-12-18",
+        "kind": "statutory-deadline",
+        "latest": "1999-01-18"
+      },
+      "id": "0000084996",
+      "law_number": "平成10年法律第148号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1998-12-18",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1999-04-01",
+        "kind": "fixed",
+        "latest": "1999-04-01"
+      },
+      "id": "0000085401",
+      "law_number": "平成11年法律第15号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1999-03-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1999-03-31",
+        "kind": "on-publication",
+        "latest": "1999-03-31"
+      },
+      "id": "0000085369",
+      "law_number": "平成11年法律第20号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1999-03-31",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1999-06-04",
+        "kind": "statutory-deadline",
+        "latest": "2000-06-04"
+      },
+      "id": "0000085613",
+      "law_number": "平成11年法律第65号",
+      "priority": "general-window-reaches-introduction",
+      "promulgated": "1999-06-04",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1999-06-16",
+        "kind": "on-publication",
+        "latest": "1999-06-16"
+      },
+      "id": "0000085642",
+      "law_number": "平成11年法律第76号",
+      "priority": "general-window-ends-before-introduction",
+      "promulgated": "1999-06-16",
+      "separate_application": null
+    },
+    {
+      "general_window": {
+        "earliest": "1999-07-13",
+        "kind": "statutory-deadline",
+        "latest": "2000-04-13"
+      },
+      "id": "0000085725",
+      "law_number": "平成11年法律第86号",
+      "priority": "general-window-reaches-introduction",
+      "promulgated": "1999-07-13",
+      "separate_application": null
+    }
+  ],
+  "unverified": [
+    "all-other-clause-specific-delays",
+    "complete-citation-date-text",
+    "legal-applicability"
+  ]
+}

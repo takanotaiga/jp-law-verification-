@@ -24,6 +24,7 @@ UNSTYLED = "0000086288"
 COMPANY_AMENDMENT = "0000102829"
 TAX_AMENDMENT = "0000113153"
 AGENCY_AMENDMENT = "0000106741"
+DECENTRALIZATION_AMENDMENT = "0000087012"
 
 
 def read(path):
@@ -121,6 +122,16 @@ class OfficialDefinitionHistoryTests(unittest.TestCase):
         repaired = next(row for row in computed["publications"] if row["id"] == UNSTYLED)
         self.assertEqual(repaired["unstyled_source_paragraphs"][0]["anchor"], "DA00147")
         self.assertEqual(repaired["status"], "encoded-scope-excludes-item")
+        decentralized = next(row for row in computed["publications"] if row["id"] == DECENTRALIZATION_AMENDMENT)
+        self.assertEqual(decentralized["status"], "encoded-scope-excludes-item")
+        self.assertEqual(len(decentralized["projection"]["sections"]), 4)
+        self.assertEqual(len(decentralized["retained_supplement"]["editions"]), 4)
+
+    def test_cannot_hide_an_operative_paragraph_in_the_supplement_layout(self):
+        review = read(REVIEW)
+        review[DECENTRALIZATION_AMENDMENT]["supplement_chain"]["layout_only"].append("DA00028")
+        with self.assertRaisesRegex(ValueError, "operative paragraph"):
+            evaluate(Path("data"), read(HISTORY), review, offline=True)
 
     def test_omitting_a_catalogued_house_block_or_changing_reviewed_bytes_fails(self):
         row = next(row for row in read(HISTORY)["amendments"] if row["ndl_id"] == OMNI)

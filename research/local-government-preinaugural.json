@@ -1,0 +1,109 @@
+{
+  "0000084146": {
+    "commencement": "DA00160",
+    "direct": {
+      "end": "CA00074",
+      "exclusions": {
+        "CA00012": {
+          "reason": "Citation to old Article 2(6) in the payload of the new Article 281-2. CA00010 is the insertion directive.",
+          "sha256": "89ee01ad7af0d1f09b5390eff4fea083ad75a88ae3bccdcd0583b28f878a1953"
+        },
+        "CA00013": {
+          "reason": "Citation to old Article 2(4) in paragraph 2 of the new Article 281-2. CA00010 is the insertion directive.",
+          "sha256": "1c3f6efff373ac119267f95c1d0eb63841354e789f22c08ec3dabd7e26a9e976"
+        }
+      },
+      "kind": "body",
+      "sha256": "037f8f37aa8a460b02f406f24386bf44c35d8b46225b1c995debfc14f3a1cae5",
+      "start": "CA00003"
+    },
+    "indirect": {
+      "end": "CB00136",
+      "sha256": "2e909991a859d66accc34cc39deb4a20a314790a9f3ebaf7c723d9618b7cd032",
+      "start": "CA00134"
+    },
+    "kind": "same-date-separate-scope",
+    "parent": "0000064386",
+    "parent_retired": "DA00407"
+  },
+  "0000084316": {
+    "calendar_edit": "DA06927",
+    "carrier": {
+      "end": "DB06931",
+      "sha256": "537f31d574c16183b75cf71a82e9bd617143ba31cb7ecc60f74a97d5948b9116",
+      "start": "DA06922"
+    },
+    "carrier_clause": 240,
+    "direct": [
+      {
+        "end": "DB00650",
+        "kind": "annex",
+        "sha256": "91f82c2a5000a11593b2fa4ba5bcc093fac1ce529381c5f805e67e0f89ccf141",
+        "start": "DA00648"
+      }
+    ],
+    "kind": "inserted-annex-schedule",
+    "leaves": [
+      {
+        "clause": [
+          11,
+          2
+        ],
+        "end": "DB06931",
+        "opening": "第十一条の二　地方自治法の一部を次のように改正する。",
+        "sha256": "90e731ee5f06f4ec3a858a07614535b0899957281d3c6beb53d23c8a8c5a4baf",
+        "start": "DA06929"
+      }
+    ],
+    "note_excerpt": "附則二四〇条により追加された",
+    "original_calendar": "DA00625"
+  },
+  "0000085613": {
+    "calendar_edit": "DA06940",
+    "carrier": {
+      "end": "DB06947",
+      "sha256": "076615850ffdbf57386f4e407d6e68e05e57ec061e5b47c1db42c40a048e5693",
+      "start": "DA06939"
+    },
+    "carrier_clause": 243,
+    "direct": [],
+    "kind": "inserted-annex-schedule",
+    "leaves": [
+      {
+        "clause": [
+          10
+        ],
+        "end": "DA06945",
+        "opening": "第十条　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。",
+        "sha256": "9d45820464c14c83cb622e753afe3f237ed1f7e9d6651b7e1c9e40d7efce7a5f",
+        "start": "DA06943"
+      },
+      {
+        "clause": [
+          11
+        ],
+        "end": "DB06947",
+        "opening": "第十一条　地方自治法の一部を次のように改正する。",
+        "sha256": "2a615c074a726eda8dd5e30fd973c20920b94271c7e7d78e906ca7f3d4137b6c",
+        "start": "DA06945"
+      }
+    ],
+    "note_excerpt": "附則二四三条により追加された",
+    "original_calendar": "DA00157"
+  },
+  "0000085725": {
+    "annex_span": [
+      [
+        "DA00125",
+        "DB00128"
+      ]
+    ],
+    "citation": "CA00108",
+    "commencement": [
+      "DA00115",
+      "DB00120"
+    ],
+    "commencement_sha256": "c6e1acfbb501ef253dc5e547d6aa5a5ab4dff44c31768bb1ca200923314aa232",
+    "kind": "timed-forward-reference"
+  }
+}

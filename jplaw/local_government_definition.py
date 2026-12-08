@@ -15,6 +15,7 @@ from .article_text_history import paragraph
 from .audit import independent
 from .cite import NUM, number
 from .dated_enactment import xml_record
+from .decentralization_amendment import review as review_decentralization_amendment
 from .dependency_scope import (
     candidate_scope, pinned_region, qualified_opening, reaches as dependency_reaches, replacement_pairs, textual_edits,
 )
@@ -593,6 +594,26 @@ def reviewed_projection(root, document, row, entries, recipe, *, renumbering, of
     return projection
 
 
+def supplement_chain(root, document, row, entries, recipe, *, original, renumbering, offline):
+    review = recipe[row["ndl_id"]]["supplement_chain"]
+    parents = {}
+    for identifier in review["indexed_parents"]:
+        parent = entries[identifier]
+        parent_document, _ = bound_document(root, parent, offline=offline)
+        footprint = reviewed_projection(root, parent_document, parent, entries, recipe,
+                                        renumbering=renumbering, offline=offline)
+        if reaches(footprint) or any(pair["old"] in original["text"] for pair in footprint["global"]):
+            raise ValueError("A parent amendment may affect the watched article")
+        protected = note_clauses(parent["record"]["ndl_event"]["note"])
+        if not protected or any(unit != "条" for _area, unit, _num in protected):
+            raise ValueError("The parent amendments lack a complete numbered catalogue entry")
+        parents[identifier] = (parent_document,
+                               {"publication": parent["house"], "title": parent["house"]["page_title"],
+                                "law_number": parent["record"]["law_number"]},
+                               [(area, [n]) for area, _unit, n in protected])
+    return review_decentralization_amendment(root, document, row, review, parents, offline=offline)
+
+
 def compare_supplement_entry(root, original, row, document, *, offline):
     """Compare the e-Gov-retained supplementary extract with the House publication."""
     if row["record"]["ndl_event"] is not None or row["record"]["inventory_status"] != "egov-only":
@@ -648,6 +669,13 @@ def evaluate(root, history, recipe, *, offline):
             document, additions = bound_document(root, row, offline=offline)
             if additions:
                 result["unstyled_source_paragraphs"] = additions
+            if recipe.get(identifier, {}).get("supplement_chain"):
+                result["retained_supplement"] = compare_supplement_entry(root, original, row, document, offline=offline)
+                result.update(status="encoded-scope-excludes-item",
+                              projection=supplement_chain(root, document, row, entries, recipe,
+                                                          original=original, renumbering=renumbering, offline=offline))
+                results.append(result)
+                continue
             try:
                 projected = reviewed_projection(root, document, row, entries, recipe,
                                                 renumbering=renumbering, offline=offline)
@@ -692,6 +720,18 @@ def generate(report):
         ranges = lean_list(data["ranges"], lambda pair: f"({array(pair[0])}, {array(pair[1])})")
         return f"⟨{lean_list(data['articles'], array)}, {ranges}⟩"
 
+    def lean_act_scope(data):
+        return f"⟨{lean_scope(data['main'])}, {lean_scope(data['supplement'])}⟩"
+
+    def lean_coordinates(targets):
+        return lean_list(targets, lambda target: f"(.{target[0]}, {array(target[1])})")
+
+    def replay(edit):
+        terms = lean_list(edit["edits"], lambda change: "Edit.substitute " + " ".join(
+            lean_string(change[key]) for key in ("left", "old", "new", "right")))
+        return (f"{terms}.foldlM (fun text op => op.execute text) "
+                f"(some {lean_string(edit['source']['text'])}) = some (some {lean_string(edit['output'])})")
+
     original = report["introduction"]
     source = {"house_sha256": original["publication"]["sha256"], "anchor": original["original"]["anchor"]}
     sections.append(f"private def enacted : String := {lean_string(original['text'])}")
@@ -729,9 +769,31 @@ def generate(report):
         scope = lean_scope(projection)
         binding = {"id": row["id"], "house_sha256": row["publication"]["sha256"],
                    "projection_sha256": sha256(json_bytes(projection)).hexdigest()}
-        if projection["kind"] != "dependency-only":
+        if projection["kind"] not in {"dependency-only", "egov-supplement-chain"}:
             certificate({**binding, "kind": "projected-main-article-scope-separate"},
                         f"Scope.clear {scope} [2] = true")
+        if projection["kind"] == "egov-supplement-chain":
+            source_coverage = projection["source_coverage"]
+            paragraphs = [*source_coverage["layout_only"],
+                          *(n for section in projection["sections"] for n in section["paragraphs"])]
+            certificate({**binding, "kind": "complete-multitarget-publication-layout", "layout": source_coverage},
+                        f"{array(sorted(paragraphs))} = (List.range {source_coverage['paragraphs']}).map (· + 1)")
+            for section in projection["sections"]:
+                edge = {**binding, "opening": section["opening"], "parent": section["parent"]}
+                if section["protected"]:
+                    encoded = lean_act_scope(section["scope"])
+                    certificate({**edge, "kind": "multitarget-parent-clause-scope-separate"},
+                                f"{lean_coordinates(section['protected'])}.all (ActScope.clear {encoded}) = true")
+                for edit in [*section.get("transitions", []), *([section["expiry"]] if "expiry" in section else [])]:
+                    reference_check = edit.get("local_autonomy_references_before")
+                    consequence = replay(edit)
+                    if reference_check is not None:
+                        before = lean_list(reference_check, array)
+                        after = lean_list(edit["local_autonomy_references_after"], array)
+                        consequence = f"({consequence}) ∧ ({before} : List ArticleNumber) = {after}"
+                    certificate({**edge, "kind": "multitarget-parent-text-replay",
+                                 "source": edit["source"], "directive": edit["directive"]},
+                                consequence, "⟨rfl, rfl⟩" if reference_check is not None else "rfl")
         if "catalogue_omissions" in projection:
             def coordinate_value(a):
                 return f"({lean_string(a[0])}, {lean_string(a[1])}, {a[2]})"
@@ -746,12 +808,12 @@ def generate(report):
         if dependency:
             parent = dependency["parent"]
             parent_scope = dependency["parent_scope"]
-            terms = (f"⟨{lean_scope(parent_scope['main'])}, {lean_scope(parent_scope['supplement'])}⟩")
-            protected = lean_list(parent["protected"], lambda a: f"(.{a[0]}, {array(a[1])})")
+            terms = lean_act_scope(parent_scope)
+            protected = lean_coordinates(parent["protected"])
             if dependency["kind"] in {"disjoint-parent-clauses", "transitional-annex"}:
                 consequence = f"{protected}.all (ActScope.clear {terms}) = true"
             else:
-                contacts = lean_list(dependency["contacts"], lambda a: f"(.{a[0]}, {array(a[1])})")
+                contacts = lean_coordinates(dependency["contacts"])
                 consequence = f"{protected}.filter (fun a => !(ActScope.clear {terms} a)) = {contacts}"
             certificate({**binding, "kind": dependency["kind"], "parent": parent, "anchor": dependency["opening"]},
                         f"({consequence}) ∧ Scope.clear {lean_scope(parent['text_projection'])} [2] = true",
@@ -765,12 +827,9 @@ def generate(report):
                             f"({child_day} : Nat) < {parent_day} ∧ ({parent_day} : Nat) = {effective}", "by decide")
             annex = dependency.get("transitional_annex")
             if annex:
-                edit_terms = lean_list(annex["edits"], lambda edit: "Edit.substitute " + " ".join(
-                    lean_string(edit[key]) for key in ("left", "old", "new", "right")))
                 certificate({**binding, "kind": "transitional-annex-text-replay",
                              "source": annex["source"], "directive": annex["directive"]},
-                            f"{edit_terms}.foldlM (fun text edit => edit.execute text) "
-                            f"(some {lean_string(annex['source']['text'])}) = some (some {lean_string(annex['output'])})")
+                            replay(annex))
             calendar = dependency.get("parent_commencement")
             if calendar:
                 normal = date.fromisoformat(calendar["statutory_latest"]).toordinal()

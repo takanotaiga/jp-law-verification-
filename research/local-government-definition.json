@@ -71,6 +71,89 @@
       }
     ]
   },
+  "0000087012": {
+    "supplement_chain": {
+      "external_parents": [
+        {
+          "body_sha256": "c53282cc09dd3668e702c029eeee6d21fab76dcf39fb423646c86a2e0199f811",
+          "id": "0000081279",
+          "law_number": "平成7年法律第96号",
+          "publication": {
+            "archive": "ndl/house-enactments/599cdbd49937d6be445558f5bc2afc8ee0f60b15e89301377ce6cba923e239fd.html",
+            "bytes": 16130,
+            "page_title": "法律第九十六号（平七・五・一九）",
+            "sha256": "e31213f5b5ed8eaee0db07c273144543ba0816fc444cb5e6500fa4f7c7126a99",
+            "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13219950519096.htm"
+          },
+          "title": "地方分権推進法"
+        },
+        {
+          "body_sha256": "1206d24c7b4d81caf38a2799ac1ee8ec086bac299eecc15cf1e5e7d7532606b0",
+          "id": "0000085754",
+          "law_number": "平成11年法律第89号",
+          "publication": {
+            "archive": "ndl/house-enactments/54530c3ad71ca0d9be0163844b823af7801cb69bc00ac792949a41d1b03f1b4a.html",
+            "bytes": 78331,
+            "page_title": "内閣府設置法",
+            "sha256": "ef1abfc724adfa34ce81a0861c1e3d44d4aff94efe30fc49b6e647d02f67e60e",
+            "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145089.htm"
+          },
+          "title": "内閣府設置法"
+        }
+      ],
+      "indexed_parents": [
+        "0000085747",
+        "0000086262"
+      ],
+      "layout_only": [
+        0,
+        "AA00001",
+        "DA00004",
+        "DB00005",
+        "DA00006",
+        "DB00007",
+        "DB00015",
+        "DB00026"
+      ],
+      "publication_sha256": "32e77cd148a9e9f295b59880a564ac9c8d48c07f230ed1198365a0e35856a49e",
+      "sections": [
+        {
+          "clause": 0,
+          "end": "DA00004",
+          "expiry_paragraph": "DA00068",
+          "parent": "0000081279",
+          "sha256": "2e4859788c1026fa62bdec59112112fd49a428a8394fb0cd7670c9f0d2f53071",
+          "start": "CA00002"
+        },
+        {
+          "clause": 2,
+          "end": "DB00015",
+          "parent": "0000085754",
+          "sha256": "726d4da31caf2c22ac84873fb83fcf7b6c3838c3cf1902ed7ca4ca58d28e7bb6",
+          "start": "DA00008"
+        },
+        {
+          "clause": 3,
+          "end": "DB00026",
+          "nested_parent": "0000081279",
+          "parent": "0000085747",
+          "sha256": "82dbddadd84f53b7bdd10ea93244b00a4a5361f44739661130e0e75c9e78a7b0",
+          "start": "DA00016"
+        },
+        {
+          "clause": 4,
+          "end": null,
+          "parent": "0000086262",
+          "sha256": "88e687857ca05f1a86ec78fd1ef5ffa3af408fa87cb0b99142ff8d71c964eed2",
+          "start": "DA00027",
+          "transitions": [
+            7485,
+            7491
+          ]
+        }
+      ]
+    }
+  },
   "0000087045": {
     "regions": [
       {

@@ -1,0 +1,313 @@
+{
+  "bindings": {
+    "0ff760985fee1f264d57935ee3573b786100d6b6a6a161632cf098ca022a948b": {
+      "annex": {
+        "boundary": {
+          "anchor": "DB06947",
+          "paragraph": 7703,
+          "text": "（総理府設置法の一部改正）"
+        },
+        "clause": [
+          11
+        ],
+        "is_in_exception": true,
+        "opening": {
+          "anchor": "DA06945",
+          "paragraph": 7701,
+          "text": "第十一条　地方自治法の一部を次のように改正する。"
+        },
+        "operation": {
+          "anchor": "DA06946",
+          "paragraph": 7702,
+          "text": "別表第一精神保健及び精神障害者福祉に関する法律（昭和二十五年法律第百二十三号）の項中「第三十二条第三項及び」を削る。"
+        },
+        "payload": [],
+        "scope": {
+          "articles": [],
+          "exclusions": [],
+          "global": [],
+          "ranges": []
+        },
+        "sha256": "2a615c074a726eda8dd5e30fd973c20920b94271c7e7d78e906ca7f3d4137b6c",
+        "was_in_exception": false
+      },
+      "case_sha256": "9ab87bb2cc6947397eeb3cd1206b687c1ebfa51284af87a316e287672ae900ed",
+      "id": "0000085613",
+      "kind": "numbered-exception-membership-before-and-after",
+      "publication": {
+        "archive": "ndl/house-enactments/e0a2f4a1823b5c0eed529371611fdda89d1fdf096811c64c51241d4cc8a8bbb3.html",
+        "bytes": 40168,
+        "page_title": "精神保健及び精神障害者福祉に関する法律等の一部を改正する法律",
+        "sha256": "687769c6c5b5c75305a0cc73a89146cb739643826db78ec21209f773cb2f6620",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145065.htm"
+      }
+    },
+    "158fa73ac3955148a39c04928b1b65fa6546e9c448e956e7b48b09dc082e2c85": {
+      "case_sha256": "4c7b158eaa0d303c1b761fc06702ed96bfc97c601a62e44786f59fb36ee8adad",
+      "direction": {
+        "anchor": "DA06927",
+        "paragraph": 7680,
+        "text": "附則第一条中「第十二条まで」を「第十一条まで、第十二条」に改める。"
+      },
+      "id": "0000084316",
+      "input": {
+        "anchor": "DA00625",
+        "paragraph": 639,
+        "text": "第一条　この法律は、公布の日から起算して二年を超えない範囲内において政令で定める日から施行する。ただし、第一条の規定は公布の日から、第二条並びに次条から附則第六条まで、第八条から第十二条まで、第十四条及び第十五条の規定は公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。"
+      },
+      "kind": "parent-calendar-literal-substitution",
+      "publication": {
+        "archive": "ndl/house-enactments/a7477e2cd35a5b4fc84c71490e84eaf37c04406254ab5c9512e3f5ebd296db42.html",
+        "bytes": 146789,
+        "page_title": "建築基準法の一部を改正する法律",
+        "sha256": "fbd7e9e1934f7f4caf7b0752a27a7536ffa248918de14dfaf8167a8282c71949",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h142100.htm"
+      }
+    },
+    "23e4d4a0997e0503862596daca3b6fd363c5652767239a8442e7ce0a05e2bc4a": {
+      "case_sha256": "9ab87bb2cc6947397eeb3cd1206b687c1ebfa51284af87a316e287672ae900ed",
+      "direction": {
+        "anchor": "DA06940",
+        "paragraph": 7693,
+        "text": "附則第一条ただし書中「及び附則第四条」を「並びに附則第四条及び第十一条」に改める。"
+      },
+      "id": "0000085613",
+      "input": {
+        "anchor": "DA00157",
+        "paragraph": 158,
+        "text": "第一条　この法律は、公布の日から起算して一年を超えない範囲内において政令で定める日から、施行する。ただし、第二条から第四条までの規定及び附則第四条の規定は、平成十四年四月一日から施行する。"
+      },
+      "kind": "parent-calendar-literal-substitution",
+      "publication": {
+        "archive": "ndl/house-enactments/e0a2f4a1823b5c0eed529371611fdda89d1fdf096811c64c51241d4cc8a8bbb3.html",
+        "bytes": 40168,
+        "page_title": "精神保健及び精神障害者福祉に関する法律等の一部を改正する法律",
+        "sha256": "687769c6c5b5c75305a0cc73a89146cb739643826db78ec21209f773cb2f6620",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145065.htm"
+      }
+    },
+    "2ca13709d889b96a96a9ad914554b76e2e5874376322226c49f77513327a4685": {
+      "case_sha256": "7f7f702b5bceaa260c478464c4318a136650487e2f0c6d30749390da07b1bc6d",
+      "citing_clause": {
+        "anchor": "CA00108",
+        "paragraph": 115,
+        "text": "第二十三条　第五条第三項前段の規定により都道府県が処理することとされている事務は、地方自治法（昭和二十二年法律第六十七号）第二条第九項第一号に規定する第一号法定受託事務とする。"
+      },
+      "fourth_rule": {
+        "anchor": "DA00119",
+        "date_text": "平成十二年四月一日又は前号に定める日のいずれか遅い日",
+        "paragraph": 126,
+        "selector_text": "第二十三条及び附則第四条の規定",
+        "text": "四　第二十三条及び附則第四条の規定　平成十二年四月一日又は前号に定める日のいずれか遅い日"
+      },
+      "id": "0000085725",
+      "kind": "citing-clause-cannot-commence-before-the-definition",
+      "publication": {
+        "archive": "ndl/house-enactments/7c726aa646256ed2a128b82783da3bffcdedb4c15d488704cbcbbbde40c9740b.html",
+        "bytes": 33771,
+        "page_title": "特定化学物質の環境への排出量の把握等及び管理の改善の促進に関する法律",
+        "sha256": "2cea702026b82909c29a6c46454f045c9fad4b0d5744c3bef31e5de79fd3c333",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145086.htm"
+      },
+      "target": {
+        "commencement": "2000-04-01",
+        "promulgated": "1999-07-16",
+        "publication": {
+          "archive": "ndl/house-enactments/ed4d89bcbfb19fff9d0662c732acc8e5960a761e39f61aedf0b9ed5e91039c51.html",
+          "bytes": 1499823,
+          "page_title": "地方分権の推進を図るための関係法律の整備等に関する法律",
+          "sha256": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145087.htm"
+        },
+        "source": {
+          "anchor": "CA00017",
+          "paragraph": 69,
+          "text": "一　法律又はこれに基づく政令により都道府県、市町村又は特別区が処理することとされる事務のうち、国が本来果たすべき役割に係るものであつて、国においてその適正な処理を特に確保する必要があるものとして法律又はこれに基づく政令に特に定めるもの（以下「第一号法定受託事務」という。）"
+        }
+      }
+    },
+    "443dcb9cd4648e62cfbbddf8502d51d46735edf07a059e1b32c7758ea63e7edd": {
+      "case_sha256": "7f7f702b5bceaa260c478464c4318a136650487e2f0c6d30749390da07b1bc6d",
+      "id": "0000085725",
+      "kind": "promulgation-precedes-the-target-enactment",
+      "publication": {
+        "archive": "ndl/house-enactments/7c726aa646256ed2a128b82783da3bffcdedb4c15d488704cbcbbbde40c9740b.html",
+        "bytes": 33771,
+        "page_title": "特定化学物質の環境への排出量の把握等及び管理の改善の促進に関する法律",
+        "sha256": "2cea702026b82909c29a6c46454f045c9fad4b0d5744c3bef31e5de79fd3c333",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145086.htm"
+      }
+    },
+    "4e8a9ed15685deddc37777dfb274de71885f45b20349f898641d617b10cb4d23": {
+      "case_sha256": "7f7f702b5bceaa260c478464c4318a136650487e2f0c6d30749390da07b1bc6d",
+      "id": "0000085725",
+      "kind": "later-of-window-uses-the-preceding-numbered-rule",
+      "publication": {
+        "archive": "ndl/house-enactments/7c726aa646256ed2a128b82783da3bffcdedb4c15d488704cbcbbbde40c9740b.html",
+        "bytes": 33771,
+        "page_title": "特定化学物質の環境への排出量の把握等及び管理の改善の促進に関する法律",
+        "sha256": "2cea702026b82909c29a6c46454f045c9fad4b0d5744c3bef31e5de79fd3c333",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145086.htm"
+      },
+      "third_rule": {
+        "anchor": "DA00118",
+        "date_text": "公布の日から起算して二年六月を超えない範囲内において政令で定める日",
+        "paragraph": 125,
+        "selector_text": "第二章、第十九条、第二十条及び第二十四条（第一号に限る。）並びに次条の規定",
+        "text": "三　第二章、第十九条、第二十条及び第二十四条（第一号に限る。）並びに次条の規定　公布の日から起算して二年六月を超えない範囲内において政令で定める日"
+      }
+    },
+    "54cec128d4badc5855ece72ae0a80db6bd91011e1deb4679d6d5e2f1c9e722d5": {
+      "annex": {
+        "boundary": {
+          "anchor": "DB06931",
+          "paragraph": 7684,
+          "text": "（金融システム改革のための関係法律の整備等に関する法律の一部改正）"
+        },
+        "clause": [
+          11,
+          2
+        ],
+        "is_in_exception": false,
+        "opening": {
+          "anchor": "DA06929",
+          "paragraph": 7682,
+          "text": "第十一条の二　地方自治法の一部を次のように改正する。"
+        },
+        "operation": {
+          "anchor": "DA06930",
+          "paragraph": 7683,
+          "text": "別表第一建築基準法（昭和二十五年法律第二百一号）の項中「第七十七条の四十一」を「第七十七条の六十三」に改める。"
+        },
+        "payload": [],
+        "scope": {
+          "articles": [],
+          "exclusions": [],
+          "global": [],
+          "ranges": []
+        },
+        "sha256": "90e731ee5f06f4ec3a858a07614535b0899957281d3c6beb53d23c8a8c5a4baf",
+        "was_in_exception": true
+      },
+      "case_sha256": "4c7b158eaa0d303c1b761fc06702ed96bfc97c601a62e44786f59fb36ee8adad",
+      "id": "0000084316",
+      "kind": "numbered-exception-membership-before-and-after",
+      "publication": {
+        "archive": "ndl/house-enactments/a7477e2cd35a5b4fc84c71490e84eaf37c04406254ab5c9512e3f5ebd296db42.html",
+        "bytes": 146789,
+        "page_title": "建築基準法の一部を改正する法律",
+        "sha256": "fbd7e9e1934f7f4caf7b0752a27a7536ffa248918de14dfaf8167a8282c71949",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h142100.htm"
+      }
+    },
+    "8b05325620c69c3418e2781b4afd4cbae19e23e518d869de2d425f5de51a9e0e": {
+      "definition": {
+        "commencement": "2000-04-01",
+        "promulgated": "1999-07-16",
+        "publication": {
+          "archive": "ndl/house-enactments/ed4d89bcbfb19fff9d0662c732acc8e5960a761e39f61aedf0b9ed5e91039c51.html",
+          "bytes": 1499823,
+          "page_title": "地方分権の推進を図るための関係法律の整備等に関する法律",
+          "sha256": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145087.htm"
+        },
+        "source": {
+          "anchor": "CA00017",
+          "paragraph": 69,
+          "text": "一　法律又はこれに基づく政令により都道府県、市町村又は特別区が処理することとされる事務のうち、国が本来果たすべき役割に係るものであつて、国においてその適正な処理を特に確保する必要があるものとして法律又はこれに基づく政令に特に定めるもの（以下「第一号法定受託事務」という。）"
+        }
+      },
+      "kind": "all-screened-late-window-candidates-reviewed",
+      "screen_sha256": "491feca8907cd07d41f59cc55d56d06a2e3d80b151c13ebf49aebf520648e027"
+    },
+    "c3a76d90c813c3f4f9d5b80995bd63e44c53b072ece5e4f4bbd91b139f834f9b": {
+      "annex": {
+        "boundary": {
+          "anchor": "DA06945",
+          "paragraph": 7701,
+          "text": "第十一条　地方自治法の一部を次のように改正する。"
+        },
+        "clause": [
+          10
+        ],
+        "is_in_exception": false,
+        "opening": {
+          "anchor": "DA06943",
+          "paragraph": 7696,
+          "text": "第十条　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+        },
+        "operation": {
+          "anchor": "DA06944",
+          "paragraph": 7697,
+          "text": "別表第一精神保健及び精神障害者福祉に関する法律（昭和二十五年法律第百二十三号）の項の下欄を次のように改める。"
+        },
+        "payload": [
+          {
+            "anchor": null,
+            "paragraph": 7698,
+            "text": "一　この法律（第一章から第三章まで、第十九条の二第四項、第十九条の七、第十九条の八、第十九条の九第一項、同条第二項（第三十三条の五において準用する場合を含む。）、第二十九条の七、第三十条第一項及び第三十一条、第五章第四節、第三十三条の四第一項及び第三項並びに第六章を除く。）の規定により都道府県が処理することとされている事務"
+          },
+          {
+            "anchor": null,
+            "paragraph": 7699,
+            "text": "二　この法律（第三十二条第三項及び第六章第二節を除く。）の規定により保健所を設置する市又は特別区が処理することとされている事務（保健所長に係るものに限る。）"
+          },
+          {
+            "anchor": null,
+            "paragraph": 7700,
+            "text": "三　第二十一条の規定により市町村が処理することとされている事務"
+          }
+        ],
+        "scope": {
+          "articles": [],
+          "exclusions": [],
+          "global": [],
+          "ranges": []
+        },
+        "sha256": "9d45820464c14c83cb622e753afe3f237ed1f7e9d6651b7e1c9e40d7efce7a5f",
+        "was_in_exception": false
+      },
+      "case_sha256": "9ab87bb2cc6947397eeb3cd1206b687c1ebfa51284af87a316e287672ae900ed",
+      "id": "0000085613",
+      "kind": "numbered-exception-membership-before-and-after",
+      "publication": {
+        "archive": "ndl/house-enactments/e0a2f4a1823b5c0eed529371611fdda89d1fdf096811c64c51241d4cc8a8bbb3.html",
+        "bytes": 40168,
+        "page_title": "精神保健及び精神障害者福祉に関する法律等の一部を改正する法律",
+        "sha256": "687769c6c5b5c75305a0cc73a89146cb739643826db78ec21209f773cb2f6620",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145065.htm"
+      }
+    },
+    "c7bf485e0a6483bf7a758ff1042c8594b288b0cfa0390dad16b336099f914501": {
+      "case_sha256": "41adfbe27fda76167bee866a49224d1936caaf98f7d2c3fa71edc6f9d7675854",
+      "definition": {
+        "commencement": "2000-04-01",
+        "promulgated": "1999-07-16",
+        "publication": {
+          "archive": "ndl/house-enactments/ed4d89bcbfb19fff9d0662c732acc8e5960a761e39f61aedf0b9ed5e91039c51.html",
+          "bytes": 1499823,
+          "page_title": "地方分権の推進を図るための関係法律の整備等に関する法律",
+          "sha256": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145087.htm"
+        },
+        "source": {
+          "anchor": "CA00017",
+          "paragraph": 69,
+          "text": "一　法律又はこれに基づく政令により都道府県、市町村又は特別区が処理することとされる事務のうち、国が本来果たすべき役割に係るものであつて、国においてその適正な処理を特に確保する必要があるものとして法律又はこれに基づく政令に特に定めるもの（以下「第一号法定受託事務」という。）"
+        }
+      },
+      "id": "0000084146",
+      "kind": "same-commencement-day-and-projected-scope-separation",
+      "publication": {
+        "archive": "ndl/house-enactments/404925b5098efa34ed6a689725dcbe2ebc704923276b71b6e502bfa6b69e917e.html",
+        "bytes": 42075,
+        "page_title": "地方自治法等の一部を改正する法律",
+        "sha256": "0f4171fe7f0b210256481feadabd3c95f18eeb528fd4659c75ba85b9826bd615",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h142054.htm"
+      }
+    }
+  },
+  "lean_sha256": "3484f30f925bd92db5c6709f8201833366d1dea09ab2d296e80a6ad927921df1",
+  "namespace": "JPVerify.PreInauguralHistoryCertificates",
+  "report_sha256": "9be1b1cf8fb3805581b490d361a69ba0ee8d9bd98811ddeaae6d161748fd6d3c"
+}
