@@ -1,6 +1,7 @@
 """Acquire exact revision bodies without changing the baseline index."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+import fcntl
 import gzip
 from hashlib import sha256
 import json
@@ -25,11 +26,12 @@ def read_history_body(root, revision):
     return None
 
 
-def acquire(root, database, laws, workers, compress=False):
+def acquire(root, database, laws, workers, compress=False, *, exclude=(), limit=None):
     with sqlite3.connect(database.resolve().as_uri() + "?mode=ro", uri=True) as db:
         indexed = {row[0] for row in db.execute("SELECT id FROM revision")}
     catalog = {}
-    for law in laws:
+    exclude = set(exclude)
+    for law in sorted(set(laws)):
         source = root / "api" / "history" / f"{law}.json"
         history = json.loads(source.read_bytes())
         history_sha = digest(source)
@@ -40,7 +42,7 @@ def acquire(root, database, laws, workers, compress=False):
             match = REVISION.fullmatch(revision)
             if not match or match[1] != law:
                 raise ValueError(f"Revision identity mismatch: {revision}")
-            if revision not in indexed:
+            if revision not in indexed and revision not in exclude:
                 catalog[revision] = history_sha
 
     def retrieve(entry):
@@ -74,21 +76,55 @@ def acquire(root, database, laws, workers, compress=False):
             return {**result, "error": str(exc)}
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        return list(pool.map(retrieve, sorted(catalog.items())))
+        return list(pool.map(retrieve, sorted(catalog.items())[:limit]))
+
+
+def acquire_batch(root, database, workers, limit, retry_failures):
+    cache = root / "api" / "historical-text"
+    cache.mkdir(parents=True, exist_ok=True)
+    ledger_path = cache / "batch-failures.json"
+    with (cache / ".batch.lock").open("a") as lock:
+        fcntl.flock(lock.fileno(), fcntl.LOCK_EX)
+        with sqlite3.connect(database.resolve().as_uri() + "?mode=ro", uri=True) as db:
+            laws = [law for (law,) in db.execute("SELECT law FROM inventory ORDER BY law")]
+        if not laws or any(not LAW_ID.fullmatch(law) for law in laws):
+            raise ValueError("Invalid or empty law inventory")
+        ledger = json.loads(ledger_path.read_bytes()) if ledger_path.exists() else {}
+        complete = {p.name.split(".", 1)[0] for pattern in ("*.xml", "*.xml.gz")
+                    for p in cache.glob(pattern) if p.is_file()}
+        exclude = complete if retry_failures else complete | ledger.keys()
+        results = acquire(root, database, laws, workers, True, exclude=exclude, limit=limit)
+        for result in results:
+            revision = result["revision"]
+            if "error" in result:
+                ledger[revision] = result
+            else:
+                ledger.pop(revision, None)
+        write_atomic(ledger_path, json_bytes(ledger))
+        return results
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, default=Path("data"))
     parser.add_argument("--db", type=Path, default=Path("data/law.db"))
-    parser.add_argument("--law", required=True, action="append")
+    selection = parser.add_mutually_exclusive_group(required=True)
+    selection.add_argument("--law", action="append")
+    selection.add_argument("--all", action="store_true", help="Queue all laws in the baseline inventory")
+    parser.add_argument("--batch-size", type=int, default=64)
+    parser.add_argument("--retry-failures", action="store_true")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--workers", type=int, choices=range(1, 5), default=3)
     parser.add_argument("--compress", action="store_true", help="Store byte-exact responses in gzip")
     args = parser.parse_args()
-    if any(not LAW_ID.fullmatch(law) for law in args.law):
-        parser.error("Invalid law ID")
-    results = acquire(args.data, args.db, args.law, args.workers, args.compress)
+    if args.batch_size < 1:
+        parser.error("Batch size must be positive")
+    if args.all:
+        results = acquire_batch(args.data, args.db, args.workers, args.batch_size, args.retry_failures)
+    else:
+        if any(not LAW_ID.fullmatch(law) for law in args.law):
+            parser.error("Invalid law ID")
+        results = acquire(args.data, args.db, args.law, args.workers, args.compress)
     write_atomic(args.output, json_bytes(results))
     failures = sum("error" in row for row in results)
     print(f"Historical revision bodies: {len(results) - failures}/{len(results)} acquired")
