@@ -25,3 +25,4 @@ import JPVerify.AmendmentCalendar
 import JPVerify.LinkedCommencement
 import JPVerify.PhasedAmendment
 import JPVerify.FacilityText
+import JPVerify.LegacyEgov

@@ -11,6 +11,7 @@ ASOF ?= 2026-12-08
 .PHONY: local-government-linked-commencement-audit
 .PHONY: local-government-phased-amendment-audit
 .PHONY: local-government-facility-text-audit
+.PHONY: local-government-archived-text-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -324,6 +325,16 @@ local-government-facility-text-audit: local-government-phased-amendment-audit
 		--output evidence/local-government-facility-text.json \
 		--lean-output evidence/cases/FacilityTextCertificates.lean \
 		--proof-manifest evidence/local-government-facility-text-certificates.json
+
+local-government-archived-text-audit: local-government-definition-audit local-government-transition-audit
+	$(PYTHON) -m jplaw.local_government_archived_text --verify \
+		--history evidence/local-government-history.json \
+		--definition evidence/local-government-definition.json \
+		--transitions evidence/local-government-transition.json \
+		--review research/local-government-archived-text.json \
+		--output evidence/local-government-archived-text.json \
+		--lean-output evidence/cases/LocalGovernmentArchivedTextCertificates.lean \
+		--proof-manifest evidence/local-government-archived-text-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes

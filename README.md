@@ -98,6 +98,8 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make local-government-facility-text-audit` reconstructs two historical facility provisions from their original insertions and six dated edits. It verifies the text on both sides of the 1952 and 1963 changes using corroborating commencement evidence. Install Poppler's `pdftotext` (the `poppler-utils` package on Debian and Ubuntu) for this audit. [Evidence and reproduction](GOALS.md#旧第2条の施設事務二号の全文復元)
 
+`make local-government-archived-text-audit` verifies retired e-Gov HTML captures of the Local Autonomy Act against the archival CDX index. It reproduces two omissions in a 2015 capture after the enacted commencement dates, replays both insertions, and compares the complete paragraph with later legacy HTML and current API XML. [Evidence and reproduction](GOALS.md#旧e-gov保存版の本文と施行日の照合)
+
 `make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 25 reconstructed and 36 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.

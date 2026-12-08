@@ -9,7 +9,7 @@ from jplaw.appendix_scope import annex_projection
 from jplaw.electronic_filing_fees import NAMESPACE as FEE_NAMESPACE, audit as audit_fees, generate as generate_fees
 from jplaw.enactments import EnactedLaw
 from jplaw.historical_recovery_status import (
-    LOCAL_ARCHIVE, LOCAL_COMMENCEMENT, LOCAL_DEFINITION, LOCAL_TRANSITIONS, RECOVERIES, reconcile,
+    LOCAL_ARCHIVE, LOCAL_ARCHIVED_TEXT, LOCAL_COMMENCEMENT, LOCAL_DEFINITION, LOCAL_TRANSITIONS, RECOVERIES, reconcile,
 )
 from jplaw.historical_stability import NAMESPACE, audit, generate
 from jplaw.prove import check
@@ -80,6 +80,7 @@ class DigitalProceduresTests(unittest.TestCase):
         self.assertEqual(report["unverified_with_supporting_evidence"], 3)
         self.assertEqual(sum("supplementary_transition_evidence" in r for r in report["records"]), 2)
         self.assertEqual(sum("commencement_evidence" in r for r in report["records"]), 3)
+        self.assertEqual(sum("archived_display_evidence" in r for r in report["records"]), 3)
         with TemporaryDirectory() as tmp:
             directory = Path(tmp)
             for name in (*RECOVERIES, "ndl-index-gaps"):
@@ -87,6 +88,7 @@ class DigitalProceduresTests(unittest.TestCase):
                 if filename != REPLAY.name:
                     (directory / filename).symlink_to((evidence / filename).resolve())
             (directory / LOCAL_ARCHIVE).symlink_to((evidence / LOCAL_ARCHIVE).resolve())
+            (directory / LOCAL_ARCHIVED_TEXT).symlink_to((evidence / LOCAL_ARCHIVED_TEXT).resolve())
             (directory / LOCAL_TRANSITIONS).symlink_to((evidence / LOCAL_TRANSITIONS).resolve())
             (directory / LOCAL_COMMENCEMENT).symlink_to((evidence / LOCAL_COMMENCEMENT).resolve())
             (directory / LOCAL_DEFINITION).symlink_to((evidence / LOCAL_DEFINITION).resolve())

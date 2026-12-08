@@ -25,6 +25,7 @@ LOCAL_ARCHIVE = "local-government-history.json"
 LOCAL_TRANSITIONS = "local-government-transition.json"
 LOCAL_COMMENCEMENT = "local-government-commencement.json"
 LOCAL_DEFINITION = "local-government-definition.json"
+LOCAL_ARCHIVED_TEXT = "local-government-archived-text.json"
 
 
 def citation_key(law, citation):
@@ -96,6 +97,18 @@ def reconcile(directory):
             or not {"citation-date-text", "legal-applicability"} <= set(definition["unverified"])):
         raise ValueError("Local Autonomy Act definition audit differs from the unresolved citation")
     references[key]["definition_amendment_evidence"] = LOCAL_DEFINITION
+    historical_displays = read(LOCAL_ARCHIVED_TEXT)
+    capture_comparisons = {}
+    for comparison in historical_displays["comparisons"]:
+        key = citation_key(LOCAL_GOVERNMENT, comparison["citation"])
+        if (key in capture_comparisons or observed.get(key) != comparison["citation"]
+                or comparison["date_text_status"] != "unverified" or comparison["legal_applicability"] != "unverified"):
+            raise ValueError("Unexpected archived Local Autonomy Act comparison")
+        capture_comparisons[key] = comparison
+    if historical_displays["law"] != LOCAL_GOVERNMENT or capture_comparisons.keys() != observed.keys():
+        raise ValueError("Incomplete archival comparison of the Local Autonomy Act citations")
+    for key in capture_comparisons:
+        references[key]["archived_display_evidence"] = LOCAL_ARCHIVED_TEXT
     records = [references[key] for key in sorted(references)]
     pending = [row for row in records if row["text_status"] == "unverified"]
     return {"inputs": inputs, "cohort_count": len(records), "reconstructed": len(records) - len(pending),
