@@ -1,0 +1,46 @@
+[
+  {
+    "addresses": [
+      {
+        "article": "918",
+        "paragraph": "2",
+        "paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[1]/Article[4]/Paragraph[2]"
+        ]
+      },
+      {
+        "article": "897_2",
+        "paragraph": "",
+        "paths": []
+      }
+    ],
+    "date": "2023-03-31",
+    "legal_applicability": "unverified",
+    "main_provision": "/Law[1]/LawBody[1]/MainProvision[1]",
+    "revision": "129AC0000000089_20221216_504AC0000000102",
+    "sha256": "47bbb6d396945561dc35943bd1f7fb5cf779c3d3d68a65a8c6d48adef6990cdb",
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089?asof=2023-03-31&response_format=xml"
+  },
+  {
+    "addresses": [
+      {
+        "article": "918",
+        "paragraph": "2",
+        "paths": []
+      },
+      {
+        "article": "897_2",
+        "paragraph": "",
+        "paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[3]/Section[1]/Article[3]"
+        ]
+      }
+    ],
+    "date": "2023-04-01",
+    "legal_applicability": "unverified",
+    "main_provision": "/Law[1]/LawBody[1]/MainProvision[1]",
+    "revision": "129AC0000000089_20230401_503AC0000000061",
+    "sha256": "34e5877eb83d8b8c0ca9c2575b6db6f0b57d29f0638eb4dff92f5ec49d554bfc",
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089?asof=2023-04-01&response_format=xml"
+  }
+]
