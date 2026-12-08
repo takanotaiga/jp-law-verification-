@@ -1,0 +1,89 @@
+{
+  "amending_act": {
+    "id": "0000054871",
+    "law_number": "昭和38年法律第99号"
+  },
+  "edits": {
+    "classification": [
+      {
+        "anchors": [],
+        "basis": "公共施設を示す用語の置換。列挙された会計の区分、予算等の変更とは別の財産・施設の変更。",
+        "budget": false,
+        "sha256": "3b384dd6b88c14bd632d895b61b601cca6b9ce1af7815aa769367986214b54de"
+      },
+      {
+        "anchors": [],
+        "basis": "公布日施行の列挙は第2条第3項第8号を明示している。交通安全に関する事務の変更。",
+        "budget": false,
+        "sha256": "fc0d71c22f341e2511b75049bdda230d123537e7d3514cf93bdd36c55b7943c9"
+      },
+      {
+        "anchors": [
+          "CA00145",
+          "CA00147"
+        ],
+        "basis": "賦課徴収の対象の置換。新第223条以下の収入の規定と照合した。予算の内容や歳入歳出予算の区分の定めは別の変更。",
+        "budget": false,
+        "sha256": "2c3088728017b245b8976afba33cfa1c7941688ef84b19978a6f82d38ee866d3"
+      },
+      {
+        "anchors": [
+          "CA00322",
+          "CA00323"
+        ],
+        "basis": "基金の用語への変更。新第241条は財産の維持や資金の積立てに関する基金を定める。",
+        "budget": false,
+        "sha256": "5308820d20f491bb33032a37ccc1ccb9827006bf013c5cef758863b75387040f"
+      },
+      {
+        "anchors": [],
+        "basis": "公共施設を示す用語の置換。同段落の第3項第4号から第6号までの変更と同種。",
+        "budget": false,
+        "sha256": "051574344d4f08077195fdfc105c3363b3cb5a87473afad1d68f74d19c28f5db"
+      }
+    ],
+    "paragraph": "CA00011"
+  },
+  "finance": {
+    "article": "CA00094",
+    "fiscal_year": "CA00091",
+    "heading": "CA00093",
+    "savings": [
+      "DA00622",
+      "DA00627",
+      "DA00633"
+    ]
+  },
+  "intervening_amendments": [
+    {
+      "body_sha256": "b7564f68afcdd433cdffd0e51cec591a8aec9426530e89bbdc0094e240834bc9",
+      "id": "0000054981",
+      "start": "DA00144",
+      "stop": "DB00148"
+    }
+  ],
+  "proceedings": [
+    {
+      "id": "104314720X01819630509_002",
+      "quote": "予算関係の改正規定は昭和三十九年一月一日から、その他の財務関係の改正規定は同年四月一日から施行するものとし",
+      "sha256": "ddf2e9179839b9ab1961cc794270dc37e511b30ee84edeacdda0db861b7609a2"
+    },
+    {
+      "id": "104304720X02619630523_003",
+      "quote": "地方公共団体の事務の中に、交通安全の保持を行なうことを明記することにしたことであります。",
+      "sha256": "9daec86474c12e0748464ca510c1cd01a55ff6c0ce7c52d2bdd19585a71d605c"
+    }
+  ],
+  "schedule": "DA00616",
+  "target_law": {
+    "catalogue": {
+      "id": "0000038849",
+      "law_number": "昭和22年法律第67号"
+    },
+    "opening": "CA00002",
+    "printed_number_catalogue": {
+      "id": "0000038863",
+      "law_number": "昭和22年法律第76号"
+    }
+  }
+}

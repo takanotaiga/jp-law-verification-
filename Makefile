@@ -9,6 +9,7 @@ ASOF ?= 2026-12-08
 .PHONY: local-government-preinaugural-audit local-government-early-commencement-audit
 .PHONY: local-government-amendment-calendar-audit
 .PHONY: local-government-linked-commencement-audit
+.PHONY: local-government-phased-amendment-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -304,6 +305,15 @@ local-government-linked-commencement-audit: local-government-amendment-calendar-
 		--output evidence/local-government-linked-commencement.json \
 		--lean-output evidence/cases/LinkedCommencementCertificates.lean \
 		--proof-manifest evidence/local-government-linked-commencement-certificates.json
+
+local-government-phased-amendment-audit: local-government-linked-commencement-audit
+	$(PYTHON) -m jplaw.phased_amendment --verify \
+		--historical evidence/local-government-history.json \
+		--previous evidence/local-government-linked-commencement.json \
+		--review research/local-government-phased-amendment.json \
+		--output evidence/local-government-phased-amendment.json \
+		--lean-output evidence/cases/PhasedAmendmentCertificates.lean \
+		--proof-manifest evidence/local-government-phased-amendment-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes
