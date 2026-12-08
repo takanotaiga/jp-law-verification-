@@ -95,3 +95,9 @@ e-Gov の民法時点指定本文では、2023年3月31日版に第918条第2項
 取得記録にある172版すべてについて、展開したXMLのハッシュを検証し、本番パーサーと独立したExpatパーサーで照合した。XML要素1,659,368件、条項・構造ノード414,299件、文358,967件を確認し、要素数、パス、番号、削除・非表示・引用フラグおよび本文の差異は0件だった。取得ハッシュの改変を拒否するケースを含め、統合テスト16件が通過した。未取得の履歴版と、法的な参照先・適用範囲の検証はこの監査の範囲外。
 
 再現は `python -m jplaw.history_audit --manifest evidence/history-compression.json --manifest evidence/history-compressed-expansion.json --manifest evidence/history-batch-001.json --manifest evidence/history-batch-002.json --output evidence/history-structure-audit.json`。 [監査結果](evidence/history-structure-audit.json)
+
+## 履歴本文の明示的な自己参照
+
+監査済みの172版の本則から、「この法律」「この政令」などに続く明示的な条項参照を抽出した。該当した28版から112件を得て、112件すべてで同じ版の本則に対象条項を確認した。独立した Expat パーサーでも引用位置と対象パスが一致した。省略された引用、附則、他の法令への引用、個別事案での適用は今回の指標に含まれない。統合テスト16件が通過した。
+
+再現は `python -m jplaw.history_refs --manifest evidence/history-compression.json --manifest evidence/history-compressed-expansion.json --manifest evidence/history-batch-001.json --manifest evidence/history-batch-002.json --output evidence/historical-self-references.json`。
