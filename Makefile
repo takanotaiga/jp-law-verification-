@@ -3,6 +3,7 @@ ASOF ?= 2026-12-08
 
 .PHONY: check acquire index analyze proof audit history-candidate-audit history-unqualified-item-audit history-gap-audit archival-citation-audit postal-enactment-audit dated-enactment-audit historical-body-audit real-property-audit civil-rehabilitation-audit house-legacy-audit secured-bonds-inventory secured-bonds-audit company-act-audit bond-administration-audit bond-delegation-audit report run
 .PHONY: digital-procedures-audit electronic-filing-fee-audit historical-recovery-status
+.PHONY: railway-history-audit railway-permission-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -187,6 +188,22 @@ electronic-filing-fee-audit: digital-procedures-audit
 
 historical-recovery-status:
 	$(PYTHON) -m jplaw.historical_recovery_status --verify --output evidence/historical-recovery-status.json
+
+railway-history-audit:
+	lake build
+	$(PYTHON) -m jplaw.article_text_history --verify \
+		--review research/railway-history.json \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--output evidence/historical-railway-replay.json \
+		--lean-output evidence/cases/RailwayHistoricalCertificates.lean \
+		--proof-manifest evidence/historical-railway-certificates.json
+
+railway-permission-audit: railway-history-audit
+	$(PYTHON) -m jplaw.railway_permission_transition --verify \
+		--historical evidence/historical-railway-replay.json \
+		--output evidence/railway-permission-transition.json \
+		--lean-output evidence/cases/RailwayPermissionTransitionCertificates.lean \
+		--proof-manifest evidence/railway-permission-transition-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes

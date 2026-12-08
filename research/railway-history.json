@@ -1,0 +1,395 @@
+{
+  "amendments": [
+    {
+      "ndl_id": "0000077238",
+      "sha256": "455956ce90079c5a205cb121a8c29a5ce660b009cc0e480e637808284fe17c9c",
+      "start": "DA00098",
+      "stop": "DB00100",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12019910426045.htm"
+    },
+    {
+      "ndl_id": "0000079648",
+      "sha256": "a1f3647dd13a7d05ca20b25bf44d908358f7ce3aedb5d074276e544d09fd87ed",
+      "start": "CA02145",
+      "stop": "CB02151",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12819931112089.htm"
+    },
+    {
+      "ndl_id": "0000080538",
+      "sha256": "afccb89a3bf53eeb0fc0a7f8aa18abcabc3e6517387f52269481d8afe4c0e1cd",
+      "start": "CA00170",
+      "stop": "CB00198",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13119941111097.htm"
+    },
+    {
+      "commencement": {
+        "statement": "DA00104"
+      },
+      "kind": "whole",
+      "ndl_id": "0000085546",
+      "projection": {
+        "3": [
+          {
+            "kind": "substitution",
+            "line": "CA00004",
+            "review": "本則第3条の「免許」を「許可」に置き換える。",
+            "sha256": "ca5d161e3e6a0db1441d58069293bab5fcaacc3ae174b0cb4319a361bc8e3a97"
+          },
+          {
+            "kind": "separate",
+            "line": "CA00091",
+            "review": "直前のCA00089の追加指示による附則第7条の本文にある本則第3条への引用。",
+            "sha256": "940f7692e81b05ea7ffe81db22eb4bba87380e0299d77626c6c700d5f2877dfe"
+          }
+        ],
+        "62": [
+          {
+            "kind": "separate",
+            "line": "CA00061",
+            "review": "第62条第2項に限る文言置換。",
+            "sha256": "02b28d05fb126129e8631b43387fd96fa455555baa9f25d8752de361bee3a4e9"
+          }
+        ]
+      },
+      "sha256": "97c3cd1a1ed6fcfea6d49dbba88f7e9a3a2db8e57784fda3dff1fc30f78c2a3b",
+      "start": "CA00002",
+      "stop": "DA00102",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145049.htm"
+    },
+    {
+      "ndl_id": "0000085746",
+      "projection": {
+        "18_2": [
+          {
+            "kind": "separate",
+            "line": "CA04408",
+            "review": "第六章の第66条の次に第66条の2を追加する指示。既存の第62条第1項は移動しない。",
+            "sha256": "c93387011d138196a828dedf673e10524b5a987ba927c2eb4537e2b24c714087"
+          }
+        ],
+        "3": [
+          {
+            "kind": "separate",
+            "line": "CA04408",
+            "review": "第六章の第66条の次に第66条の2を追加する指示。既存の第62条第1項は移動しない。",
+            "sha256": "c93387011d138196a828dedf673e10524b5a987ba927c2eb4537e2b24c714087"
+          }
+        ],
+        "62": [
+          {
+            "kind": "separate",
+            "line": "CA04406",
+            "review": "旧第2項・第3項を移し、第1項の次に新しい第2項を追加する。",
+            "sha256": "591e7a0b6072f06809ad2cee952604dbdf2cc1eee2e572b55162728f6c78b9b3"
+          },
+          {
+            "kind": "separate",
+            "line": "CA04410",
+            "review": "新設の第66条の2の本文が第62条第2項を参照する。",
+            "sha256": "89d9ce4bb63d896a993e924c601212e2133ccc88c6232fa7fbec9af420ccf72c"
+          },
+          {
+            "kind": "separate",
+            "line": "CA04408",
+            "review": "第六章の第66条の次に第66条の2を追加する指示。既存の第62条第1項は移動しない。",
+            "sha256": "c93387011d138196a828dedf673e10524b5a987ba927c2eb4537e2b24c714087"
+          }
+        ]
+      },
+      "sha256": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee",
+      "start": "CA04402",
+      "stop": "CB04411",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145087.htm"
+    },
+    {
+      "kind": "listed",
+      "listed": "CA00061",
+      "ndl_id": "0000086186",
+      "sha256": "9643d10ba1074422b101787f614d9ca92e01a306b85f2ac0eb2c31e173bff4c3",
+      "start": "CA00039",
+      "stop": "CB00078",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h146151.htm"
+    },
+    {
+      "commencement": {
+        "exceptions": 2,
+        "reviewed_exceptions_sha256": "668e2f82a4bb2d0fde861af2451488b8428592936efad6230e0d0201e28a3148",
+        "reviewed_general_clauses": [
+          1227
+        ],
+        "statement": 7589
+      },
+      "ndl_id": "0000086262",
+      "projection": {
+        "18_2": [
+          {
+            "kind": "separate",
+            "line": 7027,
+            "review": "既存本則の文言置換で、新条の追加は指示しない。第18条の2は後の平成18年法律第19号で追加される。",
+            "sha256": "2d967a48df0d887ba3c50a1ad69535300f25380872eeb64fdd509d08b20b80ce"
+          }
+        ],
+        "3": [
+          {
+            "kind": "substitution",
+            "line": 7027,
+            "review": "本則の用語置換の対象に第3条第1項を含み、その本文にある置換前の語は「運輸大臣」のみ。",
+            "sha256": "2d967a48df0d887ba3c50a1ad69535300f25380872eeb64fdd509d08b20b80ce"
+          },
+          {
+            "kind": "separate",
+            "line": 7040,
+            "review": "改正法第1227条が追加する鉄道事業法附則第7条第6項の号にある本則第3条第1項への引用。",
+            "sha256": "c73dbb9d5e3d299ed27738d6ae892f2faae42fe868d4d0a9b99c2509ae8bc0da"
+          }
+        ],
+        "62": [
+          {
+            "kind": "separate",
+            "line": 7027,
+            "review": "本則の用語置換から第62条第1項と第2項を明示的に除外する。",
+            "sha256": "2d967a48df0d887ba3c50a1ad69535300f25380872eeb64fdd509d08b20b80ce"
+          },
+          {
+            "kind": "substitution",
+            "line": 7028,
+            "review": "第62条第1項の両大臣名を置換する。残る指示の対象は第2項以降。",
+            "sha256": "2702229ed022cbc906b3ddbef89e28293534ec40c47559b179113836afa9adce"
+          }
+        ]
+      },
+      "sha256": "48f3cf20c8e8aa1623891db920990f143333d51103fd17e133c9ca9e4c08f2f0",
+      "start": 7025,
+      "stop": 7044,
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h146160.htm"
+    },
+    {
+      "ndl_id": "0000087151",
+      "sha256": "265dec179bfbaa26b32ec85425d67a58a27c6a03f1b7462b066677aef493b3a7",
+      "start": "CA00642",
+      "stop": "CB00645",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h147091.htm"
+    },
+    {
+      "ndl_id": "0000090109",
+      "sha256": "f32bc3ba8f41bb69fa6823320592304831f8692aed210794f0b0ec5ba8d53b50",
+      "start": "CA00039",
+      "stop": "CB00043",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15120010425034.htm"
+    },
+    {
+      "ndl_id": "0000092586",
+      "sha256": "363f3457ab2d48ebed47b04462b7b3e6611df23272f75b6c78800e21310b8145",
+      "start": "CA00515",
+      "stop": "CB00517",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020529045.htm"
+    },
+    {
+      "ndl_id": "0000092718",
+      "sha256": "77d0c8beb33d9093f8a966e2e8b8ac30936e195f2907208ca53ff47e694f4991",
+      "start": "CA00003",
+      "stop": "CB00015",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020619077.htm"
+    },
+    {
+      "ndl_id": "0000093707",
+      "qualification": "CA00012",
+      "sha256": "1a27d4722f947da76e2b5e2382135f59f51c252196b112dba18d19472d1d3ce0",
+      "start": "DA00371",
+      "stop": "DB00373",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15520021218180.htm"
+    },
+    {
+      "ndl_id": "0000095440",
+      "projection": {
+        "18_2": [
+          {
+            "kind": "separate",
+            "line": "CA01019",
+            "review": "第五章の置換。続くCA01020・CA01021は第五章の削除を示し、その範囲は第41条から第53条まで。",
+            "sha256": "23006d5801169e0709cd547fee49847ef3503d58065c6e7edbea629579df5fd3"
+          }
+        ],
+        "3": [
+          {
+            "kind": "separate",
+            "line": "CA01019",
+            "review": "第五章の置換。続くCA01020・CA01021は第五章の削除を示し、その範囲は第41条から第53条まで。",
+            "sha256": "23006d5801169e0709cd547fee49847ef3503d58065c6e7edbea629579df5fd3"
+          }
+        ],
+        "62": [
+          {
+            "kind": "separate",
+            "line": "CA01019",
+            "review": "第五章の置換。続くCA01020・CA01021は第五章の削除を示し、その範囲は第41条から第53条まで。",
+            "sha256": "23006d5801169e0709cd547fee49847ef3503d58065c6e7edbea629579df5fd3"
+          }
+        ]
+      },
+      "sha256": "2409dd81c1552df569c1ef1324d1d685af4fef1fc88bc9933335ff65a30c7b4f",
+      "start": "CA01017",
+      "stop": "CB01031",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030618096.htm"
+    },
+    {
+      "ndl_id": "0000095780",
+      "sha256": "c5ad9b27c34074429aa6e39b28e64222d4787c8670305f3a6788d26632a2488d",
+      "start": "DA00029",
+      "stop": "DB00031",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030730132.htm"
+    },
+    {
+      "ndl_id": "0000098349",
+      "sha256": "d688fc3947856bdd30abf9926dae5d6a751f5463e8102f44eb9019d1ef5755f2",
+      "start": "CA00309",
+      "stop": "CB00311",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040609102.htm"
+    },
+    {
+      "kind": "listed",
+      "listed": "DA00144",
+      "ndl_id": "0000098358",
+      "sha256": "d554fe19c4319c6cc151106c7fd190f2ae78d012df220e649e3a0ee8b96a3fbb",
+      "start": "DA00127",
+      "stop": "DB00146",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040609084.htm"
+    },
+    {
+      "kind": "listed",
+      "listed": "CA00247",
+      "ndl_id": "0000098432",
+      "sha256": "3d877bb3e035ab6dc8ecdb0240505ee35e897cf56b3cca544dac8b2b34af9705",
+      "start": "CA00245",
+      "stop": "CB00248",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040618124.htm"
+    },
+    {
+      "kind": "listed",
+      "listed": "DA02714",
+      "ndl_id": "0000099640",
+      "sha256": "fa60e91959c2d90fbee4fec8b1f2188919a1bfe6dc501960bb17a83c54878e58",
+      "start": "DA02687",
+      "stop": "DB02727",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041201147.htm"
+    },
+    {
+      "ndl_id": "0000102829",
+      "sha256": "1418e20943c72fe9b1965319cb980cdd7097466b7e50c0e1c6334ef59289382b",
+      "start": "CA19493",
+      "stop": "CB19496",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm"
+    },
+    {
+      "commencement": {
+        "exceptions": 2,
+        "reviewed_exceptions_sha256": "5dae75d112bb23a00becc3f6195615d2ecb3c2dda5b2073f100c2fafe48da0ca",
+        "reviewed_general_clauses": [
+          1,
+          2
+        ],
+        "shared": {
+          "article_label": "第二十六条",
+          "cabinet_order_attestations": [
+            {
+              "law_number": "昭和二十八年政令第二百五十七号",
+              "path": "/Law[1]/LawBody[1]/SupplProvision[8]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "supplement": "平成十八年政令第二百三十九号",
+              "xml": {
+                "revision": "328CO0000000257_20220401_504CO0000000084",
+                "sha256": "0e1698add0c2b0d0eef51f2957029c390e65102bb0970c69cf29e336e4725731"
+              }
+            },
+            {
+              "law_number": "昭和二十六年政令第二百五十号",
+              "path": "/Law[1]/LawBody[1]/SupplProvision[28]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "supplement": "平成十八年政令第二百三十九号",
+              "xml": {
+                "revision": "326CO0000000250_20231001_505CO0000000246",
+                "sha256": "d507b56f59eca4bee70544a21b4fbce34835f4877ac529c86cf1588ff5918895"
+              }
+            }
+          ],
+          "clause": 2,
+          "directive": "CA00057",
+          "revision": "210AC0000000076_20061001_418AC0000000019",
+          "start": "CA00056"
+        },
+        "statement": "DA00341"
+      },
+      "ndl_id": "0000105713",
+      "projection": {
+        "18_2": [
+          {
+            "directive": "第十八条の次に次の二条を加える。",
+            "kind": "insertion",
+            "line": "CA00007",
+            "review": "CA00005が第18条の直後に2条を挿入し、この見出しの下で第18条の2を追加する。",
+            "sha256": "5c45acb489da550799d8d85c9cd28dfd920026187d32e7996815a62d6f1499cc"
+          }
+        ]
+      },
+      "sha256": "ed6ee9995397c19d5db9aef4277a655b4e16c015ed4f942775a0cd41c220fe5c",
+      "start": "CA00003",
+      "stop": "CB00055",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060331019.htm"
+    },
+    {
+      "ndl_id": "0000122522",
+      "sha256": "882c2ff1c54f29c59d6702e3066995257d1d521177c85e67ed955d52a7d1bde9",
+      "start": "DA00033",
+      "stop": null,
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110331006.htm"
+    },
+    {
+      "ndl_id": "0000123140",
+      "sha256": "e02690f2a5a65bf738b0aa312eb1daaed1bf0c424c651914da44d806d1b6b6d7",
+      "start": "DA00206",
+      "stop": "DB00208",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110603061.htm"
+    },
+    {
+      "kind": "listed",
+      "listed": "CA02010",
+      "ndl_id": "0000132854",
+      "sha256": "6b42c295f68bc1a878643df6e4936309b02920364ac357adcb99e9d99d297e93",
+      "start": "CA02008",
+      "stop": "CB02011",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140613069.htm"
+    },
+    {
+      "ndl_id": "0000139006",
+      "sha256": "89d8999ac5725d9029cc85b0e5bf480ee3f1c7b09d14fe22759b9741de33ff97",
+      "start": "DA00123",
+      "stop": "DB00125",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19020160331019.htm"
+    }
+  ],
+  "articles": {
+    "18_2": null,
+    "3": "CA00016",
+    "62": "CA00287"
+  },
+  "comparisons": [
+    {
+      "revision": "361AC0000000092_20160401_426AC0000000069",
+      "sha256": "2b0b4fd7e3e73921310904f060d9698317dc336df460da498a72c5f34f184e69"
+    },
+    {
+      "revision": "361AC0000000092_20160401_428AC0000000019",
+      "sha256": "1e3c8407ff42f8d8d5899e0e807d9d227d9ef2537c0fc59d7ae4be828f901edb"
+    }
+  ],
+  "law": "361AC0000000092",
+  "law_number": "昭和六十一年法律第九十二号",
+  "original": {
+    "commencement": {
+      "statement": "DA00340"
+    },
+    "sha256": "e12e2a8efef4c89c4a652ba5d9670de3a5925e0433284d0b687dda89bb50b3d4",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10719861204092.htm"
+  },
+  "reviewed_ndl_only": [
+    "平成3年法律第45号"
+  ]
+}

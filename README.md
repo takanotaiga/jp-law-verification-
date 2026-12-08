@@ -68,7 +68,11 @@ Certificates use Lean's kernel at trust level zero. They use explicit proof term
 
 `make electronic-filing-fee-audit` checks the selected vessel-registration and hydrology fees for the three exact citing revisions. Lean replays the ordinary and electronic fees, the daily-flow-chart reduction, and outcomes when applicability evidence is missing. The fee model requires case-level evidence of the legal prerequisites for the electronic channel. [Evidence and reproduction](GOALS.md#電子申請手数料の数値条件)
 
-`make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 19 reconstructed and 42 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
+`make railway-history-audit` checks three Railway Business Act citations through two same-day e-Gov comparators and 24 amendment records. It replays text substitutions, the insertion of a numbered suffix article, and a related-law commencement witness. [Evidence and reproduction](GOALS.md#鉄道事業法3引用の履歴復元)
+
+`make railway-permission-audit` checks the 1999 transitional rules for held railway-business licenses and pending license applications. It binds both paragraphs to three authoritative editions and tests the two distinct deeming effects in Lean. [Evidence and reproduction](GOALS.md#鉄道事業の免許から許可への経過措置)
+
+`make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 22 reconstructed and 39 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
 

@@ -1,0 +1,138 @@
+{
+  "amendment": {
+    "announcement": "平成11年5月21日法律第49号",
+    "note": "平成11年5月21日号外　法律第49号〔第一次改正〕",
+    "promulgated": "1999-05-21",
+    "related_ndl_id": "0000085546",
+    "relation": "改正"
+  },
+  "article_3_1_change": {
+    "after": "鉄道事業を経営しようとする者は、運輸大臣の許可を受けなければならない。",
+    "before": "鉄道事業を経営しようとする者は、運輸大臣の免許を受けなければならない。",
+    "earliest": "1999-05-21",
+    "edit": {
+      "left": "鉄道事業を経営しようとする者は、運輸大臣の",
+      "new": "許可",
+      "old": "免許",
+      "right": "を受けなければならない。"
+    },
+    "kind": "statutory-deadline",
+    "latest": "2000-05-21"
+  },
+  "commencement_window": {
+    "cross_law_witness": null,
+    "exceptions": [],
+    "source": {
+      "anchor": "DA00104",
+      "paragraph": 105,
+      "text": "第一条　この法律は、公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。"
+    },
+    "window": {
+      "earliest": "1999-05-21",
+      "kind": "statutory-deadline",
+      "latest": "2000-05-21"
+    }
+  },
+  "egov_comparisons": {
+    "361AC0000000092_20160401_426AC0000000069": {
+      "paragraphs": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[4]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "text": "この法律の施行の際現にこの法律による改正前の鉄道事業法（以下「旧法」という。）第三条第一項の免許を受けている者は、この法律による改正後の鉄道事業法（以下「新法」という。）第三条第一項の許可を受けたものとみなす。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[4]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "text": "この法律の施行の際現にされている旧法第三条第一項の免許の申請は、新法第三条第一項の許可の申請とみなす。"
+        }
+      ],
+      "supplement": {
+        "dated_label": "1999-05-21",
+        "extract": true,
+        "law_number": "平成一一年五月二一日法律第四九号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[4]"
+      },
+      "xml": {
+        "amendment": "平成二十六年法律第六十九号",
+        "archive": "api/historical-text/361AC0000000092_20160401_426AC0000000069.xml",
+        "date": "2016-04-01",
+        "law_number": "昭和六十一年法律第九十二号",
+        "revision": "361AC0000000092_20160401_426AC0000000069",
+        "sha256": "2b0b4fd7e3e73921310904f060d9698317dc336df460da498a72c5f34f184e69",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/361AC0000000092_20160401_426AC0000000069?response_format=xml"
+      }
+    },
+    "361AC0000000092_20160401_428AC0000000019": {
+      "paragraphs": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[4]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "text": "この法律の施行の際現にこの法律による改正前の鉄道事業法（以下「旧法」という。）第三条第一項の免許を受けている者は、この法律による改正後の鉄道事業法（以下「新法」という。）第三条第一項の許可を受けたものとみなす。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[4]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "text": "この法律の施行の際現にされている旧法第三条第一項の免許の申請は、新法第三条第一項の許可の申請とみなす。"
+        }
+      ],
+      "supplement": {
+        "dated_label": "1999-05-21",
+        "extract": true,
+        "law_number": "平成一一年五月二一日法律第四九号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[4]"
+      },
+      "xml": {
+        "amendment": "平成二十八年法律第十九号",
+        "archive": "api/historical-text/361AC0000000092_20160401_428AC0000000019.xml",
+        "date": "2016-04-01",
+        "law_number": "昭和六十一年法律第九十二号",
+        "revision": "361AC0000000092_20160401_428AC0000000019",
+        "sha256": "1e3c8407ff42f8d8d5899e0e807d9d227d9ef2537c0fc59d7ae4be828f901edb",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/361AC0000000092_20160401_428AC0000000019?response_format=xml"
+      }
+    }
+  },
+  "evaluation": {
+    "oracle": "independent-deeming-truth-table",
+    "worlds": 27
+  },
+  "historical_sha256": "c4741030f54ed2beef653751bfb259582b40d6ffdc0f31c3cce7edb9c14cd95b",
+  "house": {
+    "paragraphs": [
+      {
+        "anchor": "DA00106",
+        "paragraph": 107,
+        "text": "第二条　この法律の施行の際現にこの法律による改正前の鉄道事業法（以下「旧法」という。）第三条第一項の免許を受けている者は、この法律による改正後の鉄道事業法（以下「新法」という。）第三条第一項の許可を受けたものとみなす。"
+      },
+      {
+        "anchor": "DA00107",
+        "paragraph": 108,
+        "text": "２　この法律の施行の際現にされている旧法第三条第一項の免許の申請は、新法第三条第一項の許可の申請とみなす。"
+      }
+    ],
+    "publication": {
+      "archive": "ndl/house-enactments/efe058b94da21c0f2ed0c157bdf1bb7e79931bf797fe4b62958bc8acd94a20f0.html",
+      "bytes": 32114,
+      "page_title": "鉄道事業法の一部を改正する法律",
+      "sha256": "97c3cd1a1ed6fcfea6d49dbba88f7e9a3a2db8e57784fda3dff1fc30f78c2a3b",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145049.htm"
+    }
+  },
+  "law": "361AC0000000092",
+  "semantics": {
+    "application_pending_at_commencement": "deemed-application",
+    "exact_commencement_from_cabinet_order": "unverified",
+    "licence_held_at_commencement": "deemed-permission",
+    "other_grounds_for_permission": "out-of-scope",
+    "specific_licence_or_application_history": "unverified"
+  }
+}

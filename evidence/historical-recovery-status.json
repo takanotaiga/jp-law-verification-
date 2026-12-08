@@ -6,11 +6,12 @@
     "historical-digital-procedures-replay.json": "7c585f63f3b8c744dc6f50871679014061c3c7569e0eb56bd6d43f2010090326",
     "historical-ndl-index-gaps.json": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df",
     "historical-postal-replay.json": "a2136aefc21a643c220ad3ce6ebac713e233040b3dc09ee70dab9c5719c027af",
+    "historical-railway-replay.json": "c4741030f54ed2beef653751bfb259582b40d6ffdc0f31c3cce7edb9c14cd95b",
     "historical-real-property-replay.json": "c6bd66995a0c6f853aab4d33cba58dff7034df20864774868d22b5ea84d31e36",
     "historical-secured-bonds-comparison.json": "7e01c866db768ef872133c99d0b2739e1b76cfcc1fc47ed11e51fa9b8e2787aa",
     "historical-trust-and-corporations-replay.json": "eb5e829d7685e48813222696d384dd9b7ce5fb74d0339118d53925fd56e151be"
   },
-  "reconstructed": 19,
+  "reconstructed": 22,
   "records": [
     {
       "citation": {
@@ -848,9 +849,10 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-railway-replay.json",
       "law": "361AC0000000092",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "text_status": "unit-reconstructed-from-reviewed-dated-amendments",
       "title": "鉄道事業法"
     },
     {
@@ -876,9 +878,10 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-railway-replay.json",
       "law": "361AC0000000092",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "text_status": "unit-reconstructed-from-reviewed-dated-amendments",
       "title": "鉄道事業法"
     },
     {
@@ -904,9 +907,10 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-railway-replay.json",
       "law": "361AC0000000092",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "text_status": "unit-reconstructed-from-reviewed-dated-amendments",
       "title": "鉄道事業法"
     },
     {
@@ -1740,7 +1744,7 @@
       "title": "株式会社商工組合中央金庫法"
     }
   ],
-  "unverified": 42,
+  "unverified": 39,
   "unverified_by_law": {
     "129AC0000000089": 3,
     "132AC0000000048": 1,
@@ -1761,7 +1765,6 @@
     "338M50000800041": 2,
     "354AC0000000004": 2,
     "356AC0000000059": 2,
-    "361AC0000000092": 3,
     "363AC0000000108": 1,
     "401AC0000000091": 1,
     "407AC0000000105": 2,

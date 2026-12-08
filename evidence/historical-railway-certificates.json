@@ -1,0 +1,97 @@
+{
+  "bindings": {
+    "1c0b60a03a419b6755baf5ae1cc625a1fe6346e2f8c5619fb7f0c7bc96f46017": {
+      "address": [
+        "3",
+        "1",
+        ""
+      ],
+      "citation": [
+        "138AC0000000053_20090105_416AC0000000088",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[29]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          6,
+          26
+        ]
+      ],
+      "comparators": [
+        "361AC0000000092_20160401_426AC0000000069",
+        "361AC0000000092_20160401_428AC0000000019"
+      ],
+      "kind": "reconstructed-historical-citation"
+    },
+    "41247dc613f8ae43470dcb0f3bbcf2c44350bcb6a9721e6181630ae59ef5fad7": {
+      "article": "62",
+      "comparators": [
+        "361AC0000000092_20160401_426AC0000000069",
+        "361AC0000000092_20160401_428AC0000000019"
+      ],
+      "kind": "same-day-source-agreement"
+    },
+    "5d71cdef73b168c10ec62dba2432fc8db9d1c9499334a85618ce308988ef8979": {
+      "address": [
+        "62",
+        "1",
+        ""
+      ],
+      "citation": [
+        "138M10001000037_20140401_426M60000800044",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[25]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          35,
+          57
+        ]
+      ],
+      "comparators": [
+        "361AC0000000092_20160401_426AC0000000069",
+        "361AC0000000092_20160401_428AC0000000019"
+      ],
+      "kind": "reconstructed-historical-citation"
+    },
+    "b277ea23f80c872fc49a0c07ed08415c9d3b9d0dba5c1d1c6d2d246d7551a605": {
+      "address": [
+        "18_2",
+        "",
+        ""
+      ],
+      "citation": [
+        "210AC0000000076_20061001_418AC0000000019",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[27]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          6,
+          26
+        ]
+      ],
+      "comparators": [
+        "361AC0000000092_20160401_426AC0000000069",
+        "361AC0000000092_20160401_428AC0000000019"
+      ],
+      "kind": "reconstructed-historical-citation"
+    },
+    "c00fec9d901415a48e2cbdffd7bcb38421efc98f4cda427bab4f1417a88abdd3": {
+      "article": "3",
+      "comparators": [
+        "361AC0000000092_20160401_426AC0000000069",
+        "361AC0000000092_20160401_428AC0000000019"
+      ],
+      "kind": "same-day-source-agreement"
+    },
+    "cb2a745b7129e5ca74a143741d7903bed7544d5f2c098e044bec2399929fdfdf": {
+      "article": "18_2",
+      "date": "2006-09-30",
+      "kind": "before-insertion"
+    },
+    "d75b1357b21668a5180e90012ca6336411664b261fe5d8c067a1c4cac28ed4d3": {
+      "article": "18_2",
+      "comparators": [
+        "361AC0000000092_20160401_426AC0000000069",
+        "361AC0000000092_20160401_428AC0000000019"
+      ],
+      "kind": "same-day-source-agreement"
+    }
+  },
+  "lean_sha256": "3724fee68a36e5488f16f66cc7ccf4dd663e760162206a734ea39f5f06b08dec",
+  "namespace": "JPVerify.ArticleTextHistoryCertificates",
+  "predicate_sha256": "2f68846c66f19c4b85162fa12cf36cd49c00e62748dcdb5fc9dbdfbed1f37706",
+  "report_sha256": "c4741030f54ed2beef653751bfb259582b40d6ffdc0f31c3cce7edb9c14cd95b"
+}
