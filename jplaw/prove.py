@@ -74,6 +74,11 @@ def shard_source(db, findings):
                 "SELECT path,num FROM node WHERE revision=? AND scope=? AND kind='Article' "
                 "AND quoted=0 AND num<>'' ORDER BY path", key)
                 if legal_address_node(path, key[1], "Article")]
+            if not numbers and "/MainProvision[" in key[1]:
+                body = db.execute("SELECT path,kind FROM node WHERE revision=? AND scope=? "
+                                  "AND kind IN ('Article','Paragraph') AND quoted=0", key)
+                if not any(legal_address_node(path, key[1], kind) for path, kind in body):
+                    raise ValueError(f"Cannot certify absence in an unavailable main provision: {key[0]}")
             codes = sorted({article_code(num) for num in numbers})
             indexes[key] = f"private def index_{index_key(key)} : List Nat := {lean_list(codes, str)}"
         proof = "emptyInterval_sound (by decide)" if evidence["claim"][0] == "empty-interval" else "by decide"

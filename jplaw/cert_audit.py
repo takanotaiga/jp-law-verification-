@@ -108,12 +108,19 @@ def audit(data, db_path, certs, output):
     def scope_numbers(revision, scope):
         root = node_at(load(revision), scope)
         out = []
-        for article in root.getElementsByTagName("Article"):
-            parent = article.parentNode
+        consolidated = False
+        for unit in root.getElementsByTagName("*"):
+            if unit.tagName not in {"Article", "Paragraph"}:
+                continue
+            parent = unit.parentNode
             while parent is not root and parent.tagName in {"Part","Chapter","Section","Subsection","Division"}:
                 parent = parent.parentNode
-            if parent is root and article.getAttribute("Num"):
-                out.append(article.getAttribute("Num"))
+            if parent is root:
+                consolidated = True
+                if unit.tagName == "Article" and unit.getAttribute("Num"):
+                    out.append(unit.getAttribute("Num"))
+        if root.tagName == "MainProvision" and not consolidated:
+            raise ValueError("Cannot audit absence in an unavailable main provision")
         return {natural_key(number) for number in out}
 
     for module in manifest["modules"]:

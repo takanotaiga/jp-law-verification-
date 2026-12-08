@@ -55,6 +55,7 @@ def evaluate(root, report, sample_size, seed, edition_count="multiple", *, offli
             return {**group_details, "error": str(exc)}
         hits = {(row["article"], row["paragraph"], row.get("item", "")): row["paths"]
                 for row in remote["addresses"]}
+        main_available = remote.get("main_available", bool(remote["main_provision"]))
         results = []
         for ref in refs:
             paths = hits[tuple(ref["address"])]
@@ -64,7 +65,7 @@ def evaluate(root, report, sample_size, seed, edition_count="multiple", *, offli
                             "source_path": ref["path"], "span": ref["span"], "quote": ref["quote"],
                             "address": ref["address"], "paths": paths, "catalog_match": local is not None,
                             "local_status": local["status"] if local else None,
-                            "status": ("main-provision-unavailable" if not remote["main_provision"]
+                            "status": ("main-provision-unavailable" if not main_available
                                        else "address-present" if len(paths) == 1
                                        else "address-ambiguous" if paths else "address-not-active")})
         return {**group_details, "url": remote["url"], "edition": remote["revision"],

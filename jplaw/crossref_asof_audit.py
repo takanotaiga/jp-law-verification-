@@ -15,9 +15,14 @@ from .history_text import read_history_body
 from .source import LAW_ID, REVISION, json_bytes, write_atomic
 
 MAIN = "/Law[1]/LawBody[1]/MainProvision[1]"
-ARTICLE_PATH = re.compile(
-    re.escape(MAIN) + r"(?:/(?:Part|Chapter|Section|Subsection|Division)\[[1-9]\d*\])*/Article\[[1-9]\d*\]"
-)
+MAIN_CONTAINERS = re.escape(MAIN) + r"(?:/(?:Part|Chapter|Section|Subsection|Division)\[[1-9]\d*\])*"
+ARTICLE_PATH = re.compile(MAIN_CONTAINERS + r"/Article\[[1-9]\d*\]")
+MAIN_UNIT_PATH = re.compile(MAIN_CONTAINERS + r"/(?:Article|Paragraph)\[[1-9]\d*\]")
+
+
+def main_unit_paths(nodes):
+    return [path for path, (kind, _, _, _, quoted) in nodes.items()
+            if kind in {"Article", "Paragraph"} and not quoted and MAIN_UNIT_PATH.fullmatch(path)]
 
 
 def address_paths(nodes, address):
@@ -56,6 +61,7 @@ def audit(root, report):
         if identity != previous_response:
             revision = inspect_response(raw, law)
             _, nodes, _ = independent(raw)
+            main_available = bool(main_unit_paths(nodes))
             previous_response = identity
         if revision != group["edition"]:
             mismatches.append({"law": law, "date": day, "reason": "target response edition differs"})
@@ -64,7 +70,7 @@ def audit(root, report):
         for row in group["results"]:
             sources[row["source_revision"]].append(row)
             paths = address_paths(nodes, row["address"])
-            status = ("main-provision-unavailable" if MAIN not in nodes
+            status = ("main-provision-unavailable" if not main_available
                       else "address-present" if len(paths) == 1
                       else "address-ambiguous" if paths else "address-not-active")
             if paths != sorted(row["paths"]) or status != row["status"]:

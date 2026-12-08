@@ -1,0 +1,218 @@
+{
+  "bridge_sha256": "9a61e91731e0704f2ab72cb747926a19408fff3c0a2f938d8c16c89c7e46ba3d",
+  "findings": [
+    {
+      "asof": {
+        "bytes": 10636096,
+        "revision": "325AC0000000226_20170401_429AC0000000002",
+        "sha256": "07a0546f1e48a2f292fc0e03d9a12d7dbc7c8e8f760d4438320e46c802e5fcc0",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2017-04-01&response_format=xml"
+      },
+      "citations": [
+        {
+          "citation": {
+            "address": [
+              "1",
+              "1",
+              "14"
+            ],
+            "asof": "2014-12-01",
+            "law_candidates": [
+              "325AC0000000226"
+            ],
+            "legal_applicability": "unverified",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+            "quote": "昭和二十五年法律第二百二十六号）第一条第一項第十四号",
+            "revision": "416AC0000000075_20141201_425AC0000000045",
+            "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+            "span": [
+              80,
+              106
+            ],
+            "status": "edition-unavailable",
+            "targets": []
+          },
+          "paths_in_populated_edition": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]"
+          ],
+          "query_text_status": "unverified",
+          "sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]/ItemSentence[1]/Column[1]/Sentence[1]",
+              "text": "地方団体の徴収金"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]/ItemSentence[1]/Column[2]/Sentence[1]",
+              "text": "地方税並びにその督促手数料、延滞金、過少申告加算金、不申告加算金、重加算金及び滞納処分費をいう。"
+            }
+          ]
+        }
+      ],
+      "date": "2017-04-01",
+      "law": "325AC0000000226",
+      "observations": {
+        "325AC0000000226_20170401_427AC0000000047": {
+          "date": "2017-04-01",
+          "json": {
+            "archive": "api/edition-format/325AC0000000226_20170401_427AC0000000047.json",
+            "bytes": 1480,
+            "main_children": 0,
+            "main_units": 0,
+            "sha256": "0590e79fc93f8932ba68510ea62ad8a027b13294c9c3051f7635903e309cd1a4",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_427AC0000000047?response_format=json"
+          },
+          "revision": "325AC0000000226_20170401_427AC0000000047",
+          "status": "main-provision-unavailable",
+          "xml": {
+            "bytes": 1720,
+            "main_children": 0,
+            "main_units": 0,
+            "sha256": "2f6c53595689382e772ad47b87b65fd3221a4538564f8d22c4049abbb989285b",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_427AC0000000047?response_format=xml"
+          }
+        },
+        "325AC0000000226_20170401_427AC0000000059": {
+          "date": "2017-04-01",
+          "json": {
+            "archive": "api/edition-format/325AC0000000226_20170401_427AC0000000059.json",
+            "bytes": 1428,
+            "main_children": 0,
+            "main_units": 0,
+            "sha256": "5dba0d577a776fa8fcca23157b9c93e419bb132458e9c019ebd17a69d326518f",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_427AC0000000059?response_format=json"
+          },
+          "revision": "325AC0000000226_20170401_427AC0000000059",
+          "status": "main-provision-unavailable",
+          "xml": {
+            "bytes": 1645,
+            "main_children": 0,
+            "main_units": 0,
+            "sha256": "9515730c5ff0e3eaac4a134e4ac48ed96ea04927f94fe8c98bb0ac6759c638ec",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_427AC0000000059?response_format=xml"
+          }
+        },
+        "325AC0000000226_20170401_428AC0000000013": {
+          "date": "2017-04-01",
+          "json": {
+            "archive": "api/edition-format/325AC0000000226_20170401_428AC0000000013.json",
+            "bytes": 1474,
+            "main_children": 0,
+            "main_units": 0,
+            "sha256": "61dff30adf54436cea7be17ff153ecce6601e7b37b12cba663911d5ed12253c6",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000013?response_format=json"
+          },
+          "revision": "325AC0000000226_20170401_428AC0000000013",
+          "status": "main-provision-unavailable",
+          "xml": {
+            "bytes": 1714,
+            "main_children": 0,
+            "main_units": 0,
+            "sha256": "f745f4f8080b15754630780ac3c3b0390c195e6fd2f23f33248830589853f9ba",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000013?response_format=xml"
+          }
+        },
+        "325AC0000000226_20170401_428AC0000000039": {
+          "date": "2017-04-01",
+          "json": {
+            "archive": "api/edition-format/325AC0000000226_20170401_428AC0000000039.json",
+            "bytes": 1570,
+            "main_children": 0,
+            "main_units": 0,
+            "sha256": "2acade96a1771cffc9b96e1c2d903fcc4959187725e30a295dfa7f37bb27e0b6",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000039?response_format=json"
+          },
+          "revision": "325AC0000000226_20170401_428AC0000000039",
+          "status": "main-provision-unavailable",
+          "xml": {
+            "bytes": 1810,
+            "main_children": 0,
+            "main_units": 0,
+            "sha256": "5b7b93038faa66705409a76177eb3eafc826101dbeb63add20d56d8187ab3e64",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000039?response_format=xml"
+          }
+        },
+        "325AC0000000226_20170401_428AC0000000047": {
+          "date": "2017-04-01",
+          "json": {
+            "archive": "api/edition-format/325AC0000000226_20170401_428AC0000000047.json",
+            "bytes": 1552,
+            "main_children": 0,
+            "main_units": 0,
+            "sha256": "1834c0fcc430dd21738f28a89b07012047d23415d1d38e9c438a7206e66a18a4",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000047?response_format=json"
+          },
+          "revision": "325AC0000000226_20170401_428AC0000000047",
+          "status": "main-provision-unavailable",
+          "xml": {
+            "bytes": 1792,
+            "main_children": 0,
+            "main_units": 0,
+            "sha256": "05f1cc5b0bfa09689d49c7a4edb53612bad648af37e1b59e22bf5fbadc73ef2e",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000047?response_format=xml"
+          }
+        },
+        "325AC0000000226_20170401_428AC0000000063": {
+          "date": "2017-04-01",
+          "json": {
+            "archive": "api/edition-format/325AC0000000226_20170401_428AC0000000063.json",
+            "bytes": 1474,
+            "main_children": 0,
+            "main_units": 0,
+            "sha256": "bae901d69292178d1d77b836c0f65ee8f5b0ab19765810d0c5db5946561d92f5",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000063?response_format=json"
+          },
+          "revision": "325AC0000000226_20170401_428AC0000000063",
+          "status": "main-provision-unavailable",
+          "xml": {
+            "bytes": 1714,
+            "main_children": 0,
+            "main_units": 0,
+            "sha256": "4edad4aef5cce00ca6d4ad9e672d1549eee3e73be118ec36c8ce04197b905dac",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000063?response_format=xml"
+          }
+        },
+        "325AC0000000226_20170401_428AC1000000070": {
+          "date": "2017-04-01",
+          "json": {
+            "archive": "api/edition-format/325AC0000000226_20170401_428AC1000000070.json",
+            "bytes": 1483,
+            "main_children": 0,
+            "main_units": 0,
+            "sha256": "21f92720cc536461d36f498d3b377625ae1c9e0b255bbec26ba37b961b4f05f1",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC1000000070?response_format=json"
+          },
+          "revision": "325AC0000000226_20170401_428AC1000000070",
+          "status": "main-provision-unavailable",
+          "xml": {
+            "bytes": 1723,
+            "main_children": 0,
+            "main_units": 0,
+            "sha256": "f7052d3c31f5cc09d59b5f67e1a939db3dbdc99f9e38236434b4dc32e9c2aa32",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC1000000070?response_format=xml"
+          }
+        },
+        "325AC0000000226_20170401_429AC0000000002": {
+          "date": "2017-04-01",
+          "json": {
+            "archive": "api/edition-format/325AC0000000226_20170401_429AC0000000002.json",
+            "bytes": 10650571,
+            "main_children": 7,
+            "main_units": 1339,
+            "sha256": "1413623405165285c3028f6c5819b4352a98679cb9980febd4c9f328cc937d75",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_429AC0000000002?response_format=json"
+          },
+          "revision": "325AC0000000226_20170401_429AC0000000002",
+          "status": "main-provision-available",
+          "xml": {
+            "bytes": 10636096,
+            "main_children": 7,
+            "main_units": 1339,
+            "sha256": "07a0546f1e48a2f292fc0e03d9a12d7dbc7c8e8f760d4438320e46c802e5fcc0",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_429AC0000000002?response_format=xml"
+          }
+        }
+      }
+    }
+  ],
+  "legal_applicability": "unverified"
+}

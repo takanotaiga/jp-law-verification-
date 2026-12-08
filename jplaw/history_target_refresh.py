@@ -52,7 +52,7 @@ def refresh(root, prior, checksums=None):
                 paths = sorted(path for path, deleted, hidden in matches if not deleted and not hidden)
                 if paths != address_paths(audit_nodes, address):
                     raise ValueError(f"Independent target reconstruction differs: {revision} {address}")
-                status = ("main-provision-unavailable" if not edition.main
+                status = ("main-provision-unavailable" if not edition.main_available
                           else "address-ambiguous" if len(paths) > 1
                           else "address-present" if paths
                           else "address-deleted-or-hidden" if matches else "address-absent")

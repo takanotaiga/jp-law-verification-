@@ -53,7 +53,7 @@ def evaluate(db, root, manifests):
         projected, checksum = edition(revision)
         state, paths = "body-unavailable", []
         if projected is not None:
-            if not projected.main:
+            if not projected.main_available:
                 state = "main-provision-unavailable"
             else:
                 matching = projected.targets.get((projected.main, *address), ())

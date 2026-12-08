@@ -17,7 +17,7 @@ from .semantic import definition_leads, signals
 
 ARTICLE_TITLE = re.compile(rf"第({NUM})条((?:[のノ]{NUM})*)")
 ARABIC_TITLE = re.compile(r"[0-9０-９]+")
-VERSION = "14"
+VERSION = "15"
 
 
 def json_text(value):
@@ -109,6 +109,8 @@ class Analyzer:
         target_scope = edition.main if citation.law else scope
         if not target_scope:
             return "scope-unavailable", target, "", article, para, item, [], assumptions
+        if target_scope == edition.main and not edition.main_available:
+            return "main-provision-unavailable", target, target_scope, article, para, item, [], assumptions
         if not citation.law:
             assumptions.append("An unqualified citation is read in its containing XML provision scope.")
         rel = citation.relative

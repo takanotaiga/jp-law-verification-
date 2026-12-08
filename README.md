@@ -48,6 +48,8 @@ Certificates use Lean's kernel at trust level zero. They use explicit proof term
 
 `make dated-enactment-audit` checks historical citations to the Trust Act and General Incorporated Associations and General Incorporated Foundations Act. It replays dated insertions and substitutions, compares 41 text units with e-Gov, and checks the Trust Act supplementary text against the approved parliamentary amendment. The audit uses Poppler's `pdftotext` for the amendment PDF. [Evidence and reproduction](GOALS.md#信託法と一般法人法の履歴復元)
 
+`make historical-body-audit` compares the earliest later e-Gov editions for the 61 historical citation gaps. It checks a same-day Local Tax Act case in exact XML, exact JSON, and date-specific XML. An edition without consolidated main provisions receives a separate availability status and cannot support an absence certificate. [Evidence and reproduction](GOALS.md#最古の比較版と地方税法の本文取得差)
+
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
 
 ## Data operations and coverage limits

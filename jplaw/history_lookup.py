@@ -50,7 +50,7 @@ def lookup(db, root, law, article, paragraph="", item="", editions=None):
             status = "address-present"
         elif len(paths) > 1:
             status = "address-ambiguous"
-        elif not edition.main:
+        elif not edition.main_available:
             status = "main-provision-unavailable"
         elif matches:
             status = "address-deleted-or-hidden"

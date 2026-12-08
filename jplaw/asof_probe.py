@@ -49,8 +49,9 @@ def probe(root, law, dates, addresses, *, offline=False):
                 result["item"] = item
             results.append(result)
         rows.append({"date": day.isoformat(), "url": url, "revision": revision,
-                     "sha256": header[10], "main_provision": edition.main,
-                     "addresses": results, "legal_applicability": "unverified"})
+                     "sha256": header[10], "main_provision": edition.main, "addresses": results,
+                     "legal_applicability": "unverified",
+                     **({"main_available": False} if edition.main and not edition.main_available else {})})
     return rows
 
 

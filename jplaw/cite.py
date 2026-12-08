@@ -170,6 +170,7 @@ class Edition:
     def __init__(self, rows):
         self.targets = defaultdict(list)
         self.paths = {}
+        self.provision_scopes = set()
         self.main = ""
         self.supplements = []
         for path, parent, scope, kind, num, title, deleted, hidden, quoted, article, para in rows:
@@ -182,6 +183,8 @@ class Edition:
                 self.supplements.append(path)
             if kind not in {"Article", "Paragraph", "Item"} or not legal_address_node(path, scope, kind):
                 continue
+            if kind != "Item":
+                self.provision_scopes.add(scope)
             if kind == "Article":
                 address = (scope, num, "", "")
             elif kind == "Paragraph":
@@ -190,6 +193,10 @@ class Edition:
                 address = (scope, article, para, num)
             if num:
                 self.targets[address].append((path, deleted, hidden))
+
+    @property
+    def main_available(self):
+        return self.main in self.provision_scopes
 
     def relative(self, scope, kind, article, current, direction):
         address = (scope, current, "", "") if kind == "Article" else (scope, article, current, "")
