@@ -1,0 +1,18 @@
+{
+  "comparison": {
+    "after": {
+      "address-present": 942,
+      "body-unavailable": 1872
+    },
+    "before": {
+      "address-present": 887,
+      "body-unavailable": 1927
+    },
+    "changed_pairs": {
+      "body-unavailable -> address-present": 55
+    },
+    "citations": 2400,
+    "citations_newly_present_in_at_least_one_candidate": 47
+  },
+  "source_report_sha256": "0f5ae05142d696fc2811de9b9981b76b3eac01357b18e2ef8d29b257184ad20c"
+}

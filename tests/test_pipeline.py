@@ -20,6 +20,7 @@ from jplaw.history_audit import audit as audit_history
 from jplaw.history_crossrefs import compare_reports
 from jplaw.history_evaluation import evaluation_dates
 from jplaw.history_lookup import date_candidates
+from jplaw.history_target_refresh import subset as select_target_citations
 from jplaw.history_text import citation_priority, read_history_body
 from jplaw.index import parse
 from jplaw.model_binding import verify, verify_file
@@ -53,6 +54,15 @@ class AcquisitionTests(unittest.TestCase):
 
 
 class HistoricalEditionTests(unittest.TestCase):
+    def test_target_refresh_subset_uses_exclusive_date_floor(self):
+        targets = [{"status": "body-unavailable"}]
+        prior = {"asof": "2017-03-31", "targets": targets}
+        boundary = {"asof": "2017-04-01", "targets": targets}
+        missing = {"asof": None, "targets": []}
+        result = select_target_citations({"references": [prior, boundary, missing]}, date(2017, 4, 1))
+        self.assertEqual(result["references"], [prior])
+        self.assertEqual(result["edition_results"], {"body-unavailable": 1})
+
     def test_single_edition_evaluation_preserves_api_disagreement(self):
         civil = "129AC0000000089"
         ref = {"law_candidates": [civil], "asof": "2023-04-01",

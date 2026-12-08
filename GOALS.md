@@ -147,3 +147,11 @@ e-Gov の民法時点指定本文では、2023年3月31日版に第918条第2項
 時点指定 API に対応する単一候補1,768組から、乱数種781で64組を抽出した。API が返した版は84引用すべてで履歴上の唯一の候補と一致し、対象条項が存在した。うち58引用は照会前に該当版の本文がローカルで未取得だった。下限より前の31引用と、標本外の組はこの評価に含まれない。64応答と84引用・対象パスの独立監査、および84件の Lean 証明書の再検査が通過した。テストは23件。個別事案への適用は未検証。
 
 再現は `python -m jplaw.crossref_asof --edition-count single --sample-size 64 --seed 781 --report data/historical-cross-references-after-priority.json --output evidence/historical-crossrefs-asof-single-sample.json`。監査と証明生成は同じ標本レポートを `jplaw.crossref_asof_audit` と `jplaw.crossref_proof` に渡す。 [標本](evidence/historical-crossrefs-asof-single-sample.json) · [監査](evidence/historical-crossrefs-asof-single-audit.json) · [証明書](evidence/cases/HistoricalSingleCandidateTargets.lean)
+
+## 時点指定APIの対応開始日より前の参照
+
+2017年4月1日より前の33引用に対応する候補本文を版IDで直接照会した。未取得だった本文のうち20版を新規取得し、残りは前回のレポート作成後に既に保存されていた。全35候補組で対象条項を確認し、従来未確認だった25組を解消した。新規取得20版の独立構造監査で差異は0件。2引用には依然として複数の候補版がある。APIによる時点別の版選定と、個別事案への経過措置の適用は未確認。
+
+追加取得した本文だけを対象に、既存レポートの候補と引用を維持して再照合する `history_target_refresh` を実装した。本番・独立パーサーで対象パスを比較する。既存レポート全体にも適用し、未取得だった55組で対象条項を確認した。今回の全体再照合は約1.1秒。対象更新の再現は `python -m jplaw.history_target_refresh --report data/historical-cross-references-after-priority.json --before 2017-04-01 --output evidence/historical-crossrefs-before-asof-floor.json`。`--queue-only` は選定した引用を取得用レポートとして保存する。 [対応開始日前の照合](evidence/historical-crossrefs-before-asof-floor.json) · [全体の再照合結果](evidence/history-target-refresh-summary.json)
+
+Lean 証明書の再検査を含む統合テスト24件が通過した。
