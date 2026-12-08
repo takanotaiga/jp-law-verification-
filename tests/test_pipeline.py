@@ -11,8 +11,10 @@ import zipfile
 
 from jplaw.audit import independent
 from jplaw.cite import Titles, citations, key, legal_address_node, number
+from jplaw.history_audit import audit as audit_history
 from jplaw.history_evaluation import evaluation_dates
 from jplaw.history_lookup import date_candidates
+from jplaw.history_text import read_history_body
 from jplaw.index import parse
 from jplaw.model_binding import verify, verify_file
 from jplaw.prove import check
@@ -142,6 +144,21 @@ class ProofTests(unittest.TestCase):
 
 @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "Requires acquired official corpus")
 class OfficialCorpusTests(unittest.TestCase):
+    def test_history_audit_checks_actual_payload_and_rejects_changed_digest(self):
+        entry = json.loads(Path("evidence/history-compression.json").read_bytes())[0]
+        if read_history_body(Path("data"), entry["revision"]) is None:
+            self.skipTest("Requires the archived Civil Code edition")
+        with tempfile.TemporaryDirectory() as folder:
+            manifest = Path(folder) / "manifest.json"
+            manifest.write_text(json.dumps([entry]))
+            verified = audit_history(Path("data"), [manifest])
+            self.assertEqual(verified["counts"]["parsed_revisions"], 1)
+            self.assertEqual(verified["mismatches"], {})
+            manifest.write_text(json.dumps([{**entry, "sha256": "0" * 64}]))
+            rejected = audit_history(Path("data"), [manifest])
+            self.assertEqual(rejected["mismatches"][entry["revision"]],
+                             ["raw SHA-256 differs from acquisition manifest"])
+
     def test_civil_transition_binding_rejects_mutations(self):
         binding_path = Path("evidence/civil-transition-model-binding.json")
         data = Path("data")

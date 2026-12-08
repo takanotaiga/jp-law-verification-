@@ -89,3 +89,9 @@ e-Gov の民法時点指定本文では、2023年3月31日版に第918条第2項
 実データのバッチを2回実行し、各32版、計64版を新規取得した。2回の版IDに重複はなく、全64版で展開後のハッシュと独立 XML パーサーでの読込を確認した。追加の履歴本文は計172版になった。Lean ビルドと統合テスト15件が通過した。全履歴本文の取得と全履歴版の構造・参照検証は未了。 [第1バッチ](evidence/history-batch-001.json) · [第2バッチ](evidence/history-batch-002.json)
 
 再現は `python -m jplaw.history_text --all --batch-size 32 --output evidence/history-next-batch.json`。再実行は保存済みの版の次へ進むため、同じ取得結果を照合する場合は各バッチの版IDとハッシュを使う。
+
+## 追加履歴版の構造監査
+
+取得記録にある172版すべてについて、展開したXMLのハッシュを検証し、本番パーサーと独立したExpatパーサーで照合した。XML要素1,659,368件、条項・構造ノード414,299件、文358,967件を確認し、要素数、パス、番号、削除・非表示・引用フラグおよび本文の差異は0件だった。取得ハッシュの改変を拒否するケースを含め、統合テスト16件が通過した。未取得の履歴版と、法的な参照先・適用範囲の検証はこの監査の範囲外。
+
+再現は `python -m jplaw.history_audit --manifest evidence/history-compression.json --manifest evidence/history-compressed-expansion.json --manifest evidence/history-batch-001.json --manifest evidence/history-batch-002.json --output evidence/history-structure-audit.json`。 [監査結果](evidence/history-structure-audit.json)
