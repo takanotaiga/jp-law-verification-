@@ -1,0 +1,32 @@
+PYTHON ?= python3
+ASOF ?= 2026-12-08
+
+.PHONY: check acquire index analyze proof audit report run
+check:
+	lake build
+	lake env lean -t 0 tests/Model.lean
+	$(PYTHON) -m unittest discover -s tests -v
+
+acquire:
+	$(PYTHON) -m jplaw.source --asof $(ASOF)
+
+index:
+	$(PYTHON) -m jplaw.index --asof $(ASOF)
+
+analyze:
+	$(PYTHON) -m jplaw.analyze
+
+proof:
+	lake build
+	$(PYTHON) -m jplaw.prove
+
+audit:
+	$(PYTHON) -m jplaw.audit
+	$(PYTHON) -m jplaw.cert_audit
+
+report:
+	$(PYTHON) -m jplaw.changes
+	$(PYTHON) -m jplaw.report
+
+run:
+	$(MAKE) acquire index analyze proof audit report

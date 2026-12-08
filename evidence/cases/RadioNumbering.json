@@ -1,0 +1,165 @@
+{
+  "cases": [
+    {
+      "evidence": {
+        "address": [
+          "/Law[1]/LawBody[1]/SupplProvision[358]",
+          "4",
+          "1",
+          "2"
+        ],
+        "claim": [
+          "duplicate",
+          [
+            "/Law[1]/LawBody[1]/SupplProvision[358]",
+            "4",
+            "1",
+            "2"
+          ]
+        ],
+        "paths": [
+          "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[10]",
+          "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[11]",
+          "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[2]",
+          "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[3]",
+          "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[4]",
+          "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[5]",
+          "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[6]",
+          "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[7]",
+          "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[8]"
+        ]
+      },
+      "id": "1854cd7fdcde108fa8eacd87562e4c8415c106441876d12a106468496796695a",
+      "nodes": [
+        {
+          "first_sentence": "注一",
+          "label": "",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[10]"
+        },
+        {
+          "first_sentence": "注二",
+          "label": "",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[11]"
+        },
+        {
+          "first_sentence": "注一",
+          "label": "",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[2]"
+        },
+        {
+          "first_sentence": "注二",
+          "label": "",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[3]"
+        },
+        {
+          "first_sentence": "注三",
+          "label": "",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[4]"
+        },
+        {
+          "first_sentence": "搬送波の周波数が八五五ＭＨｚを超え八六〇ＭＨｚ以下の送信設備の帯域外領域におけるスプリアス発射の強度の許容値は、次の表の上欄に掲げる離調周波数の区分に応じ、それぞれ同表の下欄に掲げるとおりとする。",
+          "label": "二",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[5]"
+        },
+        {
+          "first_sentence": "注一",
+          "label": "",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[6]"
+        },
+        {
+          "first_sentence": "注二",
+          "label": "",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[7]"
+        },
+        {
+          "first_sentence": "注三",
+          "label": "",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[8]"
+        }
+      ]
+    },
+    {
+      "evidence": {
+        "address": [
+          "/Law[1]/LawBody[1]/MainProvision[1]",
+          "24",
+          "36",
+          ""
+        ],
+        "claim": [
+          "duplicate",
+          [
+            "/Law[1]/LawBody[1]/MainProvision[1]",
+            "24",
+            "36",
+            ""
+          ]
+        ],
+        "paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[36]",
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[37]"
+        ]
+      },
+      "id": "2b4348fb24abac1bd911eb64deedfe65b0a8dfa752923a050095ae5f1ab32d99",
+      "nodes": [
+        {
+          "first_sentence": "八〇〇ＭＨｚ帯広帯域小電力無線システムの無線局の受信装置については、第一項の規定にかかわらず、次の表に定めるとおりとする。",
+          "label": "３６",
+          "number": "36",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[36]"
+        },
+        {
+          "first_sentence": "第五十四条の三第五項に規定する地球局の受信装置については、第一項の規定にかかわらず、総務大臣が別に告示する値とする。",
+          "label": "３６",
+          "number": "36",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[37]"
+        }
+      ]
+    },
+    {
+      "evidence": {
+        "claim": [
+          "descending",
+          [
+            3
+          ],
+          [
+            2
+          ]
+        ],
+        "number": "2",
+        "prior_number": "3",
+        "prior_path": "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[9]"
+      },
+      "id": "e04f9741310991b8c99f6ac1457caae84587058c0d4a61fbfc2b6dbc21631108",
+      "nodes": [
+        {
+          "first_sentence": "スプリアス領域における不要発射の強度の許容値は、次の表の上欄に掲げる離調周波数の区分に応じ、それぞれ同表の下欄に掲げるとおりとする。",
+          "label": "三",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[9]"
+        },
+        {
+          "first_sentence": "注一",
+          "label": "",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[358]/Article[4]/Paragraph[1]/Item[10]"
+        }
+      ]
+    }
+  ],
+  "locator": "325M50080000018_20261102_508M60000008126/325M50080000018_20261102_508M60000008126.xml",
+  "revision": "325M50080000018_20261102_508M60000008126",
+  "source_sha256": "442d4d22a11b9f4e184a56a143f505e65b3af84c7cfdebaea28f13fd7e22adbf",
+  "title": "無線設備規則",
+  "url": "https://laws.e-gov.go.jp/law/325M50080000018/20261102_508M60000008126"
+}

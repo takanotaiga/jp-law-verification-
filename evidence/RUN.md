@@ -1,0 +1,83 @@
+# Full-corpus run on the 2026-12-08 e-Gov snapshot
+
+The archive/API structural pipeline completed for the acquired snapshot. The production-grade legal verification mission remains incomplete. In particular, this run did not validate interpretations of all normative provisions or resolve conflicts between legal instruments.
+
+## Scope and input evidence
+
+The bulk package contained 10,327 XML revisions across 8,999 laws, including future revisions. The API listed 9,585 laws and selected 628 revisions absent from the package. All 628 responses were retrieved and indexed. The combined corpus contains 10,955 revisions for 9,585 laws. The 586 additional law IDs include instruments absent from the bulk inventory. A successful retry resolved initial response validation failures.
+
+History metadata was retrieved for all 9,585 API law IDs. The API supplied 54,429 revision records. This run acquired XML for every bulk and as-of API revision. Historical revision bodies outside those inventories were not acquired. The report lists the unindexed revision IDs, including revisions for which the metadata alone cannot establish text availability. [Source hashes](source-manifest.json) · [Machine-readable metrics](metrics.json)
+
+The entire XML projection was audited with a separate Expat implementation.
+
+| Independent verification | Count |
+| --- | ---: |
+| Revisions checked | 10,955 |
+| XML elements counted | 27,915,036 |
+| Provision and container nodes reconciled | 5,216,214 |
+| Sentence paths and exact projected texts reconciled | 7,687,724 |
+| Revisions with any discrepancy | 0 |
+
+## Observed numbering ambiguity
+
+Article 24 of the Radio Equipment Regulations (無線設備規則), revision `325M50080000018_20261102_508M60000008126`, has two paragraphs with `Num="36"` and the displayed label 「３６」. One begins 「八〇〇ＭＨｚ帯広帯域小電力無線システムの無線局の受信装置については」. The other begins 「第五十四条の三第五項に規定する地球局の受信装置については」. Their separate XML paths and different texts establish a duplicate address in the e-Gov edition. The equipment scopes differ, and the certificate establishes no contradiction between the rules. [Original revision](https://laws.e-gov.go.jp/law/325M50080000018/20261102_508M60000008126) · [Source binding](cases/RadioNumbering.json) · [Lean certificate](cases/RadioNumbering.lean)
+
+The Ministry of the Environment Organization Order (環境省組織令), Article 44, contains an item printed 「七」 with XML `Num="8"`. Another ministerial ordinance governing pension-law transition measures starts with XML article `Num="1"` printed 「第二条」. These are disagreements between the XML address and the display label. [Environment order revision](https://laws.e-gov.go.jp/law/412CO0000000256/20260801_508CO0000000235) · [Pension transition order revision](https://laws.e-gov.go.jp/law/429M60000040002/20170801_429M60000040052)
+
+## Results and evaluation
+
+| Measurement | Result |
+| --- | ---: |
+| Revisions analyzed | 10,955 / 10,955 |
+| Extracted citation tokens | 9,549,006 |
+| Address resolved or law identified | 1,499,569 (15.7% of extracted tokens) |
+| Invalid offsets or mismatched citation quotes | 0 |
+| Sentences carrying one or more lexical semantic signals | 2,078,025 |
+| Independently reviewed semantic interpretations | 0 |
+| XML structure observations | 8 |
+| Citation review candidates | 15,553 |
+| Definition review candidates | 458 |
+| Effective opposition, unreachable rules, redundancy or invalid delegation established in law | 0 |
+| Lean proof replay | 125 / 125, with 8 structural observations and 117 conditional citation-index claims |
+| Independently audited certificate bindings | 125 / 125 |
+| Title-only absence claims deferred from Lean replay | 3,607 |
+| Available edition deltas | 2,136 |
+| Unchanged-reference regression leads between editions | 36 |
+| Lexical authority leads | 28,360 |
+| Historical revision IDs without indexed text | 43,480 |
+
+The token denominator counts extracted spans by revision, including repeated text across revisions. It cannot establish the proportion of all legal references found. The largest unresolved groups were historical or substitution context (4,230,568), antecedents or ranges (2,086,941), and supplementary scope (1,040,479). An index absence can come from a wrong target or historical edition. Only qualified absences were exported as review candidates. The complete reference table retains the other outcomes.
+
+The 32-sentence extraction sample produced 42 matches, no extra tokens and one missed named act. Pooled precision and recall in the sample were 100% and 97.7%. The restricted sentence lengths, strata and single reader preclude population-wide estimates. A second ten-candidate review found no case that could be confirmed as a legal defect from the supplied contexts. Several candidates refer to former statutes, transitional clauses or provisions incorporated under prior editions. Both reviews are available for adjudication. [Extraction sample and scores](citation-evaluation.json) · [Citation candidate review](citation-candidate-review.json)
+
+### Performance and reproducibility
+
+| Stage | Observed wall time |
+| --- | ---: |
+| Initial bulk and partial API projection | 4 min |
+| Adding the remaining 481 API editions | 4.2 s |
+| Full reference and structural scan using three workers | 10 min 39 s |
+| Independent source audit | 3 min 36 s |
+| Lean replay using two workers | 8.9 s |
+| Independent certificate binding audit | 35.2 s |
+| Revision, authority and citation regression derivation | 52.3 s |
+| Metrics, span checks and findings export | 1 min 41 s |
+| Warm index run | 3.2 s with zero revisions reparsed |
+
+The analysis consumed 23 min 20 s user CPU time and 1 min 57 s system CPU time across workers. Environment limits were four CPU equivalents and 16 GiB memory. Sampled analysis workers reached about 400 MiB RSS each. No isolated pipeline peak-RSS measurement was collected. The final SQLite file occupies 13,356,249,088 bytes, including source projections, all reference outcomes and evidence. The source bundle contains 10,225 exact source files. [Source audit](source-audit.json) · [Certificate audit](certificate-audit.json) · [Local integration tests](tests.log)
+
+## Open verification obligations
+
+| Requested capability | Evidence achieved and remaining work |
+| --- | --- |
+| Legislative corpus | Complete for the specified bulk and as-of API inventories. Historical text outside those inventories, attachments, the Gazette, treaties or notices outside e-Gov, local instruments, and court holdings were not integrated. The final inventory gives every unindexed historical revision known to this run. |
+| Numbering and structural XML | Main and supplementary address checks cover duplicate addresses, displayed-number disagreement and descending sibling numbers. Table-local numbering is kept in its own XML namespace. Gap semantics and intended reuse or amendment numbering require interpretation. |
+| Cross-reference interpretation | Exact tokens and coarse edition-index checks are available at corpus scale. Complex title and local aliases, relatives crossing containers, chained ranges, continuations, subitem/appendix references, incorporation and amendment quotations still require better interpretation. State counts and raw source paths identify tracked unresolved results. |
+| Effective dates, amendments and repeal | API edition metadata, structural deltas and unchanged-reference regressions are indexed. A revision-label date is weaker than case-specific applicability. Provision-specific commencement, savings, exceptions and transitional conditions remain unverified. |
+| Hierarchy and delegated authority | Text and potential enabling edges are retained. Constitutional limits, scope of delegated power, judicial construction and conflicting instruments require reviewed legal premises. |
+| Definitions and numerical or temporal constraints | Lexical definition edges and scope leads are checked. Integer interval recognition is limited to narrowly expressed count units. General arithmetic, age and time computation, formulas embedded in attachments, and jurisdiction-specific boundary conventions remain open. |
+| Obligations, permissions, rights, powers and logical defects | Lean models checked finite scenarios with time, scope, exceptions and explicit precedence. A proved theorem connects effective opposing obligations to impossibility of joint compliance. The full corpus has zero independently reviewed norm models. No legally established contradiction, unreachable rule, redundancy or invalid delegation is claimed. |
+| Independent accuracy | The XML audit is independently implemented. The held-out citation sample is annotated from the text before inspecting its per-row predictions. It has a single reader and a restricted, stratified population. No independent Japanese legal review dataset was available to measure legal defect false-positive or false-negative rates. |
+| Operations | Pinned tools, exact source manifest, transaction-level checkpoints, CI configuration, bounded workers and replayable proofs are in place. CI is locally exercised. A separate hosted CI run, fault-injection under concurrent writers, per-edge invalidation and operational service-level targets have no measured validation here. |
+
+The corpus cannot establish the legal meaning of its own text. An authoritative edition supplies wording and structure, while applicable interpretations can depend on facts, cases, commencement instruments and conventions outside the edition. The Lean guarantees are bounded by the source-to-model evidence and the adequacy of a reviewed finite domain.

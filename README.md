@@ -1,0 +1,51 @@
+# Japanese law verification in Lean 4
+
+This repository indexes the e-Gov bulk XML archive and supplements it with the e-Gov API v2 inventory for a specified date. It runs structural and citation analysis across every acquired revision, preserves provenance, exports review candidates, and generates replayable Lean 4 certificates for specified encoded claims. See [acceptance criteria](GOALS.md), [research sources](research/SOURCES.md), and the [run report](evidence/RUN.md) for the measured scope and open gates.
+
+## Reproduce the run
+
+Use Python 3.12, SQLite from the Python standard library, and elan. The Lean toolchain is pinned in [lean-toolchain](lean-toolchain). Run from the repository root. The observed SQLite projection needs several gigabytes. Allow at least 15 GB free for this date and additional room when acquiring further historical material.
+
+```sh
+make check
+make run ASOF=2026-12-08
+JPLAW_INTEGRATION=1 make check
+python -m jplaw.source --asof 2026-12-08 --history
+python -m jplaw.snapshot --asof 2026-12-08 --verify
+python -m jplaw.cert_audit
+python -m jplaw.sample --labels evidence/citation-labels.json
+```
+
+The archive and API are mutable upstream. For exact reproduction use the original files under `data/` and verify their SHA-256 hashes against [the source manifest](evidence/source-manifest.json). The preserved source bundle extracts directly into `data/` with `tar --zstd -xf <bundle> -C data`. A fresh download may yield a different catalog or edition with the same calendar date. Run acquisition against a fresh data directory to observe changes, then choose that directory with `--data` on acquisition, index, audit, snapshot and reporting commands. Persistent API files allow the synchronizer to resume. A different archive fingerprint invalidates archived projection rows. Unchanged API response hashes and an unchanged archive avoid reparsing. Revision projections and analyses publish in SQLite transactions. Run one writer for each database and data directory at a time.
+
+`make proof` builds Lean and checks the modules. Use `python -m jplaw.prove --replay` for clean trust-zero replay even when a local success log already exists. `python -m jplaw.changes` derives structural diffs and delegation leads in `data/derived/`. Read findings in [the standalone explorer (up to 200 per class)](evidence/findings.html), [JSONL](evidence/findings.jsonl) or by SQL. For the complete index, query with `python -m jplaw.query --text 無線設備 --proved` or SQL. No service is required.
+
+```sql
+SELECT f.class, f.grade, f.revision, f.path, f.certificate, f.evidence
+FROM finding AS f
+JOIN revision AS r ON r.id = f.revision
+WHERE r.law = '129AC0000000089'
+ORDER BY f.grade, f.class, f.path;
+```
+
+## Source to evidence
+
+1. **Acquisition.** The bulk ZIP manifest and XML names must be bijective. API offset pages are retained and validated. Exact API revision XML is acquired for IDs absent from the bulk archive. Raw source bytes, SHA-256, archive member or API URL, and XML paths identify every evidence item. The history sync stores revision metadata separately. The Gazette, attachments, historical bodies outside the acquired inventories, and court judgments require separate acquisition.
+2. **Projection.** The index stores every sentence and addressable XML element with scope, nesting, numbering, edition identifier, quoted-amendment context and inherited Delete/Hide. XML files remain byte-exact. Sentence text omits ruby pronunciation and uses the base wording in document order. Offsets are Unicode code-point offsets into that projection. Table rows, amendments and supplementary blocks retain their paths. Historical and current identities are separate. An Expat audit independently verifies the source hashes, XML paths, text and flags.
+3. **Analysis.** Indexed SQLite joins and per-worker edition caches support lookup at scale. The grammar recognizes explicit Japanese ordinals, qualified law numbers or known titles, and a subset of relatives. Direct paragraph/item lookup excludes table-local numbering namespaces. Ambiguous antecedents, extension ranges, generic delegated-law references, quotation, title ambiguity, supplementary scopes, and historical substitution contexts get explicit unresolved states. The API inventory supplies a coarse as-of context. The resolver cannot decide provision-by-provision transition rules.
+4. **Evidence.** The grades are `xml-structure`, `citation-review` and `semantic-review`. A distinct certificate field shows whether Lean proved an encoded proposition. Results can repeat across revisions of the same instrument. An ordinal missing in a selected index is a candidate citation defect because the real antecedent, supplementary scope, historical edition, or an amendment under discussion may differ from the extraction. `signal` records lexical leads with source spans. `reference` retains every result, including outcomes omitted from the findings table.
+5. **Formal semantics.** [The Lean model](JPVerify/Core.lean) gives separately typed duties, prohibitions, permissions, rights and powers. Each rule has an actor, action, half-open validity window, Boolean scope, exception conditions, and explicit precedence edges. Rules apply in a specified higher-first order and defeated rules cannot override others. Contradiction is opposition between effective duties with the same actor and action at a common supplied world. Unreachability and redundancy range over the supplied finite worlds. The [review importer](jplaw/review.py) validates cited text spans and source hashes. It requires reviewer, assumptions, finite-domain description, interpretation rationale and explicit precedence rationale. A finite list of worlds can witness a conflict, while universal legal conclusions require a separate argument that the domain is adequate.
+
+## Proof boundary
+
+Certificates use Lean's kernel reduction and `decide` at trust level zero. No external solver, runtime decision procedure, unfinished proof, added axiom or privileged builtin is used to certify results. The proof policy admits no axiom dependencies except Lean's standard propositional extensionality if needed by the integer inequality theorem. Each theorem is inspected with `#print axioms`. Default absence certification requires an explicit law number or explicit same-law phrase. Title-only candidates remain review items. An optional replay can certify their conditional index claims with `--all-citation-claims`. Independent parsing in `jplaw.cert_audit` checks raw citation spans, full encoded absence indexes and XML structural premises. The archived manifest identifies each proof by content hash and finding ID. The upstream XML edition, the compiler's source interpretation and the completeness of a reviewed model are evidence and assumptions outside the Lean kernel.
+
+The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
+
+## Data operations and coverage limits
+
+- The schema stores searchable text and metadata with revision transactions. Parsing and analysis use bounded parallel workers. Lean module shards can be replayed independently. The database and generated logs can be removed and reconstructed from a preserved source manifest.
+- A long identical rerun reuses revision-level commits. Changes to citation grammar or available editions invalidate prior analyses because title lookup and cross-law conclusions can change globally. Per-edge invalidation and incremental proof dependency tracking have not been benchmarked.
+- Unsupported legal interpretation includes generic or nested aliases, complex ranges and enumerations, appendix references, amendment formula substitution, temporal savings, enacted but not published text, court construction, implied repeal, delegated discretion, competing canons and unbounded predicates. The pipeline exposes relevant lexical cues and conservative unresolved outcomes. It does not exhaustively enumerate the unparsed expressions in those classes.
+- Revision XML includes dated and scheduled versions, and metadata distinguishes repeal and continued effect. Static structure, revision metadata and token-level temporal review cover separate questions. Actual transition rules by case are outside the automatic checker.
+- Human oracles for defect precision and recall, normative scope, and statutory priority require reviewers with legal expertise and independent adjudication. The included held-out citation sample measures extraction only within its sampled strata.

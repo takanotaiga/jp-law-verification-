@@ -1,0 +1,109 @@
+import os
+from pathlib import Path
+import shutil
+import sqlite3
+import tempfile
+import unittest
+import zipfile
+
+from jplaw.audit import independent
+from jplaw.cite import Titles, citations, key, legal_address_node, number
+from jplaw.index import parse
+from jplaw.prove import check
+from jplaw.semantic import signals
+from jplaw.source import manifest
+
+
+class GrammarTests(unittest.TestCase):
+    def test_numerals(self):
+        self.assertEqual(number("百二十六"), "126")
+        self.assertEqual(number("二万三千五"), "23005")
+        self.assertEqual(key("１４", "の二ノ三"), "14_2_3")
+
+    def test_explicit_number_and_local_context(self):
+        text = "会社法（平成十七年法律第八十六号）第二十三条第二項及び第三項。"
+        found = list(citations(text, Titles(["会社法"])))
+        self.assertEqual(len(found), 2)
+        self.assertEqual((found[0].article, found[0].paragraph), ("23", "2"))
+        self.assertEqual(found[0].law, "平成十七年法律第八十六号")
+        self.assertTrue(found[1].inherited)
+        for item in found:
+            self.assertEqual(text[item.start:item.end], item.quote)
+
+    def test_overlap_does_not_duplicate_start(self):
+        items = list(citations("第十条第一項第十二号の規定及び第二条", Titles(["第一項第十二号の規定及び"])))
+        self.assertEqual(len({i.start for i in items}), len(items))
+        self.assertTrue(all(a.end <= b.start for a, b in zip(items, items[1:])))
+
+    def test_references_after_external_citation_are_quarantined(self):
+        items = list(citations("民法第六条の規定にかかわらず、第七条を準用する。", Titles(["民法"])))
+        self.assertEqual(items[0].law, "民法")
+        self.assertTrue(items[1].inherited)
+
+    def test_old_numeral_and_generic_authority(self):
+        items = list(citations("法第二条ノ二の規定", Titles([])))
+        self.assertEqual(items[0].article, "2_2")
+        self.assertTrue(items[0].inherited)
+
+    def test_decimal_regression_from_marine_equipment_rules(self):
+        self.assertNotIn("numeric-interval", signals("一・五時間以上三時間未満"))
+        self.assertNotIn("numeric-interval", signals("一・五個以上三個未満"))
+        self.assertEqual(signals("三人以上五人未満")["numeric-interval"][0][3:], [3, 4])
+
+    def test_nested_table_numbering_has_its_own_namespace(self):
+        scope = "/Law[1]/LawBody[1]/MainProvision[1]"
+        item = "/Chapter[3]/Article[2]/Paragraph[1]/Item[2]"
+        table_item = "/Chapter[3]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[2]/Paragraph[1]/Item[2]"
+        self.assertTrue(legal_address_node(scope + item, scope, "Item"))
+        self.assertFalse(legal_address_node(scope + table_item, scope, "Item"))
+
+    def test_dtd_rejected_by_both_parsers(self):
+        raw = b'<!DOCTYPE Law [<!ENTITY e "untrusted">]><Law><LawBody>&e;</LawBody></Law>'
+        with self.assertRaises(ValueError):
+            independent(raw)
+        with self.assertRaises(ValueError):
+            parse(raw, "321CONSTITUTION_19470503_000000000000000", "bulk", "fixture", {})
+
+
+@unittest.skipUnless(shutil.which("lean") and Path(".lake/build/lib/lean/JPVerify/Core.olean").exists(),
+                     "Build Lean and activate the pinned toolchain")
+class ProofTests(unittest.TestCase):
+    def test_mutations_fail_kernel_replay(self):
+        cert = "e" * 64
+        with tempfile.TemporaryDirectory() as folder:
+            file = Path(folder) / "Mutation.lean"
+            header = "import JPVerify.Core\nopen JPVerify\n"
+            tail = f"\n#print axioms cert_{cert}\n"
+            conditions = [
+                ("descending [12, 2] [11, 7]", True),
+                ("descending [11, 2] [12, 7]", False),
+                ('duplicateAddress ["a"] ["a"] "path1" "path2"', True),
+                ('duplicateAddress ["a"] ["a"] "path1" "path1"', False),
+                ('(["2"] : Address) ≠ ["2"]', False),
+                ('!(["15", "23"].contains "22") = true', True),
+                ('!(["15", "22", "23"].contains "22") = true', False),
+            ]
+            for predicate, expected in conditions:
+                with self.subTest(predicate=predicate):
+                    file.write_text(header + f"theorem cert_{cert} : {predicate} := by decide" + tail)
+                    result, output = check(file, [cert], timeout=15)
+                    self.assertEqual(result, expected, output)
+
+
+@unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "Requires acquired official corpus")
+class OfficialCorpusTests(unittest.TestCase):
+    def test_japanese_constitution_from_official_bytes(self):
+        with zipfile.ZipFile("data/bulk.zip") as archive:
+            members, inventory = manifest(archive)
+            revision = "321CONSTITUTION_19470503_000000000000000"
+            raw = archive.read(members[revision])
+            _, nodes, sentences = parse(raw, revision, "bulk", members[revision], inventory[revision])
+        self.assertEqual(len([r for r in nodes if r[4] == "Article"]), 103)
+        self.assertTrue(any("国会は、国権の最高機関" in row[-1] for row in sentences))
+        self.assertEqual(independent(raw)[2], {row[1]: row[-1] for row in sentences})
+
+    def test_snapshot_inventory(self):
+        with sqlite3.connect("file:data/law.db?mode=ro", uri=True) as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM ingestion_error").fetchone()[0], 0)
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM inventory WHERE revision NOT IN "
+                                        "(SELECT id FROM revision)").fetchone()[0], 0)

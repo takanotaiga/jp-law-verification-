@@ -1,0 +1,494 @@
+{
+  "counts": {
+    "fn": 1,
+    "fp": 0,
+    "tp": 42
+  },
+  "descriptive_precision": 1.0,
+  "descriptive_recall": 0.9767441860465116,
+  "method": "Single-reader annotation of numbered citations and a directly named act, drawn from text before inspecting outputs for these rows. Stratified, short sentences only. Raw pooled rates are sample descriptions and have no corpus-wide interpretation.",
+  "rows": {
+    "anchor-01": {
+      "extras": [],
+      "matched": 1,
+      "missing": [],
+      "recognized": [
+        [
+          17,
+          19,
+          "附則",
+          "historical-or-substitution-context"
+        ]
+      ]
+    },
+    "anchor-02": {
+      "extras": [],
+      "matched": 3,
+      "missing": [],
+      "recognized": [
+        [
+          19,
+          22,
+          "第一項",
+          "address-resolved"
+        ],
+        [
+          32,
+          35,
+          "第一項",
+          "address-resolved"
+        ],
+        [
+          37,
+          40,
+          "第三項",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "anchor-03": {
+      "extras": [],
+      "matched": 2,
+      "missing": [],
+      "recognized": [
+        [
+          0,
+          2,
+          "前項",
+          "address-resolved"
+        ],
+        [
+          12,
+          23,
+          "第百五十七条の六第五項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "anchor-04": {
+      "extras": [],
+      "matched": 2,
+      "missing": [],
+      "recognized": [
+        [
+          8,
+          10,
+          "前項",
+          "address-resolved"
+        ],
+        [
+          30,
+          38,
+          "第四十五条第一項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "anchor-05": {
+      "extras": [],
+      "matched": 1,
+      "missing": [],
+      "recognized": [
+        [
+          0,
+          10,
+          "道路運送車両法第三条",
+          "address-resolved"
+        ]
+      ]
+    },
+    "anchor-06": {
+      "extras": [],
+      "matched": 2,
+      "missing": [],
+      "recognized": [
+        [
+          27,
+          37,
+          "第四十六条の六第二項",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          40,
+          43,
+          "第九号",
+          "address-absent"
+        ]
+      ]
+    },
+    "anchor-07": {
+      "extras": [],
+      "matched": 2,
+      "missing": [],
+      "recognized": [
+        [
+          0,
+          10,
+          "厚生年金保険法第九条",
+          "address-resolved"
+        ],
+        [
+          12,
+          18,
+          "第十条第一項",
+          "supplement-context-unresolved"
+        ]
+      ]
+    },
+    "anchor-08": {
+      "extras": [],
+      "matched": 1,
+      "missing": [],
+      "recognized": [
+        [
+          1,
+          11,
+          "第二十八条の二第一項",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "anchor-09": {
+      "extras": [],
+      "matched": 4,
+      "missing": [],
+      "recognized": [
+        [
+          2,
+          10,
+          "第四十五条第一項",
+          "historical-or-substitution-context"
+        ],
+        [
+          13,
+          16,
+          "第一号",
+          "historical-or-substitution-context"
+        ],
+        [
+          46,
+          48,
+          "同項",
+          "historical-or-substitution-context"
+        ],
+        [
+          83,
+          91,
+          "第四十五条第一項",
+          "historical-or-substitution-context"
+        ]
+      ]
+    },
+    "anchor-10": {
+      "extras": [],
+      "matched": 1,
+      "missing": [],
+      "recognized": [
+        [
+          7,
+          21,
+          "大正十年農商務省令第四十二号",
+          "law-unknown"
+        ]
+      ]
+    },
+    "anchor-11": {
+      "extras": [],
+      "matched": 3,
+      "missing": [],
+      "recognized": [
+        [
+          9,
+          14,
+          "前項第三号",
+          "historical-or-substitution-context"
+        ],
+        [
+          15,
+          18,
+          "第四号",
+          "historical-or-substitution-context"
+        ],
+        [
+          20,
+          23,
+          "第五号",
+          "historical-or-substitution-context"
+        ]
+      ]
+    },
+    "anchor-12": {
+      "extras": [],
+      "matched": 1,
+      "missing": [],
+      "recognized": [
+        [
+          0,
+          5,
+          "前項第六号",
+          "address-resolved"
+        ]
+      ]
+    },
+    "anchor-13": {
+      "extras": [],
+      "matched": 1,
+      "missing": [],
+      "recognized": [
+        [
+          0,
+          2,
+          "前項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "anchor-14": {
+      "extras": [],
+      "matched": 1,
+      "missing": [],
+      "recognized": [
+        [
+          0,
+          15,
+          "銀行法第五十二条の四十七第一項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "anchor-15": {
+      "extras": [],
+      "matched": 1,
+      "missing": [],
+      "recognized": [
+        [
+          1,
+          8,
+          "第十二条第一項",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "anchor-16": {
+      "extras": [],
+      "matched": 2,
+      "missing": [],
+      "recognized": [
+        [
+          1,
+          9,
+          "第四条の二第一項",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          40,
+          48,
+          "第四条の四第二項",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "anchor-17": {
+      "extras": [],
+      "matched": 1,
+      "missing": [],
+      "recognized": [
+        [
+          22,
+          36,
+          "平成十一年郵政省令第三十八号",
+          "law-unknown"
+        ]
+      ]
+    },
+    "anchor-18": {
+      "extras": [],
+      "matched": 1,
+      "missing": [],
+      "recognized": [
+        [
+          0,
+          3,
+          "第一項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "anchor-19": {
+      "extras": [],
+      "matched": 4,
+      "missing": [],
+      "recognized": [
+        [
+          0,
+          16,
+          "第四十条の三の三第二十二項第一号",
+          "address-absent"
+        ],
+        [
+          18,
+          21,
+          "第二号",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          22,
+          27,
+          "第二十三項",
+          "address-absent"
+        ],
+        [
+          30,
+          35,
+          "第二十五項",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "anchor-20": {
+      "extras": [],
+      "matched": 2,
+      "missing": [],
+      "recognized": [
+        [
+          0,
+          3,
+          "第九条",
+          "address-resolved"
+        ],
+        [
+          5,
+          7,
+          "前条",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "anchor-21": {
+      "extras": [],
+      "matched": 3,
+      "missing": [],
+      "recognized": [
+        [
+          1,
+          12,
+          "第百十四条第一項第五号",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          33,
+          44,
+          "第百十二条第二項第五号",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          50,
+          52,
+          "同号",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "anchor-22": {
+      "extras": [],
+      "matched": 1,
+      "missing": [],
+      "recognized": [
+        [
+          1,
+          11,
+          "第百十条第二項第四号",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "anchor-23": {
+      "extras": [],
+      "matched": 1,
+      "missing": [],
+      "recognized": [
+        [
+          1,
+          4,
+          "第四条",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "anchor-24": {
+      "extras": [],
+      "matched": 1,
+      "missing": [],
+      "recognized": [
+        [
+          14,
+          45,
+          "特定障害者に対する特別障害給付金の支給に関する法律第三条第一項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "other-01": {
+      "extras": [],
+      "matched": 0,
+      "missing": [],
+      "recognized": []
+    },
+    "other-02": {
+      "extras": [],
+      "matched": 0,
+      "missing": [],
+      "recognized": []
+    },
+    "other-03": {
+      "extras": [],
+      "matched": 0,
+      "missing": [],
+      "recognized": []
+    },
+    "other-04": {
+      "extras": [],
+      "matched": 0,
+      "missing": [
+        "行政不服審査法"
+      ],
+      "recognized": []
+    },
+    "other-05": {
+      "extras": [],
+      "matched": 0,
+      "missing": [],
+      "recognized": []
+    },
+    "other-06": {
+      "extras": [],
+      "matched": 0,
+      "missing": [],
+      "recognized": []
+    },
+    "other-07": {
+      "extras": [],
+      "matched": 0,
+      "missing": [],
+      "recognized": []
+    },
+    "other-08": {
+      "extras": [],
+      "matched": 0,
+      "missing": [],
+      "recognized": []
+    }
+  },
+  "strata": {
+    "anchor": {
+      "fn": 0,
+      "fp": 0,
+      "tp": 42
+    },
+    "other": {
+      "fn": 1,
+      "fp": 0,
+      "tp": 0
+    }
+  }
+}

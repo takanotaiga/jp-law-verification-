@@ -1,0 +1,211 @@
+"""Conservative Japanese citation grammar and auditable resolution states."""
+from collections import defaultdict
+from dataclasses import dataclass
+import re
+
+NUM = r"[〇零一二三四五六七八九十百千万億壱弐参拾0-9０-９]+"
+DIGITS = dict(zip("〇一二三四五六七八九", range(10)))
+DIGITS.update(zip("零壱弐参", (0, 1, 2, 3)))
+UNITS = {"十": 10, "拾": 10, "百": 100, "千": 1000}
+LARGE = {"万": 10_000, "億": 100_000_000}
+WIDTH = str.maketrans("０１２３４５６７８９", "0123456789")
+
+
+def number(text):
+    total, section, digits = 0, 0, ""
+    for char in text.translate(WIDTH):
+        if char in DIGITS or char in "0123456789":
+            digits += str(DIGITS[char]) if char in DIGITS else char
+        elif char in UNITS:
+            section += int(digits or "1") * UNITS[char]
+            digits = ""
+        elif char in LARGE:
+            section += int(digits or "0")
+            total += (section or 1) * LARGE[char]
+            section, digits = 0, ""
+        else:
+            raise ValueError(f"Unrecognized numeral {text!r}")
+    return str(total + section + int(digits or "0"))
+
+
+def key(base, suffix=""):
+    return "_".join([number(base), *(number(n) for n in re.split("[のノ]", suffix) if n)])
+
+
+def normalized_law_number(text):
+    return re.sub(NUM, lambda m: number(m[0]), text)
+
+
+ERA = r"(?:明治|大正|昭和|平成|令和)"
+LAWTYPE = r"(?:(?:[一-龯ぁ-んァ-ヶ・]{0,42})省令|法律|政令|勅令|太政官(?:布告|達)|内閣府令|府令|(?:[一-龯ぁ-んァ-ヶ・]{0,42})規則|(?:[一-龯ぁ-んァ-ヶ・]{0,42})命令)"
+LAWNUM = rf"{ERA}(?:元|{NUM})年(?:{LAWTYPE}第{NUM}号|憲法)"
+CITE = re.compile(
+    rf"(?:(?P<law>{LAWNUM})(?:[）)])?(?=附則|付則|第)|"
+    r"(?P<law_relative>この法律|この政令|この省令|この府令|この命令|この規則|同法|同令|同規則))?"
+    r"(?P<suppl>附則|付則)?(?:の)?"
+    rf"(?:(?:第(?P<article>{NUM})条(?P<suffix>(?:[のノ]{NUM})*))|(?P<relative>前条|次条|同条))?"
+    rf"(?:(?:第(?P<para>{NUM})項)|(?P<relative_para>前項|次項|同項))?"
+    rf"(?:(?:第(?P<item>{NUM})号(?P<item_suffix>(?:[のノ]{NUM})*))|(?P<relative_item>前号|次号|同号))?"
+)
+# Search only at a real anchor. This avoids scanning every character with an empty match.
+ANCHOR = re.compile(r"明治|大正|昭和|平成|令和|この(?:法律|政令|省令|府令|命令|規則)|同(?:法|令|規則|条|項|号)|[附付]則|第|[前次][条項号]")
+LAW_ONLY = re.compile(LAWNUM)
+RANGE = re.compile(r"(?:から|ないし|乃至|若しくは|又は|及び|並びに|[～〜―・])$")
+QUALIFIER = re.compile(r"(?:に規定する|に基づく|による|の規定|に定める|を準用)")
+EDITION_CUE = re.compile(
+    r"従前|改正前|改正後|旧法|新法|改正規定|改める規定|改正する規定|"
+    r"なおその効力|なお、その効力|施行前|読替|読み替"
+)
+GENERIC = re.compile(r"(?:法|令|条例|別表|別記|様式|付表|附表|規則)[のノ]?$")
+
+
+@dataclass(frozen=True)
+class Citation:
+    start: int
+    end: int
+    quote: str
+    kind: str
+    law: str = ""
+    article: str = ""
+    paragraph: str = ""
+    item: str = ""
+    supplement: bool = False
+    relative: str = ""
+    inherited: bool = False
+
+
+def citations(text, titles):
+    end = 0
+    external_seen = False
+    for anchor in ANCHOR.finditer(text):
+        start = anchor.start()
+        if start < end:
+            continue
+        match = CITE.match(text, start)
+        if not match or match.end() == start:
+            standalone = LAW_ONLY.match(text, start)
+            if standalone:
+                end = standalone.end()
+                external_seen = True
+                yield Citation(start, end, text[start:end], "law-number", law=standalone[0])
+            continue
+        g = match.groupdict(default="")
+        parts = [g[k] for k in ("article", "relative", "para", "relative_para", "item", "relative_item")]
+        if not any(parts) and not g["suppl"]:
+            continue
+        relative = g["relative"] or g["relative_para"] or g["relative_item"]
+        law = g["law"] or g["law_relative"]
+        title = ""
+        if not law:
+            title = titles.suffix(text, start)
+        if title and start - len(title) >= end:
+            start -= len(title)
+            law = title
+        end = match.end()
+        if g["item"] and not any(parts[:4]) and LAW_ONLY.fullmatch(text[max(0, start-70):end]):
+            continue
+        left_context = text[max(0, start-12):start]
+        inherited = bool(RANGE.search(left_context))
+        if not law:
+            inherited |= external_seen or bool(GENERIC.search(left_context))
+        elif not law.startswith("この"):
+            external_seen = True
+        if g["item"] and not any(parts[:4]) and text[end:].startswith(("施行日", "様式")):
+            inherited = True
+        if start and text[start-1] in "上下" and not law:
+            inherited = True
+        kind = "absolute" if not relative else "relative"
+        if law:
+            kind = "qualified" if not relative else "qualified-relative"
+        yield Citation(start, end, text[start:end], kind, law,
+                       key(g["article"], g["suffix"]) if g["article"] else "",
+                       number(g["para"]) if g["para"] else "",
+                       key(g["item"], g["item_suffix"]) if g["item"] else "",
+                       bool(g["suppl"]), relative, inherited)
+
+
+class Titles:
+    def __init__(self, values):
+        self.tree = {}
+        for title in values:
+            if len(title) < 2:
+                continue
+            node = self.tree
+            for char in reversed(title):
+                node = node.setdefault(char, {})
+            node[""] = title
+
+    def suffix(self, text, offset):
+        node, longest = self.tree, ""
+        for i in range(offset-1, -1, -1):
+            node = node.get(text[i])
+            if node is None:
+                break
+            longest = node.get("", longest)
+        return longest
+
+
+CONSOLIDATED_CONTAINERS = {"MainProvision", "SupplProvision", "Part", "Chapter",
+                           "Section", "Subsection", "Division"}
+
+
+def legal_address_node(path, scope, kind):
+    if not scope.startswith(("/Law[1]/LawBody[1]/MainProvision[", "/Law[1]/LawBody[1]/SupplProvision[")):
+        return False
+    suffix = path[len(scope):]
+    if not suffix.startswith("/"):
+        return False
+    names = [part.split("[", 1)[0] for part in suffix[1:].split("/")]
+    leaf_count = 1
+    if kind == "Item":
+        if len(names) < 2 or names[-2] != "Paragraph":
+            return False
+        leaf_count += 1
+    if (kind == "Paragraph" or kind == "Item") and len(names) > leaf_count and names[-leaf_count-1] == "Article":
+        leaf_count += 1
+    return all(name in CONSOLIDATED_CONTAINERS for name in names[:-leaf_count])
+
+
+class Edition:
+    def __init__(self, rows):
+        self.targets = defaultdict(list)
+        self.paths = {}
+        self.main = ""
+        self.supplements = []
+        for path, parent, scope, kind, num, title, deleted, hidden, quoted, article, para in rows:
+            self.paths[path] = (kind, num, title, scope, deleted, hidden, quoted)
+            if quoted:
+                continue
+            if kind == "MainProvision":
+                self.main = path
+            if kind == "SupplProvision":
+                self.supplements.append(path)
+            if kind not in {"Article", "Paragraph", "Item"} or not legal_address_node(path, scope, kind):
+                continue
+            if kind == "Article":
+                address = (scope, num, "", "")
+            elif kind == "Paragraph":
+                address = (scope, article, num, "")
+            elif kind == "Item":
+                address = (scope, article, para, num)
+            if num:
+                self.targets[address].append((path, deleted, hidden))
+
+    def relative(self, scope, kind, article, current, direction):
+        address = (scope, current, "", "") if kind == "Article" else (scope, article, current, "")
+        matches = self.targets.get(address, [])
+        if len(matches) != 1:
+            return ""
+        path = matches[0][0]
+        prefix, position = path.rsplit("[", 1)
+        target_path = f"{prefix}[{int(position[:-1]) + direction}]"
+        if target_path not in self.paths:
+            return ""
+        target_kind, num, _, _, _, _, quoted = self.paths[target_path]
+        return num if target_kind == kind and not quoted else ""
+
+
+def xml_order(number_text):
+    if re.fullmatch(r"[0-9]+(?:_[0-9]+)*", number_text):
+        return tuple(map(int, number_text.split("_")))
+    return ()

@@ -1,0 +1,6 @@
+name = "JPVerify"
+version = "0.1.0"
+defaultTargets = ["JPVerify"]
+
+[[lean_lib]]
+name = "JPVerify"
