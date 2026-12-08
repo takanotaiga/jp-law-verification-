@@ -1,0 +1,54 @@
+{
+  "clauses": [
+    {
+      "address": [
+        "918",
+        "2",
+        ""
+      ],
+      "reading": "direct",
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[1]/Article[4]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "text": "家庭裁判所は、利害関係人又は検察官の請求によって、いつでも、相続財産の保存に必要な処分を命ずることができる。"
+    },
+    {
+      "address": [
+        "926",
+        "2",
+        ""
+      ],
+      "reading": "incorporates Article 918(2)",
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "text": "第六百四十五条、第六百四十六条、第六百五十条第一項及び第二項並びに第九百十八条第二項及び第三項の規定は、前項の場合について準用する。"
+    },
+    {
+      "address": [
+        "936",
+        "3",
+        ""
+      ],
+      "reading": "incorporates the range beginning at Article 926",
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[15]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "text": "第九百二十六条から前条までの規定は、第一項の相続財産の管理人について準用する。"
+    },
+    {
+      "address": [
+        "940",
+        "2",
+        ""
+      ],
+      "reading": "incorporates Article 918(2)",
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[3]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "text": "第六百四十五条、第六百四十六条、第六百五十条第一項及び第二項並びに第九百十八条第二項及び第三項の規定は、前項の場合について準用する。"
+    }
+  ],
+  "model": "JPVerify/CivilTransition.lean",
+  "model_sha256": "aa08bd7572a0ae25f6de10c3a8726f6355ecc4fd47d13f55352d97b5b36b10a8",
+  "source": {
+    "date": "2023-03-31",
+    "law": "129AC0000000089",
+    "revision": "129AC0000000089_20221216_504AC0000000102",
+    "sha256": "47bbb6d396945561dc35943bd1f7fb5cf779c3d3d68a65a8c6d48adef6990cdb"
+  },
+  "status": "Manually identified enumerated incorporation routes; independent legal review pending.",
+  "supplementary_binding": "evidence/civil-disposition-model-binding.json"
+}

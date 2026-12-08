@@ -75,4 +75,40 @@ theorem priorDispositionAndFinalApplication (commencement event observation judg
   exact ⟨(dispositionBoundary commencement event observation).mpr ⟨before, after⟩,
     by simp [classify, before, after, priorFinality]⟩
 
+/-- Each chain lists its expressly cited route to former Civil Code Article 918(2). -/
+def formerBasisRoutes : List (List (Nat × Nat)) :=
+  [[(918, 2)], [(926, 2), (918, 2)], [(936, 3), (926, 2), (918, 2)],
+   [(940, 2), (918, 2)]]
+
+inductive BasisEvidence where
+  | identified (chain : List (Nat × Nat))
+  | unknown
+  deriving DecidableEq, Repr
+
+inductive BasisResult (α : Type) where
+  | checked (result : α)
+  | outsideListedBasis
+  | needsBasisEvidence
+  deriving DecidableEq, Repr
+
+/-- The caller supplies a complete identified chain or records that it is unknown. -/
+def withBasis (evidence : BasisEvidence) (result : α) : BasisResult α :=
+  match evidence with
+  | .unknown => .needsBasisEvidence
+  | .identified chain =>
+    if formerBasisRoutes.contains chain then .checked result else .outsideListedBasis
+
+theorem checkedBasis (chain : List (Nat × Nat)) (result : α) :
+    withBasis (.identified chain) result = .checked result ↔ formerBasisRoutes.contains chain = true := by
+  change (if formerBasisRoutes.contains chain then
+    BasisResult.checked result else BasisResult.outsideListedBasis) = .checked result ↔ _
+  split
+  · rename_i listed
+    exact ⟨fun _ => listed, fun _ => rfl⟩
+  · rename_i unlisted
+    exact ⟨fun impossible => BasisResult.noConfusion impossible, fun listed => (unlisted listed).elim⟩
+
+theorem absentBasis (result : α) :
+    withBasis .unknown result = .needsBasisEvidence := rfl
+
 end JPVerify.CivilTransition

@@ -26,6 +26,7 @@ audit:
 	$(PYTHON) -m jplaw.cert_audit
 	$(PYTHON) -m jplaw.model_binding evidence/civil-transition-model-binding.json
 	$(PYTHON) -m jplaw.model_binding evidence/civil-disposition-model-binding.json
+	$(PYTHON) -m jplaw.basis_binding evidence/civil-former-basis-binding.json
 
 report:
 	$(PYTHON) -m jplaw.changes
