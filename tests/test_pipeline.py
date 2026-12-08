@@ -21,7 +21,8 @@ from jplaw.history_crossrefs import compare_reports
 from jplaw.history_evaluation import evaluation_dates
 from jplaw.history_lookup import date_candidates
 from jplaw.history_target_refresh import subset as select_target_citations
-from jplaw.history_text import citation_priority, read_history_body
+from jplaw.history_text import (acquisition_order, citation_priority, read_history_body,
+                                unresolved_coverage)
 from jplaw.index import parse
 from jplaw.model_binding import verify, verify_file
 from jplaw.prove import check
@@ -54,6 +55,20 @@ class AcquisitionTests(unittest.TestCase):
 
 
 class HistoricalEditionTests(unittest.TestCase):
+    def test_acquisition_order_avoids_redundant_candidates(self):
+        def target(revision, status="body-unavailable"):
+            return {"revision": revision, "status": status}
+        report = {"references": [
+            {"targets": [target("a"), target("b")]},
+            {"targets": [target("a"), target("b")]},
+            {"targets": [target("c")]},
+            {"targets": [target("d"), target("local", "address-present")]},
+        ]}
+        frequencies = {"a": 2, "b": 2, "c": 1, "d": 1}
+        coverage = unresolved_coverage(report)
+        self.assertEqual(acquisition_order(frequencies, frequencies, None, 2), ["a", "b"])
+        self.assertEqual(acquisition_order(frequencies, frequencies, coverage, 2), ["a", "c"])
+
     def test_target_refresh_subset_uses_exclusive_date_floor(self):
         targets = [{"status": "body-unavailable"}]
         prior = {"asof": "2017-03-31", "targets": targets}

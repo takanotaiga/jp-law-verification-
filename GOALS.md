@@ -155,3 +155,11 @@ e-Gov の民法時点指定本文では、2023年3月31日版に第918条第2項
 追加取得した本文だけを対象に、既存レポートの候補と引用を維持して再照合する `history_target_refresh` を実装した。本番・独立パーサーで対象パスを比較する。既存レポート全体にも適用し、未取得だった55組で対象条項を確認した。今回の全体再照合は約1.1秒。対象更新の再現は `python -m jplaw.history_target_refresh --report data/historical-cross-references-after-priority.json --before 2017-04-01 --output evidence/historical-crossrefs-before-asof-floor.json`。`--queue-only` は選定した引用を取得用レポートとして保存する。 [対応開始日前の照合](evidence/historical-crossrefs-before-asof-floor.json) · [全体の再照合結果](evidence/history-target-refresh-summary.json)
 
 Lean 証明書の再検査を含む統合テスト24件が通過した。
+
+## 未確認の引用を優先した取得
+
+既に対象条項を確認できている引用は優先度の計算から外し、候補版を追加するたびに、他の候補版と重なる未確認引用を差し引く。32版の取得枠では、この方法が未確認209引用を含む版を選び、延べ引用件数順は199引用を含む版を選ぶと推計した。両方式で30版が共通。今回取得した32版はすべて取得・構造監査に成功し、新たに209引用で少なくとも一つの候補版に対象条項を確認した。延べ引用件数順の199件は取得前に算出した見込み値で、別バッチの実測値ではない。
+
+再現は保存した取得前レポートを用いて `python -m jplaw.history_text --all --citation-report data/historical-crossrefs-before-first-confirmation.json --prioritize-unconfirmed --batch-size 32 --output evidence/history-first-confirmation-batch.json`。取得後に同じレポートを `jplaw.history_target_refresh` に渡して比較する。 [比較結果](evidence/history-first-confirmation-evaluation.json) · [独立構造監査](evidence/history-first-confirmation-audit.json)
+
+Lean 証明書の再検査を含む統合テスト25件が通過した。

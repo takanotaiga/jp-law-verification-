@@ -1,0 +1,22 @@
+{
+  "baseline_sha256": "a053cc16fe9682e6ecd13e938e72a22fe400569e93985e3008633b78f87d802b",
+  "comparison": {
+    "after": {
+      "address-present": 1151,
+      "body-unavailable": 1663
+    },
+    "before": {
+      "address-present": 942,
+      "body-unavailable": 1872
+    },
+    "changed_pairs": {
+      "body-unavailable -> address-present": 209
+    },
+    "citations": 2400,
+    "citations_newly_present_in_at_least_one_candidate": 209
+  },
+  "editions_per_strategy": 32,
+  "frequency_predicted_distinct_citations": 199,
+  "priority_predicted_distinct_citations": 209,
+  "same_choice_count": 30
+}
