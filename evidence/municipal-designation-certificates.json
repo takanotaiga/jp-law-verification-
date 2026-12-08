@@ -1,0 +1,704 @@
+{
+  "bindings": {
+    "0236df29843064b683bb221160d6417611e68ad2d71fd809cf5814c8bbbbf630": {
+      "kind": "designation-necessary",
+      "minimum": 500000,
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revisions": [
+        "322AC0000000067_20170401_427AC0000000050",
+        "322AC0000000067_20170401_428AC0000000021",
+        "322AC0000000067_20170401_428AC0000000039",
+        "322AC0000000067_20170401_429AC0000000004"
+      ],
+      "statute": "322AC0000000067"
+    },
+    "066454143b7e7cc8bd0616dd19991255e3d4bcb82da2f27f5eef8bcb93336497": {
+      "citation_dates": [
+        "2015-04-01",
+        "2016-04-01"
+      ],
+      "commencement_anchor": "DA00316",
+      "item": "9_2",
+      "kind": "enacted-item-change-date-by-citation",
+      "publication": "06e308a4df7a6e00cfe08bcbca3320a3cf372fe9696c690db7d06a6da6b8e4a8"
+    },
+    "1338dd29c9259d35eb4d24359b1ccf79fb6ffd052d66fa90320069c1ffd9aa98": {
+      "cells": [
+        "B1342",
+        "F1342",
+        "H1342",
+        "I1342"
+      ],
+      "kind": "threshold-met-in-census-and-city-absent-from-order",
+      "name": "姫路市",
+      "order": "331CO0000000254_20120401_423CO0000000323",
+      "workbook": "d0dc1aa69753f01b49ef9cccc454fd7664cf8a32d0779421dbe89fd622268021"
+    },
+    "13ca6165b0e15ef9cb926838274095d618d15e951e2d9b5b4251ab178310d419": {
+      "count": 81,
+      "kind": "complete-world-oracle",
+      "minimum": 500000,
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revisions": [
+        "322AC0000000067_20170401_427AC0000000050",
+        "322AC0000000067_20170401_428AC0000000021",
+        "322AC0000000067_20170401_428AC0000000039",
+        "322AC0000000067_20170401_429AC0000000004"
+      ],
+      "start": 81,
+      "statute": "322AC0000000067"
+    },
+    "152a36875d1a87ff67d41b0b227ea1296dd6309f5f89ff3722370af47e121573": {
+      "directive_anchor": "CA00447",
+      "excerpt": "左に",
+      "kind": "literal-edit-boundaries",
+      "occurrences": 1,
+      "original": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+      "original_anchor": "CA00158",
+      "reform": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee"
+    },
+    "155eaa8c5df883f33490d1c492afc1b717b802fb699bd7f49448c139f62cf071": {
+      "count": 81,
+      "kind": "complete-world-oracle",
+      "minimum": 500000,
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revisions": [
+        "322AC0000000067_20170401_427AC0000000050",
+        "322AC0000000067_20170401_428AC0000000021",
+        "322AC0000000067_20170401_428AC0000000039",
+        "322AC0000000067_20170401_429AC0000000004"
+      ],
+      "start": 243,
+      "statute": "322AC0000000067"
+    },
+    "1766af48e43171f41d74d92ed78a7d26d8a7b4bc7141fd0e8df4e60421d94de0": {
+      "anchor": "DA00107",
+      "item": "8_2",
+      "kind": "enacted-item-text-equality",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/Item[13]/ItemSentence[1]/Sentence[1]",
+      "publication": "960ab6731d5a9c2ee2a5298710517d06f375d3e99201fe684553259b7a973326",
+      "revision": "322AC0000000067_20170401_428AC0000000021"
+    },
+    "2588bbcb3f71ddfbf4b68efd5bd7bdf1b794becf7630f76e50d0fc7729879047": {
+      "general_clause": "DA00087",
+      "house": "94debe980b84610b430c89afea3df45413fb425b608a1a2d6bcc7f7da24bf71d",
+      "kind": "stated-general-date-before-promulgation",
+      "law_number": "平成20年法律第22号"
+    },
+    "28731c5ac21820b641fbfa3b28a751c4eda7d7c840c944a5c2ebbfd14cde3ddf": {
+      "directive_anchor": "CA00447",
+      "excerpt": "基く",
+      "kind": "literal-edit-boundaries",
+      "occurrences": 1,
+      "original": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+      "original_anchor": "CA00158",
+      "reform": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee"
+    },
+    "35f95333e4db80b845dbeffdf11eadc0f60291a6e8c972a61c5069d0e42cf9c7": {
+      "anchor": "DA00107",
+      "item": "8_2",
+      "kind": "enacted-item-text-equality",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/Item[13]/ItemSentence[1]/Sentence[1]",
+      "publication": "960ab6731d5a9c2ee2a5298710517d06f375d3e99201fe684553259b7a973326",
+      "revision": "322AC0000000067_20170401_428AC0000000039"
+    },
+    "398b84821d35876994b105910dfba6ee12a5dcedee73f857e8105d9192a0950d": {
+      "anchor": "DA00343",
+      "item": "9_2",
+      "kind": "enacted-item-text-equality",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/Item[15]/ItemSentence[1]/Sentence[1]",
+      "publication": "06e308a4df7a6e00cfe08bcbca3320a3cf372fe9696c690db7d06a6da6b8e4a8",
+      "revision": "322AC0000000067_20170401_427AC0000000050"
+    },
+    "3b2fdf1ac82bf1da17ccf97c51c1bb5be5ce00cbdd8988015a5937b7bd5fcd88": {
+      "count": 81,
+      "kind": "complete-world-oracle",
+      "minimum": 500000,
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revisions": [
+        "322AC0000000067_20170401_427AC0000000050",
+        "322AC0000000067_20170401_428AC0000000021",
+        "322AC0000000067_20170401_428AC0000000039",
+        "322AC0000000067_20170401_429AC0000000004"
+      ],
+      "start": 648,
+      "statute": "322AC0000000067"
+    },
+    "403820ceeefa3fc38d0f8b4e32b48d2866c901ab7f8a5189cb7b4d33a32a528c": {
+      "anchor": "DA00107",
+      "item": "8_2",
+      "kind": "enacted-item-text-equality",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/Item[13]/ItemSentence[1]/Sentence[1]",
+      "publication": "960ab6731d5a9c2ee2a5298710517d06f375d3e99201fe684553259b7a973326",
+      "revision": "322AC0000000067_20170401_427AC0000000050"
+    },
+    "43f7689dd3eef5b3811f2d9f4401114e538f6a3797145d85e520c239b2fe10d6": {
+      "cells": [
+        "B487",
+        "F487",
+        "H487",
+        "I487"
+      ],
+      "kind": "threshold-met-in-census-and-city-absent-from-order",
+      "name": "宇都宮市",
+      "order": "331CO0000000254_20120401_423CO0000000323",
+      "workbook": "e533d3abd5bc5b2d50abb39cd7abe714a1094dbb6b50e00a9086b512a154ea80"
+    },
+    "46c448084843154335e95f08aa476ef6d7ea9f18ad40889577c442c6eb0b1bd4": {
+      "cells": [
+        "B562",
+        "F562",
+        "H562",
+        "I562"
+      ],
+      "kind": "threshold-met-in-census-and-city-absent-from-order",
+      "name": "川口市",
+      "order": "331CO0000000254_20120401_423CO0000000323",
+      "workbook": "d0dc1aa69753f01b49ef9cccc454fd7664cf8a32d0779421dbe89fd622268021"
+    },
+    "49d43fc727a6ab43c294ab835d1cba712c08de58e101ebf8e15a9a4c5948950a": {
+      "anchor": "DA00343",
+      "item": "9_2",
+      "kind": "enacted-item-text-equality",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/Item[15]/ItemSentence[1]/Sentence[1]",
+      "publication": "06e308a4df7a6e00cfe08bcbca3320a3cf372fe9696c690db7d06a6da6b8e4a8",
+      "revision": "322AC0000000067_20170401_429AC0000000004"
+    },
+    "50300f5267da55d2f0f6aebf9afcb2b70206c69de0c7ebbcf80c926736075261": {
+      "cells": [
+        "B1621",
+        "F1621",
+        "H1621",
+        "I1621"
+      ],
+      "kind": "threshold-met-in-census-and-city-absent-from-order",
+      "name": "松山市",
+      "order": "331CO0000000254_20120401_423CO0000000323",
+      "workbook": "d0dc1aa69753f01b49ef9cccc454fd7664cf8a32d0779421dbe89fd622268021"
+    },
+    "51cb949b1c7c8c8cb2133ee091d4ac538b0bead4c3f43aafbf02017d3e924cd5": {
+      "general_clause": "DA00660",
+      "house": "c8438d92d7983e5b30dfced51d0a59a42e691bebdc8846d8340a49d9b923b1af",
+      "kind": "stated-general-date-before-promulgation",
+      "law_number": "平成20年法律第23号"
+    },
+    "529c2d7899dfb1e6e566bf6c723e460b2bc11ff85f94455372713f3ab7382653": {
+      "directive_anchor": "CA00447",
+      "excerpt": "事務の中都道府県又は都道府県知事若しくは都道府県の委員会その他の機関",
+      "kind": "literal-edit-boundaries",
+      "occurrences": 1,
+      "original": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+      "original_anchor": "CA00158",
+      "reform": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee"
+    },
+    "533d62b64d1a131c5ae3c5be4e9ee35c3d6f8dbb20ece9ae93d6bb9a0c1afac1": {
+      "count": 81,
+      "kind": "complete-world-oracle",
+      "minimum": 500000,
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revisions": [
+        "322AC0000000067_20170401_427AC0000000050",
+        "322AC0000000067_20170401_428AC0000000021",
+        "322AC0000000067_20170401_428AC0000000039",
+        "322AC0000000067_20170401_429AC0000000004"
+      ],
+      "start": 0,
+      "statute": "322AC0000000067"
+    },
+    "59aecae61273b47aea4183c55f1d5df1218e62e366e377bdb72b2c9bb980e9ca": {
+      "cells": [
+        "B1892",
+        "F1892",
+        "H1892",
+        "I1892"
+      ],
+      "kind": "threshold-met-in-census-and-city-absent-from-order",
+      "name": "鹿児島市",
+      "order": "331CO0000000254_20120401_423CO0000000323",
+      "workbook": "d0dc1aa69753f01b49ef9cccc454fd7664cf8a32d0779421dbe89fd622268021"
+    },
+    "680bfc605be2a8e727dd739690bc08a8a45ee88a974c614f92bcd85135d0e79d": {
+      "cells": [
+        "B711",
+        "F711",
+        "H711",
+        "I711"
+      ],
+      "kind": "threshold-met-in-census-and-city-absent-from-order",
+      "name": "八王子市",
+      "order": "331CO0000000254_20120401_423CO0000000323",
+      "workbook": "e533d3abd5bc5b2d50abb39cd7abe714a1094dbb6b50e00a9086b512a154ea80"
+    },
+    "6819f399301c9d0b3c4a5912eed367d23a5b0074dc32acbfa9cae9faf28c2fc9": {
+      "cells": [
+        "B1321",
+        "F1321",
+        "H1321",
+        "I1321"
+      ],
+      "kind": "threshold-met-in-census-and-city-absent-from-order",
+      "name": "東大阪市",
+      "order": "331CO0000000254_20120401_423CO0000000323",
+      "workbook": "e533d3abd5bc5b2d50abb39cd7abe714a1094dbb6b50e00a9086b512a154ea80"
+    },
+    "6b3b374ca09332bf3b04a71707a5747aeb4034760bd1ed1c8b540c96fab2f466": {
+      "directive": "DA00097",
+      "house": "94debe980b84610b430c89afea3df45413fb425b608a1a2d6bcc7f7da24bf71d",
+      "kind": "reviewed-directive-outside-main-articles",
+      "target": "appended-table"
+    },
+    "6ba05ead249d1f4db44d20abaad1e8b931f23a61b2fdc299477a8cf71945739e": {
+      "count": 81,
+      "kind": "complete-world-oracle",
+      "minimum": 500000,
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revisions": [
+        "322AC0000000067_20170401_427AC0000000050",
+        "322AC0000000067_20170401_428AC0000000021",
+        "322AC0000000067_20170401_428AC0000000039",
+        "322AC0000000067_20170401_429AC0000000004"
+      ],
+      "start": 810,
+      "statute": "322AC0000000067"
+    },
+    "78777fe3430517f0c94ec7232c350601d3460582e2133a564b695840b556ebb6": {
+      "kind": "function-transfer-necessary",
+      "minimum": 500000,
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revisions": [
+        "322AC0000000067_20170401_427AC0000000050",
+        "322AC0000000067_20170401_428AC0000000021",
+        "322AC0000000067_20170401_428AC0000000039",
+        "322AC0000000067_20170401_429AC0000000004"
+      ],
+      "statute": "322AC0000000067"
+    },
+    "7d3f32b99457dedb8c0ea439be575c5b3013ea6eb1182e8f8d615a46de84cecd": {
+      "cells": [
+        "B1315",
+        "F1315",
+        "H1315",
+        "I1315"
+      ],
+      "kind": "threshold-met-in-census-and-city-absent-from-order",
+      "name": "東大阪市",
+      "order": "331CO0000000254_20120401_423CO0000000323",
+      "workbook": "d0dc1aa69753f01b49ef9cccc454fd7664cf8a32d0779421dbe89fd622268021"
+    },
+    "7ddd557d3c28aa8941bca6bec7731fa7012bd7b1bce55a8060e91e89c68ef94b": {
+      "anchor": "DA00343",
+      "item": "9_2",
+      "kind": "enacted-item-text-equality",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/Item[15]/ItemSentence[1]/Sentence[1]",
+      "publication": "06e308a4df7a6e00cfe08bcbca3320a3cf372fe9696c690db7d06a6da6b8e4a8",
+      "revision": "322AC0000000067_20170401_428AC0000000021"
+    },
+    "7f8c2d38e267b748b68c0aa8d5cf228a1189eb22969be3d86cb203914a7e426a": {
+      "cells": [
+        "B487",
+        "F487",
+        "H487",
+        "I487"
+      ],
+      "kind": "threshold-met-in-census-and-city-absent-from-order",
+      "name": "宇都宮市",
+      "order": "331CO0000000254_20120401_423CO0000000323",
+      "workbook": "d0dc1aa69753f01b49ef9cccc454fd7664cf8a32d0779421dbe89fd622268021"
+    },
+    "8559d98a8da757d0f23f23b767cb924affdac157050cc350797548cf65ed16c8": {
+      "directive_anchor": "CA00447",
+      "kind": "literal-leader-edit",
+      "original": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+      "original_anchor": "CA00158",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "reform": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee",
+      "revision": "322AC0000000067_20170401_428AC0000000039"
+    },
+    "8a38e26bbffbfd5473d9e8c7c9293e89ed086e155cc629dfd3712f7064f669ac": {
+      "count": 81,
+      "kind": "complete-world-oracle",
+      "minimum": 500000,
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revisions": [
+        "322AC0000000067_20170401_427AC0000000050",
+        "322AC0000000067_20170401_428AC0000000021",
+        "322AC0000000067_20170401_428AC0000000039",
+        "322AC0000000067_20170401_429AC0000000004"
+      ],
+      "start": 567,
+      "statute": "322AC0000000067"
+    },
+    "8ed282a9d9053db9b203694ca5b70fc5fa63cf04127f7dc8c0fc51e185c9a87e": {
+      "count": 81,
+      "kind": "complete-world-oracle",
+      "minimum": 500000,
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revisions": [
+        "322AC0000000067_20170401_427AC0000000050",
+        "322AC0000000067_20170401_428AC0000000021",
+        "322AC0000000067_20170401_428AC0000000039",
+        "322AC0000000067_20170401_429AC0000000004"
+      ],
+      "start": 486,
+      "statute": "322AC0000000067"
+    },
+    "97db88244f7b642bf2207b536c5929a25d7f38b985689ca3f8d6a50311f4b6a6": {
+      "cells": [
+        "B564",
+        "F564",
+        "H564",
+        "I564"
+      ],
+      "kind": "threshold-met-in-census-and-city-absent-from-order",
+      "name": "川口市",
+      "order": "331CO0000000254_20120401_423CO0000000323",
+      "workbook": "e533d3abd5bc5b2d50abb39cd7abe714a1094dbb6b50e00a9086b512a154ea80"
+    },
+    "982e8e1b9ac2b584f59353c326313631ef53ea32247813ff5965d57397909043": {
+      "count": 81,
+      "kind": "complete-world-oracle",
+      "minimum": 500000,
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revisions": [
+        "322AC0000000067_20170401_427AC0000000050",
+        "322AC0000000067_20170401_428AC0000000021",
+        "322AC0000000067_20170401_428AC0000000039",
+        "322AC0000000067_20170401_429AC0000000004"
+      ],
+      "start": 162,
+      "statute": "322AC0000000067"
+    },
+    "9c29e56140143915790b3bc5895edcee5d42b8ee6795de0145a55570799ab2f0": {
+      "cells": [
+        "B632",
+        "F632",
+        "H632",
+        "I632"
+      ],
+      "kind": "threshold-met-in-census-and-city-absent-from-order",
+      "name": "船橋市",
+      "order": "331CO0000000254_20120401_423CO0000000323",
+      "workbook": "d0dc1aa69753f01b49ef9cccc454fd7664cf8a32d0779421dbe89fd622268021"
+    },
+    "b1da2b40624b40cc31d706d4218c16d3c4c55eb9fc895c93e9d4df8fbd9c7f1b": {
+      "cells": [
+        "B635",
+        "F635",
+        "H635",
+        "I635"
+      ],
+      "kind": "threshold-met-in-census-and-city-absent-from-order",
+      "name": "船橋市",
+      "order": "331CO0000000254_20120401_423CO0000000323",
+      "workbook": "e533d3abd5bc5b2d50abb39cd7abe714a1094dbb6b50e00a9086b512a154ea80"
+    },
+    "bd5857a003fa419b5a14cefd19f90235a9c39da535f06f0ba9fa8674dab945b1": {
+      "cells": [
+        "B708",
+        "F708",
+        "H708",
+        "I708"
+      ],
+      "kind": "threshold-met-in-census-and-city-absent-from-order",
+      "name": "八王子市",
+      "order": "331CO0000000254_20120401_423CO0000000323",
+      "workbook": "d0dc1aa69753f01b49ef9cccc454fd7664cf8a32d0779421dbe89fd622268021"
+    },
+    "bdb115e94027bc6489e80fe2f2af3ae12c171cd059efe6c34380a68bba02b2f6": {
+      "citation_dates": [
+        "2015-04-01",
+        "2016-04-01"
+      ],
+      "commencement_anchor": "DA00237",
+      "item": "6",
+      "kind": "enacted-item-change-date-by-citation",
+      "publication": "6ad7b82b611eb8f37c8af28df3b8edbfff70438eb055c87612237bcf06c47b32"
+    },
+    "bdf9659258ff5a0a49885b26e6fe493ce64858313f638afabfee936559ff6fd9": {
+      "editions": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[4]/Paragraph[9]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "revision": "322AC0000000067_20170401_427AC0000000050"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[4]/Paragraph[9]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "revision": "322AC0000000067_20170401_428AC0000000021"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[4]/Paragraph[9]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "revision": "322AC0000000067_20170401_428AC0000000039"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[4]/Paragraph[9]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "revision": "322AC0000000067_20170401_429AC0000000004"
+        }
+      ],
+      "kind": "type-one-specific-prescription-necessary"
+    },
+    "bfa6b1eb1115f130e49aa4090e30325576efdc5b5b0a10e6cadfcbcc5f3c3221": {
+      "directive_anchor": "CA00447",
+      "excerpt": "処理し又は管理し及び執行する",
+      "kind": "literal-edit-boundaries",
+      "occurrences": 2,
+      "original": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+      "original_anchor": "CA00158",
+      "reform": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee"
+    },
+    "cafcd21ce37f5bbd7aae5e54488beebc510823d1c5cf1c69bb3da44f501748f2": {
+      "cells": [
+        "B1629",
+        "F1629",
+        "H1629",
+        "I1629"
+      ],
+      "kind": "threshold-met-in-census-and-city-absent-from-order",
+      "name": "松山市",
+      "order": "331CO0000000254_20120401_423CO0000000323",
+      "workbook": "e533d3abd5bc5b2d50abb39cd7abe714a1094dbb6b50e00a9086b512a154ea80"
+    },
+    "d05e6b0781ff4eadae563983028d76c4fe2d68911399e2eafd2234b9e65c5184": {
+      "anchor": "DA00343",
+      "item": "9_2",
+      "kind": "enacted-item-text-equality",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/Item[15]/ItemSentence[1]/Sentence[1]",
+      "publication": "06e308a4df7a6e00cfe08bcbca3320a3cf372fe9696c690db7d06a6da6b8e4a8",
+      "revision": "322AC0000000067_20170401_428AC0000000039"
+    },
+    "d6ffb06cd3a974c3f7b6a029a2e4dc5239f8e415566594afda053fbd840b4664": {
+      "count": 81,
+      "kind": "complete-world-oracle",
+      "minimum": 500000,
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revisions": [
+        "322AC0000000067_20170401_427AC0000000050",
+        "322AC0000000067_20170401_428AC0000000021",
+        "322AC0000000067_20170401_428AC0000000039",
+        "322AC0000000067_20170401_429AC0000000004"
+      ],
+      "start": 729,
+      "statute": "322AC0000000067"
+    },
+    "d9705d405da40ba940102794fa1063e3f753857ff8eade1a15fa07105668cf65": {
+      "directive_anchor": "CA00447",
+      "excerpt": "又は指定都市の市長若しくは指定都市の委員会その他の機関",
+      "kind": "literal-edit-boundaries",
+      "occurrences": 1,
+      "original": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+      "original_anchor": "CA00158",
+      "reform": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee"
+    },
+    "da70f7937aa22e3f073e0f80209d17de074fdf75c2c1c35bb631010002689da1": {
+      "cells": [
+        "B1895",
+        "F1895",
+        "H1895",
+        "I1895"
+      ],
+      "kind": "threshold-met-in-census-and-city-absent-from-order",
+      "name": "鹿児島市",
+      "order": "331CO0000000254_20120401_423CO0000000323",
+      "workbook": "e533d3abd5bc5b2d50abb39cd7abe714a1094dbb6b50e00a9086b512a154ea80"
+    },
+    "dc9a92f446f3eb72d33d97d0bff065592726103843901204a808ca293e2b192f": {
+      "count": 81,
+      "kind": "complete-world-oracle",
+      "minimum": 500000,
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revisions": [
+        "322AC0000000067_20170401_427AC0000000050",
+        "322AC0000000067_20170401_428AC0000000021",
+        "322AC0000000067_20170401_428AC0000000039",
+        "322AC0000000067_20170401_429AC0000000004"
+      ],
+      "start": 891,
+      "statute": "322AC0000000067"
+    },
+    "e9c59ebf5c6ba5f2ed63f97b75fd45082113d677e5fc3561d07b6f409c4eed55": {
+      "directive_anchor": "CA00447",
+      "kind": "literal-leader-edit",
+      "original": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+      "original_anchor": "CA00158",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "reform": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee",
+      "revision": "322AC0000000067_20170401_427AC0000000050"
+    },
+    "f205cc96cb5645844ef8c0eef52b9ec7cb7817828978bbd82eae152764d7703d": {
+      "count": 81,
+      "kind": "complete-world-oracle",
+      "minimum": 500000,
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revisions": [
+        "322AC0000000067_20170401_427AC0000000050",
+        "322AC0000000067_20170401_428AC0000000021",
+        "322AC0000000067_20170401_428AC0000000039",
+        "322AC0000000067_20170401_429AC0000000004"
+      ],
+      "start": 405,
+      "statute": "322AC0000000067"
+    },
+    "f3d2cb77e49b84e332c724b78fdf688029c9a0090fd39e5ee9d1e509886b97d4": {
+      "cells": [
+        "B1348",
+        "F1348",
+        "H1348",
+        "I1348"
+      ],
+      "kind": "threshold-met-in-census-and-city-absent-from-order",
+      "name": "姫路市",
+      "order": "331CO0000000254_20120401_423CO0000000323",
+      "workbook": "e533d3abd5bc5b2d50abb39cd7abe714a1094dbb6b50e00a9086b512a154ea80"
+    },
+    "f4ae2f49596ca53a0ec88eb6fd7240069ff356d42ece1714f6710b6848d6fc51": {
+      "citation_dates": [
+        "2015-04-01",
+        "2016-04-01"
+      ],
+      "commencement_anchor": "DA00099",
+      "item": "8_2",
+      "kind": "enacted-item-change-date-by-citation",
+      "publication": "960ab6731d5a9c2ee2a5298710517d06f375d3e99201fe684553259b7a973326"
+    },
+    "f6d0f4e17230bda161d18522fa1eedbe434a81ee4a6d1e519251c8c8d6e82989": {
+      "directive_anchor": "CA00447",
+      "kind": "literal-leader-edit",
+      "original": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+      "original_anchor": "CA00158",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "reform": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee",
+      "revision": "322AC0000000067_20170401_429AC0000000004"
+    },
+    "f6e9dd82ee1778041b7451931a89ad7aadaea017f2fa6bbdee3f13cc5effd47a": {
+      "directive": "DA01009",
+      "house": "c8438d92d7983e5b30dfced51d0a59a42e691bebdc8846d8340a49d9b923b1af",
+      "kind": "reviewed-directive-outside-main-articles",
+      "target": "article-260-2-paragraph-16"
+    },
+    "f887bf361ce1a059ab2d0abc404da00c1823334743363525365c29143dd6cf42": {
+      "count": 81,
+      "kind": "complete-world-oracle",
+      "minimum": 500000,
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revisions": [
+        "322AC0000000067_20170401_427AC0000000050",
+        "322AC0000000067_20170401_428AC0000000021",
+        "322AC0000000067_20170401_428AC0000000039",
+        "322AC0000000067_20170401_429AC0000000004"
+      ],
+      "start": 324,
+      "statute": "322AC0000000067"
+    },
+    "f8b65e3d57aa46bb0e9993a98e1bd960e8d9778bea9af2a50561e18fcc9a3949": {
+      "directive_anchor": "CA00447",
+      "kind": "literal-leader-edit",
+      "original": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+      "original_anchor": "CA00158",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "reform": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee",
+      "revision": "322AC0000000067_20170401_428AC0000000021"
+    },
+    "fbf2c97c2227923dd0eb091e8d0d2c8c31b4e48f8904b15fa43d1206e47df42f": {
+      "anchor": "DA00107",
+      "item": "8_2",
+      "kind": "enacted-item-text-equality",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/Item[13]/ItemSentence[1]/Sentence[1]",
+      "publication": "960ab6731d5a9c2ee2a5298710517d06f375d3e99201fe684553259b7a973326",
+      "revision": "322AC0000000067_20170401_429AC0000000004"
+    },
+    "fe3e28cda83e9219cc03bb59d35719fe301eae7728ff2fa372cf1b22073a0ca3": {
+      "count": 81,
+      "editions": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[4]/Paragraph[9]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "revision": "322AC0000000067_20170401_427AC0000000050"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[4]/Paragraph[9]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "revision": "322AC0000000067_20170401_428AC0000000021"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[4]/Paragraph[9]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "revision": "322AC0000000067_20170401_428AC0000000039"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[4]/Paragraph[9]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "revision": "322AC0000000067_20170401_429AC0000000004"
+        }
+      ],
+      "kind": "type-one-complete-world-oracle"
+    }
+  },
+  "lean_sha256": "1e669c93837c9327821bb4a26971af8cf9e261c5e8cf8ec9c75d0230bd26b6c9",
+  "namespace": "JPVerify.MunicipalDesignationCertificates",
+  "predicate_sha256": "d951239ca8e79e6749ff30faf42d91b02ae62c29a7972ca463a9b1f99fc9635b",
+  "report_sha256": "b52185ccf6d599dbc3f6899cb809aa2896452e14960befa5fd5d673551e53ec6"
+}

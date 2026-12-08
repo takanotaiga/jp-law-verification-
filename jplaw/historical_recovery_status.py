@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 
 from .enactments import cohort
+from .local_government_history import LAW as LOCAL_GOVERNMENT
 from .source import json_bytes, write_atomic
 
 
@@ -20,6 +21,7 @@ RECOVERIES = {
     "railway-replay": "unit-reconstructed-from-reviewed-dated-amendments",
     "civil-modernization-replay": "whole-article-reconstructed-from-reviewed-replacement",
 }
+LOCAL_ARCHIVE = "local-government-history.json"
 
 
 def citation_key(law, citation):
@@ -29,13 +31,12 @@ def citation_key(law, citation):
 def reconcile(directory):
     inputs = {}
 
-    def read(name):
-        filename = f"historical-{name}.json"
+    def read(filename):
         raw = (directory / filename).read_bytes()
         inputs[filename] = sha256(raw).hexdigest()
-        return json.loads(raw), filename
+        return json.loads(raw)
 
-    ndl, _ = read("ndl-index-gaps")
+    ndl = read("historical-ndl-index-gaps.json")
     references = {}
     for law, authority, citation in cohort(ndl):
         key = citation_key(law, citation)
@@ -44,7 +45,8 @@ def reconcile(directory):
         references[key] = {"law": law, "title": authority["title"], "citation": citation,
                            "text_status": "unverified", "legal_applicability": "unverified"}
     for name, accepted in RECOVERIES.items():
-        report, filename = read(name)
+        filename = f"historical-{name}.json"
+        report = read(filename)
         if report["legal_applicability"] != "unverified":
             raise ValueError(f"Unexpected applicability claim in {filename}")
         for body in report.get("laws", [report]):
@@ -57,10 +59,21 @@ def reconcile(directory):
                     raise ValueError(f"Unmatched, duplicated or unqualified recovery in {filename}: {key}")
                 target["text_status"] = accepted
                 target["evidence"] = filename
+    archive = read(LOCAL_ARCHIVE)
+    if (archive["law"] != LOCAL_GOVERNMENT or archive["citation_date_text_recovery"] != "unverified"
+            or archive["legal_applicability"] != "unverified"):
+        raise ValueError("Unexpected applicability or text recovery claim in the Local Autonomy Act archive")
+    observed = {citation_key(LOCAL_GOVERNMENT, citation): citation for citation in archive["citations"]}
+    expected = {key: row["citation"] for key, row in references.items() if row["law"] == LOCAL_GOVERNMENT}
+    if observed != expected or len(observed) != len(archive["citations"]):
+        raise ValueError("Unmatched or duplicated Local Autonomy Act archive citation")
+    for key in observed:
+        references[key]["supporting_evidence"] = LOCAL_ARCHIVE
     records = [references[key] for key in sorted(references)]
     pending = [row for row in records if row["text_status"] == "unverified"]
     return {"inputs": inputs, "cohort_count": len(records), "reconstructed": len(records) - len(pending),
             "unverified": len(pending), "unverified_by_law": dict(Counter(row["law"] for row in pending)),
+            "unverified_with_supporting_evidence": sum("supporting_evidence" in row for row in pending),
             "records": records}
 
 

@@ -5,6 +5,7 @@ ASOF ?= 2026-12-08
 .PHONY: digital-procedures-audit electronic-filing-fee-audit historical-recovery-status
 .PHONY: railway-history-audit railway-permission-audit
 .PHONY: civil-modernization-audit civil-mortgage-priority-audit
+.PHONY: local-government-history-audit municipal-designation-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -221,6 +222,20 @@ civil-mortgage-priority-audit: civil-modernization-audit
 		--output evidence/civil-mortgage-priority.json \
 		--lean-output evidence/cases/CivilMortgagePriorityCertificates.lean \
 		--proof-manifest evidence/civil-mortgage-priority-certificates.json
+
+local-government-history-audit:
+	$(PYTHON) -m jplaw.local_government_history --verify \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--bridges evidence/historical-earliest-edition-bridges.json \
+		--output evidence/local-government-history.json
+
+municipal-designation-audit: local-government-history-audit
+	lake build
+	$(PYTHON) -m jplaw.municipal_designation --verify \
+		--historical evidence/local-government-history.json \
+		--output evidence/municipal-designation.json \
+		--lean-output evidence/cases/MunicipalDesignationCertificates.lean \
+		--proof-manifest evidence/municipal-designation-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes

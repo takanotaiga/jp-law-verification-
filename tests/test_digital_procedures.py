@@ -8,7 +8,7 @@ import unittest
 from jplaw.appendix_scope import annex_projection
 from jplaw.electronic_filing_fees import NAMESPACE as FEE_NAMESPACE, audit as audit_fees, generate as generate_fees
 from jplaw.enactments import EnactedLaw
-from jplaw.historical_recovery_status import RECOVERIES, reconcile
+from jplaw.historical_recovery_status import LOCAL_ARCHIVE, RECOVERIES, reconcile
 from jplaw.historical_stability import NAMESPACE, audit, generate
 from jplaw.prove import check
 from jplaw.source import json_bytes
@@ -75,12 +75,14 @@ class DigitalProceduresTests(unittest.TestCase):
         self.assertEqual(json_bytes(report), (evidence / "historical-recovery-status.json").read_bytes())
         self.assertEqual(report["reconstructed"] + report["unverified"], report["cohort_count"])
         self.assertTrue(all(r["legal_applicability"] == "unverified" for r in report["records"]))
+        self.assertEqual(report["unverified_with_supporting_evidence"], 3)
         with TemporaryDirectory() as tmp:
             directory = Path(tmp)
             for name in (*RECOVERIES, "ndl-index-gaps"):
                 filename = f"historical-{name}.json"
                 if filename != REPLAY.name:
                     (directory / filename).symlink_to((evidence / filename).resolve())
+            (directory / LOCAL_ARCHIVE).symlink_to((evidence / LOCAL_ARCHIVE).resolve())
             changed = load(REPLAY)
             changed["results"].append(changed["results"][0])
             (directory / REPLAY.name).write_bytes(json_bytes(changed))

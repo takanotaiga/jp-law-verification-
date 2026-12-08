@@ -18,3 +18,4 @@ import JPVerify.ElectronicFilingFees
 import JPVerify.ArticleTextHistory
 import JPVerify.RailwayPermissionTransition
 import JPVerify.CivilMortgagePriority
+import JPVerify.MunicipalDesignation
