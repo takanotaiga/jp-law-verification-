@@ -10,7 +10,7 @@ from tempfile import TemporaryDirectory
 import xml.etree.ElementTree as ET
 
 from .amendment_inventory import general_date
-from .appendix_scope import without_quotes
+from .appendix_scope import SIGNATURE, without_quotes
 from .article_text_history import paragraph
 from .audit import independent
 from .cite import NUM, number
@@ -71,6 +71,7 @@ def direct_region(document, first, last, prior_stop):
             (start == 0 or document.paragraphs[start - 1][1] != "（地方自治法の一部改正）")):
         raise ValueError(f"Unqualified amendment opener outside the target heading: {first}")
     if next_text and not (lead(next_text["text"]) or OTHER_HEADING.fullmatch(next_text["text"])
+                          or (stop == len(document.paragraphs) - 1 and SIGNATURE.fullmatch(next_text["text"]))
                           or CLAUSE_NUMBER.match(next_text["text"]) and "の一部を次のように改正する。" in next_text["text"]):
         raise ValueError(f"Unexpected amendment region boundary: {last}")
     clause = CLAUSE_NUMBER.match(opening["text"])

@@ -1,0 +1,1471 @@
+{
+  "bindings": {
+    "0548adb185d28ec8006ce5285a014a1569301454ff83a52389490a778baa01be": {
+      "amendment_anchor": "DA00559",
+      "clause": 42,
+      "commencement_anchor": "DA00437",
+      "date": "2016-04-01",
+      "expected": "commenced",
+      "house_sha256": "424a3ddb2a701df1a4ef5b36402a859420634af804dfd2e50fe1ede9e86f4b80",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 4,
+      "statute": "平成21年法律第79号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "revision": "423CO0000000421_20190401_431CO0000000038"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "revision": "423M60000010043_20201228_502M60000010058"
+        }
+      ]
+    },
+    "057c356c182a647bba5508609cc5e99ba57fcf5bc401c187af279ce4f84dfc2c": {
+      "amendment_anchor": "DA00559",
+      "clause": 42,
+      "commencement_anchor": "DA00437",
+      "date": "2012-01-13",
+      "expected": "commenced",
+      "house_sha256": "424a3ddb2a701df1a4ef5b36402a859420634af804dfd2e50fe1ede9e86f4b80",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 4,
+      "statute": "平成21年法律第79号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "revision": "423CO0000000421_20190401_431CO0000000038"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "revision": "423M60000010043_20201228_502M60000010058"
+        }
+      ]
+    },
+    "0e0192e41ab6dbd124352b43eb6ab157495d2d8b6f05752778948f06804e514c": {
+      "amendment_anchor": "DA00579",
+      "clause": 5,
+      "commencement_anchor": "DA00569",
+      "date": "2015-04-01",
+      "expected": "commenced",
+      "house_sha256": "6a344b76f0c41a197ef86598484382d2961f78c9df65f388b9e9c6ed01a487dc",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成19年法律第51号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "422CO0000000135_20261031_508CO0000000337"
+        }
+      ]
+    },
+    "0e5e56227d97a4a88960c213a683e3cf9bc408521df59c27471a3a528486cf51": {
+      "kind": "referendum-annex-payload-preserved",
+      "printed_directive": "DA00580",
+      "printed_house_sha256": "6a344b76f0c41a197ef86598484382d2961f78c9df65f388b9e9c6ed01a487dc",
+      "revision": "322AC0000000067_20170401_427AC0000000050",
+      "xml_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[193]/TableColumn[2]/Sentence[1]"
+    },
+    "121954957f6795d2d02bb4abd4a12b5737fed49c2616ad304db9a9131df601e1": {
+      "amendment_anchor": "DA00308",
+      "clause": 10,
+      "commencement_anchor": "DA00289",
+      "date": "2016-04-01",
+      "expected": "commenced",
+      "house_sha256": "519788355b2059ded2bff2b7425d043d302e1c42652ac93bca50d432e8fd3305",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成21年法律第47号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[27]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "332CO0000000298_20260701_508CO0000000205"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[6]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "348CO0000000038_20260522_508CO0000000152"
+        }
+      ]
+    },
+    "136eeb581bd3f59fa445ad3bd3c1cfe104b762d0bc4489ec3f3c4766a44aabb7": {
+      "amendment_anchor": "DA00579",
+      "clause": 5,
+      "commencement_anchor": "DA00569",
+      "date": "2010-05-18",
+      "expected": "commenced",
+      "house_sha256": "6a344b76f0c41a197ef86598484382d2961f78c9df65f388b9e9c6ed01a487dc",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成19年法律第51号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "422CO0000000135_20261031_508CO0000000337"
+        }
+      ]
+    },
+    "17800f7c5a8d476775619665849a2fad936307b33f323e65cf5a5783542ffd45": {
+      "insertion": "DA00560",
+      "kind": "isolated-immigration-annex-replay",
+      "phase": "last-day-before-replacement",
+      "replacement": "DA00566",
+      "row_label": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律（平成二十一年法律第七十九号）"
+    },
+    "1ad5dbfc07f417b0deb1074ccd81ce31b8aadbd1eb7263a026ace16332b2b379": {
+      "amendment_anchor": "DA00279",
+      "clause": 6,
+      "commencement_anchor": "DA00259",
+      "date": "2016-04-01",
+      "expected": "commenced",
+      "house_sha256": "5de71efe14956da88b56ef7c9a40676a19e6e8860529961779e60596b41e310d",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成25年法律第111号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "427CO0000000323_20190701_501CO0000000044"
+        }
+      ]
+    },
+    "1b09b5464f904049d40348dba708010b7bd6261b42c16caf75337820e7af60e3": {
+      "amendment_anchor": "DA00911",
+      "clause": 36,
+      "commencement_anchor": "DA00854",
+      "date": "2016-03-31",
+      "expected": "pending",
+      "house_sha256": "cbef456478f76db05fe52b78f8991e6c8365f32bc87238f9315e9c0a3f100367",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 2,
+      "statute": "平成28年法律第21号",
+      "witnesses": []
+    },
+    "1bf6ca324085ce4b7f2d56a02b7a861e7288a9c15d0abc1c3191a07e9e50caac": {
+      "amendment_anchor": "DA00911",
+      "clause": 36,
+      "commencement_anchor": "DA00854",
+      "date": "2016-04-01",
+      "house_sha256": "cbef456478f76db05fe52b78f8991e6c8365f32bc87238f9315e9c0a3f100367",
+      "kind": "general-date-only-produces-a-different-result",
+      "rule": 2,
+      "statute": "平成28年法律第21号",
+      "witnesses": []
+    },
+    "1cd7fe42c8f2b2c43a7b2d6fd6a1ad2e56d94af9c3f31d8bbbe072608adda880": {
+      "amendment_anchor": "DA00001",
+      "clause": 43,
+      "commencement_anchor": "DA00437",
+      "date": "2010-04-01",
+      "expected": "pending",
+      "house_sha256": "424a3ddb2a701df1a4ef5b36402a859420634af804dfd2e50fe1ede9e86f4b80",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成21年法律第79号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "423CO0000000421_20190401_431CO0000000038"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "423M60000010043_20201228_502M60000010058"
+        }
+      ]
+    },
+    "226de62219b50900402f5925e69aebea3bf3cdaf3f91a573fc4ab080b94a39c4": {
+      "amendment_anchor": "DA00308",
+      "clause": 10,
+      "commencement_anchor": "DA00289",
+      "house_sha256": "519788355b2059ded2bff2b7425d043d302e1c42652ac93bca50d432e8fd3305",
+      "kind": "select-reviewed-commencement-rule",
+      "rule": 0,
+      "statute": "平成21年法律第47号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[27]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "332CO0000000298_20260701_508CO0000000205"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[6]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "348CO0000000038_20260522_508CO0000000152"
+        }
+      ]
+    },
+    "257502f04ca5a7caf5582318438beea282e7071163f90c51e1d1e6a7f58a7552": {
+      "amendment_anchor": "DA00174",
+      "clause": 7,
+      "commencement_anchor": "DA00157",
+      "date": "2016-04-01",
+      "expected": "commenced",
+      "house_sha256": "53f455c63136446cdc65e6759165afd8969a21d80a5b445090f56bf166011463",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成26年法律第34号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[58]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "324CO0000000006_20260401_507CO0000000333"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[108]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "337CO0000000288_20261102_508CO0000000305"
+        }
+      ]
+    },
+    "25ef4b6d6ef2ab75c4bfd9edb43d4267b162c392c0754f601172f1b2dd782e50": {
+      "amendment_anchor": "DA00850",
+      "clause": 45,
+      "commencement_anchor": "DA00660",
+      "date": "2016-04-01",
+      "expected": "pending",
+      "house_sha256": "4dbcc64df8f11a4c4515309cdc89072551aa93ff2856df3c0080ecf7ce7cb73a",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成27年法律第31号",
+      "witnesses": []
+    },
+    "2890661e7f6734815ddd78328ec7b434a182f35008043fd634c11db507da4c72": {
+      "amendment_anchor": "DA00135",
+      "clause": 6,
+      "commencement_anchor": "DA00122",
+      "date": "2010-04-01",
+      "expected": "pending",
+      "house_sha256": "5f796ea24cbecdf7da73b9c4dfc6abdddc101393f2d5c5b1e33a06c21669465f",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成26年法律第115号",
+      "witnesses": []
+    },
+    "2e1b923c981fa8853ae5887f95681e5f51bf304e3c901f3499640f471b7ba7df": {
+      "amendment_anchor": "DA00308",
+      "clause": 10,
+      "commencement_anchor": "DA00289",
+      "date": "2010-04-02",
+      "expected": "commenced",
+      "house_sha256": "519788355b2059ded2bff2b7425d043d302e1c42652ac93bca50d432e8fd3305",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成21年法律第47号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[27]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "332CO0000000298_20260701_508CO0000000205"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[6]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "348CO0000000038_20260522_508CO0000000152"
+        }
+      ]
+    },
+    "36ddbabedc8acc09e09bf4177291820e8dfed722280570b8501bd007e636b041": {
+      "amendment_anchor": "DA00579",
+      "clause": 5,
+      "commencement_anchor": "DA00569",
+      "house_sha256": "6a344b76f0c41a197ef86598484382d2961f78c9df65f388b9e9c6ed01a487dc",
+      "kind": "select-reviewed-commencement-rule",
+      "rule": 0,
+      "statute": "平成19年法律第51号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "422CO0000000135_20261031_508CO0000000337"
+        }
+      ]
+    },
+    "444fbeda62d4c321b7d9c7b3516559ceb43b22ecad380cc4ae7a428641e5bc90": {
+      "kind": "referendum-annex-payload-preserved",
+      "printed_directive": "DA00580",
+      "printed_house_sha256": "6a344b76f0c41a197ef86598484382d2961f78c9df65f388b9e9c6ed01a487dc",
+      "revision": "322AC0000000067_20170401_429AC0000000004",
+      "xml_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[194]/TableColumn[2]/Sentence[1]"
+    },
+    "44789496808877b8443589feeada91e245b0f7f60348c6f36ffec6ceb96d5365": {
+      "amendment_anchor": "DA00911",
+      "clause": 36,
+      "commencement_anchor": "DA00854",
+      "house_sha256": "cbef456478f76db05fe52b78f8991e6c8365f32bc87238f9315e9c0a3f100367",
+      "kind": "select-reviewed-commencement-rule",
+      "rule": 2,
+      "statute": "平成28年法律第21号",
+      "witnesses": []
+    },
+    "4527f4d4569c0cf7f6e83b56da648e40c125d83dceb8f73a1c3a7a91df5935cb": {
+      "amendment_anchor": "DA00102",
+      "clause": 3,
+      "commencement_anchor": "DA00097",
+      "date": "2016-04-01",
+      "expected": "commenced",
+      "house_sha256": "ddc9b7e2b3fa36ee34921b85df0639224d376f3e948e29fe5e49a155a8d1819b",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成25年法律第70号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "427CO0000000068_20210601_501CO0000000125"
+        }
+      ]
+    },
+    "45e0c1a4f33d2aa3952b862ec9497e0764805c7015c5a3fdf38bf37ffeea41fc": {
+      "amendment_anchor": "DA00850",
+      "clause": 45,
+      "commencement_anchor": "DA00660",
+      "date": "2018-03-31",
+      "expected": "pending",
+      "house_sha256": "4dbcc64df8f11a4c4515309cdc89072551aa93ff2856df3c0080ecf7ce7cb73a",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成27年法律第31号",
+      "witnesses": []
+    },
+    "45fa7a4fb88e0e82db402b71d9e408079414a05fc4fdd2339b5b3576513e2bd8": {
+      "amendment_anchor": "DA00913",
+      "clause": 37,
+      "commencement_anchor": "DA00854",
+      "date": "2017-03-31",
+      "expected": "pending",
+      "house_sha256": "cbef456478f76db05fe52b78f8991e6c8365f32bc87238f9315e9c0a3f100367",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成28年法律第21号",
+      "witnesses": []
+    },
+    "4690232e1c59fdceafb48fff7b3e9fbc0f94e80161c563a117a5cdd08684ba94": {
+      "insertion": "DA00560",
+      "kind": "isolated-immigration-annex-replay",
+      "phase": "replacement-first-day",
+      "replacement": "DA00566",
+      "row_label": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律（平成二十一年法律第七十九号）"
+    },
+    "47c60ffb1566593844502081ce916380a28d6ca6d0e59bea781d72b74bea4e02": {
+      "amendment_anchor": "DA00135",
+      "clause": 6,
+      "commencement_anchor": "DA00122",
+      "date": "2016-04-02",
+      "expected": "commenced",
+      "house_sha256": "5f796ea24cbecdf7da73b9c4dfc6abdddc101393f2d5c5b1e33a06c21669465f",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成26年法律第115号",
+      "witnesses": []
+    },
+    "4a3a5fd2fc1be30e2393b381cdd1b46013a3f040d23544b6e763211360c2a8e1": {
+      "amendment_anchor": "DA00001",
+      "clause": 43,
+      "commencement_anchor": "DA00437",
+      "date": "2016-04-01",
+      "expected": "commenced",
+      "house_sha256": "424a3ddb2a701df1a4ef5b36402a859420634af804dfd2e50fe1ede9e86f4b80",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成21年法律第79号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "423CO0000000421_20190401_431CO0000000038"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "423M60000010043_20201228_502M60000010058"
+        }
+      ]
+    },
+    "4bd5983d0c145e9edd30d9ac364fbf1aa061f0db7c6e3bd0ddc170a59e994cce": {
+      "amendment_anchor": "DA00135",
+      "clause": 6,
+      "commencement_anchor": "DA00122",
+      "date": "2016-03-31",
+      "expected": "pending",
+      "house_sha256": "5f796ea24cbecdf7da73b9c4dfc6abdddc101393f2d5c5b1e33a06c21669465f",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成26年法律第115号",
+      "witnesses": []
+    },
+    "4be1d612162c77b57a7a67a42d5a9b167b461ae8be05e6fdcbbfcaa46b401a41": {
+      "insertion": "DA00560",
+      "kind": "isolated-immigration-annex-replay",
+      "phase": "first-day",
+      "replacement": "DA00566",
+      "row_label": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律（平成二十一年法律第七十九号）"
+    },
+    "4cd6cef5ad72712c58dc5625725c741451d42875b6dfdade1670ff23056fa898": {
+      "amendment_anchor": "DA00913",
+      "clause": 37,
+      "commencement_anchor": "DA00854",
+      "date": "2015-04-01",
+      "expected": "pending",
+      "house_sha256": "cbef456478f76db05fe52b78f8991e6c8365f32bc87238f9315e9c0a3f100367",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成28年法律第21号",
+      "witnesses": []
+    },
+    "4e94b4d8e68313bb098afdc4828c663507ad3ccef876dafd0d86126a2b3f29ad": {
+      "amendment_anchor": "DA00279",
+      "clause": 6,
+      "commencement_anchor": "DA00259",
+      "date": "2016-01-02",
+      "expected": "commenced",
+      "house_sha256": "5de71efe14956da88b56ef7c9a40676a19e6e8860529961779e60596b41e310d",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成25年法律第111号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "427CO0000000323_20190701_501CO0000000044"
+        }
+      ]
+    },
+    "4f0142e698f363a300972a31eaf21a3407df15cb244e0b9be80743a349b86312": {
+      "amendment_anchor": "DA00911",
+      "clause": 36,
+      "commencement_anchor": "DA00854",
+      "date": "2010-04-01",
+      "expected": "pending",
+      "house_sha256": "cbef456478f76db05fe52b78f8991e6c8365f32bc87238f9315e9c0a3f100367",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 2,
+      "statute": "平成28年法律第21号",
+      "witnesses": []
+    },
+    "54c7874d6bb4af2320e7b05a6a9eda08ae26b6b3da016543f64f4daedf4033ed": {
+      "amendment_anchor": "DA00135",
+      "clause": 6,
+      "commencement_anchor": "DA00122",
+      "house_sha256": "5f796ea24cbecdf7da73b9c4dfc6abdddc101393f2d5c5b1e33a06c21669465f",
+      "kind": "select-reviewed-commencement-rule",
+      "rule": 0,
+      "statute": "平成26年法律第115号",
+      "witnesses": []
+    },
+    "57ba0acea17e02a28fad720bad79207b41eb4f000bdf5b28fa7602a2353c3f50": {
+      "amendment_anchor": "DA00559",
+      "clause": 42,
+      "commencement_anchor": "DA00437",
+      "date": "2010-04-01",
+      "expected": "pending",
+      "house_sha256": "424a3ddb2a701df1a4ef5b36402a859420634af804dfd2e50fe1ede9e86f4b80",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 4,
+      "statute": "平成21年法律第79号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "revision": "423CO0000000421_20190401_431CO0000000038"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "revision": "423M60000010043_20201228_502M60000010058"
+        }
+      ]
+    },
+    "598ee0b368f80dc97d16f43679d626058268de8628aabf098486640eca76dd5d": {
+      "amendment_anchor": "DA00559",
+      "clause": 42,
+      "commencement_anchor": "DA00437",
+      "date": "2012-01-12",
+      "expected": "pending",
+      "house_sha256": "424a3ddb2a701df1a4ef5b36402a859420634af804dfd2e50fe1ede9e86f4b80",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 4,
+      "statute": "平成21年法律第79号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "revision": "423CO0000000421_20190401_431CO0000000038"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "revision": "423M60000010043_20201228_502M60000010058"
+        }
+      ]
+    },
+    "5e8fc4a653cc93d4a6a6e01abc10f3301c13ceb18adb1703a6e1c651433cfda3": {
+      "amendment_anchor": "DA00279",
+      "clause": 6,
+      "commencement_anchor": "DA00259",
+      "house_sha256": "5de71efe14956da88b56ef7c9a40676a19e6e8860529961779e60596b41e310d",
+      "kind": "select-reviewed-commencement-rule",
+      "rule": 0,
+      "statute": "平成25年法律第111号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "427CO0000000323_20190701_501CO0000000044"
+        }
+      ]
+    },
+    "5eb807097cef9f622bbf130fae43d6606b3ecd6b82031df6d75620acfbb2ca91": {
+      "amendment_anchor": "DA00850",
+      "clause": 45,
+      "commencement_anchor": "DA00660",
+      "house_sha256": "4dbcc64df8f11a4c4515309cdc89072551aa93ff2856df3c0080ecf7ce7cb73a",
+      "kind": "select-reviewed-commencement-rule",
+      "rule": 0,
+      "statute": "平成27年法律第31号",
+      "witnesses": []
+    },
+    "5ec7c18aebaed77650b2459dd7d1d72c95a0d4f38596201c9fdef43d3d967382": {
+      "amendment_anchor": "DA00228",
+      "clause": 4,
+      "commencement_anchor": "DA00209",
+      "date": "2010-04-01",
+      "expected": "pending",
+      "house_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 2,
+      "statute": "平成26年法律第50号",
+      "witnesses": []
+    },
+    "610db9e6b201f379f77d6c336225c96306cda81e56638b9ca5d92ed7026240f4": {
+      "amendment_anchor": "DA00559",
+      "clause": 42,
+      "commencement_anchor": "DA00437",
+      "date": "2015-04-01",
+      "expected": "commenced",
+      "house_sha256": "424a3ddb2a701df1a4ef5b36402a859420634af804dfd2e50fe1ede9e86f4b80",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 4,
+      "statute": "平成21年法律第79号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "revision": "423CO0000000421_20190401_431CO0000000038"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "revision": "423M60000010043_20201228_502M60000010058"
+        }
+      ]
+    },
+    "61e5dd9160a25bdd7e0190d2ebcd955e2f2c60e5d6a1d02b6676da5ea4d2c914": {
+      "amendment_anchor": "DA00001",
+      "clause": 43,
+      "commencement_anchor": "DA00437",
+      "house_sha256": "424a3ddb2a701df1a4ef5b36402a859420634af804dfd2e50fe1ede9e86f4b80",
+      "kind": "select-reviewed-commencement-rule",
+      "rule": 0,
+      "statute": "平成21年法律第79号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "423CO0000000421_20190401_431CO0000000038"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "423M60000010043_20201228_502M60000010058"
+        }
+      ]
+    },
+    "66101da6e237c5bd1dca54b1925f35d6b1edade15d7afdbcf0d9f37794ed6385": {
+      "amendment_anchor": "DA00579",
+      "clause": 5,
+      "commencement_anchor": "DA00569",
+      "date": "2010-04-01",
+      "expected": "pending",
+      "house_sha256": "6a344b76f0c41a197ef86598484382d2961f78c9df65f388b9e9c6ed01a487dc",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成19年法律第51号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "422CO0000000135_20261031_508CO0000000337"
+        }
+      ]
+    },
+    "662a2cacd38a42283c83e1d501ccb54204eee9f34968298c16df080dcb9b34f4": {
+      "amendment_anchor": "DA00102",
+      "clause": 3,
+      "commencement_anchor": "DA00097",
+      "date": "2010-04-01",
+      "expected": "pending",
+      "house_sha256": "ddc9b7e2b3fa36ee34921b85df0639224d376f3e948e29fe5e49a155a8d1819b",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成25年法律第70号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "427CO0000000068_20210601_501CO0000000125"
+        }
+      ]
+    },
+    "6d095c0276be30aa793bc70a2e155fa339039d538b3b82e84d595cb0fc2a136c": {
+      "amendment_anchor": "DA00911",
+      "clause": 36,
+      "commencement_anchor": "DA00854",
+      "date": "2016-04-02",
+      "expected": "commenced",
+      "house_sha256": "cbef456478f76db05fe52b78f8991e6c8365f32bc87238f9315e9c0a3f100367",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 2,
+      "statute": "平成28年法律第21号",
+      "witnesses": []
+    },
+    "70551abe378d08be6eda5a6c4a9563f74c1713bfa01c1c9fde67473a3ee5ffbb": {
+      "amendment_anchor": "DA00279",
+      "clause": 6,
+      "commencement_anchor": "DA00259",
+      "date": "2015-12-31",
+      "expected": "pending",
+      "house_sha256": "5de71efe14956da88b56ef7c9a40676a19e6e8860529961779e60596b41e310d",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成25年法律第111号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "427CO0000000323_20190701_501CO0000000044"
+        }
+      ]
+    },
+    "754b573374976e43139217b4d944fd6bcbafc9c16cf7326848b50dd3482ac1ab": {
+      "amendment_anchor": "DA00174",
+      "clause": 7,
+      "commencement_anchor": "DA00157",
+      "date": "2016-04-02",
+      "expected": "commenced",
+      "house_sha256": "53f455c63136446cdc65e6759165afd8969a21d80a5b445090f56bf166011463",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成26年法律第34号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[58]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "324CO0000000006_20260401_507CO0000000333"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[108]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "337CO0000000288_20261102_508CO0000000305"
+        }
+      ]
+    },
+    "775570c24dafb48b46cf61de27eb0e8c15f2aeb23fd941f80a18aba73255cb08": {
+      "amendment_anchor": "DA00279",
+      "clause": 6,
+      "commencement_anchor": "DA00259",
+      "date": "2016-01-01",
+      "expected": "commenced",
+      "house_sha256": "5de71efe14956da88b56ef7c9a40676a19e6e8860529961779e60596b41e310d",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成25年法律第111号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "427CO0000000323_20190701_501CO0000000044"
+        }
+      ]
+    },
+    "776bddc251ae7076a7b763550e887a16e457f7e7ce22ef3be75278d3ac7bafc1": {
+      "amendment_anchor": "DA00850",
+      "clause": 45,
+      "commencement_anchor": "DA00660",
+      "date": "2018-04-01",
+      "expected": "commenced",
+      "house_sha256": "4dbcc64df8f11a4c4515309cdc89072551aa93ff2856df3c0080ecf7ce7cb73a",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成27年法律第31号",
+      "witnesses": []
+    },
+    "77c5b14f6f053551f965a532ae5b103f4cde74caf67f884f0d7bb9c7e041afa1": {
+      "amendment_anchor": "DA00001",
+      "clause": 43,
+      "commencement_anchor": "DA00437",
+      "date": "2012-07-10",
+      "expected": "commenced",
+      "house_sha256": "424a3ddb2a701df1a4ef5b36402a859420634af804dfd2e50fe1ede9e86f4b80",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成21年法律第79号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "423CO0000000421_20190401_431CO0000000038"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "423M60000010043_20201228_502M60000010058"
+        }
+      ]
+    },
+    "7adcd974472b07f05ac851f7ae2dccd885cd7aeb4ebfadbe12f8ca0b06e6696d": {
+      "kind": "referendum-annex-payload-preserved",
+      "printed_directive": "DA00580",
+      "printed_house_sha256": "6a344b76f0c41a197ef86598484382d2961f78c9df65f388b9e9c6ed01a487dc",
+      "revision": "322AC0000000067_20170401_428AC0000000039",
+      "xml_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[194]/TableColumn[2]/Sentence[1]"
+    },
+    "7add967031cc99a20b14169acf9bad7bfb6e8f2e22275689d0d4901b7c19b885": {
+      "amendment_anchor": "DA00174",
+      "clause": 7,
+      "commencement_anchor": "DA00157",
+      "date": "2015-04-01",
+      "expected": "pending",
+      "house_sha256": "53f455c63136446cdc65e6759165afd8969a21d80a5b445090f56bf166011463",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成26年法律第34号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[58]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "324CO0000000006_20260401_507CO0000000333"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[108]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "337CO0000000288_20261102_508CO0000000305"
+        }
+      ]
+    },
+    "7aeae9820ef551f9bff6cbe63dad8498e1d7fa0baca2f44a0c44736a11e69556": {
+      "amendment_anchor": "DA00174",
+      "clause": 7,
+      "commencement_anchor": "DA00157",
+      "date": "2010-04-01",
+      "expected": "pending",
+      "house_sha256": "53f455c63136446cdc65e6759165afd8969a21d80a5b445090f56bf166011463",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成26年法律第34号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[58]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "324CO0000000006_20260401_507CO0000000333"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[108]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "337CO0000000288_20261102_508CO0000000305"
+        }
+      ]
+    },
+    "85329486e926cd5b5615f980a1ab9f5a45a2b671ce72c6fa1d6ff89131984440": {
+      "amendment_anchor": "DA00174",
+      "clause": 7,
+      "commencement_anchor": "DA00157",
+      "house_sha256": "53f455c63136446cdc65e6759165afd8969a21d80a5b445090f56bf166011463",
+      "kind": "select-reviewed-commencement-rule",
+      "rule": 0,
+      "statute": "平成26年法律第34号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[58]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "324CO0000000006_20260401_507CO0000000333"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[108]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "337CO0000000288_20261102_508CO0000000305"
+        }
+      ]
+    },
+    "85b148b1c9db46bc6b34f6fb28e77f280e64e771f070be8ac5ff5d456ca8a04b": {
+      "amendment_anchor": "DA00279",
+      "clause": 6,
+      "commencement_anchor": "DA00259",
+      "date": "2015-04-01",
+      "expected": "pending",
+      "house_sha256": "5de71efe14956da88b56ef7c9a40676a19e6e8860529961779e60596b41e310d",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成25年法律第111号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "427CO0000000323_20190701_501CO0000000044"
+        }
+      ]
+    },
+    "8824df736cf0cbd02a0ee49b39103b16de4aa80df25c8a005c7440c985c8cfdf": {
+      "amendment_anchor": "DA00135",
+      "clause": 6,
+      "commencement_anchor": "DA00122",
+      "date": "2015-04-01",
+      "expected": "pending",
+      "house_sha256": "5f796ea24cbecdf7da73b9c4dfc6abdddc101393f2d5c5b1e33a06c21669465f",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成26年法律第115号",
+      "witnesses": []
+    },
+    "88bfec641ea0cf5c74365e0ee0832f16b9dd0981d4966d58327c05c6eebfb5ee": {
+      "amendment_anchor": "DA00911",
+      "clause": 36,
+      "commencement_anchor": "DA00854",
+      "date": "2016-04-01",
+      "expected": "commenced",
+      "house_sha256": "cbef456478f76db05fe52b78f8991e6c8365f32bc87238f9315e9c0a3f100367",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 2,
+      "statute": "平成28年法律第21号",
+      "witnesses": []
+    },
+    "8bff00a79e3151eceafa304aa0ea8a910a2942e0334cf1518625ca8bb9edef14": {
+      "amendment_anchor": "DA00579",
+      "clause": 5,
+      "commencement_anchor": "DA00569",
+      "date": "2016-04-01",
+      "expected": "commenced",
+      "house_sha256": "6a344b76f0c41a197ef86598484382d2961f78c9df65f388b9e9c6ed01a487dc",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成19年法律第51号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "422CO0000000135_20261031_508CO0000000337"
+        }
+      ]
+    },
+    "9401482dae5f4c2f8966713a6cb5b4afd50a1d51bfd28354f250af0f659dcc18": {
+      "amendment_anchor": "DA00102",
+      "clause": 3,
+      "commencement_anchor": "DA00097",
+      "date": "2015-03-31",
+      "expected": "pending",
+      "house_sha256": "ddc9b7e2b3fa36ee34921b85df0639224d376f3e948e29fe5e49a155a8d1819b",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成25年法律第70号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "427CO0000000068_20210601_501CO0000000125"
+        }
+      ]
+    },
+    "9517083e03544e42e10b5a1b214a2c6c6f50b85aa7f90a37969f2bee768b2758": {
+      "amendment_anchor": "DA00001",
+      "clause": 43,
+      "commencement_anchor": "DA00437",
+      "date": "2012-07-08",
+      "expected": "pending",
+      "house_sha256": "424a3ddb2a701df1a4ef5b36402a859420634af804dfd2e50fe1ede9e86f4b80",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成21年法律第79号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "423CO0000000421_20190401_431CO0000000038"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "423M60000010043_20201228_502M60000010058"
+        }
+      ]
+    },
+    "998e432e95dd2e2a312b25e8c088f5c7de74ee0acc9847b5254260296a0af704": {
+      "insertion": "DA00560",
+      "kind": "isolated-immigration-annex-replay",
+      "phase": "comparison",
+      "replacement": "DA00566",
+      "revision": "322AC0000000067_20170401_427AC0000000050",
+      "row_label": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律（平成二十一年法律第七十九号）",
+      "xml_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[202]/TableColumn[2]/Sentence[1]"
+    },
+    "9cbaed0809c4391da600aa789d161150b47cadde5023f785ed1ca5479c5317b1": {
+      "amendment_anchor": "DA00308",
+      "clause": 10,
+      "commencement_anchor": "DA00289",
+      "date": "2010-03-31",
+      "expected": "pending",
+      "house_sha256": "519788355b2059ded2bff2b7425d043d302e1c42652ac93bca50d432e8fd3305",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成21年法律第47号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[27]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "332CO0000000298_20260701_508CO0000000205"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[6]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "348CO0000000038_20260522_508CO0000000152"
+        }
+      ]
+    },
+    "9cf9c1bc88650c409232b77789404245ec07bc4edfc957ea5e4283e82353a96a": {
+      "amendment_anchor": "DA00228",
+      "clause": 4,
+      "commencement_anchor": "DA00209",
+      "date": "2018-04-01",
+      "expected": "commenced",
+      "house_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 2,
+      "statute": "平成26年法律第50号",
+      "witnesses": []
+    },
+    "a16eb681b252cb8574c7088093cb4460a717cc1975e8ac6f93b4a3f271e46048": {
+      "insertion": "DA00560",
+      "kind": "isolated-immigration-annex-replay",
+      "phase": "comparison",
+      "replacement": "DA00566",
+      "revision": "322AC0000000067_20170401_428AC0000000021",
+      "row_label": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律（平成二十一年法律第七十九号）",
+      "xml_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[202]/TableColumn[2]/Sentence[1]"
+    },
+    "a18d13da28c2ec04131da0323bed2af982223a841c3720d6748887357e48f21d": {
+      "amendment_anchor": "DA00228",
+      "clause": 4,
+      "commencement_anchor": "DA00209",
+      "date": "2016-04-01",
+      "expected": "pending",
+      "house_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 2,
+      "statute": "平成26年法律第50号",
+      "witnesses": []
+    },
+    "ad3aa79d4b4cc35ce7e8bf3b3414a5fa8ff8b37cafdd399681ea5d8d2e961b37": {
+      "amendment_anchor": "DA00559",
+      "clause": 42,
+      "commencement_anchor": "DA00437",
+      "house_sha256": "424a3ddb2a701df1a4ef5b36402a859420634af804dfd2e50fe1ede9e86f4b80",
+      "kind": "select-reviewed-commencement-rule",
+      "rule": 4,
+      "statute": "平成21年法律第79号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "revision": "423CO0000000421_20190401_431CO0000000038"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "revision": "423M60000010043_20201228_502M60000010058"
+        }
+      ]
+    },
+    "afb40f562701fdaec5a66f48f12ae6f188420f6d22f5fb927c4127b2f7e84f32": {
+      "amendment_anchor": "DA00228",
+      "clause": 4,
+      "commencement_anchor": "DA00209",
+      "house_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b",
+      "kind": "select-reviewed-commencement-rule",
+      "rule": 2,
+      "statute": "平成26年法律第50号",
+      "witnesses": []
+    },
+    "b2d78bb55d16a58669104b9a4d75cfc50495e0384c29993a9abe14438d741022": {
+      "amendment_anchor": "DA00308",
+      "clause": 10,
+      "commencement_anchor": "DA00289",
+      "date": "2015-04-01",
+      "expected": "commenced",
+      "house_sha256": "519788355b2059ded2bff2b7425d043d302e1c42652ac93bca50d432e8fd3305",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成21年法律第47号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[27]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "332CO0000000298_20260701_508CO0000000205"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[6]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "348CO0000000038_20260522_508CO0000000152"
+        }
+      ]
+    },
+    "b55283bab299e6f1e2849420eb144ab23b25c12560eabc12957b0b6cb7c8379e": {
+      "insertion": "DA00560",
+      "kind": "isolated-immigration-annex-replay",
+      "phase": "comparison",
+      "replacement": "DA00566",
+      "revision": "322AC0000000067_20170401_428AC0000000039",
+      "row_label": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律（平成二十一年法律第七十九号）",
+      "xml_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[203]/TableColumn[2]/Sentence[1]"
+    },
+    "b7f63847a1818cb648ee5bfe33fe985b9c5174a606ea7bc78256eecf6fcd2484": {
+      "amendment_anchor": "DA00850",
+      "clause": 45,
+      "commencement_anchor": "DA00660",
+      "date": "2018-04-02",
+      "expected": "commenced",
+      "house_sha256": "4dbcc64df8f11a4c4515309cdc89072551aa93ff2856df3c0080ecf7ce7cb73a",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成27年法律第31号",
+      "witnesses": []
+    },
+    "bab91495913f8111ab4ddbf8476054ecf5ce7aa3d97a5d14b92bdc49ea7bc2ea": {
+      "amendment_anchor": "DA00135",
+      "clause": 6,
+      "commencement_anchor": "DA00122",
+      "date": "2016-04-01",
+      "expected": "commenced",
+      "house_sha256": "5f796ea24cbecdf7da73b9c4dfc6abdddc101393f2d5c5b1e33a06c21669465f",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成26年法律第115号",
+      "witnesses": []
+    },
+    "c249e882d35f447b8a785919f0aa47416ee9c644de9bec57add0045a0fff0fff": {
+      "amendment_anchor": "DA00102",
+      "clause": 3,
+      "commencement_anchor": "DA00097",
+      "house_sha256": "ddc9b7e2b3fa36ee34921b85df0639224d376f3e948e29fe5e49a155a8d1819b",
+      "kind": "select-reviewed-commencement-rule",
+      "rule": 0,
+      "statute": "平成25年法律第70号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "427CO0000000068_20210601_501CO0000000125"
+        }
+      ]
+    },
+    "c8d7e95baa808cacb09438012a8ff06d01eaa4e86b349b8529f7e4644fc916f3": {
+      "amendment_anchor": "DA00579",
+      "clause": 5,
+      "commencement_anchor": "DA00569",
+      "date": "2010-05-19",
+      "expected": "commenced",
+      "house_sha256": "6a344b76f0c41a197ef86598484382d2961f78c9df65f388b9e9c6ed01a487dc",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成19年法律第51号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "422CO0000000135_20261031_508CO0000000337"
+        }
+      ]
+    },
+    "cae8446f5faccf732477cc712a6e1e1d42a45e02b1d0588604dffec8815c3f7a": {
+      "amendment_anchor": "DA00559",
+      "clause": 42,
+      "commencement_anchor": "DA00437",
+      "date": "2012-01-14",
+      "expected": "commenced",
+      "house_sha256": "424a3ddb2a701df1a4ef5b36402a859420634af804dfd2e50fe1ede9e86f4b80",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 4,
+      "statute": "平成21年法律第79号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "revision": "423CO0000000421_20190401_431CO0000000038"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "revision": "423M60000010043_20201228_502M60000010058"
+        }
+      ]
+    },
+    "cbe4bd6acd7adcf75401dc824d871099fc1432a9168d9f405045b621f54b7d23": {
+      "amendment_anchor": "DA00174",
+      "clause": 7,
+      "commencement_anchor": "DA00157",
+      "date": "2016-03-31",
+      "expected": "pending",
+      "house_sha256": "53f455c63136446cdc65e6759165afd8969a21d80a5b445090f56bf166011463",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成26年法律第34号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[58]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "324CO0000000006_20260401_507CO0000000333"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[108]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "337CO0000000288_20261102_508CO0000000305"
+        }
+      ]
+    },
+    "ccfcf8a353663d7aaef8c4c96aa1144c24c269b0cb38dfde9070ce6eabc41467": {
+      "amendment_anchor": "DA00559",
+      "clause": 42,
+      "commencement_anchor": "DA00437",
+      "date": "2012-01-13",
+      "house_sha256": "424a3ddb2a701df1a4ef5b36402a859420634af804dfd2e50fe1ede9e86f4b80",
+      "kind": "general-date-only-produces-a-different-result",
+      "rule": 4,
+      "statute": "平成21年法律第79号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "revision": "423CO0000000421_20190401_431CO0000000038"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "revision": "423M60000010043_20201228_502M60000010058"
+        }
+      ]
+    },
+    "cde749d574836579dda713e033202a0d43df25944dacabdb43ab33d556885962": {
+      "insertion": "DA00560",
+      "kind": "isolated-immigration-annex-replay",
+      "phase": "before-insertion",
+      "replacement": "DA00566",
+      "row_label": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律（平成二十一年法律第七十九号）"
+    },
+    "cdf3af59f626cff8088f12c3f4e80272b56d3e9929201e788db282fa459b8b04": {
+      "amendment_anchor": "DA00913",
+      "clause": 37,
+      "commencement_anchor": "DA00854",
+      "date": "2017-04-01",
+      "expected": "commenced",
+      "house_sha256": "cbef456478f76db05fe52b78f8991e6c8365f32bc87238f9315e9c0a3f100367",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成28年法律第21号",
+      "witnesses": []
+    },
+    "ce97675c7a498169ef0168e40dd1f92d0d15403e9cb6d277f113d4e5cf28a4fd": {
+      "amendment_anchor": "DA00850",
+      "clause": 45,
+      "commencement_anchor": "DA00660",
+      "date": "2010-04-01",
+      "expected": "pending",
+      "house_sha256": "4dbcc64df8f11a4c4515309cdc89072551aa93ff2856df3c0080ecf7ce7cb73a",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成27年法律第31号",
+      "witnesses": []
+    },
+    "d1df8b3dfe9bafffe9040c996c9102cccff213bc72f7f0d61e93de41225ae3e2": {
+      "amendment_anchor": "DA00579",
+      "clause": 5,
+      "commencement_anchor": "DA00569",
+      "date": "2010-05-17",
+      "expected": "pending",
+      "house_sha256": "6a344b76f0c41a197ef86598484382d2961f78c9df65f388b9e9c6ed01a487dc",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成19年法律第51号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "422CO0000000135_20261031_508CO0000000337"
+        }
+      ]
+    },
+    "d3aeb4a44328d66a6c45e04c9ce9dfc18b6c69229ee53803c1f5dffbba8f5ae6": {
+      "amendment_anchor": "DA00102",
+      "clause": 3,
+      "commencement_anchor": "DA00097",
+      "date": "2015-04-02",
+      "expected": "commenced",
+      "house_sha256": "ddc9b7e2b3fa36ee34921b85df0639224d376f3e948e29fe5e49a155a8d1819b",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成25年法律第70号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "427CO0000000068_20210601_501CO0000000125"
+        }
+      ]
+    },
+    "d6db720532fff276341ad32777d9cc5ca2fd216269256a038fb4301d5c462db9": {
+      "amendment_anchor": "DA00913",
+      "clause": 37,
+      "commencement_anchor": "DA00854",
+      "house_sha256": "cbef456478f76db05fe52b78f8991e6c8365f32bc87238f9315e9c0a3f100367",
+      "kind": "select-reviewed-commencement-rule",
+      "rule": 0,
+      "statute": "平成28年法律第21号",
+      "witnesses": []
+    },
+    "d98b84925dfa4ac1b3b04312277aba331e5a4a6b11e7971800996ac16067a354": {
+      "amendment_anchor": "DA00913",
+      "clause": 37,
+      "commencement_anchor": "DA00854",
+      "date": "2010-04-01",
+      "expected": "pending",
+      "house_sha256": "cbef456478f76db05fe52b78f8991e6c8365f32bc87238f9315e9c0a3f100367",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成28年法律第21号",
+      "witnesses": []
+    },
+    "da66c72ea834fa148bbeb24a3f9c16f2bf75bd3d32c608257a838267b4755f90": {
+      "amendment_anchor": "DA00850",
+      "clause": 45,
+      "commencement_anchor": "DA00660",
+      "date": "2015-04-01",
+      "expected": "pending",
+      "house_sha256": "4dbcc64df8f11a4c4515309cdc89072551aa93ff2856df3c0080ecf7ce7cb73a",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成27年法律第31号",
+      "witnesses": []
+    },
+    "dfdde30503d24aa32bc2b4ac086331e8f1a56a32401b53e1efdd9b62cff4a285": {
+      "amendment_anchor": "DA00228",
+      "clause": 4,
+      "commencement_anchor": "DA00209",
+      "date": "2015-04-01",
+      "expected": "pending",
+      "house_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 2,
+      "statute": "平成26年法律第50号",
+      "witnesses": []
+    },
+    "dff37f074a194d80ff52d34a8d9e49bae106d4b11268e91200d628b27c061c1e": {
+      "insertion": "DA00560",
+      "kind": "isolated-immigration-annex-replay",
+      "phase": "comparison",
+      "replacement": "DA00566",
+      "revision": "322AC0000000067_20170401_429AC0000000004",
+      "row_label": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律（平成二十一年法律第七十九号）",
+      "xml_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[203]/TableColumn[2]/Sentence[1]"
+    },
+    "e3b59639dffa7cfe4d25852d48f1034361cf6de42edab5e407da5268dbe43df3": {
+      "amendment_anchor": "DA00911",
+      "clause": 36,
+      "commencement_anchor": "DA00854",
+      "date": "2015-04-01",
+      "expected": "pending",
+      "house_sha256": "cbef456478f76db05fe52b78f8991e6c8365f32bc87238f9315e9c0a3f100367",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 2,
+      "statute": "平成28年法律第21号",
+      "witnesses": []
+    },
+    "e49c9147dce03bbec72524dfd39d51ec195585d26e276451dbf6d42eee355c11": {
+      "amendment_anchor": "DA00913",
+      "clause": 37,
+      "commencement_anchor": "DA00854",
+      "date": "2017-04-02",
+      "expected": "commenced",
+      "house_sha256": "cbef456478f76db05fe52b78f8991e6c8365f32bc87238f9315e9c0a3f100367",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成28年法律第21号",
+      "witnesses": []
+    },
+    "e78d08c1ae7eff7e73c3f06bc325e08fa516b8f0a269697f6bdff9d5b1f7f10c": {
+      "amendment_anchor": "DA00228",
+      "clause": 4,
+      "commencement_anchor": "DA00209",
+      "date": "2015-01-01",
+      "house_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b",
+      "kind": "general-date-only-produces-a-different-result",
+      "rule": 2,
+      "statute": "平成26年法律第50号",
+      "witnesses": []
+    },
+    "ec232f646c5786142ed653d4626dd77499d4eb768cb02032a4c9d910a8afbeff": {
+      "amendment_anchor": "DA00228",
+      "clause": 4,
+      "commencement_anchor": "DA00209",
+      "date": "2018-03-31",
+      "expected": "pending",
+      "house_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 2,
+      "statute": "平成26年法律第50号",
+      "witnesses": []
+    },
+    "efa24585c0a247574d377f6ac0708a719867c722a2f10ffa712ae59eab5a0eba": {
+      "amendment_anchor": "DA00279",
+      "clause": 6,
+      "commencement_anchor": "DA00259",
+      "date": "2010-04-01",
+      "expected": "pending",
+      "house_sha256": "5de71efe14956da88b56ef7c9a40676a19e6e8860529961779e60596b41e310d",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成25年法律第111号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "427CO0000000323_20190701_501CO0000000044"
+        }
+      ]
+    },
+    "f1fc62337328ed6602977c42040299e2f9cc7de195c4ade0a8d90eb6b8e3c01c": {
+      "amendment_anchor": "DA00228",
+      "clause": 4,
+      "commencement_anchor": "DA00209",
+      "date": "2018-04-02",
+      "expected": "commenced",
+      "house_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 2,
+      "statute": "平成26年法律第50号",
+      "witnesses": []
+    },
+    "f4ff4ecf101f17a551b0b73f2f8883ca7ee349a9a4897fa5f4eb4574c0f2b4a3": {
+      "amendment_anchor": "DA00308",
+      "clause": 10,
+      "commencement_anchor": "DA00289",
+      "date": "2010-04-01",
+      "expected": "commenced",
+      "house_sha256": "519788355b2059ded2bff2b7425d043d302e1c42652ac93bca50d432e8fd3305",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成21年法律第47号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[27]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "332CO0000000298_20260701_508CO0000000205"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[6]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "348CO0000000038_20260522_508CO0000000152"
+        }
+      ]
+    },
+    "f5eeb576fe988aaaa502cd54f90cc09900acede9af4c7cd6223b192d5b4673dd": {
+      "amendment_anchor": "DA00102",
+      "clause": 3,
+      "commencement_anchor": "DA00097",
+      "date": "2015-04-01",
+      "expected": "commenced",
+      "house_sha256": "ddc9b7e2b3fa36ee34921b85df0639224d376f3e948e29fe5e49a155a8d1819b",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成25年法律第70号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "427CO0000000068_20210601_501CO0000000125"
+        }
+      ]
+    },
+    "f6158abc13df2933bd44cb4b506a240db0c3a1052fd4a95a82015c6d9f432973": {
+      "amendment_anchor": "DA00001",
+      "clause": 43,
+      "commencement_anchor": "DA00437",
+      "date": "2015-04-01",
+      "expected": "commenced",
+      "house_sha256": "424a3ddb2a701df1a4ef5b36402a859420634af804dfd2e50fe1ede9e86f4b80",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成21年法律第79号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "423CO0000000421_20190401_431CO0000000038"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "423M60000010043_20201228_502M60000010058"
+        }
+      ]
+    },
+    "fa0253327ab5a13a0520ae52b29ced4df9174821f749ef3438d8d552129a8206": {
+      "amendment_anchor": "DA00913",
+      "clause": 37,
+      "commencement_anchor": "DA00854",
+      "date": "2016-04-01",
+      "expected": "pending",
+      "house_sha256": "cbef456478f76db05fe52b78f8991e6c8365f32bc87238f9315e9c0a3f100367",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": true,
+      "rule": 0,
+      "statute": "平成28年法律第21号",
+      "witnesses": []
+    },
+    "fad47beada626e6bd67a7959031cf66e8a0ad4caef31fec6574db3f91f84d056": {
+      "kind": "referendum-annex-payload-preserved",
+      "printed_directive": "DA00580",
+      "printed_house_sha256": "6a344b76f0c41a197ef86598484382d2961f78c9df65f388b9e9c6ed01a487dc",
+      "revision": "322AC0000000067_20170401_428AC0000000021",
+      "xml_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[193]/TableColumn[2]/Sentence[1]"
+    },
+    "fc35487e3764e9115ffc9d052202739d45871ae44ccacbbf42f2702e1ca1f3dd": {
+      "amendment_anchor": "DA00001",
+      "clause": 43,
+      "commencement_anchor": "DA00437",
+      "date": "2012-07-09",
+      "expected": "commenced",
+      "house_sha256": "424a3ddb2a701df1a4ef5b36402a859420634af804dfd2e50fe1ede9e86f4b80",
+      "kind": "evaluate-commencement-at-date",
+      "query_date": false,
+      "rule": 0,
+      "statute": "平成21年法律第79号",
+      "witnesses": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "423CO0000000421_20190401_431CO0000000038"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "revision": "423M60000010043_20201228_502M60000010058"
+        }
+      ]
+    }
+  },
+  "kernel_inputs": {
+    "JPVerify/ArticleTextHistory.lean": "2f68846c66f19c4b85162fa12cf36cd49c00e62748dcdb5fc9dbdfbed1f37706",
+    "JPVerify/CommencementSchedule.lean": "ea074a3513ccfae64d31f72cc765a23f7b9af865234f71dcce7e13c5a09708ae",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "lean_sha256": "61c8cc54c03cfad02cf14367351c91b3995596396c3491e80db4751ce9c9fc1b",
+  "namespace": "JPVerify.LocalGovernmentCommencementCertificates",
+  "report_sha256": "22b7fe88b7ee020139d90bace683ffbf13263a985039b4f6af9e5b5cdf80fbc8"
+}

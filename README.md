@@ -82,6 +82,8 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make local-government-transition-audit` replays the source review of all 22 Local Autonomy Act amendment records promulgated between April 2015 and April 2017. It also verifies the 2018 commencement of the designated-city task for intractable diseases, amendments to earlier amending laws, and selected changes in the 2014 reform. [Reproduction and limits](GOALS.md#地方自治法の施行日の例外と間接改正)
 
+`make local-government-commencement-audit` compares supplementary commencement wording across all 475 archived Local Autonomy Act amendment records and certifies dates for 12 reviewed amendment clauses. Cabinet orders and ministry regulations corroborate named dates. The isolated Annex I replay checks the two 2012 immigration amendments against all four 2017 comparator editions. [Evidence and reproduction](GOALS.md#地方自治法の施行日を条項ごとに照合)
+
 `make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 25 reconstructed and 36 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.

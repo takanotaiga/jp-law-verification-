@@ -1,0 +1,293 @@
+{
+  "enactments": {
+    "0000110146": {
+      "commencement": [
+        "DA00569",
+        "DB00570"
+      ],
+      "commencement_sha256": "3523841065efbffac97b4ac2842800e5974801b15c63e3e492e62839bc1fbd22",
+      "date_witnesses": [
+        {
+          "alias_kind": "law-alias",
+          "alias_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "bindings": {
+            "0": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          },
+          "xml": {
+            "revision": "422CO0000000135_20261031_508CO0000000337",
+            "sha256": "6bc482a2eb02175e2413ba563e230cdd2d45daa0926034f9fe7b9a5d9b599c97"
+          }
+        }
+      ],
+      "exceptions_reaching_reviewed_clauses": {},
+      "reviewed_spans": [
+        [
+          "DA00579",
+          "DB00582"
+        ]
+      ]
+    },
+    "0000117647": {
+      "commencement": [
+        "DA00289",
+        "DB00292"
+      ],
+      "commencement_sha256": "b8a3d420f6ae75816301c8f2ab3e0dc4e1e7bea7ebf5abf5de4234ea14f09242",
+      "date_witnesses": [
+        {
+          "alias_kind": "named",
+          "alias_path": "/Law[1]/LawBody[1]/SupplProvision[27]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "bindings": {
+            "0": "/Law[1]/LawBody[1]/SupplProvision[27]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          },
+          "xml": {
+            "revision": "332CO0000000298_20260701_508CO0000000205",
+            "sha256": "9944a0119d9da27b2fb771125b0f780e6bf7e119958e64dea414a9376d8e856d"
+          }
+        },
+        {
+          "alias_kind": "named",
+          "alias_path": "/Law[1]/LawBody[1]/SupplProvision[6]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "bindings": {
+            "0": "/Law[1]/LawBody[1]/SupplProvision[6]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          },
+          "xml": {
+            "revision": "348CO0000000038_20260522_508CO0000000152",
+            "sha256": "6895d0401ebc25c5085ea0a071600b1804fe54213d792dd1e213ce36a1eac7f5"
+          }
+        }
+      ],
+      "exceptions_reaching_reviewed_clauses": {},
+      "reviewed_spans": [
+        [
+          "DA00308",
+          "DB00310"
+        ]
+      ]
+    },
+    "0000118035": {
+      "commencement": [
+        "DA00437",
+        "DB00445"
+      ],
+      "commencement_sha256": "c71cc06667088a8aaffdf966d6fceeae315c331962b99247382c41835b581379",
+      "date_witnesses": [
+        {
+          "alias_kind": "amendment-alias",
+          "alias_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "bindings": {
+            "0": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "4": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]"
+          },
+          "xml": {
+            "revision": "423CO0000000421_20190401_431CO0000000038",
+            "sha256": "e5641a744187f7677956ae43b6a35e7f18605458f99bd4e8b30a9a9f31135477"
+          }
+        },
+        {
+          "alias_kind": "amendment-alias",
+          "alias_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "bindings": {
+            "0": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "4": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]"
+          },
+          "xml": {
+            "revision": "423M60000010043_20201228_502M60000010058",
+            "sha256": "8950be4512b78bb39f8b64c9cc86881844ab89f1d1aa5282e98f8e5a34219be6"
+          }
+        }
+      ],
+      "exceptions_reaching_reviewed_clauses": {
+        "4": {
+          "anchor": "DA00441",
+          "clauses": [
+            42
+          ],
+          "selector": "及び第四十二条の規定"
+        }
+      },
+      "reviewed_spans": [
+        [
+          "DA00559",
+          "DA00001"
+        ],
+        [
+          "DA00001",
+          "DB00567"
+        ]
+      ]
+    },
+    "0000129822": {
+      "commencement": [
+        "DA00097",
+        "DB00098"
+      ],
+      "commencement_sha256": "3ef235914036cced30fef976fb0294dfa27a8e6f004da829e9248f764de10796",
+      "date_witnesses": [
+        {
+          "alias_kind": "law-alias",
+          "alias_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "bindings": {
+            "0": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          },
+          "xml": {
+            "revision": "427CO0000000068_20210601_501CO0000000125",
+            "sha256": "45030e0b1d49d145cf363835ba6b0ee5bd84c6f73f7b298114d44a7ad62d566c"
+          }
+        }
+      ],
+      "exceptions_reaching_reviewed_clauses": {},
+      "reviewed_spans": [
+        [
+          "DA00102",
+          "DB00104"
+        ]
+      ]
+    },
+    "0000130905": {
+      "commencement": [
+        "DA00259",
+        "DB00260"
+      ],
+      "commencement_sha256": "65fc9e24127bd8c1b89354a9e6bacaa61ea5b285c53a3c6a5e64682a6adbeffe",
+      "date_witnesses": [
+        {
+          "alias_kind": "law-alias",
+          "alias_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "bindings": {
+            "0": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          },
+          "xml": {
+            "revision": "427CO0000000323_20190701_501CO0000000044",
+            "sha256": "404a8e0789707915fc1f38a2448e5a36c1f0fc0f99b61d3b18deb38ee471a7af"
+          }
+        }
+      ],
+      "exceptions_reaching_reviewed_clauses": {},
+      "reviewed_spans": [
+        [
+          "DA00279",
+          "DB00282"
+        ]
+      ]
+    },
+    "0000132637": {
+      "commencement": [
+        "DA00157",
+        "DB00158"
+      ],
+      "commencement_sha256": "761c3933b4ec89da9207ceb40663d36fa34d13fcea5292761e95ea2f08b5b511",
+      "date_witnesses": [
+        {
+          "alias_kind": "named",
+          "alias_path": "/Law[1]/LawBody[1]/SupplProvision[58]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "bindings": {
+            "0": "/Law[1]/LawBody[1]/SupplProvision[58]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          },
+          "xml": {
+            "revision": "324CO0000000006_20260401_507CO0000000333",
+            "sha256": "bbc12e16670494706623506842ef374e06c9633f014e311f56aba32609cbf7ad"
+          }
+        },
+        {
+          "alias_kind": "named",
+          "alias_path": "/Law[1]/LawBody[1]/SupplProvision[108]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "bindings": {
+            "0": "/Law[1]/LawBody[1]/SupplProvision[108]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          },
+          "xml": {
+            "revision": "337CO0000000288_20261102_508CO0000000305",
+            "sha256": "c2635675850fc9954027893ef76e99ca1cccb6a202e70c31cf0fb22b0bc58ec2"
+          }
+        }
+      ],
+      "exceptions_reaching_reviewed_clauses": {},
+      "reviewed_spans": [
+        [
+          "DA00174",
+          "DB00176"
+        ]
+      ]
+    },
+    "0000132740": {
+      "commencement": [
+        "DA00209",
+        "DB00212"
+      ],
+      "commencement_sha256": "0c00cd874f64cfd7d6f7f07ec153da1a6c6b64ec90c4929f6ce6d350f4821e08",
+      "date_witnesses": [],
+      "exceptions_reaching_reviewed_clauses": {
+        "2": {
+          "anchor": "DA00211",
+          "clauses": [
+            4
+          ],
+          "selector": "第四十条及び附則第四条の規定"
+        }
+      },
+      "reviewed_spans": [
+        [
+          "DA00228",
+          "DB00231"
+        ]
+      ]
+    },
+    "0000133985": {
+      "commencement": [
+        "DA00122",
+        "DB00126"
+      ],
+      "commencement_sha256": "b7c4c38041aed097b8e41e82b938c04c656134b956a185b6a001025d393b0b0d",
+      "date_witnesses": [],
+      "exceptions_reaching_reviewed_clauses": {},
+      "reviewed_spans": [
+        [
+          "DA00135",
+          "DA00137"
+        ]
+      ]
+    },
+    "0000136200": {
+      "commencement": [
+        "DA00660",
+        "DB00664"
+      ],
+      "commencement_sha256": "0976db2cc89d87ee70c1b9ff37aac3b65adab02a73f80e8ad1ea35035612876e",
+      "date_witnesses": [],
+      "exceptions_reaching_reviewed_clauses": {},
+      "reviewed_spans": [
+        [
+          "DA00850",
+          "DB00852"
+        ]
+      ]
+    },
+    "0000138857": {
+      "commencement": [
+        "DA00854",
+        "DB00857"
+      ],
+      "commencement_sha256": "707f8c183162879a332cf8e364fbb2caff24fe6e3d428b417869c4ae2064b49b",
+      "date_witnesses": [],
+      "exceptions_reaching_reviewed_clauses": {
+        "2": {
+          "anchor": "DA00856",
+          "clauses": [
+            36
+          ],
+          "selector": "第三十三条、第三十六条及び第三十八条の規定"
+        }
+      },
+      "reviewed_spans": [
+        [
+          "DA00911",
+          "DA00913"
+        ],
+        [
+          "DA00913",
+          "DB00915"
+        ]
+      ]
+    }
+  }
+}
