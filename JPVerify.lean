@@ -9,3 +9,4 @@ import JPVerify.EnactmentReplay
 import JPVerify.DatedAmendment
 import JPVerify.HistoricalBody
 import JPVerify.AmendmentScope
+import JPVerify.ReplacementBaseline

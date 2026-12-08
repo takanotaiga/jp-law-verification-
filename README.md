@@ -52,6 +52,8 @@ Certificates use Lean's kernel at trust level zero. They use explicit proof term
 
 `make real-property-audit` checks Articles 59 and 83 of the Real Property Registration Act. It binds amendment clauses to House publications and traces later amendments to their immediate target instrument before comparing the recovered text with e-Gov. The scope audit checks explicitly numbered articles and ranges under the recorded review assumptions. [Evidence and reproduction](GOALS.md#不動産登記法の改正附則をたどる履歴復元)
 
+`make civil-rehabilitation-audit` checks the text of Civil Rehabilitation Act Article 239(1) cited on 2014-12-01. It starts from the enactment that inserted the paragraph, checks subsequent direct and indirect amendment scopes, and uses a substantive change in Article 239(5)(ii) as a control. [Evidence and reproduction](GOALS.md#民事再生法第239条第1項の新設時本文からの復元)
+
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
 
 ## Data operations and coverage limits

@@ -1,0 +1,2199 @@
+{
+  "address": [
+    239,
+    1
+  ],
+  "citation": {
+    "address": [
+      "239",
+      "1",
+      ""
+    ],
+    "asof": "2014-12-01",
+    "law_candidates": [
+      "411AC0000000225"
+    ],
+    "legal_applicability": "unverified",
+    "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[1]/Article[5]/Paragraph[1]/Item[10]/Subitem1[2]/Subitem1Sentence[1]/Column[1]/Sentence[1]",
+    "quote": "平成十一年法律第二百二十五号）第二百三十九条第一項",
+    "revision": "416AC0000000075_20141201_425AC0000000045",
+    "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+    "span": [
+      6,
+      31
+    ],
+    "status": "edition-unavailable",
+    "targets": []
+  },
+  "citation_xml": {
+    "amendment": "平成二十五年法律第四十五号",
+    "archive": "api/historical-text/416AC0000000075_20141201_425AC0000000045.xml",
+    "date": "2014-12-01",
+    "law_number": "平成十六年法律第七十五号",
+    "revision": "416AC0000000075_20141201_425AC0000000045",
+    "sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000075_20141201_425AC0000000045?response_format=xml"
+  },
+  "commenced_by": "2001-05-29",
+  "commencement_clause": [
+    "DA00423",
+    "第一条　この法律は、公布の日から起算して六月を超えない範囲内において政令で定める日から施行する。"
+  ],
+  "comparison_sentences": [
+    [
+      "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "第二百二十一条第一項に規定する債務者のうち、給与又はこれに類する定期的な収入を得る見込みがある者であって、かつ、その額の変動の幅が小さいと見込まれるものは、この節に規定する特則の適用を受ける再生手続（以下「給与所得者等再生」という。）を行うことを求めることができる。"
+    ]
+  ],
+  "comparison_xml": {
+    "amendment": "平成二十六年法律第九十一号",
+    "archive": "api/historical-text/411AC0000000225_20150501_426AC0000000091.xml",
+    "date": "2015-05-01",
+    "law_number": "平成十一年法律第二百二十五号",
+    "revision": "411AC0000000225_20150501_426AC0000000091",
+    "sha256": "2ddbef4248b803b38fffe43a2f83e8f9960e146571b786b6886709dd461c0022",
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000225_20150501_426AC0000000091?response_format=xml"
+  },
+  "control": {
+    "address": [
+      239,
+      5,
+      2
+    ],
+    "after": "再生債務者について次のイからハまでに掲げる事由のいずれかがある場合において、それぞれイからハまでに定める日から七年以内に当該申述がされたこと。",
+    "anchor": "CA00472",
+    "before": "再生債務者について次のイからハまでに掲げる事由のいずれかがある場合において、それぞれイからハまでに定める日から十年以内に当該申述がされたこと。",
+    "comparison_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[1]/Paragraph[5]/Item[2]/ItemSentence[1]/Sentence[1]",
+    "left": "再生債務者について次のイからハまでに掲げる事由のいずれかがある場合において、それぞれイからハまでに定める日から",
+    "line": "第二百三十九条第五項第二号中「十年」を「七年」に改め、同号ハ中「第三百六十六条ノ十一」を「第二百五十二条第一項」に、「免責」を「免責許可」に改める。",
+    "new": "七年",
+    "old": "十年",
+    "original_anchor": "CA00178",
+    "right": "以内に当該申述がされたこと。"
+  },
+  "inputs": {
+    "ndl_report": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df",
+    "review": "46523679ccf57c9d2a2c97bf564672625717c6b763964804b8b1b00866ecd391"
+  },
+  "insertion": {
+    "block_paragraphs": 298,
+    "block_sha256": "d02bca7375c5af1cbb30f3f6d06dadf85871f0a323eede9312224f307ea09db4",
+    "catalog_event": {
+      "announcement": "平成12年11月29日法律第128号",
+      "note": "平成12年11月29日号外　法律第128号〔民事再生法等の一部を改正する法律一条による改正〕",
+      "promulgated": "2000-11-29",
+      "related_ndl_id": "0000088358",
+      "relation": "改正"
+    },
+    "chapter": [
+      "CA00059",
+      "第十三章　小規模個人再生及び給与所得者等再生に関する特則"
+    ],
+    "clause": [
+      false,
+      1
+    ],
+    "directive": [
+      "CA00058",
+      "第十一章を第十二章とし、同章の次に次の一章を加える。"
+    ],
+    "following_heading": [
+      "CB00285",
+      "（破産法の一部改正）"
+    ],
+    "listed_source": "に改める。",
+    "paragraph": {
+      "anchor": "CA00172",
+      "source": "第二百三十九条　第二百二十一条第一項に規定する債務者のうち、給与又はこれに類する定期的な収入を得る見込みがある者であって、かつ、その額の変動の幅が小さいと見込まれるものは、この節に規定する特則の適用を受ける再生手続（以下「給与所得者等再生」という。）を行うことを求めることができる。",
+      "text": "第二百二十一条第一項に規定する債務者のうち、給与又はこれに類する定期的な収入を得る見込みがある者であって、かつ、その額の変動の幅が小さいと見込まれるものは、この節に規定する特則の適用を受ける再生手続（以下「給与所得者等再生」という。）を行うことを求めることができる。"
+    },
+    "publication_id": "0000088358",
+    "qualification": null,
+    "section": [
+      "CA00170",
+      "第二節　給与所得者等再生"
+    ],
+    "source_opening": [
+      "CA00003",
+      "第一条　民事再生法（平成十一年法律第二百二十五号）の一部を次のように改正する。"
+    ],
+    "target_ndl_id": "0000086310"
+  },
+  "law": "411AC0000000225",
+  "legal_applicability": "unverified",
+  "ndl_id": "0000086310",
+  "ndl_index": {
+    "detail": {
+      "archive": "api/ndl-index/8cfb2b480f9872c2b57bce37bee49ab288f0557605ed1284436ab2c5dded3406.json",
+      "sha256": "19eea8e3665e6f6f53219c4f411d53aab110c554c204da3dce396f20d2da7886",
+      "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000086310"
+    },
+    "history": {
+      "archive": "api/ndl-index/a73eab1cc643113e3d2c29e208622224a8b2dca31cbb06997bf239813da8676b.json",
+      "sha256": "9ce748852efd147f915792568f06e8c65a77978a8790581aabe6afec176d3abf",
+      "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000086310"
+    },
+    "links": {
+      "archive": "api/ndl-index/851fc0972f508e932a62ca8746ed0597ab242665743f1e389dc0078fef5f8cf4.json",
+      "sha256": "9886c19bc4235c60b535afc2b0ce36026a9af3b2a89e0a148164223a140e67ff",
+      "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000086310"
+    }
+  },
+  "publications": {
+    "0000088305": {
+      "archive": "ndl/house-enactments/3805fe439ec75cafb8a5ced601bfe2862ab7b7eb9322a7457f0662c0ac0bc12f.html",
+      "bytes": 72452,
+      "page_title": "法律第百二十九号（平一二・一一・二九）",
+      "sha256": "88836b01eb932aac4b9fae03a2881fd60b7940f68182291cec950344e291c05a",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15020001129129.htm"
+    },
+    "0000088358": {
+      "archive": "ndl/house-enactments/fc07c103ea0184e28a879039786739a5e7e606434469397926f2173878546221.html",
+      "bytes": 94461,
+      "page_title": "法律第百二十八号（平一二・一一・二九）",
+      "sha256": "c8e6554c898b01264644923b1fad20f6ab2d90a34cdf4bf208d6180b43df8eaf",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15020001129128.htm"
+    },
+    "0000090435": {
+      "archive": "ndl/house-enactments/f03789ab6fd46c0858dfc3cea95a4971cfb6055b7d2cdab33e2ec4ccdf98b5c9.html",
+      "bytes": 138701,
+      "page_title": "法律第八十号（平一三・六・二九）",
+      "sha256": "ad5fa6f975bd71ec7d96d8d2cd2bfc2e0a54b52470f7999ba1e5922d844085c2",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15120010629080.htm"
+    },
+    "0000091131": {
+      "archive": "ndl/house-enactments/7f2a0c100ef6f74dd9f33ebf477f27e0a2ec8bcdef731e25790cf5851d6c4b36.html",
+      "bytes": 504014,
+      "page_title": "商法等の一部を改正する法律の施行に伴う関係法律の整備に関する法律",
+      "sha256": "01e45b215fb1cc4ab5e154c9edd579e248ecf5d64921370e8e9762a0517a9fa5",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15320011128129.htm"
+    },
+    "0000092586": {
+      "archive": "ndl/house-enactments/efcc24a8a71a8bc8b5f0b28a91eff4e850ab761252d71d7f3f664794b32fdeee.html",
+      "bytes": 220939,
+      "page_title": "商法等の一部を改正する法律の施行に伴う関係法律の整備に関する法律",
+      "sha256": "363f3457ab2d48ebed47b04462b7b3e6611df23272f75b6c78800e21310b8145",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020529045.htm"
+    },
+    "0000093025": {
+      "archive": "ndl/house-enactments/49fe02fc60192e5d3d42370744ef610d3e38b81bed3ea44a6e1b8213d3293458.html",
+      "bytes": 321290,
+      "page_title": "日本郵政公社法施行法",
+      "sha256": "897a583f1c888e280a78f1d361cfa6d356a81b0ccf9b5d8e6bd0de97eeb6c10e",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020731098.htm"
+    },
+    "0000093041": {
+      "archive": "ndl/house-enactments/65fbbf6adb1014b00906f6f5b61fa6e67fd1383f7b4dfa5816dfe935a87661d0.html",
+      "bytes": 48777,
+      "page_title": "民間事業者による信書の送達に関する法律の施行に伴う関係法律の整備等に関する法律",
+      "sha256": "0c1979f87b729e01523940eaadc58517e377cfb4ebd4ee266b3e583f4edfb8c3",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020731100.htm"
+    },
+    "0000093675": {
+      "archive": "ndl/house-enactments/36f1793164c953af229fade79fa9d888d412b138f1ec8359355452e93ef43d6f.html",
+      "bytes": 516268,
+      "page_title": "会社更生法の施行に伴う関係法律の整備に関する法律",
+      "sha256": "9f5b8fe0ba72e70e2cf83f7d7b5414356548bb0be84b49b7da6435feb95bf50b",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15520021213155.htm"
+    },
+    "0000095791": {
+      "archive": "ndl/house-enactments/123fe2e681970073fcc41a47cbc6efe20b18494905941ad6d166b0d43ccf6138.html",
+      "bytes": 67909,
+      "page_title": "仲裁法",
+      "sha256": "45d6e524c6fe67f782a0f207a3de457845b9d79d0d602c3fd198c588bd3ba9f3",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030801138.htm"
+    },
+    "0000095811": {
+      "archive": "ndl/house-enactments/375be70dfb31f64eb959425a599645d932009ca0c2845bc4b4a38cb860e32c05.html",
+      "bytes": 92323,
+      "page_title": "担保物権及び民事執行制度の改善のための民法等の一部を改正する法律",
+      "sha256": "7d1a4fabb76f6e639b4f2630fe58c92d855e3e0749ac4f557ae9668ced989789",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030801134.htm"
+    },
+    "0000098308": {
+      "archive": "ndl/house-enactments/563283d3e36cc6c7b16f95a9dc2e2d2b45a294ea1fe020dec3677cc7156b2e1e.html",
+      "bytes": 569358,
+      "page_title": "破産法の施行に伴う関係法律の整備等に関する法律",
+      "sha256": "c7b47f88aefb178c576f7a3ea21c804012e49fa6895fc0e030cedbc983f53fa5",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040602076.htm"
+    },
+    "0000098353": {
+      "archive": "ndl/house-enactments/91c9c4fd8f3afa0478dadcd8c5d0f0031613b25f9de572c3816d102018955397.html",
+      "bytes": 747831,
+      "page_title": "株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律",
+      "sha256": "73bb3f637c23362b5f98d4fd8896d65c42d4928b726a639052904ef7341812fe",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040609088.htm"
+    },
+    "0000098432": {
+      "archive": "ndl/house-enactments/e20c0f51df83f9096ac0dc007634ae95d5c3100c6e1a53f4b3cd1b9566fc0f46.html",
+      "bytes": 110608,
+      "page_title": "不動産登記法の施行に伴う関係法律の整備等に関する法律",
+      "sha256": "3d877bb3e035ab6dc8ecdb0240505ee35e897cf56b3cca544dac8b2b34af9705",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040618124.htm"
+    },
+    "0000099640": {
+      "archive": "ndl/house-enactments/10275bf4a14570f3b594cc81b2c7d345157169fb9629ef612b439ea4f1856674.html",
+      "bytes": 468485,
+      "page_title": "民法の一部を改正する法律",
+      "sha256": "fa60e91959c2d90fbee4fec8b1f2188919a1bfe6dc501960bb17a83c54878e58",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041201147.htm"
+    },
+    "0000099722": {
+      "archive": "ndl/house-enactments/df825c6e1a6125af05f64f5b3761babb26ed6c4c862ed4f5eb448ecaad1f8461.html",
+      "bytes": 24534,
+      "page_title": "日本郵政公社による証券投資信託の受益証券の募集の取扱い等のための日本郵政公社の業務の特例等に関する法律",
+      "sha256": "c4693a49c1adbb937a70c74d124ff1a6dade4c2d9aace62d2c7fdf684573eb20",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041210165.htm"
+    },
+    "0000102829": {
+      "archive": "ndl/house-enactments/336a33c2c738f3df8b4b07d820b250fa52843c8f34fc162371597ca690a696b3.html",
+      "bytes": 4433233,
+      "page_title": "会社法の施行に伴う関係法律の整備等に関する法律",
+      "sha256": "1418e20943c72fe9b1965319cb980cdd7097466b7e50c0e1c6334ef59289382b",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm"
+    },
+    "0000106761": {
+      "archive": "ndl/house-enactments/17206682e53e22329d413ce1abff3fb2de58a696de5fe178a8ae870dc27cac65.html",
+      "bytes": 927636,
+      "page_title": "一般社団法人及び一般財団法人に関する法律及び公益社団法人及び公益財団法人の認定等に関する法律の施行に伴う関係法律の整備等に関する法律",
+      "sha256": "e59810cf88eebccf0ba826d33ceeb19e4edb879bf12de7ed56fc0e909b113b8d",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060602050.htm"
+    },
+    "0000106841": {
+      "archive": "ndl/house-enactments/d1d9c5a6f2176e343f777fe04a9f01b5a17f58d2d62b55270ef5aa622b5371a3.html",
+      "bytes": 235416,
+      "page_title": "証券取引法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+      "sha256": "c65fbe3bcd5b73fd69dc613d2499cdcb83752bfe9c448f05d893bfe763bedaf2",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060614066.htm"
+    },
+    "0000106917": {
+      "archive": "ndl/house-enactments/e96bddcf248079f1f7c08ac34ed07a82167d3dd824a6c06efe900ae12075364a.html",
+      "bytes": 161430,
+      "page_title": "良質な医療を提供する体制の確立を図るための医療法等の一部を改正する法律",
+      "sha256": "bb6b8a2a6c6a515dd817108c2fa10ceafbba438e2769b84a55e3477929b03a77",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060621084.htm"
+    },
+    "0000123257": {
+      "archive": "ndl/house-enactments/ee312146ddcf1dcb0cc78428716260b54dd2c7ad1e27e9885ca4af909ffe0761.html",
+      "bytes": 94156,
+      "page_title": "情報処理の高度化等に対処するための刑法等の一部を改正する法律",
+      "sha256": "6692ff6a611fe98cf0ecea59c7cedb07687df083569bd5a7fa1d3a79376e318d",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110624074.htm"
+    },
+    "0000126279": {
+      "archive": "ndl/house-enactments/25e08ba7ccbab8cadc669a298040a7e3b7bfd6e9e46b4610f6bf6961d50df20e.html",
+      "bytes": 985248,
+      "page_title": "租税特別措置法等の一部を改正する法律",
+      "sha256": "5a9c1313d4533eb6881555f4b8f93e69c0d0fe36cfcc8e678c3bdfb709892385",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120331016.htm"
+    },
+    "0000129750": {
+      "archive": "ndl/house-enactments/d7d949dce516c12dc2b170cb086116c7d61fbbe6043e68796e88bd40a125648f.html",
+      "bytes": 506148,
+      "page_title": "金融商品取引法等の一部を改正する法律",
+      "sha256": "0b90de244b891a90bf4f93d4ea95f30e6b7fe0f7b0abc9d942337fdeb6c6e862",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18320130619045.htm"
+    },
+    "0000132966": {
+      "archive": "ndl/house-enactments/f2a031148efbf5f49d80617eb0f0a6e28c1fea4480ea3ad388a84693cb35baf5.html",
+      "bytes": 434396,
+      "page_title": "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+      "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+    }
+  },
+  "scope_checks": [
+    {
+      "block_paragraphs": 4,
+      "block_sha256": "81861fa5608ea9d2a51439b8ee70d92bbd7f24bfb6650eeb600cb53a2321a38a",
+      "candidate_articles": [
+        4
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成12年11月29日法律第129号",
+        "note": "平成12年11月29日号外　法律第129号〔外国倒産処理手続の承認援助に関する法律附則九条による改正〕",
+        "promulgated": "2000-11-29",
+        "related_ndl_id": "0000088305",
+        "relation": "改正"
+      },
+      "clause": [
+        true,
+        9
+      ],
+      "following_heading": null,
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000088305",
+      "qualification": [
+        "CA00042",
+        "民事再生法（平成十一年法律第二百二十五号）"
+      ],
+      "scope_review": "第四条の削除と第四条の二の繰上げ。",
+      "source_opening": [
+        "DA00380",
+        "第九条　民事再生法の一部を次のように改正する。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 9,
+      "block_sha256": "308927c4b177e75906793f60a47dcdfb167f7cba620e6cbd98d213be73566636",
+      "candidate_articles": [
+        5,
+        12,
+        154,
+        161,
+        183,
+        212,
+        213,
+        217,
+        220,
+        377
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成13年6月29日法律第80号",
+        "note": "平成13年6月29日号外　法律第80号〔商法等の一部を改正する等の法律の施行に伴う関係法律の整備に関する法律九三条による改正〕",
+        "promulgated": "2001-06-29",
+        "related_ndl_id": "0000090435",
+        "relation": "改正"
+      },
+      "clause": [
+        false,
+        93
+      ],
+      "following_heading": [
+        "CB00563",
+        "（民事再生法の一部改正に伴う経過措置）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000090435",
+      "qualification": null,
+      "scope_review": "株式関係の改正。再生計画等を変更。",
+      "source_opening": [
+        "CA00554",
+        "第九十三条　民事再生法（平成十一年法律第二百二十五号）の一部を次のように改正する。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 3,
+      "block_sha256": "af69d76ffecbfb4fa24f032f0cab0e43b7a15df1dd4c1238efa29bbd50f0ddfd",
+      "candidate_articles": [
+        43,
+        246
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成13年11月28日法律第129号",
+        "note": "平成13年11月28日号外　法律第129号〔商法等の一部を改正する法律の施行に伴う関係法律の整備に関する法律一四二条による改正〕",
+        "promulgated": "2001-11-28",
+        "related_ndl_id": "0000091131",
+        "relation": "改正"
+      },
+      "clause": [
+        false,
+        142
+      ],
+      "following_heading": [
+        "CB01592",
+        "（弁理士法の一部改正）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000091131",
+      "qualification": null,
+      "scope_review": "再生計画と株式・新株予約権。",
+      "source_opening": [
+        "CA01589",
+        "第百四十二条　民事再生法（平成十一年法律第二百二十五号）の一部を次のように改正する。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 7,
+      "block_sha256": "be4d63dcd1031a9d0abbb9f2555cbefd1c76259c1ef99eb8d6bbaa719c3baa8d",
+      "candidate_articles": [
+        16,
+        59,
+        142,
+        161,
+        183,
+        246,
+        250,
+        376
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成14年5月29日法律第45号",
+        "note": "平成14年5月29日号外　法律第45号〔商法等の一部を改正する法律の施行に伴う関係法律の整備に関する法律七一条による改正〕",
+        "promulgated": "2002-05-29",
+        "related_ndl_id": "0000092586",
+        "relation": "改正"
+      },
+      "clause": [
+        false,
+        71
+      ],
+      "following_heading": [
+        "CB00905",
+        "（民事再生法の一部改正に伴う経過措置）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000092586",
+      "qualification": null,
+      "scope_review": "株式・新株予約権関係の文言。",
+      "source_opening": [
+        "CA00898",
+        "第七十一条　民事再生法（平成十一年法律第二百二十五号）の一部を次のように改正する。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 2,
+      "block_sha256": "8486201c038b80dae4769836d5a81bf01c3561a2683dc984381a354bce1ac4bf",
+      "candidate_articles": [
+        73
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成14年7月31日法律第98号",
+        "note": "平成14年7月31日号外　法律第98号〔日本郵政公社法施行法九六条による改正〕",
+        "promulgated": "2002-07-31",
+        "related_ndl_id": "0000093025",
+        "relation": "改正"
+      },
+      "clause": [
+        false,
+        96
+      ],
+      "following_heading": [
+        "CB01232",
+        "（外国倒産処理手続の承認援助に関する法律の一部改正）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000093025",
+      "qualification": null,
+      "scope_review": "日本郵政公社に関する改正。",
+      "source_opening": [
+        "CA01230",
+        "第九十六条　民事再生法（平成十一年法律第二百二十五号）の一部を次のように改正する。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 6,
+      "block_sha256": "b74c7fd761043cb34bee0174760924017af04788dfc3496dfddec6c7918c8ab3",
+      "candidate_articles": [
+        2,
+        10,
+        43,
+        65,
+        73,
+        74,
+        102
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成14年7月31日法律第100号",
+        "note": "平成14年7月31日号外　法律第100号〔民間事業者による信書の送達に関する法律の施行に伴う関係法律の整備等に関する法律二九条による改正〕",
+        "promulgated": "2002-07-31",
+        "related_ndl_id": "0000093041",
+        "relation": "改正"
+      },
+      "clause": [
+        false,
+        29
+      ],
+      "following_heading": [
+        "CB00127",
+        "（外国倒産処理手続の承認援助に関する法律の一部改正）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000093041",
+      "qualification": null,
+      "scope_review": "信書送達に関する改正。",
+      "source_opening": [
+        "CA00121",
+        "第二十九条　民事再生法（平成十一年法律第二百二十五号）の一部を次のように改正する。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 82,
+      "block_sha256": "bd84d06da3662e04c5dd886217daead757f758868ea89722395ab2261df8c995",
+      "candidate_articles": [
+        16,
+        50,
+        85,
+        91,
+        95,
+        102,
+        104,
+        112,
+        114,
+        115,
+        117,
+        118,
+        120,
+        125,
+        155,
+        167,
+        169,
+        170,
+        171,
+        172,
+        174,
+        187,
+        191,
+        193,
+        194,
+        197,
+        200,
+        201,
+        211,
+        212,
+        214,
+        216,
+        230,
+        240,
+        248
+      ],
+      "candidate_ranges": [
+        [
+          169,
+          172
+        ]
+      ],
+      "catalog_event": {
+        "announcement": "平成14年12月13日法律第155号",
+        "note": "平成14年12月13日号外　法律第155号〔会社更生法の施行に伴う関係法律の整備に関する法律一九条による改正〕",
+        "promulgated": "2002-12-13",
+        "related_ndl_id": "0000093675",
+        "relation": "改正"
+      },
+      "clause": [
+        false,
+        19
+      ],
+      "following_heading": [
+        "CB02342",
+        "（農水産業協同組合の再生手続の特例等に関する法律の一部改正）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000093675",
+      "qualification": null,
+      "scope_review": "会社更生法との参照・用語等を整理。",
+      "source_opening": [
+        "CA02260",
+        "第十九条　民事再生法（平成十一年法律第二百二十五号）の一部を次のように改正する。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 6,
+      "block_sha256": "b6dc5f82de8e321bec0239c6592a8dbb445e07f8b04a5fb17feb04311b543a87",
+      "candidate_articles": [
+        41
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成15年8月1日法律第138号",
+        "note": "平成15年8月1日号外　法律第138号〔仲裁法附則一〇条による改正〕",
+        "promulgated": "2003-08-01",
+        "related_ndl_id": "0000095791",
+        "relation": "改正"
+      },
+      "clause": [
+        true,
+        10
+      ],
+      "following_heading": [
+        "DB00345",
+        "（不動産登記法の一部改正）"
+      ],
+      "listed_source": "四　民事再生法（平成十一年法律第二百二十五号）第四十一条第一項第六号",
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000095791",
+      "qualification": null,
+      "scope_review": "仲裁契約の用語置換は第四十一条第一項第六号。",
+      "source_opening": [
+        "DA00339",
+        "第十条　次に掲げる法律の規定中「仲裁契約」を「仲裁合意」に改める。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 6,
+      "block_sha256": "f05b94c6639a9e071277a172b9ee480a2e13a480ad0315ae4393a52aa15bd540",
+      "candidate_articles": [
+        31,
+        39,
+        122,
+        123,
+        197
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成15年8月1日法律第134号",
+        "note": "平成15年8月1日号外　法律第134号〔担保物権及び民事執行制度の改善のための民法等の一部を改正する法律附則四〇条による改正〕",
+        "promulgated": "2003-08-01",
+        "related_ndl_id": "0000095811",
+        "relation": "改正"
+      },
+      "clause": [
+        true,
+        40
+      ],
+      "following_heading": [
+        "DB00458",
+        "（農水産業協同組合の再生手続の特例等に関する法律の一部改正）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000095811",
+      "qualification": null,
+      "scope_review": "担保物権・民事執行に伴う改正。",
+      "source_opening": [
+        "DA00452",
+        "第四十条　民事再生法（平成十一年法律第二百二十五号）の一部を次のように改正する。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 588,
+      "block_sha256": "263101c6e951c8871d3c97c0c4c2bd497893eff52099dfd6b3cf098d18e3476f",
+      "candidate_articles": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        10,
+        11,
+        12,
+        13,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        34,
+        35,
+        36,
+        37,
+        39,
+        40,
+        41,
+        42,
+        43,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        62,
+        63,
+        64,
+        65,
+        67,
+        68,
+        70,
+        71,
+        72,
+        73,
+        76,
+        77,
+        78,
+        79,
+        80,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        97,
+        98,
+        99,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        109,
+        111,
+        112,
+        113,
+        114,
+        115,
+        117,
+        118,
+        119,
+        120,
+        122,
+        124,
+        125,
+        126,
+        127,
+        128,
+        131,
+        132,
+        133,
+        134,
+        136,
+        137,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        146,
+        148,
+        149,
+        150,
+        154,
+        155,
+        156,
+        160,
+        162,
+        163,
+        164,
+        166,
+        167,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        181,
+        183,
+        184,
+        185,
+        186,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        197,
+        199,
+        206,
+        208,
+        209,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        220,
+        221,
+        222,
+        223,
+        225,
+        226,
+        229,
+        230,
+        231,
+        232,
+        234,
+        235,
+        237,
+        238,
+        240,
+        241,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        280,
+        423,
+        424,
+        644,
+        647,
+        654,
+        749,
+        752,
+        760,
+        766,
+        771,
+        788,
+        877,
+        880
+      ],
+      "candidate_ranges": [
+        [
+          104,
+          107
+        ],
+        [
+          191,
+          193
+        ],
+        [
+          644,
+          647
+        ],
+        [
+          877,
+          880
+        ]
+      ],
+      "catalog_event": {
+        "announcement": "平成16年6月2日法律第76号",
+        "note": "平成16年6月2日号外　法律第76号〔破産法の施行に伴う関係法律の整備等に関する法律一・一三五条による改正〕",
+        "promulgated": "2004-06-02",
+        "related_ndl_id": "0000098308",
+        "relation": "改正"
+      },
+      "clause": [
+        false,
+        1
+      ],
+      "following_heading": [
+        "CB00588",
+        "（会社更生法の一部改正）"
+      ],
+      "listed_source": "に改める。",
+      "other_law_spans": [],
+      "paragraph_edits": [
+        {
+          "address": [
+            239,
+            5,
+            2
+          ],
+          "anchor": "CA00472",
+          "line": "第二百三十九条第五項第二号中「十年」を「七年」に改め、同号ハ中「第三百六十六条ノ十一」を「第二百五十二条第一項」に、「免責」を「免責許可」に改める。",
+          "new": "七年",
+          "old": "十年"
+        }
+      ],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000098308",
+      "qualification": null,
+      "scope_review": "第二百三十九条の改正指示は第五項第二号と同号ハ。",
+      "source_opening": [
+        "CA00005",
+        "第一条　民事再生法（平成十一年法律第二百二十五号）の一部を次のように改正する。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 2,
+      "block_sha256": "20755e7114fbc3528eda249e7eaed00c99921b055396241ab7655f3915d6bba6",
+      "candidate_articles": [
+        21
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成16年6月2日法律第76号",
+        "note": "平成16年6月2日号外　法律第76号〔破産法の施行に伴う関係法律の整備等に関する法律一・一三五条による改正〕",
+        "promulgated": "2004-06-02",
+        "related_ndl_id": "0000098308",
+        "relation": "改正"
+      },
+      "clause": [
+        false,
+        135
+      ],
+      "following_heading": [
+        "CB02645",
+        "（株式会社産業再生機構法の一部改正）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        19,
+        0
+      ],
+      "publication_id": "0000098308",
+      "qualification": null,
+      "scope_review": "親改正法の第二十一条を改める。",
+      "source_opening": [
+        "CA02643",
+        "第百三十五条　会社更生法の施行に伴う関係法律の整備に関する法律（平成十四年法律第百五十五号）の一部を次のように改正する。"
+      ],
+      "target_clause": [
+        false,
+        19
+      ],
+      "target_ndl_id": "0000093675"
+    },
+    {
+      "block_paragraphs": 2,
+      "block_sha256": "e34fb93a00adbe30f7ee3348c95acd5585027c3e5f18ef820ddeb94ea4bf78e3",
+      "candidate_articles": [
+        183
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成16年6月9日法律第88号",
+        "note": "平成16年6月9日号外　法律第88号〔株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律附則一二五条による改正〕",
+        "promulgated": "2004-06-09",
+        "related_ndl_id": "0000098353",
+        "relation": "改正"
+      },
+      "clause": [
+        true,
+        125
+      ],
+      "following_heading": [
+        "DB02296",
+        "（農林中央金庫法の一部改正）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000098353",
+      "qualification": null,
+      "scope_review": "株式等の振替に伴う参照の変更。",
+      "source_opening": [
+        "DA02294",
+        "第百二十五条　民事再生法（平成十一年法律第二百二十五号）の一部を次のように改正する。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 3,
+      "block_sha256": "f7d1b4e3b8f1fdeaeb0b542794bd12a0cec3968bb994691286111a815313c0ea",
+      "candidate_articles": [
+        45
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成16年6月18日法律第124号",
+        "note": "平成16年6月18日号外　法律第124号〔不動産登記法の施行に伴う関係法律の整備等に関する法律八二条による改正〕",
+        "promulgated": "2004-06-18",
+        "related_ndl_id": "0000098432",
+        "relation": "改正"
+      },
+      "clause": [
+        false,
+        82
+      ],
+      "following_heading": [
+        "CB00572",
+        "（中間法人法の一部改正）"
+      ],
+      "listed_source": "一　民事再生法（平成十一年法律第二百二十五号）第四十五条第一項",
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000098432",
+      "qualification": null,
+      "scope_review": "不動産登記法の引用の置換は第四十五条第一項。",
+      "source_opening": [
+        "CA00569",
+        "第八十二条　次に掲げる法律の規定中「不動産登記法（明治三十二年法律第二十四号）第二条第一号」を「不動産登記法（平成十六年法律第百二十三号）第百五条第一号」に改める。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 3,
+      "block_sha256": "40cfd9285da3f8ad178c06d6a4b8c52210d841fafd4d5e6d6c7cf315f201e712",
+      "candidate_articles": [
+        148
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成16年12月1日法律第147号",
+        "note": "平成16年12月1日号外　法律第147号〔民法の一部を改正する法律附則九八条による改正〕",
+        "promulgated": "2004-12-01",
+        "related_ndl_id": "0000099640",
+        "relation": "改正"
+      },
+      "clause": [
+        true,
+        98
+      ],
+      "following_heading": [
+        "DB03088",
+        "（農林中央金庫法の一部改正）"
+      ],
+      "listed_source": "一　民事再生法（平成十一年法律第二百二十五号）第百四十八条第七項",
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000099640",
+      "qualification": null,
+      "scope_review": "根抵当に関する引用置換は第百四十八条第七項。",
+      "source_opening": [
+        "DA03085",
+        "第九十八条　次に掲げる法律の規定中「第三百九十八条ノ二十第二項」を「第三百九十八条の二十第二項」に改める。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 5,
+      "block_sha256": "abfaec32a6f0ac5af7f8512b146692ed6f621af7d0cde774b54b692d565f7438",
+      "candidate_articles": [
+        2,
+        12,
+        133,
+        134,
+        135,
+        136,
+        137
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成16年12月10日法律第165号",
+        "note": "平成16年12月10日号外　法律第165号〔日本郵政公社による証券投資信託の受益証券の募集の取扱い等のための日本郵政公社の業務の特例等に関する法律附則四条による改正〕",
+        "promulgated": "2004-12-10",
+        "related_ndl_id": "0000099722",
+        "relation": "改正附則への改正"
+      },
+      "clause": [
+        true,
+        4
+      ],
+      "following_heading": [
+        "DB00057",
+        "（証券取引法等の一部を改正する法律の一部改正）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        125,
+        0
+      ],
+      "publication_id": "0000099722",
+      "qualification": null,
+      "scope_review": "親改正法の附則第百三十三条の次に一条を追加し、後続条を繰り下げる。",
+      "source_opening": [
+        "DA00052",
+        "第四条　株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律（平成十六年法律第八十八号）の一部を次のように改正する。"
+      ],
+      "target_clause": [
+        true,
+        125
+      ],
+      "target_ndl_id": "0000098353"
+    },
+    {
+      "block_paragraphs": 63,
+      "block_sha256": "693cece0694d656c08972c12eb536a0069b95f0efc168b937101f55adb1cf46a",
+      "candidate_articles": [
+        2,
+        5,
+        11,
+        12,
+        25,
+        26,
+        35,
+        39,
+        41,
+        43,
+        53,
+        59,
+        61,
+        84,
+        93,
+        109,
+        116,
+        117,
+        120,
+        126,
+        127,
+        138,
+        139,
+        140,
+        154,
+        161,
+        162,
+        166,
+        169,
+        172,
+        180,
+        183,
+        199,
+        201,
+        202,
+        204,
+        211,
+        222,
+        227,
+        230,
+        231,
+        234,
+        235,
+        237,
+        244,
+        245,
+        252,
+        258,
+        266,
+        387,
+        444,
+        447,
+        449,
+        454,
+        467,
+        469,
+        470,
+        706,
+        740,
+        828,
+        879,
+        938
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成17年7月26日法律第87号",
+        "note": "平成17年7月26日号外　法律第87号〔会社法の施行に伴う関係法律の整備等に関する法律一四八・二四二条による改正〕",
+        "promulgated": "2005-07-26",
+        "related_ndl_id": "0000102829",
+        "relation": "改正"
+      },
+      "clause": [
+        false,
+        148
+      ],
+      "following_heading": [
+        "CB01749",
+        "（民事再生法の一部改正に伴う経過措置）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000102829",
+      "qualification": [
+        "CA00076",
+        "民事再生法（平成十一年法律第二百二十五号）"
+      ],
+      "scope_review": "会社法施行に伴う民事再生法の直接改正。",
+      "source_opening": [
+        "CA01686",
+        "第百四十八条　民事再生法の一部を次のように改正する。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 2522,
+      "block_sha256": "e74045b1c49a0cc7392c0e6170a8b2fb76aba2270f4eacf8610d40405684d33a",
+      "candidate_articles": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        52,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        63,
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        99,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207,
+        208,
+        209,
+        210,
+        211,
+        212,
+        213,
+        214,
+        215,
+        216,
+        217,
+        218,
+        219,
+        220,
+        221,
+        222,
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231,
+        232,
+        233,
+        234,
+        235,
+        236,
+        237,
+        238,
+        239,
+        240,
+        241,
+        242,
+        243,
+        244,
+        245,
+        246,
+        247,
+        248,
+        249,
+        250,
+        251,
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260,
+        261,
+        262,
+        263,
+        264,
+        265,
+        266,
+        267,
+        268,
+        269,
+        270,
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278,
+        279,
+        280,
+        281,
+        282,
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292,
+        293,
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301,
+        303,
+        304,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        329,
+        351,
+        352,
+        353,
+        354,
+        454,
+        469,
+        681,
+        682,
+        688,
+        690,
+        691,
+        693,
+        694,
+        718,
+        723,
+        736,
+        758,
+        763,
+        768,
+        773,
+        776,
+        777,
+        783,
+        785,
+        787,
+        797,
+        804,
+        806,
+        808
+      ],
+      "candidate_ranges": [
+        [
+          1,
+          10
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          113,
+          123
+        ],
+        [
+          120,
+          122
+        ],
+        [
+          130,
+          133
+        ],
+        [
+          155,
+          157
+        ],
+        [
+          156,
+          158
+        ],
+        [
+          185,
+          187
+        ],
+        [
+          200,
+          203
+        ],
+        [
+          201,
+          203
+        ],
+        [
+          217,
+          219
+        ],
+        [
+          223,
+          225
+        ]
+      ],
+      "catalog_event": {
+        "announcement": "平成17年7月26日法律第87号",
+        "note": "平成17年7月26日号外　法律第87号〔会社法の施行に伴う関係法律の整備等に関する法律一四八・二四二条による改正〕",
+        "promulgated": "2005-07-26",
+        "related_ndl_id": "0000102829",
+        "relation": "改正"
+      },
+      "clause": [
+        false,
+        242
+      ],
+      "following_heading": [
+        "CB14151",
+        "（金融機能の強化のための特別措置に関する法律の一部改正）"
+      ],
+      "listed_source": "転換特定社債の転換によって発行すべき優先出資又は新優先出資の引受権の行使によって発行する",
+      "other_law_spans": [
+        {
+          "anchor": "CA13000",
+          "scope": "社債等の振替に関する法律の本則を対象とする親法律第一条の改正指示とその引用。",
+          "sha256": "02fe3a0599820e49b9cd1603cc924b75ee63b9097e74f3f82d495bfa78ee3525",
+          "text": "第一条のうち、社債等の振替に関する法律第百二十五条の見出し及び同条を改め、同条の次に一条を加える改正規定中「第百二十五条の見出し中「特定目的信託の受益権」を「特定目的信託受益権」に改め、同条中「いう」の下に「。以下同じ」を加え、同条」を「第百二十四条」に、「第百二十五条の二」を「第百二十四条の二」に改め、「特定の銘柄」の下に「（前条において準用する第六十八条第三項第二号に規定する銘柄をいう。以下この条において同じ。）」を加え、「一から次のイの持分の数」を「一から次のイの総発行持分の数」に、「ロの持分の数」を「ロの総発行持分の数」に、「、次のイの持分の数」を「、次のイの持分の総数」に、「分割前の当該振替特定目的信託受益権の総発行持分」を「分割前の当該振替特定目的信託受益権の総発行持分の数」に、「第六十九条第二項第一号」を「第六十九条第二項第一号イ」に、「保有欄をいう。以下この条において同じ」を「保有欄をいう」に、「質権欄をいう。以下この条において同じ」を「質権欄をいう」に改める。"
+        },
+        {
+          "anchor": "CA13002",
+          "scope": "直前のCA13001が対象を社債等の振替に関する法律の改正規定に限定する置換文。",
+          "sha256": "3662affa36171f31b8214b7833fbbc8b012abd46049654b3bec8ab9a937d4902",
+          "text": "第百二十五条中「その権利の帰属が振替口座簿の記載又は記録により定まるものとされる特定目的信託受益権（以下「振替特定目的信託受益権」という。）」を「振替特定目的信託受益権」に改める。"
+        },
+        {
+          "anchor": null,
+          "scope": "表中の資産の流動化に関する法律本則の参照。",
+          "sha256": "a7b510c0183db4adf68d5a1118adca8d11ead18a4eb364aedf10e9db8e3af880",
+          "text": "特定社債原簿（資産の流動化に関する法律第百二十五条において読み替えて準用する会社法第六百八十一条に規定する特定社債原簿をいう。）"
+        },
+        {
+          "anchor": "CA13941",
+          "scope": "追加文中の資産の流動化に関する法律本則の参照。",
+          "sha256": "8d4476c2a07a83f6f9ceed64214ec8dd3ad6c089d0a789e0b32ab9733c3169c1",
+          "text": "第二百五十二条　振替転換特定社債については、資産の流動化に関する法律第百二十五条において準用する会社法第六百八十一条第四号及び第五号、第六百八十二条第一項から第三項まで、第六百八十八条第一項、第六百九十条第一項、第六百九十一条第一項及び第二項、第六百九十三条第一項並びに第六百九十四条第一項の規定は、適用しない。"
+        },
+        {
+          "anchor": null,
+          "scope": "表中の資産の流動化に関する法律本則の参照。",
+          "sha256": "a7b510c0183db4adf68d5a1118adca8d11ead18a4eb364aedf10e9db8e3af880",
+          "text": "特定社債原簿（資産の流動化に関する法律第百二十五条において読み替えて準用する会社法第六百八十一条に規定する特定社債原簿をいう。）"
+        },
+        {
+          "anchor": "CA13951",
+          "scope": "追加文中の資産の流動化に関する法律本則の参照。",
+          "sha256": "17fad98c8db594fccf55652863ac2377ac9400338365bf1401869d0c470cf7fd",
+          "text": "第二百五十五条　振替新優先出資引受権付特定社債については、資産の流動化に関する法律第百二十五条において準用する会社法第六百八十一条第四号及び第五号、第六百八十二条第一項から第三項まで、第六百八十八条第一項、第六百九十条第一項、第六百九十一条第一項及び第二項、第六百九十三条第一項並びに第六百九十四条第一項の規定は、適用しない。"
+        },
+        {
+          "anchor": "CA14040",
+          "scope": "親法律第一条のうち社債等の振替に関する法律の改正規定を対象にした引用。",
+          "sha256": "c960e0b94f9f14c94d64c664cdbcdfdd63309adcf337c54284826abc17525c9e",
+          "text": "第一条のうち、社債等の振替に関する法律附則第三十五条第一項の改正規定中「「（第百二十五条において準用する第六十六条（第一号を除く。）に規定する振替特定目的信託受益権をいう。）」を削り、「、第百二十七条」の下に「並びに第七章から第十三章」を「「特定目的信託契約をいう」の下に「。附則第四十条第一項において同じ」を、「並びに第百二十七条」の下に「並びに第七章から第十二章」に改め、同項の表第百四十五条第二号の項の改正規定中「第三百十八条第二号」を「第二百九十六条第二号」に改める。"
+        },
+        {
+          "anchor": "CA14045",
+          "scope": "追加文中の振替制度の適用規定を掲げた範囲。親法律の附則第百二十五条への改正指示ではない。",
+          "sha256": "202d6638eb717826322fb70fa5eec060cdaa403aed148b7632cccd639cd9dd7b",
+          "text": "第三十七条　株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律（平成十六年法律第八十八号）附則第一条本文に規定する施行日（以下附則第四十一条第一項までにおいて「新受入終了日」という。）までに設定された投資信託受益権（契約において併合又は分割の定めがあるものに限る。）であって、その設定後にこの法律の規定の適用を受けることとする旨の投資信託約款の変更が行われたもの（次項及び次条において「特例投資信託受益権」という。）のうち、振替受入簿に記載され、又は記録されたものについては、振替投資信託受益権とみなして、この法律の規定（第二章第八節、第五章、第百十三条から第百二十条まで、第百二十一条において準用する第六十六条第二号、第六十九条（第一項第五号及び第六号並びに第二項第一号ロ及びハを除く。）、第八十七条及び第百十四条第二項、第百二十二条から第百二十七条まで並びに第七章から第十二章まで並びに附則第一条から第十条まで、第十九条から前条まで及び第三十九条から第四十二条までの規定並びにこれらの規定に係る罰則を除く。）を適用する。この場合において、次の表の上欄に掲げる規定中同表中欄に掲げる字句は、それぞれ同表下欄に掲げる字句とするものとするほか、必要な技術的読替えは、政令で定める。"
+        },
+        {
+          "anchor": "CA14051",
+          "scope": "追加文中の振替制度の適用規定を掲げた範囲。親法律の附則第百二十五条への改正指示ではない。",
+          "sha256": "d41dd1dc720fde1fed65e1d8e2dd2a7a68f5d30887532d553227c0a85b31ceb7",
+          "text": "第三十九条　新受入終了日までに設定された貸付信託受益権（契約において併合又は分割の定めがあるものに限る。）であって、その設定後にこの法律の規定の適用を受けることとする旨の信託約款の変更を行ったもの（次項において「特例貸付信託受益権」という。）のうち、振替受入簿に記載され、又は記録されたものについては、振替貸付信託受益権とみなして、この法律の規定（第二章第八節、第五章、第百十三条から第百二十一条の二まで、第百二十二条において準用する第六十六条第二号、第六十九条（第一項第五号及び第六号並びに第二項第一号ロ及びハを除く。）、第八十七条及び第百十四条第二項、第百二十三条から第百二十七条まで並びに第七章から第十二章まで並びに附則第一条から第十条まで、第十九条から前条まで、次条から第四十二条までの規定並びにこれらの規定に係る罰則を除く。）を適用する。この場合において、次の表の上欄に掲げる規定中同表中欄に掲げる字句は、それぞれ同表下欄に掲げる字句とするものとするほか、必要な技術的読替えは、政令で定める。"
+        }
+      ],
+      "paragraph_edits": [],
+      "protected": [
+        125,
+        0
+      ],
+      "publication_id": "0000102829",
+      "qualification": null,
+      "scope_review": "親改正法の附則第百二十五条と同番号の他法条文が含まれる。対象条への改正指示は確認されない。",
+      "source_opening": [
+        "CA12888",
+        "第二百四十二条　株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律（平成十六年法律第八十八号）の一部を次のように改正する。"
+      ],
+      "target_clause": [
+        true,
+        125
+      ],
+      "target_ndl_id": "0000098353"
+    },
+    {
+      "block_paragraphs": 3,
+      "block_sha256": "99939d877e945b14dc2396099c34869987a877693375e09728354a0bc0af46f0",
+      "candidate_articles": [
+        11,
+        173
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成18年6月2日法律第50号",
+        "note": "平成18年6月2日号外　法律第50号〔一般社団法人及び一般財団法人に関する法律及び公益社団法人及び公益財団法人の認定等に関する法律の施行に伴う関係法律の整備等に関する法律二三八条による改正〕",
+        "promulgated": "2006-06-02",
+        "related_ndl_id": "0000106761",
+        "relation": "改正"
+      },
+      "clause": [
+        false,
+        238
+      ],
+      "following_heading": [
+        "CB02158",
+        "（電気通信回線による登記情報の提供に関する法律の一部改正）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000106761",
+      "qualification": [
+        "CA00036",
+        "民事再生法（平成十一年法律第二百二十五号）"
+      ],
+      "scope_review": "一般社団・財団法人制度に伴う改正。",
+      "source_opening": [
+        "CA02155",
+        "第二百三十八条　民事再生法の一部を次のように改正する。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 2,
+      "block_sha256": "57e8ca7ced81feb449fb331fa6f857c5ef26aaa2ea69f4ee7e4f9f55e3d79d18",
+      "candidate_articles": [
+        2,
+        120
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成18年6月14日法律第66号",
+        "note": "平成18年6月14日号外　法律第66号〔証券取引法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律一八〇条による改正〕",
+        "promulgated": "2006-06-14",
+        "related_ndl_id": "0000106841",
+        "relation": "改正"
+      },
+      "clause": [
+        false,
+        180
+      ],
+      "following_heading": [
+        "CB00635",
+        "（特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律の一部改正）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000106841",
+      "qualification": null,
+      "scope_review": "証券取引法に関する文言変更。",
+      "source_opening": [
+        "CA00633",
+        "第百八十条　民事再生法（平成十一年法律第二百二十五号）の一部を次のように改正する。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 4,
+      "block_sha256": "f02d253a75a771ad4b312ddfa3305c92d4cc9d4e838268eff9277a898df1ae09",
+      "candidate_articles": [
+        54,
+        120,
+        169,
+        706
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成18年6月21日法律第84号",
+        "note": "平成18年6月21日号外　法律第84号〔良質な医療を提供する体制の確立を図るための医療法等の一部を改正する法律附則二四条による改正〕",
+        "promulgated": "2006-06-21",
+        "related_ndl_id": "0000106917",
+        "relation": "改正"
+      },
+      "clause": [
+        true,
+        24
+      ],
+      "following_heading": [
+        "DB00789",
+        "（構造改革特別区域法の一部改正）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000106917",
+      "qualification": null,
+      "scope_review": "医療法人に関する改正。",
+      "source_opening": [
+        "DA00785",
+        "第二十四条　民事再生法（平成十一年法律第二百二十五号）の一部を次のように改正する。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 4,
+      "block_sha256": "787f079dea1da81ce3e4ce9b5ea01cbcfb880fb0b95d29e0a6a4c65eb7cfb0fd",
+      "candidate_articles": [
+        144,
+        145
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成23年6月24日法律第74号",
+        "note": "平成23年6月24日号外　法律第74号〔情報処理の高度化等に対処するための刑法等の一部を改正する法律附則三二・三五条による改正〕",
+        "promulgated": "2011-06-24",
+        "related_ndl_id": "0000123257",
+        "relation": "改正附則への改正"
+      },
+      "clause": [
+        true,
+        32
+      ],
+      "following_heading": [
+        "DB00380",
+        "（風俗営業等の規制及び業務の適正化等に関する法律の一部を改正する法律の一部改正）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        148,
+        0
+      ],
+      "publication_id": "0000123257",
+      "qualification": null,
+      "scope_review": "親改正法の第百四十四条・第百四十五条と附則の処置。",
+      "source_opening": [
+        "DA00376",
+        "第三十二条　会社法の施行に伴う関係法律の整備等に関する法律（平成十七年法律第八十七号）の一部を次のように改正する。"
+      ],
+      "target_clause": [
+        false,
+        148
+      ],
+      "target_ndl_id": "0000102829"
+    },
+    {
+      "block_paragraphs": 4,
+      "block_sha256": "787f079dea1da81ce3e4ce9b5ea01cbcfb880fb0b95d29e0a6a4c65eb7cfb0fd",
+      "candidate_articles": [
+        144,
+        145
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成23年6月24日法律第74号",
+        "note": "平成23年6月24日号外　法律第74号〔情報処理の高度化等に対処するための刑法等の一部を改正する法律附則三二・三五条による改正〕",
+        "promulgated": "2011-06-24",
+        "related_ndl_id": "0000123257",
+        "relation": "改正附則への改正"
+      },
+      "clause": [
+        true,
+        32
+      ],
+      "following_heading": [
+        "DB00380",
+        "（風俗営業等の規制及び業務の適正化等に関する法律の一部を改正する法律の一部改正）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        242,
+        0
+      ],
+      "publication_id": "0000123257",
+      "qualification": null,
+      "scope_review": "親改正法の第百四十四条・第百四十五条と附則の処置。",
+      "source_opening": [
+        "DA00376",
+        "第三十二条　会社法の施行に伴う関係法律の整備等に関する法律（平成十七年法律第八十七号）の一部を次のように改正する。"
+      ],
+      "target_clause": [
+        false,
+        242
+      ],
+      "target_ndl_id": "0000102829"
+    },
+    {
+      "block_paragraphs": 2,
+      "block_sha256": "30b1fbd78888c92da223e7a789bda38b3401fe704bc19b21facea14875eba263",
+      "candidate_articles": [],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成23年6月24日法律第74号",
+        "note": "平成23年6月24日号外　法律第74号〔情報処理の高度化等に対処するための刑法等の一部を改正する法律附則三二・三五条による改正〕",
+        "promulgated": "2011-06-24",
+        "related_ndl_id": "0000123257",
+        "relation": "改正附則への改正"
+      },
+      "clause": [
+        true,
+        35
+      ],
+      "following_heading": [
+        "DB00390",
+        "（意匠法等の一部を改正する法律の一部改正）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        238,
+        0
+      ],
+      "publication_id": "0000123257",
+      "qualification": [
+        "DA00258",
+        "一般社団法人及び一般財団法人に関する法律及び公益社団法人及び公益財団法人の認定等に関する法律の施行に伴う関係法律の整備等に関する法律（平成十八年法律第五十号。第三号及び附則第三十五条において「一般社団・財団法人法等整備法」という。）"
+      ],
+      "scope_review": "親改正法の附則第二項・第三項の削除と第一項の表記変更。",
+      "source_opening": [
+        "DA00388",
+        "第三十五条　一般社団・財団法人法等整備法の一部を次のように改正する。"
+      ],
+      "target_clause": [
+        false,
+        238
+      ],
+      "target_ndl_id": "0000106761"
+    },
+    {
+      "block_paragraphs": 35,
+      "block_sha256": "f5116c7561c78a276ea7137f86e5595920ed59bf4dec0836b85c98a364a7d38e",
+      "candidate_articles": [
+        11,
+        26,
+        27,
+        29,
+        39,
+        86,
+        87,
+        97,
+        113,
+        121,
+        123,
+        155,
+        178,
+        179,
+        184,
+        215,
+        232,
+        235,
+        247,
+        253
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成24年3月31日法律第16号",
+        "note": "平成24年3月31日号外　法律第16号〔租税特別措置法等の一部を改正する法律附則七五条による改正〕",
+        "promulgated": "2012-03-31",
+        "related_ndl_id": "0000126279",
+        "relation": "改正"
+      },
+      "clause": [
+        true,
+        75
+      ],
+      "following_heading": [
+        "DB01350",
+        "（会社更生法の一部改正）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000126279",
+      "qualification": null,
+      "scope_review": "税制改正に伴う改正。照合対象項への指示なし。",
+      "source_opening": [
+        "DA01315",
+        "第七十五条　民事再生法（平成十一年法律第二百二十五号）の一部を次のように改正する。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 3,
+      "block_sha256": "73eed039a26fc72e5dbdfc57e244955fe13f8790b0542d01cb7017395376e7ff",
+      "candidate_articles": [
+        120
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成25年6月19日法律第45号",
+        "note": "平成25年6月19日号外　法律第45号〔金融商品取引法等の一部を改正する法律附則二六条による改正〕",
+        "promulgated": "2013-06-19",
+        "related_ndl_id": "0000129750",
+        "relation": "改正"
+      },
+      "clause": [
+        true,
+        26
+      ],
+      "following_heading": [
+        "DB01576",
+        "（会社法の一部改正）"
+      ],
+      "listed_source": "一　民事再生法（平成十一年法律第二百二十五号）第百二十条の二第六項第三号",
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000129750",
+      "qualification": null,
+      "scope_review": "金融商品取引法の引用の置換は第百二十条の二第六項第三号。",
+      "source_opening": [
+        "DA01573",
+        "第二十六条　次に掲げる法律の規定中「第二条第十七項」を「第二条第十九項」に改める。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "block_paragraphs": 9,
+      "block_sha256": "b82a0bd9c0079927ffed8f780d868cf5ca70d4da86217197745eab98fe7cfa49",
+      "candidate_articles": [
+        2,
+        42,
+        43,
+        117,
+        182,
+        183,
+        204,
+        205,
+        467
+      ],
+      "candidate_ranges": [],
+      "catalog_event": {
+        "announcement": "平成26年6月27日法律第91号",
+        "note": "平成26年6月27日号外　法律第91号〔会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律一〇条による改正〕",
+        "promulgated": "2014-06-27",
+        "related_ndl_id": "0000132966",
+        "relation": "改正"
+      },
+      "clause": [
+        false,
+        10
+      ],
+      "following_heading": [
+        "CB00061",
+        "（民事再生法の一部改正に伴う経過措置）"
+      ],
+      "listed_source": null,
+      "other_law_spans": [],
+      "paragraph_edits": [],
+      "protected": [
+        239,
+        1
+      ],
+      "publication_id": "0000132966",
+      "qualification": null,
+      "scope_review": "会社法改正に伴う改正。照合対象項への指示なし。",
+      "source_opening": [
+        "CA00052",
+        "第十条　民事再生法（平成十一年法律第二百二十五号）の一部を次のように改正する。"
+      ],
+      "target_clause": null,
+      "target_ndl_id": "0000086310"
+    }
+  ],
+  "status": "paragraph-slice-reconstructed",
+  "text": "第二百二十一条第一項に規定する債務者のうち、給与又はこれに類する定期的な収入を得る見込みがある者であって、かつ、その額の変動の幅が小さいと見込まれるものは、この節に規定する特則の適用を受ける再生手続（以下「給与所得者等再生」という。）を行うことを求めることができる。"
+}

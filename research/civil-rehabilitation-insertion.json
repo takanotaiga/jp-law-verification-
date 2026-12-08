@@ -1,0 +1,416 @@
+{
+  "address": [
+    239,
+    1
+  ],
+  "comparison": {
+    "revision": "411AC0000000225_20150501_426AC0000000091",
+    "sha256": "2ddbef4248b803b38fffe43a2f83e8f9960e146571b786b6886709dd461c0022"
+  },
+  "control": {
+    "address": [
+      5,
+      2
+    ],
+    "article_stop": "CA00182",
+    "before": "CA00178"
+  },
+  "insertion": {
+    "chapter": "CA00059",
+    "commencement": "DA00423",
+    "directive": "CA00058",
+    "paragraph": "CA00172",
+    "paragraph_stop": "CA00173",
+    "publication_id": "0000088358",
+    "section": "CA00170"
+  },
+  "law": "411AC0000000225",
+  "law_number": "平成十一年法律第二百二十五号",
+  "ndl_id": "0000086310",
+  "publications": {
+    "0000088305": {
+      "sha256": "88836b01eb932aac4b9fae03a2881fd60b7940f68182291cec950344e291c05a",
+      "title": "法律第百二十九号（平一二・一一・二九）",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15020001129129.htm"
+    },
+    "0000088358": {
+      "sha256": "c8e6554c898b01264644923b1fad20f6ab2d90a34cdf4bf208d6180b43df8eaf",
+      "title": "法律第百二十八号（平一二・一一・二九）",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15020001129128.htm"
+    },
+    "0000090435": {
+      "sha256": "ad5fa6f975bd71ec7d96d8d2cd2bfc2e0a54b52470f7999ba1e5922d844085c2",
+      "title": "法律第八十号（平一三・六・二九）",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15120010629080.htm"
+    },
+    "0000091131": {
+      "sha256": "01e45b215fb1cc4ab5e154c9edd579e248ecf5d64921370e8e9762a0517a9fa5",
+      "title": "商法等の一部を改正する法律の施行に伴う関係法律の整備に関する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15320011128129.htm"
+    },
+    "0000092586": {
+      "sha256": "363f3457ab2d48ebed47b04462b7b3e6611df23272f75b6c78800e21310b8145",
+      "title": "商法等の一部を改正する法律の施行に伴う関係法律の整備に関する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020529045.htm"
+    },
+    "0000093025": {
+      "sha256": "897a583f1c888e280a78f1d361cfa6d356a81b0ccf9b5d8e6bd0de97eeb6c10e",
+      "title": "日本郵政公社法施行法",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020731098.htm"
+    },
+    "0000093041": {
+      "sha256": "0c1979f87b729e01523940eaadc58517e377cfb4ebd4ee266b3e583f4edfb8c3",
+      "title": "民間事業者による信書の送達に関する法律の施行に伴う関係法律の整備等に関する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020731100.htm"
+    },
+    "0000093675": {
+      "sha256": "9f5b8fe0ba72e70e2cf83f7d7b5414356548bb0be84b49b7da6435feb95bf50b",
+      "title": "会社更生法の施行に伴う関係法律の整備に関する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15520021213155.htm"
+    },
+    "0000095791": {
+      "sha256": "45d6e524c6fe67f782a0f207a3de457845b9d79d0d602c3fd198c588bd3ba9f3",
+      "title": "仲裁法",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030801138.htm"
+    },
+    "0000095811": {
+      "sha256": "7d1a4fabb76f6e639b4f2630fe58c92d855e3e0749ac4f557ae9668ced989789",
+      "title": "担保物権及び民事執行制度の改善のための民法等の一部を改正する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030801134.htm"
+    },
+    "0000098308": {
+      "sha256": "c7b47f88aefb178c576f7a3ea21c804012e49fa6895fc0e030cedbc983f53fa5",
+      "title": "破産法の施行に伴う関係法律の整備等に関する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040602076.htm"
+    },
+    "0000098353": {
+      "sha256": "73bb3f637c23362b5f98d4fd8896d65c42d4928b726a639052904ef7341812fe",
+      "title": "株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040609088.htm"
+    },
+    "0000098432": {
+      "sha256": "3d877bb3e035ab6dc8ecdb0240505ee35e897cf56b3cca544dac8b2b34af9705",
+      "title": "不動産登記法の施行に伴う関係法律の整備等に関する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040618124.htm"
+    },
+    "0000099640": {
+      "sha256": "fa60e91959c2d90fbee4fec8b1f2188919a1bfe6dc501960bb17a83c54878e58",
+      "title": "民法の一部を改正する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041201147.htm"
+    },
+    "0000099722": {
+      "sha256": "c4693a49c1adbb937a70c74d124ff1a6dade4c2d9aace62d2c7fdf684573eb20",
+      "title": "日本郵政公社による証券投資信託の受益証券の募集の取扱い等のための日本郵政公社の業務の特例等に関する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041210165.htm"
+    },
+    "0000102829": {
+      "sha256": "1418e20943c72fe9b1965319cb980cdd7097466b7e50c0e1c6334ef59289382b",
+      "title": "会社法の施行に伴う関係法律の整備等に関する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm"
+    },
+    "0000106761": {
+      "sha256": "e59810cf88eebccf0ba826d33ceeb19e4edb879bf12de7ed56fc0e909b113b8d",
+      "title": "一般社団法人及び一般財団法人に関する法律及び公益社団法人及び公益財団法人の認定等に関する法律の施行に伴う関係法律の整備等に関する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060602050.htm"
+    },
+    "0000106841": {
+      "sha256": "c65fbe3bcd5b73fd69dc613d2499cdcb83752bfe9c448f05d893bfe763bedaf2",
+      "title": "証券取引法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060614066.htm"
+    },
+    "0000106917": {
+      "sha256": "bb6b8a2a6c6a515dd817108c2fa10ceafbba438e2769b84a55e3477929b03a77",
+      "title": "良質な医療を提供する体制の確立を図るための医療法等の一部を改正する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060621084.htm"
+    },
+    "0000123257": {
+      "sha256": "6692ff6a611fe98cf0ecea59c7cedb07687df083569bd5a7fa1d3a79376e318d",
+      "title": "情報処理の高度化等に対処するための刑法等の一部を改正する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110624074.htm"
+    },
+    "0000126279": {
+      "sha256": "5a9c1313d4533eb6881555f4b8f93e69c0d0fe36cfcc8e678c3bdfb709892385",
+      "title": "租税特別措置法等の一部を改正する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120331016.htm"
+    },
+    "0000129750": {
+      "sha256": "0b90de244b891a90bf4f93d4ea95f30e6b7fe0f7b0abc9d942337fdeb6c6e862",
+      "title": "金融商品取引法等の一部を改正する法律",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18320130619045.htm"
+    },
+    "0000132966": {
+      "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+      "title": "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+    }
+  },
+  "regions": [
+    {
+      "clause": 1,
+      "publication_id": "0000088358",
+      "scope_review": "個人再生の特則を置く第十三章を追加。",
+      "start": "CA00003",
+      "stop": "CB00285",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 9,
+      "publication_id": "0000088305",
+      "qualification": "CA00042",
+      "scope_review": "第四条の削除と第四条の二の繰上げ。",
+      "start": "DA00380",
+      "stop": null,
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 93,
+      "publication_id": "0000090435",
+      "scope_review": "株式関係の改正。再生計画等を変更。",
+      "start": "CA00554",
+      "stop": "CB00563",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 142,
+      "publication_id": "0000091131",
+      "scope_review": "再生計画と株式・新株予約権。",
+      "start": "CA01589",
+      "stop": "CB01592",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 71,
+      "publication_id": "0000092586",
+      "scope_review": "株式・新株予約権関係の文言。",
+      "start": "CA00898",
+      "stop": "CB00905",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 96,
+      "publication_id": "0000093025",
+      "scope_review": "日本郵政公社に関する改正。",
+      "start": "CA01230",
+      "stop": "CB01232",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 29,
+      "publication_id": "0000093041",
+      "scope_review": "信書送達に関する改正。",
+      "start": "CA00121",
+      "stop": "CB00127",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 19,
+      "publication_id": "0000093675",
+      "scope_review": "会社更生法との参照・用語等を整理。",
+      "start": "CA02260",
+      "stop": "CB02342",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 40,
+      "publication_id": "0000095811",
+      "scope_review": "担保物権・民事執行に伴う改正。",
+      "start": "DA00452",
+      "stop": "DB00458",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 10,
+      "listed": "DA00343",
+      "publication_id": "0000095791",
+      "scope_review": "仲裁契約の用語置換は第四十一条第一項第六号。",
+      "start": "DA00339",
+      "stop": "DB00345",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 1,
+      "paragraph_edit": "CA00472",
+      "publication_id": "0000098308",
+      "scope_review": "第二百三十九条の改正指示は第五項第二号と同号ハ。",
+      "start": "CA00005",
+      "stop": "CB00588",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 135,
+      "publication_id": "0000098308",
+      "scope_review": "親改正法の第二十一条を改める。",
+      "start": "CA02643",
+      "stop": "CB02645",
+      "target_ndl_id": "0000093675"
+    },
+    {
+      "clause": 125,
+      "publication_id": "0000098353",
+      "scope_review": "株式等の振替に伴う参照の変更。",
+      "start": "DA02294",
+      "stop": "DB02296",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 82,
+      "listed": "CA00570",
+      "publication_id": "0000098432",
+      "scope_review": "不動産登記法の引用の置換は第四十五条第一項。",
+      "start": "CA00569",
+      "stop": "CB00572",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 98,
+      "listed": "DA03086",
+      "publication_id": "0000099640",
+      "scope_review": "根抵当に関する引用置換は第百四十八条第七項。",
+      "start": "DA03085",
+      "stop": "DB03088",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 4,
+      "publication_id": "0000099722",
+      "scope_review": "親改正法の附則第百三十三条の次に一条を追加し、後続条を繰り下げる。",
+      "start": "DA00052",
+      "stop": "DB00057",
+      "target_ndl_id": "0000098353"
+    },
+    {
+      "clause": 148,
+      "publication_id": "0000102829",
+      "qualification": "CA00076",
+      "scope_review": "会社法施行に伴う民事再生法の直接改正。",
+      "start": "CA01686",
+      "stop": "CB01749",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 242,
+      "other_law_spans": [
+        {
+          "anchor": "CA13000",
+          "count": 1,
+          "scope": "社債等の振替に関する法律の本則を対象とする親法律第一条の改正指示とその引用。",
+          "sha256": "02fe3a0599820e49b9cd1603cc924b75ee63b9097e74f3f82d495bfa78ee3525"
+        },
+        {
+          "anchor": "CA13002",
+          "count": 1,
+          "scope": "直前のCA13001が対象を社債等の振替に関する法律の改正規定に限定する置換文。",
+          "sha256": "3662affa36171f31b8214b7833fbbc8b012abd46049654b3bec8ab9a937d4902"
+        },
+        {
+          "anchor": null,
+          "count": 2,
+          "scope": "表中の資産の流動化に関する法律本則の参照。",
+          "sha256": "a7b510c0183db4adf68d5a1118adca8d11ead18a4eb364aedf10e9db8e3af880"
+        },
+        {
+          "anchor": "CA13941",
+          "count": 1,
+          "scope": "追加文中の資産の流動化に関する法律本則の参照。",
+          "sha256": "8d4476c2a07a83f6f9ceed64214ec8dd3ad6c089d0a789e0b32ab9733c3169c1"
+        },
+        {
+          "anchor": "CA13951",
+          "count": 1,
+          "scope": "追加文中の資産の流動化に関する法律本則の参照。",
+          "sha256": "17fad98c8db594fccf55652863ac2377ac9400338365bf1401869d0c470cf7fd"
+        },
+        {
+          "anchor": "CA14040",
+          "count": 1,
+          "scope": "親法律第一条のうち社債等の振替に関する法律の改正規定を対象にした引用。",
+          "sha256": "c960e0b94f9f14c94d64c664cdbcdfdd63309adcf337c54284826abc17525c9e"
+        },
+        {
+          "anchor": "CA14045",
+          "count": 1,
+          "scope": "追加文中の振替制度の適用規定を掲げた範囲。親法律の附則第百二十五条への改正指示ではない。",
+          "sha256": "202d6638eb717826322fb70fa5eec060cdaa403aed148b7632cccd639cd9dd7b"
+        },
+        {
+          "anchor": "CA14051",
+          "count": 1,
+          "scope": "追加文中の振替制度の適用規定を掲げた範囲。親法律の附則第百二十五条への改正指示ではない。",
+          "sha256": "d41dd1dc720fde1fed65e1d8e2dd2a7a68f5d30887532d553227c0a85b31ceb7"
+        }
+      ],
+      "publication_id": "0000102829",
+      "scope_review": "親改正法の附則第百二十五条と同番号の他法条文が含まれる。対象条への改正指示は確認されない。",
+      "start": "CA12888",
+      "stop": "CB14151",
+      "target_ndl_id": "0000098353"
+    },
+    {
+      "clause": 238,
+      "publication_id": "0000106761",
+      "qualification": "CA00036",
+      "scope_review": "一般社団・財団法人制度に伴う改正。",
+      "start": "CA02155",
+      "stop": "CB02158",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 180,
+      "publication_id": "0000106841",
+      "scope_review": "証券取引法に関する文言変更。",
+      "start": "CA00633",
+      "stop": "CB00635",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 24,
+      "publication_id": "0000106917",
+      "scope_review": "医療法人に関する改正。",
+      "start": "DA00785",
+      "stop": "DB00789",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 32,
+      "publication_id": "0000123257",
+      "scope_review": "親改正法の第百四十四条・第百四十五条と附則の処置。",
+      "start": "DA00376",
+      "stop": "DB00380",
+      "target_ndl_id": "0000102829"
+    },
+    {
+      "clause": 35,
+      "publication_id": "0000123257",
+      "qualification": "DA00258",
+      "scope_review": "親改正法の附則第二項・第三項の削除と第一項の表記変更。",
+      "start": "DA00388",
+      "stop": "DB00390",
+      "target_ndl_id": "0000106761"
+    },
+    {
+      "clause": 75,
+      "publication_id": "0000126279",
+      "scope_review": "税制改正に伴う改正。照合対象項への指示なし。",
+      "start": "DA01315",
+      "stop": "DB01350",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 26,
+      "listed": "DA01574",
+      "publication_id": "0000129750",
+      "scope_review": "金融商品取引法の引用の置換は第百二十条の二第六項第三号。",
+      "start": "DA01573",
+      "stop": "DB01576",
+      "target_ndl_id": "0000086310"
+    },
+    {
+      "clause": 10,
+      "publication_id": "0000132966",
+      "scope_review": "会社法改正に伴う改正。照合対象項への指示なし。",
+      "start": "CA00052",
+      "stop": "CB00061",
+      "target_ndl_id": "0000086310"
+    }
+  ]
+}
