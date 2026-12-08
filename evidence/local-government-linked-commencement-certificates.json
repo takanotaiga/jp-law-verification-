@@ -1,0 +1,738 @@
+{
+  "bindings": {
+    "072925f28f759608fa25b19b1cfd957dba7f7a96835bf2f9631acf0697b78482": {
+      "child": {
+        "archive": "ndl/house-enactments/57b730b51fe89e068cfab4d560f6bdd18e3f61ec26b67064baecc3f77169a1ba.html",
+        "bytes": 171499,
+        "page_title": "法律第三十八号（昭四四・六・三）",
+        "sha256": "cd190feadef191254d955d092f29cb5cc04358f4a73c1ba0193b6b5760f2d5cc",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06119690603038.htm"
+      },
+      "kind": "selected-date-ends-before-definition",
+      "parent": {
+        "archive": "ndl/house-enactments/2f999d26c6e30e06eea3f9751cf23b0c5e333b02d7bb3e4011a7213c2133ee25.html",
+        "bytes": 99447,
+        "ndl_link": {
+          "archive": "api/ndl-index/c455a9574d8fb40e10976cfc868c6b2716ce13ed75c1a75d0265960c9e6a7716.json",
+          "sha256": "7911e7b6f0f4ceb3c0a0aae311f45da1310095f3b71055715007bc23bf59b28f",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059287"
+        },
+        "page_title": "法律第百号（昭四三・六・一五）",
+        "sha256": "2fc6dc6a9868251c911d4fd9c950f03a30acf2dcaa9eb993a9a1673ab4ee11f6",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05819680615100.htm"
+      }
+    },
+    "14ce282ab0524a8941b620ff1faf7e7e2304a7c5234f66b0608ea370eb7b000e": {
+      "calendar": {
+        "anchor": "DA00661",
+        "paragraph": 686,
+        "text": "第一条　この法律は、都市計画法の施行の日から施行する。ただし、附則第二十一条の規定は、公布の日から施行する。"
+      },
+      "child": {
+        "archive": "ndl/house-enactments/57b730b51fe89e068cfab4d560f6bdd18e3f61ec26b67064baecc3f77169a1ba.html",
+        "bytes": 171499,
+        "page_title": "法律第三十八号（昭四四・六・三）",
+        "sha256": "cd190feadef191254d955d092f29cb5cc04358f4a73c1ba0193b6b5760f2d5cc",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06119690603038.htm"
+      },
+      "kind": "date-selected-for-local-autonomy-act-amendment",
+      "parent": {
+        "archive": "ndl/house-enactments/2f999d26c6e30e06eea3f9751cf23b0c5e333b02d7bb3e4011a7213c2133ee25.html",
+        "bytes": 99447,
+        "ndl_link": {
+          "archive": "api/ndl-index/c455a9574d8fb40e10976cfc868c6b2716ce13ed75c1a75d0265960c9e6a7716.json",
+          "sha256": "7911e7b6f0f4ceb3c0a0aae311f45da1310095f3b71055715007bc23bf59b28f",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059287"
+        },
+        "page_title": "法律第百号（昭四三・六・一五）",
+        "sha256": "2fc6dc6a9868251c911d4fd9c950f03a30acf2dcaa9eb993a9a1673ab4ee11f6",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05819680615100.htm"
+      },
+      "source": {
+        "anchor": "DA00676",
+        "paragraph": 701,
+        "text": "第六条　地方自治法の一部を次のように改正する。"
+      }
+    },
+    "15b4fc9db85f345e121e27a17220c2d10ee38361c7e7bc60c97ba811e3951714": {
+      "authority": {
+        "anchor": "DA00542",
+        "paragraph": 562,
+        "text": "この法律は、公布の日から起算して一年をこえない範囲内において政令で定める日から施行する。"
+      },
+      "child": {
+        "archive": "ndl/house-enactments/f994174f8b1ecc5a693d80a67a2af05bde11b128954e1c66da1cd95aa1c71592.html",
+        "bytes": 25123,
+        "page_title": "法律第百九号（昭三七・五・八）",
+        "sha256": "038679cb50467fcf6543461df16040bb876519232240515811674432a811bf2d",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04019620508109.htm"
+      },
+      "implementation_witness": {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "text": "この政令は、法施行の日（昭和三十七年七月十日）から施行する。",
+        "title": "災害対策基本法施行令",
+        "xml": {
+          "amendment": "令和八年政令第三百五号",
+          "archive": "api/historical-text/337CO0000000288_20261102_508CO0000000305.xml",
+          "date": "2026-11-02",
+          "law_number": "昭和三十七年政令第二百八十八号",
+          "revision": "337CO0000000288_20261102_508CO0000000305",
+          "sha256": "c2635675850fc9954027893ef76e99ca1cccb6a202e70c31cf0fb22b0bc58ec2",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337CO0000000288_20261102_508CO0000000305?response_format=xml"
+        }
+      },
+      "kind": "corroborating-date-within-delegated-window",
+      "order": {
+        "archive": "national-archives/675757.json",
+        "image_content_checked": false,
+        "sha256": "0e454aab181065c99225ef4d3e6cd9ea8c85131b9b988daa500eb479c7f1286e",
+        "title": "災害対策基本法の施行期日を定める政令・御署名原本・昭和三十七年・第十二巻・政令第二八七号",
+        "url": "https://www.digital.archives.go.jp/api/iiif/675757/manifest.json",
+        "viewer": "https://www.digital.archives.go.jp/file/675757"
+      },
+      "parent": {
+        "archive": "ndl/house-enactments/7f0d758a847dabd9453277e59dfb03153aec0140cc9f82431fdc80a10463b690.html",
+        "bytes": 99677,
+        "ndl_link": {
+          "archive": "api/ndl-index/c6c9dc4da9d689c551a86eed22f28a14e00c70a6ac06f9869a11177b8031a958.json",
+          "sha256": "2e9b8a40598b34a7223802f7d2900cb2a0bf719bc342b024bac73dd803261008",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000053314"
+        },
+        "page_title": "法律第二百二十三号（昭三六・一一・一五）",
+        "sha256": "d2d6ad9c0debfcd382a873bbaa9a53af07854a3eae2ffa8fbbb5c2868ade2487",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/03919611115223.htm"
+      }
+    },
+    "21a2d0ae1d6a6d009471bcab6dd2bc433c749ad28ba02c067350305326a15886": {
+      "child": {
+        "archive": "ndl/house-enactments/57b730b51fe89e068cfab4d560f6bdd18e3f61ec26b67064baecc3f77169a1ba.html",
+        "bytes": 171499,
+        "page_title": "法律第三十八号（昭四四・六・三）",
+        "sha256": "cd190feadef191254d955d092f29cb5cc04358f4a73c1ba0193b6b5760f2d5cc",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06119690603038.htm"
+      },
+      "conditions": [
+        {
+          "anchor": "DA00669",
+          "paragraph": 694,
+          "text": "第四条　この法律の施行の際、現に市街地改造事業に関する都市計画において施行区域として定められている土地の区域について施行される市街地改造事業については、旧公共施設の整備に関連する市街地の改造に関する法律は、この法律の施行後も、なおその効力を有する。"
+        },
+        {
+          "anchor": "DA00670",
+          "paragraph": 695,
+          "text": "２　この法律の施行の際、現に存する防災建築街区造成組合、現に施行されている旧防災建築街区造成法第五十四条に規定する防災建築街区造成事業及び現に同法第五十六条の規定による補助金の交付の決定があつた防災建築物に関しては、同法は、この法律の施行後も、なおその効力を有する。"
+        }
+      ],
+      "kind": "savings-clause-preserves-prior-law-under-stated-facts",
+      "parent": {
+        "archive": "ndl/house-enactments/2f999d26c6e30e06eea3f9751cf23b0c5e333b02d7bb3e4011a7213c2133ee25.html",
+        "bytes": 99447,
+        "ndl_link": {
+          "archive": "api/ndl-index/c455a9574d8fb40e10976cfc868c6b2716ce13ed75c1a75d0265960c9e6a7716.json",
+          "sha256": "7911e7b6f0f4ceb3c0a0aae311f45da1310095f3b71055715007bc23bf59b28f",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059287"
+        },
+        "page_title": "法律第百号（昭四三・六・一五）",
+        "sha256": "2fc6dc6a9868251c911d4fd9c950f03a30acf2dcaa9eb993a9a1673ab4ee11f6",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05819680615100.htm"
+      },
+      "source": {
+        "anchor": "DA00830",
+        "paragraph": 875,
+        "text": "第二十二条　附則第四条第一項に規定する市街地改造事業並びに同条第二項に規定する防災建築街区造成組合、防災建築街区造成事業及び防災建築物に関しては、この法律の附則の規定による改正後の次の各号に掲げる法律の規定にかかわらず、なお従前の例による。"
+      }
+    },
+    "37438e8e36904ba30d3954c08dd8c42e01e94c3b612baf68b979cd6daa403da2": {
+      "authority": {
+        "anchor": "CA00004",
+        "paragraph": 80,
+        "text": "第一条　都市計画法（昭和四十三年法律第百号。以下「新法」という。）は、公布の日から起算して一年をこえない範囲内において政令で定める日から施行する。ただし、新法第七十六条の規定は、公布の日から施行する。"
+      },
+      "child": {
+        "archive": "ndl/house-enactments/57b730b51fe89e068cfab4d560f6bdd18e3f61ec26b67064baecc3f77169a1ba.html",
+        "bytes": 171499,
+        "page_title": "法律第三十八号（昭四四・六・三）",
+        "sha256": "cd190feadef191254d955d092f29cb5cc04358f4a73c1ba0193b6b5760f2d5cc",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06119690603038.htm"
+      },
+      "implementation_witness": {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "text": "この政令は、法の施行の日（昭和四十四年六月十四日）から施行する。",
+        "title": "都市計画法施行令",
+        "xml": {
+          "amendment": "令和八年政令第三百五十五号",
+          "archive": "api/historical-text/344CO0000000158_20261124_508CO0000000355.xml",
+          "date": "2026-11-24",
+          "law_number": "昭和四十四年政令第百五十八号",
+          "revision": "344CO0000000158_20261124_508CO0000000355",
+          "sha256": "b319cd330581046a4ebdd6d94d8cac0576a92846c4479f0f81e7d08f2f69ab7f",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/344CO0000000158_20261124_508CO0000000355?response_format=xml"
+        }
+      },
+      "kind": "corroborating-date-within-delegated-window",
+      "order": {
+        "archive": "national-archives/684026.json",
+        "image_content_checked": false,
+        "sha256": "76f916a494a1a23a35ad83493f22bf5ad5797bb945a0ee2bb9ad2cfa43c75e4f",
+        "title": "都市計画法の施行期日を定める政令・御署名原本・昭和四十四年・第八巻・政令第一五七号",
+        "url": "https://www.digital.archives.go.jp/api/iiif/684026/manifest.json",
+        "viewer": "https://www.digital.archives.go.jp/file/684026"
+      },
+      "parent": {
+        "archive": "ndl/house-enactments/2f999d26c6e30e06eea3f9751cf23b0c5e333b02d7bb3e4011a7213c2133ee25.html",
+        "bytes": 99447,
+        "ndl_link": {
+          "archive": "api/ndl-index/c455a9574d8fb40e10976cfc868c6b2716ce13ed75c1a75d0265960c9e6a7716.json",
+          "sha256": "7911e7b6f0f4ceb3c0a0aae311f45da1310095f3b71055715007bc23bf59b28f",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059287"
+        },
+        "page_title": "法律第百号（昭四三・六・一五）",
+        "sha256": "2fc6dc6a9868251c911d4fd9c950f03a30acf2dcaa9eb993a9a1673ab4ee11f6",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05819680615100.htm"
+      }
+    },
+    "3d4d40329692fb4ab720fed4f38a13e868cc212b01e7de8af287e6c62466c969": {
+      "calendar": {
+        "anchor": "DA00217",
+        "paragraph": 218,
+        "text": "１　この法律は、公社法の施行の日から施行する。但し、第一条の規定は、公布の日から施行する。"
+      },
+      "child": {
+        "archive": "ndl/house-enactments/f14251a68a2e9db1cfb1504335efe69f25f629d8faaf6e7a29fdd085455751e1.html",
+        "bytes": 41556,
+        "page_title": "日本電信電話公社法施行法",
+        "sha256": "1a83c9e9582cc5981809e117700ea34ab217be05f210aaa2bff542321d895641",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520731251.htm"
+      },
+      "kind": "date-selected-for-local-autonomy-act-amendment",
+      "parent": {
+        "archive": "ndl/house-enactments/33b9b5f3cd0bb43b4832bf170706c26d471beea945e3ae412b1db882ffc16b79.html",
+        "bytes": 45052,
+        "ndl_link": {
+          "archive": "api/ndl-index/9771bdaeaa6a5bfbe742f96dbe61bcf4e9030b071edbbfc99aca237b0b800cf2.json",
+          "sha256": "23eb8bbafeb31ddd10dd23e4f0aa6b6cc602a926b73cbf1ce45cf63e15fe72a1",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000045085"
+        },
+        "page_title": "法律第二百五十号（昭二七・七・三一）",
+        "sha256": "de4cbfc7b12cba58d9d24de05cf00446c2d5b09f7d6fbe5e485702761cdd8b0a",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520731250.htm"
+      },
+      "source": {
+        "anchor": "CA00093",
+        "paragraph": 94,
+        "text": "第二十五条　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+      }
+    },
+    "5140dfe80701da56d6aa7bed86af056b04007d80e2cbb5357fc693c1aa8930f9": {
+      "child": {
+        "archive": "ndl/house-enactments/57b730b51fe89e068cfab4d560f6bdd18e3f61ec26b67064baecc3f77169a1ba.html",
+        "bytes": 171499,
+        "page_title": "法律第三十八号（昭四四・六・三）",
+        "sha256": "cd190feadef191254d955d092f29cb5cc04358f4a73c1ba0193b6b5760f2d5cc",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06119690603038.htm"
+      },
+      "kind": "bridge-preserves-earlier-selected-article-date",
+      "parent": {
+        "archive": "ndl/house-enactments/2f999d26c6e30e06eea3f9751cf23b0c5e333b02d7bb3e4011a7213c2133ee25.html",
+        "bytes": 99447,
+        "ndl_link": {
+          "archive": "api/ndl-index/c455a9574d8fb40e10976cfc868c6b2716ce13ed75c1a75d0265960c9e6a7716.json",
+          "sha256": "7911e7b6f0f4ceb3c0a0aae311f45da1310095f3b71055715007bc23bf59b28f",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059287"
+        },
+        "page_title": "法律第百号（昭四三・六・一五）",
+        "sha256": "2fc6dc6a9868251c911d4fd9c950f03a30acf2dcaa9eb993a9a1673ab4ee11f6",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05819680615100.htm"
+      },
+      "source": {
+        "anchor": "CA00004",
+        "paragraph": 80,
+        "text": "第一条　都市計画法（昭和四十三年法律第百号。以下「新法」という。）は、公布の日から起算して一年をこえない範囲内において政令で定める日から施行する。ただし、新法第七十六条の規定は、公布の日から施行する。"
+      }
+    },
+    "7e16499265712b0aa94ca02dea6092be658bca1f5d4c91cb206f53f997e251c7": {
+      "alias": {
+        "anchor": "CA00003",
+        "paragraph": 4,
+        "text": "第一条　内閣は、日本電信電話公社法（昭和二十七年法律第二百五十号。以下「公社法」という。）の施行前に、同法第十二条の例により、日本電信電話公社（以下「公社」という。）の経営委員会の委員となるべき者を指名することができる。"
+      },
+      "child": {
+        "archive": "ndl/house-enactments/f14251a68a2e9db1cfb1504335efe69f25f629d8faaf6e7a29fdd085455751e1.html",
+        "bytes": 41556,
+        "page_title": "日本電信電話公社法施行法",
+        "sha256": "1a83c9e9582cc5981809e117700ea34ab217be05f210aaa2bff542321d895641",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520731251.htm"
+      },
+      "kind": "forward-commencement-reference",
+      "parent": {
+        "archive": "ndl/house-enactments/33b9b5f3cd0bb43b4832bf170706c26d471beea945e3ae412b1db882ffc16b79.html",
+        "bytes": 45052,
+        "ndl_link": {
+          "archive": "api/ndl-index/9771bdaeaa6a5bfbe742f96dbe61bcf4e9030b071edbbfc99aca237b0b800cf2.json",
+          "sha256": "23eb8bbafeb31ddd10dd23e4f0aa6b6cc602a926b73cbf1ce45cf63e15fe72a1",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000045085"
+        },
+        "page_title": "法律第二百五十号（昭二七・七・三一）",
+        "sha256": "de4cbfc7b12cba58d9d24de05cf00446c2d5b09f7d6fbe5e485702761cdd8b0a",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520731250.htm"
+      },
+      "source": {
+        "anchor": "DA00217",
+        "paragraph": 218,
+        "text": "１　この法律は、公社法の施行の日から施行する。但し、第一条の規定は、公布の日から施行する。"
+      }
+    },
+    "8ae6fbb7ecf4e277a139848f28030ef62bde2a18367469c524d897c87f5b2fed": {
+      "child": {
+        "archive": "ndl/house-enactments/f994174f8b1ecc5a693d80a67a2af05bde11b128954e1c66da1cd95aa1c71592.html",
+        "bytes": 25123,
+        "page_title": "法律第百九号（昭三七・五・八）",
+        "sha256": "038679cb50467fcf6543461df16040bb876519232240515811674432a811bf2d",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04019620508109.htm"
+      },
+      "kind": "date-selected-for-amendment-of-referenced-act",
+      "parent": {
+        "archive": "ndl/house-enactments/7f0d758a847dabd9453277e59dfb03153aec0140cc9f82431fdc80a10463b690.html",
+        "bytes": 99677,
+        "ndl_link": {
+          "archive": "api/ndl-index/c6c9dc4da9d689c551a86eed22f28a14e00c70a6ac06f9869a11177b8031a958.json",
+          "sha256": "2e9b8a40598b34a7223802f7d2900cb2a0bf719bc342b024bac73dd803261008",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000053314"
+        },
+        "page_title": "法律第二百二十三号（昭三六・一一・一五）",
+        "sha256": "d2d6ad9c0debfcd382a873bbaa9a53af07854a3eae2ffa8fbbb5c2868ade2487",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/03919611115223.htm"
+      },
+      "source": {
+        "anchor": "CA00003",
+        "paragraph": 4,
+        "text": "第一条　災害対策基本法（昭和三十六年法律第二百二十三号）の一部を次のように改正する。"
+      }
+    },
+    "9adad2c74f61f8b06ff38c06f703ea61b674170ca237b72d3fd7af4e08c2e1e8": {
+      "calendar": {
+        "anchor": "DA00188",
+        "paragraph": 223,
+        "text": "１　この法律は、電波法施行の日から施行する。"
+      },
+      "child": {
+        "archive": "ndl/house-enactments/bd1533af2251dc16fb0eb0939320806f6e2b9394388fa477a4fd38fb3db354e9.html",
+        "bytes": 35651,
+        "page_title": "法律第百三十三号（昭二五・五・二）",
+        "sha256": "98fb26207253659d540dcd1ce933b7fb049bced33b80554f2dff70ec01b81fc1",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500502133.htm"
+      },
+      "kind": "date-selected-for-local-autonomy-act-amendment",
+      "parent": {
+        "archive": "ndl/house-enactments/979a1585c1d109e67c2f5ad4492d808ab37a17401b232214bd37157f88c642b2.html",
+        "bytes": 77405,
+        "ndl_link": {
+          "archive": "api/ndl-index/2d6873bed263cd02c2d3f870438ca04056ff6757719ed30b5965baa377249718.json",
+          "sha256": "320a82ca77cbf85af8e844f9fb0bd5e1b71b669b2dfe4d4368c8005afe0cbfbe",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000042505"
+        },
+        "page_title": "法律第百三十一号（昭二五・五・二）",
+        "sha256": "23f518b45170b0f6f503f160fc90bd9e3bbce28405088019c2171ffdeb584e48",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500502131.htm"
+      },
+      "source": {
+        "anchor": "DA00211",
+        "paragraph": 266,
+        "text": "８　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+      }
+    },
+    "9cfb2dd3dd5f4a9bacbb4adab030fb10e2c9bd63b905d95dbe76fcecf20b5c56": {
+      "alias": {
+        "anchor": "CA00008",
+        "paragraph": 33,
+        "text": "一　市街地再開発事業　市街地の土地の合理的かつ健全な高度利用と都市機能の更新とを図るため、都市計画法（昭和四十三年法律第百号）及びこの法律で定めるところに従つて行なわれる建築物及び建築敷地の整備並びに公共施設の整備に関する事業並びにこれに附帯する事業をいう。"
+      },
+      "child": {
+        "archive": "ndl/house-enactments/57b730b51fe89e068cfab4d560f6bdd18e3f61ec26b67064baecc3f77169a1ba.html",
+        "bytes": 171499,
+        "page_title": "法律第三十八号（昭四四・六・三）",
+        "sha256": "cd190feadef191254d955d092f29cb5cc04358f4a73c1ba0193b6b5760f2d5cc",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06119690603038.htm"
+      },
+      "kind": "forward-commencement-reference",
+      "parent": {
+        "archive": "ndl/house-enactments/2f999d26c6e30e06eea3f9751cf23b0c5e333b02d7bb3e4011a7213c2133ee25.html",
+        "bytes": 99447,
+        "ndl_link": {
+          "archive": "api/ndl-index/c455a9574d8fb40e10976cfc868c6b2716ce13ed75c1a75d0265960c9e6a7716.json",
+          "sha256": "7911e7b6f0f4ceb3c0a0aae311f45da1310095f3b71055715007bc23bf59b28f",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059287"
+        },
+        "page_title": "法律第百号（昭四三・六・一五）",
+        "sha256": "2fc6dc6a9868251c911d4fd9c950f03a30acf2dcaa9eb993a9a1673ab4ee11f6",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05819680615100.htm"
+      },
+      "source": {
+        "anchor": "DA00661",
+        "paragraph": 686,
+        "text": "第一条　この法律は、都市計画法の施行の日から施行する。ただし、附則第二十一条の規定は、公布の日から施行する。"
+      }
+    },
+    "aee7e9e1d50df3dcde1d0e8c1fe4eeebca8051aca9d5e1dc37a004aa09d7d22b": {
+      "child": {
+        "archive": "ndl/house-enactments/f994174f8b1ecc5a693d80a67a2af05bde11b128954e1c66da1cd95aa1c71592.html",
+        "bytes": 25123,
+        "page_title": "法律第百九号（昭三七・五・八）",
+        "sha256": "038679cb50467fcf6543461df16040bb876519232240515811674432a811bf2d",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04019620508109.htm"
+      },
+      "kind": "selected-date-ends-before-definition",
+      "parent": {
+        "archive": "ndl/house-enactments/7f0d758a847dabd9453277e59dfb03153aec0140cc9f82431fdc80a10463b690.html",
+        "bytes": 99677,
+        "ndl_link": {
+          "archive": "api/ndl-index/c6c9dc4da9d689c551a86eed22f28a14e00c70a6ac06f9869a11177b8031a958.json",
+          "sha256": "2e9b8a40598b34a7223802f7d2900cb2a0bf719bc342b024bac73dd803261008",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000053314"
+        },
+        "page_title": "法律第二百二十三号（昭三六・一一・一五）",
+        "sha256": "d2d6ad9c0debfcd382a873bbaa9a53af07854a3eae2ffa8fbbb5c2868ade2487",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/03919611115223.htm"
+      }
+    },
+    "bbac6a013d87b40690b15ef7043bd09d8d7e6805c49d6104f556fedfdb8b9d12": {
+      "body_sha256": "d9720c3a7ec00ade81120bab79531739e74f770017c6a0b7ad55304ecfb8a553",
+      "child": {
+        "archive": "ndl/house-enactments/f994174f8b1ecc5a693d80a67a2af05bde11b128954e1c66da1cd95aa1c71592.html",
+        "bytes": 25123,
+        "page_title": "法律第百九号（昭三七・五・八）",
+        "sha256": "038679cb50467fcf6543461df16040bb876519232240515811674432a811bf2d",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04019620508109.htm"
+      },
+      "kind": "direct-amendment-excludes-article-two",
+      "parent": {
+        "archive": "ndl/house-enactments/7f0d758a847dabd9453277e59dfb03153aec0140cc9f82431fdc80a10463b690.html",
+        "bytes": 99677,
+        "ndl_link": {
+          "archive": "api/ndl-index/c6c9dc4da9d689c551a86eed22f28a14e00c70a6ac06f9869a11177b8031a958.json",
+          "sha256": "2e9b8a40598b34a7223802f7d2900cb2a0bf719bc342b024bac73dd803261008",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000053314"
+        },
+        "page_title": "法律第二百二十三号（昭三六・一一・一五）",
+        "sha256": "d2d6ad9c0debfcd382a873bbaa9a53af07854a3eae2ffa8fbbb5c2868ade2487",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/03919611115223.htm"
+      },
+      "source": {
+        "anchor": "CA00044",
+        "paragraph": 53,
+        "text": "第二条　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+      }
+    },
+    "bd2617245af076cbc83856439e066ca429880837c25de4ce1e822f416c1fc86d": {
+      "alias": null,
+      "child": {
+        "archive": "ndl/house-enactments/bd1533af2251dc16fb0eb0939320806f6e2b9394388fa477a4fd38fb3db354e9.html",
+        "bytes": 35651,
+        "page_title": "法律第百三十三号（昭二五・五・二）",
+        "sha256": "98fb26207253659d540dcd1ce933b7fb049bced33b80554f2dff70ec01b81fc1",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500502133.htm"
+      },
+      "kind": "forward-commencement-reference",
+      "parent": {
+        "archive": "ndl/house-enactments/979a1585c1d109e67c2f5ad4492d808ab37a17401b232214bd37157f88c642b2.html",
+        "bytes": 77405,
+        "ndl_link": {
+          "archive": "api/ndl-index/2d6873bed263cd02c2d3f870438ca04056ff6757719ed30b5965baa377249718.json",
+          "sha256": "320a82ca77cbf85af8e844f9fb0bd5e1b71b669b2dfe4d4368c8005afe0cbfbe",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000042505"
+        },
+        "page_title": "法律第百三十一号（昭二五・五・二）",
+        "sha256": "23f518b45170b0f6f503f160fc90bd9e3bbce28405088019c2171ffdeb584e48",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500502131.htm"
+      },
+      "source": {
+        "anchor": "DA00188",
+        "paragraph": 223,
+        "text": "１　この法律は、電波法施行の日から施行する。"
+      }
+    },
+    "be1098668e90ab3a5a9a66b915dbceb361e27205d32b5170228794893896808f": {
+      "body_sha256": "1227d2c41f93169cf52b0dc451a43030b4342aebd5c66c2baeb2ac892867f081",
+      "child": {
+        "archive": "ndl/house-enactments/f14251a68a2e9db1cfb1504335efe69f25f629d8faaf6e7a29fdd085455751e1.html",
+        "bytes": 41556,
+        "page_title": "日本電信電話公社法施行法",
+        "sha256": "1a83c9e9582cc5981809e117700ea34ab217be05f210aaa2bff542321d895641",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520731251.htm"
+      },
+      "kind": "direct-amendment-excludes-article-two",
+      "parent": {
+        "archive": "ndl/house-enactments/33b9b5f3cd0bb43b4832bf170706c26d471beea945e3ae412b1db882ffc16b79.html",
+        "bytes": 45052,
+        "ndl_link": {
+          "archive": "api/ndl-index/9771bdaeaa6a5bfbe742f96dbe61bcf4e9030b071edbbfc99aca237b0b800cf2.json",
+          "sha256": "23eb8bbafeb31ddd10dd23e4f0aa6b6cc602a926b73cbf1ce45cf63e15fe72a1",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000045085"
+        },
+        "page_title": "法律第二百五十号（昭二七・七・三一）",
+        "sha256": "de4cbfc7b12cba58d9d24de05cf00446c2d5b09f7d6fbe5e485702761cdd8b0a",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520731250.htm"
+      },
+      "source": {
+        "anchor": "CA00093",
+        "paragraph": 94,
+        "text": "第二十五条　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+      }
+    },
+    "d0c49f2b6c3d148fadcd47d764633241e65fcbd503493e9b0be1bdf20ddeb6a6": {
+      "body_sha256": "b698f558a445d996ded70552e1a713d8a3bcea78afa1868272fae7e4f7f59e91",
+      "child": {
+        "archive": "ndl/house-enactments/57b730b51fe89e068cfab4d560f6bdd18e3f61ec26b67064baecc3f77169a1ba.html",
+        "bytes": 171499,
+        "page_title": "法律第三十八号（昭四四・六・三）",
+        "sha256": "cd190feadef191254d955d092f29cb5cc04358f4a73c1ba0193b6b5760f2d5cc",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06119690603038.htm"
+      },
+      "kind": "direct-amendment-excludes-article-two",
+      "parent": {
+        "archive": "ndl/house-enactments/2f999d26c6e30e06eea3f9751cf23b0c5e333b02d7bb3e4011a7213c2133ee25.html",
+        "bytes": 99447,
+        "ndl_link": {
+          "archive": "api/ndl-index/c455a9574d8fb40e10976cfc868c6b2716ce13ed75c1a75d0265960c9e6a7716.json",
+          "sha256": "7911e7b6f0f4ceb3c0a0aae311f45da1310095f3b71055715007bc23bf59b28f",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059287"
+        },
+        "page_title": "法律第百号（昭四三・六・一五）",
+        "sha256": "2fc6dc6a9868251c911d4fd9c950f03a30acf2dcaa9eb993a9a1673ab4ee11f6",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05819680615100.htm"
+      },
+      "source": {
+        "anchor": "DA00676",
+        "paragraph": 701,
+        "text": "第六条　地方自治法の一部を次のように改正する。"
+      }
+    },
+    "d9cc9d5a6c797264f1d73d7281c9bfde0f7784d6e20b66c5f519a9c05970b999": {
+      "child": {
+        "archive": "ndl/house-enactments/f14251a68a2e9db1cfb1504335efe69f25f629d8faaf6e7a29fdd085455751e1.html",
+        "bytes": 41556,
+        "page_title": "日本電信電話公社法施行法",
+        "sha256": "1a83c9e9582cc5981809e117700ea34ab217be05f210aaa2bff542321d895641",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520731251.htm"
+      },
+      "kind": "selected-date-ends-before-definition",
+      "parent": {
+        "archive": "ndl/house-enactments/33b9b5f3cd0bb43b4832bf170706c26d471beea945e3ae412b1db882ffc16b79.html",
+        "bytes": 45052,
+        "ndl_link": {
+          "archive": "api/ndl-index/9771bdaeaa6a5bfbe742f96dbe61bcf4e9030b071edbbfc99aca237b0b800cf2.json",
+          "sha256": "23eb8bbafeb31ddd10dd23e4f0aa6b6cc602a926b73cbf1ce45cf63e15fe72a1",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000045085"
+        },
+        "page_title": "法律第二百五十号（昭二七・七・三一）",
+        "sha256": "de4cbfc7b12cba58d9d24de05cf00446c2d5b09f7d6fbe5e485702761cdd8b0a",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520731250.htm"
+      }
+    },
+    "df20a3ea3a414fa15850789516b09f4003831b892a29afd47867b9f7552eb148": {
+      "child": {
+        "archive": "ndl/house-enactments/bd1533af2251dc16fb0eb0939320806f6e2b9394388fa477a4fd38fb3db354e9.html",
+        "bytes": 35651,
+        "page_title": "法律第百三十三号（昭二五・五・二）",
+        "sha256": "98fb26207253659d540dcd1ce933b7fb049bced33b80554f2dff70ec01b81fc1",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500502133.htm"
+      },
+      "kind": "selected-date-ends-before-definition",
+      "parent": {
+        "archive": "ndl/house-enactments/979a1585c1d109e67c2f5ad4492d808ab37a17401b232214bd37157f88c642b2.html",
+        "bytes": 77405,
+        "ndl_link": {
+          "archive": "api/ndl-index/2d6873bed263cd02c2d3f870438ca04056ff6757719ed30b5965baa377249718.json",
+          "sha256": "320a82ca77cbf85af8e844f9fb0bd5e1b71b669b2dfe4d4368c8005afe0cbfbe",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000042505"
+        },
+        "page_title": "法律第百三十一号（昭二五・五・二）",
+        "sha256": "23f518b45170b0f6f503f160fc90bd9e3bbce28405088019c2171ffdeb584e48",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500502131.htm"
+      }
+    },
+    "e051647e81bcbad289b43abbb491d77c79f82eb389ec31265b67b57857ba287c": {
+      "child": {
+        "archive": "ndl/house-enactments/57b730b51fe89e068cfab4d560f6bdd18e3f61ec26b67064baecc3f77169a1ba.html",
+        "bytes": 171499,
+        "page_title": "法律第三十八号（昭四四・六・三）",
+        "sha256": "cd190feadef191254d955d092f29cb5cc04358f4a73c1ba0193b6b5760f2d5cc",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06119690603038.htm"
+      },
+      "kind": "date-selected-for-amendment-of-referenced-act",
+      "parent": {
+        "archive": "ndl/house-enactments/2f999d26c6e30e06eea3f9751cf23b0c5e333b02d7bb3e4011a7213c2133ee25.html",
+        "bytes": 99447,
+        "ndl_link": {
+          "archive": "api/ndl-index/c455a9574d8fb40e10976cfc868c6b2716ce13ed75c1a75d0265960c9e6a7716.json",
+          "sha256": "7911e7b6f0f4ceb3c0a0aae311f45da1310095f3b71055715007bc23bf59b28f",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059287"
+        },
+        "page_title": "法律第百号（昭四三・六・一五）",
+        "sha256": "2fc6dc6a9868251c911d4fd9c950f03a30acf2dcaa9eb993a9a1673ab4ee11f6",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05819680615100.htm"
+      },
+      "source": {
+        "anchor": "DA00783",
+        "paragraph": 808,
+        "text": "第二十条　都市計画法の一部を次のように改正する。"
+      }
+    },
+    "eeb38f5dcf010a0e46d3dc9d936fa2aa263691a4ab45ca6861a63e2547d19ff7": {
+      "body_sha256": "5b9e277f03d7d1c01fdcc047874ee5e763c75423ee6f9226822274c66e6ca4ad",
+      "child": {
+        "archive": "ndl/house-enactments/bd1533af2251dc16fb0eb0939320806f6e2b9394388fa477a4fd38fb3db354e9.html",
+        "bytes": 35651,
+        "page_title": "法律第百三十三号（昭二五・五・二）",
+        "sha256": "98fb26207253659d540dcd1ce933b7fb049bced33b80554f2dff70ec01b81fc1",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500502133.htm"
+      },
+      "kind": "direct-amendment-excludes-article-two",
+      "parent": {
+        "archive": "ndl/house-enactments/979a1585c1d109e67c2f5ad4492d808ab37a17401b232214bd37157f88c642b2.html",
+        "bytes": 77405,
+        "ndl_link": {
+          "archive": "api/ndl-index/2d6873bed263cd02c2d3f870438ca04056ff6757719ed30b5965baa377249718.json",
+          "sha256": "320a82ca77cbf85af8e844f9fb0bd5e1b71b669b2dfe4d4368c8005afe0cbfbe",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000042505"
+        },
+        "page_title": "法律第百三十一号（昭二五・五・二）",
+        "sha256": "23f518b45170b0f6f503f160fc90bd9e3bbce28405088019c2171ffdeb584e48",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500502131.htm"
+      },
+      "source": {
+        "anchor": "DA00211",
+        "paragraph": 266,
+        "text": "８　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+      }
+    },
+    "f80f1b2e4e0f55472de3bbfbb3d0effd2d24a38dba9a7dc0aaae1f9e902fe9a7": {
+      "calendar": {
+        "anchor": "DA00100",
+        "paragraph": 115,
+        "text": "１　この法律は、災害対策基本法の施行の日から施行する。ただし、第三条中災害救助法第三十六条の改正規定は、公布の日から施行し、昭和三十七年度分の国庫負担金から適用する。"
+      },
+      "child": {
+        "archive": "ndl/house-enactments/f994174f8b1ecc5a693d80a67a2af05bde11b128954e1c66da1cd95aa1c71592.html",
+        "bytes": 25123,
+        "page_title": "法律第百九号（昭三七・五・八）",
+        "sha256": "038679cb50467fcf6543461df16040bb876519232240515811674432a811bf2d",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04019620508109.htm"
+      },
+      "kind": "date-selected-for-local-autonomy-act-amendment",
+      "parent": {
+        "archive": "ndl/house-enactments/7f0d758a847dabd9453277e59dfb03153aec0140cc9f82431fdc80a10463b690.html",
+        "bytes": 99677,
+        "ndl_link": {
+          "archive": "api/ndl-index/c6c9dc4da9d689c551a86eed22f28a14e00c70a6ac06f9869a11177b8031a958.json",
+          "sha256": "2e9b8a40598b34a7223802f7d2900cb2a0bf719bc342b024bac73dd803261008",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000053314"
+        },
+        "page_title": "法律第二百二十三号（昭三六・一一・一五）",
+        "sha256": "d2d6ad9c0debfcd382a873bbaa9a53af07854a3eae2ffa8fbbb5c2868ade2487",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/03919611115223.htm"
+      },
+      "source": {
+        "anchor": "CA00044",
+        "paragraph": 53,
+        "text": "第二条　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+      }
+    },
+    "fa639ccbca6816ca1301ca3434b9f9c27239afcd977cfe1b85bca64fd8d6bc77": {
+      "child": {
+        "archive": "ndl/house-enactments/57b730b51fe89e068cfab4d560f6bdd18e3f61ec26b67064baecc3f77169a1ba.html",
+        "bytes": 171499,
+        "page_title": "法律第三十八号（昭四四・六・三）",
+        "sha256": "cd190feadef191254d955d092f29cb5cc04358f4a73c1ba0193b6b5760f2d5cc",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06119690603038.htm"
+      },
+      "kind": "date-selected-for-amendment-of-referenced-act",
+      "parent": {
+        "archive": "ndl/house-enactments/2f999d26c6e30e06eea3f9751cf23b0c5e333b02d7bb3e4011a7213c2133ee25.html",
+        "bytes": 99447,
+        "ndl_link": {
+          "archive": "api/ndl-index/c455a9574d8fb40e10976cfc868c6b2716ce13ed75c1a75d0265960c9e6a7716.json",
+          "sha256": "7911e7b6f0f4ceb3c0a0aae311f45da1310095f3b71055715007bc23bf59b28f",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059287"
+        },
+        "page_title": "法律第百号（昭四三・六・一五）",
+        "sha256": "2fc6dc6a9868251c911d4fd9c950f03a30acf2dcaa9eb993a9a1673ab4ee11f6",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05819680615100.htm"
+      },
+      "source": {
+        "anchor": "DA00789",
+        "paragraph": 814,
+        "text": "第二十一条　都市計画法施行法（昭和四十三年法律第百一号）の一部を次のように改正する。"
+      }
+    },
+    "fb9b2dea59008a3063bee04967d3904d5d299c2c49a3c4d8ed9cacfc0c18479c": {
+      "child": {
+        "archive": "ndl/house-enactments/57b730b51fe89e068cfab4d560f6bdd18e3f61ec26b67064baecc3f77169a1ba.html",
+        "bytes": 171499,
+        "page_title": "法律第三十八号（昭四四・六・三）",
+        "sha256": "cd190feadef191254d955d092f29cb5cc04358f4a73c1ba0193b6b5760f2d5cc",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06119690603038.htm"
+      },
+      "kind": "unresolved-facts-remain-unresolved-on-commencement",
+      "parent": {
+        "archive": "ndl/house-enactments/2f999d26c6e30e06eea3f9751cf23b0c5e333b02d7bb3e4011a7213c2133ee25.html",
+        "bytes": 99447,
+        "ndl_link": {
+          "archive": "api/ndl-index/c455a9574d8fb40e10976cfc868c6b2716ce13ed75c1a75d0265960c9e6a7716.json",
+          "sha256": "7911e7b6f0f4ceb3c0a0aae311f45da1310095f3b71055715007bc23bf59b28f",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059287"
+        },
+        "page_title": "法律第百号（昭四三・六・一五）",
+        "sha256": "2fc6dc6a9868251c911d4fd9c950f03a30acf2dcaa9eb993a9a1673ab4ee11f6",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05819680615100.htm"
+      },
+      "source": {
+        "anchor": "DA00830",
+        "paragraph": 875,
+        "text": "第二十二条　附則第四条第一項に規定する市街地改造事業並びに同条第二項に規定する防災建築街区造成組合、防災建築街区造成事業及び防災建築物に関しては、この法律の附則の規定による改正後の次の各号に掲げる法律の規定にかかわらず、なお従前の例による。"
+      }
+    },
+    "fb9deec37311a0632953cc713acf02053a7baa4a08ddb77c1b3c37ecb32a08a1": {
+      "alias": {
+        "anchor": "CA00003",
+        "paragraph": 4,
+        "text": "第一条　災害対策基本法（昭和三十六年法律第二百二十三号）の一部を次のように改正する。"
+      },
+      "child": {
+        "archive": "ndl/house-enactments/f994174f8b1ecc5a693d80a67a2af05bde11b128954e1c66da1cd95aa1c71592.html",
+        "bytes": 25123,
+        "page_title": "法律第百九号（昭三七・五・八）",
+        "sha256": "038679cb50467fcf6543461df16040bb876519232240515811674432a811bf2d",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04019620508109.htm"
+      },
+      "kind": "forward-commencement-reference",
+      "parent": {
+        "archive": "ndl/house-enactments/7f0d758a847dabd9453277e59dfb03153aec0140cc9f82431fdc80a10463b690.html",
+        "bytes": 99677,
+        "ndl_link": {
+          "archive": "api/ndl-index/c6c9dc4da9d689c551a86eed22f28a14e00c70a6ac06f9869a11177b8031a958.json",
+          "sha256": "2e9b8a40598b34a7223802f7d2900cb2a0bf719bc342b024bac73dd803261008",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000053314"
+        },
+        "page_title": "法律第二百二十三号（昭三六・一一・一五）",
+        "sha256": "d2d6ad9c0debfcd382a873bbaa9a53af07854a3eae2ffa8fbbb5c2868ade2487",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/03919611115223.htm"
+      },
+      "source": {
+        "anchor": "DA00100",
+        "paragraph": 115,
+        "text": "１　この法律は、災害対策基本法の施行の日から施行する。ただし、第三条中災害救助法第三十六条の改正規定は、公布の日から施行し、昭和三十七年度分の国庫負担金から適用する。"
+      }
+    }
+  },
+  "kernel_inputs": {
+    "JPVerify/AmendmentScope.lean": "5add4488898047362ce364eb62767d4a1ecec83b0529ba87268261c7fa027a6a",
+    "JPVerify/CommencementSchedule.lean": "715f2dc6c5ad103c4b3614483a4cff679b1516712a182a875d70005fee7a59d1",
+    "JPVerify/EnactedCommencement.lean": "f796cc83e9f2cfedac0817877879cb5758f80fef079e9bf4e73179a4dc8aa49b",
+    "JPVerify/LinkedCommencement.lean": "a4d5f9fa65dbe8a6a1f9c6e570c067d28625913881c1fcd5ef4d17627b6b09ee",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "lean_sha256": "e0669eb67b89c3dbc5a02203c0c46c2c5cdefe70c3267a22899972dd5de3c460",
+  "namespace": "JPVerify.LinkedCommencementCertificates",
+  "report_sha256": "90578b32ef65dd3058a554c79590594fe49f890098768502c2f95fb1ce4ea042"
+}

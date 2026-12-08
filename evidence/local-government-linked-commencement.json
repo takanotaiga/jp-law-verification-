@@ -1,0 +1,2145 @@
+{
+  "cases": {
+    "0000042504": {
+      "alias": null,
+      "bridge": null,
+      "exceptions": [],
+      "followup_amendments": [],
+      "parent": {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/7b647f161a84ca4ca4d9cba57d6c62d985d201e29b3b217afd5d5521dd356152.json",
+            "sha256": "4dda5e75ff48271f6c0ef3669711edb29267627bd3b76fe04f00117a4852e974",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000042505"
+          },
+          "history": {
+            "archive": "api/ndl-index/db9febb3cdb6884504529a437da5d2f0760803a548d1029574c58c1b365d7fc6.json",
+            "sha256": "b5b996038f8185723ae7c196a9de96d5609d376c278184f6dba7b7212d4b5d3d",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000042505"
+          },
+          "links": {
+            "archive": "api/ndl-index/2d6873bed263cd02c2d3f870438ca04056ff6757719ed30b5965baa377249718.json",
+            "sha256": "320a82ca77cbf85af8e844f9fb0bd5e1b71b669b2dfe4d4368c8005afe0cbfbe",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000042505"
+          }
+        },
+        "id": "0000042505",
+        "law_number": "昭和25年法律第131号",
+        "promulgated": "1950-05-02",
+        "publication": {
+          "archive": "ndl/house-enactments/979a1585c1d109e67c2f5ad4492d808ab37a17401b232214bd37157f88c642b2.html",
+          "bytes": 77405,
+          "ndl_link": {
+            "archive": "api/ndl-index/2d6873bed263cd02c2d3f870438ca04056ff6757719ed30b5965baa377249718.json",
+            "sha256": "320a82ca77cbf85af8e844f9fb0bd5e1b71b669b2dfe4d4368c8005afe0cbfbe",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000042505"
+          },
+          "page_title": "法律第百三十一号（昭二五・五・二）",
+          "sha256": "23f518b45170b0f6f503f160fc90bd9e3bbce28405088019c2171ffdeb584e48",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500502131.htm"
+        },
+        "title": "電波法"
+      },
+      "parent_calendar": {
+        "source": {
+          "anchor": "DA00395",
+          "paragraph": 480,
+          "text": "１　この法律は、公布の日から起算して三十日を経過した日から施行する。"
+        },
+        "status": "date-derived-from-promulgated-general-clause",
+        "window": {
+          "earliest": "1950-06-01",
+          "kind": "fixed-elapsed-calendar-time",
+          "latest": "1950-06-01"
+        }
+      },
+      "resolved_window": {
+        "earliest": "1950-06-01",
+        "kind": "fixed-elapsed-calendar-time",
+        "latest": "1950-06-01"
+      },
+      "savings_clause": null,
+      "schedule": {
+        "anchor": "DA00188",
+        "paragraph": 223,
+        "text": "１　この法律は、電波法施行の日から施行する。"
+      },
+      "source": {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/a45969dbe9df3b4ec0cec698c29cbf3be74a0d4a932058d96830266301a49191.json",
+            "sha256": "50f09663802e01da86b933319b1cc6c08ad43fce49746eee3c1b41134e23dbfb",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000042504"
+          },
+          "history": {
+            "archive": "api/ndl-index/7775091e5e8a4e736ac5ffa668fc02bc713077f5ff24aba71e9b90a24f034c56.json",
+            "sha256": "0418a4b759499184d8c4bb3576d0198c90cfa4d154abd43d3eb7783d65f51229",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000042504"
+          },
+          "links": {
+            "archive": "api/ndl-index/cfe86cfa2882a3a0cf03c71d1c2113a1c469842ac34f07a2ece9722c1688bd47.json",
+            "sha256": "51561bb3cb9f9ca3170c7a5ccab9091dfebaa86e6f4146fef454835809d4f324",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000042504"
+          }
+        },
+        "id": "0000042504",
+        "law_number": "昭和25年法律第133号",
+        "promulgated": "1950-05-02",
+        "publication": {
+          "archive": "ndl/house-enactments/bd1533af2251dc16fb0eb0939320806f6e2b9394388fa477a4fd38fb3db354e9.html",
+          "bytes": 35651,
+          "page_title": "法律第百三十三号（昭二五・五・二）",
+          "sha256": "98fb26207253659d540dcd1ce933b7fb049bced33b80554f2dff70ec01b81fc1",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500502133.htm"
+        },
+        "title": "電波監理委員会設置法"
+      },
+      "target": {
+        "articles": [
+          [
+            156
+          ]
+        ],
+        "body": [
+          {
+            "anchor": "DA00212",
+            "paragraph": 267,
+            "text": "第百五十六条第五項中「地方電波監理局の出張所」を「電波監視局、地方電波監理局の出張所、電波観測所」に改める。"
+          }
+        ],
+        "boundary": {
+          "anchor": "DA00213",
+          "paragraph": 268,
+          "text": "９　国家公務員共済組合法（昭和二十三年法律第六十九号）の規定の適用については、電波監理委員会の職員は、電気通信省の職員とみなす。"
+        },
+        "coordinate": [
+          "supplement",
+          "項",
+          8
+        ],
+        "opening": {
+          "anchor": "DA00211",
+          "paragraph": 266,
+          "text": "８　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+        },
+        "ranges": []
+      }
+    },
+    "0000045086": {
+      "alias": {
+        "anchor": "CA00003",
+        "paragraph": 4,
+        "text": "第一条　内閣は、日本電信電話公社法（昭和二十七年法律第二百五十号。以下「公社法」という。）の施行前に、同法第十二条の例により、日本電信電話公社（以下「公社」という。）の経営委員会の委員となるべき者を指名することができる。"
+      },
+      "bridge": null,
+      "exceptions": [
+        {
+          "coordinate": [
+            "main",
+            "条",
+            1
+          ],
+          "partial": false,
+          "selector": null,
+          "separate_application": null,
+          "source": {
+            "anchor": "DA00217",
+            "paragraph": 218,
+            "text": "１　この法律は、公社法の施行の日から施行する。但し、第一条の規定は、公布の日から施行する。"
+          },
+          "window": {
+            "earliest": "1952-07-31",
+            "latest": "1952-07-31"
+          }
+        }
+      ],
+      "followup_amendments": [
+        {
+          "amended": "0000045086",
+          "amending": {
+            "catalogue": {
+              "detail": {
+                "archive": "api/ndl-index/d7183bab05358af58fd6adc7b72a81e2451cf77119fcda758a58ba588be35fce.json",
+                "sha256": "4efeb2b86925a8c9592597950af3940388facf6e41eb88997ca28275375d96dc",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000045087"
+              },
+              "history": {
+                "archive": "api/ndl-index/781dd5d86ef8b4b068470c401f4788d150d8e6b493bc0a235465cdc0b5e32227.json",
+                "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000045087"
+              },
+              "links": {
+                "archive": "api/ndl-index/aa3f0e72c095bc89472863b0dfa05781f344a5dd01501db3063f5e34fb6d97a1.json",
+                "sha256": "1780f0ef91ec5c4a2af573fffa9bf037b7c949a8c1f084b4cac8ba9d5d1d56b0",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000045087"
+              }
+            },
+            "id": "0000045087",
+            "law_number": "昭和27年法律第290号",
+            "promulgated": "1952-07-31",
+            "publication": {
+              "archive": "ndl/house-enactments/d7eee43d0322a433e90b9e4d5f99825103e6a4bb7fc75c4ea1f538c6cd308bb6.html",
+              "bytes": 6874,
+              "ndl_link": {
+                "archive": "api/ndl-index/aa3f0e72c095bc89472863b0dfa05781f344a5dd01501db3063f5e34fb6d97a1.json",
+                "sha256": "1780f0ef91ec5c4a2af573fffa9bf037b7c949a8c1f084b4cac8ba9d5d1d56b0",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000045087"
+              },
+              "page_title": "法律第二百九十号（昭二七・七・三一）",
+              "sha256": "ef0536b08ff52c3e7e8c67c650889f89b2c1fef26967452c79fdc1f199e72814",
+              "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520731290.htm"
+            },
+            "title": "日本電信電話公社法等の一部を改正する法律"
+          },
+          "body": [
+            {
+              "anchor": "CA00005",
+              "paragraph": 6,
+              "text": "第一条第三項中「第一号中「国家人事委員会」とあるのは「人事院」と、同項」を削る。"
+            }
+          ],
+          "calendar_paths": [
+            "DA00217",
+            "CA00093"
+          ],
+          "catalogue_event": {
+            "announcement": "昭和27年7月31日法律第290号",
+            "note": "昭和27年7月31日法律第290号",
+            "promulgated": "1952-07-31",
+            "related_ndl_id": "0000045087",
+            "relation": "改正"
+          },
+          "next": {
+            "anchor": "DA00006",
+            "paragraph": 7,
+            "text": "附　則"
+          },
+          "opening": {
+            "anchor": "CA00004",
+            "paragraph": 5,
+            "text": "第二条　日本電信電話公社法施行法（昭和二十七年法律第二百五十一号）の一部を次のように改正する。"
+          },
+          "review": "第二条は施行法本則第一条第三項の人事院に関する読替えを削る。保護対象は同法附則第一項と本則第二十五条。",
+          "span_sha256": "828adf439a3350be4053db747f2f32e05803f16fd93fdfcea0175e8283144bb2"
+        },
+        {
+          "amended": "0000045085",
+          "amending": {
+            "catalogue": {
+              "detail": {
+                "archive": "api/ndl-index/4f2ffcac8566a732deae5ebabe07f35f82a51172af146781bc45de02f26f7040.json",
+                "sha256": "f5b62a07100726ad53f1d72e3bf3a23c7e2c74302c86531c1a29956c0c7bc8bf",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000045107"
+              },
+              "history": {
+                "archive": "api/ndl-index/aa678e58dd4ed1386a9c2a8004f2bd1055b26a7c6dbdd1465a6af2a86e2f14ae.json",
+                "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000045107"
+              },
+              "links": {
+                "archive": "api/ndl-index/6b49667c7b9d9e3c7b1c5c9231bbedf6b544faedf11b0c612f1c5802192d7ae1.json",
+                "sha256": "71c8226f1eadf019358957026fc4b21da01f5a9f099ec13188b51b13c2518e41",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000045107"
+              }
+            },
+            "id": "0000045107",
+            "law_number": "昭和27年法律第288号",
+            "promulgated": "1952-07-31",
+            "publication": {
+              "archive": "ndl/house-enactments/ef0c64be8b012d39257c28406730bee1d11d45dab18b8ceb3a862a3cdbff1c4f.html",
+              "bytes": 44397,
+              "ndl_link": {
+                "archive": "api/ndl-index/6b49667c7b9d9e3c7b1c5c9231bbedf6b544faedf11b0c612f1c5802192d7ae1.json",
+                "sha256": "71c8226f1eadf019358957026fc4b21da01f5a9f099ec13188b51b13c2518e41",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000045107"
+              },
+              "page_title": "法律第二百八十八号（昭二七・七・三一）",
+              "sha256": "1326bac5203f6b2659e270dd2835e9bf302d0712460676cc18bd561a3b2130d3",
+              "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520731288.htm"
+            },
+            "title": "労働関係調整法等の一部を改正する法律"
+          },
+          "body": [
+            {
+              "anchor": "DA00240",
+              "paragraph": 248,
+              "text": "第二十八条第一項、第三十四条第二項及び第三十六条中「公共企業体労働関係法」を「公共企業体等労働関係法」に改める。"
+            }
+          ],
+          "calendar_paths": [
+            "DA00283"
+          ],
+          "catalogue_event": {
+            "announcement": "昭和27年7月31日法律第288号",
+            "note": "昭和27年7月31日法律第288号",
+            "promulgated": "1952-07-31",
+            "related_ndl_id": "0000045107",
+            "relation": "改正"
+          },
+          "next": null,
+          "opening": {
+            "anchor": "DA00239",
+            "paragraph": 247,
+            "text": "29　日本電信電話公社法（昭和二十七年法律第二百五十号）の一部を次のように改正する。"
+          },
+          "review": "附則第29項は日本電信電話公社法本則第28条第1項、第34条第2項及び第36条の法名を置き換える。",
+          "span_sha256": "b2b9a1cc53d26927a4bfc8cc71ad0dee96178a65716e33b5a2a2d9244516747a"
+        },
+        {
+          "amended": "0000045085",
+          "amending": {
+            "catalogue": {
+              "detail": {
+                "archive": "api/ndl-index/d7183bab05358af58fd6adc7b72a81e2451cf77119fcda758a58ba588be35fce.json",
+                "sha256": "4efeb2b86925a8c9592597950af3940388facf6e41eb88997ca28275375d96dc",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000045087"
+              },
+              "history": {
+                "archive": "api/ndl-index/781dd5d86ef8b4b068470c401f4788d150d8e6b493bc0a235465cdc0b5e32227.json",
+                "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000045087"
+              },
+              "links": {
+                "archive": "api/ndl-index/aa3f0e72c095bc89472863b0dfa05781f344a5dd01501db3063f5e34fb6d97a1.json",
+                "sha256": "1780f0ef91ec5c4a2af573fffa9bf037b7c949a8c1f084b4cac8ba9d5d1d56b0",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000045087"
+              }
+            },
+            "id": "0000045087",
+            "law_number": "昭和27年法律第290号",
+            "promulgated": "1952-07-31",
+            "publication": {
+              "archive": "ndl/house-enactments/d7eee43d0322a433e90b9e4d5f99825103e6a4bb7fc75c4ea1f538c6cd308bb6.html",
+              "bytes": 6874,
+              "ndl_link": {
+                "archive": "api/ndl-index/aa3f0e72c095bc89472863b0dfa05781f344a5dd01501db3063f5e34fb6d97a1.json",
+                "sha256": "1780f0ef91ec5c4a2af573fffa9bf037b7c949a8c1f084b4cac8ba9d5d1d56b0",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000045087"
+              },
+              "page_title": "法律第二百九十号（昭二七・七・三一）",
+              "sha256": "ef0536b08ff52c3e7e8c67c650889f89b2c1fef26967452c79fdc1f199e72814",
+              "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520731290.htm"
+            },
+            "title": "日本電信電話公社法等の一部を改正する法律"
+          },
+          "body": [
+            {
+              "anchor": "CA00003",
+              "paragraph": 4,
+              "text": "第十二条第三項第一号中「国家人事委員会」を「人事院」に改める。"
+            }
+          ],
+          "calendar_paths": [
+            "DA00283"
+          ],
+          "catalogue_event": {
+            "announcement": "昭和27年7月31日法律第290号",
+            "note": "昭和27年7月31日法律第290号",
+            "promulgated": "1952-07-31",
+            "related_ndl_id": "0000045087",
+            "relation": "改正"
+          },
+          "next": {
+            "anchor": "CA00004",
+            "paragraph": 5,
+            "text": "第二条　日本電信電話公社法施行法（昭和二十七年法律第二百五十一号）の一部を次のように改正する。"
+          },
+          "opening": {
+            "anchor": "CA00002",
+            "paragraph": 3,
+            "text": "第一条　日本電信電話公社法（昭和二十七年法律第二百五十号）の一部を次のように改正する。"
+          },
+          "review": "第一条は日本電信電話公社法本則第12条第3項第1号の機関名を置き換える。",
+          "span_sha256": "caa0752eec144712553cd818c538e9ad46ea533ad58c0ae9eb66b321f2c27d2f"
+        }
+      ],
+      "parent": {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/566f300330bf11da4f936b508b5dbb7b278e66fa85b67065ef344f26c930b3b5.json",
+            "sha256": "7f7cdea8c10166904fee878fc2f9de6447d79f1f05061f38947b42435d452e7b",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000045085"
+          },
+          "history": {
+            "archive": "api/ndl-index/14276b303ccd7908dd417efacba84aac4152a24c52727632f0d6c5a9dce3ca30.json",
+            "sha256": "299da16f65005237a54b3557b3390f1d58b78439ec3ab48f5238219677bb2743",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000045085"
+          },
+          "links": {
+            "archive": "api/ndl-index/9771bdaeaa6a5bfbe742f96dbe61bcf4e9030b071edbbfc99aca237b0b800cf2.json",
+            "sha256": "23eb8bbafeb31ddd10dd23e4f0aa6b6cc602a926b73cbf1ce45cf63e15fe72a1",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000045085"
+          }
+        },
+        "id": "0000045085",
+        "law_number": "昭和27年法律第250号",
+        "promulgated": "1952-07-31",
+        "publication": {
+          "archive": "ndl/house-enactments/33b9b5f3cd0bb43b4832bf170706c26d471beea945e3ae412b1db882ffc16b79.html",
+          "bytes": 45052,
+          "ndl_link": {
+            "archive": "api/ndl-index/9771bdaeaa6a5bfbe742f96dbe61bcf4e9030b071edbbfc99aca237b0b800cf2.json",
+            "sha256": "23eb8bbafeb31ddd10dd23e4f0aa6b6cc602a926b73cbf1ce45cf63e15fe72a1",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000045085"
+          },
+          "page_title": "法律第二百五十号（昭二七・七・三一）",
+          "sha256": "de4cbfc7b12cba58d9d24de05cf00446c2d5b09f7d6fbe5e485702761cdd8b0a",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520731250.htm"
+        },
+        "title": "日本電信電話公社法"
+      },
+      "parent_calendar": {
+        "source": {
+          "anchor": "DA00283",
+          "paragraph": 292,
+          "text": "この法律は、昭和二十七年八月一日から施行する。"
+        },
+        "status": "date-derived-from-promulgated-general-clause",
+        "window": {
+          "earliest": "1952-08-01",
+          "kind": "fixed",
+          "latest": "1952-08-01"
+        }
+      },
+      "resolved_window": {
+        "earliest": "1952-08-01",
+        "kind": "fixed",
+        "latest": "1952-08-01"
+      },
+      "savings_clause": null,
+      "schedule": {
+        "anchor": "DA00217",
+        "paragraph": 218,
+        "text": "１　この法律は、公社法の施行の日から施行する。但し、第一条の規定は、公布の日から施行する。"
+      },
+      "source": {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/316f5ee2414d9e219e92c48cb5e153f4e3e1415b1011caf51d0f415655b8c7f9.json",
+            "sha256": "a6284a554bef05567feee82021b13d9dd5a0f0a5cd787371e9a938286cf4dbe1",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000045086"
+          },
+          "history": {
+            "archive": "api/ndl-index/30dbda120898e78f464499fcde2b25d3c46a95b20f6ecae071830fac17e76991.json",
+            "sha256": "c9ac7cbba3e51793ed70173732d3e3f4b877a4d1534ff4c4fd653cd44a4621db",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000045086"
+          },
+          "links": {
+            "archive": "api/ndl-index/a10381759ca1fba4ed1d3fbcf479429cc1af94e6e422dbe4fc1707882a8d8b3f.json",
+            "sha256": "702d59f99107cffa21ea10d9736fcc6672a6831a50fa585181920a7bec8a5b5b",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000045086"
+          }
+        },
+        "id": "0000045086",
+        "law_number": "昭和27年法律第251号",
+        "promulgated": "1952-07-31",
+        "publication": {
+          "archive": "ndl/house-enactments/f14251a68a2e9db1cfb1504335efe69f25f629d8faaf6e7a29fdd085455751e1.html",
+          "bytes": 41556,
+          "page_title": "日本電信電話公社法施行法",
+          "sha256": "1a83c9e9582cc5981809e117700ea34ab217be05f210aaa2bff542321d895641",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520731251.htm"
+        },
+        "title": "日本電信電話公社法施行法"
+      },
+      "target": {
+        "articles": [
+          [
+            156
+          ]
+        ],
+        "body": [
+          {
+            "anchor": "CA00094",
+            "paragraph": 95,
+            "text": "第百五十六条第五項中「地方電気通信局、地方電気通信部、地方電気通信管理所、地方電気通信取扱局、電気通信省施設局資材部の出張所、」を削る。"
+          }
+        ],
+        "boundary": {
+          "anchor": "CB00095",
+          "paragraph": 96,
+          "text": "（会計検査院法の改正）"
+        },
+        "coordinate": [
+          "main",
+          "条",
+          25
+        ],
+        "opening": {
+          "anchor": "CA00093",
+          "paragraph": 94,
+          "text": "第二十五条　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+        },
+        "ranges": []
+      }
+    },
+    "0000053883": {
+      "alias": {
+        "anchor": "CA00003",
+        "paragraph": 4,
+        "text": "第一条　災害対策基本法（昭和三十六年法律第二百二十三号）の一部を次のように改正する。"
+      },
+      "bridge": null,
+      "exceptions": [
+        {
+          "coordinate": [
+            "main",
+            "条",
+            3
+          ],
+          "partial": true,
+          "selector": "中災害救助法第三十六条の改正規定",
+          "separate_application": "昭和三十七年度分の国庫負担金から適用する。",
+          "source": {
+            "anchor": "DA00100",
+            "paragraph": 115,
+            "text": "１　この法律は、災害対策基本法の施行の日から施行する。ただし、第三条中災害救助法第三十六条の改正規定は、公布の日から施行し、昭和三十七年度分の国庫負担金から適用する。"
+          },
+          "window": {
+            "earliest": "1962-05-08",
+            "latest": "1962-05-08"
+          }
+        }
+      ],
+      "followup_amendments": [
+        {
+          "amended": "0000053314",
+          "amending": {
+            "catalogue": {
+              "detail": {
+                "archive": "api/ndl-index/097f7744489d70914ded29ddf0a262d9cc3286ff9675502eb7aceb88878ec42a.json",
+                "sha256": "b91b6c1978d7630b856e866d9de6a1a07809316f7780e8fe11529e9e11246140",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000053765"
+              },
+              "history": {
+                "archive": "api/ndl-index/7ff36944390902cb73c5440b46423d94adb0318196f5cf031f706cc051d2385c.json",
+                "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000053765"
+              },
+              "links": {
+                "archive": "api/ndl-index/aa4a5cf9e7920b582f56203d9a8695e70cb29edc0783adb0d9e3bf678f58e427.json",
+                "sha256": "cfa14573d9ad288a5d058a76102246d424c6ccc5caec5bdcfca011d772276700",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000053765"
+              }
+            },
+            "id": "0000053765",
+            "law_number": "昭和37年法律第68号",
+            "promulgated": "1962-04-04",
+            "publication": {
+              "archive": "ndl/house-enactments/dbc74382da0392a9da8b76a0de723e87fbeca62cdba0053e91869f9bb957cb54.html",
+              "bytes": 38111,
+              "ndl_link": {
+                "archive": "api/ndl-index/aa4a5cf9e7920b582f56203d9a8695e70cb29edc0783adb0d9e3bf678f58e427.json",
+                "sha256": "cfa14573d9ad288a5d058a76102246d424c6ccc5caec5bdcfca011d772276700",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000053765"
+              },
+              "page_title": "法律第六十八号（昭三七・四・四）",
+              "sha256": "d6c045411a591df76bfa0f6efe36632aac54b0e2152a92591a6098b3b2a234e7",
+              "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04019620404068.htm"
+            },
+            "title": "森林法の一部を改正する法律"
+          },
+          "body": [
+            {
+              "anchor": "DA00175",
+              "paragraph": 176,
+              "text": "第三十八条第三号中「森林基本計画」を「全国森林計画」に改める。"
+            }
+          ],
+          "calendar_paths": [
+            "DA00542"
+          ],
+          "catalogue_event": {
+            "announcement": "昭和37年4月4日法律第68号",
+            "note": "昭和37年4月4日法律第68号〔森林法の一部を改正する法律附則一六条による改正〕",
+            "promulgated": "1962-04-04",
+            "related_ndl_id": "0000053765",
+            "relation": "改正"
+          },
+          "next": null,
+          "opening": {
+            "anchor": "DA00174",
+            "paragraph": 175,
+            "text": "第十六条　災害対策基本法（昭和三十六年法律第二百二十三号）の一部を次のように改正する。"
+          },
+          "review": "附則第16条は本則第38条第3号中の計画名を置き換える。",
+          "span_sha256": "822371aa8c256921300a475c8baafc023033b4666d4a1c5e68d45f78623ff6df"
+        },
+        {
+          "amended": "0000053314",
+          "amending": {
+            "catalogue": {
+              "detail": {
+                "archive": "api/ndl-index/5001c20eb504e12fcd0569f8c50f002ca50ca35cb04fee1907772bb12cc44a42.json",
+                "sha256": "acae35ff6b90838e9cf7654a4527d0aba03e72d7fecb03ad75e8c1c339f7d58a",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000053771"
+              },
+              "history": {
+                "archive": "api/ndl-index/e82399227cd688fdc145c78f5d95fc4820a5cf208ebb3f0654afc6473e3f93d8.json",
+                "sha256": "47d4f4ef7cbf02702b6d133d06eedf649b19a394ed0bb62f46cf27434d4c6974",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000053771"
+              },
+              "links": {
+                "archive": "api/ndl-index/1b7e4cf6029d929ec53061fff9cd5f79d39762543be9a27e35eacb8784061406.json",
+                "sha256": "8c8f198d32728d53c0ff33413c1399a33c1023bb3457426078cd69cf660f7df7",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000053771"
+              }
+            },
+            "id": "0000053771",
+            "law_number": "昭和37年法律第73号",
+            "promulgated": "1962-04-05",
+            "publication": {
+              "archive": "ndl/house-enactments/0e80d3deac37d10d89807d58389f4832e466d703fbe42369c6492c6d436b608e.html",
+              "bytes": 17108,
+              "ndl_link": {
+                "archive": "api/ndl-index/1b7e4cf6029d929ec53061fff9cd5f79d39762543be9a27e35eacb8784061406.json",
+                "sha256": "8c8f198d32728d53c0ff33413c1399a33c1023bb3457426078cd69cf660f7df7",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000053771"
+              },
+              "page_title": "法律第七十三号（昭三七・四・五）",
+              "sha256": "df685a85d065d7adb81d704e748626dd030fb411920f2394f6182ac502706003",
+              "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04019620405073.htm"
+            },
+            "title": "豪雪地帯対策特別措置法"
+          },
+          "body": [
+            {
+              "anchor": "DA00075",
+              "paragraph": 85,
+              "text": "第三十八条中第十四号を第十五号とし、第十三号の次に次の一号を加える。"
+            },
+            {
+              "anchor": "DA00076",
+              "paragraph": 86,
+              "text": "十四　豪雪地帯対策特別措置法（昭和三十七年法律第七十三号）第三条第一項に規定する豪雪地帯対策基本計画"
+            }
+          ],
+          "calendar_paths": [
+            "DA00542"
+          ],
+          "catalogue_event": {
+            "announcement": "昭和37年4月5日法律第73号",
+            "note": "昭和37年4月5日法律第73号〔豪雪地帯対策特別措置法附則五項による改正〕",
+            "promulgated": "1962-04-05",
+            "related_ndl_id": "0000053771",
+            "relation": "改正"
+          },
+          "next": null,
+          "opening": {
+            "anchor": "DA00074",
+            "paragraph": 84,
+            "text": "５　災害対策基本法（昭和三十六年法律第二百二十三号）の一部を次のように改正する。"
+          },
+          "review": "附則第5項は本則第38条の第14号を繰り下げて新しい第14号を加える。",
+          "span_sha256": "6948d03da6179c819ece4df0088e6ae51437f6c998b775790b3e0df4e5923f58"
+        },
+        {
+          "amended": "0000053314",
+          "amending": {
+            "catalogue": {
+              "detail": {
+                "archive": "api/ndl-index/22594ca5bbfc8574cad16e49ad4604d669b94761bfeb7980e08ad3f1c369b556.json",
+                "sha256": "4da5c2b5504e5c015eba14eeac15ec32c5412872610e7501433144995411ef7c",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000053883"
+              },
+              "history": {
+                "archive": "api/ndl-index/f2f3f21671e10737a1f5e73c39c7111391832c239c0118119dd761931e0a2a64.json",
+                "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000053883"
+              },
+              "links": {
+                "archive": "api/ndl-index/eb34de01e8a25fb70c00ca7c6f27c40bb8775bc40c14b4163956d7ca3512f0a3.json",
+                "sha256": "06dcd0b9d535ad4db1e2039ec395a350cba4d602218ccc6b2be0c8e73c3788da",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000053883"
+              }
+            },
+            "id": "0000053883",
+            "law_number": "昭和37年法律第109号",
+            "promulgated": "1962-05-08",
+            "publication": {
+              "archive": "ndl/house-enactments/f994174f8b1ecc5a693d80a67a2af05bde11b128954e1c66da1cd95aa1c71592.html",
+              "bytes": 25123,
+              "page_title": "法律第百九号（昭三七・五・八）",
+              "sha256": "038679cb50467fcf6543461df16040bb876519232240515811674432a811bf2d",
+              "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04019620508109.htm"
+            },
+            "title": "災害対策基本法等の一部を改正する法律"
+          },
+          "body": [
+            {
+              "anchor": "CA00004",
+              "paragraph": 5,
+              "text": "目次中"
+            },
+            {
+              "anchor": "CA00005",
+              "paragraph": 6,
+              "text": "「"
+            },
+            {
+              "anchor": null,
+              "paragraph": 7,
+              "text": "第八章　災害緊急事態（第百五条―第百十二条）"
+            },
+            {
+              "anchor": null,
+              "paragraph": 8,
+              "text": "」"
+            },
+            {
+              "anchor": null,
+              "paragraph": 9,
+              "text": "第九章　雑則（第百十三条―第百十五条）"
+            },
+            {
+              "anchor": "CA00006",
+              "paragraph": 10,
+              "text": "第十章　罰則（第百十六条―第百二十条）"
+            },
+            {
+              "anchor": null,
+              "paragraph": 11,
+              "text": "を"
+            },
+            {
+              "anchor": "CA00007",
+              "paragraph": 12,
+              "text": "「"
+            },
+            {
+              "anchor": null,
+              "paragraph": 13,
+              "text": "第八章　災害緊急事態（第百五条―第百九条）"
+            },
+            {
+              "anchor": null,
+              "paragraph": 14,
+              "text": "」"
+            },
+            {
+              "anchor": null,
+              "paragraph": 15,
+              "text": "第九章　雑則（第百十条―第百十二条）"
+            },
+            {
+              "anchor": "CA00008",
+              "paragraph": 16,
+              "text": "第十章　罰則（第百十三条―第百十七条）"
+            },
+            {
+              "anchor": null,
+              "paragraph": 17,
+              "text": "に改める。"
+            },
+            {
+              "anchor": "CA00009",
+              "paragraph": 18,
+              "text": "第十一条第三項中第五号を第六号とし、第四号の次に次の一号を加える。"
+            },
+            {
+              "anchor": "CA00010",
+              "paragraph": 19,
+              "text": "五　災害緊急事態の布告"
+            },
+            {
+              "anchor": "CA00011",
+              "paragraph": 20,
+              "text": "第十二条第五項中「をもつて充てる」を「及び学識経験のある者のうちから、内閣総理大臣が任命する」に改める。"
+            },
+            {
+              "anchor": "CA00012",
+              "paragraph": 21,
+              "text": "第九十五条中「第二十八条第二項に規定する非常災害対策本部長の指示」を「第二十八条第二項の規定による非常災害対策本部長の指示又は第百八条第四項において準用する第二十八条第二項の規定による緊急災害対策本部長の指示」に改める。"
+            },
+            {
+              "anchor": "CA00013",
+              "paragraph": 22,
+              "text": "第百五条から第百九条までを次のように改める。"
+            },
+            {
+              "anchor": "CA00014",
+              "paragraph": 23,
+              "text": "（災害緊急事態の布告）"
+            },
+            {
+              "anchor": "CA00015",
+              "paragraph": 24,
+              "text": "第百五条　非常災害が発生し、かつ、当該災害が国の経済及び公共の福祉に重大な影響を及ぼすべき異常かつ激甚なものである場合において、当該災害に係る災害応急対策を推進するため特別の必要があると認めるときは、内閣総理大臣は、閣議にかけて、関係地域の全部又は一部について災害緊急事態の布告を発することができる。"
+            },
+            {
+              "anchor": "CA00016",
+              "paragraph": 25,
+              "text": "２　前項の布告には、その区域、布告を必要とする事態の概要及び布告の効力を発する日時を明示しなければならない。"
+            },
+            {
+              "anchor": "CA00017",
+              "paragraph": 26,
+              "text": "（国会の承認及び布告の廃止）"
+            },
+            {
+              "anchor": "CA00018",
+              "paragraph": 27,
+              "text": "第百六条　内閣総理大臣は、前条の規定により災害緊急事態の布告を発したときは、これを発した日から二十日以内に国会に付議して、その布告を発したことについて承認を求めなければならない。ただし、国会が閉会中の場合又は衆議院が解散されている場合は、その後最初に召集される国会において、すみやかに、その承認を求めなければならない。"
+            },
+            {
+              "anchor": "CA00019",
+              "paragraph": 28,
+              "text": "２　内閣総理大臣は、前項の場合において不承認の議決があつたとき、国会が災害緊急事態の布告の廃止を議決したとき、又は当該布告の必要がなくなつたときは、すみやかに、当該布告を廃止しなければならない。"
+            },
+            {
+              "anchor": "CA00020",
+              "paragraph": 29,
+              "text": "（緊急災害対策本部）"
+            },
+            {
+              "anchor": "CA00021",
+              "paragraph": 30,
+              "text": "第百七条　内閣総理大臣は、第百五条の規定による災害緊急事態の布告があつたときは、国家行政組織法第八条の規定にかかわらず、閣議にかけて、臨時に総理府に緊急災害対策本部を設置するものとする。この場合において、当該緊急災害対策本部の所管区域は、当該災害緊急事態の布告に係る地域とする。"
+            },
+            {
+              "anchor": "CA00022",
+              "paragraph": 31,
+              "text": "２　前項の規定により緊急災害対策本部が設置された場合において、当該災害に係る非常災害対策本部が既に設置されているときは、当該非常災害対策本部は、廃止されるものとし、緊急災害対策本部が当該非常災害対策本部の所掌事務を承継するものとする。"
+            },
+            {
+              "anchor": "CA00023",
+              "paragraph": 32,
+              "text": "３　第百五条の規定による災害緊急事態の布告が廃止されたときは、緊急災害対策本部は、廃止されるものとする。"
+            },
+            {
+              "anchor": "CA00024",
+              "paragraph": 33,
+              "text": "第百八条　緊急災害対策本部の長は、緊急災害対策本部長とし、内閣総理大臣をもつて充てる。"
+            },
+            {
+              "anchor": "CA00025",
+              "paragraph": 34,
+              "text": "２　緊急災害対策本部に、緊急災害対策副本部長、緊急災害対策本部員その他の職員を置く。"
+            },
+            {
+              "anchor": "CA00026",
+              "paragraph": 35,
+              "text": "３　緊急災害対策副本部長は、国務大臣をもつて充てる。"
+            },
+            {
+              "anchor": "CA00027",
+              "paragraph": 36,
+              "text": "４　前三項に定めるもののほか、第二十五条第二項、第四項及び第五項（非常災害対策副本部長に係る部分を除く。）、第二十六条、第二十七条並びに第二十八条の規定は、緊急災害対策本部の組織及び所掌事務、緊急災害対策本部員に対する指定行政機関の長の権限の委任並びに緊急災害対策本部長の権限について準用する。この場合において、第二十六条第二号中「非常災害」とあるのは「災害緊急事態」と、同条第三号中「第二十八条」とあるのは「第百八条第四項において準用する第二十八条」と読み替えるものとする。"
+            },
+            {
+              "anchor": "CA00028",
+              "paragraph": 37,
+              "text": "５　緊急災害対策本部長は、前項において準用する第二十八条の規定による権限の全部又は一部を緊急災害対策副本部長に委任することができる。"
+            },
+            {
+              "anchor": "CA00029",
+              "paragraph": 38,
+              "text": "６　緊急災害対策本部長は、前項の規定により委任をしたときは、直ちに、その旨を告示しなければならない。"
+            },
+            {
+              "anchor": "CA00030",
+              "paragraph": 39,
+              "text": "（緊急措置）"
+            },
+            {
+              "anchor": "CA00031",
+              "paragraph": 40,
+              "text": "第百九条　災害緊急事態に際し国の経済の秩序を維持し、及び公共の福祉を確保するため緊急の必要がある場合において、国会が閉会中又は衆議院が解散中であり、かつ、臨時会の召集を決定し、又は参議院の緊急集会を求めてその措置をまついとまがないときは、内閣は、次の各号に掲げる事項について必要な措置をとるため、政令を制定することができる。"
+            },
+            {
+              "anchor": "CA00032",
+              "paragraph": 41,
+              "text": "一　その供給が特に不足している生活必需物資の配給又は譲渡若しくは引渡しの制限若しくは禁止"
+            },
+            {
+              "anchor": "CA00033",
+              "paragraph": 42,
+              "text": "二　災害応急対策若しくは災害復旧又は国民生活の安定のため必要な物の価格又は役務その他の給付の対価の最高額の決定"
+            },
+            {
+              "anchor": "CA00034",
+              "paragraph": 43,
+              "text": "三　金銭債務の支払（賃金、災害補償の給付金その他の労働関係に基づく金銭債務の支払及びその支払のためにする銀行その他の金融機関の預金等の支払を除く。）の延期及び権利の保存期間の延長"
+            },
+            {
+              "anchor": "CA00035",
+              "paragraph": 44,
+              "text": "２　前項の規定により制定される政令には、その政令の規定に違反した者に対して二年以下の懲役若しくは禁錮、十万円以下の罰金、拘留、科料若しくは没収の刑を科し、又はこれを併科する旨の規定、法人の代表者又は法人若しくは人の代理人、使用人その他の従業者がその法人又は人の業務に関してその政令の違反行為をした場合に、その行為者を罰するほか、その法人又は人に対して各本条の罰金、科料又は没収の刑を科する旨の規定及び没収すべき物件の全部又は一部を没収することができない場合にその価額を追徴する旨の規定を設けることができる。"
+            },
+            {
+              "anchor": "CA00036",
+              "paragraph": 45,
+              "text": "３　内閣は、第一項の規定により政令を制定した場合において、その必要がなくなつたときは、直ちに、これを廃止しなければならない。"
+            },
+            {
+              "anchor": "CA00037",
+              "paragraph": 46,
+              "text": "４　内閣は、第一項の規定により政令を制定したときは、直ちに、国会の臨時会の召集を決定し、又は参議院の緊急集会を求め、かつ、そのとつた措置をなお継続すべき場合には、その政令に代わる法律が制定される措置をとり、その他の場合には、その政令を制定したことについて承認を求めなければならない。"
+            },
+            {
+              "anchor": "CA00038",
+              "paragraph": 47,
+              "text": "５　第一項の規定により制定された政令は、既に廃止され、又はその有効期間が終了したものを除き、前項の国会の臨時会又は参議院の緊急集会においてその政令に代わる法律が制定されたときは、その法律の施行と同時に、その臨時会又は緊急集会においてその法律が制定されないこととなつたときは、制定されないこととなつた時に、その効力を失う。"
+            },
+            {
+              "anchor": "CA00039",
+              "paragraph": 48,
+              "text": "６　前項の場合を除くほか、第一項の規定により制定された政令は、既に廃止され、又はその有効期間が終了したものを除き、第四項の国会の臨時会が開かれた日から起算して二十日を経過した時若しくはその臨時会の会期が終了した時のいずれか早い時に、又は同項の参議院の緊急集会が開かれた日から起算して十日を経過した時若しくはその緊急集会が終了した時のいずれか早い時にその効力を失う。"
+            },
+            {
+              "anchor": "CA00040",
+              "paragraph": 49,
+              "text": "７　内閣は、前二項の規定により政令がその効力を失つたときは、直ちに、その旨を告示しなければならない。"
+            },
+            {
+              "anchor": "CA00041",
+              "paragraph": 50,
+              "text": "８　第一項の規定により制定された政令に罰則が設けられたときは、その政令が効力を有する間に行なわれた行為に対する罰則の適用については、その政令が廃止され、若しくはその有効期間が終了し、又は第五項若しくは第六項の規定によりその効力を失つた後においても、なお従前の例による。"
+            },
+            {
+              "anchor": "CA00042",
+              "paragraph": 51,
+              "text": "第百十条から第百十二条までを削り、第九章中第百十三条を第百十条とし、第百十四条を第百十一条とし、第百十五条を第百十二条とし、第百十六条第二号中「第二十七条第一項」の下に「（第百八条第四項において準用する場合を含む。）」を加え、同条を第十章第百十三条とし、第百十七条を第百十四条とし、第百十八条第一号中「第二十七条第一項」の下に「（第百八条第四項において準用する場合を含む。）」を加え、同条を第百十五条とし、第百十九条を第百十六条とし、第百二十条中「第百十六条又は第百十八条」を「第百十三条又は第百十五条」に改め、同条を第百十七条とする。"
+            }
+          ],
+          "calendar_paths": [
+            "DA00542"
+          ],
+          "catalogue_event": {
+            "announcement": "昭和37年5月8日法律第109号",
+            "note": "昭和37年5月8日法律第109号〔災害対策基本法等の一部を改正する法律一条による改正〕",
+            "promulgated": "1962-05-08",
+            "related_ndl_id": "0000053883",
+            "relation": "改正"
+          },
+          "coordinate": [
+            "main",
+            "条",
+            1
+          ],
+          "next": {
+            "anchor": "CB00043",
+            "paragraph": 52,
+            "text": "（地方自治法の一部改正）"
+          },
+          "opening": {
+            "anchor": "CA00003",
+            "paragraph": 4,
+            "text": "第一条　災害対策基本法（昭和三十六年法律第二百二十三号）の一部を次のように改正する。"
+          },
+          "review": "第一条は目次と本則の災害緊急事態等の規定を改める。施行期日は災害対策基本法の附則にある。",
+          "span_sha256": "5feb865fbef0420d980b7b81c290ec2b9f8f496ff58ce7083bc5e90a93b6fcad",
+          "window": {
+            "earliest": "1962-07-10",
+            "latest": "1962-07-10"
+          }
+        }
+      ],
+      "parent": {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/8844409afa41e54958ee33f58fe077613336cff1a6f564ec034370c0f276bb8a.json",
+            "sha256": "554178303687d3dc85c1bcb0633c6f1da77b9848bc3eda756b99517325b19660",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000053314"
+          },
+          "history": {
+            "archive": "api/ndl-index/25e8a3887aa6523771bcbd243b383e512bd07576cee8954afc5bc5c92a71d875.json",
+            "sha256": "db6c3cdc23f2a6889c79b1612a71ae31db698d21abd9963d04c0f89d7ac5001b",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000053314"
+          },
+          "links": {
+            "archive": "api/ndl-index/c6c9dc4da9d689c551a86eed22f28a14e00c70a6ac06f9869a11177b8031a958.json",
+            "sha256": "2e9b8a40598b34a7223802f7d2900cb2a0bf719bc342b024bac73dd803261008",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000053314"
+          }
+        },
+        "id": "0000053314",
+        "law_number": "昭和36年法律第223号",
+        "promulgated": "1961-11-15",
+        "publication": {
+          "archive": "ndl/house-enactments/7f0d758a847dabd9453277e59dfb03153aec0140cc9f82431fdc80a10463b690.html",
+          "bytes": 99677,
+          "ndl_link": {
+            "archive": "api/ndl-index/c6c9dc4da9d689c551a86eed22f28a14e00c70a6ac06f9869a11177b8031a958.json",
+            "sha256": "2e9b8a40598b34a7223802f7d2900cb2a0bf719bc342b024bac73dd803261008",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000053314"
+          },
+          "page_title": "法律第二百二十三号（昭三六・一一・一五）",
+          "sha256": "d2d6ad9c0debfcd382a873bbaa9a53af07854a3eae2ffa8fbbb5c2868ade2487",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/03919611115223.htm"
+        },
+        "title": "災害対策基本法"
+      },
+      "parent_calendar": {
+        "authorizing_sentence": {
+          "anchor": "DA00542",
+          "paragraph": 562,
+          "text": "この法律は、公布の日から起算して一年をこえない範囲内において政令で定める日から施行する。"
+        },
+        "bridge_exception": null,
+        "order": {
+          "catalogue": {
+            "detail": {
+              "archive": "api/ndl-index/7d68523589d17a4106aed6ec0e4d63beda39a491f29681c468ec2c0da97c7291.json",
+              "sha256": "8396798069e0bfdd8bd65b6ae3faaf5658ba23a5d235047d0a6e9adf918d32bf",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000054057"
+            },
+            "history": {
+              "archive": "api/ndl-index/6c2c5ab2a992210704bdeeb2a870b14128253657f1b7a22d066693a401c57351.json",
+              "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000054057"
+            },
+            "links": {
+              "archive": "api/ndl-index/259e1493d6627715021373b01512902f8654fb905325ea51324f39e4974f36d9.json",
+              "sha256": "75e4d954900ae9c25d906e4bb2e93a4b2acd42832ddb4c64fd7a7bff743b0a94",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000054057"
+            }
+          },
+          "id": "0000054057",
+          "law_number": "昭和37年政令第287号",
+          "manifest": {
+            "archive": "national-archives/675757.json",
+            "image_content_checked": false,
+            "sha256": "0e454aab181065c99225ef4d3e6cd9ea8c85131b9b988daa500eb479c7f1286e",
+            "title": "災害対策基本法の施行期日を定める政令・御署名原本・昭和三十七年・第十二巻・政令第二八七号",
+            "url": "https://www.digital.archives.go.jp/api/iiif/675757/manifest.json",
+            "viewer": "https://www.digital.archives.go.jp/file/675757"
+          },
+          "promulgated": "1962-07-09",
+          "title": "災害対策基本法の施行期日を定める政令"
+        },
+        "source": {
+          "anchor": "DA00542",
+          "paragraph": 562,
+          "text": "この法律は、公布の日から起算して一年をこえない範囲内において政令で定める日から施行する。"
+        },
+        "status": "date-corroborated-by-implementation-order",
+        "statutory_window": {
+          "earliest": "1961-11-15",
+          "kind": "statutory-deadline",
+          "latest": "1962-11-15"
+        },
+        "window": {
+          "earliest": "1962-07-10",
+          "latest": "1962-07-10"
+        },
+        "witness": {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "text": "この政令は、法施行の日（昭和三十七年七月十日）から施行する。",
+          "title": "災害対策基本法施行令",
+          "xml": {
+            "amendment": "令和八年政令第三百五号",
+            "archive": "api/historical-text/337CO0000000288_20261102_508CO0000000305.xml",
+            "date": "2026-11-02",
+            "law_number": "昭和三十七年政令第二百八十八号",
+            "revision": "337CO0000000288_20261102_508CO0000000305",
+            "sha256": "c2635675850fc9954027893ef76e99ca1cccb6a202e70c31cf0fb22b0bc58ec2",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/337CO0000000288_20261102_508CO0000000305?response_format=xml"
+          }
+        }
+      },
+      "resolved_window": {
+        "earliest": "1962-07-10",
+        "latest": "1962-07-10"
+      },
+      "savings_clause": null,
+      "schedule": {
+        "anchor": "DA00100",
+        "paragraph": 115,
+        "text": "１　この法律は、災害対策基本法の施行の日から施行する。ただし、第三条中災害救助法第三十六条の改正規定は、公布の日から施行し、昭和三十七年度分の国庫負担金から適用する。"
+      },
+      "source": {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/22594ca5bbfc8574cad16e49ad4604d669b94761bfeb7980e08ad3f1c369b556.json",
+            "sha256": "4da5c2b5504e5c015eba14eeac15ec32c5412872610e7501433144995411ef7c",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000053883"
+          },
+          "history": {
+            "archive": "api/ndl-index/f2f3f21671e10737a1f5e73c39c7111391832c239c0118119dd761931e0a2a64.json",
+            "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000053883"
+          },
+          "links": {
+            "archive": "api/ndl-index/eb34de01e8a25fb70c00ca7c6f27c40bb8775bc40c14b4163956d7ca3512f0a3.json",
+            "sha256": "06dcd0b9d535ad4db1e2039ec395a350cba4d602218ccc6b2be0c8e73c3788da",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000053883"
+          }
+        },
+        "id": "0000053883",
+        "law_number": "昭和37年法律第109号",
+        "promulgated": "1962-05-08",
+        "publication": {
+          "archive": "ndl/house-enactments/f994174f8b1ecc5a693d80a67a2af05bde11b128954e1c66da1cd95aa1c71592.html",
+          "bytes": 25123,
+          "page_title": "法律第百九号（昭三七・五・八）",
+          "sha256": "038679cb50467fcf6543461df16040bb876519232240515811674432a811bf2d",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04019620508109.htm"
+        },
+        "title": "災害対策基本法等の一部を改正する法律"
+      },
+      "target": {
+        "articles": [
+          [
+            160
+          ],
+          [
+            204
+          ]
+        ],
+        "body": [
+          {
+            "anchor": "CA00045",
+            "paragraph": 54,
+            "text": "第百六十条を次のように改める。"
+          },
+          {
+            "anchor": "CA00046",
+            "paragraph": 55,
+            "text": "第百六十条　削除"
+          },
+          {
+            "anchor": "CA00047",
+            "paragraph": 56,
+            "text": "第二百四条第二項中「産業教育手当」の下に「、災害派遣手当」を加える。"
+          }
+        ],
+        "boundary": {
+          "anchor": "CB00048",
+          "paragraph": 57,
+          "text": "（災害救助法の一部改正）"
+        },
+        "coordinate": [
+          "main",
+          "条",
+          2
+        ],
+        "opening": {
+          "anchor": "CA00044",
+          "paragraph": 53,
+          "text": "第二条　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+        },
+        "ranges": []
+      }
+    },
+    "0000059988": {
+      "alias": {
+        "anchor": "CA00008",
+        "paragraph": 33,
+        "text": "一　市街地再開発事業　市街地の土地の合理的かつ健全な高度利用と都市機能の更新とを図るため、都市計画法（昭和四十三年法律第百号）及びこの法律で定めるところに従つて行なわれる建築物及び建築敷地の整備並びに公共施設の整備に関する事業並びにこれに附帯する事業をいう。"
+      },
+      "bridge": {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/565d8e4a2205235aca55248f87b9a35e032b038cfdea85eb0e915e4bc8559857.json",
+            "sha256": "3ca338bcb0fe0bb80fdc2e4d85b62636d313a83a65e070fe5443c196129af49c",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000059288"
+          },
+          "history": {
+            "archive": "api/ndl-index/baca143b816b6870e673bec8f8eb0118ad151e0e7082a6b25dc98036d5d7276a.json",
+            "sha256": "f44da688517c94ef006a2d4e506c71f6ca1c1342d63f3c930e66bfa6c9fbf3b3",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000059288"
+          },
+          "links": {
+            "archive": "api/ndl-index/8a00e719a5215d560e8b6b7748454d2a2e87325086fcf015f3b74a978b30eea6.json",
+            "sha256": "3c55bdf7bdf4ea41d17c3f9c2683c621928001dee6aa586c8cc906d02522cba1",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059288"
+          }
+        },
+        "id": "0000059288",
+        "law_number": "昭和43年法律第101号",
+        "promulgated": "1968-06-15",
+        "publication": {
+          "archive": "ndl/house-enactments/40681f32b7a3e3ecc587d87e171f2e5915052f0df7c007a558e50e9ccfb5288d.html",
+          "bytes": 145301,
+          "ndl_link": {
+            "archive": "api/ndl-index/8a00e719a5215d560e8b6b7748454d2a2e87325086fcf015f3b74a978b30eea6.json",
+            "sha256": "3c55bdf7bdf4ea41d17c3f9c2683c621928001dee6aa586c8cc906d02522cba1",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059288"
+          },
+          "page_title": "都市計画法施行法",
+          "sha256": "073bc83fbc3c955f5ab6fb9a5fafc2cb1fa54d046da5f7d1fcd1fa4a460771f1",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05819680615101.htm"
+        },
+        "title": "都市計画法施行法"
+      },
+      "exceptions": [
+        {
+          "coordinate": [
+            "supplement",
+            "条",
+            21
+          ],
+          "partial": false,
+          "selector": null,
+          "separate_application": null,
+          "source": {
+            "anchor": "DA00661",
+            "paragraph": 686,
+            "text": "第一条　この法律は、都市計画法の施行の日から施行する。ただし、附則第二十一条の規定は、公布の日から施行する。"
+          },
+          "window": {
+            "earliest": "1969-06-03",
+            "latest": "1969-06-03"
+          }
+        }
+      ],
+      "followup_amendments": [
+        {
+          "amended": "0000059287",
+          "amending": {
+            "catalogue": {
+              "detail": {
+                "archive": "api/ndl-index/225363115c60460d803a690bd61efff37f121919254a7019835eb07caa829d26.json",
+                "sha256": "0157132d9dbe1cfd469049512cbb4342775519f9a9f0f70907f95adf1faec956",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000059988"
+              },
+              "history": {
+                "archive": "api/ndl-index/5f1a807c6c6a45f50a25d597db97b83bd6895c1190d4df98e06deb65602dc48d.json",
+                "sha256": "2ca8f8031f75dddfbad48d7d3bfb38527d0b9e8453b248c626b964e4b2ff031d",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000059988"
+              },
+              "links": {
+                "archive": "api/ndl-index/b81fed6f57df1064c37ebea4d71a416dca580cd2e3fade4cffb41678de51791b.json",
+                "sha256": "99f05f3ac12568a6ab2452e645f28448982f88f305ebdbbe6784d68e76c82536",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059988"
+              }
+            },
+            "id": "0000059988",
+            "law_number": "昭和44年法律第38号",
+            "promulgated": "1969-06-03",
+            "publication": {
+              "archive": "ndl/house-enactments/57b730b51fe89e068cfab4d560f6bdd18e3f61ec26b67064baecc3f77169a1ba.html",
+              "bytes": 171499,
+              "page_title": "法律第三十八号（昭四四・六・三）",
+              "sha256": "cd190feadef191254d955d092f29cb5cc04358f4a73c1ba0193b6b5760f2d5cc",
+              "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06119690603038.htm"
+            },
+            "title": "都市再開発法"
+          },
+          "body": [
+            {
+              "anchor": "DA00784",
+              "paragraph": 809,
+              "text": "第八条第一項第四号中「容積地区」の下に「、高度利用地区」を加え、同条第二項第二号中ロをハとし、イの次に次のように加える。"
+            },
+            {
+              "anchor": "DA00785",
+              "paragraph": 810,
+              "text": "ロ　高度利用地区　建築物の延べ面積の敷地面積に対する割合の最低限度及び建築物の建築面積の最低限度"
+            },
+            {
+              "anchor": "DA00786",
+              "paragraph": 811,
+              "text": "第九条中第十五項を第十六項とし、第十一項から第十四項までを一項ずつ繰り下げ、第十項の次に次の一項を加える。"
+            },
+            {
+              "anchor": "DA00787",
+              "paragraph": 812,
+              "text": "11　高度利用地区は、用途地域内の市街地における土地の合理的かつ健全な高度利用と都市機能の更新とを図るため、建築物の延べ面積の敷地面積に対する割合の最低限度及び建築物の建築面積の最低限度を定める地区とする。"
+            }
+          ],
+          "calendar_paths": [
+            "DA00497"
+          ],
+          "catalogue_event": {
+            "announcement": "昭和44年6月3日法律第38号",
+            "note": "昭和44年6月3日号外　法律第38号〔都市再開発法附則二〇条による改正〕",
+            "promulgated": "1969-06-03",
+            "related_ndl_id": "0000059988",
+            "relation": "改正"
+          },
+          "coordinate": [
+            "supplement",
+            "条",
+            20
+          ],
+          "next": {
+            "anchor": "DB00788",
+            "paragraph": 813,
+            "text": "（都市計画法施行法の一部改正）"
+          },
+          "opening": {
+            "anchor": "DA00783",
+            "paragraph": 808,
+            "text": "第二十条　都市計画法の一部を次のように改正する。"
+          },
+          "review": "附則第20条は都市計画法本則第8条と第9条を改める。",
+          "span_sha256": "665aa594654899e84c9daa2cf58e9b6c23f2625c434baa2ae93f5329ca5e2b4e",
+          "window": {
+            "earliest": "1969-06-14",
+            "latest": "1969-06-14"
+          }
+        },
+        {
+          "amended": "0000059288",
+          "amending": {
+            "catalogue": {
+              "detail": {
+                "archive": "api/ndl-index/237b985ab76887b7e92c44c524c589417b6e3421df2cbc13b7f701bd341a8195.json",
+                "sha256": "37fe00e97c7252a2a96e85d383b5310b879e64672c715ef5bc1c08a7630b2b28",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000059855"
+              },
+              "history": {
+                "archive": "api/ndl-index/592f10f4abd89e813e42e929335aa10ded3018acf761f917c41ae548a79e17cc.json",
+                "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000059855"
+              },
+              "links": {
+                "archive": "api/ndl-index/a4c7fb179997d1d46d8875cdecc868bf45fed26ea60d4e82d291fe05e1cd0d0a.json",
+                "sha256": "cdc3a238895302d88a9ce7fa03cca2bb481b195def73ebc83c09f24bb5b4193d",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059855"
+              }
+            },
+            "id": "0000059855",
+            "law_number": "昭和44年法律第15号",
+            "promulgated": "1969-04-08",
+            "publication": {
+              "archive": "ndl/house-enactments/321d53083bf42a10b03f6afce9562978bd32bf3d88c54b3e17c9feb168d6caae.html",
+              "bytes": 152390,
+              "ndl_link": {
+                "archive": "api/ndl-index/a4c7fb179997d1d46d8875cdecc868bf45fed26ea60d4e82d291fe05e1cd0d0a.json",
+                "sha256": "cdc3a238895302d88a9ce7fa03cca2bb481b195def73ebc83c09f24bb5b4193d",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059855"
+              },
+              "page_title": "法律第十五号（昭四四・四・八）",
+              "sha256": "f5314932524dbcc7d0905166dc30d8ede66b2c3376590365458281053ecc1e75",
+              "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06119690408015.htm"
+            },
+            "title": "租税特別措置法の一部を改正する法律"
+          },
+          "body": [
+            {
+              "anchor": "DA00391",
+              "paragraph": 423,
+              "text": "目次中"
+            },
+            {
+              "anchor": "DA00392",
+              "paragraph": 424,
+              "text": "「"
+            },
+            {
+              "anchor": null,
+              "paragraph": 425,
+              "text": "第四十二条　租税特別措置法の一部改正"
+            },
+            {
+              "anchor": null,
+              "paragraph": 426,
+              "text": "」"
+            },
+            {
+              "anchor": "DA00393",
+              "paragraph": 427,
+              "text": "第四十三条　租税特別措置法の一部改正に伴う経過措置"
+            },
+            {
+              "anchor": null,
+              "paragraph": 428,
+              "text": "を"
+            },
+            {
+              "anchor": "DA00394",
+              "paragraph": 429,
+              "text": "「"
+            },
+            {
+              "anchor": null,
+              "paragraph": 430,
+              "text": "第四十二条　削除"
+            },
+            {
+              "anchor": null,
+              "paragraph": 431,
+              "text": "」"
+            },
+            {
+              "anchor": "DA00395",
+              "paragraph": 432,
+              "text": "第四十三条　削除"
+            },
+            {
+              "anchor": null,
+              "paragraph": 433,
+              "text": "に改める。"
+            },
+            {
+              "anchor": "DA00396",
+              "paragraph": 434,
+              "text": "第四十二条及び第四十三条を次のように改める。"
+            },
+            {
+              "anchor": "DA00397",
+              "paragraph": 435,
+              "text": "第四十二条及び第四十三条　削除"
+            }
+          ],
+          "calendar_paths": [
+            "CA00004"
+          ],
+          "catalogue_event": {
+            "announcement": "昭和44年4月8日法律第15号",
+            "note": "昭和44年4月8日号外　法律第15号〔租税特別措置法の一部を改正する法律附則二〇条による改正〕",
+            "promulgated": "1969-04-08",
+            "related_ndl_id": "0000059855",
+            "relation": "改正"
+          },
+          "next": null,
+          "opening": {
+            "anchor": "DA00390",
+            "paragraph": 422,
+            "text": "第二十条　都市計画法施行法の一部を次のように改正する。"
+          },
+          "review": "附則第20条は都市計画法施行法の目次と本則第42・43条を改める。",
+          "span_sha256": "106932c601b625b604e8a61bc33f3abd138cb0bbb10e81540cf79658dd67202c"
+        },
+        {
+          "amended": "0000059288",
+          "amending": {
+            "catalogue": {
+              "detail": {
+                "archive": "api/ndl-index/2db6faf420ae9362d2dee598c22a6bb5ae13df0e078d42031abe5f0d8c11cf23.json",
+                "sha256": "72dcc4ae8846aa0299d30bb1f8c79f13cc3495ee5f7124a235871640602a036f",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000059861"
+              },
+              "history": {
+                "archive": "api/ndl-index/e7be1043c7e6bd4a2f032f9ddc233e3a5b9b866cfa021b748a850578c4abd94a.json",
+                "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000059861"
+              },
+              "links": {
+                "archive": "api/ndl-index/2405fec0d1884278594c5384a98a541c0d5a9a7d33b4d8991f06a089b9e40789.json",
+                "sha256": "751a3c38efed818a73304e6d56f1a465c836f67bd0d8bbebc8259b75982cf8bf",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059861"
+              }
+            },
+            "id": "0000059861",
+            "law_number": "昭和44年法律第16号",
+            "promulgated": "1969-04-09",
+            "publication": {
+              "archive": "ndl/house-enactments/fc1762ebd7e40012c32dfb7aeee6fb7534bbbcc401f6e0172b0bde5a164f7031.html",
+              "bytes": 92689,
+              "ndl_link": {
+                "archive": "api/ndl-index/2405fec0d1884278594c5384a98a541c0d5a9a7d33b4d8991f06a089b9e40789.json",
+                "sha256": "751a3c38efed818a73304e6d56f1a465c836f67bd0d8bbebc8259b75982cf8bf",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059861"
+              },
+              "page_title": "法律第十六号（昭四四・四・九）",
+              "sha256": "10c32155174883acc45d448221e0c1c28c77a949a2799437b44177228a29ff65",
+              "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06119690409016.htm"
+            },
+            "title": "地方税法等の一部を改正する法律"
+          },
+          "body": [
+            {
+              "anchor": "DA00252",
+              "paragraph": 459,
+              "text": "第二十一条中「附則第七十四項」を「附則第十五条第七項」に改める。"
+            }
+          ],
+          "calendar_paths": [
+            "CA00004"
+          ],
+          "catalogue_event": {
+            "announcement": "昭和44年4月9日法律第16号",
+            "note": "昭和44年4月9日号外　法律第16号〔地方税法等の一部を改正する法律附則二二条による改正〕",
+            "promulgated": "1969-04-09",
+            "related_ndl_id": "0000059861",
+            "relation": "改正"
+          },
+          "next": null,
+          "opening": {
+            "anchor": "DA00251",
+            "paragraph": 458,
+            "text": "第二十二条　都市計画法施行法（昭和四十三年法律第百一号）の一部を次のように改正する。"
+          },
+          "review": "附則第22条は都市計画法施行法本則第21条内の引用を置き換える。",
+          "span_sha256": "ae1dc2359b45068dd52a41b73c53a2a2d778ff6974cb36170dfcdd6ce82329f0"
+        },
+        {
+          "amended": "0000059288",
+          "amending": {
+            "catalogue": {
+              "detail": {
+                "archive": "api/ndl-index/225363115c60460d803a690bd61efff37f121919254a7019835eb07caa829d26.json",
+                "sha256": "0157132d9dbe1cfd469049512cbb4342775519f9a9f0f70907f95adf1faec956",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000059988"
+              },
+              "history": {
+                "archive": "api/ndl-index/5f1a807c6c6a45f50a25d597db97b83bd6895c1190d4df98e06deb65602dc48d.json",
+                "sha256": "2ca8f8031f75dddfbad48d7d3bfb38527d0b9e8453b248c626b964e4b2ff031d",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000059988"
+              },
+              "links": {
+                "archive": "api/ndl-index/b81fed6f57df1064c37ebea4d71a416dca580cd2e3fade4cffb41678de51791b.json",
+                "sha256": "99f05f3ac12568a6ab2452e645f28448982f88f305ebdbbe6784d68e76c82536",
+                "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059988"
+              }
+            },
+            "id": "0000059988",
+            "law_number": "昭和44年法律第38号",
+            "promulgated": "1969-06-03",
+            "publication": {
+              "archive": "ndl/house-enactments/57b730b51fe89e068cfab4d560f6bdd18e3f61ec26b67064baecc3f77169a1ba.html",
+              "bytes": 171499,
+              "page_title": "法律第三十八号（昭四四・六・三）",
+              "sha256": "cd190feadef191254d955d092f29cb5cc04358f4a73c1ba0193b6b5760f2d5cc",
+              "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06119690603038.htm"
+            },
+            "title": "都市再開発法"
+          },
+          "body": [
+            {
+              "anchor": "DA00790",
+              "paragraph": 815,
+              "text": "目次中「第七条　住宅地造成事業に関する法律の廃止に伴う経過措置」を"
+            },
+            {
+              "anchor": "DA00791",
+              "paragraph": 816,
+              "text": "「"
+            },
+            {
+              "anchor": null,
+              "paragraph": 817,
+              "text": "第七条　住宅地造成事業に関する法律の廃止に伴う経過措置"
+            },
+            {
+              "anchor": null,
+              "paragraph": 818,
+              "text": "」"
+            },
+            {
+              "anchor": "DA00792",
+              "paragraph": 819,
+              "text": "第七条の二　墓地、埋葬等に関する法律の一部改正"
+            },
+            {
+              "anchor": null,
+              "paragraph": 820,
+              "text": "に、「第二十八条　京都国際文化観光都市建設法の一部改正に伴う経過措置」を"
+            },
+            {
+              "anchor": "DA00793",
+              "paragraph": 821,
+              "text": "「"
+            },
+            {
+              "anchor": null,
+              "paragraph": 822,
+              "text": "第二十八条　京都国際文化観光都市建設法の一部改正に伴う経過措置"
+            },
+            {
+              "anchor": null,
+              "paragraph": 823,
+              "text": "」"
+            },
+            {
+              "anchor": "DA00794",
+              "paragraph": 824,
+              "text": "第二十八条の二　土地調整委員会設置法の一部改正"
+            },
+            {
+              "anchor": null,
+              "paragraph": 825,
+              "text": "に、「第三十四条　軽井沢国際親善文化観光都市建設法の一部改正」を"
+            },
+            {
+              "anchor": "DA00795",
+              "paragraph": 826,
+              "text": "「"
+            },
+            {
+              "anchor": null,
+              "paragraph": 827,
+              "text": "第三十四条　軽井沢国際親善文化観光都市建設法の一部改正"
+            },
+            {
+              "anchor": null,
+              "paragraph": 828,
+              "text": "」"
+            },
+            {
+              "anchor": "DA00796",
+              "paragraph": 829,
+              "text": "第三十四条の二　宅地建物取引業法の一部改正"
+            },
+            {
+              "anchor": null,
+              "paragraph": 830,
+              "text": "に、"
+            },
+            {
+              "anchor": "DA00797",
+              "paragraph": 831,
+              "text": "「"
+            },
+            {
+              "anchor": null,
+              "paragraph": 832,
+              "text": "第六十九条　都市再開発法の一部改正"
+            },
+            {
+              "anchor": null,
+              "paragraph": 833,
+              "text": "」"
+            },
+            {
+              "anchor": "DA00798",
+              "paragraph": 834,
+              "text": "第七十条　都市再開発法の一部改正に伴う経過措置"
+            },
+            {
+              "anchor": null,
+              "paragraph": 835,
+              "text": "を「第六十九条及び第七十条　削除」に、"
+            },
+            {
+              "anchor": "DA00799",
+              "paragraph": 836,
+              "text": "「"
+            },
+            {
+              "anchor": null,
+              "paragraph": 837,
+              "text": "第七十二条　旧市街地改造法の一部改正"
+            },
+            {
+              "anchor": null,
+              "paragraph": 838,
+              "text": "」"
+            },
+            {
+              "anchor": null,
+              "paragraph": 839,
+              "text": "第七十三条　旧市街地改造法の一部改正に伴う経過措置"
+            },
+            {
+              "anchor": "DA00800",
+              "paragraph": 840,
+              "text": "第七十四条　旧防災建築街区造成法の一部改正"
+            },
+            {
+              "anchor": null,
+              "paragraph": 841,
+              "text": "を"
+            },
+            {
+              "anchor": "DA00801",
+              "paragraph": 842,
+              "text": "「"
+            },
+            {
+              "anchor": null,
+              "paragraph": 843,
+              "text": "第七十二条　市街地改造法の一部改正"
+            },
+            {
+              "anchor": null,
+              "paragraph": 844,
+              "text": "」"
+            },
+            {
+              "anchor": null,
+              "paragraph": 845,
+              "text": "第七十三条　市街地改造法の一部改正に伴う経過措置"
+            },
+            {
+              "anchor": "DA00802",
+              "paragraph": 846,
+              "text": "第七十四条　防災建築街区造成法の一部改正"
+            },
+            {
+              "anchor": null,
+              "paragraph": 847,
+              "text": "に改める。"
+            },
+            {
+              "anchor": "DA00803",
+              "paragraph": 848,
+              "text": "第七条の次に次の一条を加える。"
+            },
+            {
+              "anchor": "DA00804",
+              "paragraph": 849,
+              "text": "（墓地、埋葬等に関する法律の一部改正）"
+            },
+            {
+              "anchor": "DA00805",
+              "paragraph": 850,
+              "text": "第七条の二　墓地、埋葬等に関する法律（昭和二十三年法律第四十八号）の一部を次のように改正する。"
+            },
+            {
+              "anchor": "DA00806",
+              "paragraph": 851,
+              "text": "第十一条第一項中「執行する」を「施行する」に、「主務大臣の決定」を「都市計画法（昭和四十三年法律第百号）第五十九条の認可又は承認」に改め、同条第二項中「場合は」の下に「、前項の規定に該当する場合を除き」を加える。"
+            },
+            {
+              "anchor": "DA00807",
+              "paragraph": 852,
+              "text": "第九条のうち、建設省設置法第三条の改正規定中「第二十二号の五」を「第二十二号の六」に、「第二十二号の六」を「第二十二号の七」に改め、同法第四条第三項の改正規定中「第二十二号の五」を「第二十二号の六」に改め、同条第四項の改正規定中「第二十二号の四」を「第二十二号の五」に改め、同条第七項の改正規定中「「として決定され」を「において定められ」に改め、」を削り、「第二十二号の六」を「第二十二号の七」に、「第二十二号の五」を「第二十二号の六」に改め、同法第四条の二第三項の改正規定中「第二十二号の五」を「第二十二号の六」に改める。"
+            },
+            {
+              "anchor": "DA00808",
+              "paragraph": 853,
+              "text": "第十四条のうち、建築基準法第四十二条第一項第五号の改正規定中「「、住宅地造成事業に関する法律」を削る」を「「、土地区画整理法又は住宅地造成事業に関する法律」を「又は土地区画整理法」に改める」に改め、同法第五十九条の二の改正規定中「、同条第七項中「第一項の」を「容積地区に関する」に改め、同項を同条第六項とし、同条第八項を同条第七項とし」を削り、「同条第九項中」を「同条第七項中」に、「第三項、第四項」を「第三項及び第四項」に、「、第二項、第三項」を「第二項及び第三項」に改め、「同条第八項とし、同条第十項を同条第九項とし、同条第十一項中「第八項」を「第七項」に改め、同項を同条第十項とする」を「同条第六項とし、同条第八項を同条第七項とする」に改め、同法第八十六条の改正規定中「若しくは第八項」及び「若しくは第七項」を削り、「同条第二項中「第八項」を「第七項」に改め、同条第四項」を「同条第三項」に、「同条第五項」を「同条第四項」に改め、同法第八十六条の二の改正規定中「第二項若しくは第八項」を「第五十九条の二第二項」に、「第一項若しくは第七項」を「第五十九条の二第一項」に改め、同法第九十九条第一項第五号の改正規定中「、第五項若しくは第八項」を「若しくは第五項」に、「、第四項若しくは第七項」を「若しくは第四項」に改める。"
+            },
+            {
+              "anchor": "DA00809",
+              "paragraph": 854,
+              "text": "第二十八条の次に次の一条を加える。"
+            },
+            {
+              "anchor": "DA00810",
+              "paragraph": 855,
+              "text": "（土地調整委員会設置法の一部改正）"
+            },
+            {
+              "anchor": "DA00811",
+              "paragraph": 856,
+              "text": "第二十八条の二　土地調整委員会設置法（昭和二十五年法律第二百九十二号）の一部を次のように改正する。"
+            },
+            {
+              "anchor": "DA00812",
+              "paragraph": 857,
+              "text": "第四条中第二十五号を第二十六号とし、第二十四号の次に次の一号を加える。"
+            },
+            {
+              "anchor": "DA00813",
+              "paragraph": 858,
+              "text": "二十五　都市計画法（昭和四十三年法律第百号）第五十一条第一項（同法第五十八条第二項において準用する場合を含む。）の規定による異議を裁定すること。"
+            },
+            {
+              "anchor": "DA00814",
+              "paragraph": 859,
+              "text": "第二十五条第一項中「又は砂利採取法第四十条第一項」を「、砂利採取法第四十条第一項又は都市計画法第五十一条第一項（同法第五十八条第二項において準用する場合を含む。）」に改める。"
+            },
+            {
+              "anchor": "DA00815",
+              "paragraph": 860,
+              "text": "第三十四条の次に次の一条を加える。"
+            },
+            {
+              "anchor": "DA00816",
+              "paragraph": 861,
+              "text": "（宅地建物取引業法の一部改正）"
+            },
+            {
+              "anchor": "DA00817",
+              "paragraph": 862,
+              "text": "第三十四条の二　宅地建物取引業法（昭和二十七年法律第百七十六号）の一部を次のように改正する。"
+            },
+            {
+              "anchor": "DA00818",
+              "paragraph": 863,
+              "text": "第二条第一号中「建築基準法（昭和二十五年法律第二百一号）第四十八条第一項」を「都市計画法（昭和四十三年法律第百号）第八条第一項第一号」に改める。"
+            },
+            {
+              "anchor": "DA00819",
+              "paragraph": 864,
+              "text": "第十四条の三第二号中「都市計画法（大正八年法律第三十六号）、建築基準法」を「都市計画法、建築基準法（昭和二十五年法律第二百一号）」に改める。"
+            },
+            {
+              "anchor": "DA00820",
+              "paragraph": 865,
+              "text": "第四十七条中「規定より」を「規定により」に改める。"
+            },
+            {
+              "anchor": "DA00821",
+              "paragraph": 866,
+              "text": "第六十九条及び第七十条を次のように改める。"
+            },
+            {
+              "anchor": "DA00822",
+              "paragraph": 867,
+              "text": "第六十九条及び第七十条　削除"
+            },
+            {
+              "anchor": "DA00823",
+              "paragraph": 868,
+              "text": "第七十一条中「都市再開発法附則第五条第一項の規定によりなおその効力を有するものとされる旧公共施設の整備に関連する市街地の改造に関する法律（昭和三十六年法律第百九号。以下「旧市街地改造法」という。）」を「公共施設の整備に関連する市街地の改造に関する法律（昭和三十六年法律第百九号。以下「市街地改造法」という。）」に改める。"
+            },
+            {
+              "anchor": "DA00824",
+              "paragraph": 869,
+              "text": "第七十二条（見出しを含む。）中「旧市街地改造法」を「市街地改造法」に改め、同条のうち、公共施設の整備に関連する市街地の改造に関する法律第六十四条の改正規定の次に次のように加える。"
+            },
+            {
+              "anchor": "DA00825",
+              "paragraph": 870,
+              "text": "第六十六条を次のように改める。"
+            },
+            {
+              "anchor": "DA00826",
+              "paragraph": 871,
+              "text": "第六十六条　削除"
+            },
+            {
+              "anchor": "DA00827",
+              "paragraph": 872,
+              "text": "第七十三条（見出しを含む。）中「旧市街地改造法」を「市街地改造法」に改め、同条第三項中「旧防災建築街区造成法」を「防災建築街区造成法」に改める。"
+            },
+            {
+              "anchor": "DA00828",
+              "paragraph": 873,
+              "text": "第七十四条（見出しを含む。）中「旧防災建築街区造成法」を「防災建築街区造成法」に改める。"
+            }
+          ],
+          "calendar_paths": [
+            "CA00004"
+          ],
+          "catalogue_event": {
+            "announcement": "昭和44年6月3日法律第38号",
+            "note": "昭和44年6月3日号外　法律第38号〔都市再開発法附則二一条による改正〕",
+            "promulgated": "1969-06-03",
+            "related_ndl_id": "0000059988",
+            "relation": "改正"
+          },
+          "coordinate": [
+            "supplement",
+            "条",
+            21
+          ],
+          "next": {
+            "anchor": "DB00829",
+            "paragraph": 874,
+            "text": "（地方自治法等の一部改正に伴う経過措置）"
+          },
+          "opening": {
+            "anchor": "DA00789",
+            "paragraph": 814,
+            "text": "第二十一条　都市計画法施行法（昭和四十三年法律第百一号）の一部を次のように改正する。"
+          },
+          "review": "附則第21条は都市計画法施行法の目次と本則第7条以降の条項の追加又は変更を指示する。",
+          "span_sha256": "5424f735677f97f2614eb4d25dee1f9025fb3331e7544c004c935e6a15a5af43",
+          "window": {
+            "earliest": "1969-06-03",
+            "latest": "1969-06-03"
+          }
+        }
+      ],
+      "parent": {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/6034a734aa569884071b24ccf5b27b8936e55fb1d8b082831300ed296e2a09e7.json",
+            "sha256": "e494b2544f893977de54bf1aaccce9ac338d7db7a914da7fde562bf652e27f8d",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000059287"
+          },
+          "history": {
+            "archive": "api/ndl-index/d82b927bb9dcd6bcb87377bdd7dddee60ead7d988d759092f355a696b0dc5485.json",
+            "sha256": "91fa02d84af5a756e1553c90e487a85f63ab61674556e2e08785df6894b57ec6",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000059287"
+          },
+          "links": {
+            "archive": "api/ndl-index/c455a9574d8fb40e10976cfc868c6b2716ce13ed75c1a75d0265960c9e6a7716.json",
+            "sha256": "7911e7b6f0f4ceb3c0a0aae311f45da1310095f3b71055715007bc23bf59b28f",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059287"
+          }
+        },
+        "id": "0000059287",
+        "law_number": "昭和43年法律第100号",
+        "promulgated": "1968-06-15",
+        "publication": {
+          "archive": "ndl/house-enactments/2f999d26c6e30e06eea3f9751cf23b0c5e333b02d7bb3e4011a7213c2133ee25.html",
+          "bytes": 99447,
+          "ndl_link": {
+            "archive": "api/ndl-index/c455a9574d8fb40e10976cfc868c6b2716ce13ed75c1a75d0265960c9e6a7716.json",
+            "sha256": "7911e7b6f0f4ceb3c0a0aae311f45da1310095f3b71055715007bc23bf59b28f",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059287"
+          },
+          "page_title": "法律第百号（昭四三・六・一五）",
+          "sha256": "2fc6dc6a9868251c911d4fd9c950f03a30acf2dcaa9eb993a9a1673ab4ee11f6",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05819680615100.htm"
+        },
+        "title": "都市計画法"
+      },
+      "parent_calendar": {
+        "authorizing_sentence": {
+          "anchor": "CA00004",
+          "paragraph": 80,
+          "text": "第一条　都市計画法（昭和四十三年法律第百号。以下「新法」という。）は、公布の日から起算して一年をこえない範囲内において政令で定める日から施行する。ただし、新法第七十六条の規定は、公布の日から施行する。"
+        },
+        "bridge_exception": {
+          "coordinate": [
+            "main",
+            "条",
+            76
+          ],
+          "source": {
+            "anchor": "CA00004",
+            "paragraph": 80,
+            "text": "第一条　都市計画法（昭和四十三年法律第百号。以下「新法」という。）は、公布の日から起算して一年をこえない範囲内において政令で定める日から施行する。ただし、新法第七十六条の規定は、公布の日から施行する。"
+          },
+          "window": {
+            "earliest": "1968-06-15",
+            "latest": "1968-06-15"
+          }
+        },
+        "order": {
+          "catalogue": {
+            "detail": {
+              "archive": "api/ndl-index/3526da14ebdf8ba159f165172f688bac78f3bcd12acadf216460e042cff65be4.json",
+              "sha256": "5fabf9967600d1c1e051181a92e57b6523f38f4a879e1da5243b6c1c1a52d535",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000060013"
+            },
+            "history": {
+              "archive": "api/ndl-index/4956b8c80e6cc5cd06e5a134de098a388b3a51eb6e0fdf884a0e10e28363444d.json",
+              "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000060013"
+            },
+            "links": {
+              "archive": "api/ndl-index/f5b4c1b2483e4bfed46573a9768ca34a1d0f6f65b72346f1b6375c861fb57da8.json",
+              "sha256": "53fa42d0b9316bcfad92e27efa5d7c1773ad5345b77ed73af57be77c33ce4662",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000060013"
+            }
+          },
+          "id": "0000060013",
+          "law_number": "昭和44年政令第157号",
+          "manifest": {
+            "archive": "national-archives/684026.json",
+            "image_content_checked": false,
+            "sha256": "76f916a494a1a23a35ad83493f22bf5ad5797bb945a0ee2bb9ad2cfa43c75e4f",
+            "title": "都市計画法の施行期日を定める政令・御署名原本・昭和四十四年・第八巻・政令第一五七号",
+            "url": "https://www.digital.archives.go.jp/api/iiif/684026/manifest.json",
+            "viewer": "https://www.digital.archives.go.jp/file/684026"
+          },
+          "promulgated": "1969-06-13",
+          "title": "都市計画法の施行期日を定める政令"
+        },
+        "source": {
+          "anchor": "DA00497",
+          "paragraph": 513,
+          "text": "１　この法律は、別に法律で定める日から施行する。"
+        },
+        "status": "date-corroborated-by-implementation-order",
+        "statutory_window": {
+          "earliest": "1968-06-15",
+          "kind": "statutory-deadline",
+          "latest": "1969-06-15"
+        },
+        "window": {
+          "earliest": "1969-06-14",
+          "latest": "1969-06-14"
+        },
+        "witness": {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "text": "この政令は、法の施行の日（昭和四十四年六月十四日）から施行する。",
+          "title": "都市計画法施行令",
+          "xml": {
+            "amendment": "令和八年政令第三百五十五号",
+            "archive": "api/historical-text/344CO0000000158_20261124_508CO0000000355.xml",
+            "date": "2026-11-24",
+            "law_number": "昭和四十四年政令第百五十八号",
+            "revision": "344CO0000000158_20261124_508CO0000000355",
+            "sha256": "b319cd330581046a4ebdd6d94d8cac0576a92846c4479f0f81e7d08f2f69ab7f",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/344CO0000000158_20261124_508CO0000000355?response_format=xml"
+          }
+        }
+      },
+      "resolved_window": {
+        "earliest": "1969-06-14",
+        "latest": "1969-06-14"
+      },
+      "savings_clause": {
+        "announcement": {
+          "anchor": "DA00830",
+          "paragraph": 875,
+          "text": "第二十二条　附則第四条第一項に規定する市街地改造事業並びに同条第二項に規定する防災建築街区造成組合、防災建築街区造成事業及び防災建築物に関しては、この法律の附則の規定による改正後の次の各号に掲げる法律の規定にかかわらず、なお従前の例による。"
+        },
+        "conditions": [
+          {
+            "anchor": "DA00669",
+            "paragraph": 694,
+            "text": "第四条　この法律の施行の際、現に市街地改造事業に関する都市計画において施行区域として定められている土地の区域について施行される市街地改造事業については、旧公共施設の整備に関連する市街地の改造に関する法律は、この法律の施行後も、なおその効力を有する。"
+          },
+          {
+            "anchor": "DA00670",
+            "paragraph": 695,
+            "text": "２　この法律の施行の際、現に存する防災建築街区造成組合、現に施行されている旧防災建築街区造成法第五十四条に規定する防災建築街区造成事業及び現に同法第五十六条の規定による補助金の交付の決定があつた防災建築物に関しては、同法は、この法律の施行後も、なおその効力を有する。"
+          }
+        ],
+        "effect": "prior-law-when-either-predicate-applies",
+        "fact_specific_application": "unverified",
+        "statutes": [
+          {
+            "anchor": "DA00831",
+            "paragraph": 876,
+            "text": "一　地方自治法"
+          },
+          {
+            "anchor": "DA00832",
+            "paragraph": 877,
+            "text": "二　建設省設置法"
+          },
+          {
+            "anchor": "DA00833",
+            "paragraph": 878,
+            "text": "三　住宅金融公庫法"
+          },
+          {
+            "anchor": "DA00834",
+            "paragraph": 879,
+            "text": "四　地方税法"
+          },
+          {
+            "anchor": "DA00835",
+            "paragraph": 880,
+            "text": "五　租税特別措置法"
+          },
+          {
+            "anchor": "DA00836",
+            "paragraph": 881,
+            "text": "六　首都高速道路公団法"
+          },
+          {
+            "anchor": "DA00837",
+            "paragraph": 882,
+            "text": "七　災害対策基本法"
+          },
+          {
+            "anchor": "DA00838",
+            "paragraph": 883,
+            "text": "八　阪神高速道路公団法"
+          },
+          {
+            "anchor": "DA00839",
+            "paragraph": 884,
+            "text": "九　登録免許税法"
+          }
+        ]
+      },
+      "schedule": {
+        "anchor": "DA00661",
+        "paragraph": 686,
+        "text": "第一条　この法律は、都市計画法の施行の日から施行する。ただし、附則第二十一条の規定は、公布の日から施行する。"
+      },
+      "source": {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/225363115c60460d803a690bd61efff37f121919254a7019835eb07caa829d26.json",
+            "sha256": "0157132d9dbe1cfd469049512cbb4342775519f9a9f0f70907f95adf1faec956",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000059988"
+          },
+          "history": {
+            "archive": "api/ndl-index/5f1a807c6c6a45f50a25d597db97b83bd6895c1190d4df98e06deb65602dc48d.json",
+            "sha256": "2ca8f8031f75dddfbad48d7d3bfb38527d0b9e8453b248c626b964e4b2ff031d",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000059988"
+          },
+          "links": {
+            "archive": "api/ndl-index/b81fed6f57df1064c37ebea4d71a416dca580cd2e3fade4cffb41678de51791b.json",
+            "sha256": "99f05f3ac12568a6ab2452e645f28448982f88f305ebdbbe6784d68e76c82536",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059988"
+          }
+        },
+        "id": "0000059988",
+        "law_number": "昭和44年法律第38号",
+        "promulgated": "1969-06-03",
+        "publication": {
+          "archive": "ndl/house-enactments/57b730b51fe89e068cfab4d560f6bdd18e3f61ec26b67064baecc3f77169a1ba.html",
+          "bytes": 171499,
+          "page_title": "法律第三十八号（昭四四・六・三）",
+          "sha256": "cd190feadef191254d955d092f29cb5cc04358f4a73c1ba0193b6b5760f2d5cc",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06119690603038.htm"
+        },
+        "title": "都市再開発法"
+      },
+      "target": {
+        "articles": [
+          [
+            281
+          ]
+        ],
+        "body": [
+          {
+            "anchor": "DA00677",
+            "paragraph": 702,
+            "text": "第二百八十一条第二項第十七号中「及び市街地改造事業」を削り、同項第十八号を次のように改める。"
+          },
+          {
+            "anchor": "DA00678",
+            "paragraph": 703,
+            "text": "十八　市街地再開発事業に関する事務を行なうこと。ただし、政令で定めるものを除く。"
+          }
+        ],
+        "boundary": {
+          "anchor": "DB00679",
+          "paragraph": 704,
+          "text": "（建設省設置法の一部改正）"
+        },
+        "coordinate": [
+          "supplement",
+          "条",
+          6
+        ],
+        "opening": {
+          "anchor": "DA00676",
+          "paragraph": 701,
+          "text": "第六条　地方自治法の一部を次のように改正する。"
+        },
+        "ranges": []
+      }
+    }
+  },
+  "counts": {
+    "dated": 4,
+    "original_order_not_reproduced": 2,
+    "pre_commencement_amendment_pairs": 10,
+    "prior_law_savings_clauses": 1,
+    "priority_input": 26
+  },
+  "definition": {
+    "commencement": "2000-04-01",
+    "promulgated": "1999-07-16",
+    "publication": {
+      "archive": "ndl/house-enactments/ed4d89bcbfb19fff9d0662c732acc8e5960a761e39f61aedf0b9ed5e91039c51.html",
+      "bytes": 1499823,
+      "page_title": "地方分権の推進を図るための関係法律の整備等に関する法律",
+      "sha256": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145087.htm"
+    },
+    "source": {
+      "anchor": "CA00017",
+      "paragraph": 69,
+      "text": "一　法律又はこれに基づく政令により都道府県、市町村又は特別区が処理することとされる事務のうち、国が本来果たすべき役割に係るものであつて、国においてその適正な処理を特に確保する必要があるものとして法律又はこれに基づく政令に特に定めるもの（以下「第一号法定受託事務」という。）"
+    }
+  },
+  "inputs": {
+    "earlier": "3c333eeccd85785797e10f486ab3383cde7b9918fb9fc92d7a5cdd457f44532f",
+    "historical": "6a8b3ab1636ff14c606d0fcddc311fc9b02ac2b016c8d86971fd6e8c4ed6ee6d",
+    "previous": "9f43474b286223e8a5679ba2a64ef16e90040e0023e4bcefb87e2c852604afa0",
+    "review": "798307c8cb118ed5043c1d90b453cd2d95e8bc76132bc3eb84f14534a471fc69"
+  },
+  "law": "322AC0000000067",
+  "priority_remaining": [
+    "0000039475",
+    "0000040175",
+    "0000040319",
+    "0000045025",
+    "0000045095",
+    "0000047147",
+    "0000047604",
+    "0000048771",
+    "0000050280",
+    "0000052990",
+    "0000053928",
+    "0000054871",
+    "0000055908",
+    "0000058437",
+    "0000061134",
+    "0000068694",
+    "0000076534",
+    "0000078018",
+    "0000079665",
+    "0000081295",
+    "0000083643",
+    "0000084134"
+  ],
+  "unverified": [
+    "text-of-the-signed-delegated-orders",
+    "historical-text-after-commencement",
+    "exhaustive-later-authority-search",
+    "fact-specific-transitional-application",
+    "complete-citation-date-text"
+  ]
+}
