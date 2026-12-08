@@ -42,6 +42,8 @@ Certificates use Lean's kernel at trust level zero. They use explicit proof term
 
 `make history-candidate-audit` reconstructs the historical candidate certificates from archived e-Gov XML, compares the Lean source and provenance manifest byte for byte, and replays every theorem. Restore the required XML from the recorded acquisitions in [the historical replay instructions](GOALS.md#履歴128版の追加取得と参照照合の再現). These certificates establish the recorded candidate membership and address of an XML provision. The legally applicable edition and transitional rules require separate evidence.
 
+`make archival-citation-audit` restores missing Gazette images and e-Gov XML from official endpoints, validates their hashes, and replays seven certificates for terminology shared by the current citations and the transcribed provisions. It also checks three Gazette transition sentences against the archived e-Gov XML. The scan-to-text step depends on manual transcription. Each excerpt includes image coordinates for review. [Audit report](evidence/historical-gazette-citations.json) · [Reproduction and limitations](GOALS.md#現行省令から参照される明治期3省令の官報本文)
+
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
 
 ## Data operations and coverage limits

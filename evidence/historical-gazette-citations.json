@@ -1,0 +1,780 @@
+{
+  "binding_counts": {
+    "continuation": 3,
+    "explicit": 3,
+    "same-year": 1
+  },
+  "citations": [
+    {
+      "binding": "explicit",
+      "binding_quote": "明治二十六年大蔵省令第十九号第九条",
+      "binding_span": [
+        43,
+        60
+      ],
+      "form_terms": [
+        "領収証書",
+        "預金通帳"
+      ],
+      "gazette_excerpt": {
+        "regions": [
+          {
+            "image": "2946334-1",
+            "page": 185,
+            "xywh": [
+              890,
+              353,
+              204,
+              1793
+            ]
+          }
+        ],
+        "text": "第七號書式ノ領收證書ニ預金通帳ヲ添ヘ"
+      },
+      "gazette_matching_excerpt_count": 1,
+      "law_number": "明治二十六年大蔵省令第十九号",
+      "quote": "明治二十六年大蔵省令第十九号第九条",
+      "source_article": "5",
+      "source_excerpt": "ノ領収証書（差押債権者之ヲ調製スルモノトス）及預金通帳",
+      "source_excerpt_span": [
+        60,
+        87
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "source_sentence": "金庫出納役又ハ其代理人ニ於テ差押ヘラレタル預金保管金供託金ヲ仕払フトキハ差押債権者ヨリ明治二十六年大蔵省令第十九号第九条ノ領収証書（差押債権者之ヲ調製スルモノトス）及預金通帳又ハ同年大蔵省令第二十号第十条ノ保管証書第十二条ノ払渡証書又ハ明治三十二年大蔵省令第六号第九条ノ請求書及受領証第十三条ノ払渡証書等ヲ提出セシメ総テ預金保管金供託金払戻ノ例ニ拠リ其差押金額ヲ仕払フヘシ",
+      "span": [
+        43,
+        60
+      ],
+      "target_article": "9",
+      "target_ndl_id": "0000002470"
+    },
+    {
+      "binding": "same-year",
+      "binding_quote": "明治二十六年大蔵省令第十九号第九条ノ領収証書（差押債権者之ヲ調製スルモノトス）及預金通帳又ハ同年大蔵省令第二十号第十条",
+      "binding_span": [
+        43,
+        102
+      ],
+      "form_terms": [
+        "保管証書"
+      ],
+      "gazette_excerpt": {
+        "regions": [
+          {
+            "image": "2946334-4",
+            "page": 190,
+            "xywh": [
+              3784,
+              2156,
+              633,
+              1816
+            ]
+          }
+        ],
+        "text": "取扱官廳ノ裏書ヲ爲シタル保管證書ヲ得テ金庫ヘ差出シ"
+      },
+      "gazette_matching_excerpt_count": 1,
+      "law_number": "明治二十六年大蔵省令第二十号",
+      "quote": "第十条",
+      "source_article": "5",
+      "source_excerpt": "ノ保管証書",
+      "source_excerpt_span": [
+        102,
+        107
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "source_sentence": "金庫出納役又ハ其代理人ニ於テ差押ヘラレタル預金保管金供託金ヲ仕払フトキハ差押債権者ヨリ明治二十六年大蔵省令第十九号第九条ノ領収証書（差押債権者之ヲ調製スルモノトス）及預金通帳又ハ同年大蔵省令第二十号第十条ノ保管証書第十二条ノ払渡証書又ハ明治三十二年大蔵省令第六号第九条ノ請求書及受領証第十三条ノ払渡証書等ヲ提出セシメ総テ預金保管金供託金払戻ノ例ニ拠リ其差押金額ヲ仕払フヘシ",
+      "span": [
+        99,
+        102
+      ],
+      "target_article": "10",
+      "target_ndl_id": "0000002468"
+    },
+    {
+      "binding": "continuation",
+      "binding_quote": "明治二十六年大蔵省令第十九号第九条ノ領収証書（差押債権者之ヲ調製スルモノトス）及預金通帳又ハ同年大蔵省令第二十号第十条ノ保管証書第十二条",
+      "binding_span": [
+        43,
+        111
+      ],
+      "form_terms": [
+        "払渡証書"
+      ],
+      "gazette_excerpt": {
+        "regions": [
+          {
+            "image": "2946334-4",
+            "page": 190,
+            "xywh": [
+              3784,
+              2156,
+              633,
+              1816
+            ]
+          },
+          {
+            "image": "2946334-4",
+            "page": 191,
+            "xywh": [
+              2317,
+              323,
+              1124,
+              1810
+            ]
+          }
+        ],
+        "text": "第六號書式ノ拂渡證書ヲ製シ之ヲ權利者ヘ交付スヘシ"
+      },
+      "gazette_matching_excerpt_count": 2,
+      "law_number": "明治二十六年大蔵省令第二十号",
+      "quote": "第十二条",
+      "source_article": "5",
+      "source_excerpt": "ノ払渡証書",
+      "source_excerpt_span": [
+        111,
+        116
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "source_sentence": "金庫出納役又ハ其代理人ニ於テ差押ヘラレタル預金保管金供託金ヲ仕払フトキハ差押債権者ヨリ明治二十六年大蔵省令第十九号第九条ノ領収証書（差押債権者之ヲ調製スルモノトス）及預金通帳又ハ同年大蔵省令第二十号第十条ノ保管証書第十二条ノ払渡証書又ハ明治三十二年大蔵省令第六号第九条ノ請求書及受領証第十三条ノ払渡証書等ヲ提出セシメ総テ預金保管金供託金払戻ノ例ニ拠リ其差押金額ヲ仕払フヘシ",
+      "span": [
+        107,
+        111
+      ],
+      "target_article": "12",
+      "target_ndl_id": "0000002468"
+    },
+    {
+      "binding": "explicit",
+      "binding_quote": "明治三十二年大蔵省令第六号第九条",
+      "binding_span": [
+        118,
+        134
+      ],
+      "form_terms": [
+        "請求書",
+        "受領証"
+      ],
+      "gazette_excerpt": {
+        "regions": [
+          {
+            "image": "2948000-11",
+            "page": 1101,
+            "xywh": [
+              702,
+              2137,
+              171,
+              1899
+            ]
+          },
+          {
+            "image": "2948000-12",
+            "page": 1102,
+            "xywh": [
+              5170,
+              274,
+              1150,
+              1826
+            ]
+          }
+        ],
+        "text": "第四號書式ノ請求書ヲ作リ第四條及第八條第一項ノ受領證ヲ添ヘ"
+      },
+      "gazette_matching_excerpt_count": 1,
+      "law_number": "明治三十二年大蔵省令第六号",
+      "quote": "明治三十二年大蔵省令第六号第九条",
+      "source_article": "5",
+      "source_excerpt": "ノ請求書及受領証",
+      "source_excerpt_span": [
+        134,
+        142
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "source_sentence": "金庫出納役又ハ其代理人ニ於テ差押ヘラレタル預金保管金供託金ヲ仕払フトキハ差押債権者ヨリ明治二十六年大蔵省令第十九号第九条ノ領収証書（差押債権者之ヲ調製スルモノトス）及預金通帳又ハ同年大蔵省令第二十号第十条ノ保管証書第十二条ノ払渡証書又ハ明治三十二年大蔵省令第六号第九条ノ請求書及受領証第十三条ノ払渡証書等ヲ提出セシメ総テ預金保管金供託金払戻ノ例ニ拠リ其差押金額ヲ仕払フヘシ",
+      "span": [
+        118,
+        134
+      ],
+      "target_article": "9",
+      "target_ndl_id": "0000005248"
+    },
+    {
+      "binding": "continuation",
+      "binding_quote": "明治三十二年大蔵省令第六号第九条ノ請求書及受領証第十三条",
+      "binding_span": [
+        118,
+        146
+      ],
+      "form_terms": [
+        "払渡証書"
+      ],
+      "gazette_excerpt": {
+        "regions": [
+          {
+            "image": "2948000-12",
+            "page": 1102,
+            "xywh": [
+              3762,
+              294,
+              388,
+              1799
+            ]
+          }
+        ],
+        "text": "第七號書式ノ拂渡證書ヲ受取人ニ交付スヘシ"
+      },
+      "gazette_matching_excerpt_count": 1,
+      "law_number": "明治三十二年大蔵省令第六号",
+      "quote": "第十三条",
+      "source_article": "5",
+      "source_excerpt": "ノ払渡証書",
+      "source_excerpt_span": [
+        146,
+        151
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "source_sentence": "金庫出納役又ハ其代理人ニ於テ差押ヘラレタル預金保管金供託金ヲ仕払フトキハ差押債権者ヨリ明治二十六年大蔵省令第十九号第九条ノ領収証書（差押債権者之ヲ調製スルモノトス）及預金通帳又ハ同年大蔵省令第二十号第十条ノ保管証書第十二条ノ払渡証書又ハ明治三十二年大蔵省令第六号第九条ノ請求書及受領証第十三条ノ払渡証書等ヲ提出セシメ総テ預金保管金供託金払戻ノ例ニ拠リ其差押金額ヲ仕払フヘシ",
+      "span": [
+        142,
+        146
+      ],
+      "target_article": "13",
+      "target_ndl_id": "0000005248"
+    },
+    {
+      "binding": "explicit",
+      "binding_quote": "明治二十六年大蔵省令第二十号第十二条",
+      "binding_span": [
+        47,
+        65
+      ],
+      "form_terms": [
+        "払渡証書"
+      ],
+      "gazette_excerpt": {
+        "regions": [
+          {
+            "image": "2946334-4",
+            "page": 190,
+            "xywh": [
+              3784,
+              2156,
+              633,
+              1816
+            ]
+          },
+          {
+            "image": "2946334-4",
+            "page": 191,
+            "xywh": [
+              2317,
+              323,
+              1124,
+              1810
+            ]
+          }
+        ],
+        "text": "第六號書式ノ拂渡證書ヲ製シ之ヲ權利者ヘ交付スヘシ"
+      },
+      "gazette_matching_excerpt_count": 2,
+      "law_number": "明治二十六年大蔵省令第二十号",
+      "quote": "明治二十六年大蔵省令第二十号第十二条",
+      "source_article": "6",
+      "source_excerpt": "第十五条ノ順序ニ準拠シ差押債権者ヲシテ払渡証書",
+      "source_excerpt_span": [
+        65,
+        88
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "source_sentence": "金庫出納役又ハ其代理人カ差押債権者ニ仕払フヘキ金額ニシテ差押ヘラレタル保管金ノ一部分ナルトキハ明治二十六年大蔵省令第二十号第十二条第十五条ノ順序ニ準拠シ差押債権者ヲシテ払渡証書又ハ保管証書分割ノ手続ヲ為サシメタル上其差押金額ノ仕払ヲ為スヘシ",
+      "span": [
+        47,
+        65
+      ],
+      "target_article": "12",
+      "target_ndl_id": "0000002468"
+    },
+    {
+      "binding": "continuation",
+      "binding_quote": "明治二十六年大蔵省令第二十号第十二条第十五条",
+      "binding_span": [
+        47,
+        69
+      ],
+      "form_terms": [
+        "保管証書",
+        "分割"
+      ],
+      "gazette_excerpt": {
+        "regions": [
+          {
+            "image": "2946334-4",
+            "page": 191,
+            "xywh": [
+              2317,
+              323,
+              1124,
+              1810
+            ]
+          }
+        ],
+        "text": "保管證書ノ分割ヲ金庫ニ請求スヘシ"
+      },
+      "gazette_matching_excerpt_count": 1,
+      "law_number": "明治二十六年大蔵省令第二十号",
+      "quote": "第十五条",
+      "source_article": "6",
+      "source_excerpt": "ノ順序ニ準拠シ差押債権者ヲシテ払渡証書又ハ保管証書分割",
+      "source_excerpt_span": [
+        69,
+        96
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "source_sentence": "金庫出納役又ハ其代理人カ差押債権者ニ仕払フヘキ金額ニシテ差押ヘラレタル保管金ノ一部分ナルトキハ明治二十六年大蔵省令第二十号第十二条第十五条ノ順序ニ準拠シ差押債権者ヲシテ払渡証書又ハ保管証書分割ノ手続ヲ為サシメタル上其差押金額ノ仕払ヲ為スヘシ",
+      "span": [
+        65,
+        69
+      ],
+      "target_article": "15",
+      "target_ndl_id": "0000002468"
+    }
+  ],
+  "gazette_images": {
+    "2946334-1": {
+      "archive": "ndl/gazette/2946334-1-0d169bc40e89d9131e4274c840d19cee94ba096a85992bce6c3638de3f57a8fe.jpg",
+      "issue": 3070,
+      "sha256": "0d169bc40e89d9131e4274c840d19cee94ba096a85992bce6c3638de3f57a8fe",
+      "size": [
+        6592,
+        4384
+      ],
+      "url": "https://dl.ndl.go.jp/api/iiif/2946334/R0000001/full/full/0/default.jpg"
+    },
+    "2946334-4": {
+      "archive": "ndl/gazette/2946334-4-5b6467412d9ec33d42c7f3f26defdbba49b5cef5c533a20c65fea1d063708d8d.jpg",
+      "issue": 3070,
+      "sha256": "5b6467412d9ec33d42c7f3f26defdbba49b5cef5c533a20c65fea1d063708d8d",
+      "size": [
+        6592,
+        4384
+      ],
+      "url": "https://dl.ndl.go.jp/api/iiif/2946334/R0000004/full/full/0/default.jpg"
+    },
+    "2948000-11": {
+      "archive": "ndl/gazette/2948000-11-61fcc9522a9cb54203703856611a582f2326f4404045c56c5e66bbcc8f981b5a.jpg",
+      "issue": 4709,
+      "sha256": "61fcc9522a9cb54203703856611a582f2326f4404045c56c5e66bbcc8f981b5a",
+      "size": [
+        6688,
+        4384
+      ],
+      "url": "https://dl.ndl.go.jp/api/iiif/2948000/R0000011/full/full/0/default.jpg"
+    },
+    "2948000-12": {
+      "archive": "ndl/gazette/2948000-12-363429088fad18c078f942931c570befa0f21922fa752f871fc5345a26bde528.jpg",
+      "issue": 4709,
+      "sha256": "363429088fad18c078f942931c570befa0f21922fa752f871fc5345a26bde528",
+      "size": [
+        6688,
+        4384
+      ],
+      "url": "https://dl.ndl.go.jp/api/iiif/2948000/R0000012/full/full/0/default.jpg"
+    },
+    "2954964-2": {
+      "archive": "ndl/gazette/2954964-2-78e0de069b47da1bb26d40ca28dd43cfb836c8c7137963721cd1411bf97f3efb.jpg",
+      "issue": 2848,
+      "sha256": "78e0de069b47da1bb26d40ca28dd43cfb836c8c7137963721cd1411bf97f3efb",
+      "size": [
+        6688,
+        4288
+      ],
+      "url": "https://dl.ndl.go.jp/api/iiif/2954964/R0000002/full/full/0/default.jpg"
+    },
+    "2954964-3": {
+      "archive": "ndl/gazette/2954964-3-0f8c73fc4d3752a79a118b89a5dbb96b164d241f89e99a5aad9a336752a90c07.jpg",
+      "issue": 2848,
+      "sha256": "0f8c73fc4d3752a79a118b89a5dbb96b164d241f89e99a5aad9a336752a90c07",
+      "size": [
+        6688,
+        4288
+      ],
+      "url": "https://dl.ndl.go.jp/api/iiif/2954964/R0000003/full/full/0/default.jpg"
+    },
+    "2954987-2": {
+      "archive": "ndl/gazette/2954987-2-65240d4368312ccf852b515be879d93769932019c85bfea1b8d72b43b92a9c09.jpg",
+      "issue": 2871,
+      "sha256": "65240d4368312ccf852b515be879d93769932019c85bfea1b8d72b43b92a9c09",
+      "size": [
+        6688,
+        4288
+      ],
+      "url": "https://dl.ndl.go.jp/api/iiif/2954987/R0000002/full/full/0/default.jpg"
+    }
+  },
+  "input_sha256": {
+    "ledger": "73e699a6d4d8cdd09be382b3981ec13d1c79fa5a97b6b54c6ede7c3dee674821",
+    "ndl_report": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df",
+    "prior": "2272ea1845c9f5170fdd0c4a8202e8157b1f0408e42664c274556072363368da",
+    "repeals": "1680f1f696a61ae95e51ea2dc4bb3c10474abdb5b2b7e04782f676566550c71e"
+  },
+  "legal_applicability": "unverified",
+  "method": "初出官報の目視転記。一部の字形をUnicodeで近い字に置き換え、縦書きの改行を省略。原画像と座標を保存し、法的適用は個別に未検証とする。",
+  "source": {
+    "amendment_enforcement_date": "2019-07-01",
+    "archive": "api/ndl-current-source/127M10000040002.xml",
+    "current_revision_status": "CurrentEnforced",
+    "repeal_status": "None",
+    "revision": "127M10000040002_20190701_501M60000040005",
+    "sha256": "01f53e7c26f239a084cb93dbd65eb2424555c7bde8d392279818a3a556a95a47",
+    "title": "明治二十七年大蔵省令第二号（政府カ第三債務者トシテ差押ヘラレタル債務額ノ仕払停止仕払執行及供託ニ関スル手続）",
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/127M10000040002?response_format=xml"
+  },
+  "targets": {
+    "0000002468": {
+      "catalog_title": "保管物取扱規程",
+      "declared_repealer_commencement": "1922-04-01",
+      "law_number": "明治二十六年大蔵省令第二十号",
+      "promulgated": "1893-09-20",
+      "provisions": {
+        "10": {
+          "excerpts": [
+            {
+              "regions": [
+                {
+                  "image": "2946334-4",
+                  "page": 190,
+                  "xywh": [
+                    3784,
+                    2156,
+                    633,
+                    1816
+                  ]
+                }
+              ],
+              "text": "取扱官廳ノ裏書ヲ爲シタル保管證書ヲ得テ金庫ヘ差出シ"
+            }
+          ],
+          "heading": "第十條"
+        },
+        "12": {
+          "excerpts": [
+            {
+              "regions": [
+                {
+                  "image": "2946334-4",
+                  "page": 190,
+                  "xywh": [
+                    3784,
+                    2156,
+                    633,
+                    1816
+                  ]
+                },
+                {
+                  "image": "2946334-4",
+                  "page": 191,
+                  "xywh": [
+                    2317,
+                    323,
+                    1124,
+                    1810
+                  ]
+                }
+              ],
+              "text": "第六號書式ノ拂渡證書ヲ製シ之ヲ權利者ヘ交付スヘシ"
+            },
+            {
+              "regions": [
+                {
+                  "image": "2946334-4",
+                  "page": 191,
+                  "xywh": [
+                    2317,
+                    323,
+                    1124,
+                    1810
+                  ]
+                }
+              ],
+              "text": "權利者ニ於テ前項ノ拂渡證書ヲ受ケタルトキハ"
+            }
+          ],
+          "heading": "第十二條"
+        },
+        "15": {
+          "excerpts": [
+            {
+              "regions": [
+                {
+                  "image": "2946334-4",
+                  "page": 191,
+                  "xywh": [
+                    2317,
+                    323,
+                    1124,
+                    1810
+                  ]
+                }
+              ],
+              "text": "保管證書ノ分割ヲ金庫ニ請求スヘシ"
+            }
+          ],
+          "heading": "第十五條"
+        }
+      },
+      "publication_start_url": "http://dl.ndl.go.jp/info:ndljp/pid/2946334/4",
+      "recorded_catalog_events": [
+        {
+          "announcement": "大正11年2月1日大蔵省令第5号",
+          "note": "大正11年2月1日大蔵省令第5号",
+          "promulgated": "1922-02-01",
+          "related_ndl_id": "0000017236",
+          "relation": "廃止"
+        }
+      ],
+      "repeal_act_ndl_id": "0000017236",
+      "transition_xml": {
+        "amendment_enforcement_date": "2021-07-19",
+        "archive": "api/ndl-current-source/211M10000040005.xml",
+        "current_revision_status": "CurrentEnforced",
+        "repeal_status": "None",
+        "revision": "211M10000040005_20210719_503M60000040056",
+        "sha256": "b03c031f3124556e1abc0efd3d8f88b2cc280a6ca6d5445238a7186d2e03d6b8",
+        "title": "保管金取扱規程",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/211M10000040005?response_format=xml"
+      },
+      "transitions": [
+        {
+          "article": "23",
+          "egov_match": {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "sentence": "本令施行前保管物取扱規程ニ依リ金庫ニ寄託シタル保管金ハ本令ニ依リ大蔵省預金部ニ預入レタルモノト看做ス"
+          },
+          "heading": "第二十三條",
+          "kind": "deeming-custody-deposit",
+          "regions": [
+            {
+              "image": "2954964-2",
+              "page": 2,
+              "xywh": [
+                3670,
+                310,
+                940,
+                1200
+              ]
+            }
+          ],
+          "text": "本令施行前保管物取扱規程ニ依リ金庫ニ寄託シタル保管金ハ本令ニ依リ大藏省預金部ニ預入レタルモノト看做ス",
+          "xml_address": [
+            3,
+            1,
+            1
+          ]
+        },
+        {
+          "article": "24",
+          "egov_match": {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "sentence": "前条ノ保管金ノ払渡、他店払、保管替、歳入納付、特殊資金ニ組入又ハ期満失効年月日ノ変更ニ関スル通知ノ手続ニ付テハ従前ノ規定ニ依ル"
+          },
+          "heading": "第二十四條",
+          "kind": "former-notification-procedure",
+          "regions": [
+            {
+              "image": "2954964-2",
+              "page": 2,
+              "xywh": [
+                3670,
+                310,
+                940,
+                1200
+              ]
+            }
+          ],
+          "text": "前條ノ保管金ノ拂渡、他店拂、保管替、歳入納付、特殊資金ニ組入又ハ期滿失效年月日ノ變更ニ關スル通知ノ手續ニ付テハ從前ノ規定ニ依ル",
+          "xml_address": [
+            4,
+            1,
+            1
+          ]
+        },
+        {
+          "article": "24",
+          "egov_match": {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+            "sentence": "但シ金庫ニ於テ領収証書ヲ発行シタル保管金ニ付テハ第七条、第八条、第十二条乃至第十五条及第十八条ノ手続ヲ為スモノトス"
+          },
+          "heading": "第二十四條",
+          "kind": "receipt-exception",
+          "regions": [
+            {
+              "image": "2954964-2",
+              "page": 2,
+              "xywh": [
+                3670,
+                310,
+                940,
+                1200
+              ]
+            }
+          ],
+          "text": "但シ金庫ニ於テ領收證書ヲ發行シタル保管金ニ付テハ第七條、第八條、第十二條乃至第十五條及第十八條ノ手續ヲ爲スモノトス",
+          "xml_address": [
+            4,
+            1,
+            2
+          ]
+        }
+      ]
+    },
+    "0000002470": {
+      "catalog_title": "預金取扱規程",
+      "declared_repealer_commencement": "1922-04-01",
+      "law_number": "明治二十六年大蔵省令第十九号",
+      "promulgated": "1893-09-20",
+      "provisions": {
+        "9": {
+          "excerpts": [
+            {
+              "regions": [
+                {
+                  "image": "2946334-1",
+                  "page": 185,
+                  "xywh": [
+                    890,
+                    353,
+                    204,
+                    1793
+                  ]
+                }
+              ],
+              "text": "第七號書式ノ領收證書ニ預金通帳ヲ添ヘ"
+            }
+          ],
+          "heading": "第九條"
+        }
+      },
+      "publication_start_url": "http://dl.ndl.go.jp/info:ndljp/pid/2946334/1",
+      "recorded_catalog_events": [
+        {
+          "announcement": "大正11年大蔵省令第6号",
+          "note": "大正11年2月1日大蔵省令第6号",
+          "promulgated": null,
+          "related_ndl_id": "0000017200",
+          "relation": "廃止"
+        }
+      ],
+      "repeal_act_ndl_id": "0000017200",
+      "transitions": [
+        {
+          "article": "34",
+          "heading": "第三十四條",
+          "kind": "deeming-passbook",
+          "regions": [
+            {
+              "image": "2954964-3",
+              "page": 5,
+              "xywh": [
+                1980,
+                295,
+                185,
+                1215
+              ]
+            }
+          ],
+          "text": "本令施行前預ケ人カ金庫ヨリ交付ヲ受ケタル預金通帳ハ本令ニ依リ日本銀行ヨリ交付ヲ受ケタル預金部預金帳ト看做ス"
+        }
+      ]
+    },
+    "0000005248": {
+      "catalog_title": "供託物取扱規程",
+      "declared_repealer_commencement": "1922-04-01",
+      "law_number": "明治三十二年大蔵省令第六号",
+      "promulgated": "1899-03-16",
+      "provisions": {
+        "13": {
+          "excerpts": [
+            {
+              "regions": [
+                {
+                  "image": "2948000-12",
+                  "page": 1102,
+                  "xywh": [
+                    3762,
+                    294,
+                    388,
+                    1799
+                  ]
+                }
+              ],
+              "text": "第七號書式ノ拂渡證書ヲ受取人ニ交付スヘシ"
+            }
+          ],
+          "heading": "第十三條"
+        },
+        "9": {
+          "excerpts": [
+            {
+              "regions": [
+                {
+                  "image": "2948000-11",
+                  "page": 1101,
+                  "xywh": [
+                    702,
+                    2137,
+                    171,
+                    1899
+                  ]
+                },
+                {
+                  "image": "2948000-12",
+                  "page": 1102,
+                  "xywh": [
+                    5170,
+                    274,
+                    1150,
+                    1826
+                  ]
+                }
+              ],
+              "text": "第四號書式ノ請求書ヲ作リ第四條及第八條第一項ノ受領證ヲ添ヘ"
+            }
+          ],
+          "heading": "第九條"
+        }
+      },
+      "publication_start_url": "http://dl.ndl.go.jp/info:ndljp/pid/2948000/11",
+      "recorded_catalog_events": [
+        {
+          "announcement": "大正11年司法省令第2号",
+          "note": "大正11年3月1日司法省令第2号",
+          "promulgated": null,
+          "related_ndl_id": "0000017187",
+          "relation": "廃止"
+        }
+      ],
+      "repeal_act_ndl_id": "0000017187",
+      "transitions": [
+        {
+          "kind": "commencement-and-repeal",
+          "regions": [
+            {
+              "image": "2954987-2",
+              "page": 2,
+              "xywh": [
+                4110,
+                1510,
+                600,
+                1230
+              ]
+            }
+          ],
+          "text": "本令ハ大正十一年四月一日ヨリ之ヲ施行ス明治三十二年大藏省令第六號供託物取扱規程ハ之ヲ廢止ス"
+        }
+      ]
+    }
+  },
+  "transcribed_provisions": 6,
+  "transition_xml_matches": 3
+}

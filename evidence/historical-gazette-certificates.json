@@ -1,0 +1,72 @@
+{
+  "bindings": {
+    "0632350b929948d6079d7b0b35a12577a32cb82d51e6fa5fb92867e9768d638a": {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "span": [
+        43,
+        60
+      ],
+      "target_article": "9",
+      "target_ndl_id": "0000002470"
+    },
+    "2104bd4dfd2b65048d0bdb68aae494222d4c3c47c50fc1ac1270dc99850db3aa": {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "span": [
+        142,
+        146
+      ],
+      "target_article": "13",
+      "target_ndl_id": "0000005248"
+    },
+    "3ab0894812944a7f2dd7105aa6c0ffed9bacf695cd2f201c45fa93b1ed0bad21": {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "span": [
+        65,
+        69
+      ],
+      "target_article": "15",
+      "target_ndl_id": "0000002468"
+    },
+    "5a90c63758dc4fe19e3a7c6676f313e39959529c63a38160bf739818cc7011b4": {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "span": [
+        107,
+        111
+      ],
+      "target_article": "12",
+      "target_ndl_id": "0000002468"
+    },
+    "9bf5eeccdf76a989beccad05bb9955d26938141f2a9df0adb108fc8c4db99689": {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "span": [
+        118,
+        134
+      ],
+      "target_article": "9",
+      "target_ndl_id": "0000005248"
+    },
+    "9c8da5ca797157bf21db58ecd082d4adb27492a9128eb293bf05279542b2d2db": {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "span": [
+        99,
+        102
+      ],
+      "target_article": "10",
+      "target_ndl_id": "0000002468"
+    },
+    "d5058e9a96e6261cdbd802209518f159d0f60a420b7458865ee2a0fe8a41ab4f": {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "span": [
+        47,
+        65
+      ],
+      "target_article": "12",
+      "target_ndl_id": "0000002468"
+    }
+  },
+  "certificate_sha256": "d5dc4368011bedacfdbda03fdec0cfecb87feada66942c9a3301fc871a1b3347",
+  "certificates": 7,
+  "namespace": "JPVerify.ArchivalCitationCertificates",
+  "predicate_sha256": "49bc1e72d0b9dcd3e4eeaf05c8d34babe89a69a588c76d01eab82872bf0deefa",
+  "report_sha256": "d170e3483c074826d14dfd2c8ad22136aef9c56d2f53e6560ece4e2eb0b4659c"
+}
