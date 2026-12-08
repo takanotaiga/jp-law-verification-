@@ -14,9 +14,16 @@ from jplaw.index import parse
 from jplaw.prove import check
 from jplaw.semantic import signals
 from jplaw.source import manifest
+from jplaw.transition_refs import amendment_key
 
 
 class HistoricalEditionTests(unittest.TestCase):
+    def test_amendment_number_matches_legacy_xml_spelling(self):
+        self.assertEqual(amendment_key("令和三年四月二八日法律第二四号"),
+                         amendment_key("令和三年法律第二十四号"))
+        self.assertNotEqual(amendment_key("令和三年法律第二十四号"),
+                            amendment_key("平成三年法律第二十四号"))
+
     def test_same_day_editions_are_retained_and_future_editions_excluded(self):
         revisions = [
             {"law_revision_id": revision, "amendment_enforcement_date": day,
