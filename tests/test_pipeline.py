@@ -12,9 +12,10 @@ import zipfile
 from jplaw.audit import independent
 from jplaw.cite import Titles, citations, key, legal_address_node, number
 from jplaw.history_audit import audit as audit_history
+from jplaw.history_crossrefs import compare_reports
 from jplaw.history_evaluation import evaluation_dates
 from jplaw.history_lookup import date_candidates
-from jplaw.history_text import read_history_body
+from jplaw.history_text import citation_priority, read_history_body
 from jplaw.index import parse
 from jplaw.model_binding import verify, verify_file
 from jplaw.prove import check
@@ -24,6 +25,29 @@ from jplaw.transition_refs import amendment_key
 
 
 class HistoricalEditionTests(unittest.TestCase):
+    def test_paired_comparison_requires_same_citations_and_candidates(self):
+        citation = {"revision": "source", "source_sha256": "digest", "path": "path",
+                    "span": [0, 1], "quote": "一"}
+        def report(status, revision="candidate"):
+            targets = [{"revision": revision, "status": status}]
+            return {"references": [{**citation, "targets": targets}], "edition_results": {status: 1}}
+        before = report("body-unavailable")
+        after = report("address-present")
+        summary = compare_reports(before, after)
+        self.assertEqual(summary["citations_newly_present_in_at_least_one_candidate"], 1)
+        self.assertEqual(summary["changed_pairs"], {"body-unavailable -> address-present": 1})
+        with self.assertRaisesRegex(ValueError, "Edition candidates changed"):
+            compare_reports(before, report("address-present", "other-edition"))
+
+    def test_priority_counts_each_missing_candidate_once_per_citation(self):
+        missing = {"revision": "129AC0000000089_20221216_504AC0000000102",
+                   "status": "body-unavailable"}
+        present = {"revision": "129AC0000000089_20230401_503AC0000000061",
+                   "status": "address-present"}
+        report = {"references": [{"targets": [missing, missing, present]},
+                                 {"targets": [missing]}]}
+        self.assertEqual(citation_priority(report), {missing["revision"]: 2})
+
     def test_evaluation_samples_dates_and_prior_days(self):
         history = [
             {"amendment_enforcement_date": day, "current_revision_status": status}

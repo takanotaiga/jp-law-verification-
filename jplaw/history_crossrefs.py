@@ -113,15 +113,48 @@ def evaluate(db, root, manifests):
             "references": rows}
 
 
+def compare_reports(before, after):
+    def keyed(report):
+        return {(row["revision"], row["path"], *row["span"]): row
+                for row in report["references"]}
+
+    earlier, later = keyed(before), keyed(after)
+    if earlier.keys() != later.keys() or len(earlier) != len(before["references"]) or len(later) != len(after["references"]):
+        raise ValueError("Citation sets are not identical")
+    changes = Counter()
+    newly_present = 0
+    for key, old in earlier.items():
+        new = later[key]
+        if old["quote"] != new["quote"] or old["source_sha256"] != new["source_sha256"]:
+            raise ValueError(f"Citation source changed: {key}")
+        old_states = {target["revision"]: target["status"] for target in old["targets"]}
+        new_states = {target["revision"]: target["status"] for target in new["targets"]}
+        if old_states.keys() != new_states.keys():
+            raise ValueError(f"Edition candidates changed: {key}")
+        for revision, prior in old_states.items():
+            current = new_states[revision]
+            if prior != current:
+                changes[f"{prior} -> {current}"] += 1
+        if ("address-present" not in old_states.values() and
+                "address-present" in new_states.values()):
+            newly_present += 1
+    return {"citations": len(earlier), "before": before["edition_results"],
+            "after": after["edition_results"], "changed_pairs": dict(changes),
+            "citations_newly_present_in_at_least_one_candidate": newly_present}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, default=Path("data"))
     parser.add_argument("--db", type=Path, default=Path("data/law.db"))
     parser.add_argument("--manifest", type=Path, action="append", required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--baseline", type=Path, help="Compare with an earlier report of the same citation set")
     args = parser.parse_args()
     with sqlite3.connect(args.db.resolve().as_uri() + "?mode=ro", uri=True) as db:
         report = evaluate(db, args.data, args.manifest)
+    if args.baseline:
+        report["comparison"] = compare_reports(json.loads(args.baseline.read_bytes()), report)
     write_atomic(args.output, json_bytes(report))
     print(report["revisions"], report["statuses"], report["edition_results"])
 

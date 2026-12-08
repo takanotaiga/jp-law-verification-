@@ -115,3 +115,9 @@ e-Gov の民法時点指定本文では、2023年3月31日版に第918条第2項
 条項が見つかった組から乱数種331で20件を無作為抽出し、独立 Expat 解析で引用位置と対象条項の XML パスが全件一致した。統合テスト16件が通過した。検索時点は引用元の版の施行日であり、事案の日付や経過措置を反映した適用日とは別である。本文未取得の候補を今後の取得対象として識別できる。
 
 再現は `python -m jplaw.history_crossrefs --manifest evidence/history-compression.json --manifest evidence/history-compressed-expansion.json --manifest evidence/history-batch-001.json --manifest evidence/history-batch-002.json --manifest evidence/history-batch-003.json --output evidence/historical-cross-references.json`。 [照合結果](evidence/historical-cross-references.json) · [標本検査](evidence/historical-cross-reference-audit.json)
+
+## 引用頻度を使った履歴本文の優先取得
+
+他法令参照で本文未取得だった候補1,040版を、引用件数の多い順、同数なら版ID順に並べ、上位24版をすべて取得した。独立構造監査で差異は0件。前回と同一の2,607引用・2,814候補組を再照合し、候補版を固定した比較で、本文未取得だった283組の対象条項を確認できた。少なくとも一つの候補版で対象条項を確認できる引用は257件増加した。既存の候補と引用元の版は比較中に変更していない。法的適用は未検証。統合テスト18件が通過した。
+
+取得は `python -m jplaw.history_text --all --batch-size 24 --citation-report evidence/historical-cross-references.json --output evidence/history-citation-priority-batch.json`。比較は前回と同じ五つの取得記録を指定して `jplaw.history_crossrefs` を再実行し、`--baseline evidence/historical-cross-references.json` を付ける。 [取得記録](evidence/history-citation-priority-batch.json) · [比較結果](evidence/history-citation-priority-evaluation.json)

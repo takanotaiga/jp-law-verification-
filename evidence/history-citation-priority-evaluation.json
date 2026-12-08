@@ -1,0 +1,17 @@
+{
+  "after": {
+    "address-present": 887,
+    "body-unavailable": 1927
+  },
+  "baseline_sha256": "b4d2d90c84df757dffc5c0ba71bd99d65df577737222ef0c9da3fa01f39c1cd0",
+  "before": {
+    "address-present": 604,
+    "body-unavailable": 2210
+  },
+  "changed_pairs": {
+    "body-unavailable -> address-present": 283
+  },
+  "citations": 2607,
+  "citations_newly_present_in_at_least_one_candidate": 257,
+  "rerun_sha256": "0f5ae05142d696fc2811de9b9981b76b3eac01357b18e2ef8d29b257184ad20c"
+}
