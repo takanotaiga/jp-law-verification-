@@ -22,7 +22,7 @@
     ],
     "interpretation_status": "Manually mapped; independent legal review pending.",
     "model": "JPVerify/CivilEstateRole.lean",
-    "model_sha256": "712acc63acabc92c06b6b3ecec06f11fbd6aeb7ef4d33887f960a159d72009fc",
+    "model_sha256": "491868c22e793304d77fed13561eaa3f12891acd04fcf2cb957c300ce8982a13",
     "source": {
       "date": "2023-03-31",
       "law": "129AC0000000089",
@@ -94,11 +94,20 @@
         ],
         "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[6]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
         "text": "相続財産の清算人の代理権は、相続人が相続の承認をした時に消滅する。"
+      },
+      {
+        "address": [
+          "958_2",
+          "2",
+          ""
+        ],
+        "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[6]/Article[9]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "text": "前項の請求は、第九百五十二条第二項の期間の満了後三箇月以内にしなければならない。"
       }
     ],
     "interpretation_status": "Manually mapped; independent legal review pending.",
     "model": "JPVerify/CivilEstateRole.lean",
-    "model_sha256": "712acc63acabc92c06b6b3ecec06f11fbd6aeb7ef4d33887f960a159d72009fc",
+    "model_sha256": "491868c22e793304d77fed13561eaa3f12891acd04fcf2cb957c300ce8982a13",
     "source": {
       "date": "2023-04-01",
       "law": "129AC0000000089",

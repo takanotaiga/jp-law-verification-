@@ -1,0 +1,45 @@
+{
+  "interpretation_status": "Manually mapped; independent legal review pending.",
+  "model": "JPVerify/CivilEstateRole.lean",
+  "model_sha256": "491868c22e793304d77fed13561eaa3f12891acd04fcf2cb957c300ce8982a13",
+  "phrases": {
+    "matter": {
+      "quote": "特別縁故者に対する相続財産の分与",
+      "span": [
+        44,
+        60
+      ]
+    },
+    "override": {
+      "quote": "新民法第九百五十八条の二第二項の規定にかかわらず",
+      "span": [
+        66,
+        90
+      ]
+    },
+    "prior_appointment": {
+      "quote": "施行日前に旧民法第九百五十二条第一項の規定により相続財産の管理人が選任された場合",
+      "span": [
+        0,
+        40
+      ]
+    },
+    "savings": {
+      "quote": "なお従前の例による。",
+      "span": [
+        91,
+        101
+      ]
+    }
+  },
+  "source": {
+    "amendment": "令和三年四月二八日法律第二四号",
+    "locator": "129AC0000000089_20260624_508AC0000000045/129AC0000000089_20260624_508AC0000000045.xml",
+    "parallel_source": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210428024.htm",
+    "path": "/Law[1]/LawBody[1]/SupplProvision[57]/Article[4]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+    "revision": "129AC0000000089_20260624_508AC0000000045",
+    "sentence": "施行日前に旧民法第九百五十二条第一項の規定により相続財産の管理人が選任された場合における特別縁故者に対する相続財産の分与については、新民法第九百五十八条の二第二項の規定にかかわらず、なお従前の例による。",
+    "sha256": "4bbaa55efa592c2529a30e2a1aa6b653d11da3b61341ccc235d7d99571e650b7",
+    "type": "bulk"
+  }
+}

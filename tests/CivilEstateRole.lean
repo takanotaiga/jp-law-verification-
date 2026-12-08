@@ -38,3 +38,25 @@ example : classifyForProvision 100 100 { old952 with basis := .formerCivilCode93
 
 #print axioms JPVerify.CivilEstateRole.limitedDeemingPreservesPerson
 #print axioms JPVerify.CivilEstateRole.unlistedProvisionIsOutside
+
+example : classifyAppointmentApplication 100 100 .formerCivilCode952Paragraph1 (some 99)
+    (.finalOn 99) = .checked .outsideClause := by decide
+example : classifyAppointmentApplication 100 100 .formerCivilCode952Paragraph1 (some 99)
+    (.finalOn 100) = .checked .deemedNewApplication := by decide
+example : classifyAppointmentApplication 100 100 .formerCivilCode952Paragraph1 (some 99)
+    .unknown = .checked .needsFinalityEvidence := by decide
+example : classifyAppointmentApplication 100 100 .unknown (some 99)
+    .unknown = .needsFilingBasis := by decide
+example : classifySavings 100 100 old952 (some .appointmentNotice) = .formerTreatment := by decide
+example : classifySavings 100 100 old952 (some .rightsWhereNoOneClaimsHeirship) =
+    .formerTreatment := by decide
+example : classifySavings 100 100 old952 (some .specialBeneficiaryDistribution) =
+    .formerTreatmentDespiteNew958TwoParagraph2 := by decide
+example : classifySavings 100 100 old952 (some .other) = .outsideClause := by decide
+example : classifySavings 100 100 old952 none = .needsMatter := by decide
+example : classifySavings 100 100 { old952 with appointedOn := some 100 }
+    (some .appointmentNotice) = .outsideClause := by decide
+
+#print axioms JPVerify.CivilEstateRole.appointmentApplicationFinality
+#print axioms JPVerify.CivilEstateRole.formerTreatmentDespiteNewShareRule
+#print axioms JPVerify.CivilEstateRole.unlistedMatterDoesNotRetainFormerTreatment

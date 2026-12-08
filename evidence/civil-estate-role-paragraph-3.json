@@ -1,0 +1,38 @@
+{
+  "interpretation_status": "Manually mapped; independent legal review pending.",
+  "model": "JPVerify/CivilEstateRole.lean",
+  "model_sha256": "491868c22e793304d77fed13561eaa3f12891acd04fcf2cb957c300ce8982a13",
+  "phrases": {
+    "deeming": {
+      "quote": "新民法第九百五十二条第一項の規定によりされた相続財産の清算人の選任の請求とみなす。",
+      "span": [
+        77,
+        118
+      ]
+    },
+    "exception": {
+      "quote": "施行日前に当該請求に係る審判が確定したものを除く。",
+      "span": [
+        42,
+        67
+      ]
+    },
+    "filing": {
+      "quote": "施行日前に旧民法第九百五十二条第一項の規定によりされた相続財産の管理人の選任の請求",
+      "span": [
+        0,
+        41
+      ]
+    }
+  },
+  "source": {
+    "amendment": "令和三年四月二八日法律第二四号",
+    "locator": "129AC0000000089_20260624_508AC0000000045/129AC0000000089_20260624_508AC0000000045.xml",
+    "parallel_source": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210428024.htm",
+    "path": "/Law[1]/LawBody[1]/SupplProvision[57]/Article[4]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+    "revision": "129AC0000000089_20260624_508AC0000000045",
+    "sentence": "施行日前に旧民法第九百五十二条第一項の規定によりされた相続財産の管理人の選任の請求（施行日前に当該請求に係る審判が確定したものを除く。）は、施行日以後は、新民法第九百五十二条第一項の規定によりされた相続財産の清算人の選任の請求とみなす。",
+    "sha256": "4bbaa55efa592c2529a30e2a1aa6b653d11da3b61341ccc235d7d99571e650b7",
+    "type": "bulk"
+  }
+}

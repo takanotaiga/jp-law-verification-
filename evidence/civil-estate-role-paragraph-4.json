@@ -1,0 +1,94 @@
+{
+  "interpretation_status": "Manually mapped; independent legal review pending.",
+  "model": "JPVerify/CivilEstateRole.lean",
+  "model_sha256": "491868c22e793304d77fed13561eaa3f12891acd04fcf2cb957c300ce8982a13",
+  "phrases": {
+    "appointment_notice": {
+      "quote": "当該相続財産の管理人の選任の公告",
+      "span": [
+        44,
+        60
+      ]
+    },
+    "conversion_for_payment": {
+      "quote": "その弁済のための相続財産の換価",
+      "span": [
+        112,
+        127
+      ]
+    },
+    "creditor_or_legatee_notice_or_demand": {
+      "quote": "相続債権者及び受遺者に対する請求の申出をすべき旨の公告及び催告",
+      "span": [
+        61,
+        92
+      ]
+    },
+    "creditor_or_legatee_participation_in_conversion": {
+      "quote": "相続債権者及び受遺者の換価手続への参加",
+      "span": [
+        128,
+        147
+      ]
+    },
+    "heir_search_notice": {
+      "quote": "相続人の捜索の公告",
+      "span": [
+        168,
+        177
+      ]
+    },
+    "liability_for_improper_payment": {
+      "quote": "不当な弁済をした相続財産の管理人の責任",
+      "span": [
+        148,
+        167
+      ]
+    },
+    "payment_to_creditor_or_legatee": {
+      "quote": "相続債権者及び受遺者に対する弁済",
+      "span": [
+        93,
+        109
+      ]
+    },
+    "prior_appointment": {
+      "quote": "施行日前に旧民法第九百五十二条第一項の規定により相続財産の管理人が選任された場合",
+      "span": [
+        0,
+        40
+      ]
+    },
+    "rights_of_nonclaiming_creditor_or_legatee": {
+      "quote": "公告期間内に申出をしなかった相続債権者及び受遺者の権利",
+      "span": [
+        178,
+        205
+      ]
+    },
+    "rights_where_no_one_claims_heirship": {
+      "quote": "相続人としての権利を主張する者がない場合における相続人、相続債権者及び受遺者の権利",
+      "span": [
+        208,
+        249
+      ]
+    },
+    "savings": {
+      "quote": "なお従前の例による。",
+      "span": [
+        255,
+        265
+      ]
+    }
+  },
+  "source": {
+    "amendment": "令和三年四月二八日法律第二四号",
+    "locator": "129AC0000000089_20260624_508AC0000000045/129AC0000000089_20260624_508AC0000000045.xml",
+    "parallel_source": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210428024.htm",
+    "path": "/Law[1]/LawBody[1]/SupplProvision[57]/Article[4]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+    "revision": "129AC0000000089_20260624_508AC0000000045",
+    "sentence": "施行日前に旧民法第九百五十二条第一項の規定により相続財産の管理人が選任された場合における当該相続財産の管理人の選任の公告、相続債権者及び受遺者に対する請求の申出をすべき旨の公告及び催告、相続債権者及び受遺者に対する弁済並びにその弁済のための相続財産の換価、相続債権者及び受遺者の換価手続への参加、不当な弁済をした相続財産の管理人の責任、相続人の捜索の公告、公告期間内に申出をしなかった相続債権者及び受遺者の権利並びに相続人としての権利を主張する者がない場合における相続人、相続債権者及び受遺者の権利については、なお従前の例による。",
+    "sha256": "4bbaa55efa592c2529a30e2a1aa6b653d11da3b61341ccc235d7d99571e650b7",
+    "type": "bulk"
+  }
+}
