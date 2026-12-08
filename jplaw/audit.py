@@ -16,7 +16,7 @@ KINDS = {"MainProvision", "SupplProvision", "Preamble", "Part", "Chapter", "Sect
 SUBLEVELS = {f"Subitem{level}" for level in range(1, 11)}
 
 
-def independent(raw):
+def independent(raw, *, extra_kinds=()):
     parser = expat.ParserCreate()
     def reject_dtd(*_):
         raise ValueError("DTD")
@@ -47,7 +47,7 @@ def independent(raw):
         stack.append((name, path, Counter(), deleted, hidden, quoted))
         if name == "Sentence":
             collectors.append((len(stack), path, []))
-        if name in KINDS or name in SUBLEVELS or name.startswith(("Appdx", "SupplProvisionAppdx")):
+        if name in KINDS or name in extra_kinds or name in SUBLEVELS or name.startswith(("Appdx", "SupplProvisionAppdx")):
             nodes[path] = (name, attr.get("Num", ""), int(deleted), int(hidden), int(quoted))
 
     def chars(data):

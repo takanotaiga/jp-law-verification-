@@ -1,0 +1,2078 @@
+{
+  "bindings": {
+    "003575d261a831f3032e40ead60afcbe6af802a69bbe416e8db9f733e0fdcdde": {
+      "kind": "xml-item-present",
+      "source": [
+        "141AC0000000053_20250601_504AC0000000068",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[33]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          6,
+          26
+        ]
+      ],
+      "source_sha256": "1301fb1d7d78c0fb24b331461825ef8536666dcc5cc66a1e4389e1de325e3f5b",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[1]/Paragraph[1]/Item[8]",
+      "target_revision": "354AC0000000004_20250601_504AC0000000068",
+      "target_sha256": "2d1a258b15db9cc28a89542c9b7381086477a8f49f37ceaf16fff8eb321fd45b",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2025-06-01&response_format=xml"
+    },
+    "0051995a51d694cde764d985d634e498994794f72f3f52db9ef3080f54f371ae": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20220617_504AC0000000068",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "78a8420ef2d322e2a8215433dc3a8b0b3a9f2950541c8dafca7048ba7c635281",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20220525_504AC0000000048",
+      "target_sha256": "69bc70578df57aecae38841fe7e00aecac323dd88f3b95d9c28c369f7963153d",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2022-06-17&response_format=xml"
+    },
+    "019215a8d2c0b0204426a157f1786d871833b6c09a7cebebf044bcb907180754": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "b9b9f43df25b516e40f2121b95b0bff6eedd5db3eb5db9a7a6dcf76088fbfb8e",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20260521_505AC0000000063",
+      "target_sha256": "3f84374f08b4a18925c94ceac0d5371cc86916b488df221dc2845efe7e332b95",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2026-05-21&response_format=xml"
+    },
+    "0c6a3f6d00dcd6af10e0756c3d89ee1dc2b20013ae49c1a3046ba946c7959cdc": {
+      "kind": "xml-item-present",
+      "source": [
+        "129AC0000000089_20191211_501AC0000000071",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          42,
+          62
+        ]
+      ],
+      "source_sha256": "d9dc57e80936de5d66c6a8280009119233e8e882a0df2b77a5910d65e53e0140",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]",
+      "target_revision": "354AC0000000004_20190517_501AC0000000002",
+      "target_sha256": "e4a3006379f0e2178276dc42ee570ee9540d222d0f1c15651a8b8a6d96cb8756",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2019-12-11&response_format=xml"
+    },
+    "0d75bf6cc4cca3cfa81563b5978e0d8362f6e5085b4493d581343eb1649450e0": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20180609_430AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "88c533827f11d96d5c3669827689c090494f8e0f2a5662f708c136df00e4410b",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20170602_429AC0000000045",
+      "target_sha256": "231110936aba8f29cd1f075a9f7a33d67d7faab25c4baf1ada7b3f957f2202e8",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2018-06-09&response_format=xml"
+    },
+    "15d420fb2ffaf9d27e4abe8bc7f71f4d143f44a5073237f165a5f9b265827992": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20230614_505AC0000000053",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "aadaf8e3ff0973c047a4029c54b607495d0f28a2f747c344d8cab6581eac7406",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20230614_505AC0000000053",
+      "target_sha256": "2bd36bd9caff704d2be79257d4a7cbea62eec63d6aa8b121b61248d781861839",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2023-06-14&response_format=xml"
+    },
+    "16b6e1b627d3ab3ca2981a8cb708ee436544c14a8039fdf009484930db503526": {
+      "kind": "xml-item-present",
+      "source": [
+        "129AC0000000089_20200301_429AC0000000044",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          42,
+          62
+        ]
+      ],
+      "source_sha256": "4a2c3f2fe85d9495ecf67df2924b73948ca87de9ebe7870e6cf4d8214e9d6bcf",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]",
+      "target_revision": "354AC0000000004_20190517_501AC0000000002",
+      "target_sha256": "e4a3006379f0e2178276dc42ee570ee9540d222d0f1c15651a8b8a6d96cb8756",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2020-03-01&response_format=xml"
+    },
+    "192b50119aa8c6de510ab71a915196a00768636f1fb5d5502cc1e7d93f91264b": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20240401_505AC0000000034",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "e04ac331844c32c6df0005e81edf1a07f097d18a532c8af4a43a85eacebbdbaf",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20240401_506AC0000000008",
+      "target_sha256": "d977ad4a6003ef0974579d98988aada433672d8831ac4e63f55462e7921ffb1a",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2024-04-01&response_format=xml"
+    },
+    "19ee8ffe5bc95a36ec8563f0a4509b7ec102decfd9bf17cae6bed37d1f50d589": {
+      "kind": "xml-item-present",
+      "source": [
+        "129AC0000000089_20161013_428AC1000000027",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          42,
+          62
+        ]
+      ],
+      "source_sha256": "28481c489a0ff5aecf28837ad8b3d4cfbf692d1de306fa6c59a35a55275e52c6",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]",
+      "target_revision": "354AC0000000004_20161001_425AC0000000096",
+      "target_sha256": "eaf6d693915e04004cf7256c5a6e59a776dce2864c2a962a72c0a50cf4860cae",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004_20161001_425AC0000000096?response_format=xml"
+    },
+    "1b2da177944237e155d639884be5606da8a8b07cd197f333a61de4e14a9635ce": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20260401_506AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "c39ce1fff8848ef50e09fb919a2e47740245111de9f3151643806ce0ca84d513",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20260401_506AC0000000033",
+      "target_sha256": "75db6b22ed213b6b89b056b97dcce0198d675ef9ab26a751a17edc99746aba57",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2026-04-01&response_format=xml"
+    },
+    "244e868201e86c4ac6c8fb8f486628715bfbb04f348e61b2e86445bc5a679d59": {
+      "kind": "xml-item-present",
+      "source": [
+        "143AC0000000054_20180401_430AC0000000008",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          132,
+          151
+        ]
+      ],
+      "source_sha256": "8591619a2891daac0792992521baca14b723285144598082983d6613f395dfc0",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[1]",
+      "target_revision": "330AC0000000037_20180401_429AC0000000004",
+      "target_sha256": "91f0e9763bfe8a1443f1eb762309b1549af7b8d1ea0035782d9279c6fe9effbb",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000037?asof=2018-04-01&response_format=xml"
+    },
+    "261c12e60bd8f5c67ef3575f7928d9a62192bca50710f3ab176918630b0007ab": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "4f7995967e3ef960aedc5db8f868818726fd9715633a49baeb6ba99317d528bf",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20200401_502AC0000000008",
+      "target_sha256": "7adcae5af47f99a535bbf8a829bf6d25adce947c169c079751476e92e4c7b4c4",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2020-04-01&response_format=xml"
+    },
+    "279154c7f7717e95f2ebaa12e7c48a04d8b4e05189ee60f646f02bac0d84ad44": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20240301_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "ea83dbfdfd716850638a13ed56d25f21a4b46a6ad7a90bc534f41356db6b85bb",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20240301_504AC0000000048",
+      "target_sha256": "3a903c65e3c8e633b454fabb087d230f472b13a97626a79a9e5d6123caf4b575",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2024-03-01&response_format=xml"
+    },
+    "27d055ddb234b7ed39325b0874a491b918b4705dbe1eb2b9455835ad8bd42495": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20230614_505AC0000000053",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "aadaf8e3ff0973c047a4029c54b607495d0f28a2f747c344d8cab6581eac7406",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20230401_503AC0000000024",
+      "target_sha256": "ed16aa2ae935f5e26938614b5432a132f715b914561a4ed4a7bec266d1d87086",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2023-06-14&response_format=xml"
+    },
+    "2b814c1911b6fbb15e156e45d11fb32415c2457424346bb4dec68e626c8b5080": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20210428_503AC0000000024",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "76ee98ccbb6c86585b7701b76808a8570dcadc02158fc65b322c04e416294491",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2021-04-28&response_format=xml"
+    },
+    "2ba9274a20afcdcb06aa769940e3cb870c4695af374aa27582c1c83f6fc34042": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20251001_505AC0000000053",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "fd027b41831034124b025afbdd6edfee3074029861c5ecaa89b38562dca0391d",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20251001_505AC0000000053",
+      "target_sha256": "f8b1f5f397fd92e2359739b6fec159d7a5c5fdbdc57d10067cec3321efd72a9f",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2025-10-01&response_format=xml"
+    },
+    "2c415c018a8207560c84e7e960eb954b3bc61a71d1c66170cb4c7104de45fe2c": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20251001_505AC0000000053",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "fd027b41831034124b025afbdd6edfee3074029861c5ecaa89b38562dca0391d",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20251001_505AC0000000053",
+      "target_sha256": "4320e40ccebcda27eda77e69f5b125af50fad5dc00362b0aee4bc8a0b93e7ef5",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2025-10-01&response_format=xml"
+    },
+    "2c881446611e9a6c10205b9cb235d223cef9103e03c6757aaeae52c268534cc2": {
+      "kind": "xml-item-present",
+      "source": [
+        "138AC0000000053_20251001_505AC0000000053",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          66,
+          86
+        ]
+      ],
+      "source_sha256": "333413e4b37da2ffc6a39a16d96a86e7d67523651de4cf4b09e71ce8e09b84f8",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[1]/Paragraph[1]/Item[8]",
+      "target_revision": "354AC0000000004_20251001_505AC0000000053",
+      "target_sha256": "4320e40ccebcda27eda77e69f5b125af50fad5dc00362b0aee4bc8a0b93e7ef5",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2025-10-01&response_format=xml"
+    },
+    "37c49d9f7adbc8ef83f015ce81f0ec2e3ebae7d7ba9a48542bb202c80700bcfe": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20240524_506AC0000000038",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "30bb043fc29e65e8c64801147a69921c94888a7f2be5688c3c13cd07d3915f44",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20240401_505AC0000000063",
+      "target_sha256": "1a1ae56198a9a6d6c81e51e600bcef4cc9a7c52ff2d4bced15265b4cbaf8e60b",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2024-05-24&response_format=xml"
+    },
+    "3b13ee321227c29f76c445dd73372a1b6b1de7d857bf888672abb2371b73125a": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "b9b9f43df25b516e40f2121b95b0bff6eedd5db3eb5db9a7a6dcf76088fbfb8e",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20260521_505AC0000000053",
+      "target_sha256": "9084fcc52f7dcc805f44f17e5280d0055c65e9cb9926772948ae066c6656eaf0",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2026-05-21&response_format=xml"
+    },
+    "3cc4e58ceb38c9ce20396f46bc337e69571742af2036dfb46a0ec1977ebd60cf": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20250601_504AC0000000068",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "ba777a4374297fd8d89a8cfb18899b40b953d7b7f4bfd16dc3261038649444e3",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20250601_504AC0000000068",
+      "target_sha256": "708d16b0d03eb41fd848ed133f39c1755a1f0c09a9c09ed4324ee2a31481d64e",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2025-06-01&response_format=xml"
+    },
+    "4242d287f724f1b1799f58b54b5cd9f47361f5c5ce8f5e0390cf7a6eff1777ab": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20220525_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "80031b4da62f54d9f00f153d6680fb5646e1e6e044b929ee1a0aae5b4df0a49e",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20220525_504AC0000000048",
+      "target_sha256": "69bc70578df57aecae38841fe7e00aecac323dd88f3b95d9c28c369f7963153d",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2022-05-25&response_format=xml"
+    },
+    "431101ca5475c180846ebdb321f9a43294579d12d5ce0b50551145f5989bbbb9": {
+      "kind": "xml-item-present",
+      "source": [
+        "138AC0000000053_20250401_505AC0000000086",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          61,
+          81
+        ]
+      ],
+      "source_sha256": "38031a034fe6c43c913bee2283a8ddeddb27d493eac8f6740c70389bf2129a4b",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[1]/Paragraph[1]/Item[8]",
+      "target_revision": "354AC0000000004_20240524_506AC0000000033",
+      "target_sha256": "4128a8c1d96796b59ce021129e9a2e32b2dc1eb49b1a7afa01d31f553d1e0833",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2025-04-01&response_format=xml"
+    },
+    "455c72fa09d0df6ef61cd7d8d6a4acfad50c4cffc21e1e29cc3ae71c385f7a95": {
+      "kind": "xml-item-present",
+      "source": [
+        "138AC0000000053_20210519_503AC0000000037",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          61,
+          81
+        ]
+      ],
+      "source_sha256": "b070fc6ae6922b9aa510f630b40b41254dec5a51cc6249db985eb77f5e2cc483",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[1]/Paragraph[1]/Item[8]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2021-05-19&response_format=xml"
+    },
+    "45d06504e7cd4e038cc754a205c3c3be88c6d315236011f38a1dab9be41f827c": {
+      "kind": "xml-item-present",
+      "source": [
+        "143AC0000000054_20241001_506AC0000000009",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          132,
+          151
+        ]
+      ],
+      "source_sha256": "f9fe47ab4da50888faf4b26b7bb029f1646965f1d5fbd40dd02d1a6ca5d0e1e0",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[1]",
+      "target_revision": "330AC0000000037_20240401_506AC0000000008",
+      "target_sha256": "5ca6006feda1ea3763cd15554b51690c078dc167de671de2a91fa6d927b35eaf",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000037?asof=2024-10-01&response_format=xml"
+    },
+    "46341eccfbcc5645c5fdac3970f1c9e49a03a215a90bae7b93f5951261ad201f": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20240524_506AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "994073d6245fd0530123ec57cc233b4f1f27df39df80589bc2db544b6996f841",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20240524_506AC0000000033",
+      "target_sha256": "4128a8c1d96796b59ce021129e9a2e32b2dc1eb49b1a7afa01d31f553d1e0833",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2024-05-24&response_format=xml"
+    },
+    "492e1d4d247956bd0c95038f26f4ce631bce96b8dcd6715f9a90f0e8a1ea1153": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20201001_501AC0000000018",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "4c7df7ebc814f3e76a67062d16a1e19872d4873540e464621aa1cbeeb173d2d0",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20200929_502AC0000000012",
+      "target_sha256": "b40385068e9c9774458292a198ee205de24f3e110dab06abe1b4f0cc4496cd5d",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2020-10-01&response_format=xml"
+    },
+    "4bea8d09e68e0a03408013a441540a3e557115920eb0684dc843c2a2ae47f4c5": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20210301_501AC0000000071",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "78ec23d71c580ec42743039f7ecffeff4a4d863dee521b1b123fd5b142439e01",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20200929_502AC0000000012",
+      "target_sha256": "b40385068e9c9774458292a198ee205de24f3e110dab06abe1b4f0cc4496cd5d",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2021-03-01&response_format=xml"
+    },
+    "5237549c3cc29494446faebd84dea0894f1275be4a75c23b462d1cbeb6211c5c": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20240401_505AC0000000034",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "e04ac331844c32c6df0005e81edf1a07f097d18a532c8af4a43a85eacebbdbaf",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20240401_505AC0000000017",
+      "target_sha256": "ecea6b6c95371ac04e88107342125c461d60336efce24e5cf6255bd86ef52a40",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2024-04-01&response_format=xml"
+    },
+    "5a4d7b49cbc5bf75e323c59ed876afde4857f35f46a6fe8fc1e120707d1342e8": {
+      "kind": "xml-item-present",
+      "source": [
+        "141AC0000000053_20230614_505AC0000000053",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[33]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          6,
+          26
+        ]
+      ],
+      "source_sha256": "b88ee636cbaf249049a23d48c087751754339752f387f78bcee0035c6dfbf72a",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[1]/Paragraph[1]/Item[8]",
+      "target_revision": "354AC0000000004_20230614_505AC0000000053",
+      "target_sha256": "2bd36bd9caff704d2be79257d4a7cbea62eec63d6aa8b121b61248d781861839",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2023-06-14&response_format=xml"
+    },
+    "5b97e76f8fd7f46798bc86de2d3fa52c8e24ea01d17ccd2acd11df87685d349b": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20230401_503AC0000000024",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "203ab5cc8a689dccc30bb89f3b887dd5716f113aa1b01d8b3cbb7123cfbb0133",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20230401_503AC0000000024",
+      "target_sha256": "5e82032efe2fa4295c4bdc730710fba7e6783524b79458b69a9cd2ca9b3f205e",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2023-04-01&response_format=xml"
+    },
+    "5db27de2740524e949542f042ea88efe0d72db04d999a809f10b391156ce1a7b": {
+      "kind": "xml-item-present",
+      "source": [
+        "143AC0000000054_20250401_507AC0000000016",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          132,
+          151
+        ]
+      ],
+      "source_sha256": "e83629dee366304e02ddf8cfc76fe1822c543958f38305177f480765e1b1855c",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[1]",
+      "target_revision": "330AC0000000037_20250101_506AC0000000008",
+      "target_sha256": "7b9d8cb60873963b4cbcfaec722e84a58d0cd6042b7882e8448929a378c52110",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000037?asof=2025-04-01&response_format=xml"
+    },
+    "5de8cdcd00d994e724a2ee92a1d912b54352cbdc2e95ed0bed7b7c29fdbcf333": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "e5b32861e02638faae1bf1d867b623b6d3b9fa79c1188a400e5e235a1fdc2d32",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20200401_430AC0000000072",
+      "target_sha256": "078434059f6702861895fe2dbefa16934c7ae8d3350e699fc96a2f308558cc26",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2020-04-01&response_format=xml"
+    },
+    "5e2b88a756e8d3d4cf0d55da27a38362e25280e4bdba4f4a63228b9856b24e95": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20251001_505AC0000000053",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "fd027b41831034124b025afbdd6edfee3074029861c5ecaa89b38562dca0391d",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20250601_504AC0000000068",
+      "target_sha256": "708d16b0d03eb41fd848ed133f39c1755a1f0c09a9c09ed4324ee2a31481d64e",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2025-10-01&response_format=xml"
+    },
+    "5e950d90ee80871dda564b7bb4df70fef7c475f055a4d567d916506bbcec4a15": {
+      "kind": "xml-item-present",
+      "source": [
+        "143AC0000000054_20230401_505AC0000000006",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          132,
+          151
+        ]
+      ],
+      "source_sha256": "90c68e065d3015b934bad55c74ce7a852c628de93ebe126052d91b2ea1fb0a64",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[1]",
+      "target_revision": "330AC0000000037_20230401_505AC0000000003",
+      "target_sha256": "9d55b9fc6a2d1bcb80b7927dc2b850db70af0f0c6d1e5316f8096b4d2c2bdd29",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000037?asof=2023-04-01&response_format=xml"
+    },
+    "5f48fa01a6b726ec452d7d971d698bb574251ef170057b27fcdc3ea37bd6c6e5": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20250601_504AC0000000068",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "ba777a4374297fd8d89a8cfb18899b40b953d7b7f4bfd16dc3261038649444e3",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20250601_504AC0000000068",
+      "target_sha256": "2d1a258b15db9cc28a89542c9b7381086477a8f49f37ceaf16fff8eb321fd45b",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2025-06-01&response_format=xml"
+    },
+    "60ae21f5297c278a40849b85573c81f9b328107f6990a8a581084159fe4ecea3": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20170530_428AC0000000051",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "c847b54bdf47490b7027ede2c599ac08e9799b9216ed055424f5e99f7c0b1883",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20121001_424AC0000000030",
+      "target_sha256": "4e6e20f4f5140a81ade19c8466f4c75191ec674b31c800f8b9ff3cf53f621bb7",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2017-05-30&response_format=xml"
+    },
+    "60f338c38f3c91fe7cff61e78de1d8792f96a6f493177b32365394b3c351ea65": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20201001_501AC0000000003",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "095fce38178d61e3dc302ba891e75ac50b0e85b7d23f6ee256c912277043b3c6",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20201001_502AC0000000022",
+      "target_sha256": "3bc1ce6841491193c91e753f81be9ec4797f4c4d70799a53d7b345fffe907e61",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2020-10-01&response_format=xml"
+    },
+    "6231130e69b3be49f16ad5fbd8284e1a432577c3a72cb4197f510a77868a9b24": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20180530_430AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "fce0cc3926ef4887295f7b45313b4035aa192c80c60f51471b8a56009e44bdb0",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20170602_429AC0000000045",
+      "target_sha256": "231110936aba8f29cd1f075a9f7a33d67d7faab25c4baf1ada7b3f957f2202e8",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2018-05-30&response_format=xml"
+    },
+    "642037f1e194c423a627d58d575caf6e9931f65abc8da3454ca836fcd7a8bef1": {
+      "kind": "xml-item-present",
+      "source": [
+        "129AC0000000089_20180620_430AC0000000059",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          42,
+          62
+        ]
+      ],
+      "source_sha256": "2665b32f01bc4fad15dc0d2056f6a31664c5007ed19b42d54fa00145066d03e9",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]",
+      "target_revision": "354AC0000000004_20180525_430AC0000000029",
+      "target_sha256": "acb28087682a2b4133ec776800998dbe4cc57c90cb29bfc989297056411fbc3e",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2018-06-20&response_format=xml"
+    },
+    "696a01cfa1d368adfa024267d82e11ecee45faebf4e463a9073002d85a155626": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20230703_505AC0000000051",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "d8512e302844ced2ed883edaf12528d464f349699fb1388d78e93321d2a6d47f",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20230606_505AC0000000028",
+      "target_sha256": "5d5807a651b0ca24a3bd76e875973fc7dfba74e227944605408add2df49194aa",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2023-07-03&response_format=xml"
+    },
+    "6a8498f159569bfadb3701fc09c42121a1455b4e54be00deab3326d3f22d164b": {
+      "kind": "xml-item-present",
+      "source": [
+        "129AC0000000089_20190701_430AC0000000072",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          42,
+          62
+        ]
+      ],
+      "source_sha256": "4c746c62e67e5f7dc67b95e444a8f52113392c14049752f50028540f4493727a",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]",
+      "target_revision": "354AC0000000004_20190517_501AC0000000002",
+      "target_sha256": "e4a3006379f0e2178276dc42ee570ee9540d222d0f1c15651a8b8a6d96cb8756",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2019-07-01&response_format=xml"
+    },
+    "6bcde34d850645c1187ffd4ced5f0092660f95b87a08da0530ae444857ecff08": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20191211_501AC0000000071",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "93bfee8d580b69cfd20bdf1dcb7efa00509de5b13a7791d715bded2b3c9152df",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20191211_501AC0000000071",
+      "target_sha256": "c7896cc1df743cb562c7112cdc5cd9911de1e31a429bf868ecb7d8aae147348c",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2019-12-11&response_format=xml"
+    },
+    "6ef9b47b5a9c0d238346cb227cf4a51ceff70f850f752bfc74100146768cc24b": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20190517_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "52df28262855f732899964d140897775f60e80ff74ec3d9dc402476aeca30de3",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20190401_431AC0000000006",
+      "target_sha256": "75e8ff1eec20cd40c18bfd24d484231a210fde265f46f8c3680f255ea0da0ab6",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2019-05-17&response_format=xml"
+    },
+    "70ffb2df87ce80aba47e87b5bcc98687e9dd8d89622d054ff2772b6e7898443c": {
+      "kind": "xml-item-present",
+      "source": [
+        "129AC0000000089_20190517_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          42,
+          62
+        ]
+      ],
+      "source_sha256": "d20cdf1b399ca0055883d7fc2e4401c3860e0287ff9bc9fa5c79c99e9d10adb6",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]",
+      "target_revision": "354AC0000000004_20190517_501AC0000000002",
+      "target_sha256": "e4a3006379f0e2178276dc42ee570ee9540d222d0f1c15651a8b8a6d96cb8756",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2019-05-17&response_format=xml"
+    },
+    "718a4eb75484b6a9b25470d3aabdbb138b1d9fc6d62d011ebbec6a376e6c4123": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20220617_504AC0000000068",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "741e4efd432247d6f24c756e80d33702f0514a545fe503576791007c73e91112",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20220617_504AC0000000068",
+      "target_sha256": "af6b0b9fa95c3024d5bc240bf5a775124a194450b9704d4cd17ad0be3916d97a",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2022-06-17&response_format=xml"
+    },
+    "746496ef4b93058da63efb32cb4a0604125ddc4e5e2468c3f35d66806b6e6e0a": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20210428_503AC0000000024",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "76ee98ccbb6c86585b7701b76808a8570dcadc02158fc65b322c04e416294491",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20210401_503AC0000000011",
+      "target_sha256": "e6662a31c3b69daf39a96faf0aabace1172bc170d3d3b3cee107142a4b6a309d",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2021-04-28&response_format=xml"
+    },
+    "74706c6b7a3c4dc00066d5fba38182813fd75c56f2938de748fae38b94575eb7": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20201001_501AC0000000018",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "4c7df7ebc814f3e76a67062d16a1e19872d4873540e464621aa1cbeeb173d2d0",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2020-10-01&response_format=xml"
+    },
+    "7472f57a949a44d8b061c8ab596082504032b5d27d85173460556a8f8938ee1f": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "b9b9f43df25b516e40f2121b95b0bff6eedd5db3eb5db9a7a6dcf76088fbfb8e",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20260521_505AC0000000003",
+      "target_sha256": "9b84656d1c270c265fb458b2fb74142b91b274fa706307bd263576916d0eef2a",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2026-05-21&response_format=xml"
+    },
+    "7d27360659dad4ffe1e3d26288a144a47e421ab6eb9bc908916c41140be9b696": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20240524_506AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "994073d6245fd0530123ec57cc233b4f1f27df39df80589bc2db544b6996f841",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20240401_505AC0000000063",
+      "target_sha256": "1a1ae56198a9a6d6c81e51e600bcef4cc9a7c52ff2d4bced15265b4cbaf8e60b",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2024-05-24&response_format=xml"
+    },
+    "7e2beabb7498ed6c85e56796ea0dddbc3be33ec4c43c21013bf08b8f6ce18432": {
+      "kind": "xml-item-present",
+      "source": [
+        "129AC0000000089_20170602_429AC0000000044",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          42,
+          62
+        ]
+      ],
+      "source_sha256": "0c8f07dcd3c6211f9878b914dce3884af62623ae5f0eef465f6cd1073cc12209",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]",
+      "target_revision": "354AC0000000004_20170602_429AC0000000045",
+      "target_sha256": "52bb143663bc99a7b45a14b7695fdfaeb161a4e0d779459db8cffb15920491b7",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2017-06-02&response_format=xml"
+    },
+    "7f03656623fcab6973e27d1085899079dec4acdc48e1fd8c62c7d591e2e06a39": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20210301_501AC0000000071",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "78ec23d71c580ec42743039f7ecffeff4a4d863dee521b1b123fd5b142439e01",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20200401_502AC0000000008",
+      "target_sha256": "7adcae5af47f99a535bbf8a829bf6d25adce947c169c079751476e92e4c7b4c4",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2021-03-01&response_format=xml"
+    },
+    "8203594c097c2a63a6bab1ac9bffef214a41824ffdf812e55c2ea38a50a76aca": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "0154058ee83d338d873a4f6794a2c500bc59ccaeee07352aed5ce61097220347",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20170602_429AC0000000045",
+      "target_sha256": "52bb143663bc99a7b45a14b7695fdfaeb161a4e0d779459db8cffb15920491b7",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2017-06-02&response_format=xml"
+    },
+    "834d34fdacdf7edd9c1cb8581f6465132f9c896befd53aa74a09c8ba41870a44": {
+      "kind": "xml-item-present",
+      "source": [
+        "143AC0000000054_20240401_506AC0000000009",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          132,
+          151
+        ]
+      ],
+      "source_sha256": "a7107d125762040fdff8293fcbfae80cd9fa91fdaa44d6fdb5a8b01de9add566",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[1]",
+      "target_revision": "330AC0000000037_20240401_506AC0000000008",
+      "target_sha256": "5ca6006feda1ea3763cd15554b51690c078dc167de671de2a91fa6d927b35eaf",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000037?asof=2024-04-01&response_format=xml"
+    },
+    "83d1c8d9538d411477df9eed53cd9228af3be8c573f4ce9307778b63b119b9b6": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20190517_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "52df28262855f732899964d140897775f60e80ff74ec3d9dc402476aeca30de3",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20190517_501AC0000000002",
+      "target_sha256": "e4a3006379f0e2178276dc42ee570ee9540d222d0f1c15651a8b8a6d96cb8756",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2019-05-17&response_format=xml"
+    },
+    "869937e9adc4096af5d76f2e62fd1c662c60b425a06c3615f59b8ac827258c90": {
+      "kind": "xml-item-present",
+      "source": [
+        "141AC0000000053_20230401_503AC0000000061",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[33]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          6,
+          26
+        ]
+      ],
+      "source_sha256": "723f6f8f1580187870d24f2543bbfce3a93461df3a15360a29a57867ada5a195",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[1]/Paragraph[1]/Item[8]",
+      "target_revision": "354AC0000000004_20230220_504AC0000000048",
+      "target_sha256": "bb1af634a3c71499b0f211ff7cf6c33f9107f6f31177964ecc0b595c53b8f7bb",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2023-04-01&response_format=xml"
+    },
+    "8789c124c5d9a0880b5f2899ff2afc9eff4036f69f2d25c866a109b8d744d1a6": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20240101_505AC0000000051",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "bc4e5b3b721c0cd2d2712eb295ac7847ec9fad7f85feb287e6625b7fd5ba9814",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20231115_505AC0000000028",
+      "target_sha256": "048a9da67cfc14667586bd5c149b98483d6ef9c838c20a951c0e70e5aff68502",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2024-01-01&response_format=xml"
+    },
+    "87a7c77e564acdc6b051916d95e6ca0cc6947146ae935a69a7510dd51015312c": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20220617_504AC0000000068",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "741e4efd432247d6f24c756e80d33702f0514a545fe503576791007c73e91112",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20220617_504AC0000000068",
+      "target_sha256": "d464558a9ef50eb2ec6ced24cb0fa8606b2a073494f61802ac12f8da6e5e031f",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2022-06-17&response_format=xml"
+    },
+    "89cc0e411f8451bc4844f8f04f17a5c53ab30c7082f8c4c4a0e50984d0ac61ab": {
+      "kind": "xml-item-present",
+      "source": [
+        "211AC0000000070_20170401_427AC0000000031",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          40,
+          58
+        ]
+      ],
+      "source_sha256": "ce633df7c49779d737573896f34039991d562edd7c152dab42d5de3da6d73327",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[1]",
+      "target_revision": "403AC0000000076_20170401_429AC0000000014",
+      "target_sha256": "b6090a1626c7db825803391ac2a02a2adf8a4642e005945be5b2a094a00cf20a",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/403AC0000000076?asof=2017-04-01&response_format=xml"
+    },
+    "8a00d568a1342e379e9d1a7fa9b3deb32b046ffed223418a1789f29f81aec878": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "e5b32861e02638faae1bf1d867b623b6d3b9fa79c1188a400e5e235a1fdc2d32",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2020-04-01&response_format=xml"
+    },
+    "8b19c7080049e087f7015138cf5c35fafe00d1c57cb19064abdf5d40e8a1caa5": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20240524_506AC0000000038",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "30bb043fc29e65e8c64801147a69921c94888a7f2be5688c3c13cd07d3915f44",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20240401_506AC0000000008",
+      "target_sha256": "d977ad4a6003ef0974579d98988aada433672d8831ac4e63f55462e7921ffb1a",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2024-05-24&response_format=xml"
+    },
+    "8c8b50aa961dd176213e81e8e3897542953a55bb12e53936005913bf21e6e376": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20181230_428AC0000000108",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "8a74cfbd120fa3f542f219a24c5ac94b969c652700bf219feb0d360ee3cdc988",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20170602_429AC0000000045",
+      "target_sha256": "231110936aba8f29cd1f075a9f7a33d67d7faab25c4baf1ada7b3f957f2202e8",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2018-12-30&response_format=xml"
+    },
+    "8d7e73e7706b2ab78542e04f2973924edd96a3c613366c938408df9c8f165e7c": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20190401_430AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "c019e7ff0c2185149e98efd4b26272bcfcf2f35f15fcd88050218a65fc3c4ead",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20170602_429AC0000000045",
+      "target_sha256": "231110936aba8f29cd1f075a9f7a33d67d7faab25c4baf1ada7b3f957f2202e8",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2019-04-01&response_format=xml"
+    },
+    "937b9e43d548b0a02e658a08ec9d6996b094149b707b00578b6980a436c07bc6": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20200401_501AC0000000031",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "0267e4860a8672da2e6cbec14c3710bb9ec5773a70951de192e1bf58ea819f1d",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20200401_502AC0000000008",
+      "target_sha256": "7adcae5af47f99a535bbf8a829bf6d25adce947c169c079751476e92e4c7b4c4",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2020-04-01&response_format=xml"
+    },
+    "9498e5115955f597741348795ccd3d3ee9531df3865b79605532140f13f13348": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "0154058ee83d338d873a4f6794a2c500bc59ccaeee07352aed5ce61097220347",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20170602_429AC0000000045",
+      "target_sha256": "4e37c0fa2565a8342d1e159a97a09eb727d503215c819b4f1ca06094d01b92b8",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2017-06-02&response_format=xml"
+    },
+    "960de1abd1efdd29aa716a708514efcde4b0375c2cf7646fc63927602496bef5": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20200401_501AC0000000031",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "0267e4860a8672da2e6cbec14c3710bb9ec5773a70951de192e1bf58ea819f1d",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20200401_430AC0000000072",
+      "target_sha256": "078434059f6702861895fe2dbefa16934c7ae8d3350e699fc96a2f308558cc26",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2020-04-01&response_format=xml"
+    },
+    "9688c9b3fd87c0830bc7af25a9030770abf8de0a4ad2fd7065be680d086a5c15": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "4f7995967e3ef960aedc5db8f868818726fd9715633a49baeb6ba99317d528bf",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2020-04-01&response_format=xml"
+    },
+    "9d71b3f55ba0fe4b4ef6d6074dede72106c4366cc64f77cf33137e5d7345e970": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "e5b32861e02638faae1bf1d867b623b6d3b9fa79c1188a400e5e235a1fdc2d32",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20200401_502AC0000000008",
+      "target_sha256": "7adcae5af47f99a535bbf8a829bf6d25adce947c169c079751476e92e4c7b4c4",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2020-04-01&response_format=xml"
+    },
+    "9f2c00d5285b5bdb2682034eb16f08b63e9ef4107d1f6c0768f412453acc6e47": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20210428_503AC0000000024",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "c2f5330bbd395ffc6d2ca2425d91dc3790118e0bb194094811917f62f97ba41f",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20210428_503AC0000000024",
+      "target_sha256": "c0ca8e3fe41aaeb5be9c4f9659cc422b9d01d0e8e66e315f82ee878551671979",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2021-04-28&response_format=xml"
+    },
+    "a12b1259f231d756392cfd6960e5613e22e2e157a7b39d5a9804917f1bccf2f1": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20260401_506AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "c39ce1fff8848ef50e09fb919a2e47740245111de9f3151643806ce0ca84d513",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20260401_506AC0000000030",
+      "target_sha256": "2e5373221f943ea90510e2a45aaed01b324707f944dc5e045e958686cc2bcce7",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2026-04-01&response_format=xml"
+    },
+    "a4ed341115384f7b1da20b163cc244b4ab3bc33b588f154e641d6d05c1797b36": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20201001_501AC0000000018",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "4c7df7ebc814f3e76a67062d16a1e19872d4873540e464621aa1cbeeb173d2d0",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20200401_502AC0000000008",
+      "target_sha256": "7adcae5af47f99a535bbf8a829bf6d25adce947c169c079751476e92e4c7b4c4",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2020-10-01&response_format=xml"
+    },
+    "a8d69849d157389bb56f774687d306b5715e7778c277e2428a4e530995f9d00c": {
+      "kind": "xml-item-present",
+      "source": [
+        "129AC0000000089_20190113_430AC0000000072",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          42,
+          62
+        ]
+      ],
+      "source_sha256": "9c33dcdaeab70460a7bab6fc6330d4917e58d7358d688bf588c2975f389e693f",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]",
+      "target_revision": "354AC0000000004_20180525_430AC0000000029",
+      "target_sha256": "acb28087682a2b4133ec776800998dbe4cc57c90cb29bfc989297056411fbc3e",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2019-01-13&response_format=xml"
+    },
+    "a99b8c29eaff54daa5e5b70f4e5c2494edbd1a2e8268a6062a7af449caa5c37f": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20230401_503AC0000000024",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "63eca8fa26f77f79f429cf553d895fee3cde0060fabd870dce8dacdfc905e240",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20230401_503AC0000000024",
+      "target_sha256": "ed16aa2ae935f5e26938614b5432a132f715b914561a4ed4a7bec266d1d87086",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2023-04-01&response_format=xml"
+    },
+    "ab191eee664b9975b7f667bddc0aacd86ca5f2306ce8e64592e14225f149c201": {
+      "kind": "xml-item-present",
+      "source": [
+        "143AC0000000054_20220401_504AC0000000005",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          132,
+          151
+        ]
+      ],
+      "source_sha256": "66d64c230aeea35dbe9517c2f221deb251fcbdae58111a53e2218773d3613076",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[1]",
+      "target_revision": "330AC0000000037_20220401_504AC0000000004",
+      "target_sha256": "7dfc287c6366f28f57f6059fc44abe4b506463a80b48e8f79a15c4b5b78395d7",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000037?asof=2022-04-01&response_format=xml"
+    },
+    "ac58f7b918639280eed6b2e69857bfeca98e33365e15c09a935496279a9e783e": {
+      "kind": "xml-item-present",
+      "source": [
+        "129AC0000000089_20180401_429AC0000000044",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          42,
+          62
+        ]
+      ],
+      "source_sha256": "e43e2f103e9edd904d619e28b00c67ad63137e57c0cf794c8a5cee1ffb2e98c3",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]",
+      "target_revision": "354AC0000000004_20170602_429AC0000000045",
+      "target_sha256": "52bb143663bc99a7b45a14b7695fdfaeb161a4e0d779459db8cffb15920491b7",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2018-04-01&response_format=xml"
+    },
+    "acb48dc4cbc3eaa1adb52141a58d19a9e2d579e89c489a7fdc2d486450ce9551": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20220401_503AC0000000037",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "3b5ff60adf4caa0bcb7bbb781be9fb381311120e8363fb79305115b59114b33c",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20210428_503AC0000000024",
+      "target_sha256": "c0ca8e3fe41aaeb5be9c4f9659cc422b9d01d0e8e66e315f82ee878551671979",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2022-04-01&response_format=xml"
+    },
+    "ad04a5f9be8cf36a4731af1e9e05ac9c369117819f7569a71723935489360f5d": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20230614_505AC0000000053",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "aadaf8e3ff0973c047a4029c54b607495d0f28a2f747c344d8cab6581eac7406",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20230614_505AC0000000053",
+      "target_sha256": "dd5062a7c9d3a3622ea73e122c7c5270ceb121b7a40f8f512753cdd0d98624ba",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2023-06-14&response_format=xml"
+    },
+    "adf0d0bebe808ef721a9d36ff0ea5b5de9c9cd4dfa5e158075e61810524624e5": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20260401_506AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "c39ce1fff8848ef50e09fb919a2e47740245111de9f3151643806ce0ca84d513",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20260401_508AC0000000012",
+      "target_sha256": "fa3140666dd0fbe4473c5a64597c778c229b404265c35d1196c4408b9b4e1f11",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2026-04-01&response_format=xml"
+    },
+    "af0f7e09a76902d5dd6310cf3b7778237fcbb499266ec7c8cf29428c51b9a79f": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20250601_504AC0000000068",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "ba777a4374297fd8d89a8cfb18899b40b953d7b7f4bfd16dc3261038649444e3",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20250601_504AC0000000068",
+      "target_sha256": "c8e40cc23489aec0c64506e92d8e9c8d316bd541ebc202153e9e02d2f2d22457",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2025-06-01&response_format=xml"
+    },
+    "af24d331814a18ba9fc3e9f5b03cdbf2c47ee6160c93d95a260c8dfff828b056": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20161216_428AC0000000108",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "3b85ff4f5c8c19517e5142f6a2a5523ecc938756fea956ce32304cefe312a48d",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20121001_424AC0000000030",
+      "target_sha256": "4e6e20f4f5140a81ade19c8466f4c75191ec674b31c800f8b9ff3cf53f621bb7",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109_20121001_424AC0000000030?response_format=xml"
+    },
+    "b2c85b037b7c903ace0f3c471aa4947797929ed86974cbb78e6ce69ebf2a0409": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20220617_504AC0000000068",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "741e4efd432247d6f24c756e80d33702f0514a545fe503576791007c73e91112",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20220617_504AC0000000068",
+      "target_sha256": "1907e239398cde66256f1aa4dced556a6c1e756357d875f1edba60a90b409fdb",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2022-06-17&response_format=xml"
+    },
+    "b4138722ba3606d5d5b2b2056b0b81326543b875785c4ed1b57aea0192f77f12": {
+      "kind": "xml-item-present",
+      "source": [
+        "143AC0000000054_20260401_508AC0000000005",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          132,
+          151
+        ]
+      ],
+      "source_sha256": "1cfa18a569a36aeaab333709a0435282fb3ed62729a22bcfdeb007f43e123c09",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[1]",
+      "target_revision": "330AC0000000037_20260401_508AC0000000012",
+      "target_sha256": "143f0540c2763040d0fc86c1f718eb01dd5818c335f96857beaa1c2c5caa6b2a",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000037?asof=2026-04-01&response_format=xml"
+    },
+    "b457ab41b0029037d7a286db7504813625773956bea88fd175548476b4da30fb": {
+      "kind": "xml-item-present",
+      "source": [
+        "143AC0000000054_20190401_431AC0000000011",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          132,
+          151
+        ]
+      ],
+      "source_sha256": "47826c38cc269b0aba3e54b72ca50cdd0fa16ada5e8bf75cbc1d3bb05972809a",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[1]",
+      "target_revision": "330AC0000000037_20181230_428AC0000000108",
+      "target_sha256": "75297b849fffe98835c1be2ac966e53769d5bbdf4b3c56051823ec9df5ebfea1",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000037?asof=2019-04-01&response_format=xml"
+    },
+    "b59a6a46939bb1e11f82de636cc17153365e39c1675f0ac3a953f53737f5a8e1": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "930d0050bc2a974481d689367709c70d453141a26995ac745fa288a305b61a0d",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20260521_507AC0000000039",
+      "target_sha256": "75e94fb8e87253c8e25b89d15a2066541f835f2274d074e57b5807ee08fa02d9",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2026-05-21&response_format=xml"
+    },
+    "b5f397eb14e4a8eda199235b2ca2f52f674d63ce49d8eed6d3025077ed679059": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20241118_506AC0000000038",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "6c5f1f5b2b348568e93b0b7a1cf5533c4676387a78393abbf5349c492b23cbc0",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20240524_506AC0000000033",
+      "target_sha256": "4128a8c1d96796b59ce021129e9a2e32b2dc1eb49b1a7afa01d31f553d1e0833",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2024-11-18&response_format=xml"
+    },
+    "b693e1288f0e82e19c14849f23090b05d2de94682e441a31f9c4c339bb83a928": {
+      "kind": "xml-item-present",
+      "source": [
+        "143AC0000000054_20210401_503AC0000000012",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          132,
+          151
+        ]
+      ],
+      "source_sha256": "3b77bd156335f3a50e6a749d6b83a22a0454faea34401fdddf036541e1f341a4",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[1]",
+      "target_revision": "330AC0000000037_20181230_428AC0000000108",
+      "target_sha256": "75297b849fffe98835c1be2ac966e53769d5bbdf4b3c56051823ec9df5ebfea1",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000037?asof=2021-04-01&response_format=xml"
+    },
+    "ba1076cfc91accab1b9a33241c24ddefec33374cdd436e4f1302d4b652a17707": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20250601_504AC0000000068",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "ec783aa1268adafedf9ef0f5ed48fba0eefc76c572f406f97719b908066080d3",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20250523_507AC0000000039",
+      "target_sha256": "611f896ea6badeb6950a95b8a31640c76a62174ebe6e67dfe31943677dead437",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2025-06-01&response_format=xml"
+    },
+    "bc05097766f4be8a226193ec73ff3e03fc2b2dcbcf873e0fe9b49ca8a2b7ad4b": {
+      "kind": "xml-item-present",
+      "source": [
+        "138AC0000000053_20230614_505AC0000000053",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          61,
+          81
+        ]
+      ],
+      "source_sha256": "cf6c1472752e4c3ad3c3eb7cf02ef99c2f2361c5936dec00757e923c22a50e62",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[1]/Paragraph[1]/Item[8]",
+      "target_revision": "354AC0000000004_20230614_505AC0000000053",
+      "target_sha256": "2bd36bd9caff704d2be79257d4a7cbea62eec63d6aa8b121b61248d781861839",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2023-06-14&response_format=xml"
+    },
+    "bdab734fe3481415a70018f86a84b42df37d2cd8778eddfd2eba472bb978b989": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "acda45674945079ed12c6e001539b851b8948dd3a56208601369a78d5bde307f",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20170602_429AC0000000045",
+      "target_sha256": "231110936aba8f29cd1f075a9f7a33d67d7faab25c4baf1ada7b3f957f2202e8",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2017-06-02&response_format=xml"
+    },
+    "beed6f079395a6aa5b4320aae73a43c192d075ffdb36ea4384ef893ba69acbbe": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20200401_501AC0000000031",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "0267e4860a8672da2e6cbec14c3710bb9ec5773a70951de192e1bf58ea819f1d",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2020-04-01&response_format=xml"
+    },
+    "c0911905ef3fe15c7aca510dd7ca31845406b2435077ce6bc5b254fce34c60e9": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20220525_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "ed1548c35c4994e703ea38bfa6d627c015b26cbae0d500ecc6cf634de90a4736",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20220401_504AC0000000004",
+      "target_sha256": "8fc618d95852d4c03e37f75a43d9b3c0ab765a62a890ea2d90959997ca86c2cf",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2022-05-25&response_format=xml"
+    },
+    "c4d1fed798c82f8873309d5c7065b8b07f6dd01b1fceec043139da5719719d84": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20210301_501AC0000000071",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "78ec23d71c580ec42743039f7ecffeff4a4d863dee521b1b123fd5b142439e01",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2021-03-01&response_format=xml"
+    },
+    "c5319c7a075877a6fe0860cd905966ddccd57ad4e75f55fe97f4060202a7af3b": {
+      "kind": "xml-item-present",
+      "source": [
+        "138AC0000000053_20220401_503AC0000000037",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          61,
+          81
+        ]
+      ],
+      "source_sha256": "5cdd55e8dfcb68bc1c6d05bfd628cfdd66515c433bb96a00ef447f5b903093e8",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[1]/Paragraph[1]/Item[8]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2022-04-01&response_format=xml"
+    },
+    "c7453c82d8348c2493e399d8e55f5759e3719f270e31086481e32c58017fc36c": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20200401_501AC0000000003",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "f0845238527f18a055d25d71abdd0e44f30cc7ae0c653ce32b4a86b86d3c6660",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20200401_429AC0000000045",
+      "target_sha256": "c227345c47dee7e39e746b56960c050b98ab3989ef789e05015f213db5f85ec4",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2020-04-01&response_format=xml"
+    },
+    "c8db1af5f7119d1cc47e16b41248d14e4cbf0c6b2dd9fd3d3c6e7b49f325b912": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20240524_506AC0000000038",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "30bb043fc29e65e8c64801147a69921c94888a7f2be5688c3c13cd07d3915f44",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20240524_506AC0000000033",
+      "target_sha256": "4128a8c1d96796b59ce021129e9a2e32b2dc1eb49b1a7afa01d31f553d1e0833",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2024-05-24&response_format=xml"
+    },
+    "c8e2097f936f0980c04c615d230282e54882e90b05350147ef4ed7dba5fc84df": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20210521_503AC0000000042",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "101b8a65b6e5ba2722e49a7b2e3f6c67ab5d03ec36a6d514e8ef1232a9eccc1a",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20210428_503AC0000000024",
+      "target_sha256": "c0ca8e3fe41aaeb5be9c4f9659cc422b9d01d0e8e66e315f82ee878551671979",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2021-05-21&response_format=xml"
+    },
+    "c9a4940cf21ae4360cb0fd7dcd535f5b907525ae4ce68f77757d4880de62e3fb": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20190517_501AC0000000003",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "9f6fcbe7e022585d1fa3b528d3a40c95c370c9f5782467c706ea36e38a927f5d",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20170602_429AC0000000045",
+      "target_sha256": "231110936aba8f29cd1f075a9f7a33d67d7faab25c4baf1ada7b3f957f2202e8",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2019-05-17&response_format=xml"
+    },
+    "ca28942c14a0f66f6aff6be09bc34d341240d06bfcec1b55184574f8e6d78d06": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20210621_503AC0000000042",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "f7296554b9c651ed10526b258781cf3883ec9a8fa55dd16abf3fc0d7e1acca67",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20210428_503AC0000000024",
+      "target_sha256": "c0ca8e3fe41aaeb5be9c4f9659cc422b9d01d0e8e66e315f82ee878551671979",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2021-06-21&response_format=xml"
+    },
+    "cb652b9ab492b4e74d6374a531e3530256f78a6f506fbac371cfa3c96e5c2058": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20211001_503AC0000000042",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "199569495e6e6a637119747892ac922597fd75687a1a260fba8bac0874126a76",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20210428_503AC0000000024",
+      "target_sha256": "c0ca8e3fe41aaeb5be9c4f9659cc422b9d01d0e8e66e315f82ee878551671979",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2021-10-01&response_format=xml"
+    },
+    "cc155b88e90031f8d14b73a0e73eca5c9793eff31383ec5709668b6fa74ce2fa": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20230401_503AC0000000042",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "893ae65576418ec9aa19a65f91ce0d47318ecafbc1fd8678914eed983cbcbf49",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20230401_503AC0000000024",
+      "target_sha256": "5e82032efe2fa4295c4bdc730710fba7e6783524b79458b69a9cd2ca9b3f205e",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2023-04-01&response_format=xml"
+    },
+    "ceed74b8af4d0390d94aa3fc7b8879abe128c2e8ec06fdfe40f59140eb47e7cd": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20240301_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "ea83dbfdfd716850638a13ed56d25f21a4b46a6ad7a90bc534f41356db6b85bb",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20230616_505AC0000000063",
+      "target_sha256": "f0d5d9e4f4ca900b76b24e7578a7e11a635be67fef49aa044d3cc6a6b7c800f7",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2024-03-01&response_format=xml"
+    },
+    "cf8de0e40974e5b5c9549037aed269dafbdf6d959685d983812d79bac50ecb46": {
+      "kind": "xml-item-present",
+      "source": [
+        "143AC0000000054_20170401_429AC0000000013",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          132,
+          151
+        ]
+      ],
+      "source_sha256": "d8c22238ce8229785f3c6ab87bb516eb1ce8a3c3c04c75ae113850b389c99fa4",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[1]",
+      "target_revision": "330AC0000000037_20170401_429AC0000000004",
+      "target_sha256": "cfa85289452f02c308b894bf82283c7cc63445e8d5f443d97feb67b6ce834f66",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000037?asof=2017-04-01&response_format=xml"
+    },
+    "cfd45828e26e256960e26f027e9a81c51391a6fee1ea4f4146682d2fb17c6530": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20240301_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "ea83dbfdfd716850638a13ed56d25f21a4b46a6ad7a90bc534f41356db6b85bb",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20240101_505AC0000000003",
+      "target_sha256": "3c3d77541fbaf43d53802da89687d1539a801eb18138cfff9d2d6caf4a201215",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2024-03-01&response_format=xml"
+    },
+    "d018b0ef7dd7a2751a9a2a47ffb7aaea0ffa83b3d37a48b0a6c1ba125484fac0": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20230401_503AC0000000024",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "63eca8fa26f77f79f429cf553d895fee3cde0060fabd870dce8dacdfc905e240",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20230401_505AC0000000003",
+      "target_sha256": "e831deea1f444e8c3e349d344adc8a3971f551a091cf1f65904bbc8011ec2d97",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2023-04-01&response_format=xml"
+    },
+    "d8f3820757f81d4e88b8f390b409e68d63d0f1654634a49547a3a5399b7de5a5": {
+      "kind": "xml-item-present",
+      "source": [
+        "141AC0000000053_20220617_504AC0000000068",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[33]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          6,
+          26
+        ]
+      ],
+      "source_sha256": "543ba6d7e83a975e75c55fb8268dced8eac79500a57a4b138597fd8316ca3e47",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[1]/Paragraph[1]/Item[8]",
+      "target_revision": "354AC0000000004_20220617_504AC0000000068",
+      "target_sha256": "1907e239398cde66256f1aa4dced556a6c1e756357d875f1edba60a90b409fdb",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2022-06-17&response_format=xml"
+    },
+    "d91dbcd1e6d339918bc19530057ea98dd42b23503c8250890ad6f20da111d5fa": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20220401_503AC0000000042",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "49bfcf645485c4c99093c604da4435aa08196da034787023ba55fbcb5e21c528",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20210428_503AC0000000024",
+      "target_sha256": "c0ca8e3fe41aaeb5be9c4f9659cc422b9d01d0e8e66e315f82ee878551671979",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2022-04-01&response_format=xml"
+    },
+    "d98e94f113d4609fdc8605bc23ecd5bda82d5c8b9db56c4d8faec72be2230e8f": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20191211_501AC0000000071",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "93bfee8d580b69cfd20bdf1dcb7efa00509de5b13a7791d715bded2b3c9152df",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20190517_501AC0000000002",
+      "target_sha256": "e4a3006379f0e2178276dc42ee570ee9540d222d0f1c15651a8b8a6d96cb8756",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2019-12-11&response_format=xml"
+    },
+    "da60e4b013f1bf5926bb54d66820c1e22f319e4205b9e63f9901c1a0f2e1d017": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20210519_503AC0000000037",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "437fb34dd3ef69b0bd259055ba245e9a18f63ba235864198fe4eddbe5ae30c83",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20210428_503AC0000000024",
+      "target_sha256": "c0ca8e3fe41aaeb5be9c4f9659cc422b9d01d0e8e66e315f82ee878551671979",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2021-05-19&response_format=xml"
+    },
+    "dcfd47327781f981e35e141ec240f29b8b0ad4fedac98da2a25d809ddf028b5b": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20240401_505AC0000000034",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "e04ac331844c32c6df0005e81edf1a07f097d18a532c8af4a43a85eacebbdbaf",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20240401_505AC0000000063",
+      "target_sha256": "1a1ae56198a9a6d6c81e51e600bcef4cc9a7c52ff2d4bced15265b4cbaf8e60b",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2024-04-01&response_format=xml"
+    },
+    "dd05c2773a7ed490ecb05523df6f03f2947ac8bab7d554121154b0951e8be22a": {
+      "kind": "xml-item-present",
+      "source": [
+        "129AC0000000089_20190614_501AC0000000034",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          42,
+          62
+        ]
+      ],
+      "source_sha256": "e3ba325a3f4dc1e1dda82a0f70ab3db0df2f3226e67737c6fd755ae8aa559281",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]",
+      "target_revision": "354AC0000000004_20190517_501AC0000000002",
+      "target_sha256": "e4a3006379f0e2178276dc42ee570ee9540d222d0f1c15651a8b8a6d96cb8756",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2019-06-14&response_format=xml"
+    },
+    "dd551ccd660988cfebef548533930a156f0858a8966541dccc2a73f1960a4069": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20220525_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "ed1548c35c4994e703ea38bfa6d627c015b26cbae0d500ecc6cf634de90a4736",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20220525_504AC0000000048",
+      "target_sha256": "ad8652626704b4b8a6c8add47884342fc958f43d19957e0f6c846e2db313c460",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2022-05-25&response_format=xml"
+    },
+    "dd8fee89327b7305ab51aab26a776f493ba449159277b26b034c587d8a0520d5": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "3b6ffa0a1eae27513e86953ed7c2a429a1e530aea3f28419a2c39939b32255d7",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20200401_429AC0000000045",
+      "target_sha256": "c227345c47dee7e39e746b56960c050b98ab3989ef789e05015f213db5f85ec4",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2020-04-01&response_format=xml"
+    },
+    "de94ae250568c4044a40b5318ef3882a4f94538a22e6a61c47cf7e52fc381bdf": {
+      "kind": "xml-item-present",
+      "source": [
+        "143AC0000000054_20200401_502AC0000000009",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          132,
+          151
+        ]
+      ],
+      "source_sha256": "4f33799e9fb41328487babbf59891ff21012bf1927387809dfb4ad74e1ad6829",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[1]",
+      "target_revision": "330AC0000000037_20181230_428AC0000000108",
+      "target_sha256": "75297b849fffe98835c1be2ac966e53769d5bbdf4b3c56051823ec9df5ebfea1",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000037?asof=2020-04-01&response_format=xml"
+    },
+    "e034abcdb26b38c21d23de1da42164bca7b0f521d95aa09682c7df84a112a8b4": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20230401_503AC0000000024",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "63eca8fa26f77f79f429cf553d895fee3cde0060fabd870dce8dacdfc905e240",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[3]/Article[10]/Paragraph[1]/Item[3]",
+      "target_revision": "354AC0000000004_20230220_504AC0000000048",
+      "target_sha256": "bb1af634a3c71499b0f211ff7cf6c33f9107f6f31177964ecc0b595c53b8f7bb",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2023-04-01&response_format=xml"
+    },
+    "e10da29761221e577511200465738569779b34d9315840659425e391d8db4fcb": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20240401_505AC0000000051",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "d100bf98f461d38e4c7f5a17fa8483aaabf59adf1cbd2f0ac63c8922e54fd9b5",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20240301_504AC0000000048",
+      "target_sha256": "1b016d042672f222d9a28591f4984e1c0aeb391c74f6513a67c603463ffc83de",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2024-04-01&response_format=xml"
+    },
+    "e3c032a0c1e4b8719ef534a269f2f9d2af12d750dd01fdd730767963036241ff": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20190517_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "52df28262855f732899964d140897775f60e80ff74ec3d9dc402476aeca30de3",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20180713_430AC0000000072",
+      "target_sha256": "f04aa676f703e3af2a167a3c473a64faf715ac9a8ff5fd7e65af9c4a947dbfd4",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2019-05-17&response_format=xml"
+    },
+    "e5bf707deaebbc36005e331149a06441993064ed970cc800c9c90a7c534256c6": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20191211_501AC0000000071",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "93bfee8d580b69cfd20bdf1dcb7efa00509de5b13a7791d715bded2b3c9152df",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20191001_431AC0000000006",
+      "target_sha256": "d58e828fe175361fae6b04705631a6aa41739ce97dbd90e462436134110dc893",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2019-12-11&response_format=xml"
+    },
+    "e7eada07aefd81f22ee86bcd9989cfce511f2c68308901ac7ee71d4424652d97": {
+      "kind": "xml-item-present",
+      "source": [
+        "141AC0000000053_20251001_505AC0000000053",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[4]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          6,
+          26
+        ]
+      ],
+      "source_sha256": "b41479d0025b39e24b693dcd051fccf597e1dd86626058cdcbf5f4cfe0747da7",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[1]/Paragraph[1]/Item[8]",
+      "target_revision": "354AC0000000004_20251001_505AC0000000053",
+      "target_sha256": "4320e40ccebcda27eda77e69f5b125af50fad5dc00362b0aee4bc8a0b93e7ef5",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2025-10-01&response_format=xml"
+    },
+    "e7f9bc13aeff01c5dd498d05e6020d4f4b19b7b407ce24942eaeb0db5ff636e6": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20220525_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "ed1548c35c4994e703ea38bfa6d627c015b26cbae0d500ecc6cf634de90a4736",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20220518_503AC0000000037",
+      "target_sha256": "20a8568af0191d9d70925212827d91c5211dc0dee69bd67a8885a6097d172662",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2022-05-25&response_format=xml"
+    },
+    "e947af640ad9066c1fef23d012f432a5cbe05403d8152bf302b0282ae23071a3": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20241118_506AC0000000038",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "6c5f1f5b2b348568e93b0b7a1cf5533c4676387a78393abbf5349c492b23cbc0",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20240401_505AC0000000063",
+      "target_sha256": "1a1ae56198a9a6d6c81e51e600bcef4cc9a7c52ff2d4bced15265b4cbaf8e60b",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2024-11-18&response_format=xml"
+    },
+    "ef34b57316040d82b09073be57cc13b8d81884b11b73d359acbbcfca62da0a76": {
+      "kind": "numbered-table-row",
+      "source": [
+        "334AC0000000121_20190701_430AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          76,
+          93
+        ]
+      ],
+      "source_sha256": "8d57c01f75997154e76234d5b09523e86f11185102af99cfadaea62b884f446b",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]",
+      "target_revision": "408AC0000000109_20170602_429AC0000000045",
+      "target_sha256": "231110936aba8f29cd1f075a9f7a33d67d7faab25c4baf1ada7b3f957f2202e8",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2019-07-01&response_format=xml"
+    },
+    "f148eee575950f2a05f48f0d7f3a3794e9527c7083c5e36322a223b110a1aaed": {
+      "kind": "xml-item-present",
+      "source": [
+        "143AC0000000054_20181230_428AC0000000108",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          132,
+          151
+        ]
+      ],
+      "source_sha256": "5cecd7b05a16fb7401f0d3d287a891d1fcb0d1ba978fd9a859ef645432fcede9",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[1]",
+      "target_revision": "330AC0000000037_20181230_428AC0000000108",
+      "target_sha256": "75297b849fffe98835c1be2ac966e53769d5bbdf4b3c56051823ec9df5ebfea1",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000037?asof=2018-12-30&response_format=xml"
+    },
+    "f2cda4b906999448a2d74c5de10be6251fba20c859e7eec456b056a5fe9205f4": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20241118_506AC0000000038",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "6c5f1f5b2b348568e93b0b7a1cf5533c4676387a78393abbf5349c492b23cbc0",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20241001_506AC0000000008",
+      "target_sha256": "dd074016a20423c5fa481f9ab0c9b1fd17d2e4b962809649862dd889500998f0",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2024-11-18&response_format=xml"
+    },
+    "f4d378966d314bab2c6d7ba92fd1d2895fce68c8b504f1438de1fa14d440c4a6": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20240524_506AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          10,
+          30
+        ]
+      ],
+      "source_sha256": "994073d6245fd0530123ec57cc233b4f1f27df39df80589bc2db544b6996f841",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[4]",
+      "target_revision": "337AC0000000066_20240401_506AC0000000008",
+      "target_sha256": "d977ad4a6003ef0974579d98988aada433672d8831ac4e63f55462e7921ffb1a",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2024-05-24&response_format=xml"
+    },
+    "f5957691a04cd76d96767c40ad8fb01d18cd8597021465d06124c7f80dc66850": {
+      "kind": "xml-item-present",
+      "source": [
+        "138AC0000000053_20170530_428AC0000000051",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          61,
+          81
+        ]
+      ],
+      "source_sha256": "d3bb122fdb968bda9eae8656e8a5589125c88f30ab340439fccf8e5fbf4c7086",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[1]/Paragraph[1]/Item[8]",
+      "target_revision": "354AC0000000004_20161001_425AC0000000096",
+      "target_sha256": "eaf6d693915e04004cf7256c5a6e59a776dce2864c2a962a72c0a50cf4860cae",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2017-05-30&response_format=xml"
+    },
+    "f766052b10ddf72cbe0b45ff332cbb30b514215c914d807baec454591e9de195": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "0154058ee83d338d873a4f6794a2c500bc59ccaeee07352aed5ce61097220347",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20170602_429AC0000000045",
+      "target_sha256": "26d21b350b5ec73772ee587660248045a9988147b10aa3fcb4b7bf87f03356e1",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2017-06-02&response_format=xml"
+    },
+    "f7b496cdfd99109a7d54c6cd316787d6cc8f89ba12b8d5436355ab2595936232": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20210428_503AC0000000024",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "76ee98ccbb6c86585b7701b76808a8570dcadc02158fc65b322c04e416294491",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20210428_503AC0000000024",
+      "target_sha256": "f1008289791ab658313cc28edafa588c85d6461fb526d6ba7b951e84e14166df",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2021-04-28&response_format=xml"
+    },
+    "fa14d438290a1520e634e62565133b6acfd66f55a64d89dfca893dd1d03ca017": {
+      "kind": "xml-item-present",
+      "source": [
+        "143AC0000000054_20220101_503AC0000000012",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          132,
+          151
+        ]
+      ],
+      "source_sha256": "d20eb4553439deec093e53fcd0157546f6a8e8c99c094ccae1b5a53790118bb4",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[1]",
+      "target_revision": "330AC0000000037_20181230_428AC0000000108",
+      "target_sha256": "75297b849fffe98835c1be2ac966e53769d5bbdf4b3c56051823ec9df5ebfea1",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/330AC0000000037?asof=2022-01-01&response_format=xml"
+    },
+    "fd5bdbc8dd168fa40748be3f16716c95d3c16a03bbfc557c0d76ea734485eeef": {
+      "kind": "xml-item-present",
+      "source": [
+        "416AC0000000075_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          72
+        ]
+      ],
+      "source_sha256": "4f7995967e3ef960aedc5db8f868818726fd9715633a49baeb6ba99317d528bf",
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[6]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20200401_430AC0000000072",
+      "target_sha256": "078434059f6702861895fe2dbefa16934c7ae8d3350e699fc96a2f308558cc26",
+      "target_url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2020-04-01&response_format=xml"
+    }
+  },
+  "by_claim": {
+    "numbered-table-row": 28,
+    "xml-item-present": 101
+  },
+  "certificate_sha256": "ed8117239dfaf63e411c66d1e7bcc8edd76a05e53e00ae3a64fdaad514e39e4f",
+  "certificates": 129,
+  "legal_applicability": "unverified",
+  "namespace": "JPVerify.HistoricalUnqualifiedItemCertificates",
+  "predicate_sha256": "dc210a9e9e51e859d690b986b941b830d4f3a0410dfe77906fa1b1739fc9ea3a",
+  "report_sha256": "069aa746c37bd34472581d671c15a836a7d42eb8ef721ad1359c681c3a60f0ca"
+}

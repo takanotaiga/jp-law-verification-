@@ -11,11 +11,12 @@ import sqlite3
 import tempfile
 import unittest
 from unittest.mock import patch
+import xml.etree.ElementTree as ET
 import zipfile
 
 from jplaw.audit import independent
 from jplaw.asof_probe import probe
-from jplaw.cite import Titles, citations, key, legal_address_node, number
+from jplaw.cite import Edition, Titles, citations, key, legal_address_node, number
 from jplaw.crossref_asof import evaluate as evaluate_asof
 from jplaw.crossref_asof_audit import address_paths, audit as audit_asof, audit_catalog_dates, audit_census
 from jplaw.history_audit import audit as audit_history
@@ -26,11 +27,13 @@ from jplaw.history_lookup import date_candidates
 from jplaw.history_target_refresh import refresh, subset as select_target_citations, verify_source_spans
 from jplaw.history_text import (acquire, acquisition_order, citation_priority, manifest_checksums, read_history_body,
                                 unresolved_coverage)
+from jplaw.history_unqualified_items import TABLE_NODES, inspect_address, numbered_table_rows
+from jplaw.history_unqualified_proof import NAMESPACE as ITEM_NAMESPACE, generate as generate_item_proofs
 from jplaw.index import parse
 from jplaw.model_binding import verify, verify_file
 from jplaw.prove import check
 from jplaw.semantic import signals
-from jplaw.source import digest, fetch, manifest
+from jplaw.source import api_law, digest, fetch, manifest
 from jplaw.transition_refs import amendment_key
 
 
@@ -308,6 +311,18 @@ class HistoricalEditionTests(unittest.TestCase):
 
 
 class GrammarTests(unittest.TestCase):
+    def test_numbered_table_rows_require_contiguous_top_level_and_ordered_kana(self):
+        labels = [(f"/TableRow[{index}]/TableColumn[1]/Sentence[1]", text) for index, text in enumerate(
+            ["一　最初の号", "二　次に掲げるもの", "イ　イの部分", "ロ　ロの部分", "三　最後の号"], 1)]
+        found = numbered_table_rows(labels)
+        self.assertEqual([row["number"] for row in found], [1, 2, 3])
+        self.assertEqual(found[-1]["path"], "/TableRow[5]")
+        for index, mutation in ((0, "本文に一　数字"), (2, "ロ　順序が違う"), (4, "四　欠番")):
+            with self.subTest(mutation=mutation):
+                altered = list(labels)
+                altered[index] = labels[index][0], mutation
+                self.assertEqual(numbered_table_rows(altered), [])
+
     def test_numerals(self):
         self.assertEqual(number("百二十六"), "126")
         self.assertEqual(number("二万三千五"), "23005")
@@ -363,23 +378,43 @@ class GrammarTests(unittest.TestCase):
 class ProofTests(unittest.TestCase):
     def test_historical_report_certificates_replay(self):
         suites = [
-            ("historical-crossrefs-certificates.json", "HistoricalCitationTargets.lean", False),
-            ("historical-single-candidate-certificates.json", "HistoricalSingleCandidateTargets.lean", False),
-            ("history-128-candidate-certificates.json", "HistoricalCandidateTargets.lean", True),
-            ("history-128-asof-recovered-certificates.json", "HistoricalAsOfRecoveredTargets.lean", True),
+            ("historical-crossrefs-certificates.json", "HistoricalCitationTargets.lean", None),
+            ("historical-single-candidate-certificates.json", "HistoricalSingleCandidateTargets.lean", None),
+            ("history-128-candidate-certificates.json", "HistoricalCandidateTargets.lean", "HistoricalCitation.lean"),
+            ("history-128-asof-recovered-certificates.json", "HistoricalAsOfRecoveredTargets.lean", "HistoricalCitation.lean"),
+            ("historical-unqualified-items-certificates.json", "HistoricalUnqualifiedItems.lean", "HistoricalItem.lean"),
         ]
-        for metadata, filename, axiom_free in suites:
+        for metadata, filename, predicate in suites:
             with self.subTest(filename=filename):
                 manifest = json.loads((Path("evidence") / metadata).read_bytes())
                 source = Path("evidence/cases") / filename
                 self.assertEqual(digest(source), manifest["certificate_sha256"])
                 self.assertEqual(len(manifest["bindings"]), manifest["certificates"])
-                if axiom_free:
-                    self.assertEqual(digest(Path("JPVerify/HistoricalCitation.lean")),
-                                     manifest["predicate_sha256"])
-                success, output = check(source, manifest["bindings"], axiom_free=axiom_free,
+                if predicate:
+                    self.assertEqual(digest(Path("JPVerify") / predicate), manifest["predicate_sha256"])
+                success, output = check(source, manifest["bindings"], axiom_free=bool(predicate),
                                         namespace=manifest.get("namespace"))
                 self.assertTrue(success, output)
+
+    def test_unqualified_item_proofs_reject_hidden_paragraph_and_wrong_table_row(self):
+        report = json.loads(Path("evidence/historical-unqualified-items.json").read_bytes())
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "BadItem.lean"
+            cases = (("xml-item-present", "hidden"), ("numbered-table-row", "article"), ("numbered-table-row", "item"))
+            for status, change in cases:
+                with self.subTest(status=status, change=change):
+                    record = deepcopy(next(ref for ref in report["references"] if ref["status"] == status))
+                    if change == "hidden":
+                        record["paragraphs"][0]["flags"][1] = True
+                    elif change == "article":
+                        record["source"]["address"][0] = "6"
+                    else:
+                        record["source"]["address"][2] = "5"
+                    source, bindings = generate_item_proofs({**report, "references": [record]})
+                    path.write_bytes(source)
+                    success, output = check(path, bindings, axiom_free=True, namespace=ITEM_NAMESPACE)
+                    self.assertFalse(success)
+                    self.assertIn("type mismatch", output.lower())
 
     def test_historical_target_certificate_rejects_wrong_witness(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -424,6 +459,38 @@ class ProofTests(unittest.TestCase):
 
 @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "Requires acquired official corpus")
 class OfficialCorpusTests(unittest.TestCase):
+    def test_unqualified_item_does_not_accept_hidden_misnumbered_or_multiply_scoped_table(self):
+        path = Path("data/api/asof-text/408AC0000000109/2024-04-01.xml")
+        if not path.exists():
+            self.skipTest("Requires the saved Civil Procedure Code response")
+        raw = path.read_bytes()
+        revision = ET.fromstring(raw).findtext("revision_info/law_revision_id")
+
+        def project(data):
+            _, rows, _ = parse(data, revision, "api", str(path), {})
+            _, nodes, sentences = independent(data, extra_kinds=TABLE_NODES)
+            return inspect_address(Edition(row[1:] for row in rows), api_law(data, revision), nodes, sentences, "5", "4")
+
+        initial = project(raw)
+        self.assertEqual(initial["status"], "numbered-table-row")
+        article_path, = initial["article_paths"]
+        label_path = initial["row"]["label_path"]
+        for change, expected in (("hidden", "item-not-structured"), ("renumbered", "item-not-structured"),
+                                 ("another paragraph", "paragraph-context-unresolved")):
+            with self.subTest(change=change):
+                wrapper = ET.fromstring(raw)
+                law = wrapper.find("law_full_text/Law")
+                article = law.find("." + article_path.removeprefix("/Law[1]"))
+                label = law.find("." + label_path.removeprefix("/Law[1]"))
+                if change == "hidden":
+                    label.set("Hide", "true")
+                elif change == "renumbered":
+                    label.text = label.text.replace("四　", "五　", 1)
+                else:
+                    ET.SubElement(article, "Paragraph", {"Num": "2"})
+                result = project(ET.tostring(wrapper))
+                self.assertEqual(result["status"], expected)
+
     def test_asof_history_catalog_audit_rejects_different_source_and_candidate_editions(self):
         data = Path("data")
         evaluated = json.loads(Path("evidence/history-128-target-changes.json").read_bytes())

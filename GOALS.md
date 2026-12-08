@@ -307,3 +307,27 @@ python -m jplaw.crossref_asof_audit --report data/historical-crossrefs-asof-cens
   --output data/historical-crossrefs-asof-census-audit.json
 cmp evidence/historical-crossrefs-asof-census-audit.json data/historical-crossrefs-asof-census-audit.json
 ```
+
+## 項を明記しない条・号参照134件の再照合
+
+従来 `paragraph-context-unresolved` だった134引用について、引用元88版の原文、文字位置、法令番号・条番号・号番号を保存済みXMLから再検査した。引用表記は8種類。参照先112組のうち、105組は時点指定APIが返した履歴候補版、2組は時点指定APIの対応開始日前に履歴一覧から一意に選んだ版IDの原文を使った。残る5件は引用日の版が保存済みの公式履歴一覧にない。内訳は民事執行法3件、不動産登記法1件、国税通則法1件。 [照合結果](evidence/historical-unqualified-items.json) · [開始日前の取得記録](evidence/historical-unqualified-items-pre-api-manifest.json)
+
+101引用では、一意の条、直接の第1項だけを持つ構造、一意に該当する `Item` ノードを確認した。民事訴訟法第5条第4号への28引用では、同条の直接の第1項の本文が「次の各号に掲げる」と記載し、続く表の左端列が「一」から「十五」までの番号を持つことを確認した。「四」の原文、表の行と見出し文のXMLパスを保存した。旧版の表では、親の号に続く「イ」「ロ」等の枝番を一連の号番号から除いた。番号の欠落や重複、別の直接項、非表示の見出しを認めず、XML構文木とExpatの文・パスを照合する。 [e-Gov掲載の民事訴訟法](https://laws.e-gov.go.jp/law/408AC0000000109)
+
+129件のLean証明書は、版が履歴候補に含まれることと、照合済みのXMLにおける一意の条・直接項を共通に検証する。`Item` と表の行には別型の述語を使い、表では抽出された番号列の連続性と指定された行の所属を検証する。本文の見出しから号の候補を抽出する規則と日本語番号の正規化は、XML照合側の前提として記録した。経過措置を含む個別事案への法的適用は未検証。 [Lean証明書](evidence/cases/HistoricalUnqualifiedItems.lean) · [証明書と原文の対応](evidence/historical-unqualified-items-certificates.json)
+
+前節までの手順で引用元の履歴本文を復元したうえで、開始日前2版の本文も取得記録から復元する。手元に時点指定APIの応答があれば、照合コマンドに `--offline` を加えられる。再検査コマンドは保存済みXMLから証明書と原文対応を再構築し、公開ファイルとの一致を確認してからLeanカーネルで再検査する。
+
+```sh
+python -m jplaw.history_text \
+  --replay-manifest evidence/historical-unqualified-items-pre-api-manifest.json \
+  --output data/historical-unqualified-items-replay-manifest.json
+python -m jplaw.history_unqualified_items \
+  --baseline evidence/historical-cross-references.json \
+  --pre-api-manifest evidence/historical-unqualified-items-pre-api-manifest.json \
+  --output data/historical-unqualified-items-replay.json
+cmp evidence/historical-unqualified-items.json data/historical-unqualified-items-replay.json
+make history-unqualified-item-audit
+```
+
+全129件をLean 4.19.0のtrust 0で再検査し、公理依存はゼロだった。表の番号・対象条番号の改変、項や見出しの非表示、別の直接項の追加を使った変異試験を含め、統合テスト36件が通過した。先行469引用の時点指定API照合も、保存済み応答から再生成した結果が公開済みファイルとバイト単位で一致した。

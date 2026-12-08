@@ -19,6 +19,13 @@ def citation_key(revision, path, span):
     return revision, path, tuple(span)
 
 
+def membership_proof(position):
+    membership = "List.Mem.head _"
+    for _ in range(position):
+        membership = f"List.Mem.tail _ ({membership})"
+    return membership
+
+
 def target_certificate(source, revision, path, nodes, target_sha256, *, direct=False):
     key = citation_key(source["revision"], source["path"], source["span"])
     candidates = sorted({target["revision"] for target in source["targets"]})
@@ -40,9 +47,7 @@ def target_certificate(source, revision, path, nodes, target_sha256, *, direct=F
     fields = ", ".join("true" if flag else "false" for flag in flags)
     proof = "by decide"
     if direct:
-        membership = "List.Mem.head _"
-        for _ in range(candidates.index(revision)):
-            membership = f"List.Mem.tail _ ({membership})"
+        membership = membership_proof(candidates.index(revision))
         proof = f"⟨{membership}, rfl, rfl, rfl, rfl⟩"
     statement = (f"theorem cert_{identifier} : VerifiedTarget {candidate_values} "
                  f"{address_value} ⟨{lean_string(revision)}, {target_value}, {fields}⟩ := {proof}\n"

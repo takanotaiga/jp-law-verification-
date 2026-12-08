@@ -22,18 +22,22 @@ def inspect_response(raw, law):
     return revision
 
 
+def read_asof_body(root, law, day, *, offline=False):
+    date_label = day.isoformat()
+    path = root / "api/asof-text" / law / f"{date_label}.xml"
+    url = f"{API}/law_data/{law}?asof={date_label}&response_format=xml"
+    if not path.exists():
+        if offline:
+            raise ValueError(f"No archived response for {law} on {date_label}")
+        fetch(url, path, lambda downloaded: inspect_response(downloaded.read_bytes(), law))
+    raw = path.read_bytes()
+    return raw, inspect_response(raw, law), url
+
+
 def probe(root, law, dates, addresses, *, offline=False):
     rows = []
     for day in sorted(set(dates)):
-        date_label = day.isoformat()
-        path = root / "api/asof-text" / law / f"{date_label}.xml"
-        url = f"{API}/law_data/{law}?asof={date_label}&response_format=xml"
-        if not path.exists():
-            if offline:
-                raise ValueError(f"No archived response for {law} on {date_label}")
-            fetch(url, path, lambda downloaded: inspect_response(downloaded.read_bytes(), law))
-        raw = path.read_bytes()
-        revision = inspect_response(raw, law)
+        raw, revision, url = read_asof_body(root, law, day, offline=offline)
         header, nodes, _ = parse(raw, revision, "api", url, {})
         edition = Edition(node[1:] for node in nodes)
         results = []
@@ -44,7 +48,7 @@ def probe(root, law, dates, addresses, *, offline=False):
             if item:
                 result["item"] = item
             results.append(result)
-        rows.append({"date": date_label, "url": url, "revision": revision,
+        rows.append({"date": day.isoformat(), "url": url, "revision": revision,
                      "sha256": header[10], "main_provision": edition.main,
                      "addresses": results, "legal_applicability": "unverified"})
     return rows
