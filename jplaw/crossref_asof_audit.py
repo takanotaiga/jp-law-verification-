@@ -10,8 +10,9 @@ import re
 from .asof_probe import inspect_response
 from .audit import independent
 from .crossref_asof import group_references
+from .history_lookup import date_candidates
 from .history_text import read_history_body
-from .source import LAW_ID, json_bytes, write_atomic
+from .source import LAW_ID, REVISION, json_bytes, write_atomic
 
 MAIN = "/Law[1]/LawBody[1]/MainProvision[1]"
 ARTICLE_PATH = re.compile(
@@ -158,13 +159,55 @@ def audit_census(report, baseline):
             "by_candidate_count": dict(by_candidate_count)}
 
 
+def audit_catalog_dates(root, baseline, edition_count):
+    groups, _ = group_references(baseline, edition_count)
+    catalogs, catalog_hashes, source_dates = {}, {}, set()
+
+    def catalog(law):
+        if law not in catalogs:
+            raw = (root / "api/history" / f"{law}.json").read_bytes()
+            data = json.loads(raw)
+            if data["law_info"]["law_id"] != law:
+                raise ValueError(f"History catalog identity differs: {law}")
+            rows = {}
+            for entry in data["revisions"]:
+                revision = entry["law_revision_id"]
+                parsed = REVISION.fullmatch(revision)
+                if not parsed or parsed[1] != law or revision in rows:
+                    raise ValueError(f"Invalid or duplicate revision in history catalog: {revision}")
+                rows[revision] = entry
+            catalogs[law] = rows
+            catalog_hashes[law] = sha256(raw).hexdigest()
+        return catalogs[law]
+
+    for (law, day), references in groups.items():
+        candidates = date_candidates(catalog(law).values(), day)["latest_dated_candidates"]
+        for ref in references:
+            if sorted(target["revision"] for target in ref["targets"]) != candidates:
+                raise ValueError(f"Candidate editions differ from historical catalog: {law} {day}")
+            source = REVISION.fullmatch(ref["revision"])
+            if not source:
+                raise ValueError(f"Invalid source revision: {ref['revision']}")
+            entry = catalog(source[1]).get(ref["revision"], {})
+            if (entry.get("amendment_enforcement_date") != day.isoformat()
+                    or entry.get("current_revision_status") not in {"CurrentEnforced", "PreviousEnforced"}):
+                raise ValueError(f"Query date differs from source edition history: {ref['revision']} {day}")
+            source_dates.add(ref["revision"])
+    return {"catalogs": len(catalogs), "candidate_groups": len(groups), "source_revision_dates": len(source_dates),
+            "catalog_sha256": sha256(json_bytes(catalog_hashes)).hexdigest()}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, default=Path("data"))
     parser.add_argument("--report", type=Path, required=True)
     parser.add_argument("--baseline", type=Path, help="Audit all-groups coverage and joins against this baseline")
+    parser.add_argument("--verify-history-catalogs", action="store_true",
+                        help="Check the baseline's dates and candidates against saved official history metadata")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
+    if args.verify_history_catalogs and not args.baseline:
+        parser.error("--verify-history-catalogs requires --baseline")
     raw = args.report.read_bytes()
     report = json.loads(raw)
     result = audit(args.data, report)
@@ -174,7 +217,11 @@ def main():
         if report["report_sha256"] != baseline_sha:
             raise ValueError("Baseline hash differs from the report input hash")
         result["baseline_sha256"] = baseline_sha
-        result["census"] = audit_census(report, json.loads(baseline))
+        source_report = json.loads(baseline)
+        result["census"] = audit_census(report, source_report)
+        if args.verify_history_catalogs:
+            result["history_catalog_audit"] = audit_catalog_dates(args.data, source_report,
+                                                                   report.get("edition_count", "multiple"))
     result["report_sha256"] = sha256(raw).hexdigest()
     write_atomic(args.output, json_bytes(result))
     print(result["counts"], len(result["mismatches"]), "mismatches")

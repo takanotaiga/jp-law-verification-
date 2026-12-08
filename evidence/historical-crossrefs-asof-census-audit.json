@@ -1,0 +1,42 @@
+{
+  "baseline_sha256": "b4d2d90c84df757dffc5c0ba71bd99d65df577737222ef0c9da3fa01f39c1cd0",
+  "census": {
+    "address_statuses": {
+      "address-present": 2367
+    },
+    "by_candidate_count": {
+      "multiple": {
+        "address-present": 246,
+        "catalog_matches": 246,
+        "checked": 246
+      },
+      "single": {
+        "address-present": 2121,
+        "catalog_matches": 2121,
+        "checked": 2121
+      }
+    },
+    "candidate_body_hash_available": 514,
+    "candidate_body_hash_differs": 230,
+    "candidate_body_hash_matches": 284,
+    "candidate_body_previously_unavailable": 1853,
+    "catalog_matches": 2367,
+    "checked_citations": 2367,
+    "eligible_citations": 2367,
+    "eligible_groups": 1953
+  },
+  "counts": {
+    "api_bodies": 1953,
+    "api_failures": 0,
+    "citation_spans": 2367,
+    "target_paths": 2367
+  },
+  "history_catalog_audit": {
+    "candidate_groups": 1953,
+    "catalog_sha256": "44c3516ee2ea9df43b832d1d3fdc2078544600cdecf541cacf533449f224d6b2",
+    "catalogs": 123,
+    "source_revision_dates": 181
+  },
+  "mismatches": [],
+  "report_sha256": "35276e23f5f6412bfc6950cec4729175ee5c9d1d9f126c9ebf7a6e5cb5f5a1a1"
+}

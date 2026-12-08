@@ -285,3 +285,25 @@ cmp evidence/history-128-asof-recovered-certificates.json data/history-128-asof-
 ```
 
 保存済み応答で全件結果を再現し、34件の証明書と原文対応も再生成して公開ファイルとの完全一致を確認した。照合結果の欠落、誤った候補判定、版ID・条項パス・有効状態の改変を拒否し、統合テスト32件が通過した。
+
+## 先行の履歴参照2,607件に対する時点指定APIの検証範囲
+
+268履歴版から抽出した先行データの2,607引用のうち、版候補があり時点指定APIの対象日付を満たす2,367引用を全件照会した。参照先107法令・68日付の1,953組を照会し、全2,367引用でAPIの版IDが候補に含まれ、対象条項のXMLパスを確認した。内訳は単一候補2,121引用、複数候補246引用。元の比較レポートでは、APIが選んだ版の本文は1,853件で未確認だった。この数は元レポート作成時点の本文確認状況を示す。 [照会と照合結果](evidence/historical-crossrefs-asof-census.json)
+
+初回に9照会の応答がDTD検査で拒否された。再照会で9組すべてのXMLを取得し、それらに対応する12引用も照合できた。保存済み応答から全件再計算し、初回成功の1,944組と先行の469引用の照会版・ハッシュが一致した。初回は約5分52秒、ネットワークなしの再計算は約2分16秒。1,953応答の原文は合計1,583,250,228バイトで、異なるSHA-256は984件だった。 [再取得記録](evidence/historical-crossrefs-asof-recovery.json)
+
+独立Expat監査で1,953応答、2,367引用の原文と位置、2,367の対象パスを確認し、差異は0件だった。保存済み123法令のe-Gov履歴カタログから、引用元181版の施行日と全1,953組の候補版を再検証した。履歴一覧との照合を含む監査は約88秒、最大RSSは145,604 KiBだった。統合テスト33件が通過し、候補版や引用元の版を変えると履歴照合が拒否されることを確認した。 [監査結果](evidence/historical-crossrefs-asof-census-audit.json)
+
+既存の本文ハッシュと比較できた514引用は、284件で応答全体のハッシュが一致した。ハッシュが異なる230引用はすべて一括取得XMLとの比較で、該当する46版について、Expatで復元した要素種別別件数、索引対象ノードのパス・番号・フラグ、および文のパスと抽出文字列が一致した。 [一括取得版とAPI版の照合](evidence/historical-crossrefs-asof-bulk-comparison.json)
+
+APIの対応開始日より前の33引用は版IDによる直接取得の対象とした。残り207引用は、項の文脈134件、版候補の未特定61件、法令の未特定6件、適用文脈の特定が必要な6件。今回の測定はこの入力集合に対する全件照合であり、全国の法令の引用抽出精度や個別事案への法的適用は未検証。
+
+```sh
+python -m jplaw.crossref_asof --report evidence/historical-cross-references.json \
+  --edition-count any --all-groups --output data/historical-crossrefs-asof-census.json
+cmp evidence/historical-crossrefs-asof-census.json data/historical-crossrefs-asof-census.json
+python -m jplaw.crossref_asof_audit --report data/historical-crossrefs-asof-census.json \
+  --baseline evidence/historical-cross-references.json --verify-history-catalogs \
+  --output data/historical-crossrefs-asof-census-audit.json
+cmp evidence/historical-crossrefs-asof-census-audit.json data/historical-crossrefs-asof-census-audit.json
+```

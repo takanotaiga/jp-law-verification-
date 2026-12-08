@@ -1,0 +1,109 @@
+{
+  "baseline_sha256": "b4d2d90c84df757dffc5c0ba71bd99d65df577737222ef0c9da3fa01f39c1cd0",
+  "initial_checked_citations": 2355,
+  "initial_failures": 9,
+  "initial_groups": 1953,
+  "initial_report_sha256": "64978050807de4f6f713a8c408afc1a72aedb62169c4f1705002211496bc6f40",
+  "recovered_queries": [
+    {
+      "citations": 1,
+      "date": "2024-03-01",
+      "error": "DTD in API XML",
+      "law": "401AC0000000091",
+      "recovered_edition": "401AC0000000091_20240301_504AC0000000048",
+      "response_sha256": "64ef8b6cdf6584f420b34ef95982ab088462f4325c595109375ea1389bd49698"
+    },
+    {
+      "citations": 1,
+      "date": "2024-04-01",
+      "error": "DTD in API XML",
+      "law": "401AC0000000091",
+      "recovered_edition": "401AC0000000091_20240301_504AC0000000048",
+      "response_sha256": "64ef8b6cdf6584f420b34ef95982ab088462f4325c595109375ea1389bd49698"
+    },
+    {
+      "citations": 2,
+      "date": "2024-05-22",
+      "error": "DTD in API XML",
+      "law": "401AC0000000091",
+      "recovered_edition": "401AC0000000091_20240301_504AC0000000048",
+      "response_sha256": "64ef8b6cdf6584f420b34ef95982ab088462f4325c595109375ea1389bd49698"
+    },
+    {
+      "citations": 2,
+      "date": "2024-05-24",
+      "error": "DTD in API XML",
+      "law": "401AC0000000091",
+      "recovered_edition": "401AC0000000091_20240301_504AC0000000048",
+      "response_sha256": "64ef8b6cdf6584f420b34ef95982ab088462f4325c595109375ea1389bd49698"
+    },
+    {
+      "citations": 1,
+      "date": "2024-11-18",
+      "error": "DTD in API XML",
+      "law": "401AC0000000091",
+      "recovered_edition": "401AC0000000091_20240301_504AC0000000048",
+      "response_sha256": "64ef8b6cdf6584f420b34ef95982ab088462f4325c595109375ea1389bd49698"
+    },
+    {
+      "citations": 1,
+      "date": "2024-11-21",
+      "error": "DTD in API XML",
+      "law": "401AC0000000091",
+      "recovered_edition": "401AC0000000091_20240301_504AC0000000048",
+      "response_sha256": "64ef8b6cdf6584f420b34ef95982ab088462f4325c595109375ea1389bd49698"
+    },
+    {
+      "citations": 1,
+      "date": "2023-11-29",
+      "error": "DTD in API XML",
+      "law": "417AC0000000086",
+      "recovered_edition": "417AC0000000086_20230614_505AC0000000053",
+      "response_sha256": "21540746bcadacfb020ccba5271c184551df6d356ee2d29126412ce5111ea68e"
+    },
+    {
+      "citations": 1,
+      "date": "2024-03-01",
+      "error": "DTD in API XML",
+      "law": "417AC0000000086",
+      "recovered_edition": "417AC0000000086_20230614_505AC0000000053",
+      "response_sha256": "21540746bcadacfb020ccba5271c184551df6d356ee2d29126412ce5111ea68e"
+    },
+    {
+      "citations": 2,
+      "date": "2024-04-01",
+      "error": "DTD in API XML",
+      "law": "417AC0000000086",
+      "recovered_edition": "417AC0000000086_20230614_505AC0000000053",
+      "response_sha256": "21540746bcadacfb020ccba5271c184551df6d356ee2d29126412ce5111ea68e"
+    }
+  ],
+  "recovery_audit": {
+    "counts": {
+      "api_bodies": 9,
+      "api_failures": 0,
+      "citation_spans": 12,
+      "target_paths": 12
+    },
+    "mismatches": []
+  },
+  "recovery_coverage": {
+    "address_statuses": {
+      "address-present": 12
+    },
+    "by_candidate_count": {
+      "single": {
+        "address-present": 12,
+        "catalog_matches": 12,
+        "checked": 12
+      }
+    },
+    "candidate_body_hash_available": 4,
+    "candidate_body_hash_matches": 4,
+    "candidate_body_previously_unavailable": 8,
+    "catalog_matches": 12,
+    "checked_citations": 12,
+    "eligible_citations": 12,
+    "eligible_groups": 9
+  }
+}

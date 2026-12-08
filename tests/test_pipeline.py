@@ -17,7 +17,7 @@ from jplaw.audit import independent
 from jplaw.asof_probe import probe
 from jplaw.cite import Titles, citations, key, legal_address_node, number
 from jplaw.crossref_asof import evaluate as evaluate_asof
-from jplaw.crossref_asof_audit import address_paths, audit as audit_asof, audit_census
+from jplaw.crossref_asof_audit import address_paths, audit as audit_asof, audit_catalog_dates, audit_census
 from jplaw.history_audit import audit as audit_history
 from jplaw.history_candidate_proof import generate as generate_candidate_proofs
 from jplaw.history_crossrefs import compare_reports
@@ -424,6 +424,22 @@ class ProofTests(unittest.TestCase):
 
 @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "Requires acquired official corpus")
 class OfficialCorpusTests(unittest.TestCase):
+    def test_asof_history_catalog_audit_rejects_different_source_and_candidate_editions(self):
+        data = Path("data")
+        evaluated = json.loads(Path("evidence/history-128-target-changes.json").read_bytes())
+        ref = evaluated["references"][0]
+        if any(not (data / "api/history" / f"{law}.json").exists()
+               for law in [ref["revision"].split("_", 1)[0], *ref["law_candidates"]]):
+            self.skipTest("Requires the archived official history metadata")
+        self.assertEqual(audit_catalog_dates(data, {"references": [ref]}, "any")["source_revision_dates"], 1)
+        altered = {**ref, "targets": [{**ref["targets"][0], "revision": "different"}, *ref["targets"][1:]]}
+        with self.assertRaisesRegex(ValueError, "Candidate editions differ from historical catalog"):
+            audit_catalog_dates(data, {"references": [altered]}, "any")
+        other_source = "321CONSTITUTION_19470503_000000000000000"
+        if (data / "api/history/321CONSTITUTION.json").exists():
+            with self.assertRaisesRegex(ValueError, "Query date differs from source edition history"):
+                audit_catalog_dates(data, {"references": [{**ref, "revision": other_source}]}, "any")
+
     def test_asof_audit_checks_response_edition_and_target_status_against_xml(self):
         data = Path("data")
         report = json.loads(Path("evidence/history-128-asof-census.json").read_bytes())
