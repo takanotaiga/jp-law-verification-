@@ -163,3 +163,11 @@ Lean 証明書の再検査を含む統合テスト24件が通過した。
 再現は保存した取得前レポートを用いて `python -m jplaw.history_text --all --citation-report data/historical-crossrefs-before-first-confirmation.json --prioritize-unconfirmed --batch-size 32 --output evidence/history-first-confirmation-batch.json`。取得後に同じレポートを `jplaw.history_target_refresh` に渡して比較する。 [比較結果](evidence/history-first-confirmation-evaluation.json) · [独立構造監査](evidence/history-first-confirmation-audit.json)
 
 Lean 証明書の再検査を含む統合テスト25件が通過した。
+
+## 令和3年法律第24号の施行日と政令の資料照合
+
+国立国会図書館「日本法令索引」で、令和3年12月17日政令第332号「民法等の一部を改正する法律の施行期日を定める政令」の書誌を取得した。同名の政令が複数あるため、法令名と法令番号を別々に保持する。取得した書誌には政令本文がなく、e-Gov の本文取得も HTTP 404 だった。したがって、この書誌だけで附則第2条の施行期日を確定したとは扱わない。 [日本法令索引](https://hourei.ndl.go.jp/#/detail?lawId=0000156559)
+
+e-Gov の民法沿革で令和3年法律第24号に対応する2021年4月28日版と2023年4月1日版を直接比較した。2021年4月28日版と直前の2022年12月16日版には旧第918条第2項があり、新第897条の2はない。2023年4月1日版では関係が逆転し、同日施行の別改正を含む版も同じだった。四版・二条項の8件すべてを独立Expatで照合した。2023年4月1日は本文の切替えを確認した日付とし、政令本文で確認済みの施行日とは区別する。Leanモデルの施行日は引き続き入力とする。 [根拠の対応](evidence/civil-commencement-source-trace.json)
+
+再現は `jplaw.history_lookup` に民法の法令IDと `--article 918 --paragraph 2` または `--article 897_2` を指定し、根拠の対応にある四つの版IDを `--revision` で指定する。

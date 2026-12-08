@@ -1,0 +1,87 @@
+{
+  "amending_act_url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210428024.htm",
+  "cabinet_order": {
+    "catalog_url": "https://hourei.ndl.go.jp/#/detail?lawId=0000156559",
+    "instrument_text": "unavailable-in-checked-official-sources",
+    "legal_number": "令和3年政令第332号",
+    "metadata_sha256": "1c3b7f70d9dd964d1d0ae8c1a8a442701212e37c8f9c5efcf9850a61712d0a67",
+    "metadata_url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000156559",
+    "promulgation": "令和3年12月17日"
+  },
+  "exact_edition_queries": [
+    {
+      "address": [
+        "918",
+        "2",
+        ""
+      ],
+      "revision": "129AC0000000089_20230401_503AC0000000061",
+      "status": "address-absent"
+    },
+    {
+      "address": [
+        "918",
+        "2",
+        ""
+      ],
+      "revision": "129AC0000000089_20230401_503AC0000000024",
+      "status": "address-absent"
+    },
+    {
+      "address": [
+        "918",
+        "2",
+        ""
+      ],
+      "revision": "129AC0000000089_20221216_504AC0000000102",
+      "status": "address-present"
+    },
+    {
+      "address": [
+        "918",
+        "2",
+        ""
+      ],
+      "revision": "129AC0000000089_20210428_503AC0000000024",
+      "status": "address-present"
+    },
+    {
+      "address": [
+        "897_2",
+        "",
+        ""
+      ],
+      "revision": "129AC0000000089_20230401_503AC0000000061",
+      "status": "address-present"
+    },
+    {
+      "address": [
+        "897_2",
+        "",
+        ""
+      ],
+      "revision": "129AC0000000089_20230401_503AC0000000024",
+      "status": "address-present"
+    },
+    {
+      "address": [
+        "897_2",
+        "",
+        ""
+      ],
+      "revision": "129AC0000000089_20221216_504AC0000000102",
+      "status": "address-absent"
+    },
+    {
+      "address": [
+        "897_2",
+        "",
+        ""
+      ],
+      "revision": "129AC0000000089_20210428_503AC0000000024",
+      "status": "address-absent"
+    }
+  ],
+  "legal_commencement_verified_from_order_text": false,
+  "observed_egov_transition_date": "2023-04-01"
+}
