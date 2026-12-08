@@ -6,3 +6,4 @@ import JPVerify.HistoricalAvailability
 import JPVerify.CivilEstateRole
 import JPVerify.ArchivalCitation
 import JPVerify.EnactmentReplay
+import JPVerify.DatedAmendment

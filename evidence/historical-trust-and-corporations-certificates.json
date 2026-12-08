@@ -1,0 +1,145 @@
+{
+  "bindings": {
+    "057170ad0a3fe9b76cb7d8699ab89d478f175d81ac877cdd2a102f8ccc44d561": {
+      "address": [
+        104,
+        9,
+        0
+      ],
+      "day": "2015-04-30",
+      "kind": "effective-date-control",
+      "law": "418AC0000000108"
+    },
+    "05d4293bc76980abc1f65a790fd109870243cb03f655c06a4aa7eea48c01d9a3": {
+      "address": [
+        104,
+        9,
+        0
+      ],
+      "day": "2015-05-01",
+      "kind": "effective-date-control",
+      "law": "418AC0000000108"
+    },
+    "0c760afc281d29e8a45bcf7ca1bd86b99077125d80fa5e7f2b8b449745e4021d": {
+      "kind": "approved-bill-amendment",
+      "law": "418AC0000000108",
+      "source_paths": [
+        "/Law[1]/LawBody[1]/SupplProvision[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/SupplProvision[1]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/SupplProvision[1]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/SupplProvision[1]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]"
+      ]
+    },
+    "38f5ae0186c40e5598e3e3a3b2fbb93303f16f49ab2d76b161774b4f95edb0be": {
+      "address": [
+        258,
+        1,
+        0
+      ],
+      "day": "2009-01-05",
+      "kind": "citation",
+      "law": "418AC0000000108",
+      "source": [
+        "211AC0000000062_20090105_416AC0000000088",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          4,
+          26
+        ]
+      ]
+    },
+    "567f8f84534efef7c68c413cdb72b809fa47d066a2874b7e307dd89b4333716c": {
+      "address": [
+        13,
+        1,
+        0
+      ],
+      "day": "2013-01-01",
+      "kind": "citation",
+      "law": "418AC0000000048",
+      "source": [
+        "141AC0000000053_20130101_423AC0000000053",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          53,
+          70
+        ]
+      ]
+    },
+    "5e6e3cd11fb75980b56145b3bd9abe0e07df0295d5668a3b56225ab83629128a": {
+      "address": [
+        2,
+        9,
+        0
+      ],
+      "day": "2014-12-01",
+      "kind": "citation",
+      "law": "418AC0000000108",
+      "source": [
+        "416AC0000000075_20141201_425AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[11]/ParagraphSentence[1]/Sentence[1]",
+        [
+          126,
+          144
+        ]
+      ]
+    },
+    "6084a8c951dfaa89c54f26da6d3bcc16d9682603bfcd51be23907b1bfb0a731c": {
+      "article": 13,
+      "kind": "full-article-comparison",
+      "law": "418AC0000000048"
+    },
+    "7608b7100c8a6c9a9acb9b08fbc55be3c38575802f846fe22a2ee03888aac344": {
+      "article": 54,
+      "kind": "full-article-comparison",
+      "law": "418AC0000000108"
+    },
+    "b6dc25da8acd8e2ffc1fe669c69e55b6392579552eccbe5c484100ea551d31af": {
+      "article": 258,
+      "kind": "full-article-comparison",
+      "law": "418AC0000000108"
+    },
+    "b744454572d1030420aa849b4f187c02469bd771b250ea08d2ecfa1025d6a97e": {
+      "address": [
+        54,
+        1,
+        0
+      ],
+      "day": "2015-05-01",
+      "kind": "citation",
+      "law": "418AC0000000108",
+      "source": [
+        "138AC0000000052_20150501_426AC0000000091",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          10,
+          27
+        ]
+      ]
+    },
+    "c15f42e6be61297b74bedc844e3ab4731c9dac73eb019080bc0f0cac9196cd9d": {
+      "article": 104,
+      "kind": "full-article-comparison",
+      "law": "418AC0000000108"
+    },
+    "cb889620f4d7d0b5c92201b37f6920dd10c13ce633cbcc1853d65aa3a03a8803": {
+      "article": 2,
+      "kind": "full-article-comparison",
+      "law": "418AC0000000108"
+    },
+    "cff3f5ca972e6e7e177597a399201aaf1d2fc060c6f61a557414198f589e4f5a": {
+      "address": [
+        104,
+        10,
+        0
+      ],
+      "day": "2015-05-01",
+      "kind": "effective-date-control",
+      "law": "418AC0000000108"
+    }
+  },
+  "certificate_sha256": "5c666f9fb01f04574dfd0177e6c8dad97d08a7ab8dc440c20fe9e8473364d52c",
+  "namespace": "JPVerify.DatedAmendmentCertificates",
+  "predicate_sha256": "a66c2e1847eef664c2d6b35065d1f6e81bc0363b1264885925dba38a5893b5bf",
+  "report_sha256": "eb5e829d7685e48813222696d384dd9b7ce5fb74d0339118d53925fd56e151be"
+}

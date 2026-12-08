@@ -46,6 +46,8 @@ Certificates use Lean's kernel at trust level zero. They use explicit proof term
 
 `make postal-enactment-audit` replays scoped substitutions in Article 2 of the Postal Correspondence Act from the House enactment texts. It compares each reconstructed unit with a later archived e-Gov edition and checks the Lean certificates for four older citations and three changed units. The [enactment inventory](evidence/historical-enactment-inventory.json) records publication acquisition separately from reconstruction coverage. [Reproduction and limitations](GOALS.md#制定法律の所在調査と信書便法第2条の復元)
 
+`make dated-enactment-audit` checks historical citations to the Trust Act and General Incorporated Associations and General Incorporated Foundations Act. It replays dated insertions and substitutions, compares 41 text units with e-Gov, and checks the Trust Act supplementary text against the approved parliamentary amendment. The audit uses Poppler's `pdftotext` for the amendment PDF. [Evidence and reproduction](GOALS.md#信託法と一般法人法の履歴復元)
+
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
 
 ## Data operations and coverage limits

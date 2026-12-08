@@ -1,0 +1,236 @@
+{
+  "publications": {
+    "0000106760": {
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060602048.htm",
+      "sha256": "c77b55f98c5ff774bef9b99e466ad85ea9034d227fb81e7dbe77e158526dd29f",
+      "title": "一般社団法人及び一般財団法人に関する法律"
+    },
+    "0000108331": {
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16520061215108.htm",
+      "sha256": "51159ff8f1d684479781675bb79a6d69164ff40a8cfe787c1188dc25050ecc17",
+      "title": "信託法"
+    },
+    "0000106761": {
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060602050.htm",
+      "sha256": "e59810cf88eebccf0ba826d33ceeb19e4edb879bf12de7ed56fc0e909b113b8d",
+      "title": "一般社団法人及び一般財団法人に関する法律及び公益社団法人及び公益財団法人の認定等に関する法律の施行に伴う関係法律の整備等に関する法律"
+    },
+    "0000123044": {
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110525053.htm",
+      "sha256": "7903480bc6680a90fddc68f4b89194190e958d40f665a2ef8d74aa4d018cd06e",
+      "title": "非訟事件手続法及び家事事件手続法の施行に伴う関係法律の整備等に関する法律"
+    },
+    "0000123257": {
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110624074.htm",
+      "sha256": "6692ff6a611fe98cf0ecea59c7cedb07687df083569bd5a7fa1d3a79376e318d",
+      "title": "情報処理の高度化等に対処するための刑法等の一部を改正する法律"
+    },
+    "0000129594": {
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18320130531028.htm",
+      "sha256": "9a93709647c1bd1681fe541fdfc8c05b10f9527806e0bd7667f2ad4d405dcb70",
+      "title": "行政手続における特定の個人を識別するための番号の利用等に関する法律の施行に伴う関係法律の整備等に関する法律"
+    },
+    "0000132966": {
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm",
+      "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+      "title": "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律"
+    }
+  },
+  "date_witnesses": {
+    "noncontentious": {
+      "xml": {
+        "revision": "423AC0000000051_20130101_000000000000000",
+        "sha256": "9f7d6ed0e4de30fbed227b193c1183326004ff923dc152ff75e65efd1459745f"
+      },
+      "mode": "original",
+      "act_number": "平成二十三年法律第五十一号"
+    },
+    "companies": {
+      "xml": {
+        "revision": "418AC0000000048_20150501_426AC0000000091",
+        "sha256": "5d546ea55b786de85d514d0d23336dd9141949f59cd14773b722b598c5fd71af"
+      },
+      "mode": "amendment",
+      "act_number": "平成二十六年法律第九十一号"
+    }
+  },
+  "laws": [
+    {
+      "law": "418AC0000000048",
+      "ndl_id": "0000106760",
+      "law_number": "平成十八年法律第四十八号",
+      "commencement_anchor": "DA01706",
+      "comparison": {
+        "revision": "418AC0000000048_20150501_426AC0000000091",
+        "sha256": "5d546ea55b786de85d514d0d23336dd9141949f59cd14773b722b598c5fd71af"
+      },
+      "articles": {
+        "13": [
+          "CA00051",
+          "CB00052"
+        ]
+      },
+      "events": [
+        {
+          "ndl_id": "0000123044",
+          "start": "CA00934",
+          "stop": "CB00941",
+          "scope": "第289、291、294、296、297条の改正。"
+        },
+        {
+          "ndl_id": "0000132966",
+          "start": "CA00112",
+          "stop": "CB00137",
+          "scope": "第32、73、113、115、121、198、266、301、302、342条の改正。",
+          "transition": [
+            "CA00138",
+            "CB00142"
+          ]
+        }
+      ],
+      "controls": []
+    },
+    {
+      "law": "418AC0000000108",
+      "ndl_id": "0000108331",
+      "law_number": "平成十八年法律第百八号",
+      "commencement_anchor": "DA01491",
+      "comparison": {
+        "revision": "418AC0000000108_20151005_425AC0000000028",
+        "sha256": "5e151fab0e56ce79bd1dec84e5c69ed54ec0f7f33a420865837079ffd3c0781f"
+      },
+      "articles": {
+        "2": [
+          "CA00007",
+          "CB00022"
+        ],
+        "54": [
+          "CA00322",
+          "CB00326"
+        ],
+        "104": [
+          "CA00596",
+          "CA00608"
+        ],
+        "258": [
+          "CA01405",
+          "CB01413"
+        ]
+      },
+      "events": [
+        {
+          "ndl_id": "0000106761",
+          "start": "CA02184",
+          "stop": "CA02186",
+          "scope": "第247条の改正。参照先の信託法番号は資料上「▼▼▼号」と表記。",
+          "printed_law_number": "平成十八年法律第▼▼▼号"
+        },
+        {
+          "ndl_id": "0000123044",
+          "start": "CA00945",
+          "stop": "CB00972",
+          "scope": "対象範囲内は第104条第5項の置換。第161条は第211条に係る経過措置。",
+          "patch": [
+            [
+              "CA00953"
+            ]
+          ],
+          "when": "noncontentious",
+          "commencement": [
+            "DA00999",
+            "この法律は、新非訟事件手続法の施行の日から施行する。"
+          ],
+          "transition": [
+            "CA00973",
+            "CB00974"
+          ],
+          "date_act": "平成二十三年法律第五十一号"
+        },
+        {
+          "ndl_id": "0000123257",
+          "start": "DA00388",
+          "stop": "DB00390",
+          "scope": "2006年整備法の附則第2・3項等。信託法の本則への改正命令を含まない。",
+          "indirect": "DA00258"
+        },
+        {
+          "ndl_id": "0000129594",
+          "start": "CA00023",
+          "stop": "CB00026",
+          "scope": "列記された信託法第247条の置換。",
+          "listed": "CA00025"
+        },
+        {
+          "ndl_id": "0000132966",
+          "start": "CA00143",
+          "stop": "CA00148",
+          "scope": "第39条第2項、第104条、第190条第3項の改正。",
+          "patch": [
+            [
+              "CA00145",
+              "CA00146"
+            ]
+          ],
+          "when": "companies",
+          "commencement": [
+            "DA01523",
+            "この法律は、会社法の一部を改正する法律の施行の日から施行する。"
+          ],
+          "date_act": "平成二十六年法律第九十一号"
+        }
+      ],
+      "controls": [
+        {
+          "day": "2015-04-30",
+          "address": [
+            104,
+            9,
+            0
+          ],
+          "expected_from": [
+            104,
+            9,
+            0
+          ]
+        },
+        {
+          "day": "2015-05-01",
+          "address": [
+            104,
+            9,
+            0
+          ],
+          "expected_from": null
+        },
+        {
+          "day": "2015-05-01",
+          "address": [
+            104,
+            10,
+            0
+          ],
+          "expected_from": [
+            104,
+            9,
+            0
+          ]
+        }
+      ],
+      "bill_correction": {
+        "original_anchors": [
+          "DA01491",
+          "DA01493",
+          "DA01495"
+        ],
+        "overview": {
+          "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/165/meisai/m16503164083.htm",
+          "sha256": "f3b5555b19980cae822ee8f7ee2989c857f16869ccb7fbf5fe7f9afe5d2a972d"
+        },
+        "pdf": {
+          "url": "https://www.sangiin.go.jp/japanese/joho1/kousei/gian/165/pdf/h031640831650010.pdf",
+          "sha256": "498ab98949a0587dfa7430db39c6f36210a5f69e0d374c2a93eee4170ddf07ac"
+        }
+      }
+    }
+  ]
+}
