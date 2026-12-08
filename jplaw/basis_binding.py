@@ -1,4 +1,4 @@
-"""Verify the old-edition source clauses used by a transitional basis model."""
+"""Verify date-specific source clauses used by a transitional model."""
 import argparse
 from datetime import date
 from hashlib import sha256
@@ -37,9 +37,9 @@ def verify(binding, data):
 
 def verify_raw(raw, source):
     if sha256(raw).hexdigest() != source["sha256"]:
-        raise ValueError("Prior edition response hash differs from binding")
+        raise ValueError("Edition response hash differs from binding")
     if inspect_response(raw, source["law"]) != source["revision"]:
-        raise ValueError("Prior edition differs from binding")
+        raise ValueError("Edition differs from binding")
 
 
 def main():
@@ -47,9 +47,14 @@ def main():
     parser.add_argument("binding", type=Path)
     parser.add_argument("--data", type=Path, default=Path("data"))
     args = parser.parse_args()
-    binding = json.loads(args.binding.read_bytes())
-    verify(binding, args.data)
-    print(f"Verified {len(binding['clauses'])} clauses in the prior edition")
+    document = json.loads(args.binding.read_bytes())
+    bindings = document if isinstance(document, list) else [document]
+    if not bindings:
+        raise ValueError("At least one edition binding is required")
+    for binding in bindings:
+        verify(binding, args.data)
+    count = sum(len(binding["clauses"]) for binding in bindings)
+    print(f"Verified {count} clauses in {len(bindings)} recorded editions")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,38 @@
+{
+  "interpretation_status": "Manually mapped; independent legal review pending.",
+  "model": "JPVerify/CivilEstateRole.lean",
+  "model_sha256": "de104150008c6ec540dde071295670e119acaba3293ac8294f95096bc2a9d3ba",
+  "phrases": {
+    "appointment": {
+      "quote": "施行日前に旧民法第九百三十六条第一項の規定により選任された相続財産の管理人",
+      "span": [
+        0,
+        37
+      ]
+    },
+    "deeming": {
+      "quote": "新民法第九百三十六条第一項の規定により選任された相続財産の清算人とみなす。",
+      "span": [
+        46,
+        83
+      ]
+    },
+    "effective_window": {
+      "quote": "施行日以後は",
+      "span": [
+        39,
+        45
+      ]
+    }
+  },
+  "source": {
+    "amendment": "令和三年四月二八日法律第二四号",
+    "locator": "129AC0000000089_20260624_508AC0000000045/129AC0000000089_20260624_508AC0000000045.xml",
+    "parallel_source": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210428024.htm",
+    "path": "/Law[1]/LawBody[1]/SupplProvision[57]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+    "revision": "129AC0000000089_20260624_508AC0000000045",
+    "sentence": "施行日前に旧民法第九百三十六条第一項の規定により選任された相続財産の管理人は、施行日以後は、新民法第九百三十六条第一項の規定により選任された相続財産の清算人とみなす。",
+    "sha256": "4bbaa55efa592c2529a30e2a1aa6b653d11da3b61341ccc235d7d99571e650b7",
+    "type": "bulk"
+  }
+}

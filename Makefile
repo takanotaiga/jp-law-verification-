@@ -6,6 +6,7 @@ check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
 	lake env lean -t 0 tests/CivilTransition.lean
+	lake env lean -t 0 tests/CivilEstateRole.lean
 	$(PYTHON) -m unittest discover -s tests -v
 
 acquire:
@@ -27,6 +28,8 @@ audit:
 	$(PYTHON) -m jplaw.model_binding evidence/civil-transition-model-binding.json
 	$(PYTHON) -m jplaw.model_binding evidence/civil-disposition-model-binding.json
 	$(PYTHON) -m jplaw.basis_binding evidence/civil-former-basis-binding.json
+	$(PYTHON) -m jplaw.basis_binding evidence/civil-estate-role-editions.json
+	$(PYTHON) -m jplaw.model_binding evidence/civil-estate-role-supplement.json
 
 report:
 	$(PYTHON) -m jplaw.changes

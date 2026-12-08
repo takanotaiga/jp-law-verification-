@@ -1,0 +1,46 @@
+[
+  {
+    "clauses": [
+      {
+        "address": [
+          "936",
+          "1",
+          ""
+        ],
+        "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "text": "相続人が数人ある場合には、家庭裁判所は、相続人の中から、相続財産の管理人を選任しなければならない。"
+      }
+    ],
+    "interpretation_status": "Manually mapped; independent legal review pending.",
+    "model": "JPVerify/CivilEstateRole.lean",
+    "model_sha256": "de104150008c6ec540dde071295670e119acaba3293ac8294f95096bc2a9d3ba",
+    "source": {
+      "date": "2023-03-31",
+      "law": "129AC0000000089",
+      "revision": "129AC0000000089_20221216_504AC0000000102",
+      "sha256": "47bbb6d396945561dc35943bd1f7fb5cf779c3d3d68a65a8c6d48adef6990cdb"
+    }
+  },
+  {
+    "clauses": [
+      {
+        "address": [
+          "936",
+          "1",
+          ""
+        ],
+        "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "text": "相続人が数人ある場合には、家庭裁判所は、相続人の中から、相続財産の清算人を選任しなければならない。"
+      }
+    ],
+    "interpretation_status": "Manually mapped; independent legal review pending.",
+    "model": "JPVerify/CivilEstateRole.lean",
+    "model_sha256": "de104150008c6ec540dde071295670e119acaba3293ac8294f95096bc2a9d3ba",
+    "source": {
+      "date": "2023-04-01",
+      "law": "129AC0000000089",
+      "revision": "129AC0000000089_20230401_503AC0000000061",
+      "sha256": "34e5877eb83d8b8c0ca9c2575b6db6f0b57d29f0638eb4dff92f5ec49d554bfc"
+    }
+  }
+]
