@@ -1,7 +1,7 @@
 PYTHON ?= python3
 ASOF ?= 2026-12-08
 
-.PHONY: check acquire index analyze proof audit history-candidate-audit history-unqualified-item-audit history-gap-audit archival-citation-audit postal-enactment-audit dated-enactment-audit historical-body-audit real-property-audit civil-rehabilitation-audit house-legacy-audit report run
+.PHONY: check acquire index analyze proof audit history-candidate-audit history-unqualified-item-audit history-gap-audit archival-citation-audit postal-enactment-audit dated-enactment-audit historical-body-audit real-property-audit civil-rehabilitation-audit house-legacy-audit secured-bonds-inventory secured-bonds-audit report run
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -125,6 +125,21 @@ house-legacy-audit:
 		--ndl-report evidence/historical-ndl-index-gaps.json \
 		--law 138AC0000000052 --before 2006-12-15 --title-pattern '[担擔]保[付附]社債信託法' \
 		--output evidence/historical-house-legacy-audit.json
+
+secured-bonds-inventory:
+	$(PYTHON) -m jplaw.amendment_inventory --verify \
+		--review research/secured-bonds-replacement.json \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--output evidence/historical-secured-bonds-inventory.json
+
+secured-bonds-audit: secured-bonds-inventory
+	lake build
+	$(PYTHON) -m jplaw.article_replacement --verify \
+		--review research/secured-bonds-replacement.json \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--output evidence/historical-secured-bonds-comparison.json \
+		--lean-output evidence/cases/SecuredBondsReplacementCertificates.lean \
+		--proof-manifest evidence/historical-secured-bonds-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes

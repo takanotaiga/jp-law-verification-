@@ -1,0 +1,81 @@
+{
+  "bindings": {
+    "10b797855cd613791a2724f0fc629e8d7cea4e071bf2deca9af74b9912b2a73d": {
+      "amendment": "0000132966",
+      "block": "CA00015",
+      "kind": "scope-separation",
+      "parent": null,
+      "target_article": 2
+    },
+    "1b371d325cb2916a1f3d7f32c4e97cfe55ef881a0c64147c67e73d13d039ea5a": {
+      "article": 2,
+      "kind": "unequal-earlier-text",
+      "law": "138AC0000000052"
+    },
+    "29b6322dfbeb75ee64bcfa704b0e9f95495474b73b044935939fe8afe88414bc": {
+      "amendment": "0000108344",
+      "block": "CA01407",
+      "kind": "scope-separation",
+      "parent": "0000099657",
+      "target_article": 11
+    },
+    "47cae732c0e50f5af0861a0c403e5ee92a90f78fcd07479b2cc4a3465939f635": {
+      "amendment": "0000110365",
+      "block": "DA00339",
+      "kind": "scope-separation",
+      "parent": "0000050328",
+      "target_article": 2
+    },
+    "933f503cdfcd00c184f01146504074068e5ba8c691dd0a213de479380041d680": {
+      "amendment": "0000110289",
+      "block": "DA00609",
+      "kind": "scope-separation",
+      "parent": null,
+      "target_article": 2
+    },
+    "b2115df979dba509721bedbd20283e850653f5080e2ca7801f1a5e12f3f465b2": {
+      "amendment": "0000083666",
+      "block": "DA00074",
+      "kind": "scope-separation",
+      "parent": "0000083232",
+      "target_article": 6
+    },
+    "e32be8d7fc77c5dcf845bb27ec01190ba2cdba19f5c920e353905e17f35c47bf": {
+      "amendment": "0000114043",
+      "block": "DA01006",
+      "kind": "scope-separation",
+      "parent": null,
+      "target_article": 2
+    },
+    "eb33bde1c9d110af7b961cba72ff57a98317ee462e18aec3381aa8c6962f8f7d": {
+      "amendment": "0000123044",
+      "block": "CA00080",
+      "kind": "scope-separation",
+      "parent": null,
+      "target_article": 2
+    },
+    "f0a3b858cbee378ee5003b0b7699d8c9683dd672d06bba7e40e5b65db266fee7": {
+      "address": [
+        2,
+        1
+      ],
+      "citation": [
+        "416AC0000000075_20141201_425AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[1]/ItemSentence[1]/Column[1]/Sentence[1]",
+        [
+          9,
+          29
+        ]
+      ],
+      "comparison": "138AC0000000052_20150501_426AC0000000091",
+      "kind": "chapter-replacement-comparison",
+      "law": "138AC0000000052",
+      "prior_date_source": "417CO0000000201_20060501_418CO0000000181",
+      "replacement_date_source": "419M60000002047_20070930_000000000000000"
+    }
+  },
+  "lean_sha256": "6abaff43dc4c8c7624688974e236682af4030f5201ebe6a3a1889e2994cf62fe",
+  "namespace": "JPVerify.ArticleReplacementCertificates",
+  "report_sha256": "09094b37a383c6d05534795ef613fc4fb0d69b8413cc27ce537034f8fcfdcd43",
+  "scope_predicate_sha256": "5add4488898047362ce364eb62767d4a1ecec83b0529ba87268261c7fa027a6a"
+}

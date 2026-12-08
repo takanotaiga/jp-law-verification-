@@ -1,0 +1,191 @@
+{
+  "address": [
+    2,
+    1
+  ],
+  "company_date": {
+    "commencement_path": "/Law[1]/LawBody[1]/SupplProvision[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+    "law_number": "平成十七年政令第二百一号",
+    "names_law": "会社法",
+    "xml": {
+      "revision": "417CO0000000201_20060501_418CO0000000181",
+      "sha256": "1a4381acb2e215a6399c7a02de19c3829da0128ef73db750f11de646c1cbdbe5"
+    }
+  },
+  "comparison": {
+    "revision": "138AC0000000052_20150501_426AC0000000091",
+    "sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9"
+  },
+  "earlier_replacement": {
+    "clause": 121,
+    "commencement": "DA19686",
+    "directive": "CA00745",
+    "first": "CA00746",
+    "last": "CA00749",
+    "publication": "0000102829",
+    "start": "CA00729",
+    "stop": "CB00908"
+  },
+  "followups": [
+    {
+      "clause": 73,
+      "mechanism": "disjoint-supplementary-articles",
+      "parent": "0000099657",
+      "parent_title": "信託業法",
+      "publication": "0000108344",
+      "start": "CA01407",
+      "stop": "CB01531"
+    },
+    {
+      "clause": 39,
+      "publication": "0000110289",
+      "qualification": "CA00133",
+      "start": "DA00609",
+      "stop": "DB00612",
+      "supplement": true
+    },
+    {
+      "clause": 40,
+      "mechanism": "supplement-paragraph-deletion",
+      "parent": "0000050328",
+      "parent_title": "企業担保法",
+      "publication": "0000110365",
+      "start": "DA00339",
+      "stop": "DB00341",
+      "supplement": true
+    },
+    {
+      "clause": 21,
+      "publication": "0000114043",
+      "start": "DA01006",
+      "stop": "DB01008",
+      "supplement": true
+    },
+    {
+      "clause": 14,
+      "publication": "0000123044",
+      "start": "CA00080",
+      "stop": "CB00082"
+    },
+    {
+      "clause": 3,
+      "publication": "0000132966",
+      "start": "CA00015",
+      "stop": "CB00017"
+    }
+  ],
+  "indirect_discrepancy": {
+    "clause": 2,
+    "mechanism": "disjoint-parent-articles",
+    "parent": "0000083232",
+    "parent_title": "金融監督庁設置法の施行に伴う関係法律の整備に関する法律",
+    "publication": "0000083666",
+    "start": "DA00074",
+    "stop": null,
+    "supplement": true
+  },
+  "parents": [
+    {
+      "clause": 4,
+      "paragraph": true,
+      "publication": "0000050328",
+      "start": "DA00179",
+      "stop": "DB00188",
+      "supplement": true
+    },
+    {
+      "clause": 11,
+      "publication": "0000099657",
+      "qualification": "CA00057",
+      "start": "DA00835",
+      "stop": "DB00855",
+      "supplement": true
+    },
+    {
+      "clause": 6,
+      "publication": "0000083232",
+      "start": "CA00057",
+      "stop": "CB00066"
+    }
+  ],
+  "publications": {
+    "0000050328": {
+      "law_number": "昭和33年法律第106号",
+      "sha256": "33a231d5f57dd00a8f610a07508f0989b6947083991635518223fd26a7c35dd3",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02819580430106.htm"
+    },
+    "0000083232": {
+      "law_number": "平成9年法律第102号",
+      "sha256": "818510a00cbe44f8a2ead3e5c91f09e52b7902c6f237d66bb696080d4faa86c6",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/14019970620102.htm"
+    },
+    "0000083666": {
+      "law_number": "平成9年法律第121号",
+      "sha256": "175e40a88fed8f965f9c0f906c77f901edc3da3b07738a2880ff60dec31ffe0c",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/14119971212121.htm"
+    },
+    "0000099657": {
+      "law_number": "平成16年法律第154号",
+      "sha256": "cf677404edeef7c6267b6778595c08bc0509df4a15d5823aaffc199609228c3a",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041203154.htm"
+    },
+    "0000102829": {
+      "law_number": "平成17年法律第87号",
+      "sha256": "1418e20943c72fe9b1965319cb980cdd7097466b7e50c0e1c6334ef59289382b",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm"
+    },
+    "0000108344": {
+      "law_number": "平成18年法律第109号",
+      "sha256": "d298b06ad15ff79e43efec67704eafe84baa0fdae65e5d02226e7ad6cc0b7552",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16520061215109.htm"
+    },
+    "0000110289": {
+      "law_number": "平成19年法律第74号",
+      "sha256": "dfeab9ad22ab5098e987f8d09bf2200668e2cbba93abf58a088554bc12583089",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16620070601074.htm"
+    },
+    "0000110365": {
+      "law_number": "平成19年法律第85号",
+      "sha256": "520e1d1ad6c1c07b53995b371d235ed9f78ebf0c8dfe7f8ad87f9ec72b879cb9",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16620070613085.htm"
+    },
+    "0000114043": {
+      "law_number": "平成20年法律第65号",
+      "sha256": "6f75e3dfefae6a237ed0bf6d6fa858a86f207f365f176ecb3f8e4fa0b3c2ba15",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16920080613065.htm"
+    },
+    "0000123044": {
+      "law_number": "平成23年法律第53号",
+      "sha256": "7903480bc6680a90fddc68f4b89194190e958d40f665a2ef8d74aa4d018cd06e",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110525053.htm"
+    },
+    "0000132966": {
+      "law_number": "平成26年法律第91号",
+      "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+    }
+  },
+  "replacement": {
+    "chapter": "CA00080",
+    "clause": 10,
+    "commencement": "DA01613",
+    "commencement_alias": "CA00032",
+    "directive": "CA00079",
+    "first": "CA00084",
+    "last": "CA00087",
+    "publication": "0000108344",
+    "start": "CA00073",
+    "stop": "CB00282"
+  },
+  "trust_date": {
+    "commencement_path": "/Law[1]/LawBody[1]/SupplProvision[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+    "law_number": "平成十九年内閣府令第四十七号",
+    "names_law": "信託法",
+    "qualification_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+    "target_law_number": "平成十八年法律第百八号",
+    "xml": {
+      "revision": "419M60000002047_20070930_000000000000000",
+      "sha256": "78694590246899d02f9448ee0973b26720affcea0ab00ffc462f812590dea420"
+    }
+  }
+}
