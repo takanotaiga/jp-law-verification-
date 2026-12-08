@@ -725,3 +725,13 @@ Lean 4で、指定と個別事務の移譲が必要であること、および�
 空の保存先から公的資料1,125ファイルを取得し、関連する9監査の保存済み成果物との一致を確認した。所要175.18秒、子プロセスの最大RSSは408,804 KiB。地方自治法の改正目録475件を追加で読み、衆議院HTMLの正規化後の段落で「地方自治法（法令番号）の一部を次のように改正する。」に一致する箇所を抽出した。342文書・343箇所のうち342箇所が第67号で、第76号の1箇所は昭和38年法律第99号。法令番号を省略する書式や、別の言い回しで改正を指示する書式はこの比較の範囲外。 [475件の目録](evidence/local-government-history.json) · [第76号の箇所](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04319630608099.htm#CA00002)
 
 旧第2条の全文復元に向け、昭和23年法律第179号が旧第3項第4号から第6号と第8号を新設した本文、昭和31年法律第147号が旧第5項第4号を新設した本文を確認した。老人福祉法の施行期日を定める昭和38年政令第246号を国立公文書館の目録で同定した。同日公布の老人福祉法施行令第247号は自らの施行日を1963年8月1日と明記する。第246号の本文との照合前のため、今回の旧第2条の監査は老人福祉法附則の施行期間を用いている。 [昭和23年法の新設規定](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480720179.htm#CA00003) · [昭和31年法の新設規定](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02419560612147.htm#CA00013) · [政令第246号の御署名原本目録](https://www.digital.archives.go.jp/api/iiif/683135/manifest.json) · [施行令第247号の比較版](https://laws.e-gov.go.jp/api/2/law_data/338CO0000000247_20260401_508CO0000000060?response_format=xml)
+
+## 旧第2条の施設事務二号の全文復元
+
+1948年7月20日から1964年4月1日までに公布された地方自治法改正の目録68件を対象に、衆議院の公布資料から73の改正範囲を確認した。同条第3項第6号は昭和23年法律第179号が挿入した全文、第5項第4号は昭和31年法律第147号が挿入した全文を起点とした。法令全体に及ぶ昭和35年法律第113号の大臣名の置換も、二号の再現本文に該当語句があるか照合した。 [第3項第6号の新設本文](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480720179.htm#CA00010) · [第5項第4号の新設本文](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02419560612147.htm#CA00013) · [68件の改正範囲と本文](evidence/local-government-facility-text.json)
+
+第3項第6号では、昭和27年法律第306号による施設名の置換と、老人福祉法による「養老施設」の削除・「老人ホーム等の老人福祉施設」の追加を順に適用した。第5項第4号では老人福祉法が「養老施設」を「老人ホーム」に置き換えた。両号で昭和38年法律第99号の「営造物」から「施設」への置換が1964年4月1日に施行される。これらの6操作から1964年3月31日と4月1日の二号の全文を再現した。 [昭和27年の置換](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520815306.htm#CA00011) · [老人福祉法の操作](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04319630711133.htm#DA00145) · [昭和38年の置換](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04319630608099.htm#CA00011)
+
+昭和31年政令第253号の附則は、昭和31年法律第147号のただし書に係る部分を除いた施行日を1956年9月1日と明記する。第5項第4号の新設日に採用し、期間内に施行期日を指定する政令第252号も国立公文書館の御署名原本の目録で同定した。昭和27年法と老人福祉法の施行日は公布本文の法定期間を用いた。1952年9月1日や1963年8月1日のように採用した期間の内側にある照会では、本文を未確定とした。12日付×2号の24照会のうち16照会を復元した。 [政令第253号を含むe-Gov版](https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016_20261001_508CO0000000274?response_format=xml) · [政令第252号の目録](https://www.digital.archives.go.jp/api/iiif/678904/manifest.json)
+
+`make local-government-facility-text-audit` で、改正目録、施行日根拠、全文の置換、未確定の照会を含む26件の公理依存ゼロのLean 4証明を再検査する。検査対象は公布本文を基に復元した二号の本文。当時の独立した統合版との全文照合、昭和27年法と老人福祉法の期間内の施行日、旧第2条の他の項・号、個別事案への適用、2010年4月1日時点の引用先全文は未検証。 [証明と資料の対応](evidence/local-government-facility-text-certificates.json)

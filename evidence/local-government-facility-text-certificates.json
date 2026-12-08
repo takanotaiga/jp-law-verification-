@@ -1,0 +1,777 @@
+{
+  "bindings": {
+    "0531d4950322622811aefad131a5c8b62bada0330b9c9ad9058d6db7053611a4": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/9126d4811c4ce0e7ed981e3ef933023dcb742fef3e5b5a279b485aeb02888795.html",
+        "bytes": 25137,
+        "page_title": "法律第百七十九号（昭二三・七・二〇）",
+        "sha256": "0c9e4c3eeb74f2dc63d9cac3f8c6e296f29341d94bfb23c02e40706d816a5f67",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480720179.htm"
+      },
+      "changes": {
+        "0000045158": "46b4d1d0a0421f5c80193d7b7b23d7922e24ec299bf07769ab061c5673c1e68b",
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00010",
+        "paragraph": 11,
+        "text": "六　病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、質屋、授産場、託児所、養老院、慈善院、少年教護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
+      },
+      "coordinate": [
+        2,
+        3,
+        6
+      ],
+      "day": "1964-04-01",
+      "kind": "replayed-from-reviewed-publications",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "0f685faf1ab51e68971da214bdc75117903ce129e5f0d4968881077e3a9ee8b5": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/9126d4811c4ce0e7ed981e3ef933023dcb742fef3e5b5a279b485aeb02888795.html",
+        "bytes": 25137,
+        "page_title": "法律第百七十九号（昭二三・七・二〇）",
+        "sha256": "0c9e4c3eeb74f2dc63d9cac3f8c6e296f29341d94bfb23c02e40706d816a5f67",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480720179.htm"
+      },
+      "changes": {
+        "0000045158": "46b4d1d0a0421f5c80193d7b7b23d7922e24ec299bf07769ab061c5673c1e68b",
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00010",
+        "paragraph": 11,
+        "text": "六　病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、質屋、授産場、託児所、養老院、慈善院、少年教護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
+      },
+      "coordinate": [
+        2,
+        3,
+        6
+      ],
+      "day": "1952-09-01",
+      "kind": "inside-statutory-window",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "2bf880b8128ece79da3a18fa88cbf03c885aa36b51d47272f60122c74661a140": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/9126d4811c4ce0e7ed981e3ef933023dcb742fef3e5b5a279b485aeb02888795.html",
+        "bytes": 25137,
+        "page_title": "法律第百七十九号（昭二三・七・二〇）",
+        "sha256": "0c9e4c3eeb74f2dc63d9cac3f8c6e296f29341d94bfb23c02e40706d816a5f67",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480720179.htm"
+      },
+      "changes": {
+        "0000045158": "46b4d1d0a0421f5c80193d7b7b23d7922e24ec299bf07769ab061c5673c1e68b",
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00010",
+        "paragraph": 11,
+        "text": "六　病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、質屋、授産場、託児所、養老院、慈善院、少年教護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
+      },
+      "coordinate": [
+        2,
+        3,
+        6
+      ],
+      "day": "1956-09-12",
+      "kind": "replayed-from-reviewed-publications",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "36e4b12a61290328e4a5bd8f17b0fd1ad86a30a9fbfb619b9def206afa02f6e7": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/5ce2ee0a386978cd36cbb6d2a23980e8fb2c2242ce61087c9d942f4c1b7a5813.html",
+        "bytes": 164909,
+        "page_title": "法律第百四十七号（昭三一・六・一二）",
+        "sha256": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02419560612147.htm"
+      },
+      "changes": {
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00013",
+        "paragraph": 17,
+        "text": "四　高等学校、盲学校、ろう学校、養護学校、研究所、試験場、図書館、博物館、体育館、美術館、物品陳列所、病院及び療養所その他の保健医療施設、授産施設、養老施設その他の社会福祉施設、労働会館その他の労働福祉施設、運動場等の営造物の設置及び管理、文化財の保護及び管理、生活困窮者及び身体障害者の保護、罹災者の救護、土地区画整理事業の実施、農林水産業及び中小企業その他の産業の指導及び振興、特産物の保護奨励に関する事務等で一般の市町村が処理することが不適当であると認められる程度の規模の事務に関すること。"
+      },
+      "coordinate": [
+        2,
+        5,
+        4
+      ],
+      "day": "1964-04-01",
+      "kind": "replayed-from-reviewed-publications",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "406b1a52093e570e4d1598a5e61b32893a567a5c5c93bead9064e5dd96efe4b8": {
+      "comparison": {
+        "law_number": "昭和三一年七月三一日政令第二五三号",
+        "sentence": {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[19]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "text": "この政令は、地方自治法の一部を改正する法律（昭和三十一年法律第百四十七号。附則第一項ただし書に係る部分を除く。）の施行の日（昭和三十一年九月一日）から施行する。"
+        },
+        "xml": {
+          "amendment": "令和八年政令第二百七十四号",
+          "archive": "api/historical-text/322CO0000000016_20261001_508CO0000000274.xml",
+          "date": "2026-10-01",
+          "law_number": "昭和二十二年政令第十六号",
+          "revision": "322CO0000000016_20261001_508CO0000000274",
+          "sha256": "0bc858611367600bfc111883c1668609cb9b293cbf5f88a74a425837a15b8011",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016_20261001_508CO0000000274?response_format=xml"
+        }
+      },
+      "kind": "corroborating-commencement-within-statutory-window",
+      "order": {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/288b4b52d45ed92ecf1f1190ff576c9011aebaff0c1c9df6139a340eaecd4c39.json",
+            "sha256": "17c770780e42510fc825938003d9b7dbd5533011c4a99cb815a6b4451b13d068",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000048903"
+          },
+          "history": {
+            "archive": "api/ndl-index/6c44b84019f54c66ba1e3df849fa16ef264c446d90345baa1d22f777aa8cd654.json",
+            "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000048903"
+          },
+          "links": {
+            "archive": "api/ndl-index/25ec02913f52de9b8bd5f0d227036e2f2cbba7f2bb9f352857440efdb0b2041c.json",
+            "sha256": "bda0c87a16a084ac9e303628bbb1285d32d9cfcfef25ebd27ded9d496884b1ee",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000048903"
+          }
+        },
+        "id": "0000048903",
+        "issued": "1956-07-31",
+        "manifest": {
+          "archive": "national-archives/678904.json",
+          "image_content_checked": false,
+          "sha256": "4c69b46657fd0bd10aafa94c49c478ea5ecd3ea4404247f5af9b6aabb03faeb2",
+          "title": "地方自治法の一部を改正する法律の施行期日を定める政令・御署名原本・昭和三十一年・第一一巻・政令第二五二号",
+          "url": "https://www.digital.archives.go.jp/api/iiif/678904/manifest.json",
+          "viewer": "https://www.digital.archives.go.jp/file/678904"
+        }
+      },
+      "source": {
+        "anchor": "DA00673",
+        "paragraph": 867,
+        "text": "１　この法律は、公布の日から起算して三月をこえない範囲内において政令で定める日から施行する。ただし、第二百四条第一項の次に一項を加える改正規定中薪炭手当に係る部分は、国家公務員に対して薪炭手当を支給することを定める法律が施行される日から施行する。"
+      }
+    },
+    "45128a0740ad7b4a90187d2d29708923bdb579424e63114bb1083d68959b6dba": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/9126d4811c4ce0e7ed981e3ef933023dcb742fef3e5b5a279b485aeb02888795.html",
+        "bytes": 25137,
+        "page_title": "法律第百七十九号（昭二三・七・二〇）",
+        "sha256": "0c9e4c3eeb74f2dc63d9cac3f8c6e296f29341d94bfb23c02e40706d816a5f67",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480720179.htm"
+      },
+      "changes": {
+        "0000045158": "46b4d1d0a0421f5c80193d7b7b23d7922e24ec299bf07769ab061c5673c1e68b",
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00010",
+        "paragraph": 11,
+        "text": "六　病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、質屋、授産場、託児所、養老院、慈善院、少年教護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
+      },
+      "coordinate": [
+        2,
+        3,
+        6
+      ],
+      "day": "1956-09-01",
+      "kind": "replayed-from-reviewed-publications",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "4bcf511b3c628fe44342e7cdbecd71846bc05476322df38fd88756981f9fde49": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/5ce2ee0a386978cd36cbb6d2a23980e8fb2c2242ce61087c9d942f4c1b7a5813.html",
+        "bytes": 164909,
+        "page_title": "法律第百四十七号（昭三一・六・一二）",
+        "sha256": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02419560612147.htm"
+      },
+      "changes": {
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00013",
+        "paragraph": 17,
+        "text": "四　高等学校、盲学校、ろう学校、養護学校、研究所、試験場、図書館、博物館、体育館、美術館、物品陳列所、病院及び療養所その他の保健医療施設、授産施設、養老施設その他の社会福祉施設、労働会館その他の労働福祉施設、運動場等の営造物の設置及び管理、文化財の保護及び管理、生活困窮者及び身体障害者の保護、罹災者の救護、土地区画整理事業の実施、農林水産業及び中小企業その他の産業の指導及び振興、特産物の保護奨励に関する事務等で一般の市町村が処理することが不適当であると認められる程度の規模の事務に関すること。"
+      },
+      "coordinate": [
+        2,
+        5,
+        4
+      ],
+      "day": "1956-09-01",
+      "kind": "replayed-from-reviewed-publications",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "584e56b34f4d400f9e6d3130c45ee677b8bc0b48145d29ace8f1e44b1e248d4d": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/9126d4811c4ce0e7ed981e3ef933023dcb742fef3e5b5a279b485aeb02888795.html",
+        "bytes": 25137,
+        "page_title": "法律第百七十九号（昭二三・七・二〇）",
+        "sha256": "0c9e4c3eeb74f2dc63d9cac3f8c6e296f29341d94bfb23c02e40706d816a5f67",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480720179.htm"
+      },
+      "changes": {
+        "0000045158": "46b4d1d0a0421f5c80193d7b7b23d7922e24ec299bf07769ab061c5673c1e68b",
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00010",
+        "paragraph": 11,
+        "text": "六　病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、質屋、授産場、託児所、養老院、慈善院、少年教護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
+      },
+      "coordinate": [
+        2,
+        3,
+        6
+      ],
+      "day": "1948-08-01",
+      "kind": "replayed-from-reviewed-publications",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "69c978cf80a00a966fd09f328d3c503d2bea3451193119c7c3f1572fdccd05b9": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/9126d4811c4ce0e7ed981e3ef933023dcb742fef3e5b5a279b485aeb02888795.html",
+        "bytes": 25137,
+        "page_title": "法律第百七十九号（昭二三・七・二〇）",
+        "sha256": "0c9e4c3eeb74f2dc63d9cac3f8c6e296f29341d94bfb23c02e40706d816a5f67",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480720179.htm"
+      },
+      "changes": {
+        "0000045158": "46b4d1d0a0421f5c80193d7b7b23d7922e24ec299bf07769ab061c5673c1e68b",
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00010",
+        "paragraph": 11,
+        "text": "六　病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、質屋、授産場、託児所、養老院、慈善院、少年教護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
+      },
+      "coordinate": [
+        2,
+        3,
+        6
+      ],
+      "day": "1963-08-11",
+      "kind": "replayed-from-reviewed-publications",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "7bbe411ff19ab1ea251e291812a36268be22272ced0d9b36f6c1650b56e81a45": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/5ce2ee0a386978cd36cbb6d2a23980e8fb2c2242ce61087c9d942f4c1b7a5813.html",
+        "bytes": 164909,
+        "page_title": "法律第百四十七号（昭三一・六・一二）",
+        "sha256": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02419560612147.htm"
+      },
+      "changes": {
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00013",
+        "paragraph": 17,
+        "text": "四　高等学校、盲学校、ろう学校、養護学校、研究所、試験場、図書館、博物館、体育館、美術館、物品陳列所、病院及び療養所その他の保健医療施設、授産施設、養老施設その他の社会福祉施設、労働会館その他の労働福祉施設、運動場等の営造物の設置及び管理、文化財の保護及び管理、生活困窮者及び身体障害者の保護、罹災者の救護、土地区画整理事業の実施、農林水産業及び中小企業その他の産業の指導及び振興、特産物の保護奨励に関する事務等で一般の市町村が処理することが不適当であると認められる程度の規模の事務に関すること。"
+      },
+      "coordinate": [
+        2,
+        5,
+        4
+      ],
+      "day": "1956-09-12",
+      "kind": "replayed-from-reviewed-publications",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "7c5f5a37a87ddb6eb59d9a847b81854539deebcb769743b933fcb3e6cd7cb64c": {
+      "kind": "reviewed-enactment-inventory",
+      "sources": [
+        "0000040286",
+        "0000040287",
+        "0000040319",
+        "0000040578",
+        "0000040696",
+        "0000041507",
+        "0000041468",
+        "0000041572",
+        "0000042426",
+        "0000042504",
+        "0000042525",
+        "0000042651",
+        "0000043637",
+        "0000043726",
+        "0000043724",
+        "0000045086",
+        "0000045065",
+        "0000045095",
+        "0000045025",
+        "0000045103",
+        "0000045068",
+        "0000045121",
+        "0000045158",
+        "0000045164",
+        "0000045481",
+        "0000045906",
+        "0000046060",
+        "0000046166",
+        "0000046989",
+        "0000047095",
+        "0000047125",
+        "0000047147",
+        "0000047458",
+        "0000047604",
+        "0000047603",
+        "0000047986",
+        "0000048019",
+        "0000048579",
+        "0000048771",
+        "0000048851",
+        "0000049511",
+        "0000049539",
+        "0000049541",
+        "0000049574",
+        "0000050233",
+        "0000050280",
+        "0000050288",
+        "0000050290",
+        "0000050292",
+        "0000051019",
+        "0000051170",
+        "0000051282",
+        "0000051932",
+        "0000052029",
+        "0000052108",
+        "0000052178",
+        "0000052392",
+        "0000052990",
+        "0000053334",
+        "0000053883",
+        "0000053928",
+        "0000053926",
+        "0000053931",
+        "0000054169",
+        "0000054192",
+        "0000054653",
+        "0000054871",
+        "0000054981"
+      ]
+    },
+    "8792aa31ff382848caa2edc0bdfb21acd707397e1b8cc2ef90231921e54538b2": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/5ce2ee0a386978cd36cbb6d2a23980e8fb2c2242ce61087c9d942f4c1b7a5813.html",
+        "bytes": 164909,
+        "page_title": "法律第百四十七号（昭三一・六・一二）",
+        "sha256": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02419560612147.htm"
+      },
+      "changes": {
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00013",
+        "paragraph": 17,
+        "text": "四　高等学校、盲学校、ろう学校、養護学校、研究所、試験場、図書館、博物館、体育館、美術館、物品陳列所、病院及び療養所その他の保健医療施設、授産施設、養老施設その他の社会福祉施設、労働会館その他の労働福祉施設、運動場等の営造物の設置及び管理、文化財の保護及び管理、生活困窮者及び身体障害者の保護、罹災者の救護、土地区画整理事業の実施、農林水産業及び中小企業その他の産業の指導及び振興、特産物の保護奨励に関する事務等で一般の市町村が処理することが不適当であると認められる程度の規模の事務に関すること。"
+      },
+      "coordinate": [
+        2,
+        5,
+        4
+      ],
+      "day": "1952-09-01",
+      "kind": "before-tracked-lineage",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "9071936a4924dd56827cb5006927414962addb7788628a7448e3454ab7384e2a": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/5ce2ee0a386978cd36cbb6d2a23980e8fb2c2242ce61087c9d942f4c1b7a5813.html",
+        "bytes": 164909,
+        "page_title": "法律第百四十七号（昭三一・六・一二）",
+        "sha256": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02419560612147.htm"
+      },
+      "changes": {
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00013",
+        "paragraph": 17,
+        "text": "四　高等学校、盲学校、ろう学校、養護学校、研究所、試験場、図書館、博物館、体育館、美術館、物品陳列所、病院及び療養所その他の保健医療施設、授産施設、養老施設その他の社会福祉施設、労働会館その他の労働福祉施設、運動場等の営造物の設置及び管理、文化財の保護及び管理、生活困窮者及び身体障害者の保護、罹災者の救護、土地区画整理事業の実施、農林水産業及び中小企業その他の産業の指導及び振興、特産物の保護奨励に関する事務等で一般の市町村が処理することが不適当であると認められる程度の規模の事務に関すること。"
+      },
+      "coordinate": [
+        2,
+        5,
+        4
+      ],
+      "day": "1963-08-11",
+      "kind": "replayed-from-reviewed-publications",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "929bfc9ab43efeef75b18c1e2762446dd2245b22efdcf62bdf31ac8e26e06326": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/5ce2ee0a386978cd36cbb6d2a23980e8fb2c2242ce61087c9d942f4c1b7a5813.html",
+        "bytes": 164909,
+        "page_title": "法律第百四十七号（昭三一・六・一二）",
+        "sha256": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02419560612147.htm"
+      },
+      "changes": {
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00013",
+        "paragraph": 17,
+        "text": "四　高等学校、盲学校、ろう学校、養護学校、研究所、試験場、図書館、博物館、体育館、美術館、物品陳列所、病院及び療養所その他の保健医療施設、授産施設、養老施設その他の社会福祉施設、労働会館その他の労働福祉施設、運動場等の営造物の設置及び管理、文化財の保護及び管理、生活困窮者及び身体障害者の保護、罹災者の救護、土地区画整理事業の実施、農林水産業及び中小企業その他の産業の指導及び振興、特産物の保護奨励に関する事務等で一般の市町村が処理することが不適当であると認められる程度の規模の事務に関すること。"
+      },
+      "coordinate": [
+        2,
+        5,
+        4
+      ],
+      "day": "1963-06-08",
+      "kind": "replayed-from-reviewed-publications",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "9a3e9353719bf5efff2d7f34860bda47fdef950cc4bf600e2ccdfd96573b2338": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/5ce2ee0a386978cd36cbb6d2a23980e8fb2c2242ce61087c9d942f4c1b7a5813.html",
+        "bytes": 164909,
+        "page_title": "法律第百四十七号（昭三一・六・一二）",
+        "sha256": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02419560612147.htm"
+      },
+      "changes": {
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00013",
+        "paragraph": 17,
+        "text": "四　高等学校、盲学校、ろう学校、養護学校、研究所、試験場、図書館、博物館、体育館、美術館、物品陳列所、病院及び療養所その他の保健医療施設、授産施設、養老施設その他の社会福祉施設、労働会館その他の労働福祉施設、運動場等の営造物の設置及び管理、文化財の保護及び管理、生活困窮者及び身体障害者の保護、罹災者の救護、土地区画整理事業の実施、農林水産業及び中小企業その他の産業の指導及び振興、特産物の保護奨励に関する事務等で一般の市町村が処理することが不適当であると認められる程度の規模の事務に関すること。"
+      },
+      "coordinate": [
+        2,
+        5,
+        4
+      ],
+      "day": "1956-07-01",
+      "kind": "before-tracked-lineage",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "9bcbfd7bbca59f9e5c45782cbc76262a1f1fce2255591c1860d9e0cfeb62d780": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/9126d4811c4ce0e7ed981e3ef933023dcb742fef3e5b5a279b485aeb02888795.html",
+        "bytes": 25137,
+        "page_title": "法律第百七十九号（昭二三・七・二〇）",
+        "sha256": "0c9e4c3eeb74f2dc63d9cac3f8c6e296f29341d94bfb23c02e40706d816a5f67",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480720179.htm"
+      },
+      "changes": {
+        "0000045158": "46b4d1d0a0421f5c80193d7b7b23d7922e24ec299bf07769ab061c5673c1e68b",
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00010",
+        "paragraph": 11,
+        "text": "六　病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、質屋、授産場、託児所、養老院、慈善院、少年教護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
+      },
+      "coordinate": [
+        2,
+        3,
+        6
+      ],
+      "day": "1952-08-14",
+      "kind": "replayed-from-reviewed-publications",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "a0103199c2d4dbddc5a03c4d111534268eaeb8571d11e2f08b3639bad8134bfe": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/5ce2ee0a386978cd36cbb6d2a23980e8fb2c2242ce61087c9d942f4c1b7a5813.html",
+        "bytes": 164909,
+        "page_title": "法律第百四十七号（昭三一・六・一二）",
+        "sha256": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02419560612147.htm"
+      },
+      "changes": {
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00013",
+        "paragraph": 17,
+        "text": "四　高等学校、盲学校、ろう学校、養護学校、研究所、試験場、図書館、博物館、体育館、美術館、物品陳列所、病院及び療養所その他の保健医療施設、授産施設、養老施設その他の社会福祉施設、労働会館その他の労働福祉施設、運動場等の営造物の設置及び管理、文化財の保護及び管理、生活困窮者及び身体障害者の保護、罹災者の救護、土地区画整理事業の実施、農林水産業及び中小企業その他の産業の指導及び振興、特産物の保護奨励に関する事務等で一般の市町村が処理することが不適当であると認められる程度の規模の事務に関すること。"
+      },
+      "coordinate": [
+        2,
+        5,
+        4
+      ],
+      "day": "1952-11-15",
+      "kind": "before-tracked-lineage",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "b7140390af70f7f9cd261977d7381af17ef2bdcd8acb45cfa7cd93822a2192ea": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/9126d4811c4ce0e7ed981e3ef933023dcb742fef3e5b5a279b485aeb02888795.html",
+        "bytes": 25137,
+        "page_title": "法律第百七十九号（昭二三・七・二〇）",
+        "sha256": "0c9e4c3eeb74f2dc63d9cac3f8c6e296f29341d94bfb23c02e40706d816a5f67",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480720179.htm"
+      },
+      "changes": {
+        "0000045158": "46b4d1d0a0421f5c80193d7b7b23d7922e24ec299bf07769ab061c5673c1e68b",
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00010",
+        "paragraph": 11,
+        "text": "六　病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、質屋、授産場、託児所、養老院、慈善院、少年教護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
+      },
+      "coordinate": [
+        2,
+        3,
+        6
+      ],
+      "day": "1952-11-15",
+      "kind": "replayed-from-reviewed-publications",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "bb762abbea868a2e94e4fc620f6127bb1601a2f5583b187ceccd41190d76d5e1": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/5ce2ee0a386978cd36cbb6d2a23980e8fb2c2242ce61087c9d942f4c1b7a5813.html",
+        "bytes": 164909,
+        "page_title": "法律第百四十七号（昭三一・六・一二）",
+        "sha256": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02419560612147.htm"
+      },
+      "changes": {
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00013",
+        "paragraph": 17,
+        "text": "四　高等学校、盲学校、ろう学校、養護学校、研究所、試験場、図書館、博物館、体育館、美術館、物品陳列所、病院及び療養所その他の保健医療施設、授産施設、養老施設その他の社会福祉施設、労働会館その他の労働福祉施設、運動場等の営造物の設置及び管理、文化財の保護及び管理、生活困窮者及び身体障害者の保護、罹災者の救護、土地区画整理事業の実施、農林水産業及び中小企業その他の産業の指導及び振興、特産物の保護奨励に関する事務等で一般の市町村が処理することが不適当であると認められる程度の規模の事務に関すること。"
+      },
+      "coordinate": [
+        2,
+        5,
+        4
+      ],
+      "day": "1948-08-01",
+      "kind": "before-tracked-lineage",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "c3aa7723b079508b5924fdbd478a96c32fd53d90f5162579babc5ed5a298e818": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/5ce2ee0a386978cd36cbb6d2a23980e8fb2c2242ce61087c9d942f4c1b7a5813.html",
+        "bytes": 164909,
+        "page_title": "法律第百四十七号（昭三一・六・一二）",
+        "sha256": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02419560612147.htm"
+      },
+      "changes": {
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00013",
+        "paragraph": 17,
+        "text": "四　高等学校、盲学校、ろう学校、養護学校、研究所、試験場、図書館、博物館、体育館、美術館、物品陳列所、病院及び療養所その他の保健医療施設、授産施設、養老施設その他の社会福祉施設、労働会館その他の労働福祉施設、運動場等の営造物の設置及び管理、文化財の保護及び管理、生活困窮者及び身体障害者の保護、罹災者の救護、土地区画整理事業の実施、農林水産業及び中小企業その他の産業の指導及び振興、特産物の保護奨励に関する事務等で一般の市町村が処理することが不適当であると認められる程度の規模の事務に関すること。"
+      },
+      "coordinate": [
+        2,
+        5,
+        4
+      ],
+      "day": "1963-08-01",
+      "kind": "inside-statutory-window",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "cdd147b337861d4f6b9eb46a83f147d0ae91e099708a4e5f573fc1b05e3a9264": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/9126d4811c4ce0e7ed981e3ef933023dcb742fef3e5b5a279b485aeb02888795.html",
+        "bytes": 25137,
+        "page_title": "法律第百七十九号（昭二三・七・二〇）",
+        "sha256": "0c9e4c3eeb74f2dc63d9cac3f8c6e296f29341d94bfb23c02e40706d816a5f67",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480720179.htm"
+      },
+      "changes": {
+        "0000045158": "46b4d1d0a0421f5c80193d7b7b23d7922e24ec299bf07769ab061c5673c1e68b",
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00010",
+        "paragraph": 11,
+        "text": "六　病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、質屋、授産場、託児所、養老院、慈善院、少年教護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
+      },
+      "coordinate": [
+        2,
+        3,
+        6
+      ],
+      "day": "1956-07-01",
+      "kind": "replayed-from-reviewed-publications",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "d6234bbb5db5cf868e8dcc8c83d9288c65bf63f4ca3d542d71d1557d468d2bf1": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/9126d4811c4ce0e7ed981e3ef933023dcb742fef3e5b5a279b485aeb02888795.html",
+        "bytes": 25137,
+        "page_title": "法律第百七十九号（昭二三・七・二〇）",
+        "sha256": "0c9e4c3eeb74f2dc63d9cac3f8c6e296f29341d94bfb23c02e40706d816a5f67",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480720179.htm"
+      },
+      "changes": {
+        "0000045158": "46b4d1d0a0421f5c80193d7b7b23d7922e24ec299bf07769ab061c5673c1e68b",
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00010",
+        "paragraph": 11,
+        "text": "六　病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、質屋、授産場、託児所、養老院、慈善院、少年教護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
+      },
+      "coordinate": [
+        2,
+        3,
+        6
+      ],
+      "day": "1964-03-31",
+      "kind": "replayed-from-reviewed-publications",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "d837b714b9552db7bb45c630d60113dc3ef72e9dc9eb722730ee505c7a9173ee": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/9126d4811c4ce0e7ed981e3ef933023dcb742fef3e5b5a279b485aeb02888795.html",
+        "bytes": 25137,
+        "page_title": "法律第百七十九号（昭二三・七・二〇）",
+        "sha256": "0c9e4c3eeb74f2dc63d9cac3f8c6e296f29341d94bfb23c02e40706d816a5f67",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480720179.htm"
+      },
+      "changes": {
+        "0000045158": "46b4d1d0a0421f5c80193d7b7b23d7922e24ec299bf07769ab061c5673c1e68b",
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00010",
+        "paragraph": 11,
+        "text": "六　病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、質屋、授産場、託児所、養老院、慈善院、少年教護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
+      },
+      "coordinate": [
+        2,
+        3,
+        6
+      ],
+      "day": "1963-06-08",
+      "kind": "replayed-from-reviewed-publications",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "ddda4f641817ee5537e377eb3881044519379837e64c23ea6042e1cc0019b289": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/5ce2ee0a386978cd36cbb6d2a23980e8fb2c2242ce61087c9d942f4c1b7a5813.html",
+        "bytes": 164909,
+        "page_title": "法律第百四十七号（昭三一・六・一二）",
+        "sha256": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02419560612147.htm"
+      },
+      "changes": {
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00013",
+        "paragraph": 17,
+        "text": "四　高等学校、盲学校、ろう学校、養護学校、研究所、試験場、図書館、博物館、体育館、美術館、物品陳列所、病院及び療養所その他の保健医療施設、授産施設、養老施設その他の社会福祉施設、労働会館その他の労働福祉施設、運動場等の営造物の設置及び管理、文化財の保護及び管理、生活困窮者及び身体障害者の保護、罹災者の救護、土地区画整理事業の実施、農林水産業及び中小企業その他の産業の指導及び振興、特産物の保護奨励に関する事務等で一般の市町村が処理することが不適当であると認められる程度の規模の事務に関すること。"
+      },
+      "coordinate": [
+        2,
+        5,
+        4
+      ],
+      "day": "1964-03-31",
+      "kind": "replayed-from-reviewed-publications",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "e9fb9006b0780315cfac2b86dd67da08e047f977019bd5191e1de7045a2de28d": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/9126d4811c4ce0e7ed981e3ef933023dcb742fef3e5b5a279b485aeb02888795.html",
+        "bytes": 25137,
+        "page_title": "法律第百七十九号（昭二三・七・二〇）",
+        "sha256": "0c9e4c3eeb74f2dc63d9cac3f8c6e296f29341d94bfb23c02e40706d816a5f67",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480720179.htm"
+      },
+      "changes": {
+        "0000045158": "46b4d1d0a0421f5c80193d7b7b23d7922e24ec299bf07769ab061c5673c1e68b",
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00010",
+        "paragraph": 11,
+        "text": "六　病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、質屋、授産場、託児所、養老院、慈善院、少年教護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
+      },
+      "coordinate": [
+        2,
+        3,
+        6
+      ],
+      "day": "1963-08-01",
+      "kind": "inside-statutory-window",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    },
+    "efbafef046eb1099438c27b09d86ddc0bc670045d7f7316ad2f0068a199e6e11": {
+      "baseline_source": {
+        "archive": "ndl/house-enactments/5ce2ee0a386978cd36cbb6d2a23980e8fb2c2242ce61087c9d942f4c1b7a5813.html",
+        "bytes": 164909,
+        "page_title": "法律第百四十七号（昭三一・六・一二）",
+        "sha256": "da99aea6461cc031fa872937a3d68882109f315f63f46c0d9bf1c200ff619fe3",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02419560612147.htm"
+      },
+      "changes": {
+        "0000054871": "9dd617cab995783da395108b4b211fa8f9e1195efd24e431a13f864ff7d6d236",
+        "0000054981": "2475d9a56e43910c558119f7dd6d958e96682bada0a38bc4f063e4a4c565d04d"
+      },
+      "checkpoint_origin": {
+        "anchor": "CA00013",
+        "paragraph": 17,
+        "text": "四　高等学校、盲学校、ろう学校、養護学校、研究所、試験場、図書館、博物館、体育館、美術館、物品陳列所、病院及び療養所その他の保健医療施設、授産施設、養老施設その他の社会福祉施設、労働会館その他の労働福祉施設、運動場等の営造物の設置及び管理、文化財の保護及び管理、生活困窮者及び身体障害者の保護、罹災者の救護、土地区画整理事業の実施、農林水産業及び中小企業その他の産業の指導及び振興、特産物の保護奨励に関する事務等で一般の市町村が処理することが不適当であると認められる程度の規模の事務に関すること。"
+      },
+      "coordinate": [
+        2,
+        5,
+        4
+      ],
+      "day": "1952-08-14",
+      "kind": "before-tracked-lineage",
+      "source_scope_sha256": "51b1c82fab8d10d53ac183a44791c4b1d075fa82d62bf79efcb9ad8a03d71e84"
+    }
+  },
+  "kernel_inputs": {
+    "JPVerify/ArticleTextHistory.lean": "a793b6f9981cc40df365d8dc385931f2d706bd71f9c98e739a5fdd70236e6601",
+    "JPVerify/CommencementSchedule.lean": "715f2dc6c5ad103c4b3614483a4cff679b1516712a182a875d70005fee7a59d1",
+    "JPVerify/EnactedCommencement.lean": "f796cc83e9f2cfedac0817877879cb5758f80fef079e9bf4e73179a4dc8aa49b",
+    "JPVerify/FacilityText.lean": "40eef98641182a6341d211b499aa327fa6f7c1c9dfbc4343e8e01129d0f2a6ff",
+    "JPVerify/LinkedCommencement.lean": "a4d5f9fa65dbe8a6a1f9c6e570c067d28625913881c1fcd5ef4d17627b6b09ee",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "lean_sha256": "a77a4745f818bcd0b098be03e68140641051160e8a256588662d820d81393088",
+  "namespace": "JPVerify.FacilityTextCertificates",
+  "report_sha256": "97104148fe45c04839b4261f45751c7bb4eef027fff1c927e83ad2596bc88325"
+}

@@ -1,0 +1,1100 @@
+{
+  "baselines": [
+    {
+      "coordinate": [
+        2,
+        3,
+        6
+      ],
+      "id": "0000040286",
+      "insertion": "CA00003",
+      "item": "CA00010",
+      "lead": "CA00004",
+      "schedule": "DA00104"
+    },
+    {
+      "coordinate": [
+        2,
+        5,
+        4
+      ],
+      "id": "0000048771",
+      "insertion": "CA00007",
+      "item": "CA00013",
+      "lead": "CA00009",
+      "schedule": "DA00673",
+      "unselected_proviso": "第二百四条第一項の次に一項を加える改正規定中薪炭手当に係る部分は、国家公務員に対して薪炭手当を支給することを定める法律が施行される日から施行する。",
+      "witnessed_general": {
+        "comparison": {
+          "revision": "322CO0000000016_20261001_508CO0000000274",
+          "sha256": "0bc858611367600bfc111883c1668609cb9b293cbf5f88a74a425837a15b8011"
+        },
+        "comparison_supplement": "昭和31年政令第253号",
+        "order": {
+          "id": "0000048903",
+          "law_number": "昭和31年政令第252号",
+          "manifest_sha256": "4c69b46657fd0bd10aafa94c49c478ea5ecd3ea4404247f5af9b6aabb03faeb2"
+        }
+      }
+    }
+  ],
+  "checkpoints": [
+    "1948-08-01",
+    "1952-08-14",
+    "1952-09-01",
+    "1952-11-15",
+    "1956-07-01",
+    "1956-09-01",
+    "1956-09-12",
+    "1963-06-08",
+    "1963-08-01",
+    "1963-08-11",
+    "1964-03-31",
+    "1964-04-01"
+  ],
+  "earlier_change": {
+    "id": "0000045158",
+    "operation": "CA00011",
+    "schedule": "DA00870"
+  },
+  "elderly_change": {
+    "id": "0000054981",
+    "operation": "DA00145",
+    "schedule": "DA00135"
+  },
+  "from": "1948-07-20",
+  "global_reviews": [
+    {
+      "anchor": "DA00057",
+      "id": "0000052178",
+      "old_texts": [
+        "内閣総理大臣",
+        "自治庁長官"
+      ]
+    }
+  ],
+  "scope_reviews": [
+    {
+      "id": "0000040286",
+      "spans": [
+        {
+          "markers_hash": "5757e2cc1667c44e8f41893a5848e2b636e63db173ef7cfccc841ab636d36e16",
+          "reviewed_markers": {
+            "CA00003": "baseline-insertion-of-article-two-paragraphs-three-and-four",
+            "CA00100": "reference-in-new-text-of-article-278",
+            "CA00102": "reference-in-new-text-of-article-281"
+          },
+          "role": "direct",
+          "sha256": "bb2da7a8597e8c6ccb0dfc209c8e93581b29a0cdc855c21ec3e46432a03e1469",
+          "start": "CA00002",
+          "stop": "DA00103"
+        }
+      ]
+    },
+    {
+      "id": "0000040287",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "a527e75bf1e9fe10dae5fd3cdc22e61e7bf711ee0d44d8ce2d917844c3f6bd8f",
+          "start": "CA00002",
+          "stop": "DA00010"
+        }
+      ]
+    },
+    {
+      "id": "0000040319",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "3aeb8f83635ff03632419d3592464c328b1f8396f8de33f789448f7619d9eaa4",
+          "start": "DA00079",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "0000040578",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "b239748f37450154cfd57745be09a83992e4f9e1444833a24e87cc81eba97bee",
+          "start": "CA00007",
+          "stop": "DA00009"
+        }
+      ]
+    },
+    {
+      "id": "0000040696",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "ae7c32dee77333448db79839b02e9ba00cb9463f0f4220dfa91a693cdeac5a73",
+          "start": "CA00002",
+          "stop": "DA00006"
+        }
+      ]
+    },
+    {
+      "id": "0000041507",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "78285f35e48bddb9b0364da9793bbb37e2301be98f7b6addd14acdc16f3e9b69",
+          "start": "CA00090",
+          "stop": "CA00092"
+        }
+      ]
+    },
+    {
+      "id": "0000041468",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "eaa3d69fcd2b5f2caefa0f9c28d76d8d1b45c8b57f1ad829577f4d6055725373",
+          "start": "DA00173",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "0000041572",
+      "spans": [
+        {
+          "markers_hash": "9971301c98852112a95c07be695dcaef0479399792504aa51bab6cc731d5d094",
+          "reviewed_markers": {
+            "DA00198": "substitution-in-paragraph-three-item-five"
+          },
+          "role": "direct",
+          "sha256": "2acac8ac5a51af6579fa0b2d35b0c3be1fb8760958a2824be420562ef6d2a328",
+          "start": "DA00197",
+          "stop": "DA00199"
+        }
+      ]
+    },
+    {
+      "id": "0000042426",
+      "spans": [
+        {
+          "markers_hash": "6219eeab7f8aa8674550baa74051e4031fb375ea182216908400fd8738e71a11",
+          "reviewed_markers": {
+            "CA00069": "chapter-four-of-part-two-election-provisions"
+          },
+          "role": "direct",
+          "sha256": "2fb378fb6ccd0d81ea06d9bf555c787c348db28b62dfed359df6dc41041d27da",
+          "start": "CA00065",
+          "stop": "CB00099"
+        },
+        {
+          "indirect_reason": "The cross-reference replacement is in supplementary Article 2(9) of the 1948 amending Act.",
+          "markers_hash": "644d8245e6093a40dc2a5abaeb69c6ea7fcc7354a49ce9cc0d1e854b17431720",
+          "reviewed_markers": {
+            "CA00198": "supplementary-article-two-of-1948-amending-act"
+          },
+          "role": "earlier-amending-act",
+          "sha256": "cbab5597250b3bb8ff50673e128143531341a0c8d65f7297a42947fd96a90e88",
+          "start": "CA00197",
+          "stop": "CB00199",
+          "target_number": "昭和23年法律第179号"
+        }
+      ]
+    },
+    {
+      "id": "0000042504",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "8499913cd31a4f14040ef99b29c869e4743d5f8aee54e8844fa9b7c6dc1c6ce6",
+          "start": "DA00211",
+          "stop": "DA00213"
+        }
+      ]
+    },
+    {
+      "id": "0000042525",
+      "spans": [
+        {
+          "markers_hash": "53455ad37e2d5d950d93d606ef1e3926bbbb94f25f0778634666399d22b5c02d",
+          "reviewed_markers": {
+            "CA00048": "chapter-six-section-eleven-of-part-two-assembly-staff"
+          },
+          "role": "direct",
+          "sha256": "3e90c8b0f58f1188236072f67b93e706794d2c0d575fea825d92540be8abd023",
+          "start": "CA00002",
+          "stop": "DA00087"
+        },
+        {
+          "indirect_reason": "The later changes are to supplementary Article 2 of the 1948 amending Act about requests for municipal boundary changes.",
+          "markers_hash": "a2cb41fae0d076d409b28363b897af6a3483559d2f143d9034fadcbd4480c7b2",
+          "reviewed_markers": {
+            "DA00093": "supplementary-article-two-of-1948-amending-act"
+          },
+          "role": "earlier-amending-act",
+          "sha256": "ada19479a0bc55055336dd1b93416c8f9eb0372d60126dc10756a70c047cf5dd",
+          "start": "DA00092",
+          "stop": "DA00098",
+          "target_number": "昭和23年法律第179号"
+        },
+        {
+          "indirect_reason": "The special earlier application changes only the promulgated replacement texts of Local Autonomy Act Articles 128 and 144 in Article 3 of Act 101, as independently replayed.",
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "earlier-amending-act",
+          "sha256": "555d1399df09c49e87b0465bbc8c548bd59f4c96f6391febf143c5391e6b9629",
+          "start": "DA00100",
+          "stop": "DA00102",
+          "target_number": "昭和25年法律第101号"
+        }
+      ]
+    },
+    {
+      "id": "0000042651",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "efc83daa56ebd6938cf21ee7b9eea69f6cd5f00594e0a6953e87e2233ff4b596",
+          "start": "DA00150",
+          "stop": "DA00156"
+        }
+      ]
+    },
+    {
+      "id": "0000043637",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "8956dfdd3115e8a16867080639edaad14cd229e4a2e7da1b432e3dc68a110f6f",
+          "start": "CA00002",
+          "stop": "DA00010"
+        }
+      ]
+    },
+    {
+      "id": "0000043726",
+      "spans": [
+        {
+          "markers_hash": "cb105b98567860f474f1943fc1913a841b6dbede5ec78885b3fd743691401785",
+          "reviewed_markers": {
+            "CA00004": "contents-or-division-in-part-two"
+          },
+          "role": "direct",
+          "sha256": "27cd5acc5bb5b4af445e2a5465b2ab3d5b28529e8b56c3a769da5191249483c4",
+          "start": "CA00003",
+          "stop": "CB00040"
+        }
+      ]
+    },
+    {
+      "id": "0000043724",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "df26f8f00d516f4d60f515aba7759c0cea9620944b15b34422a78045156b20ab",
+          "start": "CA00377",
+          "stop": "DA00379"
+        }
+      ]
+    },
+    {
+      "id": "0000045086",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "f88caffab2d3071b5395f92613bcacb95c5e1e409cc851efa9518fb1a8108d2c",
+          "start": "CA00093",
+          "stop": "CB00095"
+        }
+      ]
+    },
+    {
+      "id": "0000045065",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "b557d3265819b228ed7e5d4933a37344d9f85937dcbb7ea5fd0477958b83eeac",
+          "start": "CA00002",
+          "stop": "CA00004"
+        }
+      ]
+    },
+    {
+      "id": "0000045095",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "668f2ee6d1fdb456945461822d42b512025a7bf4a43e236a55145760432c6978",
+          "start": "DA00428",
+          "stop": "DA00430"
+        }
+      ]
+    },
+    {
+      "id": "0000045025",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "8a0eea9a83cca959fd003a6afd28ee7d46ba6f27e0fe319295dd531dbe716156",
+          "start": "DA00273",
+          "stop": "DA00275"
+        }
+      ]
+    },
+    {
+      "id": "0000045103",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "65bf139ec9cacce543c4348b9091fb0f086e9bacbb7467946b4a2f06a8d96ce2",
+          "start": "CA00100",
+          "stop": "CB00102"
+        }
+      ]
+    },
+    {
+      "id": "0000045068",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "9101572bd2e97de6790a40ea7bce522492a0864e42131bcd73cf7cb9098bb911",
+          "start": "DA00073",
+          "stop": "DA00077"
+        }
+      ]
+    },
+    {
+      "id": "0000045121",
+      "spans": [
+        {
+          "markers_hash": "a1464285a8e8375480f4aba602e8a221738f8fffc82407767bf67a119d6aedc5",
+          "reviewed_markers": {
+            "DA00153": "substitutions-in-paragraph-three-items-three-and-twenty"
+          },
+          "role": "direct",
+          "sha256": "228871f8a502b32af5aecb7e5ef20b0c2ab6b36d196b7e7ee28b14f7b253c942",
+          "start": "DA00152",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "0000045158",
+      "spans": [
+        {
+          "markers_hash": "1bbc4934473bfe1269e6770e651a90f117ea6f4d9674e5cfcebc118065376a8d",
+          "reviewed_markers": {
+            "17": "printed-heading-in-contents-or-a-later-division",
+            "6": "printed-heading-in-contents-or-a-later-division",
+            "CA00011": "replayed-edit",
+            "CA00013": "insertion-after-article-two-paragraph-three",
+            "CA00016": "insertion-after-article-two-paragraph-five",
+            "CA00037": "article-two-mentioned-in-another-provision-or-reference-operand",
+            "CA00087": "chapter-seven-of-part-two-executive-organs",
+            "CA00254": "article-two-mentioned-in-another-provision-or-reference-operand",
+            "CA00257": "article-two-mentioned-in-another-provision-or-reference-operand",
+            "CA00324": "article-two-mentioned-in-another-provision-or-reference-operand",
+            "CA00330": "chapter-seven-insertion-after-article-202",
+            "CA00360": "chapter-ten-insertion-before-article-246",
+            "CA00362": "article-two-mentioned-in-another-provision-or-reference-operand",
+            "CA00375": "chapter-ten-insertion-after-article-252"
+          },
+          "role": "direct",
+          "sha256": "7f24c7d4234a81baff7c04c88742e323ce893f05730eb4855137d098a3d20b50",
+          "start": "CA00002",
+          "stop": "DA00869"
+        }
+      ]
+    },
+    {
+      "id": "0000045164",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "9018852c2628465fc15cecba0f1cda99acfc213adfa799671a0192c2ce19c074",
+          "start": "CA00002",
+          "stop": "CA00004"
+        }
+      ]
+    },
+    {
+      "id": "0000045481",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "5f4c9e784862d971cd16716ca8aace710ab7ea784a0c40b0e85af20ef95778ed",
+          "start": "DA00080",
+          "stop": "DA00086"
+        }
+      ]
+    },
+    {
+      "id": "0000045906",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "d77eb197ece330671598367ec10283bb4a53ef9c34ff2136fdf26c0232e9751b",
+          "start": "DA00048",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "0000046060",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "81568465109273b3c55694c655ea912fec12144ec443c5e831bbc1e907267563",
+          "start": "DA00206",
+          "stop": "DB00208"
+        }
+      ]
+    },
+    {
+      "id": "0000046166",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "5efd19f33792612b3bd51f300dafb5f831e652282b67e2f64d2eee294a0d3be9",
+          "start": "CA00002",
+          "stop": "DA00194"
+        }
+      ]
+    },
+    {
+      "id": "0000046989",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "3a15cefbb58965122bc8a7e1881018f64b172eef459a8521fb6a09a28d04b5f0",
+          "start": "DA00521",
+          "stop": "DB00523"
+        }
+      ]
+    },
+    {
+      "id": "0000047095",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "4ca3fd82ac03c1fc16161c15718b3e3b6fa3fec6a423a00b156dcbf71c048235",
+          "start": "DA00225",
+          "stop": "DA00227"
+        }
+      ]
+    },
+    {
+      "id": "0000047125",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "a0c965e17d7005b80db27a3aab59f7678ad6b25d8830e83a2711290e72674fc3",
+          "start": "DA00344",
+          "stop": "DA00353"
+        }
+      ]
+    },
+    {
+      "id": "0000047147",
+      "spans": [
+        {
+          "markers_hash": "8870662f36428c14e3bbb24e99ac051e566ee1741e379d9154ed7072dd698b54",
+          "reviewed_markers": {
+            "CA00017": "chapter-seven-section-three-of-part-two-executive-organs"
+          },
+          "role": "direct",
+          "sha256": "519e718b77a61a5a54b7d4f5addbdb64cde40a196381951faa6585729daa8b46",
+          "start": "CA00002",
+          "stop": "DA00063"
+        }
+      ]
+    },
+    {
+      "id": "0000047458",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "668e1242a8a012ff9028f27d44eecae81681dd6365e9c8d9bcad1e8ec783b698",
+          "start": "DA00032",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "0000047604",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "9cb2def65bb7aa90d86a741c808438fdfc89dcc7bc16191d6e3107603b522bae",
+          "start": "DA00183",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "0000047603",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "001afc97568f6801c81418edf049e8a0bf8ed409716657cf3f465c6e14082a5d",
+          "start": "CA00003",
+          "stop": "CB00007"
+        }
+      ]
+    },
+    {
+      "id": "0000047986",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "f68c36338a92db151fb68292e934c8d17f89aba48b76714b249957f7af3cb00a",
+          "start": "DA00028",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "0000048019",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "64dfc3426e53bae55f1a61bd7e14f898efe954dc3f1da44006f1ce4edcdec512",
+          "start": "DA00153",
+          "stop": "DB00155"
+        }
+      ]
+    },
+    {
+      "id": "0000048579",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "ac35ff821f28e7139b56c8f5d5b9ccb72b3ff9d5d9e49a8d59c0c77dd1453dcd",
+          "start": "DA00074",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "0000048771",
+      "spans": [
+        {
+          "markers_hash": "94b9785cae43aa9bf210d0dc9b29d5f988bbc036526ecfd6e2857523ef974c22",
+          "reviewed_markers": {
+            "6": "printed-heading-in-contents-or-a-later-division",
+            "798": "article-two-mentioned-in-another-provision-or-reference-operand",
+            "CA00005": "printed-heading-in-contents-or-a-later-division",
+            "CA00007": "baseline-insertion-of-article-two-paragraph-five-and-paragraph-three-items-twelve-and-fourteen",
+            "CA00016": "article-two-mentioned-in-another-provision-or-reference-operand",
+            "CA00046": "article-two-mentioned-in-another-provision-or-reference-operand",
+            "CA00048": "article-two-mentioned-in-another-provision-or-reference-operand",
+            "CA00069": "contents-or-division-in-part-two",
+            "CA00085": "article-two-mentioned-in-another-provision-or-reference-operand",
+            "CA00125": "contents-or-division-in-part-two",
+            "CA00138": "article-two-mentioned-in-another-provision-or-reference-operand",
+            "CA00148": "contents-or-division-in-part-two",
+            "CA00153": "article-two-mentioned-in-another-provision-or-reference-operand",
+            "CA00156": "chapter-eleven-insertion-after-article-252-18",
+            "CA00157": "printed-heading-in-contents-or-a-later-division",
+            "CA00189": "part-three-articles-264-through-280",
+            "CA00205": "article-two-mentioned-in-another-provision-or-reference-operand",
+            "CA00206": "article-two-mentioned-in-another-provision-or-reference-operand"
+          },
+          "role": "direct",
+          "sha256": "d7332db53d252da82bf31349ce3ac6ebf31f00950bb4fbe855d0b849326a6b8d",
+          "start": "CA00002",
+          "stop": "DA00671"
+        },
+        {
+          "indirect_reason": "The addition concerns supplementary Article 3 of the 1948 amending Act about permission to use land for forestry.",
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "earlier-amending-act",
+          "sha256": "029575eddbeb1e75bb5039d347c1972c76b946e29827c4eb03df593cd3b9264d",
+          "start": "DA00700",
+          "stop": null,
+          "target_number": "昭和23年法律第179号"
+        }
+      ]
+    },
+    {
+      "id": "0000048851",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "8cc292fb2e6a3747f32114e681d3c86c3b16063747141c7ba821db80cbee63b5",
+          "start": "CA00003",
+          "stop": "CB00010"
+        }
+      ]
+    },
+    {
+      "id": "0000049511",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "3ead56a382efe1113835a569f0e4fcebec0f2510281cf8348214bb0626e1dbc0",
+          "start": "DA00082",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "0000049539",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "1240e905549bb335cb7d786d5d43108424bb979cca0d81fe6f914aca40dbee40",
+          "start": "DA00015",
+          "stop": "DB00017"
+        }
+      ]
+    },
+    {
+      "id": "0000049541",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "3c1a57237126a8624fedbc8b87f34d8b3df6e3ba1437f3c8c9431ca5dcd4db5b",
+          "start": "DA00220",
+          "stop": "DB00230"
+        }
+      ]
+    },
+    {
+      "id": "0000049574",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "7ba6af98f303be463ad299d5cfaf665d99153a0b4164967e9ccf1de5bccfdeff",
+          "start": "DA00141",
+          "stop": "DB00146"
+        }
+      ]
+    },
+    {
+      "id": "0000050233",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "8f9caf6e7f5767f0f5b09f58dea4354d4220d916bd67c25ddef685b8dbdecf51",
+          "start": "CA00002",
+          "stop": "DA00191"
+        }
+      ]
+    },
+    {
+      "id": "0000050280",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "897d52169f8fe0e5e2c5329e1c14d4587a91dc7bd137c02081837d7cc95d0766",
+          "start": "DA00105",
+          "stop": "DB00108"
+        }
+      ]
+    },
+    {
+      "id": "0000050288",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "3ab9234766c90d59d3247f6398ff900216d7baeaed911550281c56b7d0e14cd7",
+          "start": "DA00085",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "0000050290",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "aeace22b1cd5ce889cacc2b9f9b90c91d9ad418f8b16bc303db4b9c9d1ec978d",
+          "start": "DA00059",
+          "stop": "DB00061"
+        }
+      ]
+    },
+    {
+      "id": "0000050292",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "6f5c7b08e12fcc23f2d2fdd402eb408b3ec220cd425789a8e9bd8faa6c13f798",
+          "start": "DA00016",
+          "stop": "DB00018"
+        }
+      ]
+    },
+    {
+      "id": "0000051019",
+      "spans": [
+        {
+          "markers_hash": "ce5c02e79bb21019c4a43cb4dd5643b22b0f64374398a23363636bb5df1c91e7",
+          "reviewed_markers": {
+            "CA00007": "article-two-mentioned-in-another-provision-or-reference-operand",
+            "CA00009": "article-two-mentioned-in-another-provision-or-reference-operand"
+          },
+          "role": "direct",
+          "sha256": "5088ad23c493130be507e096327cbba7c3dc6b8f3aa5bc12b5e3f91dd76f4197",
+          "start": "CA00002",
+          "stop": "DA00012"
+        }
+      ]
+    },
+    {
+      "id": "0000051170",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "6a40a4ef2cf8106e16f91262d0b7b5b52dc5dac53bf0b25c62f85626920d769f",
+          "start": "DA00014",
+          "stop": "DB00016"
+        }
+      ]
+    },
+    {
+      "id": "0000051282",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "3568a88c0f27487a30f46c583c4a71382d64564033bdb6286573f9e65614ccca",
+          "start": "CA00281",
+          "stop": "CB00283"
+        }
+      ]
+    },
+    {
+      "id": "0000051932",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "466bc77e6402a664ab02d7cd3a274a67e7dde3b9b0f271faa6f76ee4b117dfd1",
+          "start": "DA00018",
+          "stop": "DA00020"
+        }
+      ]
+    },
+    {
+      "id": "0000052029",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "e9ef4e81a1e56f93ebb7df48db96667866c827c3603603ff2e34a040735d7480",
+          "start": "DA00012",
+          "stop": "DB00015"
+        }
+      ]
+    },
+    {
+      "id": "0000052108",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "c84eef94614ac3f6debcff34e6290960c0bc4c93138ba4dcdef926b8060e4ac1",
+          "start": "DA00076",
+          "stop": "DB00078"
+        }
+      ]
+    },
+    {
+      "id": "0000052178",
+      "spans": [
+        {
+          "markers_hash": "4e8177786a2ad8f35e84f9db1b772837abf7a02e5640d43dc6f03bd020481146",
+          "reviewed_markers": {
+            "DA00057": "general-substitution-checked-against-full-replayed-items"
+          },
+          "role": "direct",
+          "sha256": "fd3aa795b9fe4bc73d6934e267da179b35643d884893a3b29a2606dba59a0f01",
+          "start": "DA00056",
+          "stop": "DB00060"
+        }
+      ]
+    },
+    {
+      "id": "0000052392",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "626b72ae5b2d22a255cd75a2c82a8109c0ab3c94a56eca71500815bafcbe7579",
+          "start": "DA00099",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "0000052990",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "8a36ea50eb450c4620f3cefbb634621a8c735d9c4a9d6ee32a3824797d5197bc",
+          "start": "DA00093",
+          "stop": "DA00103"
+        },
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "b979a26be983106528d65113e48eb426f51efc3894629b10c97f8d61044e6ae9",
+          "start": "DA00103",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "0000053334",
+      "spans": [
+        {
+          "markers_hash": "b8203ff3bc6a53c8a74b0088005c2ada024295df62d4204b1290cf96423acd7b",
+          "reviewed_markers": {
+            "CA00005": "chapter-one-insertion-after-article-9-2"
+          },
+          "role": "direct",
+          "sha256": "40550ebba770cf1ca54ba20c47bb103d61948f1d2f6aa84a80215d251afda601",
+          "start": "CA00002",
+          "stop": "DA00283"
+        }
+      ]
+    },
+    {
+      "id": "0000053883",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "08165c0063f8ebcab330e27e79a20526ab7fe10b22450e5fb8e8be45b73343e3",
+          "start": "CA00044",
+          "stop": "CB00048"
+        }
+      ]
+    },
+    {
+      "id": "0000053928",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "00c59243e592c1a3fdafdb3434b81ccbe6a146d157de0246ec478d1d07cd39b3",
+          "start": "DA00215",
+          "stop": "DB00218"
+        }
+      ]
+    },
+    {
+      "id": "0000053926",
+      "spans": [
+        {
+          "markers_hash": "ec2ab301f1f57bf7052660008163d2d83bb346b22339fdcff4efdd9c6173c18d",
+          "reviewed_markers": {
+            "CA00019": "chapter-ten-insertion-after-article-252-18",
+            "CA00021": "chapter-eleven-insertion-after-article-252-20"
+          },
+          "role": "direct",
+          "sha256": "880f69b7c234cf147bd4b2e9cfa179062bfbc61fa631353673f3b349a195999b",
+          "start": "CA00002",
+          "stop": "DA00060"
+        }
+      ]
+    },
+    {
+      "id": "0000053931",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "ba03d5c411ffdbd694b9f8f3f97f09ebc7628cb2cc631e029214a5122062cb6b",
+          "start": "CA00651",
+          "stop": "CB00657"
+        }
+      ]
+    },
+    {
+      "id": "0000054169",
+      "spans": [
+        {
+          "markers_hash": "90ed99ce7a73d119c62129081d3a9e8bc6dc4fcf7dce33210dc3e18947402be9",
+          "reviewed_markers": {
+            "CA00707": "article-two-mentioned-in-another-provision-or-reference-operand"
+          },
+          "role": "direct",
+          "sha256": "81c3bf94f07bc81b654830f454b45e82401e2584c5e09ba61856f3a56a180fec",
+          "start": "CA00705",
+          "stop": "CB00708"
+        }
+      ]
+    },
+    {
+      "id": "0000054192",
+      "spans": [
+        {
+          "markers_hash": "02c1ae7b47cf0794a89ade63179d17133b44d8b6327e731e91ab44c144f01481",
+          "reviewed_markers": {
+            "CA02013": "substitution-in-paragraph-five-item-three"
+          },
+          "role": "direct",
+          "sha256": "e63fa0cf515ee9d048ea3a9f1e1c4b0580b4160e27099f79f265438eb1bc96aa",
+          "start": "CA02012",
+          "stop": "CA02064"
+        }
+      ]
+    },
+    {
+      "id": "0000054653",
+      "spans": [
+        {
+          "markers_hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "reviewed_markers": {},
+          "role": "direct",
+          "sha256": "3ca5a94676568bdd1e605f461541fe57521347ba0112a5441a3ea85e39eb08df",
+          "start": "DA00017",
+          "stop": null
+        }
+      ]
+    },
+    {
+      "id": "0000054871",
+      "spans": [
+        {
+          "markers_hash": "07d2eb498a609923626bcef916b415c0a78457158ab5c0c033921cd75cdf14b4",
+          "reviewed_markers": {
+            "14": "printed-heading-in-contents-or-a-later-division",
+            "15": "printed-heading-in-contents-or-a-later-division",
+            "19": "printed-heading-in-contents-or-a-later-division",
+            "36": "printed-heading-in-contents-or-a-later-division",
+            "37": "printed-heading-in-contents-or-a-later-division",
+            "38": "printed-heading-in-contents-or-a-later-division",
+            "42": "printed-heading-in-contents-or-a-later-division",
+            "44": "printed-heading-in-contents-or-a-later-division",
+            "6": "printed-heading-in-contents-or-a-later-division",
+            "CA00005": "printed-heading-in-contents-or-a-later-division",
+            "CA00007": "printed-heading-in-contents-or-a-later-division",
+            "CA00011": "replayed-edit",
+            "CA00087": "chapter-nine-of-part-two-finance",
+            "CA00088": "printed-heading-in-contents-or-a-later-division",
+            "CA00379": "part-two-chapter-nine-through-chapter-thirteen",
+            "CA00380": "printed-heading-in-contents-or-a-later-division",
+            "CA00420": "part-three-insertion-after-chapter-four",
+            "CA00421": "printed-heading-in-contents-or-a-later-division"
+          },
+          "role": "direct",
+          "sha256": "82db3f83e1d830fd634cb61b1393885f024a7109f04745b3d038b9deacc70831",
+          "start": "CA00002",
+          "stop": "DA00614"
+        }
+      ]
+    },
+    {
+      "id": "0000054981",
+      "spans": [
+        {
+          "markers_hash": "1f86d2dc6c3302b047e58aaffbeb4cdb969bac9ac3403091aeb105b69d7f06bd",
+          "reviewed_markers": {
+            "DA00145": "replayed-edit"
+          },
+          "role": "direct",
+          "sha256": "2ee0e94a3c00792a61e33e3a8ed289bd2dfc483f38f9631d85eafa42bbacf70a",
+          "start": "DA00144",
+          "stop": "DB00148"
+        }
+      ]
+    }
+  ],
+  "through": "1964-04-01"
+}

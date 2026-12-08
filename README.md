@@ -96,6 +96,8 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make local-government-phased-amendment-audit` dates individual substitutions inside one 1963 amending paragraph and checks budget-year applicability separately. The audit traces a mismatched law number to two catalogue records and reports an intervening amendment at two of the same coordinates. [Evidence and reproduction](GOALS.md#昭和38年改正の操作別施行日と法令番号の不一致)
 
+`make local-government-facility-text-audit` reconstructs two historical facility provisions from their original insertions and six dated substitutions. It checks the reviewed publication inventory, verifies full item text at resolved checkpoints and preserves uncertainty inside statutory commencement windows. [Evidence and reproduction](GOALS.md#旧第2条の施設事務二号の全文復元)
+
 `make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 25 reconstructed and 36 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
