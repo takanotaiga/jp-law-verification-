@@ -24,6 +24,7 @@ proof:
 audit:
 	$(PYTHON) -m jplaw.audit
 	$(PYTHON) -m jplaw.cert_audit
+	$(PYTHON) -m jplaw.model_binding evidence/civil-transition-model-binding.json
 
 report:
 	$(PYTHON) -m jplaw.changes

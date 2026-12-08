@@ -1,0 +1,45 @@
+{
+  "interpretation_status": "manually mapped; independent legal review pending",
+  "model": "JPVerify/CivilTransition.lean",
+  "model_sha256": "ef0c3ef6da23fec0ed75513e7f1ab4fa3f1ea4f9a47f5f6730017f7558dfa396",
+  "phrases": {
+    "deemed_new_application": {
+      "quote": "新民法第八百九十七条の二の規定によりされた相続財産の保存に必要な処分の請求とみなす。",
+      "span": [
+        78,
+        120
+      ]
+    },
+    "filing_before_commencement": {
+      "quote": "施行日前に旧民法第九百十八条第二項の規定によりされた相続財産の保存に必要な処分の請求",
+      "span": [
+        0,
+        42
+      ]
+    },
+    "observation_window": {
+      "quote": "施行日以後は",
+      "span": [
+        71,
+        77
+      ]
+    },
+    "prior_finality_exclusion": {
+      "quote": "施行日前に当該請求に係る審判が確定したものを除く。",
+      "span": [
+        43,
+        68
+      ]
+    }
+  },
+  "source": {
+    "amendment": "令和三年四月二八日法律第二四号",
+    "locator": "129AC0000000089_20260624_508AC0000000045/129AC0000000089_20260624_508AC0000000045.xml",
+    "parallel_source": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210428024.htm",
+    "path": "/Law[1]/LawBody[1]/SupplProvision[57]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+    "revision": "129AC0000000089_20260624_508AC0000000045",
+    "sentence": "施行日前に旧民法第九百十八条第二項の規定によりされた相続財産の保存に必要な処分の請求（施行日前に当該請求に係る審判が確定したものを除く。）は、施行日以後は、新民法第八百九十七条の二の規定によりされた相続財産の保存に必要な処分の請求とみなす。",
+    "sha256": "4bbaa55efa592c2529a30e2a1aa6b653d11da3b61341ccc235d7d99571e650b7",
+    "type": "bulk"
+  }
+}

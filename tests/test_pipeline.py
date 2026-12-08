@@ -1,4 +1,6 @@
+from copy import deepcopy
 from datetime import date
+import json
 import os
 from pathlib import Path
 import shutil
@@ -11,6 +13,7 @@ from jplaw.audit import independent
 from jplaw.cite import Titles, citations, key, legal_address_node, number
 from jplaw.history_lookup import date_candidates
 from jplaw.index import parse
+from jplaw.model_binding import verify, verify_file
 from jplaw.prove import check
 from jplaw.semantic import signals
 from jplaw.source import manifest
@@ -121,6 +124,34 @@ class ProofTests(unittest.TestCase):
 
 @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "Requires acquired official corpus")
 class OfficialCorpusTests(unittest.TestCase):
+    def test_civil_transition_binding_rejects_mutations(self):
+        binding_path = Path("evidence/civil-transition-model-binding.json")
+        data = Path("data")
+        verify_file(binding_path, data, data / "law.db")
+        binding = json.loads(binding_path.read_bytes())
+        model = Path(binding["model"])
+        with zipfile.ZipFile(data / "bulk.zip") as archive:
+            raw = archive.read(binding["source"]["locator"])
+        mutations = [
+            ("source", "amendment", "令和三年法律第二十五号", "Amendment identity"),
+            ("source", "path", binding["source"]["path"].replace("Paragraph[2]", "Paragraph[1]"),
+             "Sentence differs"),
+            ("phrases", "prior_finality_exclusion", {"span": [0, 1], "quote": "誤"}, "Source phrase"),
+        ]
+        for category, key_name, value, message in mutations:
+            with self.subTest(category=category, key=key_name):
+                changed = deepcopy(binding)
+                changed[category][key_name] = value
+                with self.assertRaisesRegex(ValueError, message):
+                    verify(changed, raw, model)
+        with self.assertRaisesRegex(ValueError, "Source XML hash"):
+            verify(binding, raw + b" ", model)
+        with tempfile.TemporaryDirectory() as directory:
+            mutated_model = Path(directory) / model.name
+            mutated_model.write_bytes(model.read_bytes() + b"\n ")
+            with self.assertRaisesRegex(ValueError, "Lean source hash"):
+                verify(binding, raw, mutated_model)
+
     def test_japanese_constitution_from_official_bytes(self):
         with zipfile.ZipFile("data/bulk.zip") as archive:
             members, inventory = manifest(archive)
