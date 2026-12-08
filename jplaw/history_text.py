@@ -26,6 +26,12 @@ def read_history_body(root, revision):
     return None
 
 
+def archived_revision_ids(cache):
+    return {p.name.split(".", 1)[0] for pattern in ("*.xml", "*.xml.gz")
+            for p in cache.glob(pattern)
+            if p.is_file() and REVISION.fullmatch(p.name.split(".", 1)[0])}
+
+
 def acquire(root, database, laws, workers, compress=False, *, exclude=(), limit=None):
     with sqlite3.connect(database.resolve().as_uri() + "?mode=ro", uri=True) as db:
         indexed = {row[0] for row in db.execute("SELECT id FROM revision")}
@@ -90,8 +96,7 @@ def acquire_batch(root, database, workers, limit, retry_failures):
         if not laws or any(not LAW_ID.fullmatch(law) for law in laws):
             raise ValueError("Invalid or empty law inventory")
         ledger = json.loads(ledger_path.read_bytes()) if ledger_path.exists() else {}
-        complete = {p.name.split(".", 1)[0] for pattern in ("*.xml", "*.xml.gz")
-                    for p in cache.glob(pattern) if p.is_file()}
+        complete = archived_revision_ids(cache)
         exclude = complete if retry_failures else complete | ledger.keys()
         results = acquire(root, database, laws, workers, True, exclude=exclude, limit=limit)
         for result in results:

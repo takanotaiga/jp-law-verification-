@@ -101,3 +101,9 @@ e-Gov の民法時点指定本文では、2023年3月31日版に第918条第2項
 監査済みの172版の本則から、「この法律」「この政令」などに続く明示的な条項参照を抽出した。該当した28版から112件を得て、112件すべてで同じ版の本則に対象条項を確認した。独立した Expat パーサーでも引用位置と対象パスが一致した。省略された引用、附則、他の法令への引用、個別事案での適用は今回の指標に含まれない。統合テスト16件が通過した。
 
 再現は `python -m jplaw.history_refs --manifest evidence/history-compression.json --manifest evidence/history-compressed-expansion.json --manifest evidence/history-batch-001.json --manifest evidence/history-batch-002.json --output evidence/historical-self-references.json`。
+
+## 履歴本文の取得率と第3バッチ
+
+基準の9,585法令すべてに履歴一覧があることを確認した。履歴一覧の54,429版のうち10,949版が基準索引にあり、268版が追加取得済み、43,212版が未取得。基準索引にのみ存在する6版は別に記録した。法令種別・履歴ステータス別の内訳を集計し、各内訳の合計が全体件数と一致した。第3バッチの96版は独立構造監査済みで差異は0件。Lean ビルドと統合テスト16件が通過した。
+
+集計の再現は `python -m jplaw.history_coverage --output evidence/history-coverage.json`。集計は保存の有無を測る。構造の一致は別途 `python -m jplaw.history_audit --manifest evidence/history-batch-003.json --output evidence/history-batch-003-audit.json` で検証する。 [取得率](evidence/history-coverage.json) · [第3バッチの監査](evidence/history-batch-003-audit.json)
