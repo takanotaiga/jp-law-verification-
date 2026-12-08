@@ -1,0 +1,268 @@
+{
+  "counts": {
+    "address-present": 20
+  },
+  "method": "Seed 331, without replacement within each status, up to 20 observations per status. Expat source and target path comparison.",
+  "samples": [
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[3]/Section[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "source_revision": "417AC0000000086_20200401_429AC0000000045",
+      "span": [
+        26,
+        50
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[2]/Article[3]/Paragraph[2]"
+      ],
+      "target_revision": "132AC0000000048_20200401_429AC0000000045",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[3]/ItemSentence[1]/Sentence[1]",
+      "source_revision": "334AC0000000121_20230401_503AC0000000042",
+      "span": [
+        37,
+        55
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[2]"
+      ],
+      "target_revision": "410AC0000000052_20190401_430AC0000000033",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[1]/ItemSentence[1]/Column[1]/Sentence[1]",
+      "source_revision": "416AC0000000075_20210428_503AC0000000024",
+      "span": [
+        9,
+        29
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]"
+      ],
+      "target_revision": "138AC0000000052_20210301_501AC0000000071",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "source_revision": "334AC0000000121_20180530_430AC0000000033",
+      "span": [
+        57,
+        77
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]"
+      ],
+      "target_revision": "363AC0000000091_19920501_404AC0000000028",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+      "source_revision": "417AC0000000086_20251001_505AC0000000053",
+      "span": [
+        824,
+        848
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[5]/Article[3]/Paragraph[5]"
+      ],
+      "target_revision": "327AC0000000346_20220401_503AC0000000044",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+      "source_revision": "417AC0000000086_20251001_505AC0000000053",
+      "span": [
+        404,
+        424
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[1]"
+      ],
+      "target_revision": "416AC0000000075_20251001_505AC0000000053",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+      "source_revision": "417AC0000000086_20200401_501AC0000000002",
+      "span": [
+        401,
+        421
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[1]"
+      ],
+      "target_revision": "416AC0000000075_20200401_501AC0000000031",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+      "source_revision": "417AC0000000086_20260723_508AC0000000064",
+      "span": [
+        890,
+        911
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[1]/Paragraph[8]"
+      ],
+      "target_revision": "336AC0000000081_20251001_505AC0000000053",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+      "source_revision": "417AC0000000086_20230614_505AC0000000053",
+      "span": [
+        824,
+        848
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[5]/Article[3]/Paragraph[5]"
+      ],
+      "target_revision": "327AC0000000346_20220401_503AC0000000044",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[8]/Article[12]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "source_revision": "417AC0000000086_20241121_506AC0000000032",
+      "span": [
+        42,
+        58
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]"
+      ],
+      "target_revision": "140AC0000000045_20230713_505AC0000000066",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[3]/Section[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "source_revision": "417AC0000000086_20240522_506AC0000000032",
+      "span": [
+        26,
+        50
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[2]/Article[3]/Paragraph[2]"
+      ],
+      "target_revision": "132AC0000000048_20230401_503AC0000000061",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "source_revision": "138AC0000000052_20231129_505AC0000000079",
+      "span": [
+        13,
+        31
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[4]/Chapter[2]/Article[1]"
+      ],
+      "target_revision": "417AC0000000086_20230614_505AC0000000053",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[3]/Section[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "source_revision": "417AC0000000086_20250501_506AC0000000032",
+      "span": [
+        26,
+        50
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[2]/Article[3]/Paragraph[2]"
+      ],
+      "target_revision": "132AC0000000048_20230401_503AC0000000061",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+      "source_revision": "417AC0000000086_20260624_508AC0000000046",
+      "span": [
+        319,
+        344
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[30]/Paragraph[6]"
+      ],
+      "target_revision": "324AC1000000205_20251001_505AC0000000053",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "source_revision": "416AC0000000075_20241118_506AC0000000038",
+      "span": [
+        89,
+        112
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[3]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]"
+      ],
+      "target_revision": "417AC0000000086_20240522_506AC0000000032",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+      "source_revision": "417AC0000000086_20260521_504AC0000000048",
+      "span": [
+        1395,
+        1415
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[5]/Subsection[1]/Article[1]/Paragraph[6]"
+      ],
+      "target_revision": "502AC1000000078_20251001_504AC0000000104",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[1]/Section[7]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "source_revision": "417AC0000000086_20200401_501AC0000000002",
+      "span": [
+        3,
+        25
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+      ],
+      "target_revision": "129AC0000000089_20200401_429AC0000000044",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+      "source_revision": "417AC0000000086_20230601_504AC0000000061",
+      "span": [
+        401,
+        421
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[1]"
+      ],
+      "target_revision": "416AC0000000075_20230401_503AC0000000024",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+      "source_revision": "417AC0000000086_20260624_508AC0000000046",
+      "span": [
+        225,
+        244
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[23]"
+      ],
+      "target_revision": "329AC1000000154_20250601_504AC0000000068",
+      "target_status": "address-present"
+    },
+    {
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[1]/ItemSentence[1]/Column[1]/Sentence[1]",
+      "source_revision": "416AC0000000075_20200401_501AC0000000031",
+      "span": [
+        9,
+        29
+      ],
+      "target_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]"
+      ],
+      "target_revision": "138AC0000000052_20191211_501AC0000000071",
+      "target_status": "address-present"
+    }
+  ]
+}

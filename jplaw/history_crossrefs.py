@@ -1,0 +1,130 @@
+"""Check explicitly numbered cross-law references against dated edition candidates."""
+import argparse
+from collections import Counter, defaultdict
+from datetime import date
+from functools import lru_cache
+import json
+from pathlib import Path
+import sqlite3
+
+from .cite import EDITION_CUE, LAW_ONLY, Edition, Titles, citations, normalized_law_number
+from .history_lookup import date_candidates
+from .history_refs import CONTEXT_CUE
+from .history_text import read_history_body
+from .index import parse
+from .source import REVISION, json_bytes, write_atomic
+
+
+def evaluate(db, root, manifests):
+    numbers = defaultdict(set)
+    for law, number in db.execute("SELECT DISTINCT law,number FROM revision WHERE number<>''"):
+        numbers[normalized_law_number(number)].add(law)
+    expected = {}
+    for manifest in manifests:
+        for row in json.loads(manifest.read_bytes()):
+            if "error" in row:
+                continue
+            revision = row["revision"]
+            if not REVISION.fullmatch(revision) or expected.setdefault(revision, row["sha256"]) != row["sha256"]:
+                raise ValueError(f"Invalid or conflicting revision: {revision}")
+
+    @lru_cache(maxsize=256)
+    def history(law):
+        path = root / "api/history" / f"{law}.json"
+        if not path.is_file():
+            return {}
+        data = json.loads(path.read_bytes())
+        if data["law_info"]["law_id"] != law:
+            raise ValueError(f"History identity mismatch: {law}")
+        return {entry["law_revision_id"]: entry for entry in data["revisions"]}
+
+    @lru_cache(maxsize=2048)
+    def candidates(law, day):
+        return date_candidates(list(history(law).values()), day)["latest_dated_candidates"]
+
+    @lru_cache(maxsize=12)
+    def edition(revision):
+        indexed = db.execute("SELECT sha256 FROM revision WHERE id=?", (revision,)).fetchone()
+        if indexed:
+            nodes = db.execute("SELECT path,parent,scope,kind,num,title,deleted,hidden,quoted,article,paragraph "
+                               "FROM node WHERE revision=?", (revision,))
+            return Edition(nodes), indexed[0]
+        body = read_history_body(root, revision)
+        if body is None:
+            return None, None
+        path, raw = body
+        header, nodes, _ = parse(raw, revision, "api", str(path), {})
+        return Edition(row[1:] for row in nodes), header[10]
+
+    def target(revision, address):
+        projected, checksum = edition(revision)
+        state, paths = "body-unavailable", []
+        if projected is not None:
+            if not projected.main:
+                state = "main-provision-unavailable"
+            else:
+                matching = projected.targets.get((projected.main, *address), ())
+                paths = [p for p, deleted, hidden in matching if not deleted and not hidden]
+                state = ("address-ambiguous" if len(paths) > 1 else "address-present" if paths
+                         else "address-deleted-or-hidden" if matching else "address-absent")
+        return {"revision": revision, "source_sha256": checksum, "paths": paths, "status": state}
+
+    rows = []
+    titles = Titles(())
+    for revision, checksum in sorted(expected.items()):
+        source_law = revision.split("_", 1)[0]
+        body = read_history_body(root, revision)
+        if body is None:
+            raise ValueError(f"Missing archived body: {revision}")
+        path, raw = body
+        header, _, sentences = parse(raw, revision, "api", str(path), {})
+        if header[10] != checksum:
+            raise ValueError(f"Acquisition hash mismatch: {revision}")
+        metadata = history(source_law).get(revision, {})
+        day = metadata.get("amendment_enforcement_date")
+        dated = day and metadata.get("current_revision_status") in {"CurrentEnforced", "PreviousEnforced"}
+        for _, source_path, _, scope, _, _, _, active, quoted, text in sentences:
+            if not active or quoted or scope != "/Law[1]/LawBody[1]/MainProvision[1]":
+                continue
+            for citation in citations(text, titles):
+                if not LAW_ONLY.fullmatch(citation.law) or not citation.article or citation.relative or citation.supplement:
+                    continue
+                law_ids = sorted(numbers[normalized_law_number(citation.law)])
+                if law_ids == [source_law]:
+                    continue
+                address = [citation.article, citation.paragraph, citation.item]
+                if len(law_ids) != 1:
+                    choices, state = [], "law-ambiguous" if law_ids else "law-unavailable"
+                elif citation.inherited or EDITION_CUE.search(text) or CONTEXT_CUE.search(text):
+                    choices, state = [], "context-unresolved"
+                elif citation.item and not citation.paragraph:
+                    choices, state = [], "paragraph-context-unresolved"
+                elif not dated:
+                    choices, state = [], "source-date-unverified"
+                else:
+                    choices = [target(r, address) for r in candidates(law_ids[0], date.fromisoformat(day))]
+                    state = "edition-candidates" if choices else "edition-unavailable"
+                rows.append({"revision": revision, "source_sha256": checksum, "path": source_path,
+                             "asof": day, "quote": citation.quote, "span": list((citation.start, citation.end)),
+                             "law_candidates": law_ids, "address": address, "targets": choices,
+                             "status": state, "legal_applicability": "unverified"})
+    return {"revisions": len(expected), "statuses": dict(Counter(row["status"] for row in rows)),
+            "edition_results": dict(Counter(target["status"] for row in rows for target in row["targets"])),
+            "references": rows}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--data", type=Path, default=Path("data"))
+    parser.add_argument("--db", type=Path, default=Path("data/law.db"))
+    parser.add_argument("--manifest", type=Path, action="append", required=True)
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    with sqlite3.connect(args.db.resolve().as_uri() + "?mode=ro", uri=True) as db:
+        report = evaluate(db, args.data, args.manifest)
+    write_atomic(args.output, json_bytes(report))
+    print(report["revisions"], report["statuses"], report["edition_results"])
+
+
+if __name__ == "__main__":
+    main()

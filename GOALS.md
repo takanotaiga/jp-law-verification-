@@ -107,3 +107,11 @@ e-Gov の民法時点指定本文では、2023年3月31日版に第918条第2項
 基準の9,585法令すべてに履歴一覧があることを確認した。履歴一覧の54,429版のうち10,949版が基準索引にあり、268版が追加取得済み、43,212版が未取得。基準索引にのみ存在する6版は別に記録した。法令種別・履歴ステータス別の内訳を集計し、各内訳の合計が全体件数と一致した。第3バッチの96版は独立構造監査済みで差異は0件。Lean ビルドと統合テスト16件が通過した。
 
 集計の再現は `python -m jplaw.history_coverage --output evidence/history-coverage.json`。集計は保存の有無を測る。構造の一致は別途 `python -m jplaw.history_audit --manifest evidence/history-batch-003.json --output evidence/history-batch-003-audit.json` で検証する。 [取得率](evidence/history-coverage.json) · [第3バッチの監査](evidence/history-batch-003-audit.json)
+
+## 履歴版の日付を使った他法令参照の照合
+
+追加取得した268版の本則から、法令番号と条が明記された他法令への参照2,607件を抽出した。引用元の版の施行日を検索時点に使うと、2,400件で参照先の版候補を得られた。同日に複数版がある参照を含むため、引用と候補版の組は2,814件となった。604組は対象条項が存在し、2,210組は参照先の版の本文が未取得だった。残る207件では、引用先法令や版が見つからないか、項や文脈の特定が必要だった。
+
+条項が見つかった組から乱数種331で20件を無作為抽出し、独立 Expat 解析で引用位置と対象条項の XML パスが全件一致した。統合テスト16件が通過した。検索時点は引用元の版の施行日であり、事案の日付や経過措置を反映した適用日とは別である。本文未取得の候補を今後の取得対象として識別できる。
+
+再現は `python -m jplaw.history_crossrefs --manifest evidence/history-compression.json --manifest evidence/history-compressed-expansion.json --manifest evidence/history-batch-001.json --manifest evidence/history-batch-002.json --manifest evidence/history-batch-003.json --output evidence/historical-cross-references.json`。 [照合結果](evidence/historical-cross-references.json) · [標本検査](evidence/historical-cross-reference-audit.json)
