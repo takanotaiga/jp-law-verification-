@@ -5,3 +5,4 @@ import JPVerify.HistoricalItem
 import JPVerify.HistoricalAvailability
 import JPVerify.CivilEstateRole
 import JPVerify.ArchivalCitation
+import JPVerify.EnactmentReplay

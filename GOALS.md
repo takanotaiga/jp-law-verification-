@@ -369,3 +369,22 @@ API応答の改変、照会日と一致する版、空でないフィルタ済�
 再検査は `make archival-citation-audit`。未保存の官報とXMLは記載した公的URLから取得し、SHA-256を検査する。上流の本文が更新された場合に同じ検査を行うには、照合時に保存したハッシュ一致の原本が必要。完全にオフラインで再検査する場合はMakefile記載のコマンドに `--offline` を付ける。
 
 空の保存先で官報7画像とe-Gov XML 2応答を取得し、公開した照合結果・Leanソース・証明対応表のバイト一致を確認した。取得と証明再検査は約13.1秒、既取得原本を使う再検査は約1.8秒。Lean 4.19.0のtrust 0で7件すべて公理依存ゼロ。画像バイト、引用位置、省略形の先行参照、経過規定のXML位置、証明命題中の用語の変異を拒否した。統合テスト44件が通過した。
+
+## 制定法律の所在調査と信書便法第2条の復元
+
+e-Govで照会日の版が得られなかった61引用を、21の引用元XML版で再照合した。参照先38法令のうち、30法令は衆議院の制定法律HTMLを取得し、14法令は国立国会図書館の官報マニフェストで日本法令索引が指す画像の位置を確認した。両方に該当する7法令を含め、制定時の資料を確認できたのは37法令。船舶安全法施行規則（昭和38年運輸省令第41号）は、この索引のリンクからは制定時の資料に到達できなかった。衆議院HTMLのうち19件は今回の抽出器で利用できるアンカー付き段落を持たない。照会期限までの目録上の改正等は延べ3,242件あり、同一の改正法が複数の参照先に現れる。画面の位置や制定時HTMLの取得だけでは、照会日の本文を確認済みとは扱わない。 [取得記録](evidence/historical-enactment-inventory.json)
+
+民間事業者による信書の送達に関する法律について、衆議院の制定本文と2005年・2014年・2015年の改正法律を照合した。2005年改正の第2条への変更は第1項の参照条番号。2014年改正の対象条は第39条で、2015年改正の附則が改正対象を第40条に変更した。2015年の第2条への変更は第7項第1号の「九十センチメートル」から「七十三センチメートル」への置換と、同項第3号の「千円」から「八百円」への置換。2009年4月1日、2012年10月1日、2014年12月1日の4引用について、第2条第3項と第6項の本文を復元した。比較用の2016年4月1日施行版では、第2条の9項・5号すべてで再構成した本文とe-Gov XMLが一致した。内訳は制定時から変更された3箇所と同一の11箇所。 [原文と復元結果](evidence/historical-postal-replay.json) · [衆議院の制定本文](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020731099.htm)
+
+Leanは引用4件の照会日と文字置換の再実行、変更箇所3件の再構成を検査する。条の追加・削除・繰下げなどを一般に解釈する機能と、第2条以外を含む法律全体の版の復元は別途検証が必要。改正法律から第2条に影響する箇所を選ぶ際のレビュー判断は、対象の全改正文、HTMLアンカー、原本ハッシュとともに保存した。日本法令索引の改正履歴を証拠範囲としており、法的適用、独立の法務レビュー、他の57引用の本文は未検証。 [レビュー入力](research/postal-enactment-replay.json) · [Lean証明書](evidence/cases/EnactmentReplayCertificates.lean) · [証明と原文の対応](evidence/historical-postal-certificates.json)
+
+```sh
+python -m jplaw.enactments --ndl-report evidence/historical-ndl-index-gaps.json \
+  --output data/historical-enactment-inventory.json
+cmp evidence/historical-enactment-inventory.json data/historical-enactment-inventory.json
+make postal-enactment-audit
+```
+
+引用元のe-Gov XMLは [先行取得の記録](evidence/historical-cross-references.json) にある版IDとSHA-256を用いる。比較用版の取得URLとSHA-256は [優先取得記録](evidence/history-citation-priority-batch.json) にある。両方とも `data/api/historical-text/<版ID>.xml` または `.xml.gz` に保存する。未取得の衆議院HTMLと官報マニフェストは公的URLから取得する。`--offline` は保存済み原本のみを使用する。
+
+空の出版資料キャッシュへの一括取得は約8.6秒で、公開した取得記録とバイト一致した。信書便法では、引用元4版と比較用1版のe-Gov応答、衆議院HTML 5件を空の保存先から取得し直して照合結果を再現した。保存済み資料での証明再検査は約2.0秒。Lean 4.19.0のtrust 0で証明7件の公理依存はゼロだった。改正指示、引用日、対象号、旧文言の重複、段落番号、証明中の改正語句の変異を対象にしたテストを含め、統合テスト48件が通過した。

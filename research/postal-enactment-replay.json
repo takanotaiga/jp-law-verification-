@@ -1,0 +1,64 @@
+{
+  "law": "414AC0000000099",
+  "ndl_id": "0000093027",
+  "law_number": "平成十四年法律第九十九号",
+  "article": 2,
+  "original": {
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020731099.htm",
+    "sha256": "301667a2826df6c915a64618c286553210fa650e23e51f5254500103ac7bfd97",
+    "title": "民間事業者による信書の送達に関する法律",
+    "start": "CA00007",
+    "stop": "CB00021",
+    "commencement_anchor": "DA00216"
+  },
+  "commencement": "2003-04-01",
+  "comparison": {
+    "revision": "414AC0000000099_20160401_426AC0000000069",
+    "sha256": "f45894eb248a1a55a7388bb47db5f1d6a47dd40e7e5f7ce8c3bd8937cb9b700d",
+    "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]"
+  },
+  "privatization": {
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16320051021097.htm",
+    "sha256": "07a5f2fda0ce37917195334684b66d1d8f03526081653a71daacd6ff25a72fc2",
+    "title": "郵政民営化法",
+    "commencement_anchor": "DA00965"
+  },
+  "amendments": {
+    "0000103821": {
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16320051021102.htm",
+      "sha256": "dc9c82aa04b3e0b43a4f548bf66e43f5d74a8f40c38e87bb5b706a2e3c0c67c2",
+      "title": "郵政民営化法等の施行に伴う関係法律の整備等に関する法律",
+      "start": "CA00967",
+      "stop": "CB00969",
+      "patch": [
+        "CA00968"
+      ],
+      "commencement_anchor": "DA01050",
+      "recorded_date": "2007-10-01"
+    },
+    "0000132854": {
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140613069.htm",
+      "sha256": "6b42c295f68bc1a878643df6e4936309b02920364ac357adcb99e9d99d297e93",
+      "title": "行政不服審査法の施行に伴う関係法律の整備等に関する法律",
+      "start": "CA00435",
+      "stop": "CB00438",
+      "patch": [],
+      "commencement_anchor": "DA02340",
+      "reviewed_scope": "第三十九条の見出し・本文・項。2015年法律第38号附則第7条が対象条を第四十条に変更。"
+    },
+    "0000136286": {
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18920150612038.htm",
+      "sha256": "f69e6c6acdb24029c81b9558c4ca6a777126917ead246ee8068d7379c756a7cc",
+      "title": "郵便法及び民間事業者による信書の送達に関する法律の一部を改正する法律",
+      "start": "CA00010",
+      "stop": "DA00033",
+      "patch": [
+        "CA00012"
+      ],
+      "commencement_anchor": "DA00035",
+      "rebase": "DA00048",
+      "rebase_stop": "DA00049",
+      "reviewed_scope": "第二条第七項第一号及び第三号、目次、並びに第十六条以降。附則第7条による2014年法律第69号の改正対象は第四十条。"
+    }
+  }
+}

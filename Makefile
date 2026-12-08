@@ -1,7 +1,7 @@
 PYTHON ?= python3
 ASOF ?= 2026-12-08
 
-.PHONY: check acquire index analyze proof audit history-candidate-audit history-unqualified-item-audit history-gap-audit archival-citation-audit report run
+.PHONY: check acquire index analyze proof audit history-candidate-audit history-unqualified-item-audit history-gap-audit archival-citation-audit postal-enactment-audit report run
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -70,6 +70,15 @@ archival-citation-audit:
 		--output evidence/historical-gazette-citations.json \
 		--lean-output evidence/cases/ArchivalCitationCertificates.lean \
 		--proof-manifest evidence/historical-gazette-certificates.json
+
+postal-enactment-audit:
+	lake build
+	$(PYTHON) -m jplaw.enactment_replay --verify \
+		--review research/postal-enactment-replay.json \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--output evidence/historical-postal-replay.json \
+		--lean-output evidence/cases/EnactmentReplayCertificates.lean \
+		--proof-manifest evidence/historical-postal-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes
