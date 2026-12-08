@@ -7,6 +7,7 @@ import gzip
 from hashlib import sha256
 import json
 from pathlib import Path
+import re
 import sqlite3
 from tempfile import TemporaryDirectory
 import xml.etree.ElementTree as ET
@@ -33,7 +34,21 @@ def archived_revision_ids(cache):
             if p.is_file() and REVISION.fullmatch(p.name.split(".", 1)[0])}
 
 
-def acquire(root, database, laws, workers, compress=False, *, exclude=(), limit=None, priority=None, coverage=None):
+def manifest_checksums(manifests):
+    checksums = {}
+    for manifest in manifests:
+        for row in json.loads(manifest.read_bytes()):
+            if "error" in row:
+                continue
+            revision, checksum = row["revision"], row["sha256"]
+            if (not REVISION.fullmatch(revision) or not re.fullmatch(r"[0-9a-f]{64}", checksum)
+                    or checksums.setdefault(revision, checksum) != checksum):
+                raise ValueError(f"Invalid revision or conflicting acquisition checksum: {revision}")
+    return checksums
+
+
+def acquire(root, database, laws, workers, compress=False, *, exclude=(), limit=None,
+            priority=None, coverage=None, replay=None):
     with sqlite3.connect(database.resolve().as_uri() + "?mode=ro", uri=True) as db:
         indexed = {row[0] for row in db.execute("SELECT id FROM revision")}
     catalog = {}
@@ -49,31 +64,40 @@ def acquire(root, database, laws, workers, compress=False, *, exclude=(), limit=
             match = REVISION.fullmatch(revision)
             if not match or match[1] != law:
                 raise ValueError(f"Revision identity mismatch: {revision}")
-            if (revision not in indexed and revision not in exclude
-                    and (priority is None or revision in priority)):
+            if replay is not None:
+                include = revision in replay
+            else:
+                include = (revision not in indexed and revision not in exclude
+                           and (priority is None or revision in priority))
+            if include:
                 catalog[revision] = history_sha
+    if replay is not None and catalog.keys() != replay.keys():
+        missing = ", ".join(sorted(replay.keys() - catalog.keys()))
+        raise ValueError(f"Manifest revisions missing from local history metadata: {missing}")
 
     def retrieve(entry):
         revision, history_sha = entry
         url = f"{API}/law_data/{revision}?response_format=xml"
         path = root / "api" / "historical-text" / f"{revision}.xml"
 
-        def validate(response):
-            api_law(response.read_bytes(), revision)
+        def validate(raw):
+            api_law(raw, revision)
+            if replay is not None and sha256(raw).hexdigest() != replay[revision]:
+                raise ValueError(f"Acquisition hash mismatch: {revision}")
 
         result = {"revision": revision, "url": url, "history_sha256": history_sha}
         try:
             prior = read_history_body(root, revision)
             if prior is not None:
                 path, raw = prior
-                api_law(raw, revision)
+                validate(raw)
             elif compress:
                 with TemporaryDirectory() as directory:
                     downloaded = Path(directory) / path.name
-                    fetch(url, downloaded, validate)
+                    fetch(url, downloaded, lambda response: validate(response.read_bytes()))
                     raw = downloaded.read_bytes()
             else:
-                fetch(url, path, validate)
+                fetch(url, path, lambda response: validate(response.read_bytes()))
                 raw = path.read_bytes()
             if compress and path.suffix != ".gz":
                 path = path.with_suffix(".xml.gz")
@@ -160,6 +184,8 @@ def main():
     selection = parser.add_mutually_exclusive_group(required=True)
     selection.add_argument("--law", action="append")
     selection.add_argument("--all", action="store_true", help="Queue all laws in the baseline inventory")
+    selection.add_argument("--replay-manifest", type=Path, action="append",
+                           help="Retrieve the exact successful revision IDs and verify recorded body hashes")
     parser.add_argument("--batch-size", type=int, default=64)
     parser.add_argument("--retry-failures", action="store_true")
     parser.add_argument("--output", type=Path, required=True)
@@ -182,6 +208,12 @@ def main():
         coverage = unresolved_coverage(report) if args.prioritize_unconfirmed else None
         results = acquire_batch(args.data, args.db, args.workers, args.batch_size,
                                 args.retry_failures, priority, coverage)
+    elif args.replay_manifest:
+        replay = manifest_checksums(args.replay_manifest)
+        if not replay:
+            parser.error("No successful revisions in the replay manifests")
+        laws = {revision.split("_", 1)[0] for revision in replay}
+        results = acquire(args.data, args.db, laws, args.workers, True, replay=replay)
     else:
         if any(not LAW_ID.fullmatch(law) for law in args.law):
             parser.error("Invalid law ID")

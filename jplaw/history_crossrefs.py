@@ -10,23 +10,16 @@ import sqlite3
 from .cite import EDITION_CUE, LAW_ONLY, Edition, Titles, citations, normalized_law_number
 from .history_lookup import date_candidates
 from .history_refs import CONTEXT_CUE
-from .history_text import read_history_body
+from .history_text import manifest_checksums, read_history_body
 from .index import parse
-from .source import REVISION, json_bytes, write_atomic
+from .source import json_bytes, write_atomic
 
 
 def evaluate(db, root, manifests):
     numbers = defaultdict(set)
     for law, number in db.execute("SELECT DISTINCT law,number FROM revision WHERE number<>''"):
         numbers[normalized_law_number(number)].add(law)
-    expected = {}
-    for manifest in manifests:
-        for row in json.loads(manifest.read_bytes()):
-            if "error" in row:
-                continue
-            revision = row["revision"]
-            if not REVISION.fullmatch(revision) or expected.setdefault(revision, row["sha256"]) != row["sha256"]:
-                raise ValueError(f"Invalid or conflicting revision: {revision}")
+    expected = manifest_checksums(manifests)
 
     @lru_cache(maxsize=256)
     def history(law):
@@ -127,9 +120,13 @@ def compare_reports(before, after):
         new = later[key]
         if old["quote"] != new["quote"] or old["source_sha256"] != new["source_sha256"]:
             raise ValueError(f"Citation source changed: {key}")
+        for field in ("address", "asof", "law_candidates", "status", "legal_applicability"):
+            if old[field] != new[field]:
+                raise ValueError(f"Citation context changed ({field}): {key}")
         old_states = {target["revision"]: target["status"] for target in old["targets"]}
         new_states = {target["revision"]: target["status"] for target in new["targets"]}
-        if old_states.keys() != new_states.keys():
+        if (old_states.keys() != new_states.keys() or len(old_states) != len(old["targets"])
+                or len(new_states) != len(new["targets"])):
             raise ValueError(f"Edition candidates changed: {key}")
         for revision, prior in old_states.items():
             current = new_states[revision]

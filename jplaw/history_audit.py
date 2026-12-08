@@ -8,22 +8,13 @@ import xml.etree.ElementTree as ET
 import zlib
 
 from .audit import independent
-from .history_text import read_history_body
+from .history_text import manifest_checksums, read_history_body
 from .index import parse
-from .source import REVISION, json_bytes, write_atomic
+from .source import json_bytes, write_atomic
 
 
 def audit(root, manifests):
-    expected = {}
-    for manifest in manifests:
-        for row in json.loads(manifest.read_bytes()):
-            if "error" in row:
-                continue
-            revision = row["revision"]
-            if not REVISION.fullmatch(revision):
-                raise ValueError(f"Unsupported revision ID: {revision}")
-            if expected.setdefault(revision, row["sha256"]) != row["sha256"]:
-                raise ValueError(f"Conflicting source digests for {revision}")
+    expected = manifest_checksums(manifests)
     if not expected:
         raise ValueError("At least one successful revision is required")
     counts, mismatches = Counter(), {}

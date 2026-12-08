@@ -1,5 +1,6 @@
 from copy import deepcopy
 from datetime import date
+from hashlib import sha256
 from http.client import IncompleteRead
 from io import BytesIO
 import json
@@ -20,8 +21,8 @@ from jplaw.history_audit import audit as audit_history
 from jplaw.history_crossrefs import compare_reports
 from jplaw.history_evaluation import evaluation_dates
 from jplaw.history_lookup import date_candidates
-from jplaw.history_target_refresh import subset as select_target_citations
-from jplaw.history_text import (acquisition_order, citation_priority, read_history_body,
+from jplaw.history_target_refresh import refresh, subset as select_target_citations, verify_source_spans
+from jplaw.history_text import (acquire, acquisition_order, citation_priority, read_history_body,
                                 unresolved_coverage)
 from jplaw.index import parse
 from jplaw.model_binding import verify, verify_file
@@ -52,6 +53,34 @@ class AcquisitionTests(unittest.TestCase):
             self.assertEqual(requests.call_count, 2)
             self.assertEqual(path.read_bytes(), b"complete")
             self.assertEqual(list(Path(folder).iterdir()), [path])
+
+    def test_replay_refuses_to_publish_a_body_with_a_different_hash(self):
+        class Response(BytesIO):
+            headers = {}
+
+        law = "129AC0000000089"
+        revision = f"{law}_20221216_504AC0000000102"
+        raw = (f'<response><revision_info><law_revision_id>{revision}</law_revision_id></revision_info>'
+               '<law_full_text><Law><LawBody/></Law></law_full_text></response>').encode()
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            database = root / "test.db"
+            with sqlite3.connect(database) as db:
+                db.execute("CREATE TABLE revision (id TEXT PRIMARY KEY)")
+                db.execute("INSERT INTO revision VALUES (?)", (revision,))
+            catalog = root / "api" / "history" / f"{law}.json"
+            catalog.parent.mkdir(parents=True)
+            catalog.write_text(json.dumps({"law_info": {"law_id": law},
+                                           "revisions": [{"law_revision_id": revision}]}))
+            with patch("jplaw.source.urlopen", side_effect=lambda *args, **kwargs: Response(raw)):
+                with patch("jplaw.source.time.sleep"):
+                    rejected, = acquire(root, database, [law], 1, True, replay={revision: "0" * 64})
+                self.assertIn("Acquisition hash mismatch", rejected["error"])
+                self.assertIsNone(read_history_body(root, revision))
+                checksum = sha256(raw).hexdigest()
+                replayed, = acquire(root, database, [law], 1, True, replay={revision: checksum})
+            self.assertEqual(replayed["sha256"], checksum)
+            self.assertEqual(read_history_body(root, revision)[1], raw)
 
 
 class HistoricalEditionTests(unittest.TestCase):
@@ -110,7 +139,9 @@ class HistoricalEditionTests(unittest.TestCase):
 
     def test_paired_comparison_requires_same_citations_and_candidates(self):
         citation = {"revision": "source", "source_sha256": "digest", "path": "path",
-                    "span": [0, 1], "quote": "一"}
+                    "span": [0, 1], "quote": "一", "address": ["1", "", ""],
+                    "asof": "2023-04-01", "law_candidates": ["129AC0000000089"],
+                    "status": "edition-candidates", "legal_applicability": "unverified"}
         def report(status, revision="candidate"):
             targets = [{"revision": revision, "status": status}]
             return {"references": [{**citation, "targets": targets}], "edition_results": {status: 1}}
@@ -121,6 +152,59 @@ class HistoricalEditionTests(unittest.TestCase):
         self.assertEqual(summary["changed_pairs"], {"body-unavailable -> address-present": 1})
         with self.assertRaisesRegex(ValueError, "Edition candidates changed"):
             compare_reports(before, report("address-present", "other-edition"))
+        duplicate = deepcopy(after)
+        duplicate["references"][0]["targets"] *= 2
+        with self.assertRaisesRegex(ValueError, "Edition candidates changed"):
+            compare_reports(before, duplicate)
+        changed = deepcopy(after)
+        changed["references"][0]["address"] = ["2", "", ""]
+        with self.assertRaisesRegex(ValueError, "Citation context changed \\(address\\)"):
+            compare_reports(before, changed)
+
+    def test_refresh_parses_shared_target_once_even_after_many_other_editions(self):
+        revision = "129AC0000000089_20221216_504AC0000000102"
+        path = Path("edition.xml")
+        raw = (f'<response><revision_info><law_revision_id>{revision}</law_revision_id></revision_info>'
+               '<law_full_text><Law><LawBody><MainProvision><Article Num="1"/></MainProvision>'
+               '</LawBody></Law></law_full_text></response>').encode()
+        def citation(candidate, article="1"):
+            return {"address": [article, "", ""],
+                    "targets": [{"revision": candidate, "status": "body-unavailable"}]}
+        prior = {"references": [citation(revision)] + [citation(f"missing-{i}") for i in range(40)]
+                 + [citation(revision), citation(revision, "2")]}
+        original = deepcopy(prior)
+        with patch("jplaw.history_target_refresh.read_history_body",
+                   side_effect=lambda root, candidate: (path, raw) if candidate == revision else None):
+            with patch("jplaw.history_target_refresh.independent", wraps=independent) as audit:
+                result = refresh(Path("data"), prior)
+        self.assertEqual(audit.call_count, 1)
+        self.assertEqual(prior, original)
+        self.assertEqual(result["edition_results"],
+                         {"address-present": 2, "address-absent": 1, "body-unavailable": 40})
+
+        self.assertEqual(result["references"][0], result["references"][-2])
+
+        with patch("jplaw.history_target_refresh.read_history_body", return_value=(path, raw)) as read:
+            self.assertEqual(refresh(Path("data"), prior, {}), {
+                "references": original["references"], "edition_results": {"body-unavailable": 43}})
+            read.assert_not_called()
+            with self.assertRaisesRegex(ValueError, "Acquisition hash mismatch"):
+                refresh(Path("data"), prior, {revision: "0" * 64})
+            result = refresh(Path("data"), prior, {revision: sha256(raw).hexdigest()})
+        self.assertEqual(result["edition_results"],
+                         {"address-present": 2, "address-absent": 1, "body-unavailable": 40})
+
+    def test_refresh_source_audit_rejects_a_shifted_span(self):
+        raw = ('<Law><LawBody><MainProvision><Article Num="1"><Paragraph Num="1">'
+               '<ParagraphSentence><Sentence>第一条及び第二条</Sentence></ParagraphSentence>'
+               '</Paragraph></Article></MainProvision></LawBody></Law>').encode()
+        path, = independent(raw)[2]
+        citation = {"revision": "source", "path": path, "source_sha256": sha256(raw).hexdigest(),
+                    "span": [0, 3], "quote": "第一条"}
+        with patch("jplaw.history_target_refresh.read_history_body", return_value=(Path("source.xml"), raw)):
+            self.assertEqual(verify_source_spans(Path("data"), [citation]), {"revisions": 1, "spans": 1})
+            with self.assertRaisesRegex(ValueError, "Citation source span differs"):
+                verify_source_spans(Path("data"), [{**citation, "span": [1, 4]}])
 
     def test_priority_counts_each_missing_candidate_once_per_citation(self):
         missing = {"revision": "129AC0000000089_20221216_504AC0000000102",

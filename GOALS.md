@@ -221,3 +221,34 @@ Lean の境界例と統合テスト25件が通過した。
 旧第957条第2項の準用範囲を Lean に記述した。旧第932条の本文が範囲に含まれ、鑑定額の弁済で競売を止めることを定めた同条ただし書は明示的に除外されることを証明した。二つの定理と七つの境界例を trust 0 で検査した。準用範囲を示す証明であり、個々の引用が現実の事案に適用されるかは別に検証する必要がある。 [旧法の対応表と原文](evidence/civil-estate-former-treatment.json)
 
 原文監査と統合テスト25件が通過した。
+
+## 履歴128版の追加取得と参照照合の再現
+
+本文が確認できていない引用を優先し、e-Govから128版を追加取得した。原文118,420,996バイトを可逆圧縮し、独立パーサーで1,006,127要素、245,254条項・構造ノード、227,612文を照合した。差異は0件。履歴一覧54,429版の内訳は基準索引10,949版、追加保存472版、未取得43,008版。 [取得記録](evidence/history-128-next-batch.json) · [構造監査](evidence/history-128-next-batch-audit.json) · [履歴本文の取得率](evidence/history-coverage.json)
+
+既存の2,400引用を同じ候補版の集合で再照合し、469引用で新たに候補版の対象条項を確認した。前回の状態との比較では候補組の本文未取得が1,663組から1,194組に減った。公開済みの最初の参照レポートを起点に今回の128版だけを追加しても同じ469引用が確認でき、引用元109版の原文から469の引用位置と文言を独立に照合した。別途、128版を引用元として走査し、対象の形式に合う他法令参照2,162件を抽出した。1,932件は候補版があり、直接照合で対象条項を確認した候補は923組、本文未取得は1,404組。残る230引用は項の文脈、法令・版、または適用文脈の特定が必要。引用の法的適用と抽出の適合率・再現率は未検証で、追加469件のLean証明書は未発行。 [今回確認した参照](evidence/history-128-target-changes.json)
+
+同じ2,400引用を対象としたローカル測定では、版ごとに処理することで独立XML解析が319回から128回、独立条項検索が469回から184回に減った。変更前29.13秒、変更後10.59秒で、結果は全件一致した。取得記録を指定した再実行では保存済みの別の版を参照しない。記録にある本文が欠けている場合やハッシュが違う場合は失敗する。
+
+空の履歴本文キャッシュからe-Govに再照会したところ、128版すべてで取得時と同じ本文ハッシュを得た。Leanの既発行証明書の再検査を含め、統合テスト28件が通過した。
+
+再現には基準索引とe-Govの履歴一覧を準備し、引用元268版と今回の参照先128版を取得記録から復元する。出力先は作業用ディレクトリに置く。
+
+```sh
+python -m jplaw.history_text \
+  --replay-manifest evidence/history-compression.json \
+  --replay-manifest evidence/history-compressed-expansion.json \
+  --replay-manifest evidence/history-batch-001.json \
+  --replay-manifest evidence/history-batch-002.json \
+  --replay-manifest evidence/history-batch-003.json \
+  --replay-manifest evidence/history-128-next-batch.json \
+  --output data/history-128-repro-acquisition.json
+python -m jplaw.history_audit --manifest evidence/history-128-next-batch.json \
+  --output data/history-128-repro-audit.json
+python -m jplaw.history_target_refresh --report evidence/historical-cross-references.json \
+  --manifest evidence/history-128-next-batch.json --verify-source-spans --changes-only \
+  --output data/history-128-repro-targets.json
+cmp evidence/history-128-target-changes.json data/history-128-repro-targets.json
+```
+
+次の受入項目は、今回の469件について、時点指定APIによる版選定とは区別した候補版の存在証明書を生成し、すべてを trust 0 で再検査すること。引用元の文字位置、本文ハッシュ、対象版のIDまたは条項番号を変えた場合に証明書生成・検査が拒否することも確認する。
