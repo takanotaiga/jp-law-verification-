@@ -1,15 +1,31 @@
 """Acquire exact revision bodies without changing the baseline index."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+import gzip
+from hashlib import sha256
 import json
 from pathlib import Path
 import sqlite3
+from tempfile import TemporaryDirectory
 import xml.etree.ElementTree as ET
+import zlib
 
 from .source import API, LAW_ID, REVISION, api_law, digest, fetch, json_bytes, write_atomic
 
 
-def acquire(root, database, laws, workers):
+def read_history_body(root, revision):
+    if not REVISION.fullmatch(revision):
+        raise ValueError("Invalid historical revision ID")
+    plain = root / "api" / "historical-text" / f"{revision}.xml"
+    compressed = plain.with_suffix(".xml.gz")
+    if compressed.is_file():
+        return compressed, gzip.decompress(compressed.read_bytes())
+    if plain.is_file():
+        return plain, plain.read_bytes()
+    return None
+
+
+def acquire(root, database, laws, workers, compress=False):
     with sqlite3.connect(database.resolve().as_uri() + "?mode=ro", uri=True) as db:
         indexed = {row[0] for row in db.execute("SELECT id FROM revision")}
     catalog = {}
@@ -37,12 +53,24 @@ def acquire(root, database, laws, workers):
 
         result = {"revision": revision, "url": url, "history_sha256": history_sha}
         try:
-            if path.exists():
-                validate(path)
+            prior = read_history_body(root, revision)
+            if prior is not None:
+                path, raw = prior
+                api_law(raw, revision)
+            elif compress:
+                with TemporaryDirectory() as directory:
+                    downloaded = Path(directory) / path.name
+                    fetch(url, downloaded, validate)
+                    raw = downloaded.read_bytes()
             else:
                 fetch(url, path, validate)
-            return {**result, "sha256": digest(path), "bytes": path.stat().st_size}
-        except (OSError, ValueError, ET.ParseError) as exc:
+                raw = path.read_bytes()
+            if compress and path.suffix != ".gz":
+                path = path.with_suffix(".xml.gz")
+                write_atomic(path, gzip.compress(raw, compresslevel=6, mtime=0))
+            return {**result, "sha256": sha256(raw).hexdigest(), "bytes": len(raw),
+                    "storage": str(path.relative_to(root)), "stored_bytes": path.stat().st_size}
+        except (OSError, ValueError, EOFError, ET.ParseError, zlib.error) as exc:
             return {**result, "error": str(exc)}
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
@@ -56,10 +84,11 @@ def main():
     parser.add_argument("--law", required=True, action="append")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--workers", type=int, choices=range(1, 5), default=3)
+    parser.add_argument("--compress", action="store_true", help="Store byte-exact responses in gzip")
     args = parser.parse_args()
     if any(not LAW_ID.fullmatch(law) for law in args.law):
         parser.error("Invalid law ID")
-    results = acquire(args.data, args.db, args.law, args.workers)
+    results = acquire(args.data, args.db, args.law, args.workers, args.compress)
     write_atomic(args.output, json_bytes(results))
     failures = sum("error" in row for row in results)
     print(f"Historical revision bodies: {len(results) - failures}/{len(results)} acquired")

@@ -6,6 +6,7 @@ from pathlib import Path
 import sqlite3
 
 from .cite import Edition, xml_order
+from .history_text import read_history_body
 from .index import parse
 from .source import LAW_ID, REVISION, json_bytes, write_atomic
 
@@ -30,12 +31,13 @@ def lookup(db, root, law, article, paragraph="", item=""):
             )
             edition = Edition(nodes)
         else:
-            path = root / "api" / "historical-text" / f"{revision}.xml"
-            if not path.exists():
+            body = read_history_body(root, revision)
+            if body is None:
                 results.append({**entry, "lookup": "body-unavailable"})
                 continue
+            path, raw = body
             locator = str(path)
-            header, nodes, _ = parse(path.read_bytes(), revision, "api", locator, {})
+            header, nodes, _ = parse(raw, revision, "api", locator, {})
             sha = header[10]
             edition = Edition(row[1:] for row in nodes)
         matches = edition.targets.get((edition.main, article, paragraph, item), ())
