@@ -18,11 +18,12 @@ from jplaw.cite import Titles, citations, key, legal_address_node, number
 from jplaw.crossref_asof import evaluate as evaluate_asof
 from jplaw.crossref_asof_audit import address_paths
 from jplaw.history_audit import audit as audit_history
+from jplaw.history_candidate_proof import generate as generate_candidate_proofs
 from jplaw.history_crossrefs import compare_reports
 from jplaw.history_evaluation import evaluation_dates
 from jplaw.history_lookup import date_candidates
 from jplaw.history_target_refresh import refresh, subset as select_target_citations, verify_source_spans
-from jplaw.history_text import (acquire, acquisition_order, citation_priority, read_history_body,
+from jplaw.history_text import (acquire, acquisition_order, citation_priority, manifest_checksums, read_history_body,
                                 unresolved_coverage)
 from jplaw.index import parse
 from jplaw.model_binding import verify, verify_file
@@ -313,16 +314,21 @@ class GrammarTests(unittest.TestCase):
 class ProofTests(unittest.TestCase):
     def test_historical_report_certificates_replay(self):
         suites = [
-            ("historical-crossrefs-certificates.json", "HistoricalCitationTargets.lean"),
-            ("historical-single-candidate-certificates.json", "HistoricalSingleCandidateTargets.lean"),
+            ("historical-crossrefs-certificates.json", "HistoricalCitationTargets.lean", False),
+            ("historical-single-candidate-certificates.json", "HistoricalSingleCandidateTargets.lean", False),
+            ("history-128-candidate-certificates.json", "HistoricalCandidateTargets.lean", True),
         ]
-        for metadata, filename in suites:
+        for metadata, filename, axiom_free in suites:
             with self.subTest(filename=filename):
                 manifest = json.loads((Path("evidence") / metadata).read_bytes())
                 source = Path("evidence/cases") / filename
                 self.assertEqual(digest(source), manifest["certificate_sha256"])
                 self.assertEqual(len(manifest["bindings"]), manifest["certificates"])
-                success, output = check(source, manifest["bindings"])
+                if axiom_free:
+                    self.assertEqual(digest(Path("JPVerify/HistoricalCitation.lean")),
+                                     manifest["predicate_sha256"])
+                success, output = check(source, manifest["bindings"], axiom_free=axiom_free,
+                                        namespace=manifest.get("namespace"))
                 self.assertTrue(success, output)
 
     def test_historical_target_certificate_rejects_wrong_witness(self):
@@ -332,14 +338,17 @@ class ProofTests(unittest.TestCase):
             for witness in ('⟨"other", ["4"], false, false, false⟩',
                             '⟨"rev", ["5"], false, false, false⟩',
                             '⟨"rev", ["4"], false, true, false⟩'):
-                body = ("import JPVerify.HistoricalCitation\n"
-                        "open JPVerify.HistoricalCitation\n"
-                        f'theorem cert_{ident} : VerifiedTarget ["rev"] ["4"] {witness} := by decide\n'
-                        f"#print axioms cert_{ident}\n")
-                path.write_text(body)
-                success, output = check(path, [ident])
-                self.assertFalse(success)
-                self.assertIn("is false", output)
+                for proof, error, axiom_free in (("by decide", "is false", False),
+                                                 ("⟨List.Mem.head _, rfl, rfl, rfl, rfl⟩", "type mismatch", True)):
+                    with self.subTest(witness=witness, proof=proof):
+                        body = ("import JPVerify.HistoricalCitation\n"
+                                "open JPVerify.HistoricalCitation\n"
+                                f'theorem cert_{ident} : VerifiedTarget ["rev"] ["4"] {witness} := {proof}\n'
+                                f"#print axioms cert_{ident}\n")
+                        path.write_text(body)
+                        success, output = check(path, [ident], axiom_free=axiom_free)
+                        self.assertFalse(success)
+                        self.assertIn(error, output.lower())
 
     def test_mutations_fail_kernel_replay(self):
         cert = "e" * 64
@@ -365,6 +374,51 @@ class ProofTests(unittest.TestCase):
 
 @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "Requires acquired official corpus")
 class OfficialCorpusTests(unittest.TestCase):
+    def test_candidate_proof_rejects_mutated_source_and_target_evidence(self):
+        data, evidence = Path("data"), Path("evidence")
+        baseline = json.loads((evidence / "historical-cross-references.json").read_bytes())
+        delta = json.loads((evidence / "history-128-target-changes.json").read_bytes())
+        selected = delta["references"][0]
+        before = next(row for row in baseline["references"] if all(
+            row[key] == selected[key] for key in ("revision", "path", "span")))
+        available = manifest_checksums([evidence / "history-128-next-batch.json"])
+        pinned = {target["revision"]: available[target["revision"]] for target in before["targets"]
+                  if target["revision"] in available and target["status"] == "body-unavailable"}
+        if any(read_history_body(data, rev) is None for rev in [before["revision"], *pinned]):
+            self.skipTest("Requires the archived historical citation and target bodies")
+        self.assertTrue(pinned)
+
+        def record(ref):
+            prior = select_target_citations({"references": [ref]}, None)
+            newer = refresh(data, prior, pinned)
+            report = {**newer, "date_before": None, "partial_references": True,
+                      "comparison": compare_reports(prior, newer), "source_span_audit": {"spans": 1, "revisions": 1}}
+            return prior, report
+
+        prior, report = record(before)
+        _, bindings = generate_candidate_proofs(data, report, prior, pinned)
+        self.assertEqual(len(bindings), len(pinned))
+        for field, value in (("revision", "321CONSTITUTION_19470503_000000000000000"),
+                             ("source_sha256", "0" * 64), ("paths", ["/Law[1]"])):
+            with self.subTest(target_field=field), self.assertRaisesRegex(ValueError, "references differ from replay"):
+                mutated = deepcopy(report)
+                target = next(t for t in mutated["references"][0]["targets"] if t["revision"] in pinned)
+                target[field] = value
+                generate_candidate_proofs(data, mutated, prior, pinned)
+        for field, value in (("span", [before["span"][0] + 1, before["span"][1]]),
+                             ("source_sha256", "0" * 64)):
+            with self.subTest(source_field=field), self.assertRaisesRegex(ValueError, "Citation source span differs"):
+                mutated_prior, mutated_report = record({**before, field: value})
+                generate_candidate_proofs(data, mutated_report, mutated_prior, pinned)
+        address = ["99999", *before["address"][1:]]
+        mutated_prior, mutated_report = record({**before, "address": address})
+        with self.assertRaisesRegex(ValueError, "Citation address differs from extraction"):
+            generate_candidate_proofs(data, mutated_report, mutated_prior, pinned)
+        with self.assertRaisesRegex(ValueError, "Refreshed references differ from replay"):
+            generate_candidate_proofs(data, {**report, "references": []}, prior, pinned)
+        with self.assertRaisesRegex(ValueError, "Acquisition hash mismatch"):
+            generate_candidate_proofs(data, report, prior, dict.fromkeys(pinned, "0" * 64))
+
     def test_history_audit_checks_actual_payload_and_rejects_changed_digest(self):
         entry = json.loads(Path("evidence/history-compression.json").read_bytes())[0]
         if read_history_body(Path("data"), entry["revision"]) is None:

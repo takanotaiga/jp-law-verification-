@@ -1,7 +1,7 @@
 PYTHON ?= python3
 ASOF ?= 2026-12-08
 
-.PHONY: check acquire index analyze proof audit report run
+.PHONY: check acquire index analyze proof audit history-candidate-audit report run
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -33,6 +33,15 @@ audit:
 	$(PYTHON) -m jplaw.model_binding evidence/civil-estate-role-supplement.json
 	$(PYTHON) -m jplaw.model_binding evidence/civil-estate-role-limited-supplement.json
 	for clause in 3 4 5; do $(PYTHON) -m jplaw.model_binding evidence/civil-estate-role-paragraph-$$clause.json || exit; done
+
+history-candidate-audit:
+	lake build
+	$(PYTHON) -m jplaw.history_candidate_proof --verify \
+		--report evidence/history-128-target-changes.json \
+		--baseline evidence/historical-cross-references.json \
+		--manifest evidence/history-128-next-batch.json \
+		--lean-output evidence/cases/HistoricalCandidateTargets.lean \
+		--output evidence/history-128-candidate-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes

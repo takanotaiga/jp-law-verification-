@@ -15,13 +15,54 @@ def citation_key(revision, path, span):
     return revision, path, tuple(span)
 
 
+def target_certificate(source, revision, path, nodes, target_sha256, *, direct=False):
+    key = citation_key(source["revision"], source["path"], source["span"])
+    candidates = sorted({target["revision"] for target in source["targets"]})
+    expected = [number for number in source["address"] if number]
+    levels, flags, parent = [], [False, False, False], path
+    expected_kinds = ["Article", "Paragraph", "Item"][:len(expected)]
+    for expected_kind in reversed(expected_kinds):
+        kind, number, deleted, hidden, quoted = nodes[parent]
+        if kind != expected_kind:
+            raise ValueError(f"Unexpected XML level: {kind}")
+        levels.append(number)
+        flags = [bool(a or b) for a, b in zip(flags, (deleted, hidden, quoted))]
+        parent = parent.rsplit("/", 1)[0]
+    witness = list(reversed(levels))
+    identifier = sha256(json_bytes([key, revision, path])).hexdigest()
+    candidate_values = lean_list(candidates, lean_string)
+    address_value = lean_list(expected, lean_string)
+    target_value = lean_list(witness, lean_string)
+    fields = ", ".join("true" if flag else "false" for flag in flags)
+    proof = "by decide"
+    if direct:
+        membership = "List.Mem.head _"
+        for _ in range(candidates.index(revision)):
+            membership = f"List.Mem.tail _ ({membership})"
+        proof = f"⟨{membership}, rfl, rfl, rfl, rfl⟩"
+    statement = (f"theorem cert_{identifier} : VerifiedTarget {candidate_values} "
+                 f"{address_value} ⟨{lean_string(revision)}, {target_value}, {fields}⟩ := {proof}\n"
+                 f"#print axioms cert_{identifier}")
+    binding = {"source": key, "source_sha256": source["source_sha256"],
+               "target_revision": revision, "target_path": path,
+               "target_sha256": target_sha256, "target_address": witness}
+    return identifier, statement, binding
+
+
+def certificate_module(statements, namespace=None):
+    header = "import JPVerify.HistoricalCitation\nopen JPVerify.HistoricalCitation\n"
+    body = "\n\n".join(statements) + "\n"
+    if namespace:
+        body = f"namespace {namespace}\n\n{body}\nend {namespace}\n"
+    return header + "\n" + body
+
+
 def generate(data, report, baseline):
     bound = audit(data, report)
     if bound["mismatches"]:
         raise ValueError(f"Source binding failed: {bound['mismatches']}")
     citations = {citation_key(row["revision"], row["path"], row["span"]): row
                  for row in baseline["references"]}
-    header = "import JPVerify.HistoricalCitation\nopen JPVerify.HistoricalCitation\n"
     statements, mappings = [], {}
     for group in report["observations"]:
         if "error" in group:
@@ -40,35 +81,15 @@ def generate(data, report, baseline):
                 raise ValueError("Citation differs from baseline")
             if source["asof"] != group["date"] or source["law_candidates"] != [group["law"]]:
                 raise ValueError("Date or law differs from baseline")
-            candidates = sorted({target["revision"] for target in source["targets"]})
-            expected = [number for number in source["address"] if number]
             path, = row["paths"]
-            levels, flags, parent = [], [False, False, False], path
-            expected_kinds = ["Article", "Paragraph", "Item"][:len(expected)]
-            for expected_kind in reversed(expected_kinds):
-                kind, number, deleted, hidden, quoted = nodes[parent]
-                if kind != expected_kind:
-                    raise ValueError(f"Unexpected XML level: {kind}")
-                levels.append(number)
-                flags = [bool(a or b) for a, b in zip(flags, (deleted, hidden, quoted))]
-                parent = parent.rsplit("/", 1)[0]
-            witness = list(reversed(levels))
-            identifier = sha256(json_bytes([key, revision, path])).hexdigest()
+            identifier, statement, binding = target_certificate(source, revision, path, nodes, group["sha256"])
             if identifier in mappings:
                 raise ValueError("Duplicate certificate witness")
-            candidate_values = lean_list(candidates, lean_string)
-            address_value = lean_list(expected, lean_string)
-            target_value = lean_list(witness, lean_string)
-            fields = ", ".join("true" if flag else "false" for flag in flags)
-            statements.append(f"theorem cert_{identifier} : VerifiedTarget {candidate_values} "
-                              f"{address_value} ⟨{lean_string(revision)}, {target_value}, {fields}⟩ := by decide\n"
-                              f"#print axioms cert_{identifier}")
-            mappings[identifier] = {"source": key, "source_sha256": row["source_sha256"],
-                                    "target_revision": revision, "target_path": path,
-                                    "target_sha256": group["sha256"], "target_address": witness}
+            statements.append(statement)
+            mappings[identifier] = binding
     if not mappings:
         raise ValueError("No positive target witnesses to certify")
-    return header + "\n" + "\n\n".join(statements) + "\n", mappings
+    return certificate_module(statements), mappings
 
 
 def main():

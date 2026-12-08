@@ -7,12 +7,12 @@ import json
 from pathlib import Path
 
 from .audit import independent
-from .cite import Edition
+from .cite import LAW_ONLY, Edition, Titles, citations as extract_citations
 from .crossref_asof_audit import address_paths
 from .history_crossrefs import compare_reports
 from .history_text import manifest_checksums, read_history_body
 from .index import parse
-from .source import json_bytes, write_atomic
+from .source import api_law, json_bytes, write_atomic
 
 
 def subset(report, before):
@@ -65,15 +65,18 @@ def refresh(root, prior, checksums=None):
             "edition_results": dict(Counter(t["status"] for ref in references for t in ref["targets"]))}
 
 
-def verify_source_spans(root, references):
+def verify_source_spans(root, references, *, explicit_addresses=False):
     by_revision = defaultdict(list)
     for ref in references:
         by_revision[ref["revision"]].append(ref)
+    titles = Titles(())
     for revision, citations in by_revision.items():
         body = read_history_body(root, revision)
         if body is None:
             raise ValueError(f"Citation source not archived: {revision}")
         _, raw = body
+        if explicit_addresses:
+            api_law(raw, revision)
         checksum = sha256(raw).hexdigest()
         _, _, sentences = independent(raw)
         for ref in citations:
@@ -82,6 +85,13 @@ def verify_source_spans(root, references):
             if (checksum != ref["source_sha256"] or not 0 <= start < end <= len(text)
                     or text[start:end] != ref["quote"]):
                 raise ValueError(f"Citation source span differs: {revision} {ref['path']} {ref['span']}")
+            if explicit_addresses and not any(
+                (match.start, match.end) == (start, end)
+                and [match.article, match.paragraph, match.item] == ref["address"]
+                and LAW_ONLY.fullmatch(match.law) and not (match.relative or match.supplement or match.inherited)
+                for match in extract_citations(text, titles)
+            ):
+                raise ValueError(f"Citation address differs from extraction: {revision} {ref['path']} {ref['span']}")
     return {"revisions": len(by_revision), "spans": len(references)}
 
 

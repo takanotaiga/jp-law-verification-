@@ -85,7 +85,7 @@ def shard_source(db, findings):
     return HEADER + "\n".join([*indexes.values(), *declarations]) + "\n"
 
 
-def check(path, expected, timeout=120):
+def check(path, expected, timeout=120, *, axiom_free=False, namespace=None):
     env = dict(os.environ)
     env["LEAN_PATH"] = str(Path(".lake/build/lib/lean").resolve())
     command = ["lean", "-t", "0", "-j", "1", "-DwarningAsError=true", str(path)]
@@ -94,7 +94,10 @@ def check(path, expected, timeout=120):
                                 text=True, timeout=timeout)
     except subprocess.TimeoutExpired:
         return False, f"Lean replay exceeded {timeout}s"
-    valid = set(re.findall(r"'cert_([0-9a-f]{64})' (?:does not depend on any axioms|depends on axioms: \[propext\])", result.stdout))
+    accepted = (r"does not depend on any axioms" if axiom_free else
+                r"(?:does not depend on any axioms|depends on axioms: \[propext\])")
+    prefix = re.escape(namespace + ".") if namespace else ""
+    valid = set(re.findall(r"'" + prefix + r"cert_([0-9a-f]{64})' " + accepted, result.stdout))
     return result.returncode == 0 and valid == set(expected), result.stdout
 
 
