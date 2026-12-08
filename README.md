@@ -58,6 +58,10 @@ Certificates use Lean's kernel at trust level zero. They use explicit proof term
 
 `make secured-bonds-audit` reconciles the NDL catalogue and e-Gov supplementary provisions, checks the earlier and later amendment scopes around the replacement of Secured Bonds Trust Act Article 2, and replays the Lean certificate for the historical text. The report retains the transitional provisions and their case-specific applicability status. [Evidence and reproduction](GOALS.md#担保付社債信託法第2条の先行改正を含む復元)
 
+`make company-act-audit` compares the first enactment with e-Gov and replays certificates for four Company Act citations. It checks numbered articles, ranges and full division paths across all 18 amendments present in the reconciled inventory. [Evidence and reproduction](GOALS.md#会社法4引用の履歴復元)
+
+`make bond-administration-audit` reconstructs the required historical text and checks the express non-application of Company Act Article 702 under Secured Bonds Trust Act Article 2(3). The source-bound model distinguishes the issuer duty, trust-company duty, exemptions and unresolved case facts. An independent enumerator supplies the expected verdicts for Lean replay. [Evidence and reproduction](GOALS.md#会社法第702条の適用除外の形式検証)
+
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
 
 ## Data operations and coverage limits

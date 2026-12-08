@@ -1,0 +1,260 @@
+{
+  "assessment": {
+    "cases": {
+      "amount_equals_threshold": {
+        "duty_status": {
+          "issuer_appoint_and_entrust": "does-not-attach",
+          "trust_company_administer": "does-not-attach"
+        },
+        "facts": {
+          "day": "2015-05-01",
+          "delegated_exception": false,
+          "issues": true,
+          "legacy": false,
+          "minimum_bond_yen": 100000000,
+          "secured_trust_case": false
+        }
+      },
+      "delegated_exception_unresolved": {
+        "duty_status": {
+          "issuer_appoint_and_entrust": "unverified",
+          "trust_company_administer": "does-not-attach"
+        },
+        "facts": {
+          "day": "2015-05-01",
+          "delegated_exception": null,
+          "issues": true,
+          "legacy": false,
+          "minimum_bond_yen": 99999999,
+          "secured_trust_case": false
+        }
+      },
+      "existing_trust_requires_transition_review": {
+        "duty_status": {
+          "issuer_appoint_and_entrust": "unverified",
+          "trust_company_administer": "unverified"
+        },
+        "facts": {
+          "day": "2015-05-01",
+          "delegated_exception": false,
+          "issues": true,
+          "legacy": true,
+          "minimum_bond_yen": 99999999,
+          "secured_trust_case": false
+        }
+      },
+      "express_exclusion_for_secured_trust": {
+        "duty_status": {
+          "issuer_appoint_and_entrust": "does-not-attach",
+          "trust_company_administer": "attaches"
+        },
+        "facts": {
+          "day": "2015-05-01",
+          "delegated_exception": false,
+          "issues": true,
+          "legacy": false,
+          "minimum_bond_yen": 99999999,
+          "secured_trust_case": true
+        }
+      },
+      "ordinary_issuance_below_threshold": {
+        "duty_status": {
+          "issuer_appoint_and_entrust": "attaches",
+          "trust_company_administer": "does-not-attach"
+        },
+        "facts": {
+          "day": "2015-05-01",
+          "delegated_exception": false,
+          "issues": true,
+          "legacy": false,
+          "minimum_bond_yen": 99999999,
+          "secured_trust_case": false
+        }
+      }
+    },
+    "method": "independent-enumeration-of-Boolean-completions",
+    "rows": {
+      "2007-09-29": {
+        "combinations": {
+          "unknown/unknown": 324
+        },
+        "worlds": 324
+      },
+      "2007-09-30": {
+        "combinations": {
+          "attaches/does-not-attach": 1,
+          "does-not-attach/attaches": 36,
+          "does-not-attach/does-not-attach": 28,
+          "does-not-attach/unknown": 28,
+          "unknown/does-not-attach": 7,
+          "unknown/unknown": 224
+        },
+        "worlds": 324
+      },
+      "2015-05-01": {
+        "combinations": {
+          "attaches/does-not-attach": 1,
+          "does-not-attach/attaches": 36,
+          "does-not-attach/does-not-attach": 28,
+          "does-not-attach/unknown": 28,
+          "unknown/does-not-attach": 7,
+          "unknown/unknown": 224
+        },
+        "worlds": 324
+      },
+      "2015-05-02": {
+        "combinations": {
+          "unknown/unknown": 324
+        },
+        "worlds": 324
+      }
+    },
+    "worlds": 1296
+  },
+  "case_facts": {
+    "delegated_exception": "Whether the separate Ministerial Order exception in Company Act Article 702 applies.",
+    "issues": "Whether the company issues bonds within the rule's reviewed domain.",
+    "legacy": "Whether older or transitional treatment remains relevant. Only an established no is covered.",
+    "minimum_bond_yen": "Minimum individual amount of the bonds in the issuance, in yen, when established.",
+    "secured_trust_case": "Whether the case under Secured Bonds Trust Act Article 2(1) applies. This premise requires review of the trust contract and any required issuer consent."
+  },
+  "inputs": {
+    "company": "b9274451b43614b39f8aa1b4be8f17d22007e90673730235cff4a6c079dcb22d",
+    "secured": "7e01c866db768ef872133c99d0b2739e1b76cfcc1fc47ed11e51fa9b8e2787aa"
+  },
+  "legal_applicability": "unverified-for-individual-cases",
+  "parameters": {
+    "first_day": "2007-09-30",
+    "last_day": "2015-05-01",
+    "minimum_exempt_amount_yen": 100000000
+  },
+  "proof_scope": "reviewed-model-applicability",
+  "scope": {
+    "text_interval": "closed-calendar-days",
+    "unverified": [
+      "The adjudication of Article 2(1) on case facts",
+      "The historical content and application of all Ministerial Order exceptions",
+      "The application of transitional rules to a legacy trust",
+      "Actors and duties under additional instruments"
+    ]
+  },
+  "sources": {
+    "company": {
+      "passages": [
+        {
+          "article": 702,
+          "character_span": [
+            0,
+            72
+          ],
+          "paragraph": 1,
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[4]/Chapter[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "text": "会社は、社債を発行する場合には、社債管理者を定め、社債権者のために、弁済の受領、債権の保全その他の社債の管理を行うことを委託しなければならない。"
+        },
+        {
+          "article": 702,
+          "character_span": [
+            0,
+            66
+          ],
+          "paragraph": 1,
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[4]/Chapter[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+          "text": "ただし、各社債の金額が一億円以上である場合その他社債権者の保護に欠けるおそれがないものとして法務省令で定める場合は、この限りでない。"
+        }
+      ],
+      "xml": {
+        "amendment": "平成二十八年法律第六十二号",
+        "archive": "api/historical-text/417AC0000000086_20170401_428AC0000000062.xml",
+        "date": "2017-04-01",
+        "law_number": "平成十七年法律第八十六号",
+        "revision": "417AC0000000086_20170401_428AC0000000062",
+        "sha256": "1098fa7fe34d2f4eec5756c09a22566f66577c2a1b0341ca5821197eabc1e54e",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/417AC0000000086_20170401_428AC0000000062?response_format=xml"
+      }
+    },
+    "legacy_transition": {
+      "anchor": "CA00284",
+      "archive": "ndl/house-enactments/e954010f27be7d2746b641cedab1624c85753838d2d12af91430e27707221f8e.html",
+      "bytes": 319105,
+      "page_title": "信託法の施行に伴う関係法律の整備等に関する法律",
+      "sha256": "d298b06ad15ff79e43efec67704eafe84baa0fdae65e5d02226e7ad6cc0b7552",
+      "text": "施行日前に旧担保付社債信託法第二条第一項に規定する信託契約によってした信託については、担保付社債信託法第一条に規定する信託会社は、社債権者集会の決議によって適用される法律を新法とする旨の信託の変更をして、これを新法信託とすることができる。",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16520061215109.htm"
+    },
+    "linked_citation": {
+      "address": [
+        "702",
+        "",
+        ""
+      ],
+      "asof": "2015-05-01",
+      "law_candidates": [
+        "417AC0000000086"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "平成十七年法律第八十六号）第七百二条",
+      "revision": "138AC0000000052_20150501_426AC0000000091",
+      "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+      "span": [
+        13,
+        31
+      ],
+      "status": "edition-unavailable",
+      "targets": []
+    },
+    "secured_bonds": {
+      "passages": [
+        {
+          "article": 2,
+          "character_span": [
+            0,
+            73
+          ],
+          "paragraph": 1,
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "text": "社債に担保を付そうとする場合には、担保の目的である財産を有する者と信託会社との間の信託契約（以下単に「信託契約」という。）に従わなければならない。"
+        },
+        {
+          "article": 2,
+          "character_span": [
+            0,
+            102
+          ],
+          "paragraph": 1,
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+          "text": "この場合において、担保の目的である財産を有する者が社債を発行しようとする会社又は発行した会社（以下「発行会社」と総称する。）以外の者であるときは、信託契約は、発行会社の同意がなければ、その効力を生じない。"
+        },
+        {
+          "article": 2,
+          "character_span": [
+            0,
+            40
+          ],
+          "paragraph": 2,
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "text": "前項の場合において、信託会社は、社債権者のために社債の管理をしなければならない。"
+        },
+        {
+          "article": 2,
+          "character_span": [
+            0,
+            42
+          ],
+          "paragraph": 3,
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+          "text": "第一項の場合には、会社法（平成十七年法律第八十六号）第七百二条の規定は、適用しない。"
+        }
+      ],
+      "xml": {
+        "amendment": "平成二十六年法律第九十一号",
+        "archive": "api/historical-text/138AC0000000052_20150501_426AC0000000091.xml",
+        "date": "2015-05-01",
+        "law_number": "明治三十八年法律第五十二号",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/138AC0000000052_20150501_426AC0000000091?response_format=xml"
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
 PYTHON ?= python3
 ASOF ?= 2026-12-08
 
-.PHONY: check acquire index analyze proof audit history-candidate-audit history-unqualified-item-audit history-gap-audit archival-citation-audit postal-enactment-audit dated-enactment-audit historical-body-audit real-property-audit civil-rehabilitation-audit house-legacy-audit secured-bonds-inventory secured-bonds-audit report run
+.PHONY: check acquire index analyze proof audit history-candidate-audit history-unqualified-item-audit history-gap-audit archival-citation-audit postal-enactment-audit dated-enactment-audit historical-body-audit real-property-audit civil-rehabilitation-audit house-legacy-audit secured-bonds-inventory secured-bonds-audit company-act-audit bond-administration-audit report run
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -142,6 +142,23 @@ secured-bonds-audit: secured-bonds-inventory
 		--output evidence/historical-secured-bonds-comparison.json \
 		--lean-output evidence/cases/SecuredBondsReplacementCertificates.lean \
 		--proof-manifest evidence/historical-secured-bonds-certificates.json
+
+company-act-audit:
+	lake build
+	$(PYTHON) -m jplaw.historical_stability --verify \
+		--review research/company-act-stability.json \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--output evidence/historical-company-act-replay.json \
+		--lean-output evidence/cases/CompanyActHistoricalCertificates.lean \
+		--proof-manifest evidence/historical-company-act-certificates.json
+
+bond-administration-audit: company-act-audit secured-bonds-audit
+	$(PYTHON) -m jplaw.bond_administration --verify \
+		--company evidence/historical-company-act-replay.json \
+		--secured evidence/historical-secured-bonds-comparison.json \
+		--output evidence/bond-administration-applicability.json \
+		--lean-output evidence/cases/BondAdministrationCertificates.lean \
+		--proof-manifest evidence/bond-administration-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes

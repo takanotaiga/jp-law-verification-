@@ -1,0 +1,65 @@
+{
+  "bindings": {
+    "27806af9b7e4630e0282d4a1ff26b8667708b4c25134dc31c4f91a534bc46979": {
+      "day": "2007-09-30",
+      "kind": "oracle-replay",
+      "worlds": 324
+    },
+    "2dd0e8b32923077a7f926980c2929255bd53e61b3a398db1a6eb29fef6f5d959": {
+      "company_article": 702,
+      "kind": "symbolic-reviewed-exclusion",
+      "secured_article": [
+        2,
+        3
+      ]
+    },
+    "3f46db7aa9520c2dafef84eb2dc7587f53dd430baa8988530346865dc35e1c1c": {
+      "cross_reference": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "kind": "source-path-binding"
+    },
+    "4c2ca43d680cdaa9119aac6b3863e93f7974073abd3ce48ca4bdba806fdfe312": {
+      "case": "existing_trust_requires_transition_review",
+      "day": "2015-05-01",
+      "kind": "reviewed-applicability-scenario"
+    },
+    "4da0f8cf9f1ed544bf1c530d75ee5cc4f2feaf0ac7880abe1e6a705d9b9db136": {
+      "day": "2007-09-29",
+      "kind": "oracle-replay",
+      "worlds": 324
+    },
+    "5507bd0cd69e27d5916c797b03f9708e6b7fe8162a0d9069832e01f0cdf0417d": {
+      "case": "amount_equals_threshold",
+      "day": "2015-05-01",
+      "kind": "reviewed-applicability-scenario"
+    },
+    "611a0fab5ce30ab3e8737a7ef7b53e53c8359eaf409843d971863ca42e31c48a": {
+      "day": "2015-05-01",
+      "kind": "oracle-replay",
+      "worlds": 324
+    },
+    "63ecf72746fc58d0bd142773c008d16313669e5f7447311a1b53115f9494f6e8": {
+      "day": "2015-05-02",
+      "kind": "oracle-replay",
+      "worlds": 324
+    },
+    "9d67b80a52bb7bc7e35b8c778740273323d0bf288e52fdd36d6ab00f5386e739": {
+      "case": "express_exclusion_for_secured_trust",
+      "day": "2015-05-01",
+      "kind": "reviewed-applicability-scenario"
+    },
+    "f2daa647553c3b48d9da61abb3f0f6defa9bae8e264dea3fec0013a603dec150": {
+      "case": "ordinary_issuance_below_threshold",
+      "day": "2015-05-01",
+      "kind": "reviewed-applicability-scenario"
+    },
+    "fe4bcf0aaba8c26c35aff2bb5eb3b6a2307c145137e254f67dad71fb03a773ad": {
+      "case": "delegated_exception_unresolved",
+      "day": "2015-05-01",
+      "kind": "reviewed-applicability-scenario"
+    }
+  },
+  "lean_sha256": "d7f402b9ffeb9ca7ba75e1fb3cb96c466e49388510dd0936c2df294bd9cf8fc2",
+  "namespace": "JPVerify.BondAdministrationCertificates",
+  "predicate_sha256": "c5a95d3da0ce5e278b1d70cbc33e65eb2c23626e048730dc1cad947824e30eca",
+  "report_sha256": "9ddc0181a3bb610af656c96206e191154b9798463dc8ce13cb5cbbe73998519c"
+}
