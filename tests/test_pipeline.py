@@ -14,9 +14,10 @@ from unittest.mock import patch
 import zipfile
 
 from jplaw.audit import independent
+from jplaw.asof_probe import probe
 from jplaw.cite import Titles, citations, key, legal_address_node, number
 from jplaw.crossref_asof import evaluate as evaluate_asof
-from jplaw.crossref_asof_audit import address_paths
+from jplaw.crossref_asof_audit import address_paths, audit as audit_asof, audit_census
 from jplaw.history_audit import audit as audit_history
 from jplaw.history_candidate_proof import generate as generate_candidate_proofs
 from jplaw.history_crossrefs import compare_reports
@@ -34,6 +35,12 @@ from jplaw.transition_refs import amendment_key
 
 
 class AcquisitionTests(unittest.TestCase):
+    def test_offline_asof_probe_never_fetches_a_missing_response(self):
+        with tempfile.TemporaryDirectory() as folder, patch("jplaw.asof_probe.fetch") as fetch_response:
+            with self.assertRaisesRegex(ValueError, "No archived response"):
+                probe(Path(folder), "129AC0000000089", [date(2023, 4, 1)], [("1", "", "")], offline=True)
+            fetch_response.assert_not_called()
+
     def test_chunk_interruption_retries_without_publishing_partial_body(self):
         class Response(BytesIO):
             headers = {}
@@ -124,6 +131,48 @@ class HistoricalEditionTests(unittest.TestCase):
         self.assertEqual(report["citations_checked"], 1)
         self.assertEqual(report["edition_in_catalog"], 0)
         self.assertEqual(report["address_statuses"], {"address-present": 1})
+
+    def test_all_groups_audit_requires_exact_citations_and_candidate_membership(self):
+        law = "129AC0000000089"
+        other_law = "334AC0000000121"
+        ref = {"law_candidates": [law], "asof": "2023-04-01", "revision": "source",
+               "source_sha256": "digest", "path": "/source/one", "span": [0, 1],
+               "quote": "一", "address": ["1", "", ""],
+               "targets": [{"revision": "official", "status": "address-present",
+                            "source_sha256": "target-digest", "paths": ["/target"]}]}
+        tied = {**ref, "path": "/source/two", "targets": [*ref["targets"],
+                {"revision": "other", "status": "body-unavailable"}]}
+        before_floor = {**ref, "path": "/source/three", "asof": "2017-03-31"}
+        inaccessible = {**ref, "path": "/source/four", "law_candidates": [other_law]}
+        baseline = {"references": [ref, tied, before_floor, inaccessible]}
+        response = {"revision": "official", "sha256": "target-digest", "url": "url",
+                    "main_provision": "main", "addresses": [{"article": "1", "paragraph": "", "paths": ["/target"]}]}
+        def response_for(root, requested_law, days, addresses, *, offline=False):
+            if requested_law == other_law:
+                raise OSError("Unavailable")
+            return [response]
+
+        with patch("jplaw.crossref_asof.probe", side_effect=response_for):
+            report = evaluate_asof(Path("data"), baseline, None, 1, "any")
+        report["edition_count"] = "any"
+        totals = audit_census(report, baseline)
+        self.assertEqual(report["citations_before_api_date_floor"], 1)
+        self.assertEqual(totals["eligible_citations"], 3)
+        self.assertEqual(totals["candidate_body_hash_matches"], 2)
+        self.assertEqual(totals["citations_in_failed_groups"], 1)
+
+        altered = deepcopy(report)
+        altered["observations"][0]["results"][0]["catalog_match"] = False
+        with self.assertRaisesRegex(ValueError, "candidate match differs"):
+            audit_census(altered, baseline)
+        altered = deepcopy(report)
+        altered["observations"][0]["results"].pop()
+        with self.assertRaisesRegex(ValueError, "Missing citations"):
+            audit_census(altered, baseline)
+        altered = deepcopy(report)
+        altered["observations"][0]["results"][0]["paths"] = ["/wrong-target"]
+        with self.assertRaisesRegex(ValueError, "Target paths differ for identical XML"):
+            audit_census(altered, baseline)
 
     def test_asof_audit_excludes_hidden_and_table_local_addresses(self):
         main = "/Law[1]/LawBody[1]/MainProvision[1]"
@@ -317,6 +366,7 @@ class ProofTests(unittest.TestCase):
             ("historical-crossrefs-certificates.json", "HistoricalCitationTargets.lean", False),
             ("historical-single-candidate-certificates.json", "HistoricalSingleCandidateTargets.lean", False),
             ("history-128-candidate-certificates.json", "HistoricalCandidateTargets.lean", True),
+            ("history-128-asof-recovered-certificates.json", "HistoricalAsOfRecoveredTargets.lean", True),
         ]
         for metadata, filename, axiom_free in suites:
             with self.subTest(filename=filename):
@@ -374,6 +424,23 @@ class ProofTests(unittest.TestCase):
 
 @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "Requires acquired official corpus")
 class OfficialCorpusTests(unittest.TestCase):
+    def test_asof_audit_checks_response_edition_and_target_status_against_xml(self):
+        data = Path("data")
+        report = json.loads(Path("evidence/history-128-asof-census.json").read_bytes())
+        observed = report["observations"][0]
+        body = data / "api/asof-text" / observed["law"] / f"{observed['date']}.xml"
+        if not body.exists() or any(read_history_body(data, row["source_revision"]) is None
+                                    for row in observed["results"]):
+            self.skipTest("Requires the archived as-of response and historical citation sources")
+        self.assertEqual(audit_asof(data, {"observations": [observed]})["mismatches"], [])
+        edition = {**observed, "edition": "different-edition"}
+        self.assertEqual(audit_asof(data, {"observations": [observed, edition]})["mismatches"][0]["reason"],
+                         "target response edition differs")
+        status = deepcopy(observed)
+        status["results"][0]["status"] = "address-not-active"
+        self.assertEqual(audit_asof(data, {"observations": [status]})["mismatches"][0]["reason"],
+                         "target address or status differs")
+
     def test_candidate_proof_rejects_mutated_source_and_target_evidence(self):
         data, evidence = Path("data"), Path("evidence")
         baseline = json.loads((evidence / "historical-cross-references.json").read_bytes())

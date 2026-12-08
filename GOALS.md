@@ -262,3 +262,26 @@ cmp evidence/history-128-target-changes.json data/history-128-repro-targets.json
 引用元の文字位置・本文ハッシュ・正規化番号、参照先の版ID・本文ハッシュ・XMLパス、証明対象の記録欠落を変えたテストで生成が拒否された。Leanの証明項に異なる版ID・条番号・非表示フラグを与えた場合も拒否された。前節の手順で本文を復元した後、`make history-candidate-audit` で証明書と根拠の対応を再構築し、公開済み成果物とバイト単位で照合してからLeanで再検査できる。
 
 再検査は約36秒、子プロセスの最大RSSは316,884 KiBだった。先行の証明書も再生成して公開済みファイルとの完全一致を確認し、3モジュールを同時にインポートできた。統合テスト29件が通過した。
+
+## 履歴版で確認した469引用の時点指定APIによる全件照合
+
+引用元の版の施行日を検索日に使い、469引用を参照先法令・日付の378組に集約した。照会は全組成功し、全469引用でe-Gov APIが返した版IDが履歴候補に含まれ、XMLに対象条項が存在した。435引用は既存の候補本文と応答全体のSHA-256が一致し、34引用は前回の保存記録で本文未確認だった別の候補版が返った。独立Expatで378応答、469引用の文言と位置、469対象パスを照合し、差異は0件だった。 [全件結果](evidence/history-128-asof-census.json) · [独立監査](evidence/history-128-asof-census-audit.json)
+
+別の候補版が返った34引用は、すべて先行の時点指定評価にも存在していた。今回の469引用との対応を追跡できるよう、この34組の証明書を生成し直した。Lean 4.19.0、trust 0、全定理の公理依存はゼロ。APIが返した版と引用番号のXML上の一致が検証対象であり、観測日より前の事実に対する経過措置や個別事案の法的適用は未検証。 [証明書](evidence/cases/HistoricalAsOfRecoveredTargets.lean) · [原文対応](evidence/history-128-asof-recovered-certificates.json)
+
+再現には前節の履歴本文を復元して次を実行する。時点指定の応答が保存済みであれば `--offline` でネットワークなしの再検査ができる。照会が失敗した場合も取得済みの本文が残る。全件照会の再実行は未取得の応答だけを取得し、失敗した組を出力して終了コードで知らせる。
+
+```sh
+python -m jplaw.crossref_asof --report evidence/history-128-target-changes.json \
+  --edition-count any --all-groups --output data/history-128-asof-census.json
+cmp evidence/history-128-asof-census.json data/history-128-asof-census.json
+python -m jplaw.crossref_asof_audit --report data/history-128-asof-census.json \
+  --baseline evidence/history-128-target-changes.json --output data/history-128-asof-census-audit.json
+python -m jplaw.crossref_proof --recovered-only --report data/history-128-asof-census.json \
+  --baseline evidence/history-128-target-changes.json --lean-output data/HistoricalAsOfRecoveredTargets.lean \
+  --output data/history-128-asof-recovered-certificates.json
+cmp evidence/cases/HistoricalAsOfRecoveredTargets.lean data/HistoricalAsOfRecoveredTargets.lean
+cmp evidence/history-128-asof-recovered-certificates.json data/history-128-asof-recovered-certificates.json
+```
+
+保存済み応答で全件結果を再現し、34件の証明書と原文対応も再生成して公開ファイルとの完全一致を確認した。照合結果の欠落、誤った候補判定、版ID・条項パス・有効状態の改変を拒否し、統合テスト32件が通過した。

@@ -3,12 +3,16 @@ import argparse
 from hashlib import sha256
 import json
 from pathlib import Path
+from tempfile import TemporaryDirectory
 
 from .asof_probe import inspect_response
 from .audit import independent
-from .crossref_asof_audit import audit
+from .crossref_asof_audit import audit, audit_census
 from .prove import check, lean_list, lean_string
 from .source import json_bytes, write_atomic
+
+
+RECOVERED_NAMESPACE = "JPVerify.HistoricalAsOfRecoveredCertificates"
 
 
 def citation_key(revision, path, span):
@@ -57,7 +61,9 @@ def certificate_module(statements, namespace=None):
     return header + "\n" + body
 
 
-def generate(data, report, baseline):
+def generate(data, report, baseline, *, recovered_only=False):
+    if recovered_only:
+        audit_census(report, baseline)
     bound = audit(data, report)
     if bound["mismatches"]:
         raise ValueError(f"Source binding failed: {bound['mismatches']}")
@@ -67,14 +73,18 @@ def generate(data, report, baseline):
     for group in report["observations"]:
         if "error" in group:
             continue
+        entries = [row for row in group["results"] if row["status"] == "address-present"
+                   and (not recovered_only or (row["local_status"] == "body-unavailable" and row["catalog_match"]))]
+        if not entries:
+            continue
         raw = (data / "api/asof-text" / group["law"] / f"{group['date']}.xml").read_bytes()
+        if sha256(raw).hexdigest() != group["sha256"]:
+            raise ValueError("Target response hash differs after source audit")
         revision = inspect_response(raw, group["law"])
         if revision != group["edition"]:
             raise ValueError("Target revision differs from response")
         _, nodes, _ = independent(raw)
-        for row in group["results"]:
-            if row["status"] != "address-present":
-                continue
+        for row in entries:
             key = citation_key(row["source_revision"], row["source_path"], row["span"])
             source = citations[key]
             if any(source[field] != row[field] for field in ("quote", "address", "source_sha256")):
@@ -82,14 +92,15 @@ def generate(data, report, baseline):
             if source["asof"] != group["date"] or source["law_candidates"] != [group["law"]]:
                 raise ValueError("Date or law differs from baseline")
             path, = row["paths"]
-            identifier, statement, binding = target_certificate(source, revision, path, nodes, group["sha256"])
+            identifier, statement, binding = target_certificate(source, revision, path, nodes, group["sha256"],
+                                                                direct=recovered_only)
             if identifier in mappings:
                 raise ValueError("Duplicate certificate witness")
             statements.append(statement)
             mappings[identifier] = binding
     if not mappings:
         raise ValueError("No positive target witnesses to certify")
-    return certificate_module(statements), mappings
+    return certificate_module(statements, RECOVERED_NAMESPACE if recovered_only else None), mappings
 
 
 def main():
@@ -99,21 +110,30 @@ def main():
     parser.add_argument("--baseline", type=Path, required=True)
     parser.add_argument("--lean-output", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--recovered-only", action="store_true",
+                        help="From a census, certify the selected editions whose bodies the baseline lacks")
     args = parser.parse_args()
     report_raw = args.report.read_bytes()
     baseline_raw = args.baseline.read_bytes()
     report = json.loads(report_raw)
     if report["report_sha256"] != sha256(baseline_raw).hexdigest():
         raise ValueError("Baseline report hash differs from the recorded input")
-    lean, ids = generate(args.data, report, json.loads(baseline_raw))
-    write_atomic(args.lean_output, lean.encode())
-    ok, log = check(args.lean_output, ids)
+    lean, ids = generate(args.data, report, json.loads(baseline_raw), recovered_only=args.recovered_only)
+    namespace = RECOVERED_NAMESPACE if args.recovered_only else None
+    with TemporaryDirectory() as directory:
+        path = Path(directory) / "HistoricalCitationTargets.lean"
+        path.write_bytes(lean.encode())
+        ok, log = check(path, ids, axiom_free=args.recovered_only, namespace=namespace)
     if not ok:
         raise SystemExit(log)
-    write_atomic(args.output, json_bytes({"report_sha256": sha256(report_raw).hexdigest(),
-                 "baseline_sha256": sha256(baseline_raw).hexdigest(),
-                 "certificate_sha256": sha256(lean.encode()).hexdigest(),
-                 "certificates": len(ids), "bindings": ids}))
+    manifest = {"report_sha256": sha256(report_raw).hexdigest(), "baseline_sha256": sha256(baseline_raw).hexdigest(),
+                "certificate_sha256": sha256(lean.encode()).hexdigest(), "certificates": len(ids), "bindings": ids}
+    if args.recovered_only:
+        manifest.update(namespace=namespace,
+                        predicate_sha256=sha256(Path("JPVerify/HistoricalCitation.lean").read_bytes()).hexdigest(),
+                        legal_applicability="unverified")
+    write_atomic(args.lean_output, lean.encode())
+    write_atomic(args.output, json_bytes(manifest))
     print(f"Lean checked {len(ids)} certificates at trust 0")
 
 

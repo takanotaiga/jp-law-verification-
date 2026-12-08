@@ -1,12 +1,15 @@
 """Independently reconstruct citation and target paths from archived responses."""
 import argparse
-from functools import lru_cache
+from collections import Counter, defaultdict
+from datetime import date
 from hashlib import sha256
 import json
 from pathlib import Path
 import re
 
+from .asof_probe import inspect_response
 from .audit import independent
+from .crossref_asof import group_references
 from .history_text import read_history_body
 from .source import LAW_ID, json_bytes, write_atomic
 
@@ -32,14 +35,8 @@ def address_paths(nodes, address):
 def audit(root, report):
     mismatches = []
     counts = {"api_bodies": 0, "citation_spans": 0, "target_paths": 0, "api_failures": 0}
-
-    @lru_cache(maxsize=32)
-    def load_source(revision):
-        body = read_history_body(root, revision)
-        if body is None:
-            raise ValueError("Missing citation source")
-        _, raw = body
-        return sha256(raw).hexdigest(), independent(raw)[2]
+    sources = defaultdict(list)
+    previous_response = None
 
     for group in report["observations"]:
         if "error" in group:
@@ -50,13 +47,37 @@ def audit(root, report):
             raise ValueError("Malformed law or date")
         path = root / "api/asof-text" / law / f"{day}.xml"
         raw = path.read_bytes()
-        if sha256(raw).hexdigest() != group["sha256"]:
+        checksum = sha256(raw).hexdigest()
+        if checksum != group["sha256"]:
             mismatches.append({"law": law, "date": day, "reason": "target response hash differs"})
             continue
-        _, nodes, _ = independent(raw)
+        identity = law, checksum
+        if identity != previous_response:
+            revision = inspect_response(raw, law)
+            _, nodes, _ = independent(raw)
+            previous_response = identity
+        if revision != group["edition"]:
+            mismatches.append({"law": law, "date": day, "reason": "target response edition differs"})
+            continue
         counts["api_bodies"] += 1
         for row in group["results"]:
-            source_hash, sentences = load_source(row["source_revision"])
+            sources[row["source_revision"]].append(row)
+            paths = address_paths(nodes, row["address"])
+            status = ("main-provision-unavailable" if MAIN not in nodes
+                      else "address-present" if len(paths) == 1
+                      else "address-ambiguous" if paths else "address-not-active")
+            if paths != sorted(row["paths"]) or status != row["status"]:
+                mismatches.append({"edition": group["edition"], "address": row["address"],
+                                   "reason": "target address or status differs"})
+            else:
+                counts["target_paths"] += 1
+    for revision, rows in sources.items():
+        body = read_history_body(root, revision)
+        if body is None:
+            raise ValueError(f"Missing citation source: {revision}")
+        _, raw = body
+        source_hash, sentences = sha256(raw).hexdigest(), independent(raw)[2]
+        for row in rows:
             first, last = row["span"]
             text = sentences.get(row["source_path"], "")
             if (source_hash != row["source_sha256"] or not 0 <= first < last <= len(text)
@@ -64,26 +85,100 @@ def audit(root, report):
                 mismatches.append({"path": row["source_path"], "reason": "source citation differs"})
             else:
                 counts["citation_spans"] += 1
-            if address_paths(nodes, row["address"]) != sorted(row["paths"]):
-                mismatches.append({"edition": group["edition"], "address": row["address"],
-                                   "reason": "target address differs"})
-            else:
-                counts["target_paths"] += 1
     return {"counts": counts, "mismatches": mismatches}
+
+
+def audit_census(report, baseline):
+    if report["sample_seed"] is not None:
+        raise ValueError("Coverage audit requires an all-groups report")
+    if report["legal_applicability"] != "unverified":
+        raise ValueError("Census report cannot establish legal applicability")
+    groups, before_floor = group_references(baseline, report.get("edition_count", "multiple"))
+    totals, statuses = Counter(), Counter()
+    by_candidate_count = defaultdict(Counter)
+    seen_groups = set()
+    for group in report["observations"]:
+        identity = group["law"], date.fromisoformat(group["date"])
+        references = groups.get(identity)
+        if references is None or identity in seen_groups or group["citations"] != len(references):
+            raise ValueError(f"Duplicate, unexpected or incomplete query group: {identity}")
+        seen_groups.add(identity)
+        if "error" in group:
+            totals.update(failed_groups=1, citations_in_failed_groups=len(references))
+            for ref in references:
+                bucket = "single" if len(ref["targets"]) == 1 else "multiple"
+                by_candidate_count[bucket]["query_failed"] += 1
+            continue
+
+        pending = {(ref["revision"], ref["path"], tuple(ref["span"])): ref for ref in references}
+        if len(pending) != len(references):
+            raise ValueError(f"Duplicate citation in baseline: {identity}")
+        for row in group["results"]:
+            key = row["source_revision"], row["source_path"], tuple(row["span"])
+            source = pending.pop(key, None)
+            if source is None or any(source[field] != row[field] for field in ("quote", "address", "source_sha256")):
+                raise ValueError(f"Duplicate, missing or altered citation in query result: {key}")
+            target = next((t for t in source["targets"] if t["revision"] == group["edition"]), None)
+            is_candidate = target is not None
+            local_status = target["status"] if is_candidate else None
+            if row["catalog_match"] is not is_candidate or row["local_status"] != local_status:
+                raise ValueError(f"Recorded candidate match differs from baseline: {key}")
+            statuses[row["status"]] += 1
+            bucket = "single" if len(source["targets"]) == 1 else "multiple"
+            by_candidate_count[bucket]["checked"] += 1
+            by_candidate_count[bucket][row["status"]] += 1
+            by_candidate_count[bucket]["catalog_matches" if is_candidate else "outside_catalog"] += 1
+            if target is None:
+                totals["outside_catalog"] += 1
+                continue
+            totals["catalog_matches"] += 1
+            if target["status"] == "body-unavailable":
+                totals["candidate_body_previously_unavailable"] += 1
+            if target.get("source_sha256"):
+                totals["candidate_body_hash_available"] += 1
+                if target["source_sha256"] == group["sha256"]:
+                    totals["candidate_body_hash_matches"] += 1
+                    if target["status"] == "address-present" and sorted(target["paths"]) != sorted(row["paths"]):
+                        raise ValueError(f"Target paths differ for identical XML: {key}")
+                else:
+                    totals["candidate_body_hash_differs"] += 1
+        if pending:
+            raise ValueError(f"Missing citations in query result: {identity}")
+
+    if (seen_groups != groups.keys() or report["eligible_groups"] != len(groups)
+            or report["groups_sampled"] != len(groups)
+            or report["citations_before_api_date_floor"] != before_floor
+            or report["citations_checked"] != sum(statuses.values())
+            or report["failed_queries"] != totals["failed_groups"]
+            or report["edition_in_catalog"] != totals["catalog_matches"]
+            or report["address_statuses"] != dict(statuses)):
+        raise ValueError("Census coverage or aggregate counts differ from observations")
+    return {**totals, "eligible_groups": len(groups), "eligible_citations": sum(map(len, groups.values())),
+            "checked_citations": sum(statuses.values()), "address_statuses": dict(statuses),
+            "by_candidate_count": dict(by_candidate_count)}
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, default=Path("data"))
     parser.add_argument("--report", type=Path, required=True)
+    parser.add_argument("--baseline", type=Path, help="Audit all-groups coverage and joins against this baseline")
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     raw = args.report.read_bytes()
-    result = audit(args.data, json.loads(raw))
+    report = json.loads(raw)
+    result = audit(args.data, report)
+    if args.baseline:
+        baseline = args.baseline.read_bytes()
+        baseline_sha = sha256(baseline).hexdigest()
+        if report["report_sha256"] != baseline_sha:
+            raise ValueError("Baseline hash differs from the report input hash")
+        result["baseline_sha256"] = baseline_sha
+        result["census"] = audit_census(report, json.loads(baseline))
     result["report_sha256"] = sha256(raw).hexdigest()
     write_atomic(args.output, json_bytes(result))
     print(result["counts"], len(result["mismatches"]), "mismatches")
-    return bool(result["mismatches"])
+    return bool(result["mismatches"] or (args.baseline and result["counts"]["api_failures"]))
 
 
 if __name__ == "__main__":

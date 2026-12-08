@@ -6,7 +6,7 @@ import xml.etree.ElementTree as ET
 
 from .cite import Edition, xml_order
 from .index import parse
-from .source import API, LAW_ID, REVISION, api_law, fetch, json_bytes, write_atomic
+from .source import API, LAW_ID, REVISION, fetch, json_bytes, write_atomic
 
 
 def inspect_response(raw, law):
@@ -17,17 +17,20 @@ def inspect_response(raw, law):
     identity = REVISION.fullmatch(revision)
     if not identity or identity[1] != law or root.findtext("law_info/law_id") != law:
         raise ValueError("Unexpected law identity in API response")
-    api_law(raw, revision)
+    if root.find("law_full_text/Law") is None:
+        raise ValueError("API response has no Law element")
     return revision
 
 
-def probe(root, law, dates, addresses):
+def probe(root, law, dates, addresses, *, offline=False):
     rows = []
     for day in sorted(set(dates)):
         date_label = day.isoformat()
         path = root / "api/asof-text" / law / f"{date_label}.xml"
         url = f"{API}/law_data/{law}?asof={date_label}&response_format=xml"
         if not path.exists():
+            if offline:
+                raise ValueError(f"No archived response for {law} on {date_label}")
             fetch(url, path, lambda downloaded: inspect_response(downloaded.read_bytes(), law))
         raw = path.read_bytes()
         revision = inspect_response(raw, law)
