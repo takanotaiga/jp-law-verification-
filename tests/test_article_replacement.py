@@ -15,6 +15,8 @@ REPORT = Path("evidence/historical-secured-bonds-comparison.json")
 REVIEW = Path("research/secured-bonds-replacement.json")
 CERTIFICATES = Path("evidence/cases/SecuredBondsReplacementCertificates.lean")
 NDL = Path("evidence/historical-ndl-index-gaps.json")
+LEGACY = Path("evidence/historical-house-legacy-audit.json")
+PREDECESSORS = Path("research/secured-bonds-predecessors.json")
 
 
 def load(path):
@@ -45,25 +47,40 @@ class ArticleReplacementTests(unittest.TestCase):
         self.assertEqual(source, CERTIFICATES.read_bytes())
         valid, log = check(CERTIFICATES, bindings, axiom_free=True, namespace=NAMESPACE)
         self.assertTrue(valid, log)
-        altered = source.decode().replace("20141201", "20070501")
-        self.assertNotEqual(altered.encode(), source)
-        with TemporaryDirectory() as tmp:
-            changed = Path(tmp) / "SecuredBondsMutated.lean"
-            changed.write_text(altered, encoding="utf-8")
-            okay, log = check(changed, bindings, axiom_free=True, namespace=NAMESPACE)
-            self.assertFalse(okay, log)
+        mutations = [("20141201", "20070501"), ('("明治42年法律第29号", .before 19110401), ', ""),
+                     (".before 19110401", ".before 20070930")]
+        for old, new in mutations:
+            altered = source.decode().replace(old, new)
+            self.assertNotEqual(altered.encode(), source)
+            with self.subTest(old=old), TemporaryDirectory() as tmp:
+                changed = Path(tmp) / "SecuredBondsMutated.lean"
+                changed.write_text(altered, encoding="utf-8")
+                okay, log = check(changed, bindings, axiom_free=True, namespace=NAMESPACE)
+                self.assertFalse(okay, log)
 
 
 @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "Requires archived official publications")
 class OfficialArticleReplacementTests(unittest.TestCase):
     def test_replays_new_chapter_with_both_commencement_witnesses(self):
-        report = audit(Path("data"), load(NDL), load(REVIEW), offline=True)
+        report = audit(Path("data"), load(NDL), load(REVIEW), offline=True, legacy_report=LEGACY.read_bytes(),
+                       predecessor_review=load(PREDECESSORS))
         self.assertEqual(json_bytes(report), json_bytes({k: v for k, v in load(REPORT).items() if k != "inputs"}))
         self.assertEqual([report["commencement"][k]["date"] for k in ("earlier", "replacement")],
                          ["2006-05-01", "2007-09-30"])
         self.assertEqual(len(report["comparison"]), 3)
         self.assertEqual(len(report["followups"]), 7)
         self.assertEqual(Counter(r["state"] for r in report["predecessors"]),
-                         {"needs-amendment-scope-or-effective-date": 34, "effective-before-replacement": 1,
+                         {"effective-before-replacement": 7, "explicit-article-disjoint": 28,
                           "disjoint-parent-amendment": 1})
+        self.assertEqual(report["status"], "article-reconstructed-under-reviewed-inventory")
+        self.assertIn("施行日前に旧担保付社債信託法第二条第一項", report["transition"]["units"][1]["text"])
         self.assertEqual(report["legal_applicability"], "unverified")
+
+    def test_recovery_degrades_to_comparison_when_one_gazette_witness_is_missing(self):
+        early = load(PREDECESSORS)
+        early["reviews"].pop("0000010521")
+        report = audit(Path("data"), load(NDL), load(REVIEW), offline=True, legacy_report=LEGACY.read_bytes(),
+                       predecessor_review=early)
+        self.assertEqual(report["status"], "replacement-compared-pending-predecessor-review")
+        self.assertFalse(any(b["kind"] == "recovered-article-from-reconciled-inventory"
+                             for b in generate(report)[1].values()))

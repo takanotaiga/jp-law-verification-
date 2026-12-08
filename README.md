@@ -56,7 +56,7 @@ Certificates use Lean's kernel at trust level zero. They use explicit proof term
 
 `make house-legacy-audit` inventories legacy House HTML layouts and collects House text and Gazette image locators for amendments published before the 2006 replacement of Secured Bonds Trust Act Article 2. It records source hashes, the original title spelling, and paragraph locations for subsequent amendment review. [Evidence and reproduction](GOALS.md#衆議院の旧書式と担保付社債信託法の先行改正資料)
 
-`make secured-bonds-audit` reconciles the NDL catalogue and e-Gov supplementary provisions, compares the enacted replacement of Secured Bonds Trust Act Article 2, and replays the scoped Lean certificates. The report enumerates predecessor records that still need temporal or scope review. [Evidence and reproduction](GOALS.md#担保付社債信託法の改正目録の突合と第2条の比較)
+`make secured-bonds-audit` reconciles the NDL catalogue and e-Gov supplementary provisions, checks the earlier and later amendment scopes around the replacement of Secured Bonds Trust Act Article 2, and replays the Lean certificate for the historical text. The report retains the transitional provisions and their case-specific applicability status. [Evidence and reproduction](GOALS.md#担保付社債信託法第2条の先行改正を含む復元)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
 

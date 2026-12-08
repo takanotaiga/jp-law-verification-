@@ -15,6 +15,7 @@ from .enactment_replay import parse_printed_article
 from .enactments import cohort, house_document
 from .history_target_refresh import verify_source_spans
 from .ndl_history import announcement_date, law_number_key, lookup
+from .predecessor_scope import predecessor_checks
 from .prove import check, lean_list, lean_string
 from .replacement_baseline import catalogue_clauses, qualification, text_at
 from .source import digest, json_bytes, write_atomic
@@ -110,7 +111,8 @@ def scopes(body, protected):
     ranges = sorted(set(footprint.ranges) | old_ranges)
     if footprint.reaches(protected) or any(lo <= protected <= hi for lo, hi in old_ranges):
         raise ValueError(f"Explicit amendment range may reach Article {protected}")
-    if any(re.match(rf"^(?:本則(?:中|を)|附則(?:中|を)|第{NUM}[章節款]を|この法律中)", t) for _, t in body):
+    if any(re.match(rf"^(?:本則[中をヲ]|附則[中をヲ]|第{NUM}[章節款][中をヲ]|(?:この法律|本法)[中をヲ])", t)
+           for _, t in normalized):
         raise ValueError("Unscoped chapter or whole-law edit")
     return {"protected_article": protected, "candidate_articles": list(footprint.articles),
             "candidate_ranges": [list(pair) for pair in ranges]}
@@ -150,7 +152,7 @@ def reviewed_predecessors(ledger, before, closed):
              "inventory_status": r["inventory_status"]} for key, r in predecessors.items()]
 
 
-def audit(root, ndl, spec, *, offline):
+def audit(root, ndl, spec, *, offline, legacy_report=None, predecessor_review=None):
     ledger = inventory_audit(root, ndl, spec, offline=offline)
     ((catalogue, cite),) = [(c, r) for law, c, r in cohort(ndl) if law == ledger["law"]]
     address = spec["address"]
@@ -211,6 +213,11 @@ def audit(root, ndl, spec, *, offline):
     current = text_matrix(original)
     if current != text_matrix(comparison) or earlier[0] == current[0][0]:
         raise ValueError("Replacement comparison or unequal historical control failed")
+    transition = spec["transition"]
+    saved = parse_printed_article(base_doc.section(transition["start"], transition["stop"]), transition["article"])
+    preexisting = saved[transition["article"], 2, 0]
+    if f"施行日前に旧{root_title}第二条第一項に規定する信託契約" not in preexisting["text"]:
+        raise ValueError("Transition article does not name the former target provision")
 
     company = linked_date(root, spec["company_date"], offline=offline)
     trust = linked_date(root, spec["trust_date"], offline=offline)
@@ -263,12 +270,32 @@ def audit(root, ndl, spec, *, offline):
 
     closed = {documents[old_key][1]["law_number"]: "effective-before-replacement",
               documents[extra_predecessor["publication"]][1]["law_number"]: "disjoint-parent-amendment"}
+    earlier_checks = {}
+    if predecessor_review is not None:
+        if legacy_report is None or sha256(legacy_report).hexdigest() != predecessor_review["legacy_report_sha256"]:
+            raise ValueError("Predecessor review is tied to a different publication inventory")
+        indexed = json.loads(legacy_report)
+        if indexed["law"] != ledger["law"] or indexed["before"] != events[base_key]["promulgated"]:
+            raise ValueError("Predecessor inventory has the wrong law or cutoff")
+        earlier_checks = predecessor_checks(root, predecessor_review, indexed, ledger, law_number_key(root_number),
+                                           article, trust["date"], scopes, offline=offline)
+        if closed.keys() & earlier_checks.keys():
+            raise ValueError("Predecessor would be counted twice")
+        closed.update({k: evidence["state"] for k, evidence in earlier_checks.items()})
     predecessors = reviewed_predecessors(ledger, events[base_key]["promulgated"], closed)
+    complete = not any(row["state"].startswith("needs-") for row in predecessors)
+    if complete:
+        earlier_checks[documents[old_key][1]["law_number"]] = {"temporal": {"latest": company["date"]}}
+        earlier_checks[documents[extra_predecessor["publication"]][1]["law_number"]] = {"scopes": [tail[-1]["scope"]]}
+    status = "article-reconstructed-under-reviewed-inventory" if complete else "replacement-compared-pending-predecessor-review"
     return {"law": ledger["law"], "citation": cite, "citing_xml": citing, "comparison_xml": comparator,
-            "status": "replacement-compared-pending-predecessor-review", "address": address,
+            "status": status, "address": address,
             "earlier_replacement": {"texts": earlier, "anchors": [a for a, _ in old_texts], "opening": prior["opening"]},
             "replacement": {"opening": baseline["opening"], "directive": base_spec["directive"], "units": original},
+            "transition": {"article": transition["article"], "scope": "case-specific-applicability-unverified",
+                           "units": [{"address": [p, item], **unit} for (_, p, item), unit in saved.items()]},
             "comparison": comparison, "commencement": dates, "followups": tail, "predecessors": predecessors,
+            "predecessor_evidence": earlier_checks,
             "publications": {key: pub for key, (_, pub) in documents.items()}, "legal_applicability": "unverified"}
 
 
@@ -285,6 +312,11 @@ def generate(report):
 
     def day(iso):
         return iso.replace("-", "")
+
+    def scope_literal(scope):
+        articles = lean_list(scope["candidate_articles"], str)
+        ranges = lean_list(scope["candidate_ranges"], lambda s: f"({s[0]}, {s[1]})")
+        return f"⟨{scope['protected_article']}, {articles}, {ranges}⟩"
 
     for row in report["followups"]:
         scope = row["scope"]
@@ -311,7 +343,28 @@ def generate(report):
     prior = report["earlier_replacement"]["texts"][0]
     add({"kind": "unequal-earlier-text", "law": report["law"], "article": report["address"][0]},
         f"{lean_string(prior)} ≠ {lean_string(published)}", "by decide")
-    header = ("import JPVerify.AmendmentScope\nopen JPVerify.AmendmentScope\n"
+
+    if report["status"] == "article-reconstructed-under-reviewed-inventory":
+        inventory = [row["law_number"] for row in report["predecessors"]]
+        expected = lean_list(inventory, lean_string)
+        reviewed = []
+        for key in inventory:
+            facts = report["predecessor_evidence"][key]
+            if "temporal" in facts:
+                review = f".before {day(facts['temporal']['latest'])}"
+            else:
+                review = f".disjoint {lean_list(facts['scopes'], scope_literal)}"
+            reviewed.append(f"({lean_string(key)}, {review})")
+        followups = lean_list([row["scope"] for row in report["followups"]], scope_literal)
+        bind = {"kind": "recovered-article-from-reconciled-inventory", "law": report["law"],
+                "address": report["address"], "predecessors": inventory,
+                "source": [cite["revision"], cite["path"], cite["span"]], "comparison": comparison["revision"]}
+        add(bind, f"JPVerify.ReplacementTimeline.Recovered {expected} {lean_list(reviewed, str)} {followups}\n"
+            f"  {day(later['date'])} {day(cite['asof'])} {day(comparison['date'])}\n"
+            f"  {quantum(report['replacement']['units'])} {quantum(report['comparison'])}",
+            "⟨rfl, rfl, by decide, by decide, rfl⟩")
+
+    header = ("import JPVerify.ReplacementTimeline\nopen JPVerify.AmendmentScope\n"
               f"namespace {NAMESPACE}\nset_option maxRecDepth 8192\nset_option maxHeartbeats 4000000\n\n")
     return (header + "\n\n".join(templates) + f"\n\nend {NAMESPACE}\n").encode(), bindings
 
@@ -323,14 +376,23 @@ def main():
         parser.add_argument(f"--{flag}", required=True, type=Path)
     parser.add_argument("--offline", action="store_true")
     parser.add_argument("--verify", action="store_true")
+    parser.add_argument("--legacy-report", type=Path)
+    parser.add_argument("--predecessor-review", type=Path)
     args = parser.parse_args()
     inputs = {"review": args.review.read_bytes(), "ndl_report": args.ndl_report.read_bytes()}
-    report = audit(args.data, json.loads(inputs["ndl_report"]), json.loads(inputs["review"]), offline=args.offline)
+    if bool(args.legacy_report) != bool(args.predecessor_review):
+        parser.error("The publication inventory and predecessor review are used together")
+    if args.legacy_report:
+        inputs.update(legacy=args.legacy_report.read_bytes(), predecessors=args.predecessor_review.read_bytes())
+    prior = json.loads(inputs["predecessors"]) if "predecessors" in inputs else None
+    report = audit(args.data, json.loads(inputs["ndl_report"]), json.loads(inputs["review"]), offline=args.offline,
+                   legacy_report=inputs.get("legacy"), predecessor_review=prior)
     report["inputs"] = {name: sha256(raw).hexdigest() for name, raw in inputs.items()}
     raw = json_bytes(report)
     source, bindings = generate(report)
     manifest = json_bytes({"report_sha256": sha256(raw).hexdigest(), "lean_sha256": sha256(source).hexdigest(),
                            "scope_predicate_sha256": digest(Path("JPVerify/AmendmentScope.lean")),
+                           "timeline_predicate_sha256": digest(Path("JPVerify/ReplacementTimeline.lean")),
                            "namespace": NAMESPACE, "bindings": bindings})
     artifacts = [(args.output, raw), (args.lean_output, source), (args.proof_manifest, manifest)]
     if args.verify and any(path.read_bytes() != content for path, content in artifacts):

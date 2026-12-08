@@ -137,6 +137,8 @@ secured-bonds-audit: secured-bonds-inventory
 	$(PYTHON) -m jplaw.article_replacement --verify \
 		--review research/secured-bonds-replacement.json \
 		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--legacy-report evidence/historical-house-legacy-audit.json \
+		--predecessor-review research/secured-bonds-predecessors.json \
 		--output evidence/historical-secured-bonds-comparison.json \
 		--lean-output evidence/cases/SecuredBondsReplacementCertificates.lean \
 		--proof-manifest evidence/historical-secured-bonds-certificates.json
