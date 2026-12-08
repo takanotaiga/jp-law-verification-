@@ -141,6 +141,40 @@
       }
     ]
   },
+  "0000092666": {
+    "dependency": {
+      "allow_append": [
+        "CA00741"
+      ],
+      "deletion": "CA00741",
+      "end": "CB00881",
+      "kind": "delete-confined-parent-clause",
+      "parent": "0000090414",
+      "parent_title": "短期社債等の振替に関する法律",
+      "sha256": "adbeabc601f0f63d987869609f7076d0167c8bb8ec659aede1be799a1b3242c6",
+      "start": "CA00003"
+    },
+    "regions": [
+      {
+        "end": "DB01505",
+        "exclusions": {
+          "DA01501": {
+            "reason": "Inserted Article 238(2)(5) cites Article 2 of the Act on Securitization of Assets. DA01495 governs the new Article 238 paragraph.",
+            "sha256": "a04c8ec96dd6fde1a9fb795f2a5ab7d3d97351344a6823baca2b104e4fa16967"
+          }
+        },
+        "kind": "body",
+        "sha256": "6817b040ff0c4f57956a99aa564a3c2470ccf544589ce79ca0d7083c487413c1",
+        "start": "DA01492"
+      },
+      {
+        "end": "DB01781",
+        "kind": "body",
+        "sha256": "108b7f89cede67edee4d27b57573ad93f338bdfc3fd11c6fb58fb606835c5341",
+        "start": "DA01779"
+      }
+    ]
+  },
   "0000093042": {
     "regions": [
       {
@@ -272,6 +306,16 @@
       }
     ]
   },
+  "0000099722": {
+    "dependency": {
+      "end": "DB00057",
+      "kind": "disjoint-parent-clauses",
+      "parent": "0000098353",
+      "parent_title": "株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律",
+      "sha256": "b95badf0a372312980f41ecdb62b73a78d6fbf10668f34f2d6a0b6c139a1a6c2",
+      "start": "DA00052"
+    }
+  },
   "0000099729": {
     "regions": [
       {
@@ -281,6 +325,55 @@
         "start": "DA00016"
       }
     ]
+  },
+  "0000102829": {
+    "dependency": {
+      "end": "CB14151",
+      "kind": "disjoint-parent-clauses",
+      "parent": "0000098353",
+      "parent_commencement": {
+        "command": "CA14072",
+        "original": "DA01749",
+        "parent_supplement": 53,
+        "replacement": "CA14073"
+      },
+      "parent_title": "株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律",
+      "sha256": "d53d5d03f5ee950c969e405ff839b9005509658a93409fde484d47f704d85f7e",
+      "start": "CA12888"
+    },
+    "regions": [
+      {
+        "end": "CB14305",
+        "kind": "body",
+        "sha256": "b8e9d63c3e3e5101a67803e057bd8d1ef3d7f4f34f53b4f23aa3ef00e2c77bc4",
+        "start": "CA14301"
+      }
+    ]
+  },
+  "0000102900": {
+    "dependency": {
+      "end": "DB00262",
+      "kind": "transitional-annex",
+      "parent": "0000095467",
+      "parent_title": "独立行政法人都市再生機構法",
+      "sha256": "00ca52e5e7b55950360f539b8b2214d001c6cb8d2576ebae5a51453543724604",
+      "start": "DA00259",
+      "transition": {
+        "directive": "DA00260",
+        "original": "CA00357",
+        "paragraph": 1
+      }
+    }
+  },
+  "0000103821": {
+    "dependency": {
+      "end": "CB00966",
+      "kind": "disjoint-parent-clauses",
+      "parent": "0000092666",
+      "parent_title": "証券決済制度等の改革による証券市場の整備のための関係法律の整備等に関する法律",
+      "sha256": "c22e11e81033f5dda9db10d4bc8ffa25b6c236b3895e85d5f06f360e8675e4c4",
+      "start": "CA00958"
+    }
   },
   "0000103909": {
     "regions": [
@@ -328,6 +421,44 @@
         "start": "DA00276"
       }
     ]
+  },
+  "0000105983": {
+    "catalogue_omissions": [
+      [
+        "supplement",
+        "条",
+        10
+      ]
+    ],
+    "regions": [
+      {
+        "end": "DA00197",
+        "kind": "annex",
+        "sha256": "76600868e7243e061fb136e677fcb760136c47109f983a2ced02b8bf17d3c27b",
+        "start": "DA00194"
+      },
+      {
+        "end": "DB00199",
+        "kind": "annex",
+        "sha256": "7cf20ec3748c9ae5e0e1b291fbc395a47d36b955afaab0d1bc7cae26d2d2e0de",
+        "start": "DA00197"
+      }
+    ]
+  },
+  "0000106741": {
+    "dependency": {
+      "end": "DA00134",
+      "kind": "transitional-annex",
+      "parent": "0000095467",
+      "parent_title": "独立行政法人都市再生機構法",
+      "sha256": "5bf4df1b6b1a21e878415cee1f06836adfdd2d1428591cbbd0b0b52297cad88e",
+      "start": "CA00130",
+      "transition": {
+        "directive": "CA00132",
+        "original": "CA00358",
+        "paragraph": 2
+      }
+    }
   },
   "0000106761": {
     "regions": [
@@ -446,6 +577,17 @@
         "start": "DA00568"
       }
     ]
+  },
+  "0000113153": {
+    "dependency": {
+      "end": null,
+      "kind": "disjoint-parent-clauses",
+      "on_parent_promulgation": "DA00011",
+      "parent": "0000113638",
+      "parent_title": "所得税法等の一部を改正する法律",
+      "sha256": "5b9945e0de5a72d96b7ede2933ccb3f9d98e61a72fd5a4c5ddb2f23ba802cc80",
+      "start": "DA00013"
+    }
   },
   "0000113548": {
     "regions": [

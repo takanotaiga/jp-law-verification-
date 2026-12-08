@@ -84,7 +84,7 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make local-government-commencement-audit` compares supplementary commencement wording across all 475 archived Local Autonomy Act amendment records and certifies dates for 12 reviewed amendment clauses. Cabinet orders and ministry regulations corroborate named dates. The isolated Annex I replay checks the two 2012 immigration amendments against all four 2017 comparator editions. [Evidence and reproduction](GOALS.md#地方自治法の施行日を条項ごとに照合)
 
-`make local-government-definition-audit` checks the source history of Local Autonomy Act Article 2(9)(1). It records the disposition of all 176 catalogued amendments promulgated from 1999-07-16 to 2010-04-01, verifies the introduction of the definition and checks the encoded amendment scopes in Lean. Nine inventory records and the complete text as of the citation date remain unresolved. [Evidence and reproduction](GOALS.md#地方自治法第2条第9項第1号の改正履歴)
+`make local-government-definition-audit` checks the source history of Local Autonomy Act Article 2(9)(1). It records all 176 catalogued amendments promulgated from 1999-07-16 to 2010-04-01 and replays 194 Lean certificates, including changes to earlier amending laws and selected transitional text. One inventory record and the complete text as of the citation date remain unresolved. [Evidence and reproduction](GOALS.md#地方自治法に及ぶ間接改正と施行期日)
 
 `make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 25 reconstructed and 36 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 

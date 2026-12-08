@@ -8,12 +8,16 @@ from pathlib import Path
 import re
 from tempfile import TemporaryDirectory
 
-from .amendment_inventory import general_date
+from .amendment_inventory import add_months, general_date, xml_supplements
 from .amendment_graph import printed
 from .appendix_scope import SIGNATURE, without_quotes
 from .article_text_history import paragraph
+from .audit import independent
 from .cite import NUM, number
 from .dated_enactment import xml_record
+from .dependency_scope import (
+    candidate_scope, pinned_region, qualified_opening, reaches as dependency_reaches, replacement_pairs, textual_edits,
+)
 from .enactments import EnactedLaw
 from .history_target_refresh import verify_source_spans
 from .local_government_history import LAW, LAW_NUMBER, OPENING, SHORT_OPENING, edition_text, is_target
@@ -324,7 +328,7 @@ def numbered_spans(row):
     return [(block["opening"][0], block["next"][0] if block["next"] else None) for block in row["scope"]["blocks"]]
 
 
-def historical_footprint(document, row, manual, *, renumbering=None):
+def historical_footprint(document, row, manual, *, renumbering=None, dependency=None):
     event = row["record"]["ndl_event"]
     if not event or event["relation"] != "改正":
         raise ValueError("No direct NDL amendment relation")
@@ -349,12 +353,164 @@ def historical_footprint(document, row, manual, *, renumbering=None):
         if old not in observed or new not in expected or len(observed) != 1:
             raise ValueError("Later renumbering disagrees with the target clause")
         expected = [old if item == new else item for item in expected]
+    mismatch = {}
+    if manual.get("catalogue_omissions"):
+        extras = [tuple(coordinate) for coordinate in manual["catalogue_omissions"]]
+        if any(coord in expected or coord not in observed for coord in extras):
+            raise ValueError("The documented missing NDL selectors do not match the House regions")
+        for block in blocks:
+            if block["coordinate"] in extras and (block["kind"] != "annex" or block["articles"] or
+                                                   block["ranges"] or block["global"]):
+                raise ValueError("An unlisted House clause must be independently confined to annexes")
+        mismatch = {"catalogue_omissions": sorted(extras),
+                    "catalogue_note": event["note"], "house_coordinates": observed}
+        expected = [*expected, *extras]
+    if dependency:
+        observed.append(tuple(dependency["child_coordinate"]))
+        observed.sort()
     if not blocks or observed != sorted(expected):
         raise ValueError(f"House blocks {observed} differ from NDL selectors {expected}")
-    return {"kind": "legacy-direct-scope", "blocks": blocks,
+    return {"kind": "legacy-direct-scope", "blocks": blocks, **mismatch,
             "articles": sorted({a for block in blocks for a in block["articles"]}),
             "ranges": sorted({r for block in blocks for r in block["ranges"]}),
             "global": [pair for block in blocks for pair in block["global"]]}
+
+
+def bound_dependency(document, row, parent_document, parent, spec, parent_footprint):
+    parent_name = spec["parent_title"]
+    parent_number = parent["record"]["law_number"]
+    if not any(printed(text).removeprefix("◎").strip() == parent_name
+               for _anchor, text in parent_document.paragraphs[:16]):
+        raise ValueError("The parent statute title is absent from its publication")
+    rows, following = pinned_region(document, spec)
+    opening = rows[0]
+    coordinate = (legal_area(document, opening["paragraph"] - 1), "条",
+                  qualified_opening(opening, parent_name, parent_number))
+    event, parent_event = row["record"]["ndl_event"], parent["record"]["ndl_event"]
+    if (event is None or event["relation"] not in {"改正", "改正附則への改正"}
+            or coordinate not in note_clauses(event["note"])
+            or parent_event["relation"] != "改正"):
+        raise ValueError("The dependency disagrees with the dated amendment catalogue")
+    child_day, parent_day = event["promulgated"], parent_event["promulgated"]
+    timing = {"child_promulgated": child_day, "parent_promulgated": parent_day,
+              "status": "commencement-unverified"}
+    if child_day < parent_day:
+        commencement_anchor = spec.get("on_parent_promulgation")
+        if not commencement_anchor:
+            raise ValueError("A pre-promulgation dependency requires a specific commencement clause")
+        clause = paragraph(document, commencement_anchor)
+        enacted = re.fullmatch(rf"第一条　この法律は、[^。]+から施行する。ただし、次条の規定は、"
+                               rf"{re.escape(parent_name)}（([^）]+)）の公布の日から施行する。", clause["text"])
+        if (enacted is None or law_number_key(enacted[1]) != parent_number or coordinate != ("supplement", "条", 2)
+                or clause["paragraph"] + 2 != opening["paragraph"]
+                or paragraph(document, clause["paragraph"] - 2)["text"] != "（施行期日）"):
+            raise ValueError("The earlier Act does not bind this clause to the named parent's promulgation")
+        timing.update(status="commences-on-parent-promulgation", effective=parent_day, clause=clause)
+    protected = note_clauses(parent_event["note"])
+    if not protected or any(unit != "条" for _area, unit, _nr in protected):
+        raise ValueError("Unsupported parent catalogue coordinates")
+    scope, operands = candidate_scope(rows[1:], supplement_only=all(a == "supplement" for a, _, _ in protected),
+                                      allow_append=spec.get("allow_append", ()))
+    mode = spec["kind"]
+    contact = [(a, (nr,)) for a, _, nr in protected if dependency_reaches(scope, a, [nr])]
+    if (reaches(parent_footprint) or parent_footprint["global"]):
+        raise ValueError("Parent projection may reach the watched provision")
+    detail = {}
+    if mode in {"disjoint-parent-clauses", "transitional-annex"}:
+        if contact:
+            raise ValueError(f"Dependency may reach parent clauses {contact}")
+        if mode == "transitional-annex":
+            detail = {"transitional_annex": transitional_annex(rows, parent_document, spec)}
+        elif spec.get("parent_commencement"):
+            detail = {"parent_commencement": parent_commencement(parent_document, rows, parent_day, spec)}
+    elif mode == "delete-confined-parent-clause":
+        instruction = next((line for line in rows if line["anchor"] == spec["deletion"]), None)
+        match = re.match(rf"^附則第({NUM})条から附則第({NUM})条までを削り、",
+                         instruction["text"] if instruction else "")
+        if (match is None or not contact or any(a != "supplement" or not
+               int(number(match[1])) <= nr[0] <= int(number(match[2])) for a, nr in contact)
+                or any("地方自治法" in line["text"] for line in rows)):
+            raise ValueError("The selected parent clause deletion is not confined to verified clauses")
+    else:
+        raise ValueError(f"Unknown dependency type {mode}")
+    return {"kind": mode, "child_coordinate": coordinate, "opening": opening, "boundary": following,
+            "sha256": spec["sha256"], "paragraphs": len(rows), "directives": operands,
+            "parent": {"id": parent["ndl_id"], "publication": parent["house"], "title": parent_name,
+                       "law_number": parent_number, "catalogue_note": parent_event["note"],
+                       "protected": [(a, [n]) for a, _, n in protected],
+                       "text_projection": {"articles": parent_footprint["articles"],
+                                           "ranges": parent_footprint["ranges"]}},
+            "parent_scope": scope, "contacts": contact, "commencement": timing, **detail}
+
+
+def parent_commencement(document, rows, published, spec):
+    cal = spec["parent_commencement"]
+    initial = paragraph(document, cal["original"])
+    marker = paragraph(document, initial["paragraph"] - 2)
+    statement = re.fullmatch(
+        rf"第一条　この法律は、公布の日から起算して({NUM})年を超えない範囲内において政令で定める日"
+        r"（以下「施行日」という。）から施行する。ただし、(.+)", initial["text"])
+    paired = {row["anchor"]: row for row in rows}
+    command, substitute = paired[cal["command"]], paired[cal["replacement"]]
+    revised = re.fullmatch(rf"ただし、附則第({NUM})条第{NUM}項から第{NUM}項までの規定は、"
+                           r"会社法（平成十七年法律第八十六号）の施行の日から施行する。", substitute["text"])
+    if (marker["text"] != "（施行期日）" or statement is None or revised is None
+            or command["text"] != "附則第一条ただし書を次のように改める。"
+            or substitute["paragraph"] != command["paragraph"] + 1):
+        raise ValueError("The parent commencement rule or the replacement of its proviso differs")
+    _lead, separator, selectors = statement[2].partition("第四条から第七条までの規定、")
+    if not separator or not selectors.startswith("附則第三条から第二十九条まで、"):
+        raise ValueError("Cannot isolate the original supplementary commencement selectors")
+    references, intervals = address_set(without_quotes(selectors.partition("は、公布の日")[0]))
+    old = {"articles": references, "ranges": intervals}
+    target = cal["parent_supplement"]
+    new = {"articles": [[int(number(revised[1]))]], "ranges": []}
+    if any(dependency_reaches({"supplement": scope}, "supplement", [target]) for scope in (old, new)):
+        raise ValueError("A replacement commencement exception may reach the reviewed parent clause")
+    deadline = add_months(date.fromisoformat(published), 12 * int(number(statement[1]))).isoformat()
+    return {"original": initial, "command": command, "replacement": substitute,
+            "old_exception_scope": old, "new_exception_scope": new, "supplement": target,
+            "statutory_latest": deadline, "exact_commencement": "unverified"}
+
+
+def transitional_annex(rows, parent_document, spec):
+    """Replay the selected paragraph of the Urban Renaissance Agency Act."""
+    surface_item = spec["transition"]
+    anchor = surface_item["directive"]
+    directive, = [row for row in rows[1:] if row["anchor"] == anchor]
+    parent_paragraph = paragraph(parent_document, surface_item["original"])
+    match = re.fullmatch(rf"附則第二十六条第({NUM})項中(.*)", directive["text"])
+    paragraph_num = surface_item["paragraph"]
+    if match is None or int(number(match[1])) != paragraph_num:
+        raise ValueError("The reviewed amendment no longer identifies Article 26")
+    if paragraph_num == 1:
+        expected_start = "第二十六条　"
+        if any("地方自治法" in row["text"] for row in rows[1:]):
+            raise ValueError("The amending region adds an unbound Local Autonomy Act reference")
+    else:
+        expected_start = "２　"
+        if [row["anchor"] for row in rows[1:] if "地方自治法" in row["text"]] != [anchor]:
+            raise ValueError("Unexpected Local Autonomy Act references in the amending region")
+    law_ref = "地方自治法別表第一"
+    original = parent_paragraph["text"]
+    if not original.startswith(expected_start) or original.count(law_ref) != 1:
+        raise ValueError("The parent transitional paragraph is no longer confined to the first annex")
+    pairs, remainder = replacement_pairs(match[2])
+    after, edits = textual_edits(original, pairs)
+    if remainder == "改め、同項後段を削る。":
+        split = "。この場合において、"
+        if after.count(split) != 1:
+            raise ValueError("Cannot uniquely identify the later sentence of the transitional paragraph")
+        after, deletion = textual_edits(after, [(split[1:] + after.split(split, 1)[1], "")])
+        edits.extend(deletion)
+    elif remainder != "改める。":
+        raise ValueError("Unknown operation on the transitional paragraph")
+    if after.count(law_ref) != 1 or after.count("地方自治法") != 1:
+        raise ValueError("An altered Local Autonomy Act reference leaves the first annex")
+    return {"parent_article": [26, paragraph_num], "directive": directive, "source": parent_paragraph,
+            "edits": edits, "output": after, "refers_to": law_ref,
+            "preserved_version_before": "改正前の地方自治法" in original,
+            "preserved_version_after": "改正前の地方自治法" in after}
 
 
 def lay_judge_renumbering(root, entries, *, offline):
@@ -408,6 +564,64 @@ def bound_document(root, entry, *, offline):
     return expanded, additions
 
 
+def reviewed_projection(root, document, row, entries, recipe, *, renumbering, offline, ancestors=()):
+    identifier = row["ndl_id"]
+    if identifier in ancestors:
+        raise ValueError("Circular amendment review dependency")
+    manual = recipe.get(identifier)
+    dependency = None
+    if manual and "dependency" in manual:
+        spec = manual["dependency"]
+        parent = entries.get(spec["parent"])
+        if parent is None:
+            raise ValueError("Amendment dependency leaves the pinned inventory")
+        parent_document, _ = bound_document(root, parent, offline=offline)
+        parent_scope = reviewed_projection(root, parent_document, parent, entries, recipe,
+                                           renumbering=renumbering, offline=offline,
+                                           ancestors=(*ancestors, identifier))
+        dependency = bound_dependency(document, row, parent_document, parent, spec, parent_scope)
+        if not manual.get("regions"):
+            if [tuple(dependency["child_coordinate"])] != note_clauses(row["record"]["ndl_event"]["note"]):
+                raise ValueError("An indirect-only review leaves catalogue coordinates unmatched")
+            return {"kind": "dependency-only", "articles": [], "ranges": [], "global": [],
+                    "dependency": dependency}
+    projection = historical_footprint(document, row, manual,
+                                      renumbering=renumbering if identifier == LAY_JUDGES else None,
+                                      dependency=dependency)
+    if dependency:
+        projection["dependency"] = dependency
+    return projection
+
+
+def compare_supplement_entry(root, original, row, document, *, offline):
+    """Compare the e-Gov-retained supplementary extract with the House publication."""
+    if row["record"]["ndl_event"] is not None or row["record"]["inventory_status"] != "egov-only":
+        raise ValueError("The supplementary extraction audit expects an e-Gov-only record")
+    matches = [paragraph(document, i) for i, (_anchor, text) in enumerate(document.paragraphs)
+               if re.fullmatch(r"第一条　この法律は、公布の日から施行する。", printed(text))]
+    if len(matches) != 1:
+        raise ValueError("The enactment must have a unique first commencement clause")
+    commencement = matches[0]
+    number_key = row["record"]["law_number"]
+    editions = []
+    for comparator in original["comparisons"]:
+        raw, metadata = xml_record(root, comparator["xml"], offline=offline)
+        extracted = xml_supplements(raw)[number_key]
+        path = extracted["path"]
+        recorded = row["supplements"][metadata["revision"]]
+        _, nodes, sentences = independent(raw)
+        articles = [(p, node) for p, node in nodes.items() if p.startswith(path + "/") and node[0] == "Article"]
+        lines = [(p, text) for p, text in sentences.items() if p.startswith(path + "/")]
+        if (recorded["path"] != path or not extracted["extract"] or len(articles) != 1
+                or articles[0][1] != ("Article", "1", 0, 0, 0)
+                or len(lines) != 1 or commencement["text"] != "第一条　" + lines[0][1]):
+            raise ValueError("The retained XML supplement is not the isolated House commencement clause")
+        editions.append({"xml": metadata, "source_path": path, "sentence_path": lines[0][0], "text": lines[0][1],
+                         "article": articles[0][0], "status": "commencement-extract"})
+    return {"house": row["house"], "commencement": commencement, "editions": editions,
+            "legal_effect_of_indirect_amendments": "unverified"}
+
+
 def evaluate(root, history, recipe, *, offline):
     citations = [c for c in history["citations"] if c["asof"] == QUERY and c["address"] == ["2", "9", "1"]
                  and c["law_candidates"] == [LAW]]
@@ -435,12 +649,14 @@ def evaluate(root, history, recipe, *, offline):
             if additions:
                 result["unstyled_source_paragraphs"] = additions
             try:
-                projected = historical_footprint(document, row, recipe.get(identifier),
-                                                 renumbering=renumbering if identifier == LAY_JUDGES else None)
+                projected = reviewed_projection(root, document, row, entries, recipe,
+                                                renumbering=renumbering, offline=offline)
             except ValueError as exc:
                 if identifier in recipe:
                     raise ValueError(f"Reviewed amendment {identifier}: {exc}") from exc
                 result.update(status="unresolved", reason=str(exc), candidate_scope=row["scope"])
+                if row["record"]["inventory_status"] == "egov-only":
+                    result["retained_supplement"] = compare_supplement_entry(root, original, row, document, offline=offline)
             else:
                 clear = not reaches(projected) and all(pair["old"] not in original["text"]
                                                       for pair in projected["global"])
@@ -453,7 +669,7 @@ def evaluate(root, history, recipe, *, offline):
             "counts": dict(Counter(row["status"] for row in results)),
             "proof_scope": "Proofs check encoded amendment footprints and independent source comparators.",
             "unverified": ["citation-date-text", "legal-applicability", "pre-interval-deferred-amendments",
-                           "indirect-amending-effects-other-than-reviewed-followup",
+                           "indirect-amending-effects-outside-reviewed-blocks",
                            "commencement-order-for-unresolved-or-possibly-affecting-amendments"]}
 
 
@@ -471,6 +687,10 @@ def generate(report):
 
     def array(values):
         return lean_list(values, str)
+
+    def lean_scope(data):
+        ranges = lean_list(data["ranges"], lambda pair: f"({array(pair[0])}, {array(pair[1])})")
+        return f"⟨{lean_list(data['articles'], array)}, {ranges}⟩"
 
     original = report["introduction"]
     source = {"house_sha256": original["publication"]["sha256"], "anchor": original["original"]["anchor"]}
@@ -491,6 +711,13 @@ def generate(report):
         certificate({**source, "kind": "enacted-text-matches-comparator", "xml": comparison["xml"],
                      "path": comparison["path"]}, f"enacted = {lean_string(comparison['text'])}")
     for row in report["publications"]:
+        retained = row.get("retained_supplement")
+        if retained:
+            house = retained["commencement"]
+            for edition in retained["editions"]:
+                certificate({"kind": "isolated-supplementary-extract-matches-house", "id": row["id"],
+                             "house": retained["house"], "house_anchor": house["anchor"], **edition},
+                            f"{lean_string(house['text'])} = \"第一条　\" ++ {lean_string(edition['text'])}")
         if row["status"] == "selected-indirect-renumbering-reviewed":
             transition = row["transition"]
             certificate({"kind": "subsequent-supplementary-renumbering", "transition": transition},
@@ -499,12 +726,60 @@ def generate(report):
         if row["status"] != "encoded-scope-excludes-item":
             continue
         projection = row["projection"]
-        ranges = lean_list(projection["ranges"], lambda pair: f"({array(pair[0])}, {array(pair[1])})")
-        scope = f"⟨{lean_list(projection['articles'], array)}, {ranges}⟩"
+        scope = lean_scope(projection)
         binding = {"id": row["id"], "house_sha256": row["publication"]["sha256"],
                    "projection_sha256": sha256(json_bytes(projection)).hexdigest()}
-        certificate({**binding, "kind": "projected-main-article-scope-separate"},
-                    f"Scope.clear {scope} [2] = true")
+        if projection["kind"] != "dependency-only":
+            certificate({**binding, "kind": "projected-main-article-scope-separate"},
+                        f"Scope.clear {scope} [2] = true")
+        if "catalogue_omissions" in projection:
+            def coordinate_value(a):
+                return f"({lean_string(a[0])}, {lean_string(a[1])}, {a[2]})"
+
+            noted = lean_list(note_clauses(projection["catalogue_note"]), coordinate_value)
+            recorded = lean_list(projection["house_coordinates"], coordinate_value)
+            extras = lean_list(projection["catalogue_omissions"], coordinate_value)
+            certificate({**binding, "kind": "house-amendment-coordinates-absent-from-catalogue"},
+                        f"{recorded}.filter (fun clause => !({noted} : List (String × String × Nat)).contains clause)"
+                        f" = {extras}")
+        dependency = projection.get("dependency")
+        if dependency:
+            parent = dependency["parent"]
+            parent_scope = dependency["parent_scope"]
+            terms = (f"⟨{lean_scope(parent_scope['main'])}, {lean_scope(parent_scope['supplement'])}⟩")
+            protected = lean_list(parent["protected"], lambda a: f"(.{a[0]}, {array(a[1])})")
+            if dependency["kind"] in {"disjoint-parent-clauses", "transitional-annex"}:
+                consequence = f"{protected}.all (ActScope.clear {terms}) = true"
+            else:
+                contacts = lean_list(dependency["contacts"], lambda a: f"(.{a[0]}, {array(a[1])})")
+                consequence = f"{protected}.filter (fun a => !(ActScope.clear {terms} a)) = {contacts}"
+            certificate({**binding, "kind": dependency["kind"], "parent": parent, "anchor": dependency["opening"]},
+                        f"({consequence}) ∧ Scope.clear {lean_scope(parent['text_projection'])} [2] = true",
+                        "⟨rfl, rfl⟩")
+            timing = dependency["commencement"]
+            if timing["status"] == "commences-on-parent-promulgation":
+                child_day = date.fromisoformat(timing["child_promulgated"]).toordinal()
+                parent_day = date.fromisoformat(timing["parent_promulgated"]).toordinal()
+                effective = date.fromisoformat(timing["effective"]).toordinal()
+                certificate({**binding, "kind": timing["status"], **timing},
+                            f"({child_day} : Nat) < {parent_day} ∧ ({parent_day} : Nat) = {effective}", "by decide")
+            annex = dependency.get("transitional_annex")
+            if annex:
+                edit_terms = lean_list(annex["edits"], lambda edit: "Edit.substitute " + " ".join(
+                    lean_string(edit[key]) for key in ("left", "old", "new", "right")))
+                certificate({**binding, "kind": "transitional-annex-text-replay",
+                             "source": annex["source"], "directive": annex["directive"]},
+                            f"{edit_terms}.foldlM (fun text edit => edit.execute text) "
+                            f"(some {lean_string(annex['source']['text'])}) = some (some {lean_string(annex['output'])})")
+            calendar = dependency.get("parent_commencement")
+            if calendar:
+                normal = date.fromisoformat(calendar["statutory_latest"]).toordinal()
+                address_ = array([calendar["supplement"]])
+                certificate({**binding, "kind": "former-and-revised-provisos-exclude-parent-clause",
+                             "calendar": calendar},
+                            f"Scope.clear {lean_scope(calendar['old_exception_scope'])} {address_} = true ∧ "
+                            f"Scope.clear {lean_scope(calendar['new_exception_scope'])} {address_} = true ∧ "
+                            f"({normal} : Nat) < {day}", "⟨rfl, rfl, by decide⟩")
         pairs = projection["global"]
         if pairs:
             # Compare the effect of each replacement on code points with the original item.

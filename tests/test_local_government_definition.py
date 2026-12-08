@@ -5,9 +5,11 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
+from jplaw.dependency_scope import candidate_scope, reaches, replacement_pairs, textual_edits
 from jplaw.enactments import EnactedLaw
 from jplaw.local_government_definition import (
     INAUGURAL, NAMESPACE, bound_document, evaluate, generate, historical_footprint, listed_addresses,
+    reviewed_projection,
 )
 from jplaw.prove import check
 from jplaw.source import json_bytes
@@ -19,6 +21,9 @@ REPORT = Path("evidence/local-government-definition.json")
 CERTIFICATES = Path("evidence/cases/LocalGovernmentDefinitionCertificates.lean")
 OMNI = "0000086262"
 UNSTYLED = "0000086288"
+COMPANY_AMENDMENT = "0000102829"
+TAX_AMENDMENT = "0000113153"
+AGENCY_AMENDMENT = "0000106741"
 
 
 def read(path):
@@ -45,6 +50,29 @@ class DefinitionHistoryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "conflicting law number"):
             listed_addresses(rows + [{"text": "三　地方自治法第二条"}])
 
+    def test_same_article_number_and_supplementary_range_have_distinct_scope(self):
+        rows = [{"anchor": "main", "paragraph": 1, "text": "第五十三条中「旧」を「新」に改める。"},
+                {"anchor": "supplement", "paragraph": 2, "text": "附則第五十二条から附則第五十四条までを削る。"}]
+        scope, _ = candidate_scope(rows[:1])
+        self.assertTrue(reaches(scope, "main", [53]))
+        self.assertFalse(reaches(scope, "supplement", [53]))
+        scope, _ = candidate_scope(rows[1:])
+        self.assertFalse(reaches(scope, "main", [53]))
+        self.assertTrue(reaches(scope, "supplement", [53]))
+        with self.assertRaisesRegex(ValueError, "Unbounded"):
+            candidate_scope([{"anchor": "wide", "paragraph": 1, "text": "附則中「旧」を「新」に改める。"}])
+
+    def test_nested_replacement_requires_unambiguous_source(self):
+        pairs, ending = replacement_pairs("「旧」を「新（「定義」を含む。）」に改める。")
+        self.assertEqual(ending, "改める。")
+        result, edits = textual_edits("左旧右", pairs)
+        self.assertEqual(result, "左新（「定義」を含む。）右")
+        self.assertEqual(edits[0]["right"], "右")
+        with self.assertRaisesRegex(ValueError, "exactly once"):
+            textual_edits("旧旧", pairs)
+        with self.assertRaisesRegex(ValueError, "Unclosed"):
+            replacement_pairs("「旧」を「新（「定義」を含む。）に改める。")
+
     def test_kernel_rejects_enlarged_scope_wrong_renumbering_and_hidden_global_hit(self):
         report = read(REPORT)
         self.assertEqual(len(report["publications"]), 176)
@@ -54,7 +82,8 @@ class DefinitionHistoryTests(unittest.TestCase):
         self.assertEqual(history, CERTIFICATES.read_bytes())
         valid, log = check(CERTIFICATES, bindings, axiom_free=True, namespace=NAMESPACE)
         self.assertTrue(valid, log)
-        for mutation in ("add-crossing-range", "wrong-insertion-number", "operative-global-token", "missing-publication"):
+        for mutation in ("add-crossing-range", "wrong-insertion-number", "operative-global-token", "missing-publication",
+                         "parent-supplement-contact", "parent-issued-clause-changed", "wrong-transitional-text"):
             with self.subTest(mutation=mutation), TemporaryDirectory() as directory:
                 changed = deepcopy(report)
                 row = next(row for row in changed["publications"] if row["id"] == OMNI)
@@ -64,8 +93,17 @@ class DefinitionHistoryTests(unittest.TestCase):
                     changed["introduction"]["enacted_paragraph_number"] = 10
                 elif mutation == "operative-global-token":
                     row["projection"]["global"][0]["old"] = "都道府県"
-                else:
+                elif mutation == "missing-publication":
                     changed["publications"] = [r for r in changed["publications"] if r["id"] != INAUGURAL]
+                elif mutation == "parent-issued-clause-changed":
+                    tax = next(r for r in changed["publications"] if r["id"] == TAX_AMENDMENT)
+                    tax["projection"]["dependency"]["commencement"]["effective"] = "2008-03-31"
+                elif mutation == "parent-supplement-contact":
+                    company = next(r for r in changed["publications"] if r["id"] == COMPANY_AMENDMENT)
+                    company["projection"]["dependency"]["parent_scope"]["supplement"]["ranges"].append([[52], [54]])
+                else:
+                    agency = next(r for r in changed["publications"] if r["id"] == AGENCY_AMENDMENT)
+                    agency["projection"]["dependency"]["transitional_annex"]["output"] += "誤。"
                 lean, ids = generate(changed)
                 target = Path(directory) / "Mutation.lean"
                 target.write_bytes(lean)
@@ -94,3 +132,16 @@ class OfficialDefinitionHistoryTests(unittest.TestCase):
         review["regions"][0]["sha256"] = "a" * 64
         with self.assertRaisesRegex(ValueError, "pinned House region differs"):
             historical_footprint(document, row, review)
+
+    def test_anticipatory_child_requires_effective_trigger_and_parent_identity(self):
+        entries = {r["ndl_id"]: r for r in read(HISTORY)["amendments"]}
+        row = entries[TAX_AMENDMENT]
+        document, _ = bound_document(Path("data"), row, offline=True)
+        review = read(REVIEW)
+        spec = review[TAX_AMENDMENT]["dependency"]
+        del spec["on_parent_promulgation"]
+        with self.assertRaisesRegex(ValueError, "requires a specific commencement"):
+            reviewed_projection(Path("data"), document, row, entries, review, renumbering=None, offline=True)
+        spec["parent"] = TAX_AMENDMENT
+        with self.assertRaisesRegex(ValueError, "Circular amendment"):
+            reviewed_projection(Path("data"), document, row, entries, review, renumbering=None, offline=True)

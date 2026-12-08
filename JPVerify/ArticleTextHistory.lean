@@ -15,6 +15,20 @@ structure Scope where
 def Scope.clear (scope : Scope) (article : ArticleNumber) : Bool :=
   !(scope.explicit.contains article || scope.ranges.any (fun (lo, hi) => atMost lo article && atMost article hi))
 
+inductive ArticleArea where
+  | main
+  | supplement
+
+structure ActScope where
+  main : Scope
+  supplement : Scope
+
+/-- Identically numbered main and supplementary articles are different targets. -/
+def ActScope.clear (scope : ActScope) (target : ArticleArea × ArticleNumber) : Bool :=
+  match target.1 with
+  | .main => scope.main.clear target.2
+  | .supplement => scope.supplement.clear target.2
+
 inductive Edit where
   | substitute (left oldText newText right : String)
   | insert (text : String)
