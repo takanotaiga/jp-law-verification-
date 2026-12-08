@@ -72,7 +72,11 @@ Certificates use Lean's kernel at trust level zero. They use explicit proof term
 
 `make railway-permission-audit` checks the 1999 transitional rules for held railway-business licenses and pending license applications. It binds both paragraphs to three authoritative editions and tests the two distinct deeming effects in Lean. [Evidence and reproduction](GOALS.md#鉄道事業の免許から許可への経過措置)
 
-`make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 22 reconstructed and 39 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
+`make civil-modernization-audit` reconstructs complete Civil Code Articles 348, 374 and 423 from the 2004 replacement. It checks the 57-record amendment inventory, dated and archival sources, and the later e-Gov comparison. [Evidence and reproduction](GOALS.md#民法3引用の履歴復元)
+
+`make civil-mortgage-priority-audit` verifies the conditions for a mortgage-priority change under Civil Code Article 374. It checks all 243 combinations of reviewed, negative and unresolved input facts against an independent complete-assignment oracle. Actual case applicability remains a required input. [Evidence and reproduction](GOALS.md#民法第374条の抵当権順位変更)
+
+`make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 25 reconstructed and 36 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
 

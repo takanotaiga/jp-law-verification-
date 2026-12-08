@@ -1,0 +1,108 @@
+{
+  "article": 374,
+  "citation": {
+    "address": [
+      "374",
+      "",
+      ""
+    ],
+    "asof": "2009-01-05",
+    "law_candidates": [
+      "129AC0000000089"
+    ],
+    "legal_applicability": "unverified",
+    "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[23]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+    "quote": "明治二十九年法律第八十九号）第三百七十四条",
+    "revision": "138AC0000000053_20090105_416AC0000000088",
+    "source_sha256": "1e2ca47cb5dfe2f5ba897ac603456b221b3060e00d8cd3fba13d6fcaaba505d1",
+    "span": [
+      3,
+      24
+    ],
+    "status": "edition-unavailable",
+    "targets": []
+  },
+  "conditions": [
+    "all mortgagees agree",
+    "if interested parties exist, obtain their consent",
+    "register the same priority change"
+  ],
+  "edition": {
+    "citation_date": "2009-01-05",
+    "from": "2005-04-01",
+    "through_comparator": "2016-10-13"
+  },
+  "egov": {
+    "paragraphs": [
+      {
+        "address": [
+          1,
+          0
+        ],
+        "paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[10]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[10]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]"
+        ],
+        "text": "抵当権の順位は、各抵当権者の合意によって変更することができる。ただし、利害関係を有する者があるときは、その承諾を得なければならない。"
+      },
+      {
+        "address": [
+          2,
+          0
+        ],
+        "paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[10]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "前項の規定による順位の変更は、その登記をしなければ、その効力を生じない。"
+      }
+    ],
+    "xml": {
+      "amendment": "平成二十八年法律第二十七号",
+      "archive": "api/historical-text/129AC0000000089_20161013_428AC1000000027.xml",
+      "date": "2016-10-13",
+      "law_number": "明治二十九年法律第八十九号",
+      "revision": "129AC0000000089_20161013_428AC1000000027",
+      "sha256": "28481c489a0ff5aecf28837ad8b3d4cfbf692d1de306fa6c59a35a55275e52c6",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089_20161013_428AC1000000027?response_format=xml"
+    }
+  },
+  "evaluation": {
+    "oracle": "consensus-over-complete-boolean-assignments",
+    "worlds": 243
+  },
+  "historical_sha256": "fadfc06cfb34203de40eb506d4161410f795f0002670ba6938af346086eeb49d",
+  "house": {
+    "paragraphs": [
+      {
+        "anchor": "CA01238",
+        "paragraph": 1239,
+        "text": "第三百七十四条　抵当権の順位は、各抵当権者の合意によって変更することができる。ただし、利害関係を有する者があるときは、その承諾を得なければならない。"
+      },
+      {
+        "anchor": "CA01239",
+        "paragraph": 1240,
+        "text": "２　前項の規定による順位の変更は、その登記をしなければ、その効力を生じない。"
+      }
+    ],
+    "publication": {
+      "archive": "ndl/house-enactments/10275bf4a14570f3b594cc81b2c7d345157169fb9629ef612b439ea4f1856674.html",
+      "bytes": 468485,
+      "page_title": "民法の一部を改正する法律",
+      "sha256": "fa60e91959c2d90fbee4fec8b1f2188919a1bfe6dc501960bb17a83c54878e58",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041201147.htm"
+    },
+    "transition": {
+      "anchor": "DA02656",
+      "paragraph": 2657,
+      "text": "第二条　この法律による改正後の民法（以下「新法」という。）の規定は、次条及び附則第四条（第三項及び第五項を除く。）の規定による場合を除き、この法律の施行前に生じた事項にも適用する。ただし、この法律による改正前の民法の規定によって生じた効力を妨げない。"
+    }
+  },
+  "law": "129AC0000000089",
+  "unverified": [
+    "applicability of Article 374 to a concrete transaction",
+    "validity and parties to agreement",
+    "identity of interested parties",
+    "effect already produced under the former law",
+    "scope of special statutes and validity of the registration"
+  ]
+}

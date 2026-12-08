@@ -1,6 +1,7 @@
 {
   "cohort_count": 61,
   "inputs": {
+    "historical-civil-modernization-replay.json": "fadfc06cfb34203de40eb506d4161410f795f0002670ba6938af346086eeb49d",
     "historical-civil-rehabilitation-replay.json": "e6e86b19d6e34e7b589bc5102ee6ca9c4f6a34156ea46f84cd52cc0802ee996d",
     "historical-company-act-replay.json": "b9274451b43614b39f8aa1b4be8f17d22007e90673730235cff4a6c079dcb22d",
     "historical-digital-procedures-replay.json": "7c585f63f3b8c744dc6f50871679014061c3c7569e0eb56bd6d43f2010090326",
@@ -11,7 +12,7 @@
     "historical-secured-bonds-comparison.json": "7e01c866db768ef872133c99d0b2739e1b76cfcc1fc47ed11e51fa9b8e2787aa",
     "historical-trust-and-corporations-replay.json": "eb5e829d7685e48813222696d384dd9b7ce5fb74d0339118d53925fd56e151be"
   },
-  "reconstructed": 22,
+  "reconstructed": 25,
   "records": [
     {
       "citation": {
@@ -36,9 +37,10 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-civil-modernization-replay.json",
       "law": "129AC0000000089",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "text_status": "whole-article-reconstructed-from-reviewed-replacement",
       "title": "民法"
     },
     {
@@ -64,9 +66,10 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-civil-modernization-replay.json",
       "law": "129AC0000000089",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "text_status": "whole-article-reconstructed-from-reviewed-replacement",
       "title": "民法"
     },
     {
@@ -92,9 +95,10 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-civil-modernization-replay.json",
       "law": "129AC0000000089",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "text_status": "whole-article-reconstructed-from-reviewed-replacement",
       "title": "民法"
     },
     {
@@ -1744,9 +1748,8 @@
       "title": "株式会社商工組合中央金庫法"
     }
   ],
-  "unverified": 39,
+  "unverified": 36,
   "unverified_by_law": {
-    "129AC0000000089": 3,
     "132AC0000000048": 1,
     "140AC0000000045": 2,
     "322AC0000000067": 3,

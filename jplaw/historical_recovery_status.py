@@ -18,6 +18,7 @@ RECOVERIES = {
     "company-act-replay": "article-text-stable-under-reviewed-inventory",
     "digital-procedures-replay": "article-text-stable-under-reviewed-inventory",
     "railway-replay": "unit-reconstructed-from-reviewed-dated-amendments",
+    "civil-modernization-replay": "whole-article-reconstructed-from-reviewed-replacement",
 }
 
 

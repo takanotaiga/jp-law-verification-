@@ -1,0 +1,52 @@
+{
+  "bindings": {
+    "3f22d50c8faf5ee792cc45e15770c3aa373b1305ea9a62196668b3b7f003cd41": {
+      "article": 374,
+      "kind": "registration-necessary",
+      "paragraph": 2,
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[10]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[10]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[10]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revision": "129AC0000000089_20161013_428AC1000000027"
+    },
+    "4efaebf44e107a70e8e99c01761acd6a002b58681c87a79b9480972362fde3a1": {
+      "article": 374,
+      "kind": "consent-condition-when-an-interested-party-exists",
+      "paragraph": 1,
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[10]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[10]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[10]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revision": "129AC0000000089_20161013_428AC1000000027"
+    },
+    "7900f85eacd8723efee3b00fb57e24c03b106e407666ed59fe96fb7a60744efa": {
+      "article": 374,
+      "kind": "interested-party-consent-necessary",
+      "paragraph": 1,
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[10]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[10]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[10]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revision": "129AC0000000089_20161013_428AC1000000027"
+    },
+    "89b5ec5a84f614f8b222345611886cbcf26809808c04567d75bd604fd47bda2a": {
+      "article": 374,
+      "kind": "complete-world-oracle",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[10]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[10]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[10]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "revision": "129AC0000000089_20161013_428AC1000000027",
+      "worlds": 243
+    }
+  },
+  "lean_sha256": "52e915d4886f89739f44177081e76d7cfb805cda4191cf341f5256ffef47a23f",
+  "namespace": "JPVerify.CivilMortgagePriorityCertificates",
+  "predicate_sha256": "272df472aea29e7b61bdf5ec91d0bc9718b5f86bca8bdc0946e0a411b5e34df5",
+  "report_sha256": "b49e0343f79bf0a5f4622eb3da2e41be570ae2692a32c89bea839d97e418aec6"
+}

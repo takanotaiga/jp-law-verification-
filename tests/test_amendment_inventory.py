@@ -40,6 +40,18 @@ class AmendmentInventoryTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Duplicate normalized"):
             reconcile({"events": [row, deepcopy(row)]}, supplements, "2006-12-15")
 
+    def test_prepublication_statement_is_an_observation_without_established_effect(self):
+        event = {"promulgated": "2008-04-30", "announcement": "平成20年4月30日法律第22号"}
+        clause = {"path": "/Law[1]/LawBody[1]/SupplProvision[349]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+                  "text": "この法律は、平成二十年四月一日から施行する。"}
+        supplements = {"平成20年法律第22号": {"dated_label": "2008-04-30", "opening_sentences": [clause]}}
+        records, _ = reconcile({"events": [event]}, supplements, "2017-04-01")
+        record, = records
+        expected = {"kind": "stated-commencement-precedes-promulgation", "stated_date": "2008-04-01",
+                    "promulgated": "2008-04-30", "clause": clause, "legal_effect": "unverified"}
+        self.assertEqual(record["commencement_observation"], expected)
+        self.assertIsNone(record["general_rule"])
+
 
 @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "Requires archived official publications")
 class OfficialAmendmentInventoryTests(unittest.TestCase):

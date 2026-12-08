@@ -1,0 +1,909 @@
+{
+  "baseline": {
+    "articles": {
+      "348": {
+        "part": "CA00726",
+        "start": "CA01175",
+        "stop": "CA01176"
+      },
+      "374": {
+        "part": "CA00726",
+        "start": "CA01238",
+        "stop": "CA01240"
+      },
+      "423": {
+        "part": "CA01384",
+        "start": "CA01453",
+        "stop": "CA01455"
+      }
+    },
+    "commencement": {
+      "day": "2005-04-01",
+      "sources": [
+        {
+          "law_number": "平成十六年政令第三百七十九号",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "supplement": "平成十七年政令第三十七号",
+          "xml": {
+            "revision": "416CO0000000379_20260521_508CO0000000038",
+            "sha256": "f3d0f6101faa401435e42b580ce6642b2ca9004b4f075f5da9a2c47f77ded9bf"
+          }
+        },
+        {
+          "law_number": "昭和四十七年政令第五十七号",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "supplement": "平成十七年政令第三十七号",
+          "xml": {
+            "revision": "347CO0000000057_20250401_507CO0000000006",
+            "sha256": "94b875272b2638ea2892d4b8ae8e534831c0b6d5247c1db46a8cf36262ee7b33"
+          }
+        }
+      ],
+      "statement": "DA02654"
+    },
+    "directive": 179,
+    "following_part": "CA02448",
+    "law_number": "平成16年法律第147号",
+    "ndl_id": "0000099640",
+    "renumbering": {
+      "opening": "DA02673",
+      "operation": "DA02674"
+    },
+    "sha256": "fa60e91959c2d90fbee4fec8b1f2188919a1bfe6dc501960bb17a83c54878e58",
+    "target": 2,
+    "transition": [
+      "DA02656",
+      "DB02672"
+    ],
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041201147.htm"
+  },
+  "comparison": {
+    "revision": "129AC0000000089_20161013_428AC1000000027",
+    "sha256": "28481c489a0ff5aecf28837ad8b3d4cfbf692d1de306fa6c59a35a55275e52c6"
+  },
+  "law_number": "明治二十九年法律第八十九号",
+  "reviews": {
+    "大正14年法律第42号": {
+      "edict": {
+        "ndl_id": "0000020508",
+        "number": "大正15年勅令第332号",
+        "subject_witness": "外國人土地法"
+      },
+      "images": {
+        "2956409-1": {
+          "sha256": "a7dcb1b3e9f0c9e38b4a7ba129fa2219372e49c77fbcf78664b15d660aeab4a5",
+          "size": [
+            6688,
+            4288
+          ],
+          "url": "https://dl.ndl.go.jp/api/iiif/2956409/R0000001/full/full/0/default.jpg"
+        }
+      },
+      "kind": "gazette-edict",
+      "regions": [
+        {
+          "image": "2956409-1",
+          "page": 1,
+          "xywh": [
+            1404,
+            472,
+            388,
+            858
+          ]
+        }
+      ],
+      "text": "外國人土地法ハ大正十五年十一月十日ヨリ之ヲ施行ス"
+    },
+    "大正15年法律第69号": {
+      "edict": {
+        "ndl_id": "0000021794",
+        "number": "昭和4年勅令第105号",
+        "subject_witness": "大正十五年法律第六十九號"
+      },
+      "images": {
+        "2957166-1": {
+          "sha256": "e22df0c05d4db78d5d695881583c5ff1864bd74ff5431927229471de697da06b",
+          "size": [
+            6688,
+            4288
+          ],
+          "url": "https://dl.ndl.go.jp/api/iiif/2957166/R0000001/full/full/0/default.jpg"
+        }
+      },
+      "kind": "gazette-edict",
+      "regions": [
+        {
+          "image": "2957166-1",
+          "page": 1,
+          "xywh": [
+            856,
+            1402,
+            2180,
+            1479
+          ]
+        }
+      ],
+      "text": "大正十五年法律第六十九號\n左ノ法律ハ昭和四年十月一日ヨリ之ヲ施行ス"
+    },
+    "平成11年法律第149号": {
+      "kind": "historical-date",
+      "line": "DA00145",
+      "ndl_id": "0000086185",
+      "sha256": "8eb3f0fc7dce48212ef1dd403f61e336b92000fd57dc9b3b99baa9d3aaf50d5b",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h146149.htm"
+    },
+    "平成11年法律第225号": {
+      "kind": "historical-date",
+      "line": "DA00979",
+      "ndl_id": "0000086310",
+      "sha256": "da682ce049714c242d54cebd03097adf2100b39874fa54edfc7e1f8fc6721601",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h146225.htm"
+    },
+    "平成11年法律第87号": {
+      "blocks": [
+        {
+          "following": "（民法施行法の一部改正）",
+          "opening": "第九十三条　民法（明治二十九年法律第八十九号）の一部を次のように改正する。",
+          "qualified": true,
+          "start": "CA01449",
+          "stop": "CB01459"
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000085746",
+      "sha256": "5485541376c3c41f244b7b93fda62773b7c8556e0ddc0d86db34ec895a17abee",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145087.htm"
+    },
+    "平成12年法律第91号": {
+      "blocks": [
+        {
+          "following": "（非訟事件手続法の一部改正）",
+          "opening": "第一条　民法（明治二十九年法律第八十九号）の一部を次のように改正する。",
+          "qualified": true,
+          "start": "CA00003",
+          "stop": "CB00008"
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000087151",
+      "sha256": "265dec179bfbaa26b32ec85425d67a58a27c6a03f1b7462b066677aef493b3a7",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h147091.htm"
+    },
+    "平成13年法律第41号": {
+      "kind": "historical-date",
+      "line": "DA00202",
+      "ndl_id": "0000090302",
+      "sha256": "65bf096df759019192b19bddfa67d2de92c4307855174ff0f0f858379f21518b",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15120010608041.htm"
+    },
+    "平成14年法律第1号": {
+      "kind": "historical-date",
+      "line": "DA00720",
+      "ndl_id": "0000091635",
+      "sha256": "a54bb7a27f308397d0a289e8e3a8fe76e97e0919f1932116a5e70ebda6d4ca52",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020208001.htm"
+    },
+    "平成15年法律第109号": {
+      "kind": "historical-date",
+      "line": "DA00179",
+      "ndl_id": "0000095666",
+      "sha256": "1b90e1cefa9e04bdbc0ff54141296c931ccc99bafddca267246d9381ef891a7f",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030716109.htm"
+    },
+    "平成15年法律第134号": {
+      "kind": "historical-date",
+      "line": "DA00331",
+      "ndl_id": "0000095811",
+      "sha256": "7d1a4fabb76f6e639b4f2630fe58c92d855e3e0749ac4f557ae9668ced989789",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030801134.htm"
+    },
+    "平成15年法律第138号": {
+      "kind": "historical-date",
+      "line": "DA00306",
+      "ndl_id": "0000095791",
+      "sha256": "45d6e524c6fe67f782a0f207a3de457845b9d79d0d602c3fd198c588bd3ba9f3",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030801138.htm"
+    },
+    "平成16年法律第124号": {
+      "blocks": [
+        {
+          "following": "（非訟事件手続法の一部改正）",
+          "opening": "第二条　民法（明治二十九年法律第八十九号）の一部を次のように改正する。",
+          "qualified": true,
+          "start": "CA00006",
+          "stop": "CB00008"
+        },
+        {
+          "following": "（仮登記担保契約に関する法律の一部改正）",
+          "opening": "第六十二条　民法の一部を改正する法律（昭和四十六年法律第九十九号）の一部を次のように改正する。",
+          "qualified": false,
+          "start": "CA00494",
+          "stop": "CB00497",
+          "supplement_only": true
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000098432",
+      "sha256": "3d877bb3e035ab6dc8ecdb0240505ee35e897cf56b3cca544dac8b2b34af9705",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040618124.htm"
+    },
+    "平成16年法律第76号": {
+      "blocks": [
+        {
+          "following": "（非訟事件手続法の一部改正）",
+          "opening": "第六条　民法（明治二十九年法律第八十九号）の一部を次のように改正する。",
+          "qualified": true,
+          "start": "CA01822",
+          "stop": "CB01845"
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000098308",
+      "sha256": "c7b47f88aefb178c576f7a3ea21c804012e49fa6895fc0e030cedbc983f53fa5",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040602076.htm"
+    },
+    "平成17年法律第87号": {
+      "blocks": [
+        {
+          "following": "（民法の一部改正に伴う経過措置）",
+          "opening": "第百十六条　民法の一部を次のように改正する。",
+          "qualified": false,
+          "start": "CA00664",
+          "stop": "CB00684"
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000102829",
+      "sha256": "1418e20943c72fe9b1965319cb980cdd7097466b7e50c0e1c6334ef59289382b",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm"
+    },
+    "平成18年法律第114号": {
+      "blocks": [
+        {
+          "following": null,
+          "opening": "第十三条　一般社団法人及び一般財団法人に関する法律及び公益社団法人及び公益財団法人の認定等に関する法律の施行に伴う関係法律の整備等に関する法律の一部を次のように改正する。",
+          "parent_articles": [
+            38,
+            235
+          ],
+          "projection": [
+            [
+              "DA00460",
+              "5a212513c67359bc201866b372e4d37adf15f5e71bb1dc716a6a49e8c014368d"
+            ]
+          ],
+          "qualified": false,
+          "review": "親法附則第1項ただし書の追加先は第203条。民法への第38条・第235条の改正指示の施行条件に及ばない。",
+          "start": "DA00457",
+          "stop": null
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000108382",
+      "sha256": "f521e6005461b2ceca9d81fa5d35809860ab80d71d2c5d97cb6416e602be8a36",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16520061220114.htm"
+    },
+    "平成18年法律第50号": {
+      "blocks": [
+        {
+          "following": "（民法施行法の一部改正）",
+          "opening": "第三十八条　民法（明治二十九年法律第八十九号）の一部を次のように改正する。",
+          "projection": [
+            [
+              "CA00156",
+              "b6519f370bace498c0f6333e95cd49bf445f9d082121bbf104215a6fb47458e3"
+            ]
+          ],
+          "qualified": true,
+          "review": "第一編第三章内の節名削除。比較した3条は第二編又は第三編にある。",
+          "start": "CA00152",
+          "stop": "CB00197"
+        },
+        {
+          "following": "（民事保全法の一部改正）",
+          "opening": "第二百三十五条　民法及び民法施行法の一部を改正する法律（昭和五十四年法律第六十八号）の一部を次のように改正する。",
+          "qualified": false,
+          "start": "CA02067",
+          "stop": "CB02070",
+          "supplement_only": true
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000106761",
+      "sha256": "e59810cf88eebccf0ba826d33ceeb19e4edb879bf12de7ed56fc0e909b113b8d",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060602050.htm"
+    },
+    "平成18年法律第73号": {
+      "blocks": [
+        {
+          "following": "（当せん金付証票法等の一部改正）",
+          "opening": "第三条　民法の一部を次のように改正する。",
+          "qualified": false,
+          "start": "DA00176",
+          "stop": "DB00178"
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000106863",
+      "sha256": "104db9abba3f319e19243936ee5fdae56350789928215a5e89a09ae5553b7d38",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060615073.htm"
+    },
+    "平成18年法律第78号": {
+      "blocks": [
+        {
+          "following": "（手形法の一部改正）",
+          "opening": "第四条　民法（明治二十九年法律第八十九号）の一部を次のように改正する。",
+          "qualified": true,
+          "start": "DA00157",
+          "stop": "DB00159"
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000106903",
+      "sha256": "c78f61887f3a0dbc8858964fe9a4ad8cae679f8e98b94149d89000e55bbd5a64",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060621078.htm"
+    },
+    "平成1年法律第27号": {
+      "kind": "historical-date",
+      "line": "DA00047",
+      "ndl_id": "0000075742",
+      "sha256": "5f157cfd57cc661addb90c531b5c38cc5fc7ae9b6b8a0e98e9e66d2d13866ef6",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/11419890628027.htm"
+    },
+    "平成1年法律第91号": {
+      "kind": "historical-date",
+      "line": "DA00224",
+      "ndl_id": "0000076062",
+      "sha256": "df561a688dcfa230fbe2b8141f47048cec22f498c9b55fff96efdd91e789192c",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/11619891222091.htm"
+    },
+    "平成23年法律第53号": {
+      "blocks": [
+        {
+          "following": "（民法の一部改正に伴う経過措置）",
+          "opening": "第八条　民法（明治二十九年法律第八十九号）の一部を次のように改正する。",
+          "qualified": true,
+          "start": "CA00064",
+          "stop": "CB00067"
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000123044",
+      "sha256": "7903480bc6680a90fddc68f4b89194190e958d40f665a2ef8d74aa4d018cd06e",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110525053.htm"
+    },
+    "平成23年法律第61号": {
+      "blocks": [
+        {
+          "following": "（家事審判法の一部改正）",
+          "opening": "第一条　民法（明治二十九年法律第八十九号）の一部を次のように改正する。",
+          "qualified": true,
+          "start": "CA00003",
+          "stop": "CB00039"
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000123140",
+      "sha256": "e02690f2a5a65bf738b0aa312eb1daaed1bf0c424c651914da44d806d1b6b6d7",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110603061.htm"
+    },
+    "平成23年法律第74号": {
+      "blocks": [
+        {
+          "following": "（意匠法等の一部を改正する法律の一部改正）",
+          "opening": "第三十五条　一般社団・財団法人法等整備法の一部を次のように改正する。",
+          "qualified": false,
+          "start": "DA00388",
+          "stop": "DB00390",
+          "supplement_only": true
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000123257",
+      "sha256": "6692ff6a611fe98cf0ecea59c7cedb07687df083569bd5a7fa1d3a79376e318d",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110624074.htm"
+    },
+    "平成25年法律第94号": {
+      "blocks": [
+        {
+          "following": "附　則",
+          "opening": "民法（明治二十九年法律第八十九号）の一部を次のように改正する。",
+          "qualified": true,
+          "start": "CA00002",
+          "stop": "DA00004"
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000130898",
+      "sha256": "c2fd111cacc83ff9a18ac36b502ab07525979104c08cabeda16eb918d321bfbe",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18520131211094.htm"
+    },
+    "平成26年法律第69号": {
+      "blocks": [
+        {
+          "following": "（公文書等の管理に関する法律の一部改正）",
+          "opening": "第九条　一般社団法人及び一般財団法人に関する法律及び公益社団法人及び公益財団法人の認定等に関する法律の施行に伴う関係法律の整備等に関する法律（平成十八年法律第五十号）の一部を次のように改正する。",
+          "parent_articles": [
+            38,
+            235
+          ],
+          "qualified": false,
+          "start": "CA00063",
+          "stop": "CB00066"
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000132854",
+      "sha256": "6b42c295f68bc1a878643df6e4936309b02920364ac357adcb99e9d99d297e93",
+      "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140613069.htm"
+    },
+    "平成28年法律第27号": {
+      "blocks": [
+        {
+          "following": "（家事事件手続法の一部改正）",
+          "opening": "第一条　民法（明治二十九年法律第八十九号）の一部を次のように改正する。",
+          "qualified": true,
+          "start": "CA00003",
+          "stop": "CB00019"
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000139296",
+      "sha256": "6f4d4ea42953b49f3a5fb5c2886fd9fdb56e76f31e90484b2651839903013a83",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19020160413027.htm"
+    },
+    "平成28年法律第71号": {
+      "blocks": [
+        {
+          "following": "附　則",
+          "opening": "民法（明治二十九年法律第八十九号）の一部を次のように改正する。",
+          "qualified": true,
+          "start": "CA00002",
+          "stop": "DA00008"
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000139737",
+      "sha256": "39fcc5b74091e1057f92310aa83dcd6a10cb5f17d406b456a9cff908e352d392",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19020160607071.htm"
+    },
+    "平成2年法律第65号": {
+      "blocks": [
+        {
+          "following": "（非訟事件手続法の一部改正）",
+          "opening": "第一条　民法（明治二十九年法律第八十九号）の一部を次のように改正する。",
+          "qualified": true,
+          "start": "CA00003",
+          "stop": "CB00005"
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000076513",
+      "sha256": "f4ebf77689a85b32cd4a185c74beb7310bbc7256493106b738053fa0f0beb90b",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/11819900629065.htm"
+    },
+    "平成3年法律第79号": {
+      "kind": "historical-date",
+      "line": "DA00172",
+      "ndl_id": "0000077315",
+      "sha256": "e7d940555d4e55d659857e2e995071e0cf3ea282eb40b5cfd824df7934585195",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12019910521079.htm"
+    },
+    "平成8年法律第110号": {
+      "blocks": [
+        {
+          "following": "（民法の一部改正に伴う経過措置）",
+          "opening": "第一条　民法（明治二十九年法律第八十九号）の一部を次のように改正する。",
+          "qualified": true,
+          "start": "CA00003",
+          "stop": "CB00005"
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000082298",
+      "sha256": "95498258c5dd25a0d92aacd20792803cc91471d866a0f0ba99d8fe6f0a450dfa",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13619960626110.htm"
+    },
+    "明治31年法律第9号": {
+      "articles": [],
+      "images": {
+        "2947780-10": {
+          "sha256": "2f6f3ae03e8081ec252d928cf12e6b78c1749f41471ee91322745050cbd95363",
+          "size": [
+            6688,
+            4384
+          ],
+          "url": "https://dl.ndl.go.jp/api/iiif/2947780/R0000010/full/full/0/default.jpg"
+        },
+        "2947780-11": {
+          "sha256": "d1cd033b058278b538ca316832df19201bd696febab79c8ccdc8a605cd2ec47d",
+          "size": [
+            6688,
+            4384
+          ],
+          "url": "https://dl.ndl.go.jp/api/iiif/2947780/R0000011/full/full/0/default.jpg"
+        },
+        "2947780-21": {
+          "sha256": "94dd3cf47fea8a6c9ddcb386083a3dea4426ed8af4e137db64328f729b9d9070",
+          "size": [
+            6688,
+            4384
+          ],
+          "url": "https://dl.ndl.go.jp/api/iiif/2947780/R0000021/full/full/0/default.jpg"
+        }
+      },
+      "kind": "gazette-separate",
+      "ranges": [
+        [
+          725,
+          1146
+        ]
+      ],
+      "regions": [
+        {
+          "image": "2947780-10",
+          "page": 10,
+          "xywh": [
+            803,
+            320,
+            428,
+            1828
+          ]
+        },
+        {
+          "image": "2947780-11",
+          "page": 11,
+          "xywh": [
+            803,
+            351,
+            5551,
+            3726
+          ]
+        },
+        {
+          "image": "2947780-21",
+          "page": 21,
+          "xywh": [
+            3678,
+            351,
+            2675,
+            3726
+          ]
+        }
+      ],
+      "review": "第四編・第五編のみの制定。両編の条番号の範囲は第七百二十五條から第千百四十六條まで。",
+      "text": "法律第九號\n民法第四編第五編別冊ノ通之ヲ定ム\n此法律施行ノ期日ハ勅令ヲ以テ之ヲ定ム"
+    },
+    "明治34年法律第36号": {
+      "default_rule": {
+        "images": {
+          "2947780-21": {
+            "sha256": "94dd3cf47fea8a6c9ddcb386083a3dea4426ed8af4e137db64328f729b9d9070",
+            "size": [
+              6688,
+              4384
+            ],
+            "url": "https://dl.ndl.go.jp/api/iiif/2947780/R0000021/full/full/0/default.jpg"
+          }
+        },
+        "law_number": "明治三十一年法律第十号",
+        "ndl_id": "0000004757",
+        "regions": [
+          {
+            "image": "2947780-21",
+            "page": 21,
+            "xywh": [
+              2510,
+              395,
+              560,
+              1825
+            ]
+          }
+        ],
+        "text": "第一條　法律ハ公布ノ日ヨリ起算シ滿二十日ヲ經テ之ヲ施行ス但法律ヲ以テ之ト異ナリタル施行時期ヲ定メタルトキハ此限ニ在ラス\n臺灣、北海道、沖繩縣其他島嶼ニ付テハ勅令ヲ以テ特別ノ施行時期ヲ定ムルコトヲ得"
+      },
+      "images": {
+        "2948627-5": {
+          "sha256": "affa6f97e1173210d4074fe4f465bedc43c4ec564826b21b1e8cada5bcde580b",
+          "size": [
+            6688,
+            4384
+          ],
+          "url": "https://dl.ndl.go.jp/api/iiif/2948627/R0000005/full/full/0/default.jpg"
+        }
+      },
+      "kind": "gazette-default",
+      "ordinal": "三十六",
+      "regions": [
+        {
+          "image": "2948627-5",
+          "page": 5,
+          "xywh": [
+            5123,
+            2161,
+            776,
+            1929
+          ]
+        }
+      ],
+      "text": "法律第三十六號\n民法中左ノ通改正ス\n民法第三百七十四條ニ左ノ一項ヲ加フ\n前項ノ規定ハ抵當權者カ債務ノ不履行ニ因リテ生シタル損害ノ賠償ヲ請求スル權利ヲ有スル場合ニ於テ其最後ノ二年分ニ付テモ亦之ヲ適用ス但利息其他ノ定期金ト通シテ二年分ヲ超ユルコトヲ得ス"
+    },
+    "明治35年法律第37号": {
+      "articles": [
+        743
+      ],
+      "images": {
+        "2948925-1": {
+          "sha256": "d6ed91ea1469e4ffb59d8723362b569d260c3178eb39d9f9dd1db4a443845100",
+          "size": [
+            6688,
+            4320
+          ],
+          "url": "https://dl.ndl.go.jp/api/iiif/2948925/R0000001/full/full/0/default.jpg"
+        }
+      },
+      "kind": "gazette-separate",
+      "regions": [
+        {
+          "image": "2948925-1",
+          "page": 1,
+          "xywh": [
+            803,
+            346,
+            221,
+            1771
+          ]
+        },
+        {
+          "image": "2948925-1",
+          "page": 1,
+          "xywh": [
+            2073,
+            2160,
+            923,
+            1771
+          ]
+        }
+      ],
+      "review": "官報の改正命令は家族の分家についての第七百四十三條に一項を追加する。",
+      "text": "法律第三十七號\n民法中左ノ通改正ス\n第七百四十三條ニ左ノ一項ヲ加フ"
+    },
+    "昭和13年法律第18号": {
+      "edict": {
+        "ndl_id": "0000027699",
+        "number": "昭和13年勅令第372号",
+        "subject_witness": "昭和十三年法律第十八號"
+      },
+      "images": {
+        "2959906-3": {
+          "sha256": "e2c5571c832e13d58451096bf5230e9ded5e8b6e86f95f743b4b52ac59ec19f0",
+          "size": [
+            6688,
+            4288
+          ],
+          "url": "https://dl.ndl.go.jp/api/iiif/2959906/R0000003/full/full/0/default.jpg"
+        }
+      },
+      "kind": "gazette-edict",
+      "regions": [
+        {
+          "image": "2959906-3",
+          "page": 3,
+          "xywh": [
+            5437,
+            1179,
+            328,
+            892
+          ]
+        }
+      ],
+      "text": "昭和十三年法律第十八號ハ昭和十三年六月一日ヨリ之ヲ施行ス"
+    },
+    "昭和16年法律第21号": {
+      "images": {
+        "2960742-4": {
+          "sha256": "f8abd26df4777bf4b4257a3be29ff0c0ef38a5c1884c83fd7b0525a995f9cee3",
+          "size": [
+            6688,
+            4288
+          ],
+          "url": "https://dl.ndl.go.jp/api/iiif/2960742/R0000004/full/full/0/default.jpg"
+        }
+      },
+      "kind": "gazette-publication",
+      "regions": [
+        {
+          "image": "2960742-4",
+          "page": 4,
+          "xywh": [
+            4508,
+            3002,
+            1679,
+            888
+          ]
+        }
+      ],
+      "text": "法律第二十一號\n附則\n本法ハ公布ノ日ヨリ之ヲ施行ス"
+    },
+    "昭和17年法律第7号": {
+      "edict": {
+        "ndl_id": "0000032949",
+        "number": "昭和17年勅令第93号",
+        "subject_witness": "昭和十七年法律第七號"
+      },
+      "images": {
+        "2961033-5": {
+          "sha256": "ed9c93fef59736867936827b099d3c543b0608d8f08463593cc8cfe97ad0da2e",
+          "size": [
+            6688,
+            4288
+          ],
+          "url": "https://dl.ndl.go.jp/api/iiif/2961033/R0000005/full/full/0/default.jpg"
+        }
+      },
+      "kind": "gazette-edict",
+      "regions": [
+        {
+          "image": "2961033-5",
+          "page": 5,
+          "xywh": [
+            1558,
+            1368,
+            334,
+            870
+          ]
+        }
+      ],
+      "text": "昭和十七年法律第七號ハ昭和十七年三月一日ヨリ之ヲ施行ス"
+    },
+    "昭和22年法律第222号": {
+      "kind": "historical-date",
+      "line": "DA00653",
+      "ndl_id": "0000039519",
+      "sha256": "1c4a3ac383050b43bcead95537e939ae57c7e440c9f3dd04ba3863bfc12cd3ac",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00119471222222.htm"
+    },
+    "昭和22年法律第61号": {
+      "kind": "constitutional-date",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[11]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "xml": {
+        "revision": "321CONSTITUTION_19470503_000000000000000",
+        "sha256": "ecbba0777389ea4143c9a63460c9516031f6e4410f0ab58f42c32ccfc704a4b8"
+      }
+    },
+    "昭和23年法律第260号": {
+      "kind": "historical-date",
+      "line": "DA00099",
+      "ndl_id": "0000040643",
+      "sha256": "d0444f1ee43ce896ef3debf0786b1814ff886e83385979722b2c9e98d68c0d4b",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00419481221260.htm"
+    },
+    "昭和24年法律第115号": {
+      "kind": "historical-date",
+      "line": "DA00010",
+      "ndl_id": "0000041380",
+      "sha256": "30a1813b800ae7ba25234d57ac1194299223a0dab1e7740dc06d7dde8da6ffea",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00519490528115.htm"
+    },
+    "昭和24年法律第141号": {
+      "kind": "historical-date",
+      "line": "DA00072",
+      "ndl_id": "0000041424",
+      "sha256": "0fba6d6adffe7ae48f7d03b1b3b1a69b4bd27018059f77b49a72bab7717bd856",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00519490531141.htm"
+    },
+    "昭和25年法律第123号": {
+      "kind": "historical-date",
+      "line": "DA00185",
+      "ndl_id": "0000042489",
+      "sha256": "eb89e7e116494d36e2ce620f4a63d15dd05be73e6243accd88d55e72766be39c",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500501123.htm"
+    },
+    "昭和33年法律第5号": {
+      "kind": "historical-date",
+      "line": "DA00048",
+      "ndl_id": "0000050120",
+      "sha256": "39d75506b0ad5aab8b8966cd0ac28a853917b64fcd3dea6e4b6b4107eb9087aa",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02819580310005.htm"
+    },
+    "昭和33年法律第62号": {
+      "kind": "historical-date",
+      "line": "DA00066",
+      "ndl_id": "0000050248",
+      "sha256": "24af7311954b5ebac3ffcfda77b1f20bf2d031dd9e4a5027a5d44ec35b418949",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02819580415062.htm"
+    },
+    "昭和37年法律第40号": {
+      "kind": "historical-date",
+      "line": "DA00044",
+      "ndl_id": "0000053667",
+      "sha256": "64f3d05771346bdece9c9188cc8f7adcfd9eec5756fbeaa1adf4b506a21dec26",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04019620329040.htm"
+    },
+    "昭和37年法律第69号": {
+      "kind": "historical-date",
+      "line": "DA00086",
+      "ndl_id": "0000053767",
+      "sha256": "505dac8db166f8887683c6cac552a3504d8179994bfc448a46e51a6b522e7b8e",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04019620404069.htm"
+    },
+    "昭和38年法律第126号": {
+      "kind": "historical-date",
+      "line": "DA00485",
+      "ndl_id": "0000054967",
+      "sha256": "2fc865fe9487620d6272c244ec2551c0180b5aead94c9915e4cb489332c8b83a",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04319630709126.htm"
+    },
+    "昭和39年法律第100号": {
+      "blocks": [
+        {
+          "following": null,
+          "opening": "４　民法（明治二十九年法律第八十九号）の一部を次のように改正する。",
+          "qualified": true,
+          "start": "DA00033",
+          "stop": null
+        }
+      ],
+      "kind": "scope",
+      "ndl_id": "0000055746",
+      "sha256": "8448dd57a6781e5cc7074a71bd33200e3d717b40dc1c7d0aedb2cea6f00292ec",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04619640610100.htm"
+    },
+    "昭和41年法律第111号": {
+      "kind": "historical-date",
+      "line": "DA00097",
+      "ndl_id": "0000057581",
+      "sha256": "e2219b384a1bb90035d156d28cc0b4c424863e76b6adc54319c778dbfa369593",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05119660701111.htm"
+    },
+    "昭和41年法律第93号": {
+      "kind": "historical-date",
+      "line": "DA00070",
+      "ndl_id": "0000057559",
+      "sha256": "8891dcf6b6692493a12224a9e8ba11463f7326800a84e9b8b012f359d968ae5c",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05119660630093.htm"
+    },
+    "昭和46年法律第99号": {
+      "kind": "historical-date",
+      "line": "DA00063",
+      "ndl_id": "0000061663",
+      "sha256": "70d62a14828cdb02ea6038d36484ce694fdca02f26b0c62d7d012055fdd29534",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06519710603099.htm"
+    },
+    "昭和51年法律第66号": {
+      "kind": "historical-date",
+      "line": "DA00051",
+      "ndl_id": "0000065958",
+      "sha256": "5c7a3cbbba1768388b02d810ebdd163d219ab864728fee572aa547830ec51707",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/07719760615066.htm"
+    },
+    "昭和54年法律第5号": {
+      "kind": "historical-date",
+      "line": "DA00366",
+      "ndl_id": "0000067894",
+      "sha256": "19ce933120b73f461aaafafac0a5f8e72cd8b5576e6b69839dbd1f9d9ea25266",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/08719790330005.htm"
+    },
+    "昭和54年法律第68号": {
+      "kind": "historical-date",
+      "line": "DA00032",
+      "ndl_id": "0000068369",
+      "sha256": "bf629beff37a43d8a6bd6726dcb65744ffde6b1481d258e5f11319f6e9c3dd8e",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/09019791220068.htm"
+    },
+    "昭和55年法律第51号": {
+      "kind": "historical-date",
+      "line": "DA00041",
+      "ndl_id": "0000068720",
+      "sha256": "6e955d667aacc10ab5284fd5f36253eab036ee800ccec2483bf30aa5558c35ff",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/09119800517051.htm"
+    },
+    "昭和62年法律第101号": {
+      "kind": "historical-date",
+      "line": "DA00077",
+      "ndl_id": "0000074265",
+      "sha256": "87cacf9603b22932cd8bd3f5d4a842c23f3563a03efd395bc0f964527d3ab699",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10919870926101.htm"
+    }
+  }
+}

@@ -28,6 +28,14 @@ DEADLINE = re.compile(
 PUBLISHED = {"この法律は、公布の日から施行する。", "本法ハ公布ノ日ヨリ之ヲ施行ス"}
 
 
+class PrepublicationCommencement(ValueError):
+    """A stated date precedes promulgation and needs clause-level review."""
+
+    def __init__(self, statement, stated_date):
+        super().__init__(f"Invalid commencement ordering: {statement}")
+        self.stated_date = stated_date
+
+
 def add_months(origin, delta):
     year, month = divmod(origin.year * 12 + origin.month - 1 + delta, 12)
     return date(year, month + 1, min(origin.day, monthrange(year, month + 1)[1]))
@@ -44,8 +52,10 @@ def general_date(statement, publication_day):
     months, days = 0, 0
     if direct or by_reference:
         actual = announcement_date((direct or by_reference)[1])
-        if actual is None or actual < publication_day:
+        if actual is None:
             raise ValueError(f"Invalid commencement ordering: {statement}")
+        if actual < publication_day:
+            raise PrepublicationCommencement(statement, actual)
         return {"kind": "fixed-by-reference" if by_reference else "fixed",
                 "earliest": actual, "latest": actual}
     if clause in PUBLISHED:
@@ -112,16 +122,22 @@ def reconcile(catalogue, supplements, cutoff):
             status = "egov-only-after-cutoff"
         else:
             status = "both" if event and supplement else "ndl-only" if event else "egov-only"
+        rule, observation = None, None
         if supplement and supplement["opening_sentences"] and len(set(days)) == 1:
             supplemental_lead = supplement["opening_sentences"][0]
-            rule = general_date(supplemental_lead["text"], days[0])
-        else:
-            rule = None
-        records.append({
+            try:
+                rule = general_date(supplemental_lead["text"], days[0])
+            except PrepublicationCommencement as error:
+                observation = {"kind": "stated-commencement-precedes-promulgation", "stated_date": error.stated_date,
+                               "promulgated": days[0], "clause": supplemental_lead, "legal_effect": "unverified"}
+        record = {
             "law_number": key, "earliest_label": min(days), "inventory_status": status,
             "labels_disagree": len(set(days)) > 1, "ndl_event": event, "egov_supplement": supplement,
             "general_rule": rule, "clause_applicability": "unverified",
-        })
+        }
+        if observation:
+            record["commencement_observation"] = observation
+        records.append(record)
     return sorted(records, key=lambda row: (row["earliest_label"], row["law_number"])), unknown
 
 

@@ -4,6 +4,7 @@ ASOF ?= 2026-12-08
 .PHONY: check acquire index analyze proof audit history-candidate-audit history-unqualified-item-audit history-gap-audit archival-citation-audit postal-enactment-audit dated-enactment-audit historical-body-audit real-property-audit civil-rehabilitation-audit house-legacy-audit secured-bonds-inventory secured-bonds-audit company-act-audit bond-administration-audit bond-delegation-audit report run
 .PHONY: digital-procedures-audit electronic-filing-fee-audit historical-recovery-status
 .PHONY: railway-history-audit railway-permission-audit
+.PHONY: civil-modernization-audit civil-mortgage-priority-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -204,6 +205,22 @@ railway-permission-audit: railway-history-audit
 		--output evidence/railway-permission-transition.json \
 		--lean-output evidence/cases/RailwayPermissionTransitionCertificates.lean \
 		--proof-manifest evidence/railway-permission-transition-certificates.json
+
+civil-modernization-audit:
+	lake build
+	$(PYTHON) -m jplaw.whole_article_replacement --verify \
+		--review research/civil-modernization-history.json \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--output evidence/historical-civil-modernization-replay.json \
+		--lean-output evidence/cases/CivilModernizationHistoricalCertificates.lean \
+		--proof-manifest evidence/historical-civil-modernization-certificates.json
+
+civil-mortgage-priority-audit: civil-modernization-audit
+	$(PYTHON) -m jplaw.civil_mortgage_priority --verify \
+		--historical evidence/historical-civil-modernization-replay.json \
+		--output evidence/civil-mortgage-priority.json \
+		--lean-output evidence/cases/CivilMortgagePriorityCertificates.lean \
+		--proof-manifest evidence/civil-mortgage-priority-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes
