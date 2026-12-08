@@ -60,3 +60,14 @@ example : classifySavings 100 100 { old952 with appointedOn := some 100 }
 #print axioms JPVerify.CivilEstateRole.appointmentApplicationFinality
 #print axioms JPVerify.CivilEstateRole.formerTreatmentDespiteNewShareRule
 #print axioms JPVerify.CivilEstateRole.unlistedMatterDoesNotRetainFormerTreatment
+
+example : ¬ formerArticle957Incorporates 927 1 .mainText := by decide
+example : formerArticle957Incorporates 927 2 .proviso := by decide
+example : formerArticle957Incorporates 927 4 .mainText := by decide
+example : ¬ formerArticle957Incorporates 927 5 .mainText := by decide
+example : formerArticle957Incorporates 928 1 .mainText := by decide
+example : formerArticle957Incorporates 935 1 .proviso := by decide
+example : ¬ formerArticle957Incorporates 936 1 .mainText := by decide
+
+#print axioms JPVerify.CivilEstateRole.former957Excludes932Proviso
+#print axioms JPVerify.CivilEstateRole.former957Keeps932MainText

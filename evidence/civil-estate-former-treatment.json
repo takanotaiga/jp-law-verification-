@@ -1,0 +1,411 @@
+{
+  "candidate_old_addresses_by_matter": {
+    "appointmentNotice": [
+      [
+        "952",
+        "2"
+      ]
+    ],
+    "conversionForPayment": [
+      [
+        "957",
+        "2"
+      ],
+      [
+        "932",
+        "1"
+      ]
+    ],
+    "creditorOrLegateeNoticeOrDemand": [
+      [
+        "957",
+        "1"
+      ],
+      [
+        "957",
+        "2"
+      ],
+      [
+        "927",
+        "2"
+      ],
+      [
+        "927",
+        "3"
+      ],
+      [
+        "927",
+        "4"
+      ]
+    ],
+    "creditorOrLegateeParticipationInConversion": [
+      [
+        "957",
+        "2"
+      ],
+      [
+        "933",
+        "1"
+      ]
+    ],
+    "heirSearchNotice": [
+      [
+        "958",
+        "1"
+      ]
+    ],
+    "liabilityForImproperPayment": [
+      [
+        "957",
+        "2"
+      ],
+      [
+        "934",
+        "1"
+      ],
+      [
+        "934",
+        "2"
+      ],
+      [
+        "934",
+        "3"
+      ]
+    ],
+    "paymentToCreditorOrLegatee": [
+      [
+        "957",
+        "2"
+      ],
+      [
+        "928",
+        "1"
+      ],
+      [
+        "929",
+        "1"
+      ],
+      [
+        "930",
+        "1"
+      ],
+      [
+        "930",
+        "2"
+      ],
+      [
+        "931",
+        "1"
+      ]
+    ],
+    "rightsOfNonClaimingCreditorOrLegatee": [
+      [
+        "957",
+        "2"
+      ],
+      [
+        "935",
+        "1"
+      ]
+    ],
+    "rightsWhereNoOneClaimsHeirship": [
+      [
+        "958_2",
+        "1"
+      ]
+    ],
+    "specialBeneficiaryDistribution": [
+      [
+        "958_3",
+        "1"
+      ],
+      [
+        "958_3",
+        "2"
+      ]
+    ]
+  },
+  "clauses": [
+    {
+      "address": [
+        "927",
+        "2",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[6]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "text": "前項の規定による公告には、相続債権者及び受遺者がその期間内に申出をしないときは弁済から除斥されるべき旨を付記しなければならない。"
+    },
+    {
+      "address": [
+        "927",
+        "2",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[6]/Paragraph[2]/ParagraphSentence[1]/Sentence[2]",
+      "text": "ただし、限定承認者は、知れている相続債権者及び受遺者を除斥することができない。"
+    },
+    {
+      "address": [
+        "927",
+        "3",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[6]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "text": "限定承認者は、知れている相続債権者及び受遺者には、各別にその申出の催告をしなければならない。"
+    },
+    {
+      "address": [
+        "927",
+        "4",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[6]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+      "text": "第一項の規定による公告は、官報に掲載してする。"
+    },
+    {
+      "address": [
+        "928",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[7]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "text": "限定承認者は、前条第一項の期間の満了前には、相続債権者及び受遺者に対して弁済を拒むことができる。"
+    },
+    {
+      "address": [
+        "929",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[8]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "text": "第九百二十七条第一項の期間が満了した後は、限定承認者は、相続財産をもって、その期間内に同項の申出をした相続債権者その他知れている相続債権者に、それぞれその債権額の割合に応じて弁済をしなければならない。"
+    },
+    {
+      "address": [
+        "929",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[8]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+      "text": "ただし、優先権を有する債権者の権利を害することはできない。"
+    },
+    {
+      "address": [
+        "930",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "text": "限定承認者は、弁済期に至らない債権であっても、前条の規定に従って弁済をしなければならない。"
+    },
+    {
+      "address": [
+        "930",
+        "2",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[9]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "text": "条件付きの債権又は存続期間の不確定な債権は、家庭裁判所が選任した鑑定人の評価に従って弁済をしなければならない。"
+    },
+    {
+      "address": [
+        "931",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "text": "限定承認者は、前二条の規定に従って各相続債権者に弁済をした後でなければ、受遺者に弁済をすることができない。"
+    },
+    {
+      "address": [
+        "932",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[11]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "text": "前三条の規定に従って弁済をするにつき相続財産を売却する必要があるときは、限定承認者は、これを競売に付さなければならない。"
+    },
+    {
+      "address": [
+        "932",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[11]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+      "text": "ただし、家庭裁判所が選任した鑑定人の評価に従い相続財産の全部又は一部の価額を弁済して、その競売を止めることができる。"
+    },
+    {
+      "address": [
+        "933",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "text": "相続債権者及び受遺者は、自己の費用で、相続財産の競売又は鑑定に参加することができる。"
+    },
+    {
+      "address": [
+        "933",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+      "text": "この場合においては、第二百六十条第二項の規定を準用する。"
+    },
+    {
+      "address": [
+        "934",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "text": "限定承認者は、第九百二十七条の公告若しくは催告をすることを怠り、又は同条第一項の期間内に相続債権者若しくは受遺者に弁済をしたことによって他の相続債権者若しくは受遺者に弁済をすることができなくなったときは、これによって生じた損害を賠償する責任を負う。"
+    },
+    {
+      "address": [
+        "934",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+      "text": "第九百二十九条から第九百三十一条までの規定に違反して弁済をしたときも、同様とする。"
+    },
+    {
+      "address": [
+        "934",
+        "2",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[13]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "text": "前項の規定は、情を知って不当に弁済を受けた相続債権者又は受遺者に対する他の相続債権者又は受遺者の求償を妨げない。"
+    },
+    {
+      "address": [
+        "934",
+        "3",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[13]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "text": "第七百二十四条の規定は、前二項の場合について準用する。"
+    },
+    {
+      "address": [
+        "935",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[14]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "text": "第九百二十七条第一項の期間内に同項の申出をしなかった相続債権者及び受遺者で限定承認者に知れなかったものは、残余財産についてのみその権利を行使することができる。"
+    },
+    {
+      "address": [
+        "935",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[14]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+      "text": "ただし、相続財産について特別担保を有する者は、この限りでない。"
+    },
+    {
+      "address": [
+        "952",
+        "2",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[6]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "text": "前項の規定により相続財産の管理人を選任したときは、家庭裁判所は、遅滞なくこれを公告しなければならない。"
+    },
+    {
+      "address": [
+        "957",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[6]/Article[7]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "text": "第九百五十二条第二項の公告があった後二箇月以内に相続人のあることが明らかにならなかったときは、相続財産の管理人は、遅滞なく、すべての相続債権者及び受遺者に対し、一定の期間内にその請求の申出をすべき旨を公告しなければならない。"
+    },
+    {
+      "address": [
+        "957",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[6]/Article[7]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+      "text": "この場合において、その期間は、二箇月を下ることができない。"
+    },
+    {
+      "address": [
+        "957",
+        "2",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[6]/Article[7]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "text": "第九百二十七条第二項から第四項まで及び第九百二十八条から第九百三十五条まで（第九百三十二条ただし書を除く。）の規定は、前項の場合について準用する。"
+    },
+    {
+      "address": [
+        "958",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[6]/Article[8]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "text": "前条第一項の期間の満了後、なお相続人のあることが明らかでないときは、家庭裁判所は、相続財産の管理人又は検察官の請求によって、相続人があるならば一定の期間内にその権利を主張すべき旨を公告しなければならない。"
+    },
+    {
+      "address": [
+        "958",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[6]/Article[8]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+      "text": "この場合において、その期間は、六箇月を下ることができない。"
+    },
+    {
+      "address": [
+        "958_2",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[6]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "text": "前条の期間内に相続人としての権利を主張する者がないときは、相続人並びに相続財産の管理人に知れなかった相続債権者及び受遺者は、その権利を行使することができない。"
+    },
+    {
+      "address": [
+        "958_3",
+        "1",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[6]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "text": "前条の場合において、相当と認めるときは、家庭裁判所は、被相続人と生計を同じくしていた者、被相続人の療養看護に努めた者その他被相続人と特別の縁故があった者の請求によって、これらの者に、清算後残存すべき相続財産の全部又は一部を与えることができる。"
+    },
+    {
+      "address": [
+        "958_3",
+        "2",
+        ""
+      ],
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[6]/Article[10]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "text": "前項の請求は、第九百五十八条の期間の満了後三箇月以内にしなければならない。"
+    }
+  ],
+  "explicit_exclusion": {
+    "by": [
+      "957",
+      "2"
+    ],
+    "excluded": [
+      "932",
+      "1"
+    ],
+    "part": "proviso"
+  },
+  "model": "JPVerify/CivilEstateRole.lean",
+  "model_sha256": "40c42ec720d9760c56642818cea409f2bfa4e85c197ceb4d55587b49cd38ca18",
+  "source": {
+    "date": "2023-03-31",
+    "law": "129AC0000000089",
+    "revision": "129AC0000000089_20221216_504AC0000000102",
+    "sha256": "47bbb6d396945561dc35943bd1f7fb5cf779c3d3d68a65a8c6d48adef6990cdb"
+  },
+  "status": "Candidate old provisions identified from explicit incorporation and contextual reading; legal review pending."
+}

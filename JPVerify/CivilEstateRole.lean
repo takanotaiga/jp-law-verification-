@@ -180,4 +180,23 @@ theorem unlistedMatterDoesNotRetainFormerTreatment (commencement observation : N
   unfold classifySavings
   split <;> intro impossible <;> exact SavingsOutcome.noConfusion impossible
 
+inductive Passage where
+  | mainText
+  | proviso
+  deriving DecidableEq, Repr
+
+/-- Encodes the express citation range of former Article 957(2).
+Existence and applicability of a particular paragraph are separate predicates. -/
+abbrev formerArticle957Incorporates (article paragraph : Nat) (passage : Passage) : Prop :=
+  (article = 927 ∧ 2 ≤ paragraph ∧ paragraph ≤ 4) ∨
+    (928 ≤ article ∧ article ≤ 935 ∧ ¬ (article = 932 ∧ passage = .proviso))
+
+theorem former957Excludes932Proviso (paragraph : Nat) :
+    ¬ formerArticle957Incorporates 932 paragraph .proviso := by
+  simp [formerArticle957Incorporates]
+
+theorem former957Keeps932MainText (paragraph : Nat) :
+    formerArticle957Incorporates 932 paragraph .mainText :=
+  Or.inr ⟨by decide, by decide, fun impossible => Passage.noConfusion impossible.2⟩
+
 end JPVerify.CivilEstateRole

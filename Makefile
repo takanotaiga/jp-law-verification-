@@ -29,6 +29,7 @@ audit:
 	$(PYTHON) -m jplaw.model_binding evidence/civil-disposition-model-binding.json
 	$(PYTHON) -m jplaw.basis_binding evidence/civil-former-basis-binding.json
 	$(PYTHON) -m jplaw.basis_binding evidence/civil-estate-role-editions.json
+	$(PYTHON) -m jplaw.basis_binding evidence/civil-estate-former-treatment.json
 	$(PYTHON) -m jplaw.model_binding evidence/civil-estate-role-supplement.json
 	$(PYTHON) -m jplaw.model_binding evidence/civil-estate-role-limited-supplement.json
 	for clause in 3 4 5; do $(PYTHON) -m jplaw.model_binding evidence/civil-estate-role-paragraph-$$clause.json || exit; done
