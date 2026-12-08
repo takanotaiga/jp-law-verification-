@@ -24,10 +24,14 @@ def read(path):
 
 
 class FacilityTextTests(unittest.TestCase):
-    def test_uncertain_windows_and_successive_edits(self):
+    def test_verified_boundaries_and_successive_edits(self):
         local, prefectural = read(REPORT)["items"]
-        self.assertIsNone(text_as_of(local, "1952-09-01"))
-        self.assertIsNone(text_as_of(local, "1963-08-01"))
+        self.assertIn("託児所、養老院、慈善院、少年教護施設", text_as_of(local, "1952-08-31"))
+        self.assertIn("保育所、養護施設、教護院等の児童福祉施設", text_as_of(local, "1952-09-01"))
+        for item in (local, prefectural):
+            self.assertIn("養老施設", text_as_of(item, "1963-07-31"))
+            self.assertNotIn("養老施設", text_as_of(item, "1963-08-01"))
+            self.assertIn("老人ホーム", text_as_of(item, "1963-08-01"))
         self.assertIsNone(text_as_of(prefectural, "1956-08-31"))
         self.assertIn("養老施設", text_as_of(prefectural, "1956-09-01"))
         for item in (local, prefectural):
@@ -59,7 +63,7 @@ class FacilityTextTests(unittest.TestCase):
             self.assertEqual(sha256(Path(path).read_bytes()).hexdigest(), digest)
         valid, log = check(PROOFS, bindings, axiom_free=True, namespace=NAMESPACE)
         self.assertTrue(valid, log)
-        for kind in ("omitted-statute", "omitted-substitution", "wrong-month", "inside-window"):
+        for kind in ("omitted-statute", "omitted-substitution", "wrong-month", "disagreeing-witness", "late-replacement"):
             changed = deepcopy(report)
             if kind == "omitted-statute":
                 changed["reviewed_publications"].pop("0000054981")
@@ -67,6 +71,9 @@ class FacilityTextTests(unittest.TestCase):
                 changed["items"][0]["changes"].pop()
             elif kind == "wrong-month":
                 changed["items"][1]["baseline"]["window"]["latest"] = "1956-10-01"
+            elif kind == "disagreeing-witness":
+                date = changed["commencement_sources"]["0000054981"]["corroborated_general"]
+                date["comparison"]["companion_day"] = "1963-08-02"
             else:
                 item = changed["items"][0]
                 next(row for row in item["checkpoints"] if row["day"] == "1963-08-01")["text"] = item["baseline"]["text"]
@@ -87,6 +94,8 @@ class OfficialFacilityTextTests(unittest.TestCase):
         self.assertEqual(json_bytes(actual), json_bytes(saved))
         self.assertEqual(actual["counts"]["reviewed_publications"], 68)
         self.assertEqual(actual["counts"]["replayed_item_changes"], 6)
+        self.assertEqual(actual["counts"]["reconstructed_checkpoints"], 22)
+        self.assertEqual(actual["unverified_commencement"], [])
         local, prefecture = actual["items"]
         self.assertIn("託児所、養老院、慈善院、少年教護施設", local["baseline"]["text"])
         self.assertEqual(prefecture["baseline"]["window"]["earliest"], "1956-09-01")
@@ -104,4 +113,16 @@ class OfficialFacilityTextTests(unittest.TestCase):
             else:
                 review["global_reviews"] = []
             with self.subTest(mode=mode), self.assertRaises(ValueError):
+                evaluate(Path("data"), read(HISTORY), read(PHASES), review, offline=True)
+
+    def test_reject_misbound_judgment_and_notice(self):
+        for mode, key, value, error in (
+            ("earlier_change", "court", {"page": 10}, "dated finding"),
+            ("earlier_change", None, {"new_article": "CA00090"}, "original Act's insertion"),
+            ("elderly_change", "notice", {"anchor": "e000000013"}, "ministry notice"),
+        ):
+            review = read(REVIEW)
+            witness = review[mode]["witnessed_general"]
+            (witness[key] if key else witness).update(value)
+            with self.subTest(mode=mode, key=key), self.assertRaisesRegex(ValueError, error):
                 evaluate(Path("data"), read(HISTORY), read(PHASES), review, offline=True)

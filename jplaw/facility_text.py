@@ -1,14 +1,17 @@
 """Reconstruct two historical Local Autonomy Act items against a reviewed enactment inventory."""
 import argparse
 from hashlib import sha256
+from html.parser import HTMLParser
 import json
 from pathlib import Path
 import re
+from subprocess import run
 from tempfile import TemporaryDirectory
 
 from .amendment_calendar import date_key, fixed_window
 from .amendment_inventory import LEGAL_DATE, xml_supplements
 from .article_text_history import address, paragraph
+from .audit import independent
 from .cite import NUM, number
 from .dated_enactment import xml_record
 from .early_commencement import extract_schedule
@@ -16,7 +19,7 @@ from .linked_commencement import archive_manifest, catalogue
 from .local_government_definition import LAW, bound_document, note_clauses, read_clause, source_paragraphs
 from .ndl_history import announcement_date, law_number_key
 from .prove import check, lean_list, lean_string
-from .source import json_bytes, write_atomic
+from .source import fetch, json_bytes, write_atomic
 
 
 NAMESPACE = "JPVerify.FacilityTextCertificates"
@@ -37,6 +40,43 @@ ELDERLY = re.compile(rf"第二条第三項第六号中「([^「」]+)」を削�
 DECLARED_DATE = re.compile(
     rf"この政令は、地方自治法の一部を改正する法律（([^（）]+)。附則第一項ただし書に係る部分を除く。"
     rf"）の施行の日（({LEGAL_DATE})）から施行する。")
+ELDER_TITLE = "老人福祉法"
+ELDER_NOTICE_DATE = re.compile(
+    rf"{ELDER_TITLE}は、({LEGAL_DATE}法律第{NUM}号)をもつて公布され、"
+    rf"これに伴う{ELDER_TITLE}の施行期日を定める政令\(([^()]+)\)"
+    rf"{ELDER_TITLE}施行令\(([^()]+)\)及び{ELDER_TITLE}施行規則\([^()]+\)も、"
+    rf"それぞれ制定公布され、({LEGAL_DATE})から施行されることとなつたが、")
+ELDER_ORDER_DATE = re.compile(rf"この政令は、({LEGAL_DATE})から施行し、")
+ELDER_ORDER_PATH = "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+COURT_INSERTION_DATE = re.compile(
+    rf"({LEGAL_DATE})、法一三八条の四の規定が新設され（同日に公布され、同年({NUM}月{NUM}日)施行された。）、"
+    r"執行機関の附属機関の設置には法律又は条例の定めが必要となったが、")
+GENERAL_ORDER_DATE = re.compile(rf"この政令は、({LEGAL_DATE})から施行する。")
+
+
+class NoticeParagraph(HTMLParser):
+    """Read one identified paragraph of the ministry's notice publication."""
+
+    def __init__(self, anchor, raw):
+        super().__init__(convert_charrefs=True)
+        self.anchor = anchor
+        self.parts = None
+        self.paragraphs = []
+        self.feed(raw.decode("utf-8"))
+        self.close()
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "p" and dict(attrs).get("id") == self.anchor:
+            self.parts = []
+
+    def handle_data(self, data):
+        if self.parts is not None:
+            self.parts.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "p" and self.parts is not None:
+            self.paragraphs.append("".join(self.parts).strip())
+            self.parts = None
 
 
 def digest(rows):
@@ -168,11 +208,7 @@ def specialized_edits(documents, spec, phases):
     return results
 
 
-def witnessed_general(root, bound, entry, spec, *, offline):
-    order = catalogue(root, spec["order"], offline=offline)
-    if order["title"] != "地方自治法の一部を改正する法律の施行期日を定める政令":
-        raise ValueError("The specified delegation order has another legal title")
-    manifest = archive_manifest(root, spec["order"], order, offline=offline)
+def local_order_comparison(root, document, entry, spec, *, offline):
     xml, origin = xml_record(root, spec["comparison"], offline=offline)
     if law_number_key(origin["law_number"]) != "昭和22年政令第16号":
         raise ValueError("The exact-date comparison is not the Local Autonomy Act Enforcement Order")
@@ -181,13 +217,130 @@ def witnessed_general(root, bound, entry, spec, *, offline):
     match = DECLARED_DATE.fullmatch(line["text"])
     if not match or law_number_key(match[1]) != entry["record"]["law_number"]:
         raise ValueError("The independently dated decree names another commencement")
-    day = announcement_date(match[2])
+    return {"day": announcement_date(match[2]), "xml": origin, "sentence": line,
+            "law_number": comparison["law_number"]}
+
+
+def mhlw_notice(root, spec, *, offline):
+    if not re.fullmatch(r"00ta[0-9]{4}", spec["id"]) or not re.fullmatch(r"e[0-9]{9}", spec["anchor"]):
+        raise ValueError("Invalid ministry notice identifier or paragraph anchor")
+    url = f"https://www.mhlw.go.jp/web/t_doc?dataId={spec['id']}&dataType=1&pageNo=1"
+    path = root / "mhlw" / f"{spec['id']}.html"
+
+    def validate(candidate):
+        raw = candidate.read_bytes()
+        if sha256(raw).hexdigest() != spec["sha256"]:
+            raise ValueError("The ministry notice snapshot differs")
+        paragraphs = NoticeParagraph(spec["anchor"], raw).paragraphs
+        if len(paragraphs) != 1:
+            raise ValueError("The ministry notice paragraph is missing or duplicated")
+        return {**spec, "url": url, "archive": str(path.relative_to(root)), "text": paragraphs[0]}
+
+    if not path.exists():
+        if offline:
+            raise ValueError("The ministry notice is missing from the offline archive")
+        fetch(url, path, validate)
+    return validate(path)
+
+
+def elderly_order_comparison(root, document, entry, spec, *, offline):
+    notice = mhlw_notice(root, spec["notice"], offline=offline)
+    match = ELDER_NOTICE_DATE.match(notice["text"])
+    xml, origin = xml_record(root, spec["comparison"], offline=offline)
+    _, _, sentences = independent(xml)
+    line = sentences.get(ELDER_ORDER_PATH, "")
+    decree_date = ELDER_ORDER_DATE.match(line)
+    if (not match or not decree_date or law_number_key(match[1]) != entry["record"]["law_number"]
+            or announcement_date(match[1]) != entry["record"]["earliest_label"]
+            or law_number_key(match[2]) != spec["order"]["law_number"]
+            or law_number_key(match[3]) != law_number_key(origin["law_number"])):
+        raise ValueError("The ministry notice does not identify the statute and both decrees")
+    day = announcement_date(match[4])
+    companion_day = announcement_date(decree_date[1])
+    if day != companion_day:
+        raise ValueError("The ministry notice disagrees with the implementation decree")
+    return {"day": day, "companion_day": companion_day, "notice": notice, "xml": origin,
+            "sentence": {"path": ELDER_ORDER_PATH, "text": line}}
+
+
+def court_commencement(root, spec, *, offline):
+    if not re.fullmatch(r"[0-9]+", spec["id"]) or type(spec["page"]) is not int or spec["page"] < 1:
+        raise ValueError("Invalid court judgment locator")
+    url = f"https://www.courts.go.jp/assets/hanrei/hanrei-pdf-{spec['id']}.pdf"
+    path = root / "courts" / f"{spec['id']}.pdf"
+
+    def validate(candidate):
+        if sha256(candidate.read_bytes()).hexdigest() != spec["sha256"]:
+            raise ValueError("The court judgment snapshot differs")
+
+    if not path.exists():
+        if offline:
+            raise ValueError("The court judgment is missing from the offline archive")
+        fetch(url, path, validate)
+    validate(path)
+    page = str(spec["page"])
+    try:
+        extracted = run(["pdftotext", "-f", page, "-l", page, "-enc", "UTF-8", str(path), "-"],
+                        check=True, capture_output=True, timeout=30).stdout.decode("utf-8")
+    except FileNotFoundError as exc:
+        raise ValueError("The court judgment text check requires pdftotext from Poppler") from exc
+    matches = list(COURT_INSERTION_DATE.finditer(re.sub(r"\s+", "", extracted)))
+    if len(matches) != 1:
+        raise ValueError("The court's dated finding for the inserted article is missing or ambiguous")
+    match = matches[0]
+    year = match[1].split("年", 1)[0] + "年"
+    origin = {**spec, "url": url, "archive": str(path.relative_to(root)), "normalized_excerpt": match[0]}
+    return announcement_date(match[1]), announcement_date(year + match[2]), origin
+
+
+def earlier_order_comparison(root, document, entry, spec, *, offline):
+    issued, day, judgment = court_commencement(root, spec["court"], offline=offline)
+    opening, inserted, effect = (paragraph(document, spec[key]) for key in ("chapter_insertion", "new_article", "new_paragraph"))
+    if (issued != entry["record"]["earliest_label"]
+            or entry["record"]["law_number"] != "昭和27年法律第306号"
+            or opening["text"] != "第七章中「第一節」を「第二節」に改め、同章に第一節として次の一節を加える。"
+            or inserted["paragraph"] != opening["paragraph"] + 6
+            or not inserted["text"].startswith("第百三十八条の四　")
+            or effect["paragraph"] != inserted["paragraph"] + 2
+            or not effect["text"].startswith("普通地方公共団体は、法律又は条例の定めるところにより、執行機関の附属機関として")):
+        raise ValueError("The court's dated provision does not match the original Act's insertion")
+    xml, origin = xml_record(root, spec["comparison"], offline=offline)
+    if law_number_key(origin["law_number"]) != "昭和22年政令第16号":
+        raise ValueError("The 1952 comparison is not the Local Autonomy Act Enforcement Order")
+    comparison = xml_supplements(xml)["昭和27年政令第345号"]
+    line, application = comparison["opening_sentences"]
+    if (comparison["dated_label"] != issued
+            or application["text"] != "但し、第二百十条の六及び第二百十条の七の規定は、昭和二十七年度から適用する。"):
+        raise ValueError("The companion decree's separate application clause differs")
+    decree = GENERAL_ORDER_DATE.fullmatch(line["text"])
+    companion_day = announcement_date(decree[1]) if decree else None
+    if not companion_day or day != companion_day:
+        raise ValueError("The court's finding disagrees with the companion 1952 decree")
+    return {"day": day, "companion_day": companion_day, "judgment": judgment,
+            "original_insertion": [opening, inserted, effect], "xml": origin, "sentence": line,
+            "separate_application": application,
+            "law_number": comparison["law_number"]}
+
+
+def witnessed_general(root, bound, document, entry, spec, *, offline):
+    order = catalogue(root, spec["order"], offline=offline)
+    if "notice" in spec:
+        title, compare = ELDER_TITLE, elderly_order_comparison
+    elif "court" in spec:
+        title, compare = "地方自治法の一部を改正する法律", earlier_order_comparison
+    else:
+        title, compare = "地方自治法の一部を改正する法律", local_order_comparison
+    if order["title"] != title + "の施行期日を定める政令" or bound["kind"] != "statutory-deadline":
+        raise ValueError("The selected order does not match a delegated general commencement")
+    manifest = archive_manifest(root, spec["order"], order, offline=offline)
+    comparison = compare(root, document, entry, spec, offline=offline)
+    day = comparison["day"]
     if not day or not bound["earliest"] <= order["promulgated"] <= day <= bound["latest"]:
         raise ValueError("The corroborating date or setting order falls outside the statutory window")
     return {"window": fixed_window(day), "statutory_window": bound,
             "order": {"id": order["ndl_id"], "catalogue": order["sources"], "issued": order["promulgated"],
                       "manifest": manifest},
-            "comparison": {"xml": origin, "sentence": line, "law_number": comparison["law_number"]}}
+            "comparison": comparison}
 
 
 def commencement_window(root, document, entry, review, *, offline):
@@ -203,7 +356,7 @@ def commencement_window(root, document, entry, review, *, offline):
     elif "reason" in calendar or calendar["exceptions"]:
         raise ValueError("The original commencement needs further branch review")
     if "witnessed_general" in review:
-        precise = witnessed_general(root, window, entry, review["witnessed_general"], offline=offline)
+        precise = witnessed_general(root, window, document, entry, review["witnessed_general"], offline=offline)
         calendar["corroborated_general"] = precise
         calendar["general"] = precise["window"]
     return calendar
@@ -318,7 +471,9 @@ def evaluate(root, history, phases, spec, *, offline):
                        "reviewed_sections": sum(len(row["reviewed_sections"]) for row in inventory.values()),
                        "replayed_item_changes": sum(len(item["changes"]) for item in items),
                        "reconstructed_checkpoints": sum(r["text"] is not None for item in items for r in item["checkpoints"])},
-            "unverified": ["independent-contemporaneous-consolidated-edition", "exact-days-inside-the-statutory-windows",
+            "unverified_commencement": [key for key, calendar in calendars.items()
+                                       if calendar["general"]["earliest"] != calendar["general"]["latest"]],
+            "unverified": ["independent-contemporaneous-consolidated-edition", "setting-order-manuscript-text",
                            "all-other-paragraphs-and-items-of-article-two", "legal-applicability-to-individual-cases",
                            "complete-citation-date-text"]}
 
@@ -346,17 +501,21 @@ def generate(report):
     actual = lean_list(sorted(report["reviewed_publications"]), lean_string)
     cert({"kind": "reviewed-enactment-inventory", "sources": report["expected_publications"]},
          f"{actual} = {expected}")
-    for calendar in report["commencement_sources"].values():
+    for _, calendar in sorted(report["commencement_sources"].items()):
         if "corroborated_general" not in calendar:
             continue
         refined = calendar["corroborated_general"]
-        day = date_key(refined["window"]["earliest"])
+        comparison = refined["comparison"]
+        day = date_key(comparison["day"])
         promulgated = date_key(refined["order"]["issued"])
+        checked = f"corroboratedDate {interval(refined['statutory_window'])} {promulgated} {day}"
+        if "companion_day" in comparison:
+            checked = f"(if {day} = {date_key(comparison['companion_day'])} then {checked} else none)"
         cert({"kind": "corroborating-commencement-within-statutory-window",
-              "order": refined["order"], "comparison": refined["comparison"], "source": calendar["source"]},
-             f"corroboratedDate {interval(refined['statutory_window'])} {promulgated} {day}"
-             f" = some {interval(refined['window'])}")
+              "order": refined["order"], "comparison": comparison, "source": calendar["source"]},
+             f"{checked} = some {interval(refined['window'])}")
     reviewed_scope = digest(report["reviewed_publications"])
+    reviewed_dates = digest(report["commencement_sources"])
     for item in report["items"]:
         initial = item["baseline"]
         changes = lean_list(item["changes"], review)
@@ -365,7 +524,7 @@ def generate(report):
             expected_text = f"some (some {lean_string(result['text'])})" if result["text"] is not None else "none"
             cert({"kind": result["status"], "day": result["day"], "coordinate": item["coordinate"], "changes": hashes,
                   "baseline_source": item["baseline_source"], "checkpoint_origin": initial["items_through_target"][-1],
-                  "source_scope_sha256": reviewed_scope},
+                  "source_scope_sha256": reviewed_scope, "commencement_sources_sha256": reviewed_dates},
                  f"scopedText {date_key(result['day'])} {interval(initial['window'])} {lean_string(initial['text'])}"
                  f" {changes} = {expected_text}")
     header = ("import JPVerify.FacilityText\nimport JPVerify.LinkedCommencement\n"

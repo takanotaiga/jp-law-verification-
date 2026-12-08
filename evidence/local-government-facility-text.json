@@ -22,11 +22,97 @@
       }
     },
     "0000045158": {
+      "corroborated_general": {
+        "comparison": {
+          "companion_day": "1952-09-01",
+          "day": "1952-09-01",
+          "judgment": {
+            "archive": "courts/16147.pdf",
+            "id": "16147",
+            "normalized_excerpt": "昭和二七年八月一五日、法一三八条の四の規定が新設され（同日に公布され、同年九月一日施行された。）、執行機関の附属機関の設置には法律又は条例の定めが必要となったが、",
+            "page": 11,
+            "sha256": "2876d6f118c4c768f54fbe41963bd64cc00c6f1af8d27453908284be3789d831",
+            "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-16147.pdf"
+          },
+          "law_number": "昭和二七年八月一五日政令第三四五号",
+          "original_insertion": [
+            {
+              "anchor": "CA00087",
+              "paragraph": 113,
+              "text": "第七章中「第一節」を「第二節」に改め、同章に第一節として次の一節を加える。"
+            },
+            {
+              "anchor": "CA00093",
+              "paragraph": 119,
+              "text": "第百三十八条の四　普通地方公共団体にその執行機関として普通地方公共団体の長の外、法律の定めるところにより、委員会又は委員を置く。"
+            },
+            {
+              "anchor": "CA00095",
+              "paragraph": 121,
+              "text": "普通地方公共団体は、法律又は条例の定めるところにより、執行機関の附属機関として自治紛争調停委員、審査会、審議会、調査会その他の調停、審査、諮問又は調査のための機関を置くことができる。但し、政令で定める執行機関については、この限りでない。"
+            }
+          ],
+          "sentence": {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この政令は、昭和二十七年九月一日から施行する。"
+          },
+          "separate_application": {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+            "text": "但し、第二百十条の六及び第二百十条の七の規定は、昭和二十七年度から適用する。"
+          },
+          "xml": {
+            "amendment": "令和八年政令第二百七十四号",
+            "archive": "api/historical-text/322CO0000000016_20261001_508CO0000000274.xml",
+            "date": "2026-10-01",
+            "law_number": "昭和二十二年政令第十六号",
+            "revision": "322CO0000000016_20261001_508CO0000000274",
+            "sha256": "0bc858611367600bfc111883c1668609cb9b293cbf5f88a74a425837a15b8011",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016_20261001_508CO0000000274?response_format=xml"
+          }
+        },
+        "order": {
+          "catalogue": {
+            "detail": {
+              "archive": "api/ndl-index/59e2802ead4dd7d42e6ad19d2e0b2aec137f1972c8816a7265b45b750ea78718.json",
+              "sha256": "186f7ebd94f786e9ed96f74959595b83b3890f144550aa44e5b57c1b01eb0d83",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000045159"
+            },
+            "history": {
+              "archive": "api/ndl-index/295dca03f3d8b20a1fc993d883d9a1bd5da7fba44b41902d0c2fcfe9c4ef6da0.json",
+              "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000045159"
+            },
+            "links": {
+              "archive": "api/ndl-index/33e93dd5c137c7a19a98e929d02701632dd711652c5acfcbefc23295e95f6561.json",
+              "sha256": "9f9f38eab808887d4f2461cf54d418153082a40925ba689bd6015096dbf35bdd",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000045159"
+            }
+          },
+          "id": "0000045159",
+          "issued": "1952-08-15",
+          "manifest": {
+            "archive": "national-archives/682796.json",
+            "image_content_checked": false,
+            "sha256": "f387384c83071f575c2a538041a02f9c4cbf487c1771902626352f05865c8471",
+            "title": "地方自治法の一部を改正する法律の施行期日を定める政令・御署名原本・昭和二十七年・政令第三四四号",
+            "url": "https://www.digital.archives.go.jp/api/iiif/682796/manifest.json",
+            "viewer": "https://www.digital.archives.go.jp/file/682796"
+          }
+        },
+        "statutory_window": {
+          "earliest": "1952-08-15",
+          "kind": "statutory-deadline",
+          "latest": "1952-11-15"
+        },
+        "window": {
+          "earliest": "1952-09-01",
+          "latest": "1952-09-01"
+        }
+      },
       "exceptions": [],
       "general": {
-        "earliest": "1952-08-15",
-        "kind": "statutory-deadline",
-        "latest": "1952-11-15"
+        "earliest": "1952-09-01",
+        "latest": "1952-09-01"
       },
       "marker": {
         "anchor": "DA00869",
@@ -43,6 +129,7 @@
     "0000048771": {
       "corroborated_general": {
         "comparison": {
+          "day": "1956-09-01",
           "law_number": "昭和三一年七月三一日政令第二五三号",
           "sentence": {
             "path": "/Law[1]/LawBody[1]/SupplProvision[19]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
@@ -116,11 +203,75 @@
       }
     },
     "0000054981": {
+      "corroborated_general": {
+        "comparison": {
+          "companion_day": "1963-08-01",
+          "day": "1963-08-01",
+          "notice": {
+            "anchor": "e000000012",
+            "archive": "mhlw/00ta4203.html",
+            "id": "00ta4203",
+            "sha256": "ce18bd3215381102233e63ae1f37f394821fbb84422a2b6ae52027cb2cbc266b",
+            "text": "老人福祉法は、昭和三八年七月一一日法律第一三三号をもつて公布され、これに伴う老人福祉法の施行期日を定める政令(昭和三八年政令第二四六号)老人福祉法施行令(昭和三八年政令第二四七号)及び老人福祉法施行規則(昭和三八年厚生省令第二八号)も、それぞれ制定公布され、昭和三八年八月一日から施行されることとなつたが、老人福祉施策は、今後の老齢人口の増加のすう勢にかんがみても、益々その重要性が高まるものであり、国民のこの問題に対する関心も極めて大きいので、特に次の事項に留意して、この法律の施行に関する諸般の体制をすみやかに確立し、所要の事務処理を的確に行なうとともに、市町村その他関係機関等に対しその周知徹底を図り、この法律の目的達成に遺憾のないようにいたされたく、命によつて通達する。",
+            "url": "https://www.mhlw.go.jp/web/t_doc?dataId=00ta4203&dataType=1&pageNo=1"
+          },
+          "sentence": {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この政令は、昭和三十八年八月一日から施行し、この政令による改正後の公職選挙法施行令（昭和二十五年政令第八十九号）の規定は、この政令の施行の日から起算して三箇月を経過した日後にその期日が公示され、又は告示される選挙から適用する。"
+          },
+          "xml": {
+            "amendment": "令和八年政令第六十号",
+            "archive": "api/historical-text/338CO0000000247_20260401_508CO0000000060.xml",
+            "date": "2026-04-01",
+            "law_number": "昭和三十八年政令第二百四十七号",
+            "revision": "338CO0000000247_20260401_508CO0000000060",
+            "sha256": "427a97288e5f6f8170f97cd90cd057fc2816054d2a37c11cd472a81a48276eab",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/338CO0000000247_20260401_508CO0000000060?response_format=xml"
+          }
+        },
+        "order": {
+          "catalogue": {
+            "detail": {
+              "archive": "api/ndl-index/dba1b3df8cbbab412163c533cb6261156a6746f086a421ab3320f133b6e26220.json",
+              "sha256": "291a66d770391076de5a90cc572dfcb7e0b9cb6a4bddcb31d0c005790ec07e9b",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000054982"
+            },
+            "history": {
+              "archive": "api/ndl-index/07fddc283ef56c9f568b632a47a681f0bfc88c10d9e7fdbbfebad10e4477d188.json",
+              "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000054982"
+            },
+            "links": {
+              "archive": "api/ndl-index/90340928788606cf4afc24c91548cf4b2999fbde5e257ff471f4334b95360dd5.json",
+              "sha256": "43a902e6420cf0dfe42dce038fff7fea308185e4b095b5e4f29770c63e926b5d",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000054982"
+            }
+          },
+          "id": "0000054982",
+          "issued": "1963-07-11",
+          "manifest": {
+            "archive": "national-archives/683135.json",
+            "image_content_checked": false,
+            "sha256": "1b5ea0829db280d425da661e967f53ec730670898510db207b0fe95e26375854",
+            "title": "老人福祉法の施行期日を定める政令・御署名原本・昭和三十八年・第十巻・政令第二四六号",
+            "url": "https://www.digital.archives.go.jp/api/iiif/683135/manifest.json",
+            "viewer": "https://www.digital.archives.go.jp/file/683135"
+          }
+        },
+        "statutory_window": {
+          "earliest": "1963-07-11",
+          "kind": "statutory-deadline",
+          "latest": "1963-08-11"
+        },
+        "window": {
+          "earliest": "1963-08-01",
+          "latest": "1963-08-01"
+        }
+      },
       "exceptions": [],
       "general": {
-        "earliest": "1963-07-11",
-        "kind": "statutory-deadline",
-        "latest": "1963-08-11"
+        "earliest": "1963-08-01",
+        "latest": "1963-08-01"
       },
       "marker": {
         "anchor": "DA00133",
@@ -136,7 +287,7 @@
     }
   },
   "counts": {
-    "reconstructed_checkpoints": 16,
+    "reconstructed_checkpoints": 22,
     "replayed_item_changes": 6,
     "reviewed_publications": 68,
     "reviewed_sections": 73
@@ -224,7 +375,7 @@
   "inputs": {
     "historical": "6a8b3ab1636ff14c606d0fcddc311fc9b02ac2b016c8d86971fd6e8c4ed6ee6d",
     "phases": "7eecd73a4ee57d7aa576fd5f164f5e468c0e144e3ae2d0ec1c30f6b106010402",
-    "review": "e9fc9b09cd795893808c14830a0dcb95ff1f82f5d65412d5e11b9ce8550206aa"
+    "review": "4164cfa5f658264928182176f80cfcd6f5cd67d230ff45dc5166bc69b4fc4819"
   },
   "items": [
     {
@@ -313,9 +464,8 @@
             "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520815306.htm"
           },
           "window": {
-            "earliest": "1952-08-15",
-            "kind": "statutory-deadline",
-            "latest": "1952-11-15"
+            "earliest": "1952-09-01",
+            "latest": "1952-09-01"
           }
         },
         {
@@ -339,9 +489,8 @@
             "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04319630711133.htm"
           },
           "window": {
-            "earliest": "1963-07-11",
-            "kind": "statutory-deadline",
-            "latest": "1963-08-11"
+            "earliest": "1963-08-01",
+            "latest": "1963-08-01"
           }
         },
         {
@@ -365,9 +514,8 @@
             "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04319630711133.htm"
           },
           "window": {
-            "earliest": "1963-07-11",
-            "kind": "statutory-deadline",
-            "latest": "1963-08-11"
+            "earliest": "1963-08-01",
+            "latest": "1963-08-01"
           }
         },
         {
@@ -408,9 +556,14 @@
           "text": "病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、質屋、授産場、託児所、養老院、慈善院、少年教護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
         },
         {
+          "day": "1952-08-31",
+          "status": "replayed-from-reviewed-publications",
+          "text": "病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、質屋、授産場、託児所、養老院、慈善院、少年教護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
+        },
+        {
           "day": "1952-09-01",
-          "status": "inside-statutory-window",
-          "text": null
+          "status": "replayed-from-reviewed-publications",
+          "text": "病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、公益質屋、授産施設、養老施設、救護施設等の保護施設、保育所、養護施設、教護院等の児童福祉施設、身体障害者更生援護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
         },
         {
           "day": "1952-11-15",
@@ -438,9 +591,14 @@
           "text": "病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、公益質屋、授産施設、養老施設、救護施設等の保護施設、保育所、養護施設、教護院等の児童福祉施設、身体障害者更生援護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
         },
         {
+          "day": "1963-07-31",
+          "status": "replayed-from-reviewed-publications",
+          "text": "病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、公益質屋、授産施設、養老施設、救護施設等の保護施設、保育所、養護施設、教護院等の児童福祉施設、身体障害者更生援護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
+        },
+        {
           "day": "1963-08-01",
-          "status": "inside-statutory-window",
-          "text": null
+          "status": "replayed-from-reviewed-publications",
+          "text": "病院、隔離病舎、療養所、消毒所、産院、住宅、宿泊所、食堂、浴場、共同便所、公益質屋、授産施設、救護施設等の保護施設、保育所、養護施設、教護院等の児童福祉施設、老人ホーム等の老人福祉施設、身体障害者更生援護施設、留置場、屠場、じんかい処理場、汚物処理場、火葬場、墓地その他の保健衛生、社会福祉等に関する営造物を設置し若しくは管理し、又はこれらを使用する権利を規制すること。"
         },
         {
           "day": "1963-08-11",
@@ -539,9 +697,8 @@
             "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04319630711133.htm"
           },
           "window": {
-            "earliest": "1963-07-11",
-            "kind": "statutory-deadline",
-            "latest": "1963-08-11"
+            "earliest": "1963-08-01",
+            "latest": "1963-08-01"
           }
         },
         {
@@ -582,6 +739,11 @@
           "text": null
         },
         {
+          "day": "1952-08-31",
+          "status": "before-tracked-lineage",
+          "text": null
+        },
+        {
           "day": "1952-09-01",
           "status": "before-tracked-lineage",
           "text": null
@@ -612,9 +774,14 @@
           "text": "高等学校、盲学校、ろう学校、養護学校、研究所、試験場、図書館、博物館、体育館、美術館、物品陳列所、病院及び療養所その他の保健医療施設、授産施設、養老施設その他の社会福祉施設、労働会館その他の労働福祉施設、運動場等の営造物の設置及び管理、文化財の保護及び管理、生活困窮者及び身体障害者の保護、罹災者の救護、土地区画整理事業の実施、農林水産業及び中小企業その他の産業の指導及び振興、特産物の保護奨励に関する事務等で一般の市町村が処理することが不適当であると認められる程度の規模の事務に関すること。"
         },
         {
+          "day": "1963-07-31",
+          "status": "replayed-from-reviewed-publications",
+          "text": "高等学校、盲学校、ろう学校、養護学校、研究所、試験場、図書館、博物館、体育館、美術館、物品陳列所、病院及び療養所その他の保健医療施設、授産施設、養老施設その他の社会福祉施設、労働会館その他の労働福祉施設、運動場等の営造物の設置及び管理、文化財の保護及び管理、生活困窮者及び身体障害者の保護、罹災者の救護、土地区画整理事業の実施、農林水産業及び中小企業その他の産業の指導及び振興、特産物の保護奨励に関する事務等で一般の市町村が処理することが不適当であると認められる程度の規模の事務に関すること。"
+        },
+        {
           "day": "1963-08-01",
-          "status": "inside-statutory-window",
-          "text": null
+          "status": "replayed-from-reviewed-publications",
+          "text": "高等学校、盲学校、ろう学校、養護学校、研究所、試験場、図書館、博物館、体育館、美術館、物品陳列所、病院及び療養所その他の保健医療施設、授産施設、老人ホームその他の社会福祉施設、労働会館その他の労働福祉施設、運動場等の営造物の設置及び管理、文化財の保護及び管理、生活困窮者及び身体障害者の保護、罹災者の救護、土地区画整理事業の実施、農林水産業及び中小企業その他の産業の指導及び振興、特産物の保護奨励に関する事務等で一般の市町村が処理することが不適当であると認められる程度の規模の事務に関すること。"
         },
         {
           "day": "1963-08-11",
@@ -4406,9 +4573,10 @@
   },
   "unverified": [
     "independent-contemporaneous-consolidated-edition",
-    "exact-days-inside-the-statutory-windows",
+    "setting-order-manuscript-text",
     "all-other-paragraphs-and-items-of-article-two",
     "legal-applicability-to-individual-cases",
     "complete-citation-date-text"
-  ]
+  ],
+  "unverified_commencement": []
 }

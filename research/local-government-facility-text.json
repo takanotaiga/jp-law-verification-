@@ -41,12 +41,14 @@
   "checkpoints": [
     "1948-08-01",
     "1952-08-14",
+    "1952-08-31",
     "1952-09-01",
     "1952-11-15",
     "1956-07-01",
     "1956-09-01",
     "1956-09-12",
     "1963-06-08",
+    "1963-07-31",
     "1963-08-01",
     "1963-08-11",
     "1964-03-31",
@@ -55,12 +57,47 @@
   "earlier_change": {
     "id": "0000045158",
     "operation": "CA00011",
-    "schedule": "DA00870"
+    "schedule": "DA00870",
+    "witnessed_general": {
+      "chapter_insertion": "CA00087",
+      "comparison": {
+        "revision": "322CO0000000016_20261001_508CO0000000274",
+        "sha256": "0bc858611367600bfc111883c1668609cb9b293cbf5f88a74a425837a15b8011"
+      },
+      "court": {
+        "id": "16147",
+        "page": 11,
+        "sha256": "2876d6f118c4c768f54fbe41963bd64cc00c6f1af8d27453908284be3789d831"
+      },
+      "new_article": "CA00093",
+      "new_paragraph": "CA00095",
+      "order": {
+        "id": "0000045159",
+        "law_number": "昭和27年政令第344号",
+        "manifest_sha256": "f387384c83071f575c2a538041a02f9c4cbf487c1771902626352f05865c8471"
+      }
+    }
   },
   "elderly_change": {
     "id": "0000054981",
     "operation": "DA00145",
-    "schedule": "DA00135"
+    "schedule": "DA00135",
+    "witnessed_general": {
+      "comparison": {
+        "revision": "338CO0000000247_20260401_508CO0000000060",
+        "sha256": "427a97288e5f6f8170f97cd90cd057fc2816054d2a37c11cd472a81a48276eab"
+      },
+      "notice": {
+        "anchor": "e000000012",
+        "id": "00ta4203",
+        "sha256": "ce18bd3215381102233e63ae1f37f394821fbb84422a2b6ae52027cb2cbc266b"
+      },
+      "order": {
+        "id": "0000054982",
+        "law_number": "昭和38年政令第246号",
+        "manifest_sha256": "1b5ea0829db280d425da661e967f53ec730670898510db207b0fe95e26375854"
+      }
+    }
   },
   "from": "1948-07-20",
   "global_reviews": [
