@@ -11,7 +11,8 @@
     "historical-real-property-replay.json": "c6bd66995a0c6f853aab4d33cba58dff7034df20864774868d22b5ea84d31e36",
     "historical-secured-bonds-comparison.json": "7e01c866db768ef872133c99d0b2739e1b76cfcc1fc47ed11e51fa9b8e2787aa",
     "historical-trust-and-corporations-replay.json": "eb5e829d7685e48813222696d384dd9b7ce5fb74d0339118d53925fd56e151be",
-    "local-government-history.json": "d4985fa86da7c1e1ddebc1568d61fff2975c44161ec33580e37b4fce9728bf63"
+    "local-government-history.json": "6a8b3ab1636ff14c606d0fcddc311fc9b02ac2b016c8d86971fd6e8c4ed6ee6d",
+    "local-government-transition.json": "082c494df1eb27c4aa24b2912bd74e2823ef93a60475446a56059f2a954ffa65"
   },
   "reconstructed": 25,
   "records": [
@@ -269,6 +270,7 @@
       },
       "law": "322AC0000000067",
       "legal_applicability": "unverified",
+      "supplementary_transition_evidence": "local-government-transition.json",
       "supporting_evidence": "local-government-history.json",
       "text_status": "unverified",
       "title": "地方自治法"
@@ -298,6 +300,7 @@
       },
       "law": "322AC0000000067",
       "legal_applicability": "unverified",
+      "supplementary_transition_evidence": "local-government-transition.json",
       "supporting_evidence": "local-government-history.json",
       "text_status": "unverified",
       "title": "地方自治法"

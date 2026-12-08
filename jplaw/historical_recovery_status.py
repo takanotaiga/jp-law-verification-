@@ -22,6 +22,7 @@ RECOVERIES = {
     "civil-modernization-replay": "whole-article-reconstructed-from-reviewed-replacement",
 }
 LOCAL_ARCHIVE = "local-government-history.json"
+LOCAL_TRANSITIONS = "local-government-transition.json"
 
 
 def citation_key(law, citation):
@@ -69,6 +70,15 @@ def reconcile(directory):
         raise ValueError("Unmatched or duplicated Local Autonomy Act archive citation")
     for key in observed:
         references[key]["supporting_evidence"] = LOCAL_ARCHIVE
+    transitions = read(LOCAL_TRANSITIONS)
+    item_evidence = transitions["selected_deferred_amendment"]
+    relevant = [key for key, ref in observed.items() if ref["address"] == ["252_19", "1", ""]]
+    if (transitions["law"] != LOCAL_GOVERNMENT or transitions["legal_applicability"] != "unverified"
+            or transitions["remaining_coverage"]["whole_citation_date_text_recovery"] != "unverified"
+            or item_evidence["citations"] != sorted(observed[key]["asof"] for key in relevant)):
+        raise ValueError("Local Autonomy Act transition data differs from the unresolved citation scope")
+    for key in relevant:
+        references[key]["supplementary_transition_evidence"] = LOCAL_TRANSITIONS
     records = [references[key] for key in sorted(references)]
     pending = [row for row in records if row["text_status"] == "unverified"]
     return {"inputs": inputs, "cohort_count": len(records), "reconstructed": len(records) - len(pending),

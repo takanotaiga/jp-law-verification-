@@ -1,0 +1,273 @@
+{
+  "bindings": {
+    "030be19febdeab85685550dade9177885548378924d95202b57552c79f6f53ec": {
+      "id": "0000142058",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "indirect-scope",
+      "sha256": "607f1e440da86b815fd720c6f304d853bd2bdfaffda868de14897da42903edef"
+    },
+    "0a404d83518eb0bbf52563ced1743ee854b599ff4219a1af4131b37d6c451797": {
+      "id": "0000139280",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "f0e808515f61bcdb337239025c6666b2b014cdfe4f8c79daff965fac8c8c499b"
+    },
+    "1bd215c0be08d1c5c698100fb277916f45f0c5b12cdd19e5f0dc9f44b22944a7": {
+      "id": "0000136778",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "0229757ba1de6eaa44267b46909396ba05eab655128c6e187367ffb1a6e10976"
+    },
+    "3979516567a08a824a4f67aa581bd9dd3e1a0ce8f3f3a37eadf7d1f9500d8895": {
+      "comparator": "322AC0000000067_20170401_427AC0000000050",
+      "kind": "2014-reform-division-separation",
+      "operation_anchors": [
+        "CA00021",
+        "CA00031",
+        "CA00034",
+        "CA00050",
+        "CA00054",
+        "CA00123"
+      ],
+      "sha256": "acfef44ede37e30dfb87bf1aba43ca28a5eb06e412f2ab0f5b611886ba33774f"
+    },
+    "3e9c459c2e3c4e25bab616f6b4036912d2f5e99b7ab38f9c3690da37effe5af7": {
+      "id": "0000136372",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "79f9258359417d8ee4980427a7c59734ff17d3be79526d2f056d7b9d4d83d980"
+    },
+    "47127dfebf78cffe836433dbb805b48fcf65adf304fa5daf39e0d16084c9796e": {
+      "id": "0000140726",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "indirect-scope",
+      "sha256": "e816a0f8d583febecb41f4ac7c53e4d1a38ede30004ed7e278b69399eb32bb51"
+    },
+    "64fe90ce05cffc5a70a70b2f870bde65a687f235bcccccbecbf4309c043662bf": {
+      "id": "0000140796",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "665dcd3af43472eddc8063a674bb24378237317ea289bc45bdc4646727ae564d"
+    },
+    "6b83de1029982a7093fa8f6b21bf9497ea01d1e66bab6b30a96ee5d9bd5dd83c": {
+      "item": "11_2",
+      "kind": "edition-agrees-with-isolated-insertion",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "revision": "322AC0000000067_20170401_428AC0000000039",
+      "scope_anchor": "DA00211",
+      "source_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b",
+      "xml_sha256": "e751a864eff3e6c7264928e4766881552c52eef38a43d6bdbb8cf11810dfbef3"
+    },
+    "7bdf2bb3656d661288c33ca30e91a767b212e9a3f238a6da8f764686c1263f5e": {
+      "id": "0000136796",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "indirect-scope",
+      "sha256": "ce327b724c84ff9aaf0bd7d0d17d1ffa13e5568954f5d9b3ef8a378bee351273"
+    },
+    "8381e51864b7a25548f02577f5c6d438d725f4ac35576f78c2846ec908ef390e": {
+      "item": "11_2",
+      "kind": "edition-agrees-with-isolated-insertion",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "revision": "322AC0000000067_20170401_427AC0000000050",
+      "scope_anchor": "DA00211",
+      "source_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b",
+      "xml_sha256": "4019cf472a5c422124cd71401a2d58ab69c9b3812d86a4ee0ff6ac5281029946"
+    },
+    "8846bc70e4ff61348bce5ca67a2f2e5e282d325b7ae184e9461a6c35b92eb481": {
+      "id": "0000138957",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "cc598a46b7b884f1da0c6b7d18779a7a4a3ec069e923f620ce4457da6a7987a0"
+    },
+    "902d90a95b6b423b608e24fee9da9b256708b8947bbcab8ff4707064e4448db4": {
+      "id": "0000139440",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "aa571998caa4c2c6434fd99a3f32c44a4c2996a9fc403dd3061dd4e0944c7ff1"
+    },
+    "9375fc047ffa25e7022e0cfaa75f2848a3746a91f611ea761d050cde458037a7": {
+      "item": "11_2",
+      "kind": "edition-agrees-with-isolated-insertion",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/Item[18]/ItemSentence[1]/Sentence[1]",
+      "revision": "322AC0000000067_20180401_429AC0000000060",
+      "scope_anchor": "DA00211",
+      "source_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b",
+      "xml_sha256": "79f883b27fd36b62c4102e01df59aae97c1f6173fea1083736433822186a25c3"
+    },
+    "9639b5c467125fb3999ff309ea38d9c7087db9f69c4eb5f4cefb9d4f6442a75e": {
+      "id": "0000136304",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "d524828889167a8067310a1b5d8d8300dfb05abc88ac94d8da6ae94e1fda601d"
+    },
+    "96a08d7ecd1214807cb02661ab1b8b6bbf4f33f5ab9ad0be053ba20efc87008f": {
+      "date": "2015-04-01",
+      "item": "11_2",
+      "kind": "citation-after-general-date-before-item-commencement",
+      "scope_anchor": "DA00211",
+      "source_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b"
+    },
+    "9f2f8dbe40807d30fc63c9959acb41ddecc5ae658e6c0c69f5a2688671a9a44a": {
+      "carrier": "0000140879",
+      "insertion_anchor": "DA00277",
+      "insertion_sha256": "b2a53867c67012f183b2dcff016e1a37734ad9af8f689135b093659d0c4923f6",
+      "kind": "carrier-promulgation-before-cutoff-insertion-after-cutoff"
+    },
+    "a2f75cf180ff88517b56e9eaf1a0f50959eaca8d661607445a1f113322d6acda": {
+      "id": "0000139726",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "b4705d36e8c8a1d0e8d78d91121a6fa8210e5053dc16d2ec905e360b6d82d570"
+    },
+    "a4425f7fd0918ea1a1f1b421d05cefe9ffbc97e96688dbb4981fcf8eb60d9dee": {
+      "item": "11_2",
+      "kind": "edition-agrees-with-isolated-insertion",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]/Item[18]/ItemSentence[1]/Sentence[1]",
+      "revision": "322AC0000000067_20180401_426AC0000000050",
+      "scope_anchor": "DA00211",
+      "source_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b",
+      "xml_sha256": "5ed9c31b614349db69de3cb4a06fc62cc2f83b9e07e47b4910205c58eaaf2c5b"
+    },
+    "a4e728effa75a46999215989dd9600f261eea32de2094a75a4989924fa80247f": {
+      "id": "0000138857",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "cbef456478f76db05fe52b78f8991e6c8365f32bc87238f9315e9c0a3f100367"
+    },
+    "a56c4b63e0e1a024079667a5163c239aa991bf12a44cf44af05069bb3aa1a9a3": {
+      "id": "0000136120",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "65b8265107b42f6336084129c908f614d9cf62976d3a4c75f3e78ad405dedafc"
+    },
+    "abca5276c34191743971831d9c393a91e630f3c34302d84b40391e08518f8abe": {
+      "date": "2015-04-01",
+      "item": "11_2",
+      "kind": "insert-directive-pending",
+      "scope_anchor": "DA00211",
+      "source_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b"
+    },
+    "ac2a0f11d1e70a8f46e067a27787d7c5d038f6ce84d037b21e914803e0eb9c51": {
+      "interval": [
+        "2015-04-01",
+        "2017-04-01"
+      ],
+      "kind": "complete-promulgation-window",
+      "law": "322AC0000000067",
+      "records": 22
+    },
+    "acb72dcd0da3155e6a55e0d2f9678b1937b7c52489e2b881b47467a1eb07ebe1": {
+      "kind": "2014-reform-scope-separation",
+      "projection": "main",
+      "sha256": "acfef44ede37e30dfb87bf1aba43ca28a5eb06e412f2ab0f5b611886ba33774f"
+    },
+    "aeef12ff8e9cacab3b50452e144a4c3102fb7eb83550eeb0db7373ba0ad8c1e5": {
+      "id": "0000136200",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "4dbcc64df8f11a4c4515309cdc89072551aa93ff2856df3c0080ecf7ce7cb73a"
+    },
+    "b718763d70558b8bd8550b3b0bf1dcd86e76f159ea4225b65a91b094fe937f5a": {
+      "item": "11_2",
+      "kind": "edition-agrees-with-isolated-insertion",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "revision": "322AC0000000067_20180331_428AC0000000108",
+      "scope_anchor": "DA00211",
+      "source_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b",
+      "xml_sha256": "5737ad4ab1e792e783efa7b59c47cc6ca8739d0dfb51c21f2a1f3de6d0c80433"
+    },
+    "c080a195242abdc70d977923a0aae76ceaa471f0b5a8f4de09fbd41d7f038612": {
+      "item": "11_2",
+      "kind": "edition-agrees-with-isolated-insertion",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "revision": "322AC0000000067_20170401_429AC0000000004",
+      "scope_anchor": "DA00211",
+      "source_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b",
+      "xml_sha256": "900d49d477c62b3250b069f58a604a39482fc4f9b9d227f8050b664e7f3f0449"
+    },
+    "c23f9d491fbcf621ef85b3352eb0f7e853c7baf0ec6fbdc08f0405ff0d8a9118": {
+      "id": "0000140823",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "9d1bc987a83285a69213fb068f5c2429ee86e5a45eee3197e72099fa318fc948"
+    },
+    "ca72c4d78273b2538491ae5205f7e4796bbab3c6cd860eed698295f3580e843f": {
+      "id": "0000141983",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "7f48ca553345ecd24196c704b817063fb9c28f16f58f5e49cb28844591d92daf"
+    },
+    "cac528e3de9675950850a05f5034399953cec1696e556441806e35c0ded2bf74": {
+      "kind": "2014-reform-scope-separation",
+      "projection": "education-indirect",
+      "sha256": "13f95763f7e7654d847bd19cdc3e2d27b7fe86439c2ea7b5aec87f8d5347d53a"
+    },
+    "d050550bcc62e79e9a82b4b5ecadc31c907fef0d1e900f9e8eab370cac69902b": {
+      "item": "11_2",
+      "kind": "edition-agrees-with-isolated-insertion",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "revision": "322AC0000000067_20170401_428AC0000000021",
+      "scope_anchor": "DA00211",
+      "source_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b",
+      "xml_sha256": "8cb0646101272001175e160a76b2a9eced62322ea8442d6dddb063b59aa9265a"
+    },
+    "d37cab448fe950c62d4d33ffcd1e6df24c7b0616f86ef63a71285ba3f014595d": {
+      "id": "0000136345",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "1e4cedcb7454c99cee03e360c70d4a442bae438d690ca83f26819dda21e54ff8"
+    },
+    "dbd04c25e63db56715af57a2c1e58c03b8d135ebf03d0d23bde83c3938d13732": {
+      "kind": "2014-reform-scope-separation",
+      "projection": "education-direct",
+      "sha256": "13f95763f7e7654d847bd19cdc3e2d27b7fe86439c2ea7b5aec87f8d5347d53a"
+    },
+    "de9f28942e826ad14e7e4b028c4375c712b6ad32adb07712728e69f0cfbf1d53": {
+      "date": "2016-04-01",
+      "item": "11_2",
+      "kind": "insert-directive-pending",
+      "scope_anchor": "DA00211",
+      "source_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b"
+    },
+    "e7d8064930637144324aac441e134a56eed229ace458a7d9ca5a7c89f3f32a7d": {
+      "id": "0000137929",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "43d6d4b66b5a2c992481a90b2b8e47837cff14d363fa9b81fd1389895d0e82fc"
+    },
+    "f134ff5fae33d492450f3749b701e56362ba3c111f83fffffa25cd36a743a2f5": {
+      "id": "0000140879",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "later-inserted-annex",
+      "sha256": "96e3b19ba93792712d81032351d43e59717c8dc969ebf744a53be94ccae16f88"
+    },
+    "f40c59b5d93de34392f677253886f97f956a3ddd2bf76fe3d01252f15e7472dc": {
+      "id": "0000139519",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "0d3ea5b844408773d4d5b6c4a660a9d24bf36659d5f4bdaedef189dae272c9ac"
+    },
+    "f8557a3dab4b1db9049958ed7cd6e6aeeb608f0b8bb1198352b67af56997f05e": {
+      "id": "0000138956",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "fadc8c601fa1524aac58e59d0db8e30d4e8a591026471e724f7a6a664eb53c33"
+    },
+    "fb5b765ca1bf2babd00ac4f4961b7d578877777909c5eb668c1496cdb66e9fc6": {
+      "id": "0000139006",
+      "kind": "scope-separate-from-watched-articles",
+      "projection": "direct-scope",
+      "sha256": "89d8999ac5725d9029cc85b0e5bf480ee3f1c7b09d14fe22759b9741de33ff97"
+    },
+    "fc7c796d2e3f2706561d73a4be0c5ad6f1b19190855b7699c037d85d181fc8bd": {
+      "date": "2016-04-01",
+      "item": "11_2",
+      "kind": "citation-after-general-date-before-item-commencement",
+      "scope_anchor": "DA00211",
+      "source_sha256": "d3cdec9ab2e4a99ed5d3763db86473506fe45be61678313f19a1d829af5bd06b"
+    }
+  },
+  "lean_sha256": "f3572469d1f205b3141471d114e8f8cafc0367899ca1ab1a675ea91b88650dd0",
+  "namespace": "JPVerify.LocalGovernmentTransitionCertificates",
+  "report_sha256": "082c494df1eb27c4aa24b2912bd74e2823ef93a60475446a56059f2a954ffa65"
+}

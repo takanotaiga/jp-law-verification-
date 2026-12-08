@@ -137,6 +137,9 @@ def scan(paragraphs, relation, title):
     blocks, entries = [], []
     for index, (anchor, text) in enumerate(paragraphs):
         opening = opening_kind(text, paragraphs[index - 1][1] if index else "")
+        if (not opening and blocks and blocks[-1]["next"] == [anchor, text]
+                and SHORT_OPENING.fullmatch(text)):
+            opening = "adjacent-same-target"
         if opening:
             stop = next((j for j in range(index + 1, len(paragraphs))
                          if TOP_LEVEL.match(paragraphs[j][1]) or HEADING.fullmatch(paragraphs[j][1])), len(paragraphs))
