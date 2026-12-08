@@ -14,6 +14,7 @@ import zipfile
 
 from jplaw.audit import independent
 from jplaw.cite import Titles, citations, key, legal_address_node, number
+from jplaw.crossref_asof import evaluate as evaluate_asof
 from jplaw.crossref_asof_audit import address_paths
 from jplaw.history_audit import audit as audit_history
 from jplaw.history_crossrefs import compare_reports
@@ -52,6 +53,23 @@ class AcquisitionTests(unittest.TestCase):
 
 
 class HistoricalEditionTests(unittest.TestCase):
+    def test_single_edition_evaluation_preserves_api_disagreement(self):
+        civil = "129AC0000000089"
+        ref = {"law_candidates": [civil], "asof": "2023-04-01",
+               "revision": "src", "source_sha256": "src-hash", "path": "src-path",
+               "span": [0, 1], "quote": "一", "address": ["1", "", ""]}
+        single = {**ref, "targets": [{"revision": "local", "status": "body-unavailable"}]}
+        tied = {**ref, "targets": [{"revision": "local", "status": "body-unavailable"},
+                                    {"revision": "official", "status": "address-present"}]}
+        response = {"revision": "official", "sha256": "digest", "url": "url",
+                    "main_provision": "main",
+                    "addresses": [{"article": "1", "paragraph": "", "paths": ["path"]}]}
+        with patch("jplaw.crossref_asof.probe", return_value=[response]):
+            report = evaluate_asof(Path("data"), {"references": [single, tied]}, 1, 1, "single")
+        self.assertEqual(report["citations_checked"], 1)
+        self.assertEqual(report["edition_in_catalog"], 0)
+        self.assertEqual(report["address_statuses"], {"address-present": 1})
+
     def test_asof_audit_excludes_hidden_and_table_local_addresses(self):
         main = "/Law[1]/LawBody[1]/MainProvision[1]"
         article = main + "/Article[1]"
@@ -185,12 +203,18 @@ class GrammarTests(unittest.TestCase):
                      "Build Lean and activate the pinned toolchain")
 class ProofTests(unittest.TestCase):
     def test_historical_report_certificates_replay(self):
-        manifest = json.loads(Path("evidence/historical-crossrefs-certificates.json").read_bytes())
-        source = Path("evidence/cases/HistoricalCitationTargets.lean")
-        self.assertEqual(digest(source), manifest["certificate_sha256"])
-        self.assertEqual(len(manifest["bindings"]), manifest["certificates"])
-        success, output = check(source, manifest["bindings"])
-        self.assertTrue(success, output)
+        suites = [
+            ("historical-crossrefs-certificates.json", "HistoricalCitationTargets.lean"),
+            ("historical-single-candidate-certificates.json", "HistoricalSingleCandidateTargets.lean"),
+        ]
+        for metadata, filename in suites:
+            with self.subTest(filename=filename):
+                manifest = json.loads((Path("evidence") / metadata).read_bytes())
+                source = Path("evidence/cases") / filename
+                self.assertEqual(digest(source), manifest["certificate_sha256"])
+                self.assertEqual(len(manifest["bindings"]), manifest["certificates"])
+                success, output = check(source, manifest["bindings"])
+                self.assertTrue(success, output)
 
     def test_historical_target_certificate_rejects_wrong_witness(self):
         with tempfile.TemporaryDirectory() as folder:

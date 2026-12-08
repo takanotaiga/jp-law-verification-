@@ -141,3 +141,9 @@ e-Gov の民法時点指定本文では、2023年3月31日版に第918条第2項
 独立した再検査は `JPLAW_INTEGRATION=1 make check`。再生成は、優先取得後の比較用レポートの元JSONを使って `python -m jplaw.crossref_proof --report evidence/historical-crossrefs-asof-full.json --baseline data/historical-cross-references-after-priority.json --lean-output evidence/cases/HistoricalCitationTargets.lean --output evidence/historical-crossrefs-certificates.json`。 [証明書](evidence/cases/HistoricalCitationTargets.lean) · [原文対応](evidence/historical-crossrefs-certificates.json)
 
 証明書の再検査を含む統合テスト22件が通過した。
+
+## 履歴から一意に選ばれる版の標本評価
+
+時点指定 API に対応する単一候補1,768組から、乱数種781で64組を抽出した。API が返した版は84引用すべてで履歴上の唯一の候補と一致し、対象条項が存在した。うち58引用は照会前に該当版の本文がローカルで未取得だった。下限より前の31引用と、標本外の組はこの評価に含まれない。64応答と84引用・対象パスの独立監査、および84件の Lean 証明書の再検査が通過した。テストは23件。個別事案への適用は未検証。
+
+再現は `python -m jplaw.crossref_asof --edition-count single --sample-size 64 --seed 781 --report data/historical-cross-references-after-priority.json --output evidence/historical-crossrefs-asof-single-sample.json`。監査と証明生成は同じ標本レポートを `jplaw.crossref_asof_audit` と `jplaw.crossref_proof` に渡す。 [標本](evidence/historical-crossrefs-asof-single-sample.json) · [監査](evidence/historical-crossrefs-asof-single-audit.json) · [証明書](evidence/cases/HistoricalSingleCandidateTargets.lean)

@@ -1,4 +1,4 @@
-"""Compare ambiguous catalog editions with the official as-of endpoint."""
+"""Compare history-derived editions with the official as-of endpoint."""
 import argparse
 from collections import Counter, defaultdict
 from concurrent.futures import ThreadPoolExecutor
@@ -15,11 +15,13 @@ from .source import LAW_ID, json_bytes, write_atomic
 ASOF_MINIMUM = date(2017, 4, 1)
 
 
-def evaluate(root, report, sample_size, seed):
+def evaluate(root, report, sample_size, seed, edition_count="multiple"):
     groups = defaultdict(list)
     unsupported_dates = 0
     for row in report["references"]:
-        if len(row["law_candidates"]) != 1 or len(row["targets"]) < 2:
+        size = len(row["targets"])
+        eligible_count = size == 1 if edition_count == "single" else size > 1
+        if len(row["law_candidates"]) != 1 or not eligible_count:
             continue
         day = date.fromisoformat(row["asof"])
         if day < ASOF_MINIMUM:
@@ -77,13 +79,17 @@ def main():
     parser.add_argument("--data", type=Path, default=Path("data"))
     parser.add_argument("--report", type=Path, required=True)
     parser.add_argument("--sample-size", type=int, default=32)
+    parser.add_argument("--edition-count", choices=("single", "multiple"), default="multiple")
     parser.add_argument("--seed", type=int, default=424)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     if args.sample_size < 1:
         parser.error("Sample size must be positive")
     raw = args.report.read_bytes()
-    result = evaluate(args.data, json.loads(raw), args.sample_size, args.seed)
+    result = evaluate(args.data, json.loads(raw), args.sample_size, args.seed,
+                      args.edition_count)
+    if args.edition_count == "single":
+        result["edition_count"] = "single"
     result["report_sha256"] = sha256(raw).hexdigest()
     write_atomic(args.output, json_bytes(result))
     print(result["groups_sampled"], result["citations_checked"], result["edition_in_catalog"],
