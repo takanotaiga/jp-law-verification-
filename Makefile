@@ -1,7 +1,7 @@
 PYTHON ?= python3
 ASOF ?= 2026-12-08
 
-.PHONY: check acquire index analyze proof audit history-candidate-audit history-unqualified-item-audit history-gap-audit archival-citation-audit postal-enactment-audit dated-enactment-audit historical-body-audit report run
+.PHONY: check acquire index analyze proof audit history-candidate-audit history-unqualified-item-audit history-gap-audit archival-citation-audit postal-enactment-audit dated-enactment-audit historical-body-audit real-property-audit report run
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -100,6 +100,15 @@ historical-body-audit:
 		--output evidence/historical-body-availability.json \
 		--lean-output evidence/cases/HistoricalBodyCertificates.lean \
 		--proof-manifest evidence/historical-body-certificates.json
+
+real-property-audit:
+	lake build
+	$(PYTHON) -m jplaw.dated_enactment --verify \
+		--review research/real-property-enactment-replay.json \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--output evidence/historical-real-property-replay.json \
+		--lean-output evidence/cases/RealPropertyAmendmentCertificates.lean \
+		--proof-manifest evidence/historical-real-property-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes

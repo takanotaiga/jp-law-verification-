@@ -50,6 +50,8 @@ Certificates use Lean's kernel at trust level zero. They use explicit proof term
 
 `make historical-body-audit` compares the earliest later e-Gov editions for the 61 historical citation gaps. It checks a same-day Local Tax Act case in exact XML, exact JSON, and date-specific XML. An edition without consolidated main provisions receives a separate availability status and cannot support an absence certificate. [Evidence and reproduction](GOALS.md#最古の比較版と地方税法の本文取得差)
 
+`make real-property-audit` checks Articles 59 and 83 of the Real Property Registration Act. It binds amendment clauses to House publications and traces later amendments to their immediate target instrument before comparing the recovered text with e-Gov. The scope audit checks explicitly numbered articles and ranges under the recorded review assumptions. [Evidence and reproduction](GOALS.md#不動産登記法の改正附則をたどる履歴復元)
+
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
 
 ## Data operations and coverage limits

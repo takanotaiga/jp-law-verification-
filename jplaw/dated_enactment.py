@@ -12,13 +12,14 @@ from tempfile import TemporaryDirectory
 from urllib.parse import urljoin
 import xml.etree.ElementTree as ET
 
+from .amendment_graph import numbered_footprint, printed, review_graph
 from .audit import independent
 from .cite import NUM, number
 from .enactment_replay import ARTICLE, PARAGRAPH, load_document, parse_printed_article, revision_day
 from .enactments import cohort
 from .history_target_refresh import verify_source_spans
 from .history_text import read_history_body
-from .ndl_history import law_number_key
+from .ndl_history import announcement_date, law_number_key
 from .prove import check, lean_list, lean_string
 from .source import API, REVISION, api_law, digest, fetch, json_bytes, write_atomic
 
@@ -93,6 +94,31 @@ def chronological_bound(promulgated, clause):
     year, month = divmod(months, 12)
     month += 1
     return date(year, month, min(onset.day, monthrange(year, month)[1])).isoformat()
+
+
+def commencement_evidence(root, review, catalog, clause, articles, *, offline):
+    spec = review.get("commencement_qualifier")
+    if spec is None:
+        return chronological_bound(catalog["promulgated"], clause), None
+    general, marker, exception = printed(clause).partition("ただし、")
+    if (not general.startswith("第一条　") or not marker or exception != spec["exception"]
+            or any(numbered_footprint([(None, exception)], []).reaches(a) for a in articles)):
+        raise ValueError("An original commencement exception may apply to a protected article")
+    upper = chronological_bound(catalog["promulgated"], "１　" + general.removeprefix("第一条　"))
+    raw, source = xml_record(root, spec["order"], offline=offline)
+    _, _, sentences = independent(raw)
+    alias = sentences[spec["alias_path"]]
+    statement = sentences[spec["commencement_path"]]
+    observed = re.fullmatch(r"この政令は、法の施行の日（(.+日)）から施行する。", statement)
+    if (f"{catalog['title']}（以下「法」という。）" not in alias or observed is None
+            or law_number_key(source["law_number"]) != law_number_key(spec["order_number"])):
+        raise ValueError("Commencement witness does not identify the reviewed law")
+    reported = announcement_date(observed[1])
+    if reported is None or not catalog["promulgated"] <= reported <= upper:
+        raise ValueError("Reported commencement date is outside the statutory interval")
+    return upper, {"xml": source, "alias_path": spec["alias_path"], "alias_sentence": alias,
+                   "commencement_path": spec["commencement_path"], "commencement_sentence": statement,
+                   "reported_date": reported, "statutory_upper_bound": upper, "exception": exception}
 
 
 def original_articles(doc, selected):
@@ -344,13 +370,20 @@ def audit_law(root, review, cases, documents, witnesses, *, offline):
     original = original_articles(doc, review["articles"])
     matrices = {a: text_matrix(units) for a, units in original.items()}
     anchor = review["commencement_anchor"]
-    bound = chronological_bound(catalog["promulgated"], doc.paragraphs[doc.at(anchor)][1])
+    original_commencement = doc.paragraphs[doc.at(anchor)]
+    bound, commencement = commencement_evidence(root, review, catalog, original_commencement[1], original,
+                                                offline=offline)
     raw, comparison = xml_record(root, review["comparison"], offline=offline)
     _, nodes, sentences = independent(raw, extra_kinds={"Sentence"})
     if law_number_key(comparison["law_number"]) != law_number_key(review["law_number"]):
         raise ValueError("Comparison law number differs")
     later = comparison_articles(nodes, sentences, original)
-    events, operations = reviewed_events(review, catalog, comparison["date"], documents, witnesses, matrices)
+    graph = bool(review.get("amendment_graph"))
+    if graph:
+        events = review_graph(review, catalog, comparison["date"], documents)
+        operations = defaultdict(list)
+    else:
+        events, operations = reviewed_events(review, catalog, comparison["date"], documents, witnesses, matrices)
     articles = []
     for a in original:
         expected = text_matrix(later[a])
@@ -386,11 +419,15 @@ def audit_law(root, review, cases, documents, witnesses, *, offline):
             if text != matrices[original_a][original_p - 1][original_item]:
                 raise ValueError("Renumbered control differs from the original unit")
         controls.append({**row, "text": text})
-    result = {"law": review["law"], "ndl_id": review["ndl_id"], "commencement_clause": doc.paragraphs[doc.at(anchor)],
+    result = {"law": review["law"], "ndl_id": review["ndl_id"], "commencement_clause": original_commencement,
             "commenced_by": bound, "comparison_xml": comparison, "articles": articles,
             "catalog_amendments": events, "results": results, "controls": controls}
     if "bill_correction" in review:
         result["bill_correction"] = bill_correction(root, review["bill_correction"], doc, sentences, offline=offline)
+    if graph:
+        result["amendment_graph"] = True
+    if commencement is not None:
+        result["commencement_witness"] = commencement
     return result
 
 
@@ -467,7 +504,22 @@ def generate(report):
                               f"(fun text => execute text (.insertAfter 3 3 {addition}))\n"
                               f"    = some (article {after}) := rfl\n#print axioms cert_{identifier}")
             bindings[identifier] = bind
-    header = (f"import JPVerify.DatedAmendment\nopen JPVerify.DatedAmendment\nnamespace {NAMESPACE}\n"
+        if law.get("amendment_graph"):
+            for row in law["catalog_amendments"]:
+                event = row["catalog_event"]
+                bind = {"law": law["law"], "kind": "scope-separation", "amendment_ndl_id": event["related_ndl_id"],
+                        "target_ndl_id": row["target_ndl_id"], "protected_articles": row["protected_articles"],
+                        "opening_anchor": row["source_block"][0][0]}
+                identifier = sha256(json_bytes(bind)).hexdigest()
+                watch = lean_list(row["protected_articles"], str)
+                fields = lean_list(row["candidate_articles"], str)
+                ranges = lean_list(row["candidate_ranges"], lambda span: f"({span[0]}, {span[1]})")
+                statements.append(f"theorem cert_{identifier} :\n"
+                                  f"  JPVerify.AmendmentScope.separate {watch} {fields} {ranges} = true := rfl\n"
+                                  f"#print axioms cert_{identifier}")
+                bindings[identifier] = bind
+    graph_import = "import JPVerify.AmendmentScope\n" if any(law.get("amendment_graph") for law in report["laws"]) else ""
+    header = (f"import JPVerify.DatedAmendment\n{graph_import}open JPVerify.DatedAmendment\nnamespace {NAMESPACE}\n"
               "set_option maxRecDepth 8192\nset_option maxHeartbeats 4000000\n\n")
     return (header + "\n\n".join(statements) + f"\n\nend {NAMESPACE}\n").encode(), bindings
 
@@ -485,9 +537,12 @@ def main():
     report["inputs"] = {key: sha256(value).hexdigest() for key, value in inputs.items()}
     source, bindings = generate(report)
     raw = json_bytes(report)
-    manifest = json_bytes({"report_sha256": sha256(raw).hexdigest(), "certificate_sha256": sha256(source).hexdigest(),
+    manifest_data = {"report_sha256": sha256(raw).hexdigest(), "certificate_sha256": sha256(source).hexdigest(),
                            "predicate_sha256": digest(Path("JPVerify/DatedAmendment.lean")),
-                           "namespace": NAMESPACE, "bindings": bindings})
+                           "namespace": NAMESPACE, "bindings": bindings}
+    if any(law.get("amendment_graph") for law in report["laws"]):
+        manifest_data["scope_predicate_sha256"] = digest(Path("JPVerify/AmendmentScope.lean"))
+    manifest = json_bytes(manifest_data)
     artifacts = [(args.output, raw), (args.lean_output, source), (args.proof_manifest, manifest)]
     if args.verify and any(path.read_bytes() != content for path, content in artifacts):
         raise ValueError("Replay artifacts differ")
