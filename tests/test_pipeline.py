@@ -19,10 +19,12 @@ from jplaw.asof_probe import probe
 from jplaw.cite import Edition, Titles, citations, key, legal_address_node, number
 from jplaw.crossref_asof import evaluate as evaluate_asof
 from jplaw.crossref_asof_audit import address_paths, audit as audit_asof, audit_catalog_dates, audit_census
+from jplaw.historical_repeal_refs import evaluate as evaluate_repeal_refs, repeal_date
 from jplaw.history_audit import audit as audit_history
 from jplaw.history_candidate_proof import generate as generate_candidate_proofs
 from jplaw.history_crossrefs import compare_reports
 from jplaw.history_evaluation import evaluation_dates
+from jplaw.history_gap_audit import NAMESPACE as GAP_NAMESPACE, generate as generate_gap_proofs, observe as observe_gap
 from jplaw.history_lookup import date_candidates
 from jplaw.history_target_refresh import refresh, subset as select_target_citations, verify_source_spans
 from jplaw.history_text import (acquire, acquisition_order, citation_priority, manifest_checksums, read_history_body,
@@ -31,6 +33,7 @@ from jplaw.history_unqualified_items import TABLE_NODES, inspect_address, number
 from jplaw.history_unqualified_proof import NAMESPACE as ITEM_NAMESPACE, generate as generate_item_proofs
 from jplaw.index import parse
 from jplaw.model_binding import verify, verify_file
+from jplaw.ndl_history import announcement_date, law_number_key
 from jplaw.prove import check
 from jplaw.semantic import signals
 from jplaw.source import api_law, digest, fetch, manifest
@@ -311,6 +314,17 @@ class HistoricalEditionTests(unittest.TestCase):
 
 
 class GrammarTests(unittest.TestCase):
+    def test_ndl_announcement_preserves_ordinance_identity_and_bounds_era_conversion(self):
+        self.assertEqual(law_number_key("（明治26年9月20日大蔵省令第19号）"), "明治26年大蔵省令第19号")
+        self.assertEqual(law_number_key("平成元年法律第九十一号"), "平成1年法律第91号")
+        self.assertEqual(announcement_date("大正11年2月1日大蔵省令第6号"), "1922-02-01")
+        self.assertIsNone(announcement_date("大正11年大蔵省令第6号"))
+        self.assertIsNone(announcement_date("明治5年12月1日太政官布告第1号"))
+        event = {"promulgated": None, "note": "大正11年3月1日司法省令第2号", "related_ndl_id": "one"}
+        self.assertEqual(repeal_date(event), "1922-03-01")
+        with self.assertRaisesRegex(ValueError, "Conflicting repeal announcement dates"):
+            repeal_date({**event, "promulgated": "1922-02-01"})
+
     def test_numbered_table_rows_require_contiguous_top_level_and_ordered_kana(self):
         labels = [(f"/TableRow[{index}]/TableColumn[1]/Sentence[1]", text) for index, text in enumerate(
             ["一　最初の号", "二　次に掲げるもの", "イ　イの部分", "ロ　ロの部分", "三　最後の号"], 1)]
@@ -383,6 +397,7 @@ class ProofTests(unittest.TestCase):
             ("history-128-candidate-certificates.json", "HistoricalCandidateTargets.lean", "HistoricalCitation.lean"),
             ("history-128-asof-recovered-certificates.json", "HistoricalAsOfRecoveredTargets.lean", "HistoricalCitation.lean"),
             ("historical-unqualified-items-certificates.json", "HistoricalUnqualifiedItems.lean", "HistoricalItem.lean"),
+            ("historical-egov-edition-gaps-certificates.json", "HistoricalEditionGaps.lean", "HistoricalAvailability.lean"),
         ]
         for metadata, filename, predicate in suites:
             with self.subTest(filename=filename):
@@ -395,6 +410,20 @@ class ProofTests(unittest.TestCase):
                 success, output = check(source, manifest["bindings"], axiom_free=bool(predicate),
                                         namespace=manifest.get("namespace"))
                 self.assertTrue(success, output)
+
+    def test_historical_gap_proof_rejects_a_matching_date_or_nonempty_endpoint(self):
+        report = json.loads(Path("evidence/historical-egov-edition-gaps.json").read_bytes())
+        group = report["groups"][0]
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "InvalidGap.lean"
+            for field, value in (("catalog_dates", [group["date"]]), ("filtered_revisions", ["available-edition"])):
+                with self.subTest(field=field):
+                    changed = {**group, field: value}
+                    source, bindings = generate_gap_proofs({**report, "groups": [changed]})
+                    path.write_bytes(source)
+                    success, output = check(path, bindings, axiom_free=True, namespace=GAP_NAMESPACE)
+                    self.assertFalse(success, output)
+                    self.assertIn("error:", output)
 
     def test_unqualified_item_proofs_reject_hidden_paragraph_and_wrong_table_row(self):
         report = json.loads(Path("evidence/historical-unqualified-items.json").read_bytes())
@@ -459,6 +488,45 @@ class ProofTests(unittest.TestCase):
 
 @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "Requires acquired official corpus")
 class OfficialCorpusTests(unittest.TestCase):
+    def test_ndl_repeal_leads_replay_against_current_egov_text(self):
+        data = Path("data")
+        expected = json.loads(Path("evidence/historical-repeal-reference-candidates.json").read_bytes())
+        if any(not (data / source["archive"]).exists() for source in expected["current_sources"].values()):
+            self.skipTest("Requires the saved current e-Gov law response")
+        if any(not (data / act["detail_source"]["archive"]).exists() for act in expected["repeal_acts"].values()):
+            self.skipTest("Requires saved NDL repeal-ordinance records")
+        ndl_raw = Path("evidence/historical-ndl-index-gaps.json").read_bytes()
+        self.assertEqual(sha256(ndl_raw).hexdigest(), expected.pop("ndl_report_sha256"))
+        self.assertEqual(evaluate_repeal_refs(data, json.loads(ndl_raw), offline=True), expected)
+        reviewed = json.loads(Path("research/official-gazette-1922-repeals.json").read_bytes())["records"]
+        by_id = {(row["repeal_act_ndl_id"], row["target_ndl_id"]): row for row in reviewed}
+        for finding in expected["findings"]:
+            doc = by_id[finding["repeal_event"]["related_ndl_id"], finding["target_ndl_id"]]
+            self.assertEqual(doc["issue_date"], finding["repeal_promulgated"])
+            self.assertLess(doc["declared_commencement"], finding["source"]["asof"])
+
+    def test_historical_gap_transport_rejects_mutated_recorded_body(self):
+        report = json.loads(Path("evidence/historical-egov-edition-gaps.json").read_bytes())
+        group = report["groups"][0]
+        archive = Path(group["asof_response"]["archive"])
+        source = Path("data") / archive
+        if not source.exists():
+            self.skipTest("Requires the archived official as-of response")
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            cached = root / archive
+            cached.parent.mkdir(parents=True)
+            cached.write_bytes(source.read_bytes())
+            day = date.fromisoformat(group["date"])
+            body, provenance = observe_gap(root, group["law"], day, "asof", offline=True)
+            self.assertEqual(body["code"], "400044")
+            self.assertEqual(provenance["sha256"], group["asof_response"]["sha256"])
+            changed = json.loads(cached.read_bytes())
+            changed["raw_base64"] = "e30="
+            cached.write_text(json.dumps(changed))
+            with self.assertRaisesRegex(ValueError, "Archived HTTP response differs"):
+                observe_gap(root, group["law"], day, "asof", offline=True)
+
     def test_unqualified_item_does_not_accept_hidden_misnumbered_or_multiply_scoped_table(self):
         path = Path("data/api/asof-text/408AC0000000109/2024-04-01.xml")
         if not path.exists():

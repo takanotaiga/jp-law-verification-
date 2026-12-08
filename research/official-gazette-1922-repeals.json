@@ -1,0 +1,49 @@
+{
+  "method": "官報画像を目視し、該当部分を活字に転記した。本文の字形は一部正規化した。個別事案への経過措置の適用は未検証。",
+  "records": [
+    {
+      "repeal_act_ndl_id": "0000017200",
+      "target_ndl_id": "0000002470",
+      "gazette_number": 2848,
+      "issue_date": "1922-02-01",
+      "printed_page": 5,
+      "publication_start_url": "https://dl.ndl.go.jp/pid/2954964/1/2",
+      "image_url": "https://dl.ndl.go.jp/api/iiif/2954964/R0000003/full/full/0/default.jpg",
+      "image_sha256": "0f8c73fc4d3752a79a118b89a5dbb96b164d241f89e99a5aad9a336752a90c07",
+      "image_region_xywh": [2140, 290, 810, 1240],
+      "commencement_clause": "第三十一條　本令ハ大正十一年四月一日ヨリ之ヲ施行ス",
+      "repeal_clause": "第三十二條　預金取扱規程ハ之ヲ廢止ス",
+      "declared_commencement": "1922-04-01",
+      "adjacent_transition": "第三十三條は施行前に預入れをした預ケ人について、従前の規定に依る取扱者を新令の担当者とみなす規定を含む。"
+    },
+    {
+      "repeal_act_ndl_id": "0000017236",
+      "target_ndl_id": "0000002468",
+      "gazette_number": 2848,
+      "issue_date": "1922-02-01",
+      "printed_page": 2,
+      "publication_start_url": "https://dl.ndl.go.jp/pid/2954964/1/1",
+      "image_url": "https://dl.ndl.go.jp/api/iiif/2954964/R0000002/full/full/0/default.jpg",
+      "image_sha256": "78e0de069b47da1bb26d40ca28dd43cfb836c8c7137963721cd1411bf97f3efb",
+      "image_region_xywh": [4450, 250, 450, 1250],
+      "commencement_clause": "第二十一條　本令ハ大正十一年四月一日ヨリ之ヲ施行ス",
+      "repeal_clause": "第二十二條　保管物取扱規程及明治三十六年大藏省令第九號ハ之ヲ廢止ス",
+      "declared_commencement": "1922-04-01",
+      "adjacent_transition": "第二十三條は従前の保管物取扱規程に依る保管金の扱いを定める。"
+    },
+    {
+      "repeal_act_ndl_id": "0000017187",
+      "target_ndl_id": "0000005248",
+      "gazette_number": 2871,
+      "issue_date": "1922-03-01",
+      "printed_page": 2,
+      "publication_start_url": "https://dl.ndl.go.jp/pid/2954987/1/1",
+      "image_url": "https://dl.ndl.go.jp/api/iiif/2954987/R0000002/full/full/0/default.jpg",
+      "image_sha256": "65240d4368312ccf852b515be879d93769932019c85bfea1b8d72b43b92a9c09",
+      "image_region_xywh": [4110, 1510, 600, 1230],
+      "commencement_clause": "本令ハ大正十一年四月一日ヨリ之ヲ施行ス",
+      "repeal_clause": "明治三十二年大藏省令第六號供託物取扱規程ハ之ヲ廢止ス",
+      "declared_commencement": "1922-04-01"
+    }
+  ]
+}

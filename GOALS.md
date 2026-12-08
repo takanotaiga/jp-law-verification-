@@ -331,3 +331,29 @@ make history-unqualified-item-audit
 ```
 
 全129件をLean 4.19.0のtrust 0で再検査し、公理依存はゼロだった。表の番号・対象条番号の改変、項や見出しの非表示、別の直接項の追加を使った変異試験を含め、統合テスト36件が通過した。先行469引用の時点指定API照合も、保存済み応答から再生成した結果が公開済みファイルとバイト単位で一致した。
+
+## 版候補が得られなかった61引用と廃止法令への参照
+
+前回の `edition-unavailable` 61引用は、引用元21版、参照先38法令、日付と法令の組で57件だった。57組すべてで、時点指定本文APIがHTTP 400・エラー `400044` を返した。同日までの施行日で絞った法令履歴一覧は、57組すべてでHTTP 200・空の履歴配列を返した。保存済みの公式履歴一覧から抽出した日付付き施行済み版は、各組とも照会日より後だった。Lean 4.19.0のtrust 0で57証明書を再検査し、公理依存はゼロ。証明の対象は保存済みの一覧とAPI応答に基づく取得範囲の判定であり、官報など他資料に当時の本文が存在するかは別途確認が必要。 [e-Gov調査記録](evidence/historical-egov-edition-gaps.json) · [Lean証明書](evidence/cases/HistoricalEditionGaps.lean)
+
+国立国会図書館の日本法令索引で、上記61引用と従来 `law-unavailable` だった6引用、計67引用の法令を特定した。引用元23版の原文と文字位置を再照合した。59引用は同じe-Gov法令IDへのリンクで照合し、リンクのID表記が異なる2引用は法令番号・公布日・題名で照合した。残る6引用は、公布表記を使って3省令に対応付けた。61引用すべてで照会日以前に公布された改正等の記録があり、制定時本文だけで照会日の版を決める根拠は得られていない。日本法令索引の改正記録は公布や立法関係を示す目録であり、条項ごとの施行日は別資料を要する。 [日本法令索引の照合記録](evidence/historical-ndl-index-gaps.json)
+
+従来法令未特定だった6引用は、明治27年大蔵省令第2号の2005年版と2019年版に繰り返し現れる3箇所だった。e-Govの現行版 `127M10000040002_20190701_501M60000040005` にも、同省令第5条の預金取扱規程第9条・供託物取扱規程第9条への参照と、第6条の保管物取扱規程第12条への参照が残る。官報原画像で、後続の3省令が当該規程を廃止し、施行日を大正11年4月1日と定めた附則を確認した。隣接する経過規定があるため、調査結果は旧法令参照のレビュー候補として記録する。旧第9条・第12条の本文と、現行規定が個々の手続に及ぼす効力は未検証。 [参照候補と原文](evidence/historical-repeal-reference-candidates.json) · [官報原画像の出典と確認箇所](research/official-gazette-1922-repeals.json)
+
+```sh
+python -m jplaw.history_gap_audit --baseline evidence/historical-cross-references.json \
+  --output data/historical-egov-edition-gaps.json --lean-output data/HistoricalEditionGaps.lean \
+  --proof-manifest data/historical-egov-edition-gaps-certificates.json
+cmp evidence/historical-egov-edition-gaps.json data/historical-egov-edition-gaps.json
+make history-gap-audit
+python -m jplaw.ndl_history --baseline evidence/historical-cross-references.json \
+  --output data/historical-ndl-index-gaps.json
+cmp evidence/historical-ndl-index-gaps.json data/historical-ndl-index-gaps.json
+python -m jplaw.historical_repeal_refs --ndl-report data/historical-ndl-index-gaps.json \
+  --output data/historical-repeal-reference-candidates.json
+cmp evidence/historical-repeal-reference-candidates.json data/historical-repeal-reference-candidates.json
+```
+
+`--offline` を指定すると、保存した応答だけを使う。官報画像の確認は目視で行い、画像URL、SHA-256、画像内の座標を別記録に保存した。
+
+API応答の改変、照会日と一致する版、空でないフィルタ済み履歴を使った変異試験を含め、統合テスト40件が通過した。e-Govの欠落範囲とLean証明書の再検査は約4秒、日本法令索引の照合と現行版の参照候補は保存済み応答から再生成し、公開済みファイルとバイト単位で一致した。

@@ -1,0 +1,4482 @@
+{
+  "asof_floor": "2017-04-01",
+  "baseline_sha256": "b4d2d90c84df757dffc5c0ba71bd99d65df577737222ef0c9da3fa01f39c1cd0",
+  "citations_by_status": {
+    "confirmed-dated-edition-gap": 61
+  },
+  "groups": [
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/129AC0000000089/2009-01-05-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089?asof=2009-01-05&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-10-13",
+        "2017-06-02",
+        "2018-04-01",
+        "2018-06-20",
+        "2019-01-13",
+        "2019-05-17",
+        "2019-06-14",
+        "2019-07-01",
+        "2019-12-11",
+        "2020-03-01",
+        "2020-04-01",
+        "2021-04-28",
+        "2021-05-19",
+        "2021-09-01",
+        "2022-04-01",
+        "2022-06-17",
+        "2022-09-01",
+        "2022-12-16",
+        "2023-04-01",
+        "2023-06-14",
+        "2024-04-01",
+        "2024-05-24",
+        "2025-06-01",
+        "2025-06-06",
+        "2025-10-01",
+        "2026-04-01",
+        "2026-06-24"
+      ],
+      "catalog_sha256": "ad48eb0256656d76b0429f141cfc1b8a178c8285e2470334f9ca17a2aaa61068",
+      "date": "2009-01-05",
+      "filtered_revisions": [],
+      "law": "129AC0000000089",
+      "references": [
+        {
+          "address": [
+            "374",
+            "",
+            ""
+          ],
+          "asof": "2009-01-05",
+          "law_candidates": [
+            "129AC0000000089"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[23]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "明治二十九年法律第八十九号）第三百七十四条",
+          "revision": "138AC0000000053_20090105_416AC0000000088",
+          "source_sha256": "1e2ca47cb5dfe2f5ba897ac603456b221b3060e00d8cd3fba13d6fcaaba505d1",
+          "span": [
+            3,
+            24
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/129AC0000000089/2009-01-05-revisions.json",
+        "http_status": 200,
+        "sha256": "7d2af35fce99ae8a378d7af8fcdc044cb54a4f05f276c04ec4e868ed240dd237",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/129AC0000000089?amendment_date_to=2009-01-05&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/129AC0000000089/2014-12-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089?asof=2014-12-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-10-13",
+        "2017-06-02",
+        "2018-04-01",
+        "2018-06-20",
+        "2019-01-13",
+        "2019-05-17",
+        "2019-06-14",
+        "2019-07-01",
+        "2019-12-11",
+        "2020-03-01",
+        "2020-04-01",
+        "2021-04-28",
+        "2021-05-19",
+        "2021-09-01",
+        "2022-04-01",
+        "2022-06-17",
+        "2022-09-01",
+        "2022-12-16",
+        "2023-04-01",
+        "2023-06-14",
+        "2024-04-01",
+        "2024-05-24",
+        "2025-06-01",
+        "2025-06-06",
+        "2025-10-01",
+        "2026-04-01",
+        "2026-06-24"
+      ],
+      "catalog_sha256": "ad48eb0256656d76b0429f141cfc1b8a178c8285e2470334f9ca17a2aaa61068",
+      "date": "2014-12-01",
+      "filtered_revisions": [],
+      "law": "129AC0000000089",
+      "references": [
+        {
+          "address": [
+            "423",
+            "",
+            ""
+          ],
+          "asof": "2014-12-01",
+          "law_candidates": [
+            "129AC0000000089"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "明治二十九年法律第八十九号）第四百二十三条",
+          "revision": "416AC0000000075_20141201_425AC0000000045",
+          "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+          "span": [
+            3,
+            24
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/129AC0000000089/2014-12-01-revisions.json",
+        "http_status": 200,
+        "sha256": "7d2af35fce99ae8a378d7af8fcdc044cb54a4f05f276c04ec4e868ed240dd237",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/129AC0000000089?amendment_date_to=2014-12-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/129AC0000000089/2015-05-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/129AC0000000089?asof=2015-05-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-10-13",
+        "2017-06-02",
+        "2018-04-01",
+        "2018-06-20",
+        "2019-01-13",
+        "2019-05-17",
+        "2019-06-14",
+        "2019-07-01",
+        "2019-12-11",
+        "2020-03-01",
+        "2020-04-01",
+        "2021-04-28",
+        "2021-05-19",
+        "2021-09-01",
+        "2022-04-01",
+        "2022-06-17",
+        "2022-09-01",
+        "2022-12-16",
+        "2023-04-01",
+        "2023-06-14",
+        "2024-04-01",
+        "2024-05-24",
+        "2025-06-01",
+        "2025-06-06",
+        "2025-10-01",
+        "2026-04-01",
+        "2026-06-24"
+      ],
+      "catalog_sha256": "ad48eb0256656d76b0429f141cfc1b8a178c8285e2470334f9ca17a2aaa61068",
+      "date": "2015-05-01",
+      "filtered_revisions": [],
+      "law": "129AC0000000089",
+      "references": [
+        {
+          "address": [
+            "348",
+            "",
+            ""
+          ],
+          "asof": "2015-05-01",
+          "law_candidates": [
+            "129AC0000000089"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "明治二十九年法律第八十九号）第三百四十八条",
+          "revision": "138AC0000000052_20150501_426AC0000000091",
+          "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+          "span": [
+            3,
+            24
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/129AC0000000089/2015-05-01-revisions.json",
+        "http_status": 200,
+        "sha256": "7d2af35fce99ae8a378d7af8fcdc044cb54a4f05f276c04ec4e868ed240dd237",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/129AC0000000089?amendment_date_to=2015-05-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/132AC0000000048/2015-05-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/132AC0000000048?asof=2015-05-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-04-01",
+        "2017-06-02",
+        "2019-04-01",
+        "2020-04-01",
+        "2023-04-01",
+        "2026-06-24",
+        "2026-12-02"
+      ],
+      "catalog_sha256": "46f4302acba96ed779e65c164015b8c6fc5bcce6312f958fdc4f9b5ffd54d5fd",
+      "date": "2015-05-01",
+      "filtered_revisions": [],
+      "law": "132AC0000000048",
+      "references": [
+        {
+          "address": [
+            "515",
+            "",
+            ""
+          ],
+          "asof": "2015-05-01",
+          "law_candidates": [
+            "132AC0000000048"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "明治三十二年法律第四十八号）第五百十五条",
+          "revision": "138AC0000000052_20150501_426AC0000000091",
+          "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+          "span": [
+            67,
+            87
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/132AC0000000048/2015-05-01-revisions.json",
+        "http_status": 200,
+        "sha256": "7fa7662c6df612c295660cb33816ca45e65e8a1098040495dfd168dd14d8419b",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/132AC0000000048?amendment_date_to=2015-05-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/138AC0000000052/2014-12-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/138AC0000000052?asof=2014-12-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2015-05-01",
+        "2019-12-11",
+        "2021-03-01",
+        "2021-11-22",
+        "2022-06-17",
+        "2023-06-14",
+        "2023-11-29",
+        "2024-04-01",
+        "2025-04-01",
+        "2025-06-01",
+        "2025-10-01"
+      ],
+      "catalog_sha256": "32fa055142ad034d6c6bab418602e105db37c966036342d4ce14c81d6fb27327",
+      "date": "2014-12-01",
+      "filtered_revisions": [],
+      "law": "138AC0000000052",
+      "references": [
+        {
+          "address": [
+            "2",
+            "1",
+            ""
+          ],
+          "asof": "2014-12-01",
+          "law_candidates": [
+            "138AC0000000052"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[1]/ItemSentence[1]/Column[1]/Sentence[1]",
+          "quote": "明治三十八年法律第五十二号）第二条第一項",
+          "revision": "416AC0000000075_20141201_425AC0000000045",
+          "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+          "span": [
+            9,
+            29
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/138AC0000000052/2014-12-01-revisions.json",
+        "http_status": 200,
+        "sha256": "ca2ad1198085f04b0198bebb2f8bb112b5742422c48af72bd23b0a2d35a5de8b",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/138AC0000000052?amendment_date_to=2014-12-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/140AC0000000045/2007-09-02-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045?asof=2007-09-02&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-06-23",
+        "2017-07-11",
+        "2017-07-13",
+        "2018-07-13",
+        "2020-04-01",
+        "2022-07-07",
+        "2023-05-17",
+        "2023-06-06",
+        "2023-07-13",
+        "2025-05-23",
+        "2025-06-01",
+        "2025-06-12",
+        "2025-07-22",
+        "2026-05-21"
+      ],
+      "catalog_sha256": "6eb10634d9b301af1902e7bc32cdbdaf774b053eb3d747f0c678abab88201e20",
+      "date": "2007-09-02",
+      "filtered_revisions": [],
+      "law": "140AC0000000045",
+      "references": [
+        {
+          "address": [
+            "4_2",
+            "",
+            ""
+          ],
+          "asof": "2007-09-02",
+          "law_candidates": [
+            "140AC0000000045"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "明治四十年法律第四十五号）第四条の二",
+          "revision": "117DF1000000032_20070902_419AC0000000038",
+          "source_sha256": "9a5fdc8585486e172db060fb358dcd642070cae0f1fc1f3d4bc66fe3170485e4",
+          "span": [
+            14,
+            32
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/140AC0000000045/2007-09-02-revisions.json",
+        "http_status": 200,
+        "sha256": "32ca505da7f8f2f20d57bb890149e09250bc4860e29a49cb09805d8e3c4cf206",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/140AC0000000045?amendment_date_to=2007-09-02&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/140AC0000000045/2014-12-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045?asof=2014-12-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-06-23",
+        "2017-07-11",
+        "2017-07-13",
+        "2018-07-13",
+        "2020-04-01",
+        "2022-07-07",
+        "2023-05-17",
+        "2023-06-06",
+        "2023-07-13",
+        "2025-05-23",
+        "2025-06-01",
+        "2025-06-12",
+        "2025-07-22",
+        "2026-05-21"
+      ],
+      "catalog_sha256": "6eb10634d9b301af1902e7bc32cdbdaf774b053eb3d747f0c678abab88201e20",
+      "date": "2014-12-01",
+      "filtered_revisions": [],
+      "law": "140AC0000000045",
+      "references": [
+        {
+          "address": [
+            "2",
+            "",
+            ""
+          ],
+          "asof": "2014-12-01",
+          "law_candidates": [
+            "140AC0000000045"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "明治四十年法律第四十五号）第二条",
+          "revision": "416AC0000000075_20141201_425AC0000000045",
+          "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+          "span": [
+            46,
+            62
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/140AC0000000045/2014-12-01-revisions.json",
+        "http_status": 200,
+        "sha256": "32ca505da7f8f2f20d57bb890149e09250bc4860e29a49cb09805d8e3c4cf206",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/140AC0000000045?amendment_date_to=2014-12-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/322AC0000000067/2010-04-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067?asof=2010-04-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2017-04-26",
+        "2017-05-17",
+        "2017-06-01",
+        "2017-06-02",
+        "2017-06-09",
+        "2017-06-19",
+        "2017-06-23",
+        "2017-12-01",
+        "2018-01-01",
+        "2018-03-31",
+        "2018-04-01",
+        "2018-06-08",
+        "2018-06-20",
+        "2018-09-01",
+        "2018-09-30",
+        "2018-10-01",
+        "2018-11-16",
+        "2018-12-01",
+        "2018-12-30",
+        "2019-01-01",
+        "2019-04-01",
+        "2019-04-24",
+        "2019-05-15",
+        "2019-05-17",
+        "2019-06-01",
+        "2019-06-14",
+        "2019-06-20",
+        "2019-09-07",
+        "2019-09-14",
+        "2019-10-01",
+        "2019-11-01",
+        "2019-12-04",
+        "2019-12-14",
+        "2019-12-16",
+        "2020-02-05",
+        "2020-04-01",
+        "2020-07-01",
+        "2020-09-01",
+        "2020-09-10",
+        "2020-09-29",
+        "2020-10-01",
+        "2020-11-25",
+        "2020-12-01",
+        "2020-12-09",
+        "2021-02-13",
+        "2021-04-01",
+        "2021-05-19",
+        "2021-05-20",
+        "2021-05-26",
+        "2021-06-01",
+        "2021-06-02",
+        "2021-06-20",
+        "2021-06-23",
+        "2021-07-15",
+        "2021-08-01",
+        "2021-08-26",
+        "2021-09-01",
+        "2021-11-01",
+        "2021-11-26",
+        "2021-12-01",
+        "2022-01-04",
+        "2022-01-11",
+        "2022-04-01",
+        "2022-04-06",
+        "2022-04-27",
+        "2022-05-20",
+        "2022-05-25",
+        "2022-05-27",
+        "2022-06-01",
+        "2022-06-17",
+        "2022-07-01",
+        "2022-08-20",
+        "2022-10-01",
+        "2022-11-01",
+        "2022-12-09",
+        "2022-12-16",
+        "2022-12-19",
+        "2023-03-01",
+        "2023-03-27",
+        "2023-04-01",
+        "2023-05-08",
+        "2023-09-01",
+        "2023-12-13",
+        "2023-12-30",
+        "2024-01-01",
+        "2024-03-01",
+        "2024-04-01",
+        "2024-05-25",
+        "2024-05-27",
+        "2024-06-12",
+        "2024-06-21",
+        "2024-06-26",
+        "2024-09-26",
+        "2024-10-01",
+        "2024-12-02",
+        "2024-12-12",
+        "2025-01-08",
+        "2025-01-17",
+        "2025-03-01",
+        "2025-04-01",
+        "2025-05-16",
+        "2025-05-30",
+        "2025-06-01",
+        "2025-10-01",
+        "2025-11-28",
+        "2025-12-01",
+        "2026-01-01",
+        "2026-04-01",
+        "2026-05-21",
+        "2026-05-27",
+        "2026-06-01",
+        "2026-06-14",
+        "2026-07-17",
+        "2026-09-03",
+        "2026-09-16",
+        "2026-09-24",
+        "2026-11-02",
+        "2026-12-03"
+      ],
+      "catalog_sha256": "7bf0c8d7c2eb63044fe4cf4988655aef43931a83d9e2183ce9abd20ba4f670a2",
+      "date": "2010-04-01",
+      "filtered_revisions": [],
+      "law": "322AC0000000067",
+      "references": [
+        {
+          "address": [
+            "2",
+            "9",
+            "1"
+          ],
+          "asof": "2010-04-01",
+          "law_candidates": [
+            "322AC0000000067"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和二十二年法律第六十七号）第二条第九項第一号",
+          "revision": "130AC0000000029_20100401_422AC0000000020",
+          "source_sha256": "6822d1fae8bd09000e6408eb222f8506f91d4e11a5188b45b048a86216009630",
+          "span": [
+            47,
+            70
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/322AC0000000067/2010-04-01-revisions.json",
+        "http_status": 200,
+        "sha256": "678667f733570de91bfb0f513a632594f72d59626a35c3f9fce1f7a261e9ea6d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/322AC0000000067?amendment_date_to=2010-04-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/322AC0000000067/2015-04-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067?asof=2015-04-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2017-04-26",
+        "2017-05-17",
+        "2017-06-01",
+        "2017-06-02",
+        "2017-06-09",
+        "2017-06-19",
+        "2017-06-23",
+        "2017-12-01",
+        "2018-01-01",
+        "2018-03-31",
+        "2018-04-01",
+        "2018-06-08",
+        "2018-06-20",
+        "2018-09-01",
+        "2018-09-30",
+        "2018-10-01",
+        "2018-11-16",
+        "2018-12-01",
+        "2018-12-30",
+        "2019-01-01",
+        "2019-04-01",
+        "2019-04-24",
+        "2019-05-15",
+        "2019-05-17",
+        "2019-06-01",
+        "2019-06-14",
+        "2019-06-20",
+        "2019-09-07",
+        "2019-09-14",
+        "2019-10-01",
+        "2019-11-01",
+        "2019-12-04",
+        "2019-12-14",
+        "2019-12-16",
+        "2020-02-05",
+        "2020-04-01",
+        "2020-07-01",
+        "2020-09-01",
+        "2020-09-10",
+        "2020-09-29",
+        "2020-10-01",
+        "2020-11-25",
+        "2020-12-01",
+        "2020-12-09",
+        "2021-02-13",
+        "2021-04-01",
+        "2021-05-19",
+        "2021-05-20",
+        "2021-05-26",
+        "2021-06-01",
+        "2021-06-02",
+        "2021-06-20",
+        "2021-06-23",
+        "2021-07-15",
+        "2021-08-01",
+        "2021-08-26",
+        "2021-09-01",
+        "2021-11-01",
+        "2021-11-26",
+        "2021-12-01",
+        "2022-01-04",
+        "2022-01-11",
+        "2022-04-01",
+        "2022-04-06",
+        "2022-04-27",
+        "2022-05-20",
+        "2022-05-25",
+        "2022-05-27",
+        "2022-06-01",
+        "2022-06-17",
+        "2022-07-01",
+        "2022-08-20",
+        "2022-10-01",
+        "2022-11-01",
+        "2022-12-09",
+        "2022-12-16",
+        "2022-12-19",
+        "2023-03-01",
+        "2023-03-27",
+        "2023-04-01",
+        "2023-05-08",
+        "2023-09-01",
+        "2023-12-13",
+        "2023-12-30",
+        "2024-01-01",
+        "2024-03-01",
+        "2024-04-01",
+        "2024-05-25",
+        "2024-05-27",
+        "2024-06-12",
+        "2024-06-21",
+        "2024-06-26",
+        "2024-09-26",
+        "2024-10-01",
+        "2024-12-02",
+        "2024-12-12",
+        "2025-01-08",
+        "2025-01-17",
+        "2025-03-01",
+        "2025-04-01",
+        "2025-05-16",
+        "2025-05-30",
+        "2025-06-01",
+        "2025-10-01",
+        "2025-11-28",
+        "2025-12-01",
+        "2026-01-01",
+        "2026-04-01",
+        "2026-05-21",
+        "2026-05-27",
+        "2026-06-01",
+        "2026-06-14",
+        "2026-07-17",
+        "2026-09-03",
+        "2026-09-16",
+        "2026-09-24",
+        "2026-11-02",
+        "2026-12-03"
+      ],
+      "catalog_sha256": "7bf0c8d7c2eb63044fe4cf4988655aef43931a83d9e2183ce9abd20ba4f670a2",
+      "date": "2015-04-01",
+      "filtered_revisions": [],
+      "law": "322AC0000000067",
+      "references": [
+        {
+          "address": [
+            "252_19",
+            "1",
+            ""
+          ],
+          "asof": "2015-04-01",
+          "law_candidates": [
+            "322AC0000000067"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和二十二年法律第六十七号）第二百五十二条の十九第一項",
+          "revision": "210AC0000000057_20150401_426AC0000000051",
+          "source_sha256": "c8df7f454c7445f9fc6797ca2e6e9349606eb733e7b09b1d62f738f52e27f1e5",
+          "span": [
+            24,
+            51
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/322AC0000000067/2015-04-01-revisions.json",
+        "http_status": 200,
+        "sha256": "678667f733570de91bfb0f513a632594f72d59626a35c3f9fce1f7a261e9ea6d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/322AC0000000067?amendment_date_to=2015-04-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/322AC0000000067/2016-04-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067?asof=2016-04-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2017-04-26",
+        "2017-05-17",
+        "2017-06-01",
+        "2017-06-02",
+        "2017-06-09",
+        "2017-06-19",
+        "2017-06-23",
+        "2017-12-01",
+        "2018-01-01",
+        "2018-03-31",
+        "2018-04-01",
+        "2018-06-08",
+        "2018-06-20",
+        "2018-09-01",
+        "2018-09-30",
+        "2018-10-01",
+        "2018-11-16",
+        "2018-12-01",
+        "2018-12-30",
+        "2019-01-01",
+        "2019-04-01",
+        "2019-04-24",
+        "2019-05-15",
+        "2019-05-17",
+        "2019-06-01",
+        "2019-06-14",
+        "2019-06-20",
+        "2019-09-07",
+        "2019-09-14",
+        "2019-10-01",
+        "2019-11-01",
+        "2019-12-04",
+        "2019-12-14",
+        "2019-12-16",
+        "2020-02-05",
+        "2020-04-01",
+        "2020-07-01",
+        "2020-09-01",
+        "2020-09-10",
+        "2020-09-29",
+        "2020-10-01",
+        "2020-11-25",
+        "2020-12-01",
+        "2020-12-09",
+        "2021-02-13",
+        "2021-04-01",
+        "2021-05-19",
+        "2021-05-20",
+        "2021-05-26",
+        "2021-06-01",
+        "2021-06-02",
+        "2021-06-20",
+        "2021-06-23",
+        "2021-07-15",
+        "2021-08-01",
+        "2021-08-26",
+        "2021-09-01",
+        "2021-11-01",
+        "2021-11-26",
+        "2021-12-01",
+        "2022-01-04",
+        "2022-01-11",
+        "2022-04-01",
+        "2022-04-06",
+        "2022-04-27",
+        "2022-05-20",
+        "2022-05-25",
+        "2022-05-27",
+        "2022-06-01",
+        "2022-06-17",
+        "2022-07-01",
+        "2022-08-20",
+        "2022-10-01",
+        "2022-11-01",
+        "2022-12-09",
+        "2022-12-16",
+        "2022-12-19",
+        "2023-03-01",
+        "2023-03-27",
+        "2023-04-01",
+        "2023-05-08",
+        "2023-09-01",
+        "2023-12-13",
+        "2023-12-30",
+        "2024-01-01",
+        "2024-03-01",
+        "2024-04-01",
+        "2024-05-25",
+        "2024-05-27",
+        "2024-06-12",
+        "2024-06-21",
+        "2024-06-26",
+        "2024-09-26",
+        "2024-10-01",
+        "2024-12-02",
+        "2024-12-12",
+        "2025-01-08",
+        "2025-01-17",
+        "2025-03-01",
+        "2025-04-01",
+        "2025-05-16",
+        "2025-05-30",
+        "2025-06-01",
+        "2025-10-01",
+        "2025-11-28",
+        "2025-12-01",
+        "2026-01-01",
+        "2026-04-01",
+        "2026-05-21",
+        "2026-05-27",
+        "2026-06-01",
+        "2026-06-14",
+        "2026-07-17",
+        "2026-09-03",
+        "2026-09-16",
+        "2026-09-24",
+        "2026-11-02",
+        "2026-12-03"
+      ],
+      "catalog_sha256": "7bf0c8d7c2eb63044fe4cf4988655aef43931a83d9e2183ce9abd20ba4f670a2",
+      "date": "2016-04-01",
+      "filtered_revisions": [],
+      "law": "322AC0000000067",
+      "references": [
+        {
+          "address": [
+            "252_19",
+            "1",
+            ""
+          ],
+          "asof": "2016-04-01",
+          "law_candidates": [
+            "322AC0000000067"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[4]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和二十二年法律第六十七号）第二百五十二条の十九第一項",
+          "revision": "132AC0000000048_20160401_426AC0000000042",
+          "source_sha256": "83d8da010462f1aa911763caf5ab8eabda1aedb5e856fa459176b344f3cfbddb",
+          "span": [
+            72,
+            99
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/322AC0000000067/2016-04-01-revisions.json",
+        "http_status": 200,
+        "sha256": "678667f733570de91bfb0f513a632594f72d59626a35c3f9fce1f7a261e9ea6d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/322AC0000000067?amendment_date_to=2016-04-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/322AC0000000132/2015-05-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000132?asof=2015-05-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2017-04-02",
+        "2017-05-24",
+        "2017-06-02",
+        "2018-04-01",
+        "2018-05-25",
+        "2018-06-01",
+        "2018-07-13",
+        "2018-11-16",
+        "2019-04-01",
+        "2019-06-07",
+        "2019-06-14",
+        "2019-07-01",
+        "2019-09-14",
+        "2019-12-11",
+        "2019-12-14",
+        "2020-04-01",
+        "2020-05-01",
+        "2020-06-12",
+        "2021-03-01",
+        "2021-05-19",
+        "2021-09-01",
+        "2021-11-01",
+        "2021-11-22",
+        "2022-04-01",
+        "2022-05-27",
+        "2022-06-10",
+        "2022-06-17",
+        "2022-09-01",
+        "2023-04-01",
+        "2023-06-01",
+        "2023-11-29",
+        "2024-02-01",
+        "2024-04-01",
+        "2024-05-22",
+        "2024-06-14",
+        "2024-11-01",
+        "2024-11-21",
+        "2025-04-01",
+        "2025-05-01",
+        "2025-06-01",
+        "2025-06-06",
+        "2026-01-01",
+        "2026-05-01",
+        "2026-05-25",
+        "2026-07-23",
+        "2026-08-12"
+      ],
+      "catalog_sha256": "872eb8b3988ce3f30a1edc54fc2cfedaa66671e500531686989e3da6b6b93d89",
+      "date": "2015-05-01",
+      "filtered_revisions": [],
+      "law": "322AC0000000132",
+      "references": [
+        {
+          "address": [
+            "10",
+            "",
+            ""
+          ],
+          "asof": "2015-05-01",
+          "law_candidates": [
+            "322AC0000000132"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[8]/ItemSentence[1]/Sentence[1]",
+          "quote": "昭和二十二年法律第百三十二号）第十条",
+          "revision": "138AC0000000052_20150501_426AC0000000091",
+          "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+          "span": [
+            8,
+            26
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/322AC0000000132/2015-05-01-revisions.json",
+        "http_status": 200,
+        "sha256": "ac4555335a69cea68f3874e65633b2e9579c15ef27b46bd2c3e9f7e51ea3ae68",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/322AC0000000132?amendment_date_to=2015-05-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/322IO0000000165/2016-04-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322IO0000000165?asof=2016-04-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2019-04-01",
+        "2020-04-01",
+        "2021-01-01",
+        "2021-04-23",
+        "2021-06-28",
+        "2022-06-15",
+        "2023-06-30",
+        "2024-04-01",
+        "2024-10-01",
+        "2025-04-01",
+        "2025-08-04",
+        "2026-04-30",
+        "2026-08-01"
+      ],
+      "catalog_sha256": "807c14aeaace677ebdf9eee4a73f6c0433ff542dd1d79a8d58c87b7401c3c36e",
+      "date": "2016-04-01",
+      "filtered_revisions": [],
+      "law": "322IO0000000165",
+      "references": [
+        {
+          "address": [
+            "114",
+            "",
+            ""
+          ],
+          "asof": "2016-04-01",
+          "law_candidates": [
+            "322IO0000000165"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和二十二年勅令第百六十五号）第百十四条",
+          "revision": "132M10001000024_20160401_428M60000800024",
+          "source_sha256": "040f56a69d252e5861eedd2407b4a51a744c00281cfd13db97ef195042dd363b",
+          "span": [
+            49,
+            69
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        },
+        {
+          "address": [
+            "114",
+            "",
+            ""
+          ],
+          "asof": "2016-04-01",
+          "law_candidates": [
+            "322IO0000000165"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和二十二年勅令第百六十五号）第百十四条",
+          "revision": "132M10001000024_20160401_428M60000800025",
+          "source_sha256": "81d5de5c4ab37ad833887f9107fb540c4c1062ce31693037cafb2e76106efd9e",
+          "span": [
+            49,
+            69
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/322IO0000000165/2016-04-01-revisions.json",
+        "http_status": 200,
+        "sha256": "1a07c19827a55e7d421ebc065a824add6c45031ba2e0f6f0d5de3a3084f3fc9a",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/322IO0000000165?amendment_date_to=2016-04-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/323AC0000000120/2013-01-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000120?asof=2013-01-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-04-01",
+        "2019-04-01",
+        "2021-05-19",
+        "2021-09-01",
+        "2026-07-03",
+        "2026-07-17",
+        "2026-11-02"
+      ],
+      "catalog_sha256": "adb690b054ca4b380504915b31b7e12ae1fa4a893e8d575c5abc6e56ffeb9eed",
+      "date": "2013-01-01",
+      "filtered_revisions": [],
+      "law": "323AC0000000120",
+      "references": [
+        {
+          "address": [
+            "8",
+            "",
+            ""
+          ],
+          "asof": "2013-01-01",
+          "law_candidates": [
+            "323AC0000000120"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和二十三年法律第百二十号）第八条",
+          "revision": "141AC0000000053_20130101_423AC0000000053",
+          "source_sha256": "a29f232427c0c49f5a34485e3e2f53530753acc5aa07a52e90488915fd1886b1",
+          "span": [
+            58,
+            75
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/323AC0000000120/2013-01-01-revisions.json",
+        "http_status": 200,
+        "sha256": "e3aedb4ecc8d100386019e894b6c2b6fcdd097d04769d56bd367b342c7f206de",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC0000000120?amendment_date_to=2013-01-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/323AC0000000205/2014-12-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000205?asof=2014-12-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-09-01",
+        "2017-04-02",
+        "2017-06-02",
+        "2017-06-14",
+        "2017-10-01",
+        "2018-04-01",
+        "2018-06-01",
+        "2018-07-25",
+        "2018-12-01",
+        "2019-04-01",
+        "2019-06-14",
+        "2019-09-14",
+        "2020-04-01",
+        "2021-03-01",
+        "2021-05-28",
+        "2021-10-01",
+        "2022-02-01",
+        "2022-04-01",
+        "2022-06-17",
+        "2022-06-22",
+        "2022-09-01",
+        "2022-11-28",
+        "2022-12-09",
+        "2023-04-01",
+        "2023-05-19",
+        "2023-06-07",
+        "2023-08-01",
+        "2024-04-01",
+        "2024-06-14",
+        "2025-04-01",
+        "2025-05-21",
+        "2025-06-01",
+        "2025-06-06",
+        "2025-11-20",
+        "2025-12-12",
+        "2026-04-01",
+        "2026-05-25",
+        "2026-06-05",
+        "2026-10-01"
+      ],
+      "catalog_sha256": "a75aa81c78e13b3e8d6d6c4cfd5d61aadda5d720bfc0d6b7953ac9937519885b",
+      "date": "2014-12-01",
+      "filtered_revisions": [],
+      "law": "323AC0000000205",
+      "references": [
+        {
+          "address": [
+            "54_5",
+            "",
+            ""
+          ],
+          "asof": "2014-12-01",
+          "law_candidates": [
+            "323AC0000000205"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+          "quote": "昭和二十三年法律第二百五号）第五十四条の五",
+          "revision": "416AC0000000075_20141201_425AC0000000045",
+          "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+          "span": [
+            4,
+            25
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/323AC0000000205/2014-12-01-revisions.json",
+        "http_status": 200,
+        "sha256": "e4c1b4946755061eb2353960e2a17c0e312f55cbf543e0544c000fc40f518ebf",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/323AC0000000205?amendment_date_to=2014-12-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/324AC0000000181/2015-05-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/324AC0000000181?asof=2015-05-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-05-29",
+        "2017-05-24",
+        "2017-06-02",
+        "2018-04-01",
+        "2018-05-25",
+        "2018-06-01",
+        "2018-12-30",
+        "2019-04-01",
+        "2019-06-07",
+        "2019-06-14",
+        "2019-09-14",
+        "2019-12-11",
+        "2020-04-01",
+        "2020-05-01",
+        "2021-02-15",
+        "2021-03-01",
+        "2021-11-22",
+        "2022-04-01",
+        "2022-06-10",
+        "2022-06-17",
+        "2022-09-01",
+        "2023-06-01",
+        "2023-11-29",
+        "2024-04-01",
+        "2025-04-01",
+        "2025-06-01",
+        "2026-01-01",
+        "2026-06-01",
+        "2026-07-23",
+        "2026-08-12"
+      ],
+      "catalog_sha256": "f605ac975f4fecbd77319d38dd2ae21e53619ad62a7de287a22484da9791a3a9",
+      "date": "2015-05-01",
+      "filtered_revisions": [],
+      "law": "324AC0000000181",
+      "references": [
+        {
+          "address": [
+            "9_8",
+            "",
+            ""
+          ],
+          "asof": "2015-05-01",
+          "law_candidates": [
+            "324AC0000000181"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+          "quote": "昭和二十四年法律第百八十一号）第九条の八",
+          "revision": "138AC0000000052_20150501_426AC0000000091",
+          "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+          "span": [
+            11,
+            31
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/324AC0000000181/2015-05-01-revisions.json",
+        "http_status": 200,
+        "sha256": "5f192a92619adf230034213f10eab67ed370766dba0374b0a100254bd76f295a",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/324AC0000000181?amendment_date_to=2015-05-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/325AC0000000226/2014-12-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2014-12-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2017-06-02",
+        "2017-06-15",
+        "2017-07-24",
+        "2017-07-31",
+        "2017-10-01",
+        "2017-10-08",
+        "2017-11-01",
+        "2017-12-01",
+        "2017-12-15",
+        "2018-01-01",
+        "2018-04-01",
+        "2018-04-10",
+        "2018-05-25",
+        "2018-06-06",
+        "2018-06-15",
+        "2018-07-09",
+        "2018-07-15",
+        "2018-08-20",
+        "2018-10-01",
+        "2018-11-15",
+        "2018-12-01",
+        "2019-01-01",
+        "2019-04-01",
+        "2019-05-17",
+        "2019-06-01",
+        "2019-06-05",
+        "2019-06-14",
+        "2019-07-16",
+        "2019-09-14",
+        "2019-10-01",
+        "2019-12-14",
+        "2019-12-16",
+        "2020-01-01",
+        "2020-04-01",
+        "2020-04-30",
+        "2020-06-12",
+        "2020-08-31",
+        "2020-09-07",
+        "2020-10-01",
+        "2020-12-28",
+        "2021-01-01",
+        "2021-02-13",
+        "2021-02-23",
+        "2021-04-01",
+        "2021-05-20",
+        "2021-06-11",
+        "2021-06-16",
+        "2021-07-15",
+        "2021-08-02",
+        "2021-08-20",
+        "2021-09-15",
+        "2021-10-01",
+        "2021-11-01",
+        "2021-11-22",
+        "2021-12-20",
+        "2022-01-01",
+        "2022-01-04",
+        "2022-03-01",
+        "2022-04-01",
+        "2022-06-17",
+        "2022-08-01",
+        "2022-10-01",
+        "2022-11-01",
+        "2022-11-15",
+        "2022-12-16",
+        "2022-12-31",
+        "2023-01-01",
+        "2023-01-05",
+        "2023-04-01",
+        "2023-05-19",
+        "2023-06-07",
+        "2023-06-09",
+        "2023-07-01",
+        "2023-08-13",
+        "2023-09-06",
+        "2023-10-01",
+        "2023-11-29",
+        "2023-12-13",
+        "2024-01-01",
+        "2024-02-01",
+        "2024-02-21",
+        "2024-03-01",
+        "2024-04-01",
+        "2024-04-09",
+        "2024-04-12",
+        "2024-06-12",
+        "2024-06-14",
+        "2024-07-01",
+        "2024-09-02",
+        "2024-10-01",
+        "2024-11-08",
+        "2025-01-01",
+        "2025-04-01",
+        "2025-05-30",
+        "2025-06-01",
+        "2025-06-06",
+        "2025-06-20",
+        "2025-07-22",
+        "2025-08-04",
+        "2025-09-01",
+        "2025-10-01",
+        "2025-11-21",
+        "2025-11-28",
+        "2025-12-12",
+        "2026-01-01",
+        "2026-04-01",
+        "2026-05-13",
+        "2026-05-21",
+        "2026-05-25",
+        "2026-06-05",
+        "2026-07-31",
+        "2026-09-24",
+        "2026-10-01",
+        "2026-10-16",
+        "2026-11-01",
+        "2026-11-24"
+      ],
+      "catalog_sha256": "f041557c27e6bcfe35827ee29725573e4ae908f792f9109c7b185aca12e12726",
+      "date": "2014-12-01",
+      "filtered_revisions": [],
+      "law": "325AC0000000226",
+      "references": [
+        {
+          "address": [
+            "1",
+            "1",
+            "14"
+          ],
+          "asof": "2014-12-01",
+          "law_candidates": [
+            "325AC0000000226"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+          "quote": "昭和二十五年法律第二百二十六号）第一条第一項第十四号",
+          "revision": "416AC0000000075_20141201_425AC0000000045",
+          "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+          "span": [
+            80,
+            106
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/325AC0000000226/2014-12-01-revisions.json",
+        "http_status": 200,
+        "sha256": "42faacc8a76b8142c7a5a0f263853048f1814e997f3c142108f7fc548569010d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/325AC0000000226?amendment_date_to=2014-12-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/325M50000040031/2004-07-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325M50000040031?asof=2004-07-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2011-10-27",
+        "2019-07-01",
+        "2021-01-01",
+        "2022-11-04",
+        "2026-06-26"
+      ],
+      "catalog_sha256": "26625e1236672abac62290005b147767486efef53138dc053c3910051ed55229",
+      "date": "2004-07-01",
+      "filtered_revisions": [],
+      "law": "325M50000040031",
+      "references": [
+        {
+          "address": [
+            "1_2",
+            "",
+            ""
+          ],
+          "asof": "2004-07-01",
+          "law_candidates": [
+            "325M50000040031"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和二十五年大蔵省令第三十一号）第一条の二",
+          "revision": "205M10000040030_20040701_416M60000040048",
+          "source_sha256": "61d3bfba6debd113a70a0a5260bd176de1fbc615d2a8c04a20188749e684e557",
+          "span": [
+            36,
+            57
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/325M50000040031/2004-07-01-revisions.json",
+        "http_status": 200,
+        "sha256": "200a43e0fac00ebdf40d7a703281b47ebc3863faed9810a33dfbb13d934c6b16",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/325M50000040031?amendment_date_to=2004-07-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/326AC0100000198/2014-12-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/326AC0100000198?asof=2014-12-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-04-01",
+        "2017-05-24",
+        "2017-06-02",
+        "2018-04-01",
+        "2019-06-07",
+        "2019-06-14",
+        "2019-09-14",
+        "2019-12-11",
+        "2019-12-14",
+        "2020-04-01",
+        "2020-05-01",
+        "2020-06-12",
+        "2021-02-15",
+        "2021-03-01",
+        "2021-11-01",
+        "2022-06-01",
+        "2022-06-10",
+        "2022-06-17",
+        "2022-09-01",
+        "2023-06-01",
+        "2023-06-14",
+        "2023-11-29",
+        "2024-02-01",
+        "2024-04-01",
+        "2024-05-22",
+        "2024-11-01",
+        "2024-11-21",
+        "2025-04-01",
+        "2025-05-01",
+        "2025-06-01",
+        "2025-10-01",
+        "2026-07-23",
+        "2026-08-12"
+      ],
+      "catalog_sha256": "713b19f4a85cddfe4c2af8faf0236299abd3216c03a97778d4b651368b803874",
+      "date": "2014-12-01",
+      "filtered_revisions": [],
+      "law": "326AC0100000198",
+      "references": [
+        {
+          "address": [
+            "139_8",
+            "",
+            ""
+          ],
+          "asof": "2014-12-01",
+          "law_candidates": [
+            "326AC0100000198"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[3]/ItemSentence[1]/Column[1]/Sentence[1]",
+          "quote": "昭和二十六年法律第百九十八号）第百三十九条の八",
+          "revision": "416AC0000000075_20141201_425AC0000000045",
+          "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+          "span": [
+            17,
+            40
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/326AC0100000198/2014-12-01-revisions.json",
+        "http_status": 200,
+        "sha256": "bf9f721a544b4919817e2b9b3d90a93a758747209536c58110a10fb594065065",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/326AC0100000198?amendment_date_to=2014-12-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/326AC1000000238/2015-05-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/326AC1000000238?asof=2015-05-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2017-05-24",
+        "2017-06-02",
+        "2018-04-01",
+        "2018-06-01",
+        "2019-06-07",
+        "2019-06-14",
+        "2019-09-14",
+        "2019-12-11",
+        "2019-12-14",
+        "2020-04-01",
+        "2020-05-01",
+        "2020-06-12",
+        "2021-02-15",
+        "2021-03-01",
+        "2021-05-19",
+        "2021-11-01",
+        "2021-11-22",
+        "2022-04-01",
+        "2022-05-09",
+        "2022-06-10",
+        "2022-06-17",
+        "2022-09-01",
+        "2023-06-01",
+        "2023-06-16",
+        "2023-11-29",
+        "2024-02-01",
+        "2024-04-01",
+        "2024-05-22",
+        "2024-11-01",
+        "2024-11-21",
+        "2025-04-01",
+        "2025-05-01",
+        "2025-06-01",
+        "2026-01-01",
+        "2026-05-01",
+        "2026-07-23",
+        "2026-08-12"
+      ],
+      "catalog_sha256": "bf64d63f43a4fadad6fbe41c8cf6bc59e34cb43a67006ee80e35551cf3ab8c5f",
+      "date": "2015-05-01",
+      "filtered_revisions": [],
+      "law": "326AC1000000238",
+      "references": [
+        {
+          "address": [
+            "53",
+            "",
+            ""
+          ],
+          "asof": "2015-05-01",
+          "law_candidates": [
+            "326AC1000000238"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
+          "quote": "昭和二十六年法律第二百三十八号）第五十三条",
+          "revision": "138AC0000000052_20150501_426AC0000000091",
+          "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+          "span": [
+            6,
+            27
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/326AC1000000238/2015-05-01-revisions.json",
+        "http_status": 200,
+        "sha256": "8d3e63930f56d7ba8752f8c5fc69be743cc7d76e1eebd4492644da6e08c63cda",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/326AC1000000238?amendment_date_to=2015-05-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/327AC0000000187/2015-05-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/327AC0000000187?asof=2015-05-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2017-05-24",
+        "2017-06-02",
+        "2018-04-01",
+        "2018-06-01",
+        "2019-06-07",
+        "2019-06-14",
+        "2019-09-14",
+        "2019-12-11",
+        "2019-12-14",
+        "2020-04-01",
+        "2020-05-01",
+        "2020-06-12",
+        "2021-03-01",
+        "2021-11-01",
+        "2021-11-22",
+        "2022-04-01",
+        "2022-05-09",
+        "2022-06-10",
+        "2022-06-17",
+        "2023-06-01",
+        "2023-11-29",
+        "2024-02-01",
+        "2024-04-01",
+        "2024-11-01",
+        "2025-04-01",
+        "2025-06-01",
+        "2026-01-01",
+        "2026-07-23",
+        "2026-08-12"
+      ],
+      "catalog_sha256": "740e9c01c06329e25331787809ab526431f05906f9181c043e9c153689667ea2",
+      "date": "2015-05-01",
+      "filtered_revisions": [],
+      "law": "327AC0000000187",
+      "references": [
+        {
+          "address": [
+            "6",
+            "",
+            ""
+          ],
+          "asof": "2015-05-01",
+          "law_candidates": [
+            "327AC0000000187"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "quote": "昭和二十七年法律第百八十七号）第六条",
+          "revision": "138AC0000000052_20150501_426AC0000000091",
+          "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+          "span": [
+            8,
+            26
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/327AC0000000187/2015-05-01-revisions.json",
+        "http_status": 200,
+        "sha256": "5a9496b9e282ebf853d53d1f5dfd732197574843988fdc1c54c45e0c956b5e0b",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/327AC0000000187?amendment_date_to=2015-05-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/328AC0100000227/2015-05-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/328AC0100000227?asof=2015-05-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2017-05-24",
+        "2017-06-02",
+        "2018-04-01",
+        "2018-06-01",
+        "2019-06-07",
+        "2019-06-14",
+        "2019-09-14",
+        "2019-12-11",
+        "2019-12-14",
+        "2020-04-01",
+        "2020-05-01",
+        "2020-06-12",
+        "2021-02-15",
+        "2021-03-01",
+        "2021-05-19",
+        "2021-11-01",
+        "2021-11-22",
+        "2022-04-01",
+        "2022-06-10",
+        "2022-06-17",
+        "2022-09-01",
+        "2023-06-01",
+        "2023-06-16",
+        "2023-11-29",
+        "2024-02-01",
+        "2024-04-01",
+        "2024-05-22",
+        "2024-11-01",
+        "2024-11-21",
+        "2025-04-01",
+        "2025-05-01",
+        "2025-06-01",
+        "2026-01-01",
+        "2026-05-01",
+        "2026-07-23",
+        "2026-08-12"
+      ],
+      "catalog_sha256": "da4061410e0367d45eda4c4a6d60302440ed238e3cc42a3ee3e19075e9f0ee5c",
+      "date": "2015-05-01",
+      "filtered_revisions": [],
+      "law": "328AC0100000227",
+      "references": [
+        {
+          "address": [
+            "58_2",
+            "",
+            ""
+          ],
+          "asof": "2015-05-01",
+          "law_candidates": [
+            "328AC0100000227"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[7]/ItemSentence[1]/Sentence[1]",
+          "quote": "昭和二十八年法律第二百二十七号）第五十八条の二",
+          "revision": "138AC0000000052_20150501_426AC0000000091",
+          "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+          "span": [
+            6,
+            29
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/328AC0100000227/2015-05-01-revisions.json",
+        "http_status": 200,
+        "sha256": "6f65b25c269116de7c9d3e7c01b6d6506f1d3b50d52230a396466bd4d2c57364",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/328AC0100000227?amendment_date_to=2015-05-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/334AC0000000127/2016-12-16-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/334AC0000000127?asof=2016-12-16&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-12-26",
+        "2017-05-30",
+        "2017-06-02",
+        "2018-05-30",
+        "2018-06-09",
+        "2018-12-07",
+        "2018-12-30",
+        "2019-02-01",
+        "2019-05-17",
+        "2019-05-27",
+        "2019-07-01",
+        "2020-04-01",
+        "2020-10-01",
+        "2021-05-19",
+        "2021-05-21",
+        "2021-10-01",
+        "2022-04-01",
+        "2022-05-25",
+        "2022-06-17",
+        "2022-10-01",
+        "2023-04-01",
+        "2023-07-03",
+        "2024-01-01",
+        "2024-04-01",
+        "2025-06-01",
+        "2026-05-21"
+      ],
+      "catalog_sha256": "3dd76b47b21652405da9ab494e157b757adb2b990f37d585aca05d33789f0d3d",
+      "date": "2016-12-16",
+      "filtered_revisions": [],
+      "law": "334AC0000000127",
+      "references": [
+        {
+          "address": [
+            "29",
+            "",
+            ""
+          ],
+          "asof": "2016-12-16",
+          "law_candidates": [
+            "334AC0000000127"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[23]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和三十四年法律第百二十七号）第二十九条",
+          "revision": "334AC0000000121_20161216_428AC0000000108",
+          "source_sha256": "3b85ff4f5c8c19517e5142f6a2a5523ecc938756fea956ce32304cefe312a48d",
+          "span": [
+            639,
+            659
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/334AC0000000127/2016-12-16-revisions.json",
+        "http_status": 200,
+        "sha256": "b7ba5facdd224cf0abf4afd2832b43aa0e1a3f957d6174f37e442e6d745d28f5",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/334AC0000000127?amendment_date_to=2016-12-16&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/338M50000800041/2016-04-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/338M50000800041?asof=2016-04-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-01-01",
+        "2019-12-16",
+        "2020-01-01",
+        "2021-01-01",
+        "2021-11-20",
+        "2023-01-01",
+        "2023-12-01",
+        "2024-01-01",
+        "2024-07-01",
+        "2024-10-30",
+        "2025-04-01",
+        "2025-06-01",
+        "2026-01-01",
+        "2026-07-01"
+      ],
+      "catalog_sha256": "a620a31afd0364a54aa02a70b142a10739cc4dd5a2d034ae03f3acd723099cfe",
+      "date": "2016-04-01",
+      "filtered_revisions": [],
+      "law": "338M50000800041",
+      "references": [
+        {
+          "address": [
+            "2",
+            "2",
+            ""
+          ],
+          "asof": "2016-04-01",
+          "law_candidates": [
+            "338M50000800041"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "quote": "昭和三十八年運輸省令第四十一号）第二条第二項",
+          "revision": "132M10001000024_20160401_428M60000800024",
+          "source_sha256": "040f56a69d252e5861eedd2407b4a51a744c00281cfd13db97ef195042dd363b",
+          "span": [
+            98,
+            120
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        },
+        {
+          "address": [
+            "2",
+            "2",
+            ""
+          ],
+          "asof": "2016-04-01",
+          "law_candidates": [
+            "338M50000800041"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "quote": "昭和三十八年運輸省令第四十一号）第二条第二項",
+          "revision": "132M10001000024_20160401_428M60000800025",
+          "source_sha256": "81d5de5c4ab37ad833887f9107fb540c4c1062ce31693037cafb2e76106efd9e",
+          "span": [
+            98,
+            120
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/338M50000800041/2016-04-01-revisions.json",
+        "http_status": 200,
+        "sha256": "f4738f4ed935903e05019f75c5393d924504e9cc51f867de18a6deb3ebb06a28",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/338M50000800041?amendment_date_to=2016-04-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/354AC0000000004/2005-04-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2005-04-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-10-01",
+        "2017-06-02",
+        "2018-05-25",
+        "2019-04-01",
+        "2019-05-17",
+        "2020-04-01",
+        "2022-05-25",
+        "2022-06-17",
+        "2023-02-20",
+        "2023-06-14",
+        "2024-03-01",
+        "2024-04-01",
+        "2024-05-24",
+        "2025-06-01",
+        "2025-06-06",
+        "2025-10-01",
+        "2026-04-01",
+        "2026-05-21"
+      ],
+      "catalog_sha256": "a07ae2c3acfbb96559f76c54527072dbbc72983efa8be1c4bad8e0284474a224",
+      "date": "2005-04-01",
+      "filtered_revisions": [],
+      "law": "354AC0000000004",
+      "references": [
+        {
+          "address": [
+            "156",
+            "1",
+            ""
+          ],
+          "asof": "2005-04-01",
+          "law_candidates": [
+            "354AC0000000004"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和五十四年法律第四号）第百五十六条第一項",
+          "revision": "126IO0000000261_20050401_416CO0000000419",
+          "source_sha256": "d5334a1879d566aed020eb18c3a1f1c114d04dc94c47215b64af30f6ab1bbf81",
+          "span": [
+            6,
+            27
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/354AC0000000004/2005-04-01-revisions.json",
+        "http_status": 200,
+        "sha256": "59609fa3d2e9765ca75fe51d6b5d6484f18958d5ef1cf62d59f92e8112986216",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/354AC0000000004?amendment_date_to=2005-04-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/354AC0000000004/2011-06-30-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004?asof=2011-06-30&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-10-01",
+        "2017-06-02",
+        "2018-05-25",
+        "2019-04-01",
+        "2019-05-17",
+        "2020-04-01",
+        "2022-05-25",
+        "2022-06-17",
+        "2023-02-20",
+        "2023-06-14",
+        "2024-03-01",
+        "2024-04-01",
+        "2024-05-24",
+        "2025-06-01",
+        "2025-06-06",
+        "2025-10-01",
+        "2026-04-01",
+        "2026-05-21"
+      ],
+      "catalog_sha256": "a07ae2c3acfbb96559f76c54527072dbbc72983efa8be1c4bad8e0284474a224",
+      "date": "2011-06-30",
+      "filtered_revisions": [],
+      "law": "354AC0000000004",
+      "references": [
+        {
+          "address": [
+            "82",
+            "",
+            ""
+          ],
+          "asof": "2011-06-30",
+          "law_candidates": [
+            "354AC0000000004"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[57]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和五十四年法律第四号）第八十二条",
+          "revision": "138AC0000000054_20110630_422AC0000000065",
+          "source_sha256": "7c9aaf7484aca40ee112456b9754c4c714687aea26be0c4ecb3606fcc58d6645",
+          "span": [
+            6,
+            23
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/354AC0000000004/2011-06-30-revisions.json",
+        "http_status": 200,
+        "sha256": "59609fa3d2e9765ca75fe51d6b5d6484f18958d5ef1cf62d59f92e8112986216",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/354AC0000000004?amendment_date_to=2011-06-30&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/356AC0000000059/2012-10-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/356AC0000000059?asof=2012-10-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2017-05-24",
+        "2017-06-02",
+        "2018-04-01",
+        "2018-06-01",
+        "2019-06-07",
+        "2019-06-14",
+        "2019-09-14",
+        "2019-12-11",
+        "2019-12-14",
+        "2020-04-01",
+        "2020-05-01",
+        "2020-06-12",
+        "2020-12-01",
+        "2021-03-01",
+        "2021-11-01",
+        "2021-11-22",
+        "2022-04-01",
+        "2022-05-09",
+        "2022-06-10",
+        "2022-06-17",
+        "2023-06-01",
+        "2023-06-14",
+        "2023-06-16",
+        "2023-11-29",
+        "2024-02-01",
+        "2024-04-01",
+        "2024-11-01",
+        "2025-04-01",
+        "2025-06-01",
+        "2025-10-01",
+        "2026-01-01",
+        "2026-07-23",
+        "2026-08-12"
+      ],
+      "catalog_sha256": "705092b658d36c4f67787eeca7e1da3fb58491bee9d0455906cdeb24b2578c38",
+      "date": "2012-10-01",
+      "filtered_revisions": [],
+      "law": "356AC0000000059",
+      "references": [
+        {
+          "address": [
+            "2",
+            "14",
+            ""
+          ],
+          "asof": "2012-10-01",
+          "law_candidates": [
+            "356AC0000000059"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和五十六年法律第五十九号）第二条第十四項",
+          "revision": "205M10000040032_20121001_424M60000040056",
+          "source_sha256": "c544daf0984e6456b850362444e6881278793c57f9314ef1ee510f0c27336cb8",
+          "span": [
+            158,
+            179
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/356AC0000000059/2012-10-01-revisions.json",
+        "http_status": 200,
+        "sha256": "11b8bd4c369feb603ec784d83bf3cb0ccec8674f0acbd3fb597d9e1d7ec32c5c",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/356AC0000000059?amendment_date_to=2012-10-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/356AC0000000059/2015-05-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/356AC0000000059?asof=2015-05-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2017-05-24",
+        "2017-06-02",
+        "2018-04-01",
+        "2018-06-01",
+        "2019-06-07",
+        "2019-06-14",
+        "2019-09-14",
+        "2019-12-11",
+        "2019-12-14",
+        "2020-04-01",
+        "2020-05-01",
+        "2020-06-12",
+        "2020-12-01",
+        "2021-03-01",
+        "2021-11-01",
+        "2021-11-22",
+        "2022-04-01",
+        "2022-05-09",
+        "2022-06-10",
+        "2022-06-17",
+        "2023-06-01",
+        "2023-06-14",
+        "2023-06-16",
+        "2023-11-29",
+        "2024-02-01",
+        "2024-04-01",
+        "2024-11-01",
+        "2025-04-01",
+        "2025-06-01",
+        "2025-10-01",
+        "2026-01-01",
+        "2026-07-23",
+        "2026-08-12"
+      ],
+      "catalog_sha256": "705092b658d36c4f67787eeca7e1da3fb58491bee9d0455906cdeb24b2578c38",
+      "date": "2015-05-01",
+      "filtered_revisions": [],
+      "law": "356AC0000000059",
+      "references": [
+        {
+          "address": [
+            "10",
+            "",
+            ""
+          ],
+          "asof": "2015-05-01",
+          "law_candidates": [
+            "356AC0000000059"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "quote": "昭和五十六年法律第五十九号）第十条",
+          "revision": "138AC0000000052_20150501_426AC0000000091",
+          "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+          "span": [
+            4,
+            21
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/356AC0000000059/2015-05-01-revisions.json",
+        "http_status": 200,
+        "sha256": "11b8bd4c369feb603ec784d83bf3cb0ccec8674f0acbd3fb597d9e1d7ec32c5c",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/356AC0000000059?amendment_date_to=2015-05-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/361AC0000000092/2006-10-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/361AC0000000092?asof=2006-10-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-04-01",
+        "2019-06-14",
+        "2019-09-14",
+        "2021-04-01",
+        "2021-11-01",
+        "2022-06-17",
+        "2023-04-28",
+        "2023-10-01",
+        "2025-06-01"
+      ],
+      "catalog_sha256": "af545af8df4f953dac2e454db70d7b761fb073d1ca824dba45fa9a467abd66f8",
+      "date": "2006-10-01",
+      "filtered_revisions": [],
+      "law": "361AC0000000092",
+      "references": [
+        {
+          "address": [
+            "18_2",
+            "",
+            ""
+          ],
+          "asof": "2006-10-01",
+          "law_candidates": [
+            "361AC0000000092"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[27]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和六十一年法律第九十二号）第十八条の二",
+          "revision": "210AC0000000076_20061001_418AC0000000019",
+          "source_sha256": "41765f63496d3fbb1931b164c465572b44f02e9f5669ce417875dda738111c97",
+          "span": [
+            6,
+            26
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/361AC0000000092/2006-10-01-revisions.json",
+        "http_status": 200,
+        "sha256": "9fc17436aea125437c05ab8c162db66b7e61f6bb0ae2e511deb1cfc982950886",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/361AC0000000092?amendment_date_to=2006-10-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/361AC0000000092/2009-01-05-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/361AC0000000092?asof=2009-01-05&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-04-01",
+        "2019-06-14",
+        "2019-09-14",
+        "2021-04-01",
+        "2021-11-01",
+        "2022-06-17",
+        "2023-04-28",
+        "2023-10-01",
+        "2025-06-01"
+      ],
+      "catalog_sha256": "af545af8df4f953dac2e454db70d7b761fb073d1ca824dba45fa9a467abd66f8",
+      "date": "2009-01-05",
+      "filtered_revisions": [],
+      "law": "361AC0000000092",
+      "references": [
+        {
+          "address": [
+            "3",
+            "1",
+            ""
+          ],
+          "asof": "2009-01-05",
+          "law_candidates": [
+            "361AC0000000092"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[29]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和六十一年法律第九十二号）第三条第一項",
+          "revision": "138AC0000000053_20090105_416AC0000000088",
+          "source_sha256": "1e2ca47cb5dfe2f5ba897ac603456b221b3060e00d8cd3fba13d6fcaaba505d1",
+          "span": [
+            6,
+            26
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/361AC0000000092/2009-01-05-revisions.json",
+        "http_status": 200,
+        "sha256": "9fc17436aea125437c05ab8c162db66b7e61f6bb0ae2e511deb1cfc982950886",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/361AC0000000092?amendment_date_to=2009-01-05&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/361AC0000000092/2014-04-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/361AC0000000092?asof=2014-04-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-04-01",
+        "2019-06-14",
+        "2019-09-14",
+        "2021-04-01",
+        "2021-11-01",
+        "2022-06-17",
+        "2023-04-28",
+        "2023-10-01",
+        "2025-06-01"
+      ],
+      "catalog_sha256": "af545af8df4f953dac2e454db70d7b761fb073d1ca824dba45fa9a467abd66f8",
+      "date": "2014-04-01",
+      "filtered_revisions": [],
+      "law": "361AC0000000092",
+      "references": [
+        {
+          "address": [
+            "62",
+            "1",
+            ""
+          ],
+          "asof": "2014-04-01",
+          "law_candidates": [
+            "361AC0000000092"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[25]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和六十一年法律第九十二号）第六十二条第一項",
+          "revision": "138M10001000037_20140401_426M60000800044",
+          "source_sha256": "4b4a5a78ea7408b38c6ab990173cc0c0f0b95a7502d10ce0da062e879a8ef8ac",
+          "span": [
+            35,
+            57
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/361AC0000000092/2014-04-01-revisions.json",
+        "http_status": 200,
+        "sha256": "9fc17436aea125437c05ab8c162db66b7e61f6bb0ae2e511deb1cfc982950886",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/361AC0000000092?amendment_date_to=2014-04-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/363AC0000000108/2009-04-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/363AC0000000108?asof=2009-04-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2017-10-01",
+        "2017-10-08",
+        "2017-11-01",
+        "2018-04-01",
+        "2018-04-10",
+        "2019-04-01",
+        "2019-07-01",
+        "2019-10-01",
+        "2020-04-01",
+        "2020-10-01",
+        "2021-04-01",
+        "2021-10-01",
+        "2022-01-01",
+        "2022-04-01",
+        "2022-06-17",
+        "2023-01-01",
+        "2023-04-01",
+        "2023-05-01",
+        "2023-06-07",
+        "2023-10-01",
+        "2023-11-29",
+        "2024-02-01",
+        "2024-04-01",
+        "2024-04-09",
+        "2024-10-01",
+        "2025-04-01",
+        "2025-06-01",
+        "2025-06-20",
+        "2025-10-01",
+        "2026-04-01",
+        "2026-10-01",
+        "2026-11-01"
+      ],
+      "catalog_sha256": "0cab16bdb9e53067c53530dec5477471aa302a84856ca762e32c0752a3c065f9",
+      "date": "2009-04-01",
+      "filtered_revisions": [],
+      "law": "363AC0000000108",
+      "references": [
+        {
+          "address": [
+            "47",
+            "2",
+            ""
+          ],
+          "asof": "2009-04-01",
+          "law_candidates": [
+            "363AC0000000108"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "quote": "昭和六十三年法律第百八号）第四十七条第二項",
+          "revision": "133IO0000000052_20090401_421CO0000000107",
+          "source_sha256": "e1820d74c3a05124a17c4e28d2e3760267930a6e8582404ae13098e80db45ce0",
+          "span": [
+            5,
+            26
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/363AC0000000108/2009-04-01-revisions.json",
+        "http_status": 200,
+        "sha256": "4e01517555943cafbdbd498b9c787fdc35de02658197f62e67a34c3c40a6b3c3",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/363AC0000000108?amendment_date_to=2009-04-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/401AC0000000091/2009-01-05-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000091?asof=2009-01-05&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2013-01-01",
+        "2019-05-17",
+        "2020-04-01",
+        "2022-05-25",
+        "2022-06-17",
+        "2023-02-20",
+        "2023-06-14",
+        "2024-03-01",
+        "2025-06-01",
+        "2025-06-06",
+        "2025-10-01",
+        "2026-05-21"
+      ],
+      "catalog_sha256": "c1b6d69f9786c1b53690079d01a5006933c9fcca34b4820777474796b9aa1dce",
+      "date": "2009-01-05",
+      "filtered_revisions": [],
+      "law": "401AC0000000091",
+      "references": [
+        {
+          "address": [
+            "56",
+            "",
+            ""
+          ],
+          "asof": "2009-01-05",
+          "law_candidates": [
+            "401AC0000000091"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成元年法律第九十一号）第五十六条",
+          "revision": "211AC0000000062_20090105_416AC0000000088",
+          "source_sha256": "313754362a02544f8f6bea8136223e2f613a34c72410c757df24585b81ef82ca",
+          "span": [
+            23,
+            40
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/401AC0000000091/2009-01-05-revisions.json",
+        "http_status": 200,
+        "sha256": "63d0b130e80334bd7d6603907b70bee5d3e82c11cc46d69832b3441b50839e87",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/401AC0000000091?amendment_date_to=2009-01-05&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/407AC0000000105/2014-12-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/407AC0000000105?asof=2014-12-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-12-02",
+        "2017-05-24",
+        "2017-06-02",
+        "2018-04-01",
+        "2019-04-01",
+        "2019-06-07",
+        "2019-06-14",
+        "2019-09-14",
+        "2019-12-11",
+        "2019-12-14",
+        "2020-04-01",
+        "2020-05-01",
+        "2020-06-12",
+        "2021-02-15",
+        "2021-03-01",
+        "2021-05-19",
+        "2021-11-01",
+        "2021-11-22",
+        "2022-03-31",
+        "2022-04-01",
+        "2022-05-09",
+        "2022-06-17",
+        "2022-09-01",
+        "2023-06-14",
+        "2023-06-16",
+        "2023-11-29",
+        "2024-02-01",
+        "2024-04-01",
+        "2024-11-01",
+        "2025-04-01",
+        "2025-06-01",
+        "2025-06-06",
+        "2025-10-01",
+        "2026-01-01",
+        "2026-06-01",
+        "2026-07-23",
+        "2026-08-12"
+      ],
+      "catalog_sha256": "a4f3aa9b5f267c04344b66971f4ca88bf83c34a720a07552dfd1815c8812ab16",
+      "date": "2014-12-01",
+      "filtered_revisions": [],
+      "law": "407AC0000000105",
+      "references": [
+        {
+          "address": [
+            "2",
+            "5",
+            ""
+          ],
+          "asof": "2014-12-01",
+          "law_candidates": [
+            "407AC0000000105"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+          "quote": "平成七年法律第百五号）第二条第五項",
+          "revision": "416AC0000000075_20141201_425AC0000000045",
+          "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+          "span": [
+            16,
+            33
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/407AC0000000105/2014-12-01-revisions.json",
+        "http_status": 200,
+        "sha256": "9003733574f1fce61c7d23044b3440741c415d3c62d3385a03c3679d28453919",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/407AC0000000105?amendment_date_to=2014-12-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/407AC0000000105/2015-05-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/407AC0000000105?asof=2015-05-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-12-02",
+        "2017-05-24",
+        "2017-06-02",
+        "2018-04-01",
+        "2019-04-01",
+        "2019-06-07",
+        "2019-06-14",
+        "2019-09-14",
+        "2019-12-11",
+        "2019-12-14",
+        "2020-04-01",
+        "2020-05-01",
+        "2020-06-12",
+        "2021-02-15",
+        "2021-03-01",
+        "2021-05-19",
+        "2021-11-01",
+        "2021-11-22",
+        "2022-03-31",
+        "2022-04-01",
+        "2022-05-09",
+        "2022-06-17",
+        "2022-09-01",
+        "2023-06-14",
+        "2023-06-16",
+        "2023-11-29",
+        "2024-02-01",
+        "2024-04-01",
+        "2024-11-01",
+        "2025-04-01",
+        "2025-06-01",
+        "2025-06-06",
+        "2025-10-01",
+        "2026-01-01",
+        "2026-06-01",
+        "2026-07-23",
+        "2026-08-12"
+      ],
+      "catalog_sha256": "a4f3aa9b5f267c04344b66971f4ca88bf83c34a720a07552dfd1815c8812ab16",
+      "date": "2015-05-01",
+      "filtered_revisions": [],
+      "law": "407AC0000000105",
+      "references": [
+        {
+          "address": [
+            "97",
+            "",
+            ""
+          ],
+          "asof": "2015-05-01",
+          "law_candidates": [
+            "407AC0000000105"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+          "quote": "平成七年法律第百五号）第九十七条",
+          "revision": "138AC0000000052_20150501_426AC0000000091",
+          "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+          "span": [
+            5,
+            21
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/407AC0000000105/2015-05-01-revisions.json",
+        "http_status": 200,
+        "sha256": "9003733574f1fce61c7d23044b3440741c415d3c62d3385a03c3679d28453919",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/407AC0000000105?amendment_date_to=2015-05-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/408AC0000000109/2011-06-30-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2011-06-30&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2012-10-01",
+        "2017-06-02",
+        "2020-04-01",
+        "2020-10-01",
+        "2021-04-28",
+        "2022-05-25",
+        "2023-02-20",
+        "2023-03-01",
+        "2023-04-01",
+        "2023-06-06",
+        "2023-11-15",
+        "2024-03-01",
+        "2025-05-23",
+        "2025-07-22",
+        "2026-05-21",
+        "2026-06-24"
+      ],
+      "catalog_sha256": "0ef7af127fc280493333baed77276788e3813e4fe2b3308db49294c3ae488cf0",
+      "date": "2011-06-30",
+      "filtered_revisions": [],
+      "law": "408AC0000000109",
+      "references": [
+        {
+          "address": [
+            "10",
+            "2",
+            ""
+          ],
+          "asof": "2011-06-30",
+          "law_candidates": [
+            "408AC0000000109"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[55]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成八年法律第百九号）第十条第二項",
+          "revision": "138AC0000000054_20110630_422AC0000000065",
+          "source_sha256": "7c9aaf7484aca40ee112456b9754c4c714687aea26be0c4ecb3606fcc58d6645",
+          "span": [
+            6,
+            23
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/408AC0000000109/2011-06-30-revisions.json",
+        "http_status": 200,
+        "sha256": "42de638c0d5fe7d824d3a097235322f2021e4d79f3917aba7a853b2c09bedb1d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/408AC0000000109?amendment_date_to=2011-06-30&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/410AC0000000105/2014-12-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/410AC0000000105?asof=2014-12-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-04-01",
+        "2017-05-24",
+        "2017-06-02",
+        "2017-12-01",
+        "2018-04-01",
+        "2019-06-14",
+        "2019-09-14",
+        "2019-12-11",
+        "2019-12-14",
+        "2020-04-01",
+        "2020-06-12",
+        "2021-02-15",
+        "2021-03-01",
+        "2021-05-19",
+        "2021-09-01",
+        "2021-11-01",
+        "2022-04-01",
+        "2022-06-01",
+        "2022-06-17",
+        "2022-09-01",
+        "2023-06-14",
+        "2023-11-29",
+        "2024-02-01",
+        "2024-04-01",
+        "2024-11-01",
+        "2025-04-01",
+        "2025-06-01",
+        "2025-06-06",
+        "2025-10-01"
+      ],
+      "catalog_sha256": "87a0f690cb39d2b1afaa68ba12905dbd854eb9db6311a79979932c78fdfdd8de",
+      "date": "2014-12-01",
+      "filtered_revisions": [],
+      "law": "410AC0000000105",
+      "references": [
+        {
+          "address": [
+            "126",
+            "",
+            ""
+          ],
+          "asof": "2014-12-01",
+          "law_candidates": [
+            "410AC0000000105"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[5]/ItemSentence[1]/Column[1]/Sentence[1]",
+          "quote": "平成十年法律第百五号）第百二十六条",
+          "revision": "416AC0000000075_20141201_425AC0000000045",
+          "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+          "span": [
+            13,
+            30
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/410AC0000000105/2014-12-01-revisions.json",
+        "http_status": 200,
+        "sha256": "a15992ae03ce05465045d903c7b681b2382dc2d60841f9871187fba19df01d9b",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/410AC0000000105?amendment_date_to=2014-12-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/411AC0000000225/2014-12-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000225?asof=2014-12-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2015-05-01",
+        "2017-06-02",
+        "2019-05-17",
+        "2019-12-11",
+        "2020-04-01",
+        "2021-03-01",
+        "2022-05-25",
+        "2022-06-17",
+        "2023-06-14",
+        "2024-01-01",
+        "2024-03-01",
+        "2024-05-24",
+        "2025-06-01",
+        "2025-06-06",
+        "2025-10-01",
+        "2026-04-01",
+        "2026-05-21"
+      ],
+      "catalog_sha256": "c930bf94cfcdb04629a23763edf6bf795cd8a88f0c72f923054261eab856fc5b",
+      "date": "2014-12-01",
+      "filtered_revisions": [],
+      "law": "411AC0000000225",
+      "references": [
+        {
+          "address": [
+            "239",
+            "1",
+            ""
+          ],
+          "asof": "2014-12-01",
+          "law_candidates": [
+            "411AC0000000225"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[1]/Article[5]/Paragraph[1]/Item[10]/Subitem1[2]/Subitem1Sentence[1]/Column[1]/Sentence[1]",
+          "quote": "平成十一年法律第二百二十五号）第二百三十九条第一項",
+          "revision": "416AC0000000075_20141201_425AC0000000045",
+          "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+          "span": [
+            6,
+            31
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/411AC0000000225/2014-12-01-revisions.json",
+        "http_status": 200,
+        "sha256": "f54037bfd060f39a5f52d39ea7cdc1cc86b06d02339a545c64eb41dbb6006740",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/411AC0000000225?amendment_date_to=2014-12-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/413AC0000000075/2009-01-05-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/413AC0000000075?asof=2009-01-05&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-04-01",
+        "2019-06-14",
+        "2019-09-14",
+        "2019-12-11",
+        "2019-12-14",
+        "2021-03-01",
+        "2021-05-19",
+        "2021-09-01",
+        "2022-05-25",
+        "2022-06-17",
+        "2022-09-01",
+        "2023-11-29",
+        "2024-04-01",
+        "2024-05-22",
+        "2024-11-01",
+        "2024-11-21",
+        "2025-05-01",
+        "2025-06-01",
+        "2026-05-21"
+      ],
+      "catalog_sha256": "08807c957cdcb6a2c2f3a4106127775db3ceafb2967f85f688b94e8981835eb0",
+      "date": "2009-01-05",
+      "filtered_revisions": [],
+      "law": "413AC0000000075",
+      "references": [
+        {
+          "address": [
+            "278",
+            "1",
+            ""
+          ],
+          "asof": "2009-01-05",
+          "law_candidates": [
+            "413AC0000000075"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成十三年法律第七十五号）第二百七十八条第一項",
+          "revision": "138AC0000000053_20090105_416AC0000000088",
+          "source_sha256": "1e2ca47cb5dfe2f5ba897ac603456b221b3060e00d8cd3fba13d6fcaaba505d1",
+          "span": [
+            78,
+            101
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/413AC0000000075/2009-01-05-revisions.json",
+        "http_status": 200,
+        "sha256": "61fd44c7d3812d71d07ed6b66d30b4a80cae777140c06ddafb97026eb6b0d790",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/413AC0000000075?amendment_date_to=2009-01-05&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/413AC0000000093/2015-05-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/413AC0000000093?asof=2015-05-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2017-05-24",
+        "2017-06-02",
+        "2018-04-01",
+        "2018-06-01",
+        "2019-04-01",
+        "2019-06-07",
+        "2019-06-14",
+        "2019-09-14",
+        "2019-12-11",
+        "2019-12-14",
+        "2020-04-01",
+        "2020-05-01",
+        "2020-06-12",
+        "2020-12-01",
+        "2021-03-01",
+        "2021-11-01",
+        "2021-11-22",
+        "2022-04-01",
+        "2022-06-10",
+        "2022-06-17",
+        "2022-09-01",
+        "2023-06-01",
+        "2023-06-16",
+        "2023-11-29",
+        "2024-02-01",
+        "2024-04-01",
+        "2024-05-22",
+        "2024-11-01",
+        "2024-11-21",
+        "2025-04-01",
+        "2025-05-01",
+        "2025-06-01",
+        "2026-01-01",
+        "2026-05-01",
+        "2026-05-08",
+        "2026-07-01",
+        "2026-07-23",
+        "2026-08-12"
+      ],
+      "catalog_sha256": "231e3cad20db8da3da557aa2e7044a3fde37bec385231161b61519bdacb5974b",
+      "date": "2015-05-01",
+      "filtered_revisions": [],
+      "law": "413AC0000000093",
+      "references": [
+        {
+          "address": [
+            "54",
+            "",
+            ""
+          ],
+          "asof": "2015-05-01",
+          "law_candidates": [
+            "413AC0000000093"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+          "quote": "平成十三年法律第九十三号）第五十四条",
+          "revision": "138AC0000000052_20150501_426AC0000000091",
+          "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+          "span": [
+            8,
+            26
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/413AC0000000093/2015-05-01-revisions.json",
+        "http_status": 200,
+        "sha256": "f105777347915f0db659442195b6e4561285406f651eb459a9538d52fb78fe69",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/413AC0000000093?amendment_date_to=2015-05-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/414AC0000000099/2009-04-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000099?asof=2009-04-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-04-01",
+        "2020-12-04",
+        "2021-05-01",
+        "2022-06-17",
+        "2023-06-16",
+        "2024-04-01",
+        "2025-06-01",
+        "2026-05-21",
+        "2026-06-19",
+        "2026-12-01"
+      ],
+      "catalog_sha256": "762e1201af9580a78c697ba4cdb200a021f1942baba6f5fe395a21e89f1fe06b",
+      "date": "2009-04-01",
+      "filtered_revisions": [],
+      "law": "414AC0000000099",
+      "references": [
+        {
+          "address": [
+            "2",
+            "6",
+            ""
+          ],
+          "asof": "2009-04-01",
+          "law_candidates": [
+            "414AC0000000099"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成十四年法律第九十九号）第二条第六項",
+          "revision": "133IO0000000052_20090401_421CO0000000107",
+          "source_sha256": "e1820d74c3a05124a17c4e28d2e3760267930a6e8582404ae13098e80db45ce0",
+          "span": [
+            57,
+            76
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/414AC0000000099/2009-04-01-revisions.json",
+        "http_status": 200,
+        "sha256": "30faaae24901c0e82f19d0ea21a53ccdef1719cc9c1abd8bea7abd942438039e",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/414AC0000000099?amendment_date_to=2009-04-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/414AC0000000099/2012-10-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000099?asof=2012-10-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-04-01",
+        "2020-12-04",
+        "2021-05-01",
+        "2022-06-17",
+        "2023-06-16",
+        "2024-04-01",
+        "2025-06-01",
+        "2026-05-21",
+        "2026-06-19",
+        "2026-12-01"
+      ],
+      "catalog_sha256": "762e1201af9580a78c697ba4cdb200a021f1942baba6f5fe395a21e89f1fe06b",
+      "date": "2012-10-01",
+      "filtered_revisions": [],
+      "law": "414AC0000000099",
+      "references": [
+        {
+          "address": [
+            "2",
+            "3",
+            ""
+          ],
+          "asof": "2012-10-01",
+          "law_candidates": [
+            "414AC0000000099"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[9]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成十四年法律第九十九号）第二条第三項",
+          "revision": "132AC0000000095_20121001_424AC0000000030",
+          "source_sha256": "85483b427c16616278464d03fde017fa35d0206b010e2d5775b28578224c8239",
+          "span": [
+            32,
+            51
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        },
+        {
+          "address": [
+            "2",
+            "6",
+            ""
+          ],
+          "asof": "2012-10-01",
+          "law_candidates": [
+            "414AC0000000099"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成十四年法律第九十九号）第二条第六項",
+          "revision": "205M10000040032_20121001_424M60000040056",
+          "source_sha256": "c544daf0984e6456b850362444e6881278793c57f9314ef1ee510f0c27336cb8",
+          "span": [
+            24,
+            43
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/414AC0000000099/2012-10-01-revisions.json",
+        "http_status": 200,
+        "sha256": "30faaae24901c0e82f19d0ea21a53ccdef1719cc9c1abd8bea7abd942438039e",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/414AC0000000099?amendment_date_to=2012-10-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/414AC0000000099/2014-12-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000099?asof=2014-12-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-04-01",
+        "2020-12-04",
+        "2021-05-01",
+        "2022-06-17",
+        "2023-06-16",
+        "2024-04-01",
+        "2025-06-01",
+        "2026-05-21",
+        "2026-06-19",
+        "2026-12-01"
+      ],
+      "catalog_sha256": "762e1201af9580a78c697ba4cdb200a021f1942baba6f5fe395a21e89f1fe06b",
+      "date": "2014-12-01",
+      "filtered_revisions": [],
+      "law": "414AC0000000099",
+      "references": [
+        {
+          "address": [
+            "2",
+            "3",
+            ""
+          ],
+          "asof": "2014-12-01",
+          "law_candidates": [
+            "414AC0000000099"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[2]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成十四年法律第九十九号）第二条第三項",
+          "revision": "416AC0000000075_20141201_425AC0000000045",
+          "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+          "span": [
+            80,
+            99
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/414AC0000000099/2014-12-01-revisions.json",
+        "http_status": 200,
+        "sha256": "30faaae24901c0e82f19d0ea21a53ccdef1719cc9c1abd8bea7abd942438039e",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/414AC0000000099?amendment_date_to=2014-12-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/414AC0000000151/2004-03-31-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000151?asof=2004-03-31&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-11-01",
+        "2018-06-01",
+        "2018-08-01",
+        "2019-05-31",
+        "2019-12-01",
+        "2019-12-16",
+        "2020-01-07",
+        "2021-05-19",
+        "2021-09-01",
+        "2023-06-16",
+        "2024-03-01",
+        "2024-06-07",
+        "2025-03-08",
+        "2025-04-01",
+        "2025-05-23",
+        "2026-04-01",
+        "2026-07-17",
+        "2026-11-02"
+      ],
+      "catalog_sha256": "6d1f457750112cec8ae2ca8d0c45c6936c8fb0fa555a838512e64094f09a79ee",
+      "date": "2004-03-31",
+      "filtered_revisions": [],
+      "law": "414AC0000000151",
+      "references": [
+        {
+          "address": [
+            "3",
+            "1",
+            ""
+          ],
+          "asof": "2004-03-31",
+          "law_candidates": [
+            "414AC0000000151"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成十四年法律第百五十一号）第三条第一項",
+          "revision": "203M10001000011_20040331_416M60000400047",
+          "source_sha256": "d516cd57a56e2b5654fc4bab98cbc975fd1952241e290584daadc903794095a4",
+          "span": [
+            26,
+            46
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/414AC0000000151/2004-03-31-revisions.json",
+        "http_status": 200,
+        "sha256": "b5240e5048be2cc55831c38a716c66dd9e8518864a650eee2c9598d01ee8720e",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/414AC0000000151?amendment_date_to=2004-03-31&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/414AC0000000151/2016-04-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000151?asof=2016-04-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-11-01",
+        "2018-06-01",
+        "2018-08-01",
+        "2019-05-31",
+        "2019-12-01",
+        "2019-12-16",
+        "2020-01-07",
+        "2021-05-19",
+        "2021-09-01",
+        "2023-06-16",
+        "2024-03-01",
+        "2024-06-07",
+        "2025-03-08",
+        "2025-04-01",
+        "2025-05-23",
+        "2026-04-01",
+        "2026-07-17",
+        "2026-11-02"
+      ],
+      "catalog_sha256": "6d1f457750112cec8ae2ca8d0c45c6936c8fb0fa555a838512e64094f09a79ee",
+      "date": "2016-04-01",
+      "filtered_revisions": [],
+      "law": "414AC0000000151",
+      "references": [
+        {
+          "address": [
+            "3",
+            "1",
+            ""
+          ],
+          "asof": "2016-04-01",
+          "law_candidates": [
+            "414AC0000000151"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[2]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "quote": "平成十四年法律第百五十一号）第三条第一項",
+          "revision": "132M10001000024_20160401_428M60000800024",
+          "source_sha256": "040f56a69d252e5861eedd2407b4a51a744c00281cfd13db97ef195042dd363b",
+          "span": [
+            31,
+            51
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        },
+        {
+          "address": [
+            "3",
+            "1",
+            ""
+          ],
+          "asof": "2016-04-01",
+          "law_candidates": [
+            "414AC0000000151"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[2]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "quote": "平成十四年法律第百五十一号）第三条第一項",
+          "revision": "132M10001000024_20160401_428M60000800025",
+          "source_sha256": "81d5de5c4ab37ad833887f9107fb540c4c1062ce31693037cafb2e76106efd9e",
+          "span": [
+            31,
+            51
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/414AC0000000151/2016-04-01-revisions.json",
+        "http_status": 200,
+        "sha256": "b5240e5048be2cc55831c38a716c66dd9e8518864a650eee2c9598d01ee8720e",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/414AC0000000151?amendment_date_to=2016-04-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/416AC0000000123/2011-06-30-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2011-06-30&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-04-01",
+        "2017-05-30",
+        "2017-06-02",
+        "2018-07-13",
+        "2019-12-11",
+        "2019-12-16",
+        "2020-04-01",
+        "2020-09-29",
+        "2021-04-28",
+        "2021-05-19",
+        "2022-04-01",
+        "2022-05-18",
+        "2022-06-17",
+        "2022-09-01",
+        "2023-04-01",
+        "2023-06-16",
+        "2024-04-01",
+        "2025-06-01",
+        "2026-02-02",
+        "2026-04-01",
+        "2026-05-21",
+        "2026-06-24"
+      ],
+      "catalog_sha256": "334d99ad0fce47d8de08747e671e219e5f51ad4d49c6db4cdaa79a5f454c64d6",
+      "date": "2011-06-30",
+      "filtered_revisions": [],
+      "law": "416AC0000000123",
+      "references": [
+        {
+          "address": [
+            "59",
+            "",
+            ""
+          ],
+          "asof": "2011-06-30",
+          "law_candidates": [
+            "416AC0000000123"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成十六年法律第百二十三号）第五十九条",
+          "revision": "138AC0000000054_20110630_422AC0000000065",
+          "source_sha256": "7c9aaf7484aca40ee112456b9754c4c714687aea26be0c4ecb3606fcc58d6645",
+          "span": [
+            42,
+            61
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/416AC0000000123/2011-06-30-revisions.json",
+        "http_status": 200,
+        "sha256": "b3f59e473e7c4cdd1da246f7510c8646e88bc518e200708e3fe196d714abfaa8",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/416AC0000000123?amendment_date_to=2011-06-30&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/416AC0000000123/2015-05-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000123?asof=2015-05-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2016-04-01",
+        "2017-05-30",
+        "2017-06-02",
+        "2018-07-13",
+        "2019-12-11",
+        "2019-12-16",
+        "2020-04-01",
+        "2020-09-29",
+        "2021-04-28",
+        "2021-05-19",
+        "2022-04-01",
+        "2022-05-18",
+        "2022-06-17",
+        "2022-09-01",
+        "2023-04-01",
+        "2023-06-16",
+        "2024-04-01",
+        "2025-06-01",
+        "2026-02-02",
+        "2026-04-01",
+        "2026-05-21",
+        "2026-06-24"
+      ],
+      "catalog_sha256": "334d99ad0fce47d8de08747e671e219e5f51ad4d49c6db4cdaa79a5f454c64d6",
+      "date": "2015-05-01",
+      "filtered_revisions": [],
+      "law": "416AC0000000123",
+      "references": [
+        {
+          "address": [
+            "83",
+            "1",
+            "1"
+          ],
+          "asof": "2015-05-01",
+          "law_candidates": [
+            "416AC0000000123"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成十六年法律第百二十三号）第八十三条第一項第一号",
+          "revision": "138AC0000000052_20150501_426AC0000000091",
+          "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+          "span": [
+            29,
+            54
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/416AC0000000123/2015-05-01-revisions.json",
+        "http_status": 200,
+        "sha256": "b3f59e473e7c4cdd1da246f7510c8646e88bc518e200708e3fe196d714abfaa8",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/416AC0000000123?amendment_date_to=2015-05-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/416AC0000000154/2015-05-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000154?asof=2015-05-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2017-05-24",
+        "2017-06-02",
+        "2018-04-01",
+        "2019-06-14",
+        "2019-09-14",
+        "2019-12-14",
+        "2020-04-01",
+        "2022-06-10",
+        "2022-06-17",
+        "2023-06-01",
+        "2023-06-16",
+        "2023-11-29",
+        "2024-04-01",
+        "2024-06-14",
+        "2024-11-01",
+        "2025-04-01",
+        "2025-06-01",
+        "2026-04-01",
+        "2026-05-25",
+        "2026-06-01",
+        "2026-07-23",
+        "2026-08-12"
+      ],
+      "catalog_sha256": "0f9571f65f90bd1339b65ec152a06ec414f8c35b7cb0acd2493844114d0c5fd3",
+      "date": "2015-05-01",
+      "filtered_revisions": [],
+      "law": "416AC0000000154",
+      "references": [
+        {
+          "address": [
+            "3",
+            "",
+            ""
+          ],
+          "asof": "2015-05-01",
+          "law_candidates": [
+            "416AC0000000154"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成十六年法律第百五十四号）第三条",
+          "revision": "138AC0000000052_20150501_426AC0000000091",
+          "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+          "span": [
+            103,
+            120
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/416AC0000000154/2015-05-01-revisions.json",
+        "http_status": 200,
+        "sha256": "9bc61676c404f53a7cdefb50818335aed9714e7c470324eac1791362ff545ef4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/416AC0000000154?amendment_date_to=2015-05-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/417AC0000000086/2013-01-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/417AC0000000086?asof=2013-01-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2017-06-02",
+        "2019-05-17",
+        "2020-04-01",
+        "2020-08-29",
+        "2020-12-01",
+        "2021-03-01",
+        "2022-05-25",
+        "2022-06-10",
+        "2022-06-17",
+        "2022-09-01",
+        "2022-10-01",
+        "2022-11-01",
+        "2023-06-01",
+        "2023-06-14",
+        "2024-05-22",
+        "2024-11-21",
+        "2025-05-01",
+        "2025-06-01",
+        "2025-06-06",
+        "2025-10-01",
+        "2026-05-01",
+        "2026-05-21",
+        "2026-06-24",
+        "2026-07-23",
+        "2026-08-12"
+      ],
+      "catalog_sha256": "ce8650a54e8e57b8d61f197c7a7adbea3beddfa4297139455fdf54dce3918d63",
+      "date": "2013-01-01",
+      "filtered_revisions": [],
+      "law": "417AC0000000086",
+      "references": [
+        {
+          "address": [
+            "30",
+            "1",
+            ""
+          ],
+          "asof": "2013-01-01",
+          "law_candidates": [
+            "417AC0000000086"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "quote": "平成十七年法律第八十六号）第三十条第一項",
+          "revision": "141AC0000000053_20130101_423AC0000000053",
+          "source_sha256": "a29f232427c0c49f5a34485e3e2f53530753acc5aa07a52e90488915fd1886b1",
+          "span": [
+            4,
+            24
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/417AC0000000086/2013-01-01-revisions.json",
+        "http_status": 200,
+        "sha256": "5393dee5fbd2a24368c874ee094f010f622e4bb9fa907a2fb9662d17a3ec9236",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/417AC0000000086?amendment_date_to=2013-01-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/417AC0000000086/2014-04-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/417AC0000000086?asof=2014-04-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2017-06-02",
+        "2019-05-17",
+        "2020-04-01",
+        "2020-08-29",
+        "2020-12-01",
+        "2021-03-01",
+        "2022-05-25",
+        "2022-06-10",
+        "2022-06-17",
+        "2022-09-01",
+        "2022-10-01",
+        "2022-11-01",
+        "2023-06-01",
+        "2023-06-14",
+        "2024-05-22",
+        "2024-11-21",
+        "2025-05-01",
+        "2025-06-01",
+        "2025-06-06",
+        "2025-10-01",
+        "2026-05-01",
+        "2026-05-21",
+        "2026-06-24",
+        "2026-07-23",
+        "2026-08-12"
+      ],
+      "catalog_sha256": "ce8650a54e8e57b8d61f197c7a7adbea3beddfa4297139455fdf54dce3918d63",
+      "date": "2014-04-01",
+      "filtered_revisions": [],
+      "law": "417AC0000000086",
+      "references": [
+        {
+          "address": [
+            "939",
+            "",
+            ""
+          ],
+          "asof": "2014-04-01",
+          "law_candidates": [
+            "417AC0000000086"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成十七年法律第八十六号）第九百三十九条",
+          "revision": "138M10001000037_20140401_426M60000800044",
+          "source_sha256": "4b4a5a78ea7408b38c6ab990173cc0c0f0b95a7502d10ce0da062e879a8ef8ac",
+          "span": [
+            39,
+            59
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/417AC0000000086/2014-04-01-revisions.json",
+        "http_status": 200,
+        "sha256": "5393dee5fbd2a24368c874ee094f010f622e4bb9fa907a2fb9662d17a3ec9236",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/417AC0000000086?amendment_date_to=2014-04-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/417AC0000000086/2014-12-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/417AC0000000086?asof=2014-12-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2017-06-02",
+        "2019-05-17",
+        "2020-04-01",
+        "2020-08-29",
+        "2020-12-01",
+        "2021-03-01",
+        "2022-05-25",
+        "2022-06-10",
+        "2022-06-17",
+        "2022-09-01",
+        "2022-10-01",
+        "2022-11-01",
+        "2023-06-01",
+        "2023-06-14",
+        "2024-05-22",
+        "2024-11-21",
+        "2025-05-01",
+        "2025-06-01",
+        "2025-06-06",
+        "2025-10-01",
+        "2026-05-01",
+        "2026-05-21",
+        "2026-06-24",
+        "2026-07-23",
+        "2026-08-12"
+      ],
+      "catalog_sha256": "ce8650a54e8e57b8d61f197c7a7adbea3beddfa4297139455fdf54dce3918d63",
+      "date": "2014-12-01",
+      "filtered_revisions": [],
+      "law": "417AC0000000086",
+      "references": [
+        {
+          "address": [
+            "879",
+            "3",
+            ""
+          ],
+          "asof": "2014-12-01",
+          "law_candidates": [
+            "417AC0000000086"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成十七年法律第八十六号）第八百七十九条第三項",
+          "revision": "416AC0000000075_20141201_425AC0000000045",
+          "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+          "span": [
+            89,
+            112
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/417AC0000000086/2014-12-01-revisions.json",
+        "http_status": 200,
+        "sha256": "5393dee5fbd2a24368c874ee094f010f622e4bb9fa907a2fb9662d17a3ec9236",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/417AC0000000086?amendment_date_to=2014-12-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/417AC0000000086/2015-05-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/417AC0000000086?asof=2015-05-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2017-06-02",
+        "2019-05-17",
+        "2020-04-01",
+        "2020-08-29",
+        "2020-12-01",
+        "2021-03-01",
+        "2022-05-25",
+        "2022-06-10",
+        "2022-06-17",
+        "2022-09-01",
+        "2022-10-01",
+        "2022-11-01",
+        "2023-06-01",
+        "2023-06-14",
+        "2024-05-22",
+        "2024-11-21",
+        "2025-05-01",
+        "2025-06-01",
+        "2025-06-06",
+        "2025-10-01",
+        "2026-05-01",
+        "2026-05-21",
+        "2026-06-24",
+        "2026-07-23",
+        "2026-08-12"
+      ],
+      "catalog_sha256": "ce8650a54e8e57b8d61f197c7a7adbea3beddfa4297139455fdf54dce3918d63",
+      "date": "2015-05-01",
+      "filtered_revisions": [],
+      "law": "417AC0000000086",
+      "references": [
+        {
+          "address": [
+            "702",
+            "",
+            ""
+          ],
+          "asof": "2015-05-01",
+          "law_candidates": [
+            "417AC0000000086"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成十七年法律第八十六号）第七百二条",
+          "revision": "138AC0000000052_20150501_426AC0000000091",
+          "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+          "span": [
+            13,
+            31
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/417AC0000000086/2015-05-01-revisions.json",
+        "http_status": 200,
+        "sha256": "5393dee5fbd2a24368c874ee094f010f622e4bb9fa907a2fb9662d17a3ec9236",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/417AC0000000086?amendment_date_to=2015-05-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/417AC0000000097/2012-10-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/417AC0000000097?asof=2012-10-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2017-04-01",
+        "2018-01-01",
+        "2018-08-20",
+        "2019-04-01",
+        "2019-06-07",
+        "2020-05-01",
+        "2021-09-01",
+        "2021-11-22",
+        "2022-06-17",
+        "2024-05-22",
+        "2024-11-21",
+        "2025-05-01",
+        "2025-06-01",
+        "2026-06-25",
+        "2026-08-12",
+        "2026-12-01"
+      ],
+      "catalog_sha256": "2e3f77773f1e413b0b0b4e72633df01dfda77c754660463177b7cad589df3a12",
+      "date": "2012-10-01",
+      "filtered_revisions": [],
+      "law": "417AC0000000097",
+      "references": [
+        {
+          "address": [
+            "94",
+            "",
+            ""
+          ],
+          "asof": "2012-10-01",
+          "law_candidates": [
+            "417AC0000000097"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成十七年法律第九十七号）第九十四条",
+          "revision": "205M10000040032_20121001_424M60000040056",
+          "source_sha256": "c544daf0984e6456b850362444e6881278793c57f9314ef1ee510f0c27336cb8",
+          "span": [
+            36,
+            54
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/417AC0000000097/2012-10-01-revisions.json",
+        "http_status": 200,
+        "sha256": "03724da9c301328d27313a19e537b2016c94e1a088d320e314e3f61bb5c66e21",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/417AC0000000097?amendment_date_to=2012-10-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/418AC0000000048/2013-01-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/418AC0000000048?asof=2013-01-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2015-05-01",
+        "2017-06-02",
+        "2019-12-11",
+        "2020-04-01",
+        "2021-02-15",
+        "2021-03-01",
+        "2022-05-25",
+        "2022-06-17",
+        "2022-09-01",
+        "2022-11-01",
+        "2023-06-14",
+        "2025-06-01",
+        "2025-10-01",
+        "2026-05-21",
+        "2026-06-24"
+      ],
+      "catalog_sha256": "15565004f3e239d9c4e0ea04360071340b12105ac316a2232a44f04fd4df03ed",
+      "date": "2013-01-01",
+      "filtered_revisions": [],
+      "law": "418AC0000000048",
+      "references": [
+        {
+          "address": [
+            "13",
+            "",
+            ""
+          ],
+          "asof": "2013-01-01",
+          "law_candidates": [
+            "418AC0000000048"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "quote": "平成十八年法律第四十八号）第十三条",
+          "revision": "141AC0000000053_20130101_423AC0000000053",
+          "source_sha256": "a29f232427c0c49f5a34485e3e2f53530753acc5aa07a52e90488915fd1886b1",
+          "span": [
+            53,
+            70
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/418AC0000000048/2013-01-01-revisions.json",
+        "http_status": 200,
+        "sha256": "924fda6923a0cded552f6a827de0b4e033813632ffa6e382aa56b18cf01d8eca",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/418AC0000000048?amendment_date_to=2013-01-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/418AC0000000108/2009-01-05-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/418AC0000000108?asof=2009-01-05&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2015-10-05",
+        "2017-06-02",
+        "2018-07-13",
+        "2019-06-14",
+        "2019-07-01",
+        "2019-09-14",
+        "2019-12-11",
+        "2020-04-01",
+        "2021-02-15",
+        "2022-06-17",
+        "2022-09-01",
+        "2022-11-01",
+        "2023-06-14",
+        "2025-06-01",
+        "2025-10-01",
+        "2026-04-01",
+        "2026-06-24"
+      ],
+      "catalog_sha256": "e3cc4904a9ab69255ec7215223b0816f746f376a603ca8bad0a2de44b1e943ae",
+      "date": "2009-01-05",
+      "filtered_revisions": [],
+      "law": "418AC0000000108",
+      "references": [
+        {
+          "address": [
+            "258",
+            "1",
+            ""
+          ],
+          "asof": "2009-01-05",
+          "law_candidates": [
+            "418AC0000000108"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成十八年法律第百八号）第二百五十八条第一項",
+          "revision": "211AC0000000062_20090105_416AC0000000088",
+          "source_sha256": "313754362a02544f8f6bea8136223e2f613a34c72410c757df24585b81ef82ca",
+          "span": [
+            4,
+            26
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/418AC0000000108/2009-01-05-revisions.json",
+        "http_status": 200,
+        "sha256": "5467b7a37a8ecaf50f638e8377c5b3313d6a98b32f8346c021545c0f2f83978d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/418AC0000000108?amendment_date_to=2009-01-05&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/418AC0000000108/2014-12-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/418AC0000000108?asof=2014-12-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2015-10-05",
+        "2017-06-02",
+        "2018-07-13",
+        "2019-06-14",
+        "2019-07-01",
+        "2019-09-14",
+        "2019-12-11",
+        "2020-04-01",
+        "2021-02-15",
+        "2022-06-17",
+        "2022-09-01",
+        "2022-11-01",
+        "2023-06-14",
+        "2025-06-01",
+        "2025-10-01",
+        "2026-04-01",
+        "2026-06-24"
+      ],
+      "catalog_sha256": "e3cc4904a9ab69255ec7215223b0816f746f376a603ca8bad0a2de44b1e943ae",
+      "date": "2014-12-01",
+      "filtered_revisions": [],
+      "law": "418AC0000000108",
+      "references": [
+        {
+          "address": [
+            "2",
+            "9",
+            ""
+          ],
+          "asof": "2014-12-01",
+          "law_candidates": [
+            "418AC0000000108"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[11]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成十八年法律第百八号）第二条第九項",
+          "revision": "416AC0000000075_20141201_425AC0000000045",
+          "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+          "span": [
+            126,
+            144
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/418AC0000000108/2014-12-01-revisions.json",
+        "http_status": 200,
+        "sha256": "5467b7a37a8ecaf50f638e8377c5b3313d6a98b32f8346c021545c0f2f83978d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/418AC0000000108?amendment_date_to=2014-12-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/418AC0000000108/2015-05-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/418AC0000000108?asof=2015-05-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2015-10-05",
+        "2017-06-02",
+        "2018-07-13",
+        "2019-06-14",
+        "2019-07-01",
+        "2019-09-14",
+        "2019-12-11",
+        "2020-04-01",
+        "2021-02-15",
+        "2022-06-17",
+        "2022-09-01",
+        "2022-11-01",
+        "2023-06-14",
+        "2025-06-01",
+        "2025-10-01",
+        "2026-04-01",
+        "2026-06-24"
+      ],
+      "catalog_sha256": "e3cc4904a9ab69255ec7215223b0816f746f376a603ca8bad0a2de44b1e943ae",
+      "date": "2015-05-01",
+      "filtered_revisions": [],
+      "law": "418AC0000000108",
+      "references": [
+        {
+          "address": [
+            "54",
+            "",
+            ""
+          ],
+          "asof": "2015-05-01",
+          "law_candidates": [
+            "418AC0000000108"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "平成十八年法律第百八号）第五十四条",
+          "revision": "138AC0000000052_20150501_426AC0000000091",
+          "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+          "span": [
+            10,
+            27
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/418AC0000000108/2015-05-01-revisions.json",
+        "http_status": 200,
+        "sha256": "5467b7a37a8ecaf50f638e8377c5b3313d6a98b32f8346c021545c0f2f83978d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/418AC0000000108?amendment_date_to=2015-05-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    },
+    {
+      "asof_error": "400044",
+      "asof_response": {
+        "archive": "api/historical-gap/419AC0000000074/2015-05-01-asof.json",
+        "http_status": 400,
+        "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/419AC0000000074?asof=2015-05-01&response_format=json"
+      },
+      "asof_revision": null,
+      "catalog_dates": [
+        "2015-09-01",
+        "2017-05-24",
+        "2017-06-02",
+        "2018-04-01",
+        "2018-06-01",
+        "2019-06-14",
+        "2019-09-14",
+        "2019-12-11",
+        "2019-12-14",
+        "2020-04-01",
+        "2020-06-12",
+        "2021-03-01",
+        "2021-11-01",
+        "2022-04-01",
+        "2022-06-17",
+        "2023-06-01",
+        "2023-06-16",
+        "2023-11-29",
+        "2024-02-01",
+        "2024-04-01",
+        "2024-05-22",
+        "2024-11-01",
+        "2024-11-21",
+        "2025-04-01",
+        "2025-05-01",
+        "2025-06-01",
+        "2025-06-13",
+        "2026-01-01",
+        "2026-07-23",
+        "2026-08-12"
+      ],
+      "catalog_sha256": "3ac9abcd52af573134c9fbc01722f8637db9172dd82776901ff0f3f5ddcc9d3c",
+      "date": "2015-05-01",
+      "filtered_revisions": [],
+      "law": "419AC0000000074",
+      "references": [
+        {
+          "address": [
+            "21",
+            "",
+            ""
+          ],
+          "asof": "2015-05-01",
+          "law_candidates": [
+            "419AC0000000074"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "quote": "平成十九年法律第七十四号）第二十一条",
+          "revision": "138AC0000000052_20150501_426AC0000000091",
+          "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+          "span": [
+            14,
+            32
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "revisions_response": {
+        "archive": "api/historical-gap/419AC0000000074/2015-05-01-revisions.json",
+        "http_status": 200,
+        "sha256": "3de08c3c51b87a32e94489740092fc477626635b186172e0bbc71ad401b70f9e",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/419AC0000000074?amendment_date_to=2015-05-01&response_format=json"
+      },
+      "status": "confirmed-dated-edition-gap"
+    }
+  ],
+  "groups_by_status": {
+    "confirmed-dated-edition-gap": 57
+  },
+  "legal_applicability": "unverified",
+  "source_and_target_catalog_sha256": {
+    "117DF1000000032": "f4404fc269697821dee2c31b1a09114ceb9e4fbf5bb7f68366c4934dd1a3abcd",
+    "126IO0000000261": "32eef18cad6ef0d22ef3034394144b02e8df607acbd324f720f1381abc5b8560",
+    "129AC0000000089": "ad48eb0256656d76b0429f141cfc1b8a178c8285e2470334f9ca17a2aaa61068",
+    "130AC0000000029": "7c24261c7b5eff682a8336197e85d33892d4092af29dc8bde1e6645068e09f59",
+    "132AC0000000048": "46f4302acba96ed779e65c164015b8c6fc5bcce6312f958fdc4f9b5ffd54d5fd",
+    "132AC0000000095": "459e70fe08b2cff2ff29856d8a38827891dbee657fc46b34a2fa5bbda989739e",
+    "132M10001000024": "506df84eab9de21ef6f176dab9d7be2f3754b704b493faa8332755eaaf0a4068",
+    "133IO0000000052": "5d266ca334ca67e54ece058ca3ee7c23f6d93e31ca0d8d5c03c365ebcf47bc4e",
+    "138AC0000000052": "32fa055142ad034d6c6bab418602e105db37c966036342d4ce14c81d6fb27327",
+    "138AC0000000053": "0351adae80e4d6e2a533d83006eb5a31005c9b19efb18bb71d1fc8a2aa762819",
+    "138AC0000000054": "798a0e4e38a83ffff107bd615d405cc0ac7c32c6477cee66592341834728c351",
+    "138M10001000037": "218f7bb4db67062214d3f9d9844e61143348f668f9859d36205663d6391597b2",
+    "140AC0000000045": "6eb10634d9b301af1902e7bc32cdbdaf774b053eb3d747f0c678abab88201e20",
+    "141AC0000000053": "1d4be5747d5f13301b6ee8d030ee6fbb3777a42730b977bb03bbbb5fbbd5ff53",
+    "203M10001000011": "426eb7d2201ca31a2401a42ee99770b6e2d6cee3fa34be1eda85f4443a1455e0",
+    "205M10000040030": "86cabc8a983a597e0f28a752dd234c8969c1af6fa1e0e55c5e553025e6c9879f",
+    "205M10000040032": "084ca4250dde4a9ede19819c9a96bee3892b854bd0b2166dd1af1af95d3ab2b7",
+    "210AC0000000057": "59a1675fa7fa50aa8fb26e684bbc14be2b12cabdd964bcce4261b2746a9215eb",
+    "210AC0000000076": "eed204bb6f04913140d8b5f5bf1f649c790140a17cffafdc3cbf990bae68e84d",
+    "211AC0000000062": "caad35d17472904bf58a9eb628869fd89966b2d964f54e5e982471233fbb3447",
+    "322AC0000000067": "7bf0c8d7c2eb63044fe4cf4988655aef43931a83d9e2183ce9abd20ba4f670a2",
+    "322AC0000000132": "872eb8b3988ce3f30a1edc54fc2cfedaa66671e500531686989e3da6b6b93d89",
+    "322IO0000000165": "807c14aeaace677ebdf9eee4a73f6c0433ff542dd1d79a8d58c87b7401c3c36e",
+    "323AC0000000120": "adb690b054ca4b380504915b31b7e12ae1fa4a893e8d575c5abc6e56ffeb9eed",
+    "323AC0000000205": "a75aa81c78e13b3e8d6d6c4cfd5d61aadda5d720bfc0d6b7953ac9937519885b",
+    "324AC0000000181": "f605ac975f4fecbd77319d38dd2ae21e53619ad62a7de287a22484da9791a3a9",
+    "325AC0000000226": "f041557c27e6bcfe35827ee29725573e4ae908f792f9109c7b185aca12e12726",
+    "325M50000040031": "26625e1236672abac62290005b147767486efef53138dc053c3910051ed55229",
+    "326AC0100000198": "713b19f4a85cddfe4c2af8faf0236299abd3216c03a97778d4b651368b803874",
+    "326AC1000000238": "bf64d63f43a4fadad6fbe41c8cf6bc59e34cb43a67006ee80e35551cf3ab8c5f",
+    "327AC0000000187": "740e9c01c06329e25331787809ab526431f05906f9181c043e9c153689667ea2",
+    "328AC0100000227": "da4061410e0367d45eda4c4a6d60302440ed238e3cc42a3ee3e19075e9f0ee5c",
+    "334AC0000000121": "e5c30000c60f443927056d44feb1fae9e6e5a618526a9725c01e75dec7fde0c8",
+    "334AC0000000127": "3dd76b47b21652405da9ab494e157b757adb2b990f37d585aca05d33789f0d3d",
+    "338M50000800041": "a620a31afd0364a54aa02a70b142a10739cc4dd5a2d034ae03f3acd723099cfe",
+    "354AC0000000004": "a07ae2c3acfbb96559f76c54527072dbbc72983efa8be1c4bad8e0284474a224",
+    "356AC0000000059": "705092b658d36c4f67787eeca7e1da3fb58491bee9d0455906cdeb24b2578c38",
+    "361AC0000000092": "af545af8df4f953dac2e454db70d7b761fb073d1ca824dba45fa9a467abd66f8",
+    "363AC0000000108": "0cab16bdb9e53067c53530dec5477471aa302a84856ca762e32c0752a3c065f9",
+    "401AC0000000091": "c1b6d69f9786c1b53690079d01a5006933c9fcca34b4820777474796b9aa1dce",
+    "407AC0000000105": "a4f3aa9b5f267c04344b66971f4ca88bf83c34a720a07552dfd1815c8812ab16",
+    "408AC0000000109": "0ef7af127fc280493333baed77276788e3813e4fe2b3308db49294c3ae488cf0",
+    "410AC0000000105": "87a0f690cb39d2b1afaa68ba12905dbd854eb9db6311a79979932c78fdfdd8de",
+    "411AC0000000225": "c930bf94cfcdb04629a23763edf6bf795cd8a88f0c72f923054261eab856fc5b",
+    "413AC0000000075": "08807c957cdcb6a2c2f3a4106127775db3ceafb2967f85f688b94e8981835eb0",
+    "413AC0000000093": "231e3cad20db8da3da557aa2e7044a3fde37bec385231161b61519bdacb5974b",
+    "414AC0000000099": "762e1201af9580a78c697ba4cdb200a021f1942baba6f5fe395a21e89f1fe06b",
+    "414AC0000000151": "6d1f457750112cec8ae2ca8d0c45c6936c8fb0fa555a838512e64094f09a79ee",
+    "416AC0000000075": "c5910069b43eeec0b735eab2aa4db3ed7030c30871c74f311ad2030caf695d63",
+    "416AC0000000123": "334d99ad0fce47d8de08747e671e219e5f51ad4d49c6db4cdaa79a5f454c64d6",
+    "416AC0000000154": "0f9571f65f90bd1339b65ec152a06ec414f8c35b7cb0acd2493844114d0c5fd3",
+    "417AC0000000086": "ce8650a54e8e57b8d61f197c7a7adbea3beddfa4297139455fdf54dce3918d63",
+    "417AC0000000097": "2e3f77773f1e413b0b0b4e72633df01dfda77c754660463177b7cad589df3a12",
+    "418AC0000000048": "15565004f3e239d9c4e0ea04360071340b12105ac316a2232a44f04fd4df03ed",
+    "418AC0000000108": "e3cc4904a9ab69255ec7215223b0816f746f376a603ca8bad0a2de44b1e943ae",
+    "419AC0000000074": "3ac9abcd52af573134c9fbc01722f8637db9172dd82776901ff0f3f5ddcc9d3c"
+  },
+  "source_audit": {
+    "revisions": 21,
+    "spans": 61
+  }
+}

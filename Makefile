@@ -1,7 +1,7 @@
 PYTHON ?= python3
 ASOF ?= 2026-12-08
 
-.PHONY: check acquire index analyze proof audit history-candidate-audit history-unqualified-item-audit report run
+.PHONY: check acquire index analyze proof audit history-candidate-audit history-unqualified-item-audit history-gap-audit report run
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -51,6 +51,14 @@ history-unqualified-item-audit:
 		--report evidence/historical-unqualified-items.json \
 		--lean-output evidence/cases/HistoricalUnqualifiedItems.lean \
 		--output evidence/historical-unqualified-items-certificates.json
+
+history-gap-audit:
+	lake build
+	$(PYTHON) -m jplaw.history_gap_audit --verify \
+		--baseline evidence/historical-cross-references.json \
+		--output evidence/historical-egov-edition-gaps.json \
+		--lean-output evidence/cases/HistoricalEditionGaps.lean \
+		--proof-manifest evidence/historical-egov-edition-gaps-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes
