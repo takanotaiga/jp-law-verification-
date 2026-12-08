@@ -1,0 +1,51 @@
+namespace JPVerify.CivilTransition
+
+/-!
+Model of the pending-application condition in Act No. 24 of 2021,
+Supplementary Provisions Article 2(2). The input is assumed to describe
+an application already identified as one under former Civil Code Article 918(2).
+The commencement day remains a parameter.
+-/
+
+inductive Finality where
+  | notFinalBeforeCommencement
+  | finalOn (day : Nat)
+  | unknown
+  deriving DecidableEq, Repr
+
+inductive Result where
+  | deemedNewApplication
+  | outsideClause
+  | needsFinalityEvidence
+  deriving DecidableEq, Repr
+
+/-- Dates are ordered day ordinals. "Before" strictly excludes the boundary day. -/
+def classify (commencement filed observation : Nat) (finality : Finality) : Result :=
+  if filed < commencement ∧ commencement ≤ observation then
+    match finality with
+    | .notFinalBeforeCommencement => .deemedNewApplication
+    | .finalOn day =>
+      if day < commencement then .outsideClause else .deemedNewApplication
+    | .unknown => .needsFinalityEvidence
+  else .outsideClause
+
+theorem finalityBoundary (commencement filed observation finalDay : Nat) :
+    classify commencement filed observation (.finalOn finalDay) = .deemedNewApplication ↔
+      filed < commencement ∧ commencement ≤ observation ∧ commencement ≤ finalDay := by
+  by_cases window : filed < commencement ∧ commencement ≤ observation
+  · by_cases prior : finalDay < commencement
+    · simp [classify, window, prior, Nat.not_le_of_gt prior]
+    · have boundary : commencement ≤ finalDay := Nat.le_of_not_gt prior
+      simp [classify, window.1, window.2, prior, boundary]
+  · constructor
+    · intro h
+      simp [classify, window] at h
+    · intro h
+      exact (window ⟨h.1, h.2.1⟩).elim
+
+theorem missingEvidenceDoesNotAuthorize (commencement filed observation : Nat) :
+    classify commencement filed observation .unknown ≠ .deemedNewApplication := by
+  simp [classify]
+  split <;> simp
+
+end JPVerify.CivilTransition

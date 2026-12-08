@@ -57,3 +57,9 @@ The historical-text, population-wide reference accuracy, independent semantic re
 e-Gov の民法時点指定本文では、2023年3月31日版に第918条第2項があり、第897条の2がない。4月1日版では逆になった。独立した Expat による4件の条項パス検証は全件一致。4月1日の結果が返す版IDは同日に効力を持つ別改正の番号 `503AC0000000061` を含む。版IDに含まれる改正法番号だけを根拠に、特定の改正が未反映と判断できない事例を確認した。
 
 再現コマンドは `python -m jplaw.asof_probe --law 129AC0000000089 --asof 2023-03-31 --asof 2023-04-01 --address 918:2 --address 897_2 --output evidence/civil-2023-asof.json`。取得時のXML応答を保存し、版ID、本文 SHA-256 および条項パスを出力する。統合テスト13件が通過した。
+
+## 附則の経過措置を Lean で検証
+
+令和3年法律第24号の附則第2条第2項を対象に、旧民法第918条第2項による請求と特定済みの事案について、施行日前の請求、施行日以後の判定、施行日前の確定審判の除外を `JPVerify.CivilTransition.classify` に表した。結果は新法による請求とみなす、当該項の対象外、確定時期の証拠が不足、の三つ。施行日当日に確定した審判には「施行日前」の除外を適用しない。対象外の場合にどの法が適用されるかはここでは判定しない。
+
+二つの定理と七つの境界例を trust 0 で再検査した。定理の公理依存は Lean 標準の `propext` のみ。統合テスト13件も通過。施行日そのものの根拠、旧法上の請求に当たるかどうか、個別事案の事実はモデルへの入力であり、証明の対象外。再現は `JPLAW_INTEGRATION=1 make check`。 [衆議院掲載の改正法](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210428024.htm)

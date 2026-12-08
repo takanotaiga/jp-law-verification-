@@ -5,6 +5,7 @@ ASOF ?= 2026-12-08
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
+	lake env lean -t 0 tests/CivilTransition.lean
 	$(PYTHON) -m unittest discover -s tests -v
 
 acquire:
