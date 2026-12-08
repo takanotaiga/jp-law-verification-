@@ -18,12 +18,14 @@ HOUSE_PATH = re.compile(
     r"https?://www\.shugiin\.go\.jp/([iI]nternet/itdb_housei\.nsf/html/(?:housei|houritsu)/[a-z0-9]+\.htm)"
 )
 GAZETTE_PATH = re.compile(r"https?://dl\.ndl\.go\.jp/(?:info:ndljp/pid/(\d+)/(\d+)|pid/(\d+)/1/(\d+))")
+CURRENT_PARAGRAPH_CLASSES = frozenset({"hj3pj"})
+HOUSE_PARAGRAPH_CLASSES = CURRENT_PARAGRAPH_CLASSES | {"hj1pj", "hj4pj"}
 
 
 class EnactedLaw(HTMLParser):
     """Retain House legal paragraphs and their document-local anchor IDs."""
 
-    def __init__(self, raw):
+    def __init__(self, raw, *, expanded_layout=False):
         super().__init__(convert_charrefs=True)
         self.raw_text = raw.decode("cp932")
         self.title = ""
@@ -31,6 +33,9 @@ class EnactedLaw(HTMLParser):
         self.anchor = None
         self.paragraph = None
         self.paragraphs = []
+        self.expanded_layout = expanded_layout
+        self.paragraph_classes = HOUSE_PARAGRAPH_CLASSES if expanded_layout else CURRENT_PARAGRAPH_CLASSES
+        self.main_depth = 0
         self.feed(self.raw_text)
         self.close()
 
@@ -38,11 +43,14 @@ class EnactedLaw(HTMLParser):
         attrs = dict(attrs)
         if tag == "title":
             self.in_title = True
+        elif tag == "div" and (self.main_depth or attrs.get("id") == "mainlayout"):
+            self.main_depth += 1
         elif tag == "a" and "name" in attrs:
             self.anchor = attrs["name"]
         elif tag == "p":
             self.handle_endtag("p")
-            if attrs.get("class") == "hj3pj":
+            legacy_alignment = self.expanded_layout and self.main_depth and attrs.get("align") == "justify"
+            if attrs.get("class") in self.paragraph_classes or legacy_alignment:
                 self.paragraph = []
 
     def handle_data(self, data):
@@ -54,6 +62,8 @@ class EnactedLaw(HTMLParser):
     def handle_endtag(self, tag):
         if tag == "title":
             self.in_title = False
+        elif tag == "div" and self.main_depth:
+            self.main_depth -= 1
         elif tag == "p" and self.paragraph is not None:
             text = "".join(self.paragraph).strip()
             if text:
@@ -74,7 +84,7 @@ class EnactedLaw(HTMLParser):
         return self.paragraphs[first:last]
 
 
-def house_document(root, link, *, offline, expected=None):
+def house_document(root, link, *, offline, expected=None, expanded_layout=False):
     match = HOUSE_PATH.fullmatch(link)
     if match is None:
         raise ValueError(f"Unexpected House enactment URL: {link}")
@@ -86,7 +96,7 @@ def house_document(root, link, *, offline, expected=None):
         digest = sha256(raw).hexdigest()
         if expected is not None and digest != expected:
             raise ValueError(f"House publication hash mismatch: {url}")
-        document = EnactedLaw(raw)
+        document = EnactedLaw(raw, expanded_layout=expanded_layout)
         if "衆議院" not in document.raw_text or not document.title.strip():
             raise ValueError(f"Invalid House publication response: {url}")
         return document, {"url": url, "archive": str(path.relative_to(root)), "sha256": digest,

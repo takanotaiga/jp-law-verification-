@@ -1,7 +1,7 @@
 PYTHON ?= python3
 ASOF ?= 2026-12-08
 
-.PHONY: check acquire index analyze proof audit history-candidate-audit history-unqualified-item-audit history-gap-audit archival-citation-audit postal-enactment-audit dated-enactment-audit historical-body-audit real-property-audit civil-rehabilitation-audit report run
+.PHONY: check acquire index analyze proof audit history-candidate-audit history-unqualified-item-audit history-gap-audit archival-citation-audit postal-enactment-audit dated-enactment-audit historical-body-audit real-property-audit civil-rehabilitation-audit house-legacy-audit report run
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -118,6 +118,13 @@ civil-rehabilitation-audit:
 		--output evidence/historical-civil-rehabilitation-replay.json \
 		--lean-output evidence/cases/CivilRehabilitationCertificates.lean \
 		--proof-manifest evidence/historical-civil-rehabilitation-certificates.json
+
+house-legacy-audit:
+	$(PYTHON) -m jplaw.house_legacy_audit --verify \
+		--inventory evidence/historical-enactment-inventory.json \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--law 138AC0000000052 --before 2006-12-15 --title-pattern '[担擔]保[付附]社債信託法' \
+		--output evidence/historical-house-legacy-audit.json
 
 report:
 	$(PYTHON) -m jplaw.changes

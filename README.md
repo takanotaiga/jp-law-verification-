@@ -54,6 +54,8 @@ Certificates use Lean's kernel at trust level zero. They use explicit proof term
 
 `make civil-rehabilitation-audit` checks the text of Civil Rehabilitation Act Article 239(1) cited on 2014-12-01. It starts from the enactment that inserted the paragraph, checks subsequent direct and indirect amendment scopes, and uses a substantive change in Article 239(5)(ii) as a control. [Evidence and reproduction](GOALS.md#民事再生法第239条第1項の新設時本文からの復元)
 
+`make house-legacy-audit` inventories legacy House HTML layouts and collects House text and Gazette image locators for amendments published before the 2006 replacement of Secured Bonds Trust Act Article 2. It records source hashes, the original title spelling, and paragraph locations for subsequent amendment review. [Evidence and reproduction](GOALS.md#衆議院の旧書式と担保付社債信託法の先行改正資料)
+
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
 
 ## Data operations and coverage limits

@@ -1,0 +1,3145 @@
+{
+  "before": "2006-12-15",
+  "historical_text_and_applicability": "unverified",
+  "inventory_sha256": "acb1ca4f2093949f560b1c7e38133d8434b78e8df25d79178946bba4460c12b8",
+  "law": "138AC0000000052",
+  "layout": {
+    "aligned_container": "mainlayout",
+    "paragraph_classes": [
+      "hj1pj",
+      "hj3pj",
+      "hj4pj"
+    ]
+  },
+  "ndl_report_sha256": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df",
+  "predecessor_events": [
+    {
+      "event": {
+        "announcement": "明治42年4月13日法律第29号",
+        "note": "明治42年4月12日法律第29号〔第一次改正〕",
+        "promulgated": "1909-04-13",
+        "related_ndl_id": "0000010521",
+        "relation": "改正"
+      },
+      "gazette": [
+        {
+          "archive": "ndl/gazette/2951086-manifest.json",
+          "canvas": "https://dl.ndl.go.jp/api/iiif/2951086/canvas/1",
+          "catalog_link": "http://dl.ndl.go.jp/info:ndljp/pid/2951086/1",
+          "label": "官報. 1909年04月13日",
+          "sha256": "b6b894efe48624f4eca359c5a07073b2fb83eb1ea2936fa27d821ea393bdcec9",
+          "url": "https://dl.ndl.go.jp/api/iiif/2951086/manifest.json"
+        }
+      ],
+      "house": [],
+      "relation_source": {
+        "archive": "api/ndl-index/ffc34dec3503d4e0a3024633c9b7a6130a5beb3a5557f88a7b94cf11e48a22e7.json",
+        "sha256": "e84bffc9a8f8b893b4020c9f6b4935c609686cd13404a89ae17e5f25e9beeea0",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000010521"
+      }
+    },
+    {
+      "event": {
+        "announcement": "明治45年4月8日法律第14号",
+        "note": "明治45年4月8日法律第14号〔第二次改正〕",
+        "promulgated": "1912-04-08",
+        "related_ndl_id": "0000012182",
+        "relation": "改正"
+      },
+      "gazette": [
+        {
+          "archive": "ndl/gazette/2951994-manifest.json",
+          "canvas": "https://dl.ndl.go.jp/api/iiif/2951994/canvas/1",
+          "catalog_link": "http://dl.ndl.go.jp/info:ndljp/pid/2951994/1",
+          "label": "官報. 1912年04月08日",
+          "sha256": "6c46069c751c78ffbe5201b84e627c268940bdd9994e0f60897e0326d02a16cd",
+          "url": "https://dl.ndl.go.jp/api/iiif/2951994/manifest.json"
+        }
+      ],
+      "house": [],
+      "relation_source": {
+        "archive": "api/ndl-index/eb7fe46998dd2b50b013dabb4b024cb3152eb3582f0b16792c6ef97ae0ee9048.json",
+        "sha256": "394144831965f9f5d57de8e7362d6eda5bd1c391d6a935140d49453ecdb4979e",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000012182"
+      }
+    },
+    {
+      "event": {
+        "announcement": "大正3年2月20日法律第3号",
+        "note": "大正3年2月20日法律第3号〔第三次改正〕",
+        "promulgated": "1914-02-20",
+        "related_ndl_id": "0000012878",
+        "relation": "改正"
+      },
+      "gazette": [
+        {
+          "archive": "ndl/gazette/2952566-manifest.json",
+          "canvas": "https://dl.ndl.go.jp/api/iiif/2952566/canvas/2",
+          "catalog_link": "http://dl.ndl.go.jp/info:ndljp/pid/2952566/2",
+          "label": "官報. 1914年02月20日",
+          "sha256": "fa3cd762d10fbc1e00e9489fd4beb55eb2a9a2614508b28a3981513ba2252c0e",
+          "url": "https://dl.ndl.go.jp/api/iiif/2952566/manifest.json"
+        }
+      ],
+      "house": [],
+      "relation_source": {
+        "archive": "api/ndl-index/f4e39d8f25fd02d9672a0114b0ed5dcc25c6cc9f3ed35a90523466525e204768.json",
+        "sha256": "986713e9804d7578446b69bc9b1e4acdd199f16d47920a73e636ef224eceef05",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000012878"
+      }
+    },
+    {
+      "event": {
+        "announcement": "大正11年4月21日法律第66号",
+        "note": "大正11年4月21日法律第66号〔第四次改正〕",
+        "promulgated": "1922-04-21",
+        "related_ndl_id": "0000017554",
+        "relation": "改正"
+      },
+      "gazette": [
+        {
+          "archive": "ndl/gazette/2955030-manifest.json",
+          "canvas": "https://dl.ndl.go.jp/api/iiif/2955030/canvas/5",
+          "catalog_link": "http://dl.ndl.go.jp/info:ndljp/pid/2955030/5",
+          "label": "官報. 1922年04月21日",
+          "sha256": "1ec9caacafbb91fb9d85d23d668bd72e1f484c259d8f8c5fec8a25db6cc8e3f0",
+          "url": "https://dl.ndl.go.jp/api/iiif/2955030/manifest.json"
+        }
+      ],
+      "house": [],
+      "relation_source": {
+        "archive": "api/ndl-index/e9b64b6b32affd8e00ec47b6e8c1460fda497a40329204f8ea057e9a10723329.json",
+        "sha256": "54a372c2847fae21a60d5c1dd49d82e94b2e4b0076ca340a48fcca18b1dc1737",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000017554"
+      }
+    },
+    {
+      "event": {
+        "announcement": "昭和8年4月1日法律第44号",
+        "note": "昭和8年4月1日法律第44号〔第五次改正〕",
+        "promulgated": "1933-04-01",
+        "related_ndl_id": "0000023795",
+        "relation": "改正"
+      },
+      "gazette": [
+        {
+          "archive": "ndl/gazette/2958346-manifest.json",
+          "canvas": "https://dl.ndl.go.jp/api/iiif/2958346/canvas/2",
+          "catalog_link": "http://dl.ndl.go.jp/info:ndljp/pid/2958346/2",
+          "label": "官報. 1933年04月01日",
+          "sha256": "9d02325f0e21f71852f578bfc766b4f6db46426ab9b9b1cab6966be4c467ea3d",
+          "url": "https://dl.ndl.go.jp/api/iiif/2958346/manifest.json"
+        }
+      ],
+      "house": [],
+      "relation_source": {
+        "archive": "api/ndl-index/1c36f934f5fc493084d9f375b2bd99d7e12db316f7cd46ded7a70a95c2955eb6.json",
+        "sha256": "63d50c307590a9b7b345ab2e76d454982a9e2a76e34f8aaf3b87f2c9aa6cbc65",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000023795"
+      }
+    },
+    {
+      "event": {
+        "announcement": "昭和13年5月10日法律第83号",
+        "note": "昭和13年5月10日法律第83号〔第六次改正〕",
+        "promulgated": "1938-05-10",
+        "related_ndl_id": "0000027648",
+        "relation": "改正"
+      },
+      "gazette": [
+        {
+          "archive": "ndl/gazette/2959893-manifest.json",
+          "canvas": "https://dl.ndl.go.jp/api/iiif/2959893/canvas/1",
+          "catalog_link": "http://dl.ndl.go.jp/info:ndljp/pid/2959893/1",
+          "label": "官報. 1938年05月10日",
+          "sha256": "5ba27247be722ebe628b694aa67e9ecc218e4d44d5da4cd73db1f246ae2c207e",
+          "url": "https://dl.ndl.go.jp/api/iiif/2959893/manifest.json"
+        }
+      ],
+      "house": [],
+      "relation_source": {
+        "archive": "api/ndl-index/3162f8e974984922520b71caeb39dea50458ddbf16b8f0a792a1b2889ba39f67.json",
+        "sha256": "27557c3e24706e6a457ec76c161da7f135741263faca6a375120867a358ad1ca",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000027648"
+      }
+    },
+    {
+      "event": {
+        "announcement": "昭和14年4月5日法律第68号",
+        "note": "昭和14年4月5日法律第68号〔商法ヲ引用スル条文ノ整理ニ関スル法律一六条による改正〕",
+        "promulgated": "1939-04-05",
+        "related_ndl_id": "0000028620",
+        "relation": "改正"
+      },
+      "gazette": [
+        {
+          "archive": "ndl/gazette/2960166-manifest.json",
+          "canvas": "https://dl.ndl.go.jp/api/iiif/2960166/canvas/2",
+          "catalog_link": "http://dl.ndl.go.jp/info:ndljp/pid/2960166/2",
+          "label": "官報. 1939年04月05日",
+          "sha256": "805bb572a39d41a84f2526e704f3ef0ba1c3954c4f9979c12b496084c94cac71",
+          "url": "https://dl.ndl.go.jp/api/iiif/2960166/manifest.json"
+        }
+      ],
+      "house": [],
+      "relation_source": {
+        "archive": "api/ndl-index/fe3bcbacec976668304c50ab1e22bd0bdae869f8355907218d3d32f68decf178.json",
+        "sha256": "24def90e25c4cc95684174a896e0d7eb7d5f7c3318f02a895a7f445e59f66a6d",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000028620"
+      }
+    },
+    {
+      "event": {
+        "announcement": "昭和26年5月29日法律第161号",
+        "note": "昭和26年5月29日法律第161号〔港湾運送事業法附則三項による改正〕",
+        "promulgated": "1951-05-29",
+        "related_ndl_id": "0000043642",
+        "relation": "改正"
+      },
+      "gazette": [
+        {
+          "archive": "ndl/gazette/2963863-manifest.json",
+          "canvas": "https://dl.ndl.go.jp/api/iiif/2963863/canvas/1",
+          "catalog_link": "http://dl.ndl.go.jp/info:ndljp/pid/2963863/1",
+          "label": "官報. 1951年05月29日",
+          "sha256": "1b8b372793c06737eb4d1b44680ffe1e46ef7c986dd11a3297e0d8c131f55765",
+          "url": "https://dl.ndl.go.jp/api/iiif/2963863/manifest.json"
+        }
+      ],
+      "house": [
+        {
+          "anchored_paragraphs": 164,
+          "archive": "ndl/house-enactments/7ee191e3836dd6efe4bda9413c5d7d3a77fd198d0558e731b7d06868aaa2dfaf.html",
+          "bytes": 29275,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 165,
+          "page_title": "法律第百六十一号（昭二六・五・二九）",
+          "sha256": "cc7c07e65edf7fbab0b94fe3ba8432aa0bb1d80a346e93e47e4b79e6df37749c",
+          "title_occurrences": [
+            {
+              "anchor": "DA00146",
+              "paragraph": 147,
+              "span": [
+                2,
+                10
+              ],
+              "text": "３　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01019510529161.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/cad939f94ed918485f0b766cbdd9ba37d1ac92c63b3b6ba78f9026f8d550c2af.json",
+        "sha256": "eba69dc6c840382d41870ee501fe770b0648a6e531569bd991249b8e25fec2fa",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000043642"
+      }
+    },
+    {
+      "event": {
+        "announcement": "昭和26年6月1日法律第188号",
+        "note": "昭和26年6月1日号外　法律第188号〔自動車抵当法施行法九条による改正〕",
+        "promulgated": "1951-06-01",
+        "related_ndl_id": "0000043682",
+        "relation": "改正"
+      },
+      "gazette": [
+        {
+          "archive": "ndl/gazette/2963866-manifest.json",
+          "canvas": "https://dl.ndl.go.jp/api/iiif/2963866/canvas/36",
+          "catalog_link": "http://dl.ndl.go.jp/info:ndljp/pid/2963866/36",
+          "label": "官報. 1951年06月01日",
+          "sha256": "f7571ea5d3051851ee4f56e052b82d51a172c39bf4b224c9530adbebbb87a41d",
+          "url": "https://dl.ndl.go.jp/api/iiif/2963866/manifest.json"
+        }
+      ],
+      "house": [
+        {
+          "anchored_paragraphs": 61,
+          "archive": "ndl/house-enactments/df903897c058cb978e4120bda6add7060fe16dc619450dcaf99d29f76c4c7c43.html",
+          "bytes": 14783,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 62,
+          "page_title": "法律第百八十八号（昭二六・六・一）",
+          "sha256": "f2fdfbf44ba7a8110de33851ddb36847d3627d926e31f059bad4fe58d5083029",
+          "title_occurrences": [
+            {
+              "anchor": "CB00056",
+              "paragraph": 57,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の改正）"
+            },
+            {
+              "anchor": "CA00057",
+              "paragraph": 58,
+              "span": [
+                4,
+                12
+              ],
+              "text": "第九条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01019510601188.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/3b247a32cfa8bcf933119f032700ae0bafbec2fc124eb64c53fae1dcfe97bff7.json",
+        "sha256": "4637046a2b5333df0294a54af0416abd1044d3b1df32c8a1e8dba9d83193e262",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000043682"
+      }
+    },
+    {
+      "event": {
+        "announcement": "昭和26年6月15日法律第240号",
+        "note": "昭和26年6月15日法律第240号〔商法の一部を改正する法律の施行に伴う銀行法等の金融関係法律の整理に関する法律五条による改正〕",
+        "promulgated": "1951-06-15",
+        "related_ndl_id": "0000043777",
+        "relation": "改正"
+      },
+      "gazette": [
+        {
+          "archive": "ndl/gazette/2963878-manifest.json",
+          "canvas": "https://dl.ndl.go.jp/api/iiif/2963878/canvas/8",
+          "catalog_link": "http://dl.ndl.go.jp/info:ndljp/pid/2963878/8",
+          "label": "官報. 1951年06月15日",
+          "sha256": "44339965b4e67f36afe9f545d1dc597c8e438c3ef829bf3d4ad8a11b78ffad8a",
+          "url": "https://dl.ndl.go.jp/api/iiif/2963878/manifest.json"
+        }
+      ],
+      "house": [
+        {
+          "anchored_paragraphs": 104,
+          "archive": "ndl/house-enactments/33deccadff09d229e1cf7fbcf79750447a50645e8b4e6cca24531db152c104bd.html",
+          "bytes": 25239,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 105,
+          "page_title": "商法の一部を改正する法律の施行に伴う銀行法等の金融関係法律の整理に関する法律",
+          "sha256": "ec739f63f2358dece5b68362d1d02ac08b3213bcf2c6aa5455df0639562c01c3",
+          "title_occurrences": [
+            {
+              "anchor": "CB00028",
+              "paragraph": 29,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の改正）"
+            },
+            {
+              "anchor": "CA00029",
+              "paragraph": 30,
+              "span": [
+                4,
+                12
+              ],
+              "text": "第五条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01019510615240.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/fe6cb0e5f8d814dd7f27d46109e53e802a04f7da143ada88fad55bc1d03932f4.json",
+        "sha256": "8d59fcd3fefa4a97161a83fa623fdc9a71618400e92e3df1b0eec9b14fd03e5f",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000043777"
+      }
+    },
+    {
+      "event": {
+        "announcement": "昭和27年6月20日法律第204号",
+        "note": "昭和27年6月20日法律第204号〔道路交通事業抵当法附則四項による改正〕",
+        "promulgated": "1952-06-20",
+        "related_ndl_id": "0000044870",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 77,
+          "archive": "ndl/house-enactments/f216085a5c85749fea60506bf12bff17fe7e7652495d5eedb8ae77d1ea3282d0.html",
+          "bytes": 17298,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 78,
+          "page_title": "法律第二百四号（昭二七・六・二〇）",
+          "sha256": "8521f0aa78ac5c8020f5c1af14367082b4cf0d439aa1d934287932fed072d3d1",
+          "title_occurrences": [
+            {
+              "anchor": "DA00075",
+              "paragraph": 76,
+              "span": [
+                2,
+                10
+              ],
+              "text": "４　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520620204.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/9874dab96dad630458af3ee5046a75eaeeedb652237c84aa7482c3f136c0d5ec.json",
+        "sha256": "5e7718db278ece59ddfb781c363e5c253d3ae342de0ff18126e3b2949a4c7727",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000044870"
+      }
+    },
+    {
+      "event": {
+        "announcement": "昭和28年7月20日法律第66号",
+        "note": "昭和28年7月20日法律第66号〔航空機抵当法附則四項による改正〕",
+        "promulgated": "1953-07-20",
+        "related_ndl_id": "0000045909",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 126,
+          "archive": "ndl/house-enactments/ad7cb1f9593269d7a65dd3be9d5eda74e6d58124cb4954bb52b785d98782e183.html",
+          "bytes": 23499,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 135,
+          "page_title": "法律第六十六号（昭二八・七・二〇）",
+          "sha256": "c1f290b06d6e9b2e63e64ad0a8b574adb9b8d4be0fbc5cb45bd30e9fd27e744a",
+          "title_occurrences": [
+            {
+              "anchor": "DA00070",
+              "paragraph": 71,
+              "span": [
+                2,
+                10
+              ],
+              "text": "４　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01619530720066.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/d2b45314dce1dac268bdf3c5e5fae4127f6859ed215101847c331dae8c38e065.json",
+        "sha256": "8a834737b120fdad2d2f743f8a621653264fd28ad6153f21a5262db0ca403ae7",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000045909"
+      }
+    },
+    {
+      "event": {
+        "announcement": "昭和29年5月15日法律第97号",
+        "note": "昭和29年5月15日法律第97号〔建設機械抵当法附則九項による改正〕",
+        "promulgated": "1954-05-15",
+        "related_ndl_id": "0000046971",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 111,
+          "archive": "ndl/house-enactments/a09e5907e60b6fc0b9bfc3df4e43b5a3de708d57479d38fb9c59eda992616cb8.html",
+          "bytes": 20680,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 112,
+          "page_title": "法律第九十七号（昭二九・五・一五）",
+          "sha256": "54b3da18f192d4184c97d1d99a15493c34eec9f5b84b4d7ec2bc1ffeddb2c7b9",
+          "title_occurrences": [
+            {
+              "anchor": "DB00100",
+              "paragraph": 101,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の改正）"
+            },
+            {
+              "anchor": "DA00101",
+              "paragraph": 102,
+              "span": [
+                2,
+                10
+              ],
+              "text": "９　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01919540515097.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/a619f0c02cd91c05a69fa2c3ea03aaa56fce5be0b6a2642abc99183509b559f6.json",
+        "sha256": "0ed20d060fcd08c5b71e3341f8a851c1765188b22edb619ab388d4fd016baf00",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000046971"
+      }
+    },
+    {
+      "event": {
+        "announcement": "昭和33年4月30日法律第106号",
+        "note": "昭和33年4月30日法律第106号〔企業担保法附則四項による改正〕",
+        "promulgated": "1958-04-30",
+        "related_ndl_id": "0000050328",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 257,
+          "archive": "ndl/house-enactments/a71cc856fa4d9e30674178ebe24c03c60c7992b59a39a374ad4d188a68d639fd.html",
+          "bytes": 40520,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 268,
+          "page_title": "法律第百六号（昭三三・四・三〇）",
+          "sha256": "33a231d5f57dd00a8f610a07508f0989b6947083991635518223fd26a7c35dd3",
+          "title_occurrences": [
+            {
+              "anchor": "DB00178",
+              "paragraph": 189,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "DA00179",
+              "paragraph": 190,
+              "span": [
+                2,
+                10
+              ],
+              "text": "４　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02819580430106.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/159089ab93d49e77bef29f38843bd13c13d22e14748455ccfc70d440fdbaa2a1.json",
+        "sha256": "f7cd7a0a1663cda9c9b2fd5a1520b1e64631ea58acf2535e7938cc9804c39c95",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000050328"
+      }
+    },
+    {
+      "event": {
+        "announcement": "昭和37年4月20日法律第82号",
+        "note": "昭和37年4月20日法律第82号〔商法の一部を改正する法律附則一五条による改正〕",
+        "promulgated": "1962-04-20",
+        "related_ndl_id": "0000053807",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 316,
+          "archive": "ndl/house-enactments/7a0641786823a642b5e35283d93ae191062a89c1c26cc9f92ec81ba7cc7f78c4.html",
+          "bytes": 57940,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 325,
+          "page_title": "商法の一部を改正する法律",
+          "sha256": "ab23a7dce9905287f86c8682f10a79d76fbe565335e30e12b71793ce01a0fcd6",
+          "title_occurrences": [
+            {
+              "anchor": "DB00154",
+              "paragraph": 163,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "DA00155",
+              "paragraph": 164,
+              "span": [
+                5,
+                13
+              ],
+              "text": "第十五条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04019620420082.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/0cd3b105508326e24d938e0fc02be220cd5af2a410860b65ac9b9960b6f1b895.json",
+        "sha256": "22fe70d680455e9035777223102c32568b193371b8249ce1a3e237e3ee93bd5e",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000053807"
+      }
+    },
+    {
+      "event": {
+        "announcement": "昭和39年3月30日法律第18号",
+        "note": "昭和39年3月30日法律第18号〔不動産登記法の一部を改正する法律附則一三項による改正〕",
+        "promulgated": "1964-03-30",
+        "related_ndl_id": "0000055478",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 88,
+          "archive": "ndl/house-enactments/81b2ae497922d680cf2fac2ae1013deef98225664fc1a366cbf34e8d4b6d796c.html",
+          "bytes": 25110,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 109,
+          "page_title": "法律第十八号（昭三九・三・三〇）",
+          "sha256": "0591b66a111f81491540575629261782c0e397a842d2ad107ca6df5ebb0da8e5",
+          "title_occurrences": [
+            {
+              "anchor": "DB00082",
+              "paragraph": 103,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "DA00083",
+              "paragraph": 104,
+              "span": [
+                3,
+                11
+              ],
+              "text": "13　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04619640330018.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/bf0079fc5eb4b7a2e59307b5beb0de3d130f8674f500d2d391cff0851ca61fe5.json",
+        "sha256": "91b7904bf6086c842865b0b1f21ca513a2a0dc958bd7bc87c90ad70fb83b39d6",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000055478"
+      }
+    },
+    {
+      "event": {
+        "announcement": "昭和43年6月3日法律第91号",
+        "note": "昭和43年6月3日法律第91号〔観光施設財団抵当法附則二項による改正〕",
+        "promulgated": "1968-06-03",
+        "related_ndl_id": "0000059241",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 47,
+          "archive": "ndl/house-enactments/eca0ba68fe5f12c9357c4571c59f45235bcf88c01c22f384862b76d5cfc1b5dd.html",
+          "bytes": 12389,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 48,
+          "page_title": "法律第九十一号（昭四三・六・三）",
+          "sha256": "a191e8492197f40f4a9cd398b54e92c8de61935af718da4a01362ba61ce9a3cb",
+          "title_occurrences": [
+            {
+              "anchor": "DB00034",
+              "paragraph": 35,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "DA00035",
+              "paragraph": 36,
+              "span": [
+                2,
+                10
+              ],
+              "text": "２　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/05819680603091.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/0647046c07353c1d1eeb68c7220c3db8c62aa31720debae3c2d59066fe94765e.json",
+        "sha256": "966e51a9387f89deb038ffaf41c0e5fd9079267854c76811c61eb857835b1740",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000059241"
+      }
+    },
+    {
+      "event": {
+        "announcement": "昭和46年6月3日法律第99号",
+        "note": "昭和46年6月3日法律第99号〔民法の一部を改正する法律附則一六条による改正〕",
+        "promulgated": "1971-06-03",
+        "related_ndl_id": "0000061663",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 219,
+          "archive": "ndl/house-enactments/4f2022b0be9fbbf6a369106e442eee6d006f372378f8b168a7e2831fd89419a4.html",
+          "bytes": 45754,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 264,
+          "page_title": "法律第九十九号（昭四六・六・三）",
+          "sha256": "70d62a14828cdb02ea6038d36484ce694fdca02f26b0c62d7d012055fdd29534",
+          "title_occurrences": [
+            {
+              "anchor": "DB00122",
+              "paragraph": 126,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "DA00123",
+              "paragraph": 127,
+              "span": [
+                5,
+                13
+              ],
+              "text": "第十六条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06519710603099.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/006640876e7085889f567fb4db785d3e212d69fcce5b3eeeb89c6939bec557a0.json",
+        "sha256": "315c116fe3015a403511d987fd802de2ce7ada37e039a142daec53a31f1c5589",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000061663"
+      }
+    },
+    {
+      "event": {
+        "announcement": "昭和54年3月30日法律第5号",
+        "note": "昭和54年3月30日号外　法律第5号〔民事執行法の施行に伴う関係法律の整理等に関する法律七条による改正〕",
+        "promulgated": "1979-03-30",
+        "related_ndl_id": "0000067894",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 370,
+          "archive": "ndl/house-enactments/d14993ae96d1984222aa5d1594ee278f09570e8e7ce3674171a93149cd8ff88a.html",
+          "bytes": 68333,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 376,
+          "page_title": "法律第五号（昭五四・三・三〇）",
+          "sha256": "19ce933120b73f461aaafafac0a5f8e72cd8b5576e6b69839dbd1f9d9ea25266",
+          "title_occurrences": [
+            {
+              "anchor": "CB00032",
+              "paragraph": 33,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "CA00033",
+              "paragraph": 34,
+              "span": [
+                4,
+                12
+              ],
+              "text": "第七条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/08719790330005.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/eec20f832ca20a884e513c5a883cd40aa4e8f08d526925a975c087647f3ad85b.json",
+        "sha256": "533f9a30dce5fd4abc4f031ce7c850397c12cedc8ede34143196408bbac4bb03",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000067894"
+      }
+    },
+    {
+      "event": {
+        "announcement": "昭和56年6月9日法律第75号",
+        "note": "昭和56年6月9日号外　法律第75号〔商法等の一部を改正する法律の施行に伴う関係法律の整理等に関する法律二条による改正〕",
+        "promulgated": "1981-06-09",
+        "related_ndl_id": "0000069672",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 407,
+          "archive": "ndl/house-enactments/d4dfeb0a5a481f91d91262621806b6d86e38f9c21344e7475addb194115c150a.html",
+          "bytes": 96813,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 409,
+          "page_title": "法律第七十五号（昭五六・六・九）",
+          "sha256": "3c22f17949b67f819909c0691b05f4313349e46c1a1a1148e0836205769be5ee",
+          "title_occurrences": [
+            {
+              "anchor": "CB00016",
+              "paragraph": 17,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "CA00017",
+              "paragraph": 18,
+              "span": [
+                4,
+                12
+              ],
+              "text": "第二条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            },
+            {
+              "anchor": "DA00407",
+              "paragraph": 408,
+              "span": [
+                79,
+                87
+              ],
+              "text": "この法律は、商法等の一部を改正する法律の施行の日（昭和五十七年十月一日）から施行する。ただし、第一条中非訟事件手続法第百三十二条ノ二第一項の改正規定、第二条中担保附社債信託法第三十四条の改正規定、第三条、第四条及び第七条の規定、第八条中農業協同組合法第十条第七項の改正規定、第十一条中国有財産法第二条第一項第六号の改正規定（「を含む。）」の下に「、新株引受権証券」を加える部分に限る。）、第十三条中中小企業等協同組合法第九条の八第五項の改正規定、第二十四条中信用金庫法第五十三条第三項の改正規定、第二十六条中会社更生法第二百五十七条第四項の改正規定、第三十一条中労働金庫法第五十八条第六項の改正規定、第四十一条中商業登記法第八十二条の次に一条を加える改正規定及び同法第八十九条の改正規定並びに第四十五条及び第四十八条の規定は、商法等の一部を改正する法律附則第一条ただし書の政令で定める日から施行する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/09419810609075.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/71865a5981ae452cf9092407b44f7f55122803732efc65ddee32a872349bc6d5.json",
+        "sha256": "166d542d8760cce183c1c7c870b8c0e524599af02efe5d449374d28bb203294b",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000069672"
+      }
+    },
+    {
+      "event": {
+        "announcement": "昭和60年12月24日法律第102号",
+        "note": "昭和60年12月24日号外　法律第102号〔許可、認可等民間活動に係る規制の整理及び合理化に関する法律一条による改正〕",
+        "promulgated": "1985-12-24",
+        "related_ndl_id": "0000072733",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 405,
+          "archive": "ndl/house-enactments/0582a813ecfc403f12ed3d5d609d3dab1a7352fc59054d18ff889ce9a5ba0829.html",
+          "bytes": 83407,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 452,
+          "page_title": "法律第百二号（昭六〇・一二・二四）",
+          "sha256": "311ab2e1ced2c7e7d7d14b800a9c6be9c49c4e1d319f85c4dc458cbd769a2cc7",
+          "title_occurrences": [
+            {
+              "anchor": "CB00004",
+              "paragraph": 14,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "CA00005",
+              "paragraph": 15,
+              "span": [
+                4,
+                12
+              ],
+              "text": "第一条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10319851224102.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/df162d0f3641f8a06188bb3ecca9c8f787f07dde0924246e1689bd51b483829c.json",
+        "sha256": "42cb8ac7e74c19c97dec01e5d79d97c8065c00e73c2cdb8ad6726ba9595e4494",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000072733"
+      }
+    },
+    {
+      "event": {
+        "announcement": "平成2年6月29日法律第65号",
+        "note": "平成2年6月29日号外　法律第65号〔商法等の一部を改正する法律の施行に伴う関係法律の整備に関する法律四条による改正〕",
+        "promulgated": "1990-06-29",
+        "related_ndl_id": "0000076513",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 187,
+          "archive": "ndl/house-enactments/9f927cb7d5b52636cb394b1d2ee95e566f91885992ed2390a0d6ddfd1aa2074d.html",
+          "bytes": 40280,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 188,
+          "page_title": "法律第六十五号（平二・六・二九）",
+          "sha256": "f4ebf77689a85b32cd4a185c74beb7310bbc7256493106b738053fa0f0beb90b",
+          "title_occurrences": [
+            {
+              "anchor": "CB00022",
+              "paragraph": 23,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "CA00023",
+              "paragraph": 24,
+              "span": [
+                4,
+                12
+              ],
+              "text": "第四条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/11819900629065.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/ecf5d6e6a4a4f984b5df247f850b0acc3b6cb3c699805ca273b13663c095902e.json",
+        "sha256": "568607f71540c25fbd0bab0bd6dc043a85060f2ef2787b520dfc87273d96dd80",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000076513"
+      }
+    },
+    {
+      "event": {
+        "announcement": "平成5年6月14日法律第62号",
+        "note": "平成5年6月14日号外　法律第62号〔商法等の一部を改正する法律三条による改正〕",
+        "promulgated": "1993-06-14",
+        "related_ndl_id": "0000079255",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 223,
+          "archive": "ndl/house-enactments/7681c1c80908cfb8e68ccd7d59cafbbfc0f012ba45e670b154b380accd1e8086.html",
+          "bytes": 40814,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 224,
+          "page_title": "法律第六十二号（平五・六・一四）",
+          "sha256": "7dccf2759b5e18fbe745f76711685b6f4fc422f382fc5e0da2d55f41f8639aa3",
+          "title_occurrences": [
+            {
+              "anchor": "CA00012",
+              "paragraph": 13,
+              "span": [
+                19,
+                27
+              ],
+              "text": "第二百九十七条ノ二　銀行、信託会社又ハ担保附社債信託法第五条ノ免許ヲ受ケタル会社ニ非ザレバ社債管理会社タルコトヲ得ズ"
+            },
+            {
+              "anchor": "CB00102",
+              "paragraph": 103,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "CA00103",
+              "paragraph": 104,
+              "span": [
+                4,
+                12
+              ],
+              "text": "第三条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            },
+            {
+              "anchor": "DA00194",
+              "paragraph": 195,
+              "span": [
+                36,
+                44
+              ],
+              "text": "第二条　改正後の商法、株式会社の監査等に関する商法の特例に関する法律及び担保附社債信託法の規定（罰則を除く。）は、特別の定めがある場合を除いては、この法律の施行前に生じた事項にも適用する。ただし、改正前のこれらの法律によって生じた効力を妨げない。"
+            },
+            {
+              "anchor": "DA00208",
+              "paragraph": 209,
+              "span": [
+                111,
+                119
+              ],
+              "text": "第九条　前条本文に規定する場合においても、この法律の施行前にその信託契約により社債の総額を数回に分けて発行することとされた担保付社債でこの法律の施行後に発行されるものに関しては、同条本文の規定にかかわらず、改正後の商法及び担保附社債信託法を適用する。"
+            },
+            {
+              "anchor": "DA00210",
+              "paragraph": 211,
+              "span": [
+                83,
+                91
+              ],
+              "text": "第十条　附則第八条本文に規定する場合においても、この法律の施行後に招集手続が開始される担保付社債の社債権者集会に関しては、同条本文の規定にかかわらず、改正後の商法及び担保附社債信託法を適用する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12619930614062.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/b2cec4c0e6b2abb96fb3ab28aa3007a2b922d0e4025d7cff6cf86c22484f7571.json",
+        "sha256": "add598e30450d147ff709cfeb4ba0bc7d96d4f3a1206fb4f86527028d091a7f8",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000079255"
+      }
+    },
+    {
+      "event": {
+        "announcement": "平成9年6月20日法律第102号",
+        "note": "平成9年6月20日号外　法律第102号〔金融監督庁設置法の施行に伴う関係法律の整備に関する法律六条による改正〕",
+        "promulgated": "1997-06-20",
+        "related_ndl_id": "0000083232",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 946,
+          "archive": "ndl/house-enactments/0148743dfe949b7ff1684e7091ffed63922510b2164bd155c68c4cc07e22ed26.html",
+          "bytes": 150646,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 961,
+          "page_title": "法律第百二号（平九・六・二〇）",
+          "sha256": "818510a00cbe44f8a2ead3e5c91f09e52b7902c6f237d66bb696080d4faa86c6",
+          "title_occurrences": [
+            {
+              "anchor": "CB00056",
+              "paragraph": 64,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "CA00057",
+              "paragraph": 65,
+              "span": [
+                4,
+                12
+              ],
+              "text": "第六条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            },
+            {
+              "anchor": "DA00935",
+              "paragraph": 949,
+              "span": [
+                15,
+                23
+              ],
+              "text": "第二条　この法律による改正前の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、証券取引法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協同組合による金融事業に関する法律、船主相互保険組合法、証券投資信託法、信用金庫法、長期信用銀行法、貸付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、外国為替銀行法、自動車損害賠償保障法、農業信用保証保険法、金融機関の合併及び転換に関する法律、外国証券業者に関する法律、預金保険法、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、国際的な協力の下に規制薬物に係る不正行為を助長する行為等の防止を図るための麻薬及び向精神薬取締法等の特例等に関する法律、特定債権等に係る事業の規制に関する法律、金融制度及び証券取引制度の改革のための関係法律の整備等に関する法律、協同組織金融機関の優先出資に関する法律、不動産特定共同事業法、保険業法、金融機関の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律又は日本銀行法（以下「旧担保附社債信託法等」という。）の規定により大蔵大臣その他の国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為は、この法律による改正後の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、証券取引法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協同組合による金融事業に関する法律、船主相互保険組合法、証券投資信託法、信用金庫法、長期信用銀行法、貸付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、外国為替銀行法、自動車損害賠償保障法、農業信用保証保険法、金融機関の合併及び転換に関する法律、外国証券業者に関する法律、預金保険法、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、国際的な協力の下に規制薬物に係る不正行為を助長する行為等の防止を図るための麻薬及び向精神薬取締法等の特例等に関する法律、特定債権等に係る事業の規制に関する法律、金融制度及び証券取引制度の改革のための関係法律の整備等に関する法律、協同組織金融機関の優先出資に関する法律、不動産特定共同事業法、保険業法、金融機関の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律又は日本銀行法（以下「新担保附社債信託法等」という。）の相当規定に基づいて、内閣総理大臣その他の相当の国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為とみなす。"
+            },
+            {
+              "anchor": "DA00935",
+              "paragraph": 949,
+              "span": [
+                637,
+                645
+              ],
+              "text": "第二条　この法律による改正前の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、証券取引法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協同組合による金融事業に関する法律、船主相互保険組合法、証券投資信託法、信用金庫法、長期信用銀行法、貸付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、外国為替銀行法、自動車損害賠償保障法、農業信用保証保険法、金融機関の合併及び転換に関する法律、外国証券業者に関する法律、預金保険法、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、国際的な協力の下に規制薬物に係る不正行為を助長する行為等の防止を図るための麻薬及び向精神薬取締法等の特例等に関する法律、特定債権等に係る事業の規制に関する法律、金融制度及び証券取引制度の改革のための関係法律の整備等に関する法律、協同組織金融機関の優先出資に関する法律、不動産特定共同事業法、保険業法、金融機関の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律又は日本銀行法（以下「旧担保附社債信託法等」という。）の規定により大蔵大臣その他の国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為は、この法律による改正後の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、証券取引法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協同組合による金融事業に関する法律、船主相互保険組合法、証券投資信託法、信用金庫法、長期信用銀行法、貸付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、外国為替銀行法、自動車損害賠償保障法、農業信用保証保険法、金融機関の合併及び転換に関する法律、外国証券業者に関する法律、預金保険法、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、国際的な協力の下に規制薬物に係る不正行為を助長する行為等の防止を図るための麻薬及び向精神薬取締法等の特例等に関する法律、特定債権等に係る事業の規制に関する法律、金融制度及び証券取引制度の改革のための関係法律の整備等に関する法律、協同組織金融機関の優先出資に関する法律、不動産特定共同事業法、保険業法、金融機関の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律又は日本銀行法（以下「新担保附社債信託法等」という。）の相当規定に基づいて、内閣総理大臣その他の相当の国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為とみなす。"
+            },
+            {
+              "anchor": "DA00935",
+              "paragraph": 949,
+              "span": [
+                716,
+                724
+              ],
+              "text": "第二条　この法律による改正前の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、証券取引法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協同組合による金融事業に関する法律、船主相互保険組合法、証券投資信託法、信用金庫法、長期信用銀行法、貸付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、外国為替銀行法、自動車損害賠償保障法、農業信用保証保険法、金融機関の合併及び転換に関する法律、外国証券業者に関する法律、預金保険法、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、国際的な協力の下に規制薬物に係る不正行為を助長する行為等の防止を図るための麻薬及び向精神薬取締法等の特例等に関する法律、特定債権等に係る事業の規制に関する法律、金融制度及び証券取引制度の改革のための関係法律の整備等に関する法律、協同組織金融機関の優先出資に関する法律、不動産特定共同事業法、保険業法、金融機関の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律又は日本銀行法（以下「旧担保附社債信託法等」という。）の規定により大蔵大臣その他の国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為は、この法律による改正後の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、証券取引法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協同組合による金融事業に関する法律、船主相互保険組合法、証券投資信託法、信用金庫法、長期信用銀行法、貸付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、外国為替銀行法、自動車損害賠償保障法、農業信用保証保険法、金融機関の合併及び転換に関する法律、外国証券業者に関する法律、預金保険法、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、国際的な協力の下に規制薬物に係る不正行為を助長する行為等の防止を図るための麻薬及び向精神薬取締法等の特例等に関する法律、特定債権等に係る事業の規制に関する法律、金融制度及び証券取引制度の改革のための関係法律の整備等に関する法律、協同組織金融機関の優先出資に関する法律、不動産特定共同事業法、保険業法、金融機関の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律又は日本銀行法（以下「新担保附社債信託法等」という。）の相当規定に基づいて、内閣総理大臣その他の相当の国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為とみなす。"
+            },
+            {
+              "anchor": "DA00935",
+              "paragraph": 949,
+              "span": [
+                1338,
+                1346
+              ],
+              "text": "第二条　この法律による改正前の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、証券取引法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協同組合による金融事業に関する法律、船主相互保険組合法、証券投資信託法、信用金庫法、長期信用銀行法、貸付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、外国為替銀行法、自動車損害賠償保障法、農業信用保証保険法、金融機関の合併及び転換に関する法律、外国証券業者に関する法律、預金保険法、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、国際的な協力の下に規制薬物に係る不正行為を助長する行為等の防止を図るための麻薬及び向精神薬取締法等の特例等に関する法律、特定債権等に係る事業の規制に関する法律、金融制度及び証券取引制度の改革のための関係法律の整備等に関する法律、協同組織金融機関の優先出資に関する法律、不動産特定共同事業法、保険業法、金融機関の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律又は日本銀行法（以下「旧担保附社債信託法等」という。）の規定により大蔵大臣その他の国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為は、この法律による改正後の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、証券取引法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協同組合による金融事業に関する法律、船主相互保険組合法、証券投資信託法、信用金庫法、長期信用銀行法、貸付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、外国為替銀行法、自動車損害賠償保障法、農業信用保証保険法、金融機関の合併及び転換に関する法律、外国証券業者に関する法律、預金保険法、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、国際的な協力の下に規制薬物に係る不正行為を助長する行為等の防止を図るための麻薬及び向精神薬取締法等の特例等に関する法律、特定債権等に係る事業の規制に関する法律、金融制度及び証券取引制度の改革のための関係法律の整備等に関する法律、協同組織金融機関の優先出資に関する法律、不動産特定共同事業法、保険業法、金融機関の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律又は日本銀行法（以下「新担保附社債信託法等」という。）の相当規定に基づいて、内閣総理大臣その他の相当の国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為とみなす。"
+            },
+            {
+              "anchor": "DA00936",
+              "paragraph": 950,
+              "span": [
+                14,
+                22
+              ],
+              "text": "２　この法律の施行の際現に旧担保附社債信託法等の規定により大蔵大臣その他の国の機関に対してされている申請、届出その他の行為は、新担保附社債信託法等の相当規定に基づいて、内閣総理大臣その他の相当の国の機関に対してされた申請、届出その他の行為とみなす。"
+            },
+            {
+              "anchor": "DA00936",
+              "paragraph": 950,
+              "span": [
+                64,
+                72
+              ],
+              "text": "２　この法律の施行の際現に旧担保附社債信託法等の規定により大蔵大臣その他の国の機関に対してされている申請、届出その他の行為は、新担保附社債信託法等の相当規定に基づいて、内閣総理大臣その他の相当の国の機関に対してされた申請、届出その他の行為とみなす。"
+            },
+            {
+              "anchor": "DA00937",
+              "paragraph": 951,
+              "span": [
+                3,
+                11
+              ],
+              "text": "３　旧担保附社債信託法等の規定により大蔵大臣その他の国の機関に対し報告、届出、提出その他の手続をしなければならない事項で、この法律の施行の日前にその手続がされていないものについては、これを、新担保附社債信託法等の相当規定により内閣総理大臣その他の相当の国の機関に対して報告、届出、提出その他の手続をしなければならない事項についてその手続がされていないものとみなして、新担保附社債信託法等の規定を適用する。"
+            },
+            {
+              "anchor": "DA00937",
+              "paragraph": 951,
+              "span": [
+                96,
+                104
+              ],
+              "text": "３　旧担保附社債信託法等の規定により大蔵大臣その他の国の機関に対し報告、届出、提出その他の手続をしなければならない事項で、この法律の施行の日前にその手続がされていないものについては、これを、新担保附社債信託法等の相当規定により内閣総理大臣その他の相当の国の機関に対して報告、届出、提出その他の手続をしなければならない事項についてその手続がされていないものとみなして、新担保附社債信託法等の規定を適用する。"
+            },
+            {
+              "anchor": "DA00937",
+              "paragraph": 951,
+              "span": [
+                184,
+                192
+              ],
+              "text": "３　旧担保附社債信託法等の規定により大蔵大臣その他の国の機関に対し報告、届出、提出その他の手続をしなければならない事項で、この法律の施行の日前にその手続がされていないものについては、これを、新担保附社債信託法等の相当規定により内閣総理大臣その他の相当の国の機関に対して報告、届出、提出その他の手続をしなければならない事項についてその手続がされていないものとみなして、新担保附社債信託法等の規定を適用する。"
+            },
+            {
+              "anchor": "DA00939",
+              "paragraph": 953,
+              "span": [
+                22,
+                30
+              ],
+              "text": "第三条　この法律の施行の際現に効力を有する旧担保附社債信託法等の規定に基づく命令は、新担保附社債信託法等の相当規定に基づく命令としての効力を有するものとする。"
+            },
+            {
+              "anchor": "DA00939",
+              "paragraph": 953,
+              "span": [
+                43,
+                51
+              ],
+              "text": "第三条　この法律の施行の際現に効力を有する旧担保附社債信託法等の規定に基づく命令は、新担保附社債信託法等の相当規定に基づく命令としての効力を有するものとする。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/14019970620102.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/463c144846a7f0d1f1c2981ea27b64477ceadb69aa8dd2d16324689df60ddc92.json",
+        "sha256": "1fd421bf8da409d2d503a997e6acf337136e915b63476a1a5b0ddfd04d58de69",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000083232"
+      }
+    },
+    {
+      "event": {
+        "announcement": "平成10年10月16日法律第131号",
+        "note": "平成10年10月16日号外　法律第131号〔金融再生委員会設置法の施行に伴う関係法律の整備に関する法律五条による改正〕",
+        "promulgated": "1998-10-16",
+        "related_ndl_id": "0000084705",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 361,
+          "archive": "ndl/house-enactments/ed9fd9ced9ed803a62041327c048ec7d763b993304429ea5f79597a8b8962281.html",
+          "bytes": 65332,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 372,
+          "page_title": "金融再生委員会設置法の施行に伴う関係法律の整備に関する法律",
+          "sha256": "8293ceabe5048b97bd3d59f25bf1092d40bc9c131c3e990da2f9c747029e87a2",
+          "title_occurrences": [
+            {
+              "anchor": "CB00023",
+              "paragraph": 31,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "CA00024",
+              "paragraph": 32,
+              "span": [
+                4,
+                12
+              ],
+              "text": "第五条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            },
+            {
+              "anchor": "DA00363",
+              "paragraph": 366,
+              "span": [
+                15,
+                23
+              ],
+              "text": "第二条　この法律による改正前の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、証券取引法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協同組合による金融事業に関する法律、船主相互保険組合法、地方税法、証券投資信託及び証券投資法人に関する法律、信用金庫法、長期信用銀行法、貸付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、自動車損害賠償保障法、農業信用保証保険法、地震保険に関する法律、登録免許税法、金融機関の合併及び転換に関する法律、外国証券業者に関する法律、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、国際的な協力の下に規制薬物に係る不正行為を助長する行為等の防止を図るための麻薬及び向精神薬取締法等の特例等に関する法律、特定債権等に係る事業の規制に関する法律、金融制度及び証券取引制度の改革のための関係法律の整備等に関する法律、協同組織金融機関の優先出資に関する法律、不動産特定共同事業法、保険業法、金融機関等の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律、日本銀行法、銀行持株会社の創設のための銀行等に係る合併手続の特例等に関する法律、特定目的会社による特定資産の流動化に関する法律又は金融システム改革のための関係法律の整備等に関する法律（以下「旧担保附社債信託法等」という。）の規定により内閣総理大臣その他の国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為は、この法律による改正後の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、証券取引法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協同組合による金融事業に関する法律、船主相互保険組合法、地方税法、証券投資信託及び証券投資法人に関する法律、信用金庫法、長期信用銀行法、貸付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、自動車損害賠償保障法、農業信用保証保険法、地震保険に関する法律、登録免許税法、金融機関の合併及び転換に関する法律、外国証券業者に関する法律、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、国際的な協力の下に規制薬物に係る不正行為を助長する行為等の防止を図るための麻薬及び向精神薬取締法等の特例等に関する法律、特定債権等に係る事業の規制に関する法律、金融制度及び証券取引制度の改革のための関係法律の整備等に関する法律、協同組織金融機関の優先出資に関する法律、不動産特定共同事業法、保険業法、金融機関等の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律、日本銀行法、銀行持株会社の創設のための銀行等に係る合併手続の特例等に関する法律、特定目的会社による特定資産の流動化に関する法律又は金融システム改革のための関係法律の整備等に関する法律（以下「新担保附社債信託法等」という。）の相当規定に基づいて、金融再生委員会その他の相当の国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為とみなす。"
+            },
+            {
+              "anchor": "DA00363",
+              "paragraph": 366,
+              "span": [
+                745,
+                753
+              ],
+              "text": "第二条　この法律による改正前の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、証券取引法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協同組合による金融事業に関する法律、船主相互保険組合法、地方税法、証券投資信託及び証券投資法人に関する法律、信用金庫法、長期信用銀行法、貸付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、自動車損害賠償保障法、農業信用保証保険法、地震保険に関する法律、登録免許税法、金融機関の合併及び転換に関する法律、外国証券業者に関する法律、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、国際的な協力の下に規制薬物に係る不正行為を助長する行為等の防止を図るための麻薬及び向精神薬取締法等の特例等に関する法律、特定債権等に係る事業の規制に関する法律、金融制度及び証券取引制度の改革のための関係法律の整備等に関する法律、協同組織金融機関の優先出資に関する法律、不動産特定共同事業法、保険業法、金融機関等の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律、日本銀行法、銀行持株会社の創設のための銀行等に係る合併手続の特例等に関する法律、特定目的会社による特定資産の流動化に関する法律又は金融システム改革のための関係法律の整備等に関する法律（以下「旧担保附社債信託法等」という。）の規定により内閣総理大臣その他の国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為は、この法律による改正後の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、証券取引法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協同組合による金融事業に関する法律、船主相互保険組合法、地方税法、証券投資信託及び証券投資法人に関する法律、信用金庫法、長期信用銀行法、貸付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、自動車損害賠償保障法、農業信用保証保険法、地震保険に関する法律、登録免許税法、金融機関の合併及び転換に関する法律、外国証券業者に関する法律、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、国際的な協力の下に規制薬物に係る不正行為を助長する行為等の防止を図るための麻薬及び向精神薬取締法等の特例等に関する法律、特定債権等に係る事業の規制に関する法律、金融制度及び証券取引制度の改革のための関係法律の整備等に関する法律、協同組織金融機関の優先出資に関する法律、不動産特定共同事業法、保険業法、金融機関等の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律、日本銀行法、銀行持株会社の創設のための銀行等に係る合併手続の特例等に関する法律、特定目的会社による特定資産の流動化に関する法律又は金融システム改革のための関係法律の整備等に関する法律（以下「新担保附社債信託法等」という。）の相当規定に基づいて、金融再生委員会その他の相当の国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為とみなす。"
+            },
+            {
+              "anchor": "DA00363",
+              "paragraph": 366,
+              "span": [
+                826,
+                834
+              ],
+              "text": "第二条　この法律による改正前の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、証券取引法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協同組合による金融事業に関する法律、船主相互保険組合法、地方税法、証券投資信託及び証券投資法人に関する法律、信用金庫法、長期信用銀行法、貸付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、自動車損害賠償保障法、農業信用保証保険法、地震保険に関する法律、登録免許税法、金融機関の合併及び転換に関する法律、外国証券業者に関する法律、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、国際的な協力の下に規制薬物に係る不正行為を助長する行為等の防止を図るための麻薬及び向精神薬取締法等の特例等に関する法律、特定債権等に係る事業の規制に関する法律、金融制度及び証券取引制度の改革のための関係法律の整備等に関する法律、協同組織金融機関の優先出資に関する法律、不動産特定共同事業法、保険業法、金融機関等の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律、日本銀行法、銀行持株会社の創設のための銀行等に係る合併手続の特例等に関する法律、特定目的会社による特定資産の流動化に関する法律又は金融システム改革のための関係法律の整備等に関する法律（以下「旧担保附社債信託法等」という。）の規定により内閣総理大臣その他の国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為は、この法律による改正後の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、証券取引法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協同組合による金融事業に関する法律、船主相互保険組合法、地方税法、証券投資信託及び証券投資法人に関する法律、信用金庫法、長期信用銀行法、貸付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、自動車損害賠償保障法、農業信用保証保険法、地震保険に関する法律、登録免許税法、金融機関の合併及び転換に関する法律、外国証券業者に関する法律、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、国際的な協力の下に規制薬物に係る不正行為を助長する行為等の防止を図るための麻薬及び向精神薬取締法等の特例等に関する法律、特定債権等に係る事業の規制に関する法律、金融制度及び証券取引制度の改革のための関係法律の整備等に関する法律、協同組織金融機関の優先出資に関する法律、不動産特定共同事業法、保険業法、金融機関等の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律、日本銀行法、銀行持株会社の創設のための銀行等に係る合併手続の特例等に関する法律、特定目的会社による特定資産の流動化に関する法律又は金融システム改革のための関係法律の整備等に関する法律（以下「新担保附社債信託法等」という。）の相当規定に基づいて、金融再生委員会その他の相当の国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為とみなす。"
+            },
+            {
+              "anchor": "DA00363",
+              "paragraph": 366,
+              "span": [
+                1556,
+                1564
+              ],
+              "text": "第二条　この法律による改正前の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、証券取引法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協同組合による金融事業に関する法律、船主相互保険組合法、地方税法、証券投資信託及び証券投資法人に関する法律、信用金庫法、長期信用銀行法、貸付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、自動車損害賠償保障法、農業信用保証保険法、地震保険に関する法律、登録免許税法、金融機関の合併及び転換に関する法律、外国証券業者に関する法律、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、国際的な協力の下に規制薬物に係る不正行為を助長する行為等の防止を図るための麻薬及び向精神薬取締法等の特例等に関する法律、特定債権等に係る事業の規制に関する法律、金融制度及び証券取引制度の改革のための関係法律の整備等に関する法律、協同組織金融機関の優先出資に関する法律、不動産特定共同事業法、保険業法、金融機関等の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律、日本銀行法、銀行持株会社の創設のための銀行等に係る合併手続の特例等に関する法律、特定目的会社による特定資産の流動化に関する法律又は金融システム改革のための関係法律の整備等に関する法律（以下「旧担保附社債信託法等」という。）の規定により内閣総理大臣その他の国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為は、この法律による改正後の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、証券取引法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協同組合による金融事業に関する法律、船主相互保険組合法、地方税法、証券投資信託及び証券投資法人に関する法律、信用金庫法、長期信用銀行法、貸付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、自動車損害賠償保障法、農業信用保証保険法、地震保険に関する法律、登録免許税法、金融機関の合併及び転換に関する法律、外国証券業者に関する法律、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、国際的な協力の下に規制薬物に係る不正行為を助長する行為等の防止を図るための麻薬及び向精神薬取締法等の特例等に関する法律、特定債権等に係る事業の規制に関する法律、金融制度及び証券取引制度の改革のための関係法律の整備等に関する法律、協同組織金融機関の優先出資に関する法律、不動産特定共同事業法、保険業法、金融機関等の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律、日本銀行法、銀行持株会社の創設のための銀行等に係る合併手続の特例等に関する法律、特定目的会社による特定資産の流動化に関する法律又は金融システム改革のための関係法律の整備等に関する法律（以下「新担保附社債信託法等」という。）の相当規定に基づいて、金融再生委員会その他の相当の国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為とみなす。"
+            },
+            {
+              "anchor": "DA00364",
+              "paragraph": 367,
+              "span": [
+                14,
+                22
+              ],
+              "text": "２　この法律の施行の際現に旧担保附社債信託法等の規定により内閣総理大臣その他の国の機関に対してされている申請、届出その他の行為は、新担保附社債信託法等の相当規定に基づいて、金融再生委員会その他の相当の国の機関に対してされた申請、届出その他の行為とみなす。"
+            },
+            {
+              "anchor": "DA00364",
+              "paragraph": 367,
+              "span": [
+                66,
+                74
+              ],
+              "text": "２　この法律の施行の際現に旧担保附社債信託法等の規定により内閣総理大臣その他の国の機関に対してされている申請、届出その他の行為は、新担保附社債信託法等の相当規定に基づいて、金融再生委員会その他の相当の国の機関に対してされた申請、届出その他の行為とみなす。"
+            },
+            {
+              "anchor": "DA00365",
+              "paragraph": 368,
+              "span": [
+                3,
+                11
+              ],
+              "text": "３　旧担保附社債信託法等の規定により内閣総理大臣その他の国の機関に対し報告、届出、提出その他の手続をしなければならない事項で、この法律の施行の日前にその手続がされていないものについては、これを、新担保附社債信託法等の相当規定により金融再生委員会その他の相当の国の機関に対して報告、届出、提出その他の手続をしなければならない事項についてその手続がされていないものとみなして、新担保附社債信託法等の規定を適用する。"
+            },
+            {
+              "anchor": "DA00365",
+              "paragraph": 368,
+              "span": [
+                98,
+                106
+              ],
+              "text": "３　旧担保附社債信託法等の規定により内閣総理大臣その他の国の機関に対し報告、届出、提出その他の手続をしなければならない事項で、この法律の施行の日前にその手続がされていないものについては、これを、新担保附社債信託法等の相当規定により金融再生委員会その他の相当の国の機関に対して報告、届出、提出その他の手続をしなければならない事項についてその手続がされていないものとみなして、新担保附社債信託法等の規定を適用する。"
+            },
+            {
+              "anchor": "DA00365",
+              "paragraph": 368,
+              "span": [
+                187,
+                195
+              ],
+              "text": "３　旧担保附社債信託法等の規定により内閣総理大臣その他の国の機関に対し報告、届出、提出その他の手続をしなければならない事項で、この法律の施行の日前にその手続がされていないものについては、これを、新担保附社債信託法等の相当規定により金融再生委員会その他の相当の国の機関に対して報告、届出、提出その他の手続をしなければならない事項についてその手続がされていないものとみなして、新担保附社債信託法等の規定を適用する。"
+            },
+            {
+              "anchor": "DA00366",
+              "paragraph": 369,
+              "span": [
+                22,
+                30
+              ],
+              "text": "第三条　この法律の施行の際現に効力を有する旧担保附社債信託法等の規定に基づく命令は、新担保附社債信託法等の相当規定に基づく命令としての効力を有するものとする。"
+            },
+            {
+              "anchor": "DA00366",
+              "paragraph": 369,
+              "span": [
+                43,
+                51
+              ],
+              "text": "第三条　この法律の施行の際現に効力を有する旧担保附社債信託法等の規定に基づく命令は、新担保附社債信託法等の相当規定に基づく命令としての効力を有するものとする。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h143131.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/df284fe4b2320ab93ed1b2913879f8c21f1829d88a7d83ce2124f096384d447e.json",
+        "sha256": "fa12813c81146358ebcf08f69a48b78cf2f4fc464bdcbc35bf9451a549335121",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000084705"
+      }
+    },
+    {
+      "event": {
+        "announcement": "平成11年12月22日法律第160号",
+        "note": "平成11年12月22日号外　法律第160号〔中央省庁等改革関係法施行法四・一二九条による改正〕",
+        "promulgated": "1999-12-22",
+        "related_ndl_id": "0000086262",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 0,
+          "archive": "ndl/house-enactments/690d444ed3f5052529d040a6bcdca11874b5fe9588cb2b2c8d80e24daf7a71aa.html",
+          "bytes": 1004854,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 7602,
+          "page_title": "中央省庁等改革関係法施行法",
+          "sha256": "48f3cf20c8e8aa1623891db920990f143333d51103fd17e133c9ca9e4c08f2f0",
+          "title_occurrences": [
+            {
+              "anchor": null,
+              "paragraph": 29,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": null,
+              "paragraph": 30,
+              "span": [
+                4,
+                12
+              ],
+              "text": "第四条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            },
+            {
+              "anchor": null,
+              "paragraph": 518,
+              "span": [
+                111,
+                119
+              ],
+              "text": "第七十一条　組織関係整備法第一条の規定による改正前の金融再生委員会設置法（平成十年法律第百三十号。次項、第七十五条第一項及\nび第七十六条において「旧金融再生委員会設置法」という。）又は第四条から前条までの規定による改正前の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、社債等登\n録法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、金融機関再建整備法、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合\n法、臨時金利調整法、証券取引法、会社の配当する利益又は利息の支払に関する法律、公認会計士法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組\n合法、協同組合による金融事業に関する法律、資産再評価法、船主相互保険組合法、証券投資信託及び証券投資法人に関する法律、信用金庫法、会社更生法、長期信用銀行法、貸\n付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、自動車損害賠償保障法、農業信用保証保険法、地震保険に関する法律、金融機関の合併及び転換に関する法律、外\n国証券業者に関する法律、預金保険法、勤労者財産形成促進法、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、出資の受入\nれ、預り金及び金利等の取締りに関する法律の一部を改正する法律、株券等の保管及び振替に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等\nに関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、特定債権等に係る事業の規制に関する法律、協同組織金融機関の優\n先出資に関する法律、不動産特定共同事業法、保険業法、金融機関等の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律、株式の\n消却の手続に関する商法の特例に関する法律、日本銀行法、銀行持株会社の創設のための銀行等に係る合併手続の特例等に関する法律、スポーツ振興投票の実施等に関する法律、\n特定目的会社による特定資産の流動化に関する法律、金融システム改革のための関係法律の整備等に関する法律、金融機関等が行う特定金融取引の一括清算に関する法律、金融機\n能の再生のための緊急措置に関する法律、預金保険法の一部を改正する法律、金融機能の早期健全化のための緊急措置に関する法律、金融業者の貸付業務のための社債の発行等に\n関する法律若しくは組織的な犯罪の処罰及び犯罪収益の規制等に関する法律（以下この条及び第七十四条において「旧法」という。）の規定により大蔵大臣その他の国の機関がし\nた免許、許可、認可、承認、指定その他の処分又は通知その他の行為は、組織関係整備法第一条の規定による改正後の金融再生委員会設置法（次項、第七十五条第一項及び第七十\n六条において「新金融再生委員会設置法」という。）又は第四条から前条までの規定による改正後の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、社債等登録法、銀\n行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、金融機関再建整備法、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、臨時\n金利調整法、証券取引法、会社の配当する利益又は利息の支払に関する法律、公認会計士法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協\n同組合による金融事業に関する法律、資産再評価法、船主相互保険組合法、証券投資信託及び証券投資法人に関する法律、信用金庫法、会社更生法、長期信用銀行法、貸付信託\n法、中小漁業融資保証法、信用保証協会法、労働金庫法、自動車損害賠償保障法、農業信用保証保険法、地震保険に関する法律、金融機関の合併及び転換に関する法律、外国証券\n業者に関する法律、預金保険法、勤労者財産形成促進法、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、出資の受入れ、預り\n金及び金利等の取締りに関する法律の一部を改正する法律、株券等の保管及び振替に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する\n法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、特定債権等に係る事業の規制に関する法律、協同組織金融機関の優先出資に\n関する法律、不動産特定共同事業法、保険業法、金融機関等の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律、株式の消却の手\n続に関する商法の特例に関する法律、日本銀行法、銀行持株会社の創設のための銀行等に係る合併手続の特例等に関する法律、スポーツ振興投票の実施等に関する法律、特定目的\n会社による特定資産の流動化に関する法律、金融システム改革のための関係法律の整備等に関する法律、金融機関等が行う特定金融取引の一括清算に関する法律、金融機能の再生\nのための緊急措置に関する法律、預金保険法の一部を改正する法律、金融機能の早期健全化のための緊急措置に関する法律、金融業者の貸付業務のための社債の発行等に関する法\n律若しくは組織的な犯罪の処罰及び犯罪収益の規制等に関する法律（以下この条及び第七十四条において「新法」という。）の相当規定に基づいて、金融再生委員会その他の相当\nの国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為とみなす。"
+            },
+            {
+              "anchor": null,
+              "paragraph": 518,
+              "span": [
+                1239,
+                1247
+              ],
+              "text": "第七十一条　組織関係整備法第一条の規定による改正前の金融再生委員会設置法（平成十年法律第百三十号。次項、第七十五条第一項及\nび第七十六条において「旧金融再生委員会設置法」という。）又は第四条から前条までの規定による改正前の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、社債等登\n録法、銀行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、金融機関再建整備法、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合\n法、臨時金利調整法、証券取引法、会社の配当する利益又は利息の支払に関する法律、公認会計士法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組\n合法、協同組合による金融事業に関する法律、資産再評価法、船主相互保険組合法、証券投資信託及び証券投資法人に関する法律、信用金庫法、会社更生法、長期信用銀行法、貸\n付信託法、中小漁業融資保証法、信用保証協会法、労働金庫法、自動車損害賠償保障法、農業信用保証保険法、地震保険に関する法律、金融機関の合併及び転換に関する法律、外\n国証券業者に関する法律、預金保険法、勤労者財産形成促進法、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、出資の受入\nれ、預り金及び金利等の取締りに関する法律の一部を改正する法律、株券等の保管及び振替に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等\nに関する法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、特定債権等に係る事業の規制に関する法律、協同組織金融機関の優\n先出資に関する法律、不動産特定共同事業法、保険業法、金融機関等の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律、株式の\n消却の手続に関する商法の特例に関する法律、日本銀行法、銀行持株会社の創設のための銀行等に係る合併手続の特例等に関する法律、スポーツ振興投票の実施等に関する法律、\n特定目的会社による特定資産の流動化に関する法律、金融システム改革のための関係法律の整備等に関する法律、金融機関等が行う特定金融取引の一括清算に関する法律、金融機\n能の再生のための緊急措置に関する法律、預金保険法の一部を改正する法律、金融機能の早期健全化のための緊急措置に関する法律、金融業者の貸付業務のための社債の発行等に\n関する法律若しくは組織的な犯罪の処罰及び犯罪収益の規制等に関する法律（以下この条及び第七十四条において「旧法」という。）の規定により大蔵大臣その他の国の機関がし\nた免許、許可、認可、承認、指定その他の処分又は通知その他の行為は、組織関係整備法第一条の規定による改正後の金融再生委員会設置法（次項、第七十五条第一項及び第七十\n六条において「新金融再生委員会設置法」という。）又は第四条から前条までの規定による改正後の担保附社債信託法、信託業法、農林中央金庫法、無尽業法、社債等登録法、銀\n行等の事務の簡素化に関する法律、金融機関の信託業務の兼営等に関する法律、金融機関再建整備法、私的独占の禁止及び公正取引の確保に関する法律、農業協同組合法、臨時\n金利調整法、証券取引法、会社の配当する利益又は利息の支払に関する法律、公認会計士法、損害保険料率算出団体に関する法律、水産業協同組合法、中小企業等協同組合法、協\n同組合による金融事業に関する法律、資産再評価法、船主相互保険組合法、証券投資信託及び証券投資法人に関する法律、信用金庫法、会社更生法、長期信用銀行法、貸付信託\n法、中小漁業融資保証法、信用保証協会法、労働金庫法、自動車損害賠償保障法、農業信用保証保険法、地震保険に関する法律、金融機関の合併及び転換に関する法律、外国証券\n業者に関する法律、預金保険法、勤労者財産形成促進法、農村地域工業等導入促進法、農水産業協同組合貯金保険法、銀行法、貸金業の規制等に関する法律、出資の受入れ、預り\n金及び金利等の取締りに関する法律の一部を改正する法律、株券等の保管及び振替に関する法律、有価証券に係る投資顧問業の規制等に関する法律、抵当証券業の規制等に関する\n法律、金融先物取引法、前払式証票の規制等に関する法律、商品投資に係る事業の規制に関する法律、特定債権等に係る事業の規制に関する法律、協同組織金融機関の優先出資に\n関する法律、不動産特定共同事業法、保険業法、金融機関等の更生手続の特例等に関する法律、農林中央金庫と信用農業協同組合連合会との合併等に関する法律、株式の消却の手\n続に関する商法の特例に関する法律、日本銀行法、銀行持株会社の創設のための銀行等に係る合併手続の特例等に関する法律、スポーツ振興投票の実施等に関する法律、特定目的\n会社による特定資産の流動化に関する法律、金融システム改革のための関係法律の整備等に関する法律、金融機関等が行う特定金融取引の一括清算に関する法律、金融機能の再生\nのための緊急措置に関する法律、預金保険法の一部を改正する法律、金融機能の早期健全化のための緊急措置に関する法律、金融業者の貸付業務のための社債の発行等に関する法\n律若しくは組織的な犯罪の処罰及び犯罪収益の規制等に関する法律（以下この条及び第七十四条において「新法」という。）の相当規定に基づいて、金融再生委員会その他の相当\nの国の機関がした免許、許可、認可、承認、指定その他の処分又は通知その他の行為とみなす。"
+            },
+            {
+              "anchor": null,
+              "paragraph": 888,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": null,
+              "paragraph": 889,
+              "span": [
+                7,
+                15
+              ],
+              "text": "第百二十九条　担保附社債信託法の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h146160.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/1aa6c7d6e82cb3fd8daea264165357bbefda1a2125ac9c08fa6d1ec2c4d0399f.json",
+        "sha256": "986e15720023c0f68750de5a8b9b5bb4e7f4a10f9595cb7066fce6db72348f3f",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000086262"
+      }
+    },
+    {
+      "event": {
+        "announcement": "平成13年11月28日法律第129号",
+        "note": "平成13年11月28日号外　法律第129号〔商法等の一部を改正する法律の施行に伴う関係法律の整備に関する法律三条による改正〕",
+        "promulgated": "2001-11-28",
+        "related_ndl_id": "0000091131",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 1836,
+          "archive": "ndl/house-enactments/7f2a0c100ef6f74dd9f33ebf477f27e0a2ec8bcdef731e25790cf5851d6c4b36.html",
+          "bytes": 504014,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 1838,
+          "page_title": "商法等の一部を改正する法律の施行に伴う関係法律の整備に関する法律",
+          "sha256": "01e45b215fb1cc4ab5e154c9edd579e248ecf5d64921370e8e9762a0517a9fa5",
+          "title_occurrences": [
+            {
+              "anchor": "CB00015",
+              "paragraph": 16,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "CA00016",
+              "paragraph": 17,
+              "span": [
+                4,
+                12
+              ],
+              "text": "第三条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            },
+            {
+              "anchor": "CB00041",
+              "paragraph": 42,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正に伴う経過措置）"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15320011128129.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/41c8d15875c5aa92dc992d1ef341a410b41c89f114670d164299e709d09e14fe.json",
+        "sha256": "3173fc0b387319fcf2b5c3e337e7f97f8955b80892d8212dfe98be87cc1541fb",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000091131"
+      }
+    },
+    {
+      "event": {
+        "announcement": "平成14年5月29日法律第45号",
+        "note": "平成14年5月29日号外　法律第45号〔商法等の一部を改正する法律の施行に伴う関係法律の整備に関する法律二条による改正〕",
+        "promulgated": "2002-05-29",
+        "related_ndl_id": "0000092586",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 1037,
+          "archive": "ndl/house-enactments/efcc24a8a71a8bc8b5f0b28a91eff4e850ab761252d71d7f3f664794b32fdeee.html",
+          "bytes": 220939,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 1051,
+          "page_title": "商法等の一部を改正する法律の施行に伴う関係法律の整備に関する法律",
+          "sha256": "363f3457ab2d48ebed47b04462b7b3e6611df23272f75b6c78800e21310b8145",
+          "title_occurrences": [
+            {
+              "anchor": "CB00017",
+              "paragraph": 18,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "CA00018",
+              "paragraph": 19,
+              "span": [
+                4,
+                12
+              ],
+              "text": "第二条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020529045.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/b4b26540d345cce46319377784bc91276e67f71cae3755f71e1abcf56970b3a7.json",
+        "sha256": "9ecfdb47b21325ea28853037bbe9857913c31f41ef44f6ff2e1c8a20381b2aad",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000092586"
+      }
+    },
+    {
+      "event": {
+        "announcement": "平成15年8月1日法律第134号",
+        "note": "平成15年8月1日号外　法律第134号〔担保物権及び民事執行制度の改善のための民法等の一部を改正する法律附則二〇条による改正〕",
+        "promulgated": "2003-08-01",
+        "related_ndl_id": "0000095811",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 482,
+          "archive": "ndl/house-enactments/375be70dfb31f64eb959425a599645d932009ca0c2845bc4b4a38cb860e32c05.html",
+          "bytes": 92323,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 491,
+          "page_title": "担保物権及び民事執行制度の改善のための民法等の一部を改正する法律",
+          "sha256": "7d1a4fabb76f6e639b4f2630fe58c92d855e3e0749ac4f557ae9668ced989789",
+          "title_occurrences": [
+            {
+              "anchor": "DB00378",
+              "paragraph": 385,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "DA00379",
+              "paragraph": 386,
+              "span": [
+                5,
+                13
+              ],
+              "text": "第二十条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030801134.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/188558d30e9cb39453894e37bea7b01bd81410ea098880c04b40aec9246ee5da.json",
+        "sha256": "b01c12c19e184cb831312fc7c794a96eda5c5dad140e63431394bd0e7981c1d9",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000095811"
+      }
+    },
+    {
+      "event": {
+        "announcement": "平成16年6月9日法律第87号",
+        "note": "平成16年6月9日号外　法律第87号〔電子公告制度の導入のための商法等の一部を改正する法律五条による改正〕",
+        "promulgated": "2004-06-09",
+        "related_ndl_id": "0000098368",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 483,
+          "archive": "ndl/house-enactments/69e4ba2a9e1e7806e8b79ffeca8c2bfefbd97936f41e1839da15b47fb2d3d31f.html",
+          "bytes": 96703,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 485,
+          "page_title": "電子公告制度の導入のための商法等の一部を改正する法律",
+          "sha256": "d51091fdbfea450dc53d480efb692d03f5d1d5470eac5098fda839b6eda59da9",
+          "title_occurrences": [
+            {
+              "anchor": "CB00216",
+              "paragraph": 217,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "CA00217",
+              "paragraph": 218,
+              "span": [
+                4,
+                12
+              ],
+              "text": "第五条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            },
+            {
+              "anchor": "DA00437",
+              "paragraph": 438,
+              "span": [
+                118,
+                126
+              ],
+              "text": "２　この法律の施行前に、旧商法第三百九条第一項（旧商法又は他の法律において準用する場合を含む。）の弁済がされた場合、第三条の規定による改正前の有限会社法第六十四条第一項若しくは第六十七条第一項の決議をした場合、第五条の規定による改正前の担保附社債信託法第八十二条第一項の規定により受託会社が担保権を実行した場合、旧投信法第百三十九条の五第一項の弁済がされた場合、第二十条の規定による改正前の資産の流動化に関する法律第百十一条第一項の弁済がされた場合、第二十一条の規定による改正前の新事業創出促進法第十条の十七第一項若しくは第七項の決議をした場合又は第二十四条の規定による改正前の特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律附則第二条第一項の規定によりなおその効力を有するものとされる同法第一条の規定による改正前の特定目的会社による特定資産の流動化に関する法律第百十一条第一項の弁済がされた場合における公告及び通知については、なお従前の例による。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040609087.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/4931b25f1f9f987ab12d243c25c56558a20f65c8c83c0ce50d0afcaecf7d0d07.json",
+        "sha256": "7d79811671a181bcb8c960d8ca9924cb47346b44640876ab931a1497207ea532",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000098368"
+      }
+    },
+    {
+      "event": {
+        "announcement": "平成16年6月18日法律第124号",
+        "note": "平成16年6月18日号外　法律第124号〔不動産登記法の施行に伴う関係法律の整備等に関する法律四条による改正〕",
+        "promulgated": "2004-06-18",
+        "related_ndl_id": "0000098432",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 627,
+          "archive": "ndl/house-enactments/e20c0f51df83f9096ac0dc007634ae95d5c3100c6e1a53f4b3cd1b9566fc0f46.html",
+          "bytes": 110608,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 636,
+          "page_title": "不動産登記法の施行に伴う関係法律の整備等に関する法律",
+          "sha256": "3d877bb3e035ab6dc8ecdb0240505ee35e897cf56b3cca544dac8b2b34af9705",
+          "title_occurrences": [
+            {
+              "anchor": "CB00016",
+              "paragraph": 17,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "CA00017",
+              "paragraph": 18,
+              "span": [
+                4,
+                12
+              ],
+              "text": "第四条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040618124.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/5446156988e9b99c5a0c4eff8e7b670b6adc2e60d81d4f883c738dcedace16f5.json",
+        "sha256": "23aa010b66fb612fda4bde2c92c2daa5941097d874f7103776bc8a3c7a5dceae",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000098432"
+      }
+    },
+    {
+      "event": {
+        "announcement": "平成16年12月1日法律第147号",
+        "note": "平成16年12月1日号外　法律第147号〔民法の一部を改正する法律附則七条による改正〕",
+        "promulgated": "2004-12-01",
+        "related_ndl_id": "0000099640",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 3116,
+          "archive": "ndl/house-enactments/10275bf4a14570f3b594cc81b2c7d345157169fb9629ef612b439ea4f1856674.html",
+          "bytes": 468485,
+          "duplicate_anchors": [
+            "CA00001"
+          ],
+          "legal_paragraphs": 3118,
+          "page_title": "民法の一部を改正する法律",
+          "sha256": "fa60e91959c2d90fbee4fec8b1f2188919a1bfe6dc501960bb17a83c54878e58",
+          "title_occurrences": [
+            {
+              "anchor": "DB02679",
+              "paragraph": 2680,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "DA02680",
+              "paragraph": 2681,
+              "span": [
+                4,
+                12
+              ],
+              "text": "第七条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041201147.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/51de6dcc6512c326eaedb137ad9f6bb9dd88ee238c233d4f19c7b2babb20e5f1.json",
+        "sha256": "5c517067828c6b819c691df763caebce8ca24b42f46432e4880b25ee79f2a0f0",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000099640"
+      }
+    },
+    {
+      "event": {
+        "announcement": "平成16年12月3日法律第152号",
+        "note": "平成16年12月3日号外　法律第152号〔民事関係手続の改善のための民事訴訟法等の一部を改正する法律附則一三条による改正〕",
+        "promulgated": "2004-12-03",
+        "related_ndl_id": "0000099675",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 475,
+          "archive": "ndl/house-enactments/be3498c0dc5ec08f6a094d65d8a8d0b825e2c57d04e8c6f99662443d0fe55d87.html",
+          "bytes": 105000,
+          "duplicate_anchors": [
+            "CA00054",
+            "CA00055"
+          ],
+          "legal_paragraphs": 528,
+          "page_title": "民事関係手続の改善のための民事訴訟法等の一部を改正する法律",
+          "sha256": "bfd057e78757f8b748982438b4e4187153a37f8baa897eb146eeda6805e5f9a6",
+          "title_occurrences": [
+            {
+              "anchor": "DB00362",
+              "paragraph": 414,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "DA00363",
+              "paragraph": 415,
+              "span": [
+                5,
+                13
+              ],
+              "text": "第十三条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041203152.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/32183f04cd0a57384459c48784ee784ba1700cf10016dee9229d4b8bd76de437.json",
+        "sha256": "0e1013a70292383ffba0beea3a3135e39a9e02df71b1b4cb73cf297808ce0bc5",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000099675"
+      }
+    },
+    {
+      "event": {
+        "announcement": "平成16年12月3日法律第154号",
+        "note": "平成16年12月3日号外　法律第154号〔信託業法附則一一条による改正〕",
+        "promulgated": "2004-12-03",
+        "related_ndl_id": "0000099657",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 1610,
+          "archive": "ndl/house-enactments/dc8eeb54d0d073737c58060675c72c32e4147b1fa5ac95e830f455e81d6bf26e.html",
+          "bytes": 318276,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 1848,
+          "page_title": "信託業法",
+          "sha256": "cf677404edeef7c6267b6778595c08bc0509df4a15d5823aaffc199609228c3a",
+          "title_occurrences": [
+            {
+              "anchor": "CA00057",
+              "paragraph": 83,
+              "span": [
+                198,
+                206
+              ],
+              "text": "五　第十条第一項の規定により第七条第三項の登録の更新を拒否され、第四十四条第一項の規定により第三条の免許を取り消され、第四十五条第一項の規定により第七条第一項の登録若しくは第五十二条第一項の登録を取り消され、第八十二条第一項の規定により第六十七条第一項の登録を取り消され、第八十九条の規定により第八十六条第三項の登録の更新を拒否され、第百二条第一項の規定により第八十六条第一項の登録を取り消され、担保附社債信託法（明治三十八年法律第五十二号）第十二条の規定により同法第五条第一項の免許を取り消され、若しくは金融機関の信託業務の兼営等に関する法律（昭和十八年法律第四十三号）第八条ノ三の規定により同法第一条第一項の認可を取り消され、又はこの法律、担保附社債信託法若しくは金融機関の信託業務の兼営等に関する法律に相当する外国の法令の規定により当該外国において受けている同種類の免許、登録若しくは認可（当該免許、登録若しくは認可に類する許可その他の行政処分を含む。以下この号、第八号ニ及び第十号イにおいて同じ。）を取り消され、若しくは当該免許、登録若しくは認可の更新を拒否され、その取消しの日（更新の拒否の場合にあっては、当該更新の拒否の処分がなされた日。第八号ニ、ホ及びヘ並びに第十号イにおいて同じ。）から五年を経過しない株式会社"
+            },
+            {
+              "anchor": "CA00057",
+              "paragraph": 83,
+              "span": [
+                322,
+                330
+              ],
+              "text": "五　第十条第一項の規定により第七条第三項の登録の更新を拒否され、第四十四条第一項の規定により第三条の免許を取り消され、第四十五条第一項の規定により第七条第一項の登録若しくは第五十二条第一項の登録を取り消され、第八十二条第一項の規定により第六十七条第一項の登録を取り消され、第八十九条の規定により第八十六条第三項の登録の更新を拒否され、第百二条第一項の規定により第八十六条第一項の登録を取り消され、担保附社債信託法（明治三十八年法律第五十二号）第十二条の規定により同法第五条第一項の免許を取り消され、若しくは金融機関の信託業務の兼営等に関する法律（昭和十八年法律第四十三号）第八条ノ三の規定により同法第一条第一項の認可を取り消され、又はこの法律、担保附社債信託法若しくは金融機関の信託業務の兼営等に関する法律に相当する外国の法令の規定により当該外国において受けている同種類の免許、登録若しくは認可（当該免許、登録若しくは認可に類する許可その他の行政処分を含む。以下この号、第八号ニ及び第十号イにおいて同じ。）を取り消され、若しくは当該免許、登録若しくは認可の更新を拒否され、その取消しの日（更新の拒否の場合にあっては、当該更新の拒否の処分がなされた日。第八号ニ、ホ及びヘ並びに第十号イにおいて同じ。）から五年を経過しない株式会社"
+            },
+            {
+              "anchor": "CA00058",
+              "paragraph": 84,
+              "span": [
+                7,
+                15
+              ],
+              "text": "六　この法律、担保附社債信託法、金融機関の信託業務の兼営等に関する法律、投資信託及び投資法人に関する法律（昭和二十六年法律第百九十八号）、商品投資に係る事業の規制に関する法律（平成三年法律第六十六号）、資産の流動化に関する法律（平成十年法律第百五号）若しくは著作権等管理事業法（平成十二年法律第百三十一号）その他政令で定める法律又はこれらに相当する外国の法令の規定に違反し、罰金の刑（これに相当する外国の法令による刑を含む。）に処せられ、その刑の執行を終わり、又はその刑の執行を受けることがなくなった日から五年を経過しない株式会社"
+            },
+            {
+              "anchor": "CA00064",
+              "paragraph": 90,
+              "span": [
+                313,
+                321
+              ],
+              "text": "ニ　第十条第一項の規定により第七条第三項の登録の更新を拒否され、第四十四条第一項の規定により第三条の免許を取り消され、第四十五条第一項の規定により第七条第一項の登録若しくは第五十二条第一項の登録を取り消され、第五十四条第六項の規定により同条第二項において準用する第七条第三項の登録の更新を拒否され、第五十九条第一項の規定により第五十三条第一項の免許を取り消され、第六十条第一項の規定により第五十四条第一項の登録を取り消され、第八十二条第一項の規定により第六十七条第一項の登録を取り消され、第八十九条の規定により第八十六条第三項の登録の更新を拒否され、若しくは第百二条第一項の規定により第八十六条第一項の登録を取り消された場合、担保附社債信託法第十二条の規定により同法第五条第一項の免許を取り消された場合、若しくは金融機関の信託業務の兼営等に関する法律第八条ノ三の規定により同法第一条第一項の認可を取り消された場合又はこの法律、担保附社債信託法若しくは金融機関の信託業務の兼営等に関する法律に相当する外国の法令の規定により当該外国において受けている同種類の免許、登録若しくは認可を取り消された場合、若しくは当該免許、登録若しくは認可の更新を拒否された場合において、その取消しの日前三十日以内にその法人の取締役若しくは執行役若しくはこれらに準ずる者又は国内における代表者（第五十三条第二項に規定する国内における代表者をいう。）であった者でその取消しの日から五年を経過しない者"
+            },
+            {
+              "anchor": "CA00064",
+              "paragraph": 90,
+              "span": [
+                413,
+                421
+              ],
+              "text": "ニ　第十条第一項の規定により第七条第三項の登録の更新を拒否され、第四十四条第一項の規定により第三条の免許を取り消され、第四十五条第一項の規定により第七条第一項の登録若しくは第五十二条第一項の登録を取り消され、第五十四条第六項の規定により同条第二項において準用する第七条第三項の登録の更新を拒否され、第五十九条第一項の規定により第五十三条第一項の免許を取り消され、第六十条第一項の規定により第五十四条第一項の登録を取り消され、第八十二条第一項の規定により第六十七条第一項の登録を取り消され、第八十九条の規定により第八十六条第三項の登録の更新を拒否され、若しくは第百二条第一項の規定により第八十六条第一項の登録を取り消された場合、担保附社債信託法第十二条の規定により同法第五条第一項の免許を取り消された場合、若しくは金融機関の信託業務の兼営等に関する法律第八条ノ三の規定により同法第一条第一項の認可を取り消された場合又はこの法律、担保附社債信託法若しくは金融機関の信託業務の兼営等に関する法律に相当する外国の法令の規定により当該外国において受けている同種類の免許、登録若しくは認可を取り消された場合、若しくは当該免許、登録若しくは認可の更新を拒否された場合において、その取消しの日前三十日以内にその法人の取締役若しくは執行役若しくはこれらに準ずる者又は国内における代表者（第五十三条第二項に規定する国内における代表者をいう。）であった者でその取消しの日から五年を経過しない者"
+            },
+            {
+              "anchor": "CA00073",
+              "paragraph": 99,
+              "span": [
+                303,
+                311
+              ],
+              "text": "イ　第十条第一項の規定により第七条第三項の登録の更新を拒否され、第四十四条第一項の規定により第三条の免許を取り消され、第四十五条第一項の規定により第七条第一項若しくは第五十二条第一項の登録を取り消され、第五十四条第六項の規定により同条第二項において準用する第七条第三項の登録の更新を拒否され、第五十九条第一項の規定により第五十三条第一項の免許を取り消され、第六十条第一項の規定により第五十四条第一項の登録を取り消され、第八十二条第一項の規定により第六十七条第一項の登録を取り消され、第八十九条の規定により第八十六条第三項の登録の更新を拒否され、第百二条第一項の規定により第八十六条第一項の登録を取り消され、担保附社債信託法第十二条の規定により同法第五条第一項の免許を取り消され、若しくは金融機関の信託業務の兼営等に関する法律第八条ノ三の規定により同法第一条第一項の認可を取り消され、又はこの法律、担保附社債信託法若しくは金融機関の信託業務の兼営等に関する法律に相当する外国の法令の規定により当該外国において受けている同種類の免許、登録若しくは認可を取り消され、その取消しの日から五年を経過しない者"
+            },
+            {
+              "anchor": "CA00073",
+              "paragraph": 99,
+              "span": [
+                398,
+                406
+              ],
+              "text": "イ　第十条第一項の規定により第七条第三項の登録の更新を拒否され、第四十四条第一項の規定により第三条の免許を取り消され、第四十五条第一項の規定により第七条第一項若しくは第五十二条第一項の登録を取り消され、第五十四条第六項の規定により同条第二項において準用する第七条第三項の登録の更新を拒否され、第五十九条第一項の規定により第五十三条第一項の免許を取り消され、第六十条第一項の規定により第五十四条第一項の登録を取り消され、第八十二条第一項の規定により第六十七条第一項の登録を取り消され、第八十九条の規定により第八十六条第三項の登録の更新を拒否され、第百二条第一項の規定により第八十六条第一項の登録を取り消され、担保附社債信託法第十二条の規定により同法第五条第一項の免許を取り消され、若しくは金融機関の信託業務の兼営等に関する法律第八条ノ三の規定により同法第一条第一項の認可を取り消され、又はこの法律、担保附社債信託法若しくは金融機関の信託業務の兼営等に関する法律に相当する外国の法令の規定により当該外国において受けている同種類の免許、登録若しくは認可を取り消され、その取消しの日から五年を経過しない者"
+            },
+            {
+              "anchor": "CA00147",
+              "paragraph": 173,
+              "span": [
+                55,
+                63
+              ],
+              "text": "２　信託会社でない者は、その商号のうちに信託会社であると誤認されるおそれのある文字を用いてはならない。ただし、担保附社債信託法第五条第一項の免許又は金融機関の信託業務の兼営等に関する法律第一条第一項の認可を受けた者については、この限りでない。"
+            },
+            {
+              "anchor": "CA00381",
+              "paragraph": 529,
+              "span": [
+                193,
+                201
+              ],
+              "text": "五　次条第六項の規定により同条第二項において準用する第七条第三項の登録の更新を拒否され、第五十九条第一項の規定により第一項の免許を取り消され、第六十条第一項の規定により次条第一項の登録を取り消され、第八十二条第一項の規定により第六十七条第一項の登録を取り消され、第八十九条の規定により第八十六条第三項の登録の更新を拒否され、第百二条第一項の規定により第八十六条第一項の登録を取り消され、担保附社債信託法第十二条の規定により同法第五条第一項の免許を取り消され、若しくは金融機関の信託業務の兼営等に関する法律第八条ノ三の規定により同法第一条第一項の認可を取り消され、又はその本店の所在する国において受けている同種類の免許、登録若しくは認可（当該免許、登録若しくは認可に類する許可その他の行政処分を含む。）をこの法律、担保附社債信託法若しくは金融機関の信託業務の兼営等に関する法律に相当する当該国の法令の規定により取り消され、若しくは当該免許、登録若しくは認可の更新を拒否され、その取消しの日（更新の拒否の場合にあっては、当該更新の拒否の処分がなされた日）から五年を経過しない法人"
+            },
+            {
+              "anchor": "CA00381",
+              "paragraph": 529,
+              "span": [
+                356,
+                364
+              ],
+              "text": "五　次条第六項の規定により同条第二項において準用する第七条第三項の登録の更新を拒否され、第五十九条第一項の規定により第一項の免許を取り消され、第六十条第一項の規定により次条第一項の登録を取り消され、第八十二条第一項の規定により第六十七条第一項の登録を取り消され、第八十九条の規定により第八十六条第三項の登録の更新を拒否され、第百二条第一項の規定により第八十六条第一項の登録を取り消され、担保附社債信託法第十二条の規定により同法第五条第一項の免許を取り消され、若しくは金融機関の信託業務の兼営等に関する法律第八条ノ三の規定により同法第一条第一項の認可を取り消され、又はその本店の所在する国において受けている同種類の免許、登録若しくは認可（当該免許、登録若しくは認可に類する許可その他の行政処分を含む。）をこの法律、担保附社債信託法若しくは金融機関の信託業務の兼営等に関する法律に相当する当該国の法令の規定により取り消され、若しくは当該免許、登録若しくは認可の更新を拒否され、その取消しの日（更新の拒否の場合にあっては、当該更新の拒否の処分がなされた日）から五年を経過しない法人"
+            },
+            {
+              "anchor": "DB00834",
+              "paragraph": 1052,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "DA00835",
+              "paragraph": 1053,
+              "span": [
+                5,
+                13
+              ],
+              "text": "第十一条　担保附社債信託法の一部を次のように改正する。"
+            },
+            {
+              "anchor": "DB00855",
+              "paragraph": 1073,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正に伴う経過措置）"
+            },
+            {
+              "anchor": "DA00856",
+              "paragraph": 1074,
+              "span": [
+                17,
+                25
+              ],
+              "text": "第十二条　前条の規定による改正後の担保附社債信託法第八条ノ二の規定は、施行日以後に行われる信託業務の委託及び信託の引受けについて適用する。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041203154.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/3675922998ae42ac14c3cb5fdeff3cefec8c48021395311828580707b72dec34.json",
+        "sha256": "d6f11062212fe5c1f601f00aa248dc9d4a0188776031667ba5c19f4d8da1b8dd",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000099657"
+      }
+    },
+    {
+      "event": {
+        "announcement": "平成17年7月26日法律第87号",
+        "note": "平成17年7月26日号外　法律第87号〔会社法の施行に伴う関係法律の整備等に関する法律一二一条による改正〕",
+        "promulgated": "2005-07-26",
+        "related_ndl_id": "0000102829",
+        "relation": "改正"
+      },
+      "gazette": [],
+      "house": [
+        {
+          "anchored_paragraphs": 19689,
+          "archive": "ndl/house-enactments/336a33c2c738f3df8b4b07d820b250fa52843c8f34fc162371597ca690a696b3.html",
+          "bytes": 4433233,
+          "duplicate_anchors": [],
+          "legal_paragraphs": 22149,
+          "page_title": "会社法の施行に伴う関係法律の整備等に関する法律",
+          "sha256": "1418e20943c72fe9b1965319cb980cdd7097466b7e50c0e1c6334ef59289382b",
+          "title_occurrences": [
+            {
+              "anchor": "CB00728",
+              "paragraph": 770,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正）"
+            },
+            {
+              "anchor": "CA00729",
+              "paragraph": 771,
+              "span": [
+                7,
+                15
+              ],
+              "text": "第百二十一条　担保附社債信託法（明治三十八年法律第五十二号）の一部を次のように改正する。"
+            },
+            {
+              "anchor": "CA00731",
+              "paragraph": 773,
+              "span": [
+                0,
+                8
+              ],
+              "text": "担保付社債信託法"
+            },
+            {
+              "anchor": "CA00855",
+              "paragraph": 897,
+              "span": [
+                111,
+                119
+              ],
+              "text": "第三十一条　社債権者集会についての会社法第七百十七条第二項、第七百十八条第一項及び第四項、第七百二十条第一項、第七百二十九条第一項並びに第七百三十一条第三項の規定の適用については、これらの規定中「社債管理者」とあるのは、「担保付社債信託法第二条第一項に規定する信託契約の受託会社」とする。"
+            },
+            {
+              "anchor": "CB00908",
+              "paragraph": 950,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保附社債信託法の一部改正に伴う経過措置）"
+            },
+            {
+              "anchor": "CA01706",
+              "paragraph": 1758,
+              "span": [
+                97,
+                105
+              ],
+              "text": "第百二十条の二の見出し中「社債管理会社等」を「社債管理者等」に改め、同条第一項から第三項までの規定中「社債管理会社」を「社債管理者」に改め、同条第六項中「法人の」を「者の」に改め、同項第一号中「担保附社債信託法」を「担保付社債信託法」に改め、同項第二号中「第百三十九条の三」を「第百三十九条の八」に、「投資法人債管理会社」を「投資法人債管理者」に改め、同項第三号を次のように改める。"
+            },
+            {
+              "anchor": "CA01706",
+              "paragraph": 1758,
+              "span": [
+                108,
+                116
+              ],
+              "text": "第百二十条の二の見出し中「社債管理会社等」を「社債管理者等」に改め、同条第一項から第三項までの規定中「社債管理会社」を「社債管理者」に改め、同条第六項中「法人の」を「者の」に改め、同項第一号中「担保附社債信託法」を「担保付社債信託法」に改め、同項第二号中「第百三十九条の三」を「第百三十九条の八」に、「投資法人債管理会社」を「投資法人債管理者」に改め、同項第三号を次のように改める。"
+            },
+            {
+              "anchor": "CA02237",
+              "paragraph": 2292,
+              "span": [
+                58,
+                66
+              ],
+              "text": "第四十三条第一項ただし書中「社債管理会社等」を「社債管理者等」に改め、同項第五号中「社債管理会社等（社債管理会社又は担保附社債信託法」を「社債管理者等（社債管理者又は担保付社債信託法」に改め、同条第三項第二号及び第四項第二号中「株主等」を「株主」に改める。"
+            },
+            {
+              "anchor": "CA02237",
+              "paragraph": 2292,
+              "span": [
+                83,
+                91
+              ],
+              "text": "第四十三条第一項ただし書中「社債管理会社等」を「社債管理者等」に改め、同項第五号中「社債管理会社等（社債管理会社又は担保附社債信託法」を「社債管理者等（社債管理者又は担保付社債信託法」に改め、同条第三項第二号及び第四項第二号中「株主等」を「株主」に改める。"
+            },
+            {
+              "anchor": "CA02328",
+              "paragraph": 2383,
+              "span": [
+                75,
+                83
+              ],
+              "text": "五　募集新株予約権が新株予約権付社債に付されたものである場合において、当該新株予約権付社債についての社債が担保付社債であるときは、その担保権の内容及び担保付社債信託法第二条第一項に規定する信託契約の受託会社の商号"
+            },
+            {
+              "anchor": "CA02331",
+              "paragraph": 2386,
+              "span": [
+                36,
+                44
+              ],
+              "text": "第百七十七条第一項第二号中「担保付社債」を「募集社債が担保付社債」に、「担保附社債信託法」を「担保付社債信託法」に改め、同項第三号中「株主等」を「株主」に、「社債の発行価額」を「会社法第六百七十七条第二項の申込みをしたときは募集社債の払込金額」に改め、「みなす」の下に「こととする」を加え、同項第四号を次のように改める。"
+            },
+            {
+              "anchor": "CA02331",
+              "paragraph": 2386,
+              "span": [
+                47,
+                55
+              ],
+              "text": "第百七十七条第一項第二号中「担保付社債」を「募集社債が担保付社債」に、「担保附社債信託法」を「担保付社債信託法」に改め、同項第三号中「株主等」を「株主」に、「社債の発行価額」を「会社法第六百七十七条第二項の申込みをしたときは募集社債の払込金額」に改め、「みなす」の下に「こととする」を加え、同項第四号を次のように改める。"
+            },
+            {
+              "anchor": "CA02347",
+              "paragraph": 2402,
+              "span": [
+                57,
+                65
+              ],
+              "text": "五　第三号に規定する場合において、当該新株予約権付社債についての社債が担保付社債であるときは、その担保権の内容及び担保付社債信託法第二条第一項に規定する信託契約の受託会社の商号"
+            },
+            {
+              "anchor": "CA02355",
+              "paragraph": 2410,
+              "span": [
+                31,
+                39
+              ],
+              "text": "六　発行する社債が担保付社債であるときは、その担保権の内容及び担保付社債信託法第二条第一項に規定する信託契約の受託会社の商号"
+            },
+            {
+              "anchor": "CA02623",
+              "paragraph": 2678,
+              "span": [
+                95,
+                103
+              ],
+              "text": "第百五十条の見出し中「社債管理会社等」を「社債管理者等」に改め、同条第一項から第三項までの規定中「社債管理会社」を「社債管理者」に改め、同条第六項中「法人の」を「者の」に改め、同項第一号中「担保附社債信託法」を「担保付社債信託法」に改め、同項第二号中「第百三十九条の三」を「第百三十九条の八」に、「投資法人債管理会社」を「投資法人債管理者」に改め、同項第三号中「相互会社が発行する社債に係る社債管理会社」を「保険業法第六十一条の六に規定する社債管理者」に改め、同項第四号中「第百九条」を「第百二十六条」に、「特定社債管理会社」を「特定社債管理者」に改め、同項第五号を削る。"
+            },
+            {
+              "anchor": "CA02623",
+              "paragraph": 2678,
+              "span": [
+                106,
+                114
+              ],
+              "text": "第百五十条の見出し中「社債管理会社等」を「社債管理者等」に改め、同条第一項から第三項までの規定中「社債管理会社」を「社債管理者」に改め、同条第六項中「法人の」を「者の」に改め、同項第一号中「担保附社債信託法」を「担保付社債信託法」に改め、同項第二号中「第百三十九条の三」を「第百三十九条の八」に、「投資法人債管理会社」を「投資法人債管理者」に改め、同項第三号中「相互会社が発行する社債に係る社債管理会社」を「保険業法第六十一条の六に規定する社債管理者」に改め、同項第四号中「第百九条」を「第百二十六条」に、「特定社債管理会社」を「特定社債管理者」に改め、同項第五号を削る。"
+            },
+            {
+              "anchor": "CA02911",
+              "paragraph": 2974,
+              "span": [
+                52,
+                60
+              ],
+              "text": "第三十六条第一項中「商法第二百九十七条」を「会社法第七百二条」に、「社債管理会社」を「社債管理者」に、「担保附社債信託法」を「担保付社債信託法」に改める。"
+            },
+            {
+              "anchor": "CA02911",
+              "paragraph": 2974,
+              "span": [
+                63,
+                71
+              ],
+              "text": "第三十六条第一項中「商法第二百九十七条」を「会社法第七百二条」に、「社債管理会社」を「社債管理者」に、「担保附社債信託法」を「担保付社債信託法」に改める。"
+            },
+            {
+              "anchor": "CA04489",
+              "paragraph": 4608,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保付社債信託法等の適用関係）"
+            },
+            {
+              "anchor": "CA04490",
+              "paragraph": 4609,
+              "span": [
+                17,
+                25
+              ],
+              "text": "第百三十九条の十一　投資法人債は、担保付社債信託法（明治三十八年法律第五十二号）、社債等登録法（昭和十七年法律第十一号）その他の政令で定める法令の適用については、政令で定めるところにより、社債とみなす。"
+            },
+            {
+              "anchor": "CA05328",
+              "paragraph": 5458,
+              "span": [
+                487,
+                495
+              ],
+              "text": "第五十三条第四項中「（昭和二十三年法律第二十五号）」を削り、同条第五項第一号ロ中「短期商工債券」を「短期商工債」に改め、同号ハ中「第五十四条の三の二第一項」を「第五十四条の四第一項」に、「短期債券」を「短期債」に改め、同号ニ中「第六十一条の二第一項」を「第六十一条の十第一項」に改め、同号ホ中「（特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律（平成十二年法律第九十七号）附則第二条第一項の規定によりなおその効力を有するものとされる同法第一条の規定による改正前の特定目的会社による特定資産の流動化に関する法律（平成十年法律第百五号）第二条第六項（定義）に規定する特定短期社債（第二号の二において「旧特定短期社債」という。）を含む。）」を削り、同号ヘ中「短期農林債券」を「短期農林債」に改め、同号ト中（１）を削り、（２）を（１）とし、（３）を（２）とし、同号ト（４）中「（３）の」を「（２）の」に改め、同号ト中（４）を（３）とし、同項第二号の二中「（旧特定短期社債を含む。）」を削り、同条第七項中「（昭和十八年法律第四十三号）」を削り、同条第八項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第九項を削り、同条第十項を同条第九項とし、同条第十一項を同条第十項とし、同条第十二項中「商法、担保附社債信託法」を「担保付社債信託法」に改め、同項を同条第十一項とする。"
+            },
+            {
+              "anchor": "CA05328",
+              "paragraph": 5458,
+              "span": [
+                498,
+                506
+              ],
+              "text": "第五十三条第四項中「（昭和二十三年法律第二十五号）」を削り、同条第五項第一号ロ中「短期商工債券」を「短期商工債」に改め、同号ハ中「第五十四条の三の二第一項」を「第五十四条の四第一項」に、「短期債券」を「短期債」に改め、同号ニ中「第六十一条の二第一項」を「第六十一条の十第一項」に改め、同号ホ中「（特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律（平成十二年法律第九十七号）附則第二条第一項の規定によりなおその効力を有するものとされる同法第一条の規定による改正前の特定目的会社による特定資産の流動化に関する法律（平成十年法律第百五号）第二条第六項（定義）に規定する特定短期社債（第二号の二において「旧特定短期社債」という。）を含む。）」を削り、同号ヘ中「短期農林債券」を「短期農林債」に改め、同号ト中（１）を削り、（２）を（１）とし、（３）を（２）とし、同号ト（４）中「（３）の」を「（２）の」に改め、同号ト中（４）を（３）とし、同項第二号の二中「（旧特定短期社債を含む。）」を削り、同条第七項中「（昭和十八年法律第四十三号）」を削り、同条第八項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第九項を削り、同条第十項を同条第九項とし、同条第十一項を同条第十項とし、同条第十二項中「商法、担保附社債信託法」を「担保付社債信託法」に改め、同項を同条第十一項とする。"
+            },
+            {
+              "anchor": "CA05328",
+              "paragraph": 5458,
+              "span": [
+                560,
+                568
+              ],
+              "text": "第五十三条第四項中「（昭和二十三年法律第二十五号）」を削り、同条第五項第一号ロ中「短期商工債券」を「短期商工債」に改め、同号ハ中「第五十四条の三の二第一項」を「第五十四条の四第一項」に、「短期債券」を「短期債」に改め、同号ニ中「第六十一条の二第一項」を「第六十一条の十第一項」に改め、同号ホ中「（特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律（平成十二年法律第九十七号）附則第二条第一項の規定によりなおその効力を有するものとされる同法第一条の規定による改正前の特定目的会社による特定資産の流動化に関する法律（平成十年法律第百五号）第二条第六項（定義）に規定する特定短期社債（第二号の二において「旧特定短期社債」という。）を含む。）」を削り、同号ヘ中「短期農林債券」を「短期農林債」に改め、同号ト中（１）を削り、（２）を（１）とし、（３）を（２）とし、同号ト（４）中「（３）の」を「（２）の」に改め、同号ト中（４）を（３）とし、同項第二号の二中「（旧特定短期社債を含む。）」を削り、同条第七項中「（昭和十八年法律第四十三号）」を削り、同条第八項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第九項を削り、同条第十項を同条第九項とし、同条第十一項を同条第十項とし、同条第十二項中「商法、担保附社債信託法」を「担保付社債信託法」に改め、同項を同条第十一項とする。"
+            },
+            {
+              "anchor": "CA05328",
+              "paragraph": 5458,
+              "span": [
+                571,
+                579
+              ],
+              "text": "第五十三条第四項中「（昭和二十三年法律第二十五号）」を削り、同条第五項第一号ロ中「短期商工債券」を「短期商工債」に改め、同号ハ中「第五十四条の三の二第一項」を「第五十四条の四第一項」に、「短期債券」を「短期債」に改め、同号ニ中「第六十一条の二第一項」を「第六十一条の十第一項」に改め、同号ホ中「（特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律（平成十二年法律第九十七号）附則第二条第一項の規定によりなおその効力を有するものとされる同法第一条の規定による改正前の特定目的会社による特定資産の流動化に関する法律（平成十年法律第百五号）第二条第六項（定義）に規定する特定短期社債（第二号の二において「旧特定短期社債」という。）を含む。）」を削り、同号ヘ中「短期農林債券」を「短期農林債」に改め、同号ト中（１）を削り、（２）を（１）とし、（３）を（２）とし、同号ト（４）中「（３）の」を「（２）の」に改め、同号ト中（４）を（３）とし、同項第二号の二中「（旧特定短期社債を含む。）」を削り、同条第七項中「（昭和十八年法律第四十三号）」を削り、同条第八項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第九項を削り、同条第十項を同条第九項とし、同条第十一項を同条第十項とし、同条第十二項中「商法、担保附社債信託法」を「担保付社債信託法」に改め、同項を同条第十一項とする。"
+            },
+            {
+              "anchor": "CA05329",
+              "paragraph": 5459,
+              "span": [
+                13,
+                21
+              ],
+              "text": "第五十四条第七項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第八項中「第十二項まで」を「第十一項まで」に、「同条第九項中「第三項第八号」とあるのは「次条第四項第八号」と、同条第十一項中」を「同条第十項中」に、「同条第十二項」を「同条第十一項」に改め、「ものとする」の下に「ほか、必要な技術的読替えは、政令で定める」を加える。"
+            },
+            {
+              "anchor": "CA05329",
+              "paragraph": 5459,
+              "span": [
+                24,
+                32
+              ],
+              "text": "第五十四条第七項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第八項中「第十二項まで」を「第十一項まで」に、「同条第九項中「第三項第八号」とあるのは「次条第四項第八号」と、同条第十一項中」を「同条第十項中」に、「同条第十二項」を「同条第十一項」に改め、「ものとする」の下に「ほか、必要な技術的読替えは、政令で定める」を加える。"
+            },
+            {
+              "anchor": "CA05735",
+              "paragraph": 5865,
+              "span": [
+                7,
+                15
+              ],
+              "text": "第六条の二中「担保附社債信託法」を「担保付社債信託法」に改める。"
+            },
+            {
+              "anchor": "CA05735",
+              "paragraph": 5865,
+              "span": [
+                18,
+                26
+              ],
+              "text": "第六条の二中「担保附社債信託法」を「担保付社債信託法」に改める。"
+            },
+            {
+              "anchor": "CA06085",
+              "paragraph": 6226,
+              "span": [
+                15,
+                23
+              ],
+              "text": "第五十八条の二第五項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第六項中「商法、担保附社債信託法」を「担保付社債信託法」に改め、同条第七項中「前条第五項、第六項及び第九項」を「前条第五項及び第六項」に、「、同条第九項中「第二項第十四号」とあるのは「次条第一項第十二号」と読み替えるものとする」を「読み替えるものとするほか、必要な技術的読替えは、政令で定める」に改める。"
+            },
+            {
+              "anchor": "CA06085",
+              "paragraph": 6226,
+              "span": [
+                26,
+                34
+              ],
+              "text": "第五十八条の二第五項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第六項中「商法、担保附社債信託法」を「担保付社債信託法」に改め、同条第七項中「前条第五項、第六項及び第九項」を「前条第五項及び第六項」に、「、同条第九項中「第二項第十四号」とあるのは「次条第一項第十二号」と読み替えるものとする」を「読み替えるものとするほか、必要な技術的読替えは、政令で定める」に改める。"
+            },
+            {
+              "anchor": "CA06085",
+              "paragraph": 6226,
+              "span": [
+                49,
+                57
+              ],
+              "text": "第五十八条の二第五項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第六項中「商法、担保附社債信託法」を「担保付社債信託法」に改め、同条第七項中「前条第五項、第六項及び第九項」を「前条第五項及び第六項」に、「、同条第九項中「第二項第十四号」とあるのは「次条第一項第十二号」と読み替えるものとする」を「読み替えるものとするほか、必要な技術的読替えは、政令で定める」に改める。"
+            },
+            {
+              "anchor": "CA06085",
+              "paragraph": 6226,
+              "span": [
+                60,
+                68
+              ],
+              "text": "第五十八条の二第五項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第六項中「商法、担保附社債信託法」を「担保付社債信託法」に改め、同条第七項中「前条第五項、第六項及び第九項」を「前条第五項及び第六項」に、「、同条第九項中「第二項第十四号」とあるのは「次条第一項第十二号」と読み替えるものとする」を「読み替えるものとするほか、必要な技術的読替えは、政令で定める」に改める。"
+            },
+            {
+              "anchor": "CA07073",
+              "paragraph": 7214,
+              "span": [
+                6,
+                14
+              ],
+              "text": "第十二条中「担保附社債信託法」を「担保付社債信託法」に改める。"
+            },
+            {
+              "anchor": "CA07073",
+              "paragraph": 7214,
+              "span": [
+                17,
+                25
+              ],
+              "text": "第十二条中「担保附社債信託法」を「担保付社債信託法」に改める。"
+            },
+            {
+              "anchor": "CA08704",
+              "paragraph": 8892,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保付社債信託法等の適用関係）"
+            },
+            {
+              "anchor": "CA08705",
+              "paragraph": 8893,
+              "span": [
+                12,
+                20
+              ],
+              "text": "第六十一条の九　社債は、担保付社債信託法（明治三十八年法律第五十二号）、社債等登録法（昭和十七年法律第十一号）その他の政令で定める法令の適用については、政令で定めるところにより、会社法第二条第二十三号（定義）に規定する社債とみなす。"
+            },
+            {
+              "anchor": "CA08711",
+              "paragraph": 8899,
+              "span": [
+                2,
+                10
+              ],
+              "text": "四　担保付社債信託法の規定により担保が付されるものでないこと。"
+            },
+            {
+              "anchor": "CA09035",
+              "paragraph": 9223,
+              "span": [
+                13,
+                21
+              ],
+              "text": "第九十九条第二項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第六項中「担保附社債信託法」を「担保付社債信託法、会社法」に改め、同条第八項中「特例及び」を「特例、」に改め、「（昭和十八年法律第四十三号）」を削り、同条第九項中「第七十八条」を「第七十八条第一項」に、「第三十四条」を「第三十四条第一項」に改める。"
+            },
+            {
+              "anchor": "CA09035",
+              "paragraph": 9223,
+              "span": [
+                24,
+                32
+              ],
+              "text": "第九十九条第二項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第六項中「担保附社債信託法」を「担保付社債信託法、会社法」に改め、同条第八項中「特例及び」を「特例、」に改め、「（昭和十八年法律第四十三号）」を削り、同条第九項中「第七十八条」を「第七十八条第一項」に、「第三十四条」を「第三十四条第一項」に改める。"
+            },
+            {
+              "anchor": "CA09035",
+              "paragraph": 9223,
+              "span": [
+                44,
+                52
+              ],
+              "text": "第九十九条第二項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第六項中「担保附社債信託法」を「担保付社債信託法、会社法」に改め、同条第八項中「特例及び」を「特例、」に改め、「（昭和十八年法律第四十三号）」を削り、同条第九項中「第七十八条」を「第七十八条第一項」に、「第三十四条」を「第三十四条第一項」に改める。"
+            },
+            {
+              "anchor": "CA09035",
+              "paragraph": 9223,
+              "span": [
+                55,
+                63
+              ],
+              "text": "第九十九条第二項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第六項中「担保附社債信託法」を「担保付社債信託法、会社法」に改め、同条第八項中「特例及び」を「特例、」に改め、「（昭和十八年法律第四十三号）」を削り、同条第九項中「第七十八条」を「第七十八条第一項」に、「第三十四条」を「第三十四条第一項」に改める。"
+            },
+            {
+              "anchor": "CA10277",
+              "paragraph": 10465,
+              "span": [
+                29,
+                37
+              ],
+              "text": "二　募集社債が担保付社債であるときは、その担保権の内容及び担保付社債信託法（明治三十八年法律第五十二号）第二条第一項に規定する信託契約の受託会社の商号"
+            },
+            {
+              "anchor": "CA10292",
+              "paragraph": 10480,
+              "span": [
+                31,
+                39
+              ],
+              "text": "六　発行する社債が担保付社債であるときは、その担保権の内容及び担保付社債信託法第二条第一項に規定する信託契約の受託会社の商号"
+            },
+            {
+              "anchor": "CA10846",
+              "paragraph": 11110,
+              "span": [
+                110,
+                118
+              ],
+              "text": "第二条第八項第一号を削り、同項第二号を同項第一号とし、同項第三号中「特定社債」を「募集特定社債（第百二十二条第一項に規定する募集特定社債をいう。）」に改め、同号を同項第二号とし、同項第四号を同項第三号とし、同項第五号中「担保附社債信託法」を「担保付社債信託法」に、「第百十三条第三項」を「第百三十条第二項」に改め、同号を同項第四号とし、同条第九項中「又は「特定社債券」」を削り、「第四十六条」を「第四十八条第一項及び同条第三項において準用する会社法（平成十七年法律第八十六号）第二百十五条第二項」に、「出資証券又は」を「出資証券をいい、「特定社債券」とは、」に、「第百十三条第一項」を「第百二十五条」に、「商法（明治三十二年法律第四十八号）第三百六条」を「同法第六百九十六条」に改め、同条第十項中「第百四十九条」を「第二百五条」に改め、同条第十二項中「第百五十条の六」を「第二百十条」に改め、同条第十七項中「第百九十三条第一項」を「第二百五十四条第一項」に改め、同条第十八項中「第百九十九条第一項」を「第二百六十条第一項」に改める。"
+            },
+            {
+              "anchor": "CA10846",
+              "paragraph": 11110,
+              "span": [
+                121,
+                129
+              ],
+              "text": "第二条第八項第一号を削り、同項第二号を同項第一号とし、同項第三号中「特定社債」を「募集特定社債（第百二十二条第一項に規定する募集特定社債をいう。）」に改め、同号を同項第二号とし、同項第四号を同項第三号とし、同項第五号中「担保附社債信託法」を「担保付社債信託法」に、「第百十三条第三項」を「第百三十条第二項」に改め、同号を同項第四号とし、同条第九項中「又は「特定社債券」」を削り、「第四十六条」を「第四十八条第一項及び同条第三項において準用する会社法（平成十七年法律第八十六号）第二百十五条第二項」に、「出資証券又は」を「出資証券をいい、「特定社債券」とは、」に、「第百十三条第一項」を「第百二十五条」に、「商法（明治三十二年法律第四十八号）第三百六条」を「同法第六百九十六条」に改め、同条第十項中「第百四十九条」を「第二百五条」に改め、同条第十二項中「第百五十条の六」を「第二百十条」に改め、同条第十七項中「第百九十三条第一項」を「第二百五十四条第一項」に改め、同条第十八項中「第百九十九条第一項」を「第二百六十条第一項」に改める。"
+            },
+            {
+              "anchor": "CA11873",
+              "paragraph": 12137,
+              "span": [
+                1,
+                9
+              ],
+              "text": "（担保付社債信託法等の適用関係）"
+            },
+            {
+              "anchor": "CA11874",
+              "paragraph": 12138,
+              "span": [
+                12,
+                20
+              ],
+              "text": "第百三十条　特定社債は、担保付社債信託法、社債等登録法（昭和十七年法律第十一号）その他の政令で定める法令の適用については、政令で定めるところにより、社債とみなす。"
+            },
+            {
+              "anchor": "CA11875",
+              "paragraph": 12139,
+              "span": [
+                28,
+                36
+              ],
+              "text": "２　前項の規定により社債とみなされる特定社債については、担保付社債信託法第四条各号に掲げるもののほか、次に掲げるものを物上担保の目的とすることができる。"
+            },
+            {
+              "anchor": "CA12632",
+              "paragraph": 12896,
+              "span": [
+                102,
+                110
+              ],
+              "text": "第六十六条中「以下」の下に「この章において」を加え、同条第一号中「及び第八十四条」を削り、同号イを削り、同号ロを同号イとし、同号ハを同号ロとし、同号ニ中「ハ」を「ロ」に改め、同号ニを同号ハとし、同号ホ中「担保附社債信託法」を「担保付社債信託法」に改め、同号ホを同号ニとし、同条第二号中「決議」を「決定」に改める。"
+            },
+            {
+              "anchor": "CA12632",
+              "paragraph": 12896,
+              "span": [
+                113,
+                121
+              ],
+              "text": "第六十六条中「以下」の下に「この章において」を加え、同条第一号中「及び第八十四条」を削り、同号イを削り、同号ロを同号イとし、同号ハを同号ロとし、同号ニ中「ハ」を「ロ」に改め、同号ニを同号ハとし、同号ホ中「担保附社債信託法」を「担保付社債信託法」に改め、同号ホを同号ニとし、同条第二号中「決議」を「決定」に改める。"
+            },
+            {
+              "anchor": "CA12664",
+              "paragraph": 12928,
+              "span": [
+                91,
+                99
+              ],
+              "text": "第七十一条第三項第二号中「保有欄か、又は質権欄か」を「保有欄であるか、又は質権欄であるか」に改め、同条第四項第一号中「欄」を「保有欄又は質権欄」に改め、同条第七項中「社債管理会社又は担保附社債信託法」を「社債管理者又は担保付社債信託法」に、「社債管理会社等」を「社債管理者等」に改め、同条第八項中「社債管理会社等」を「社債管理者等」に改める。"
+            },
+            {
+              "anchor": "CA12664",
+              "paragraph": 12928,
+              "span": [
+                109,
+                117
+              ],
+              "text": "第七十一条第三項第二号中「保有欄か、又は質権欄か」を「保有欄であるか、又は質権欄であるか」に改め、同条第四項第一号中「欄」を「保有欄又は質権欄」に改め、同条第七項中「社債管理会社又は担保附社債信託法」を「社債管理者又は担保付社債信託法」に、「社債管理会社等」を「社債管理者等」に改め、同条第八項中「社債管理会社等」を「社債管理者等」に改める。"
+            },
+            {
+              "anchor": "CA12678",
+              "paragraph": 12942,
+              "span": [
+                164,
+                172
+              ],
+              "text": "第八十五条第一項中「商法第三百二十一条第一項」を「会社法第七百二十三条第一項」に、「第八十条第一項又は第八十一条第一項の規定により算出された額」を「振替機関分制限額及び口座管理機関分制限額の合計額」に改め、同条第二項中「商法第三百二十条第三項及び第三百二十九条第一項」を「会社法第七百十八条第一項及び第七百三十六条第一項」に、「担保附社債信託法」を「担保付社債信託法」に、「当該各項の規定により算出された額」を「振替機関分制限額及び口座管理機関分制限額」に改める。"
+            },
+            {
+              "anchor": "CA12678",
+              "paragraph": 12942,
+              "span": [
+                175,
+                183
+              ],
+              "text": "第八十五条第一項中「商法第三百二十一条第一項」を「会社法第七百二十三条第一項」に、「第八十条第一項又は第八十一条第一項の規定により算出された額」を「振替機関分制限額及び口座管理機関分制限額の合計額」に改め、同条第二項中「商法第三百二十条第三項及び第三百二十九条第一項」を「会社法第七百十八条第一項及び第七百三十六条第一項」に、「担保附社債信託法」を「担保付社債信託法」に、「当該各項の規定により算出された額」を「振替機関分制限額及び口座管理機関分制限額」に改める。"
+            },
+            {
+              "anchor": "CA12680",
+              "paragraph": 12944,
+              "span": [
+                81,
+                89
+              ],
+              "text": "振替社債の社債権者が、会社法第七百十八条第一項の規定による社債権者集会の招集の請求、同条第三項の規定による社債権者集会の招集、社債権者集会における議決権の行使又は担保付社債信託法第九十五条第一項の規定による担保物の保管の状況の検査をするには、第三項本文の規定により書面の交付を受けた上、次の各号に掲げる場合の区分に応じ、それぞれ当該各号に定める者に当該書面を提示しなければならない。"
+            },
+            {
+              "anchor": "CA12682",
+              "paragraph": 12946,
+              "span": [
+                2,
+                10
+              ],
+              "text": "二　担保付社債信託法第二条第一項に規定する信託契約の受託会社がある場合　当該受託会社"
+            },
+            {
+              "anchor": null,
+              "paragraph": 13000,
+              "span": [
+                7,
+                15
+              ],
+              "text": "社債管理者又は担保付社債信託法第二条第一項に規定する信託契約の受託会社"
+            },
+            {
+              "anchor": null,
+              "paragraph": 13212,
+              "span": [
+                7,
+                15
+              ],
+              "text": "社債管理者又は担保付社債信託法第二条第一項に規定する信託契約の受託会社"
+            },
+            {
+              "anchor": null,
+              "paragraph": 13323,
+              "span": [
+                25,
+                33
+              ],
+              "text": "発行者は、社債権者又は質権者のために社債管理者又は担保付社債信託法第二条第一項に規定する信託契約の受託会社（次項において「社債管理者等」という。）に対して振替社債の償還をする場合を除くほか"
+            },
+            {
+              "anchor": null,
+              "paragraph": 13494,
+              "span": [
+                25,
+                33
+              ],
+              "text": "発行者は、社債権者又は質権者のために社債管理者又は担保付社債信託法第二条第一項に規定する信託契約の受託会社（次項において「社債管理者等」という。）に対して振替社債の償還をする場合を除くほか"
+            },
+            {
+              "anchor": null,
+              "paragraph": 13620,
+              "span": [
+                25,
+                33
+              ],
+              "text": "発行者は、社債権者又は質権者のために社債管理者又は担保付社債信託法第二条第一項に規定する信託契約の受託会社（次項において「社債管理者等」という。）に対して振替社債の償還をする場合を除くほか"
+            },
+            {
+              "anchor": null,
+              "paragraph": 13753,
+              "span": [
+                27,
+                35
+              ],
+              "text": "会社法第七百十八条第一項及び第七百三十六条第一項並びに担保付社債信託法第九十五条第一項"
+            },
+            {
+              "anchor": null,
+              "paragraph": 13766,
+              "span": [
+                8,
+                16
+              ],
+              "text": "議決権の行使又は担保付社債信託法第九十五条第一項の規定による担保物の保管の状況の検査"
+            },
+            {
+              "anchor": null,
+              "paragraph": 13811,
+              "span": [
+                7,
+                15
+              ],
+              "text": "社債管理者又は担保付社債信託法第二条第一項に規定する"
+            },
+            {
+              "anchor": "CA13776",
+              "paragraph": 14993,
+              "span": [
+                29,
+                37
+              ],
+              "text": "２　会社法第七百十八条第一項及び第七百三十六条第一項並びに担保付社債信託法第九十五条第一項の規定の適用については、第二百十二条第一項又は第二百十三条第一項の振替新株予約権付社債権者は、振替機関分制限数及び口座管理機関分制限数については、振替新株予約権付社債を有しないものとみなす。"
+            },
+            {
+              "anchor": "CA13778",
+              "paragraph": 14995,
+              "span": [
+                92,
+                100
+              ],
+              "text": "第二百二十二条　振替新株予約権付社債権者が、会社法第七百十八条第一項の規定による社債権者集会の招集の請求、同条第三項の規定による社債権者集会の招集、社債権者集会における議決権の行使又は担保付社債信託法第九十五条第一項の規定による担保物の保管の状況の検査をするには、第三項本文の規定により書面の交付を受けた上、次の各号に掲げる場合の区分に応じ、それぞれ当該各号に定める者に当該書面を提示しなければならない。"
+            },
+            {
+              "anchor": "CA13780",
+              "paragraph": 14997,
+              "span": [
+                2,
+                10
+              ],
+              "text": "二　担保付社債信託法第二条第一項に規定する信託契約の受託会社がある場合　当該受託会社"
+            },
+            {
+              "anchor": null,
+              "paragraph": 15713,
+              "span": [
+                50,
+                58
+              ],
+              "text": "特定社債管理者（資産の流動化に関する法律第百二十六条に規定する特定社債管理者をいう。以下同じ。）又は担保付社債信託法第二条第一項に規定する信託契約の受託会社（次項において「特定社債管理者等」という"
+            },
+            {
+              "anchor": null,
+              "paragraph": 15854,
+              "span": [
+                50,
+                58
+              ],
+              "text": "特定社債管理者（資産の流動化に関する法律第百二十六条に規定する特定社債管理者をいう。以下同じ。）又は担保付社債信託法第二条第一項に規定する信託契約の受託会社（次項において「特定社債管理者等」という"
+            },
+            {
+              "anchor": "CA14226",
+              "paragraph": 16657,
+              "span": [
+                36,
+                44
+              ],
+              "text": "第五条第二項第二号中「資本」を「資本金」に改め、同項第五号及び第六号中「担保附社債信託法」を「担保付社債信託法」に改め、同項第八号中「同じ。）」の下に「、会計参与」を加え、同号ニ中「担保附社債信託法」を「担保付社債信託法」に改め、「執行役」の下に「、会計参与」を加え、同号ト中「執行役」の下に「、会計参与」を加え、同号チ中「商法（明治三十二年法律第四十八号）、有限会社法（昭和十三年法律第七十四号）、商法特例法」を「会社法（平成十七年法律第八十六号）」に改め、同項第十号イ中「担保附社債信託法」を「担保付社債信託法」に改め、同号ハ中「執行役」の下に「、会計参与」を加え、同条第五項中「又は有限会社にあっては、商法第二百十一条ノ二第四項に規定する種類の株式又は持分に係る議決権を除き、同条第五項の規定により議決権を有するものとみなされる株式又は持分に係る」を「にあっては、株主総会において決議をすることができる事項の全部につき議決権を行使することができない株式についての議決権を除き、会社法第八百七十九条第三項の規定により議決権を有するものとみなされる株式についての」に改め、同条第六項中「又は総社員」を削る。"
+            },
+            {
+              "anchor": "CA14226",
+              "paragraph": 16657,
+              "span": [
+                47,
+                55
+              ],
+              "text": "第五条第二項第二号中「資本」を「資本金」に改め、同項第五号及び第六号中「担保附社債信託法」を「担保付社債信託法」に改め、同項第八号中「同じ。）」の下に「、会計参与」を加え、同号ニ中「担保附社債信託法」を「担保付社債信託法」に改め、「執行役」の下に「、会計参与」を加え、同号ト中「執行役」の下に「、会計参与」を加え、同号チ中「商法（明治三十二年法律第四十八号）、有限会社法（昭和十三年法律第七十四号）、商法特例法」を「会社法（平成十七年法律第八十六号）」に改め、同項第十号イ中「担保附社債信託法」を「担保付社債信託法」に改め、同号ハ中「執行役」の下に「、会計参与」を加え、同条第五項中「又は有限会社にあっては、商法第二百十一条ノ二第四項に規定する種類の株式又は持分に係る議決権を除き、同条第五項の規定により議決権を有するものとみなされる株式又は持分に係る」を「にあっては、株主総会において決議をすることができる事項の全部につき議決権を行使することができない株式についての議決権を除き、会社法第八百七十九条第三項の規定により議決権を有するものとみなされる株式についての」に改め、同条第六項中「又は総社員」を削る。"
+            },
+            {
+              "anchor": "CA14226",
+              "paragraph": 16657,
+              "span": [
+                91,
+                99
+              ],
+              "text": "第五条第二項第二号中「資本」を「資本金」に改め、同項第五号及び第六号中「担保附社債信託法」を「担保付社債信託法」に改め、同項第八号中「同じ。）」の下に「、会計参与」を加え、同号ニ中「担保附社債信託法」を「担保付社債信託法」に改め、「執行役」の下に「、会計参与」を加え、同号ト中「執行役」の下に「、会計参与」を加え、同号チ中「商法（明治三十二年法律第四十八号）、有限会社法（昭和十三年法律第七十四号）、商法特例法」を「会社法（平成十七年法律第八十六号）」に改め、同項第十号イ中「担保附社債信託法」を「担保付社債信託法」に改め、同号ハ中「執行役」の下に「、会計参与」を加え、同条第五項中「又は有限会社にあっては、商法第二百十一条ノ二第四項に規定する種類の株式又は持分に係る議決権を除き、同条第五項の規定により議決権を有するものとみなされる株式又は持分に係る」を「にあっては、株主総会において決議をすることができる事項の全部につき議決権を行使することができない株式についての議決権を除き、会社法第八百七十九条第三項の規定により議決権を有するものとみなされる株式についての」に改め、同条第六項中「又は総社員」を削る。"
+            },
+            {
+              "anchor": "CA14226",
+              "paragraph": 16657,
+              "span": [
+                102,
+                110
+              ],
+              "text": "第五条第二項第二号中「資本」を「資本金」に改め、同項第五号及び第六号中「担保附社債信託法」を「担保付社債信託法」に改め、同項第八号中「同じ。）」の下に「、会計参与」を加え、同号ニ中「担保附社債信託法」を「担保付社債信託法」に改め、「執行役」の下に「、会計参与」を加え、同号ト中「執行役」の下に「、会計参与」を加え、同号チ中「商法（明治三十二年法律第四十八号）、有限会社法（昭和十三年法律第七十四号）、商法特例法」を「会社法（平成十七年法律第八十六号）」に改め、同項第十号イ中「担保附社債信託法」を「担保付社債信託法」に改め、同号ハ中「執行役」の下に「、会計参与」を加え、同条第五項中「又は有限会社にあっては、商法第二百十一条ノ二第四項に規定する種類の株式又は持分に係る議決権を除き、同条第五項の規定により議決権を有するものとみなされる株式又は持分に係る」を「にあっては、株主総会において決議をすることができる事項の全部につき議決権を行使することができない株式についての議決権を除き、会社法第八百七十九条第三項の規定により議決権を有するものとみなされる株式についての」に改め、同条第六項中「又は総社員」を削る。"
+            },
+            {
+              "anchor": "CA14226",
+              "paragraph": 16657,
+              "span": [
+                238,
+                246
+              ],
+              "text": "第五条第二項第二号中「資本」を「資本金」に改め、同項第五号及び第六号中「担保附社債信託法」を「担保付社債信託法」に改め、同項第八号中「同じ。）」の下に「、会計参与」を加え、同号ニ中「担保附社債信託法」を「担保付社債信託法」に改め、「執行役」の下に「、会計参与」を加え、同号ト中「執行役」の下に「、会計参与」を加え、同号チ中「商法（明治三十二年法律第四十八号）、有限会社法（昭和十三年法律第七十四号）、商法特例法」を「会社法（平成十七年法律第八十六号）」に改め、同項第十号イ中「担保附社債信託法」を「担保付社債信託法」に改め、同号ハ中「執行役」の下に「、会計参与」を加え、同条第五項中「又は有限会社にあっては、商法第二百十一条ノ二第四項に規定する種類の株式又は持分に係る議決権を除き、同条第五項の規定により議決権を有するものとみなされる株式又は持分に係る」を「にあっては、株主総会において決議をすることができる事項の全部につき議決権を行使することができない株式についての議決権を除き、会社法第八百七十九条第三項の規定により議決権を有するものとみなされる株式についての」に改め、同条第六項中「又は総社員」を削る。"
+            },
+            {
+              "anchor": "CA14226",
+              "paragraph": 16657,
+              "span": [
+                249,
+                257
+              ],
+              "text": "第五条第二項第二号中「資本」を「資本金」に改め、同項第五号及び第六号中「担保附社債信託法」を「担保付社債信託法」に改め、同項第八号中「同じ。）」の下に「、会計参与」を加え、同号ニ中「担保附社債信託法」を「担保付社債信託法」に改め、「執行役」の下に「、会計参与」を加え、同号ト中「執行役」の下に「、会計参与」を加え、同号チ中「商法（明治三十二年法律第四十八号）、有限会社法（昭和十三年法律第七十四号）、商法特例法」を「会社法（平成十七年法律第八十六号）」に改め、同項第十号イ中「担保附社債信託法」を「担保付社債信託法」に改め、同号ハ中「執行役」の下に「、会計参与」を加え、同条第五項中「又は有限会社にあっては、商法第二百十一条ノ二第四項に規定する種類の株式又は持分に係る議決権を除き、同条第五項の規定により議決権を有するものとみなされる株式又は持分に係る」を「にあっては、株主総会において決議をすることができる事項の全部につき議決権を行使することができない株式についての議決権を除き、会社法第八百七十九条第三項の規定により議決権を有するものとみなされる株式についての」に改め、同条第六項中「又は総社員」を削る。"
+            },
+            {
+              "anchor": "CA14231",
+              "paragraph": 16662,
+              "span": [
+                33,
+                41
+              ],
+              "text": "第十四条第二項中「その」の下に「名称又は」を加え、同項ただし書中「担保附社債信託法」を「担保付社債信託法」に改める。"
+            },
+            {
+              "anchor": "CA14231",
+              "paragraph": 16662,
+              "span": [
+                44,
+                52
+              ],
+              "text": "第十四条第二項中「その」の下に「名称又は」を加え、同項ただし書中「担保附社債信託法」を「担保付社債信託法」に改める。"
+            },
+            {
+              "anchor": "CA14253",
+              "paragraph": 16684,
+              "span": [
+                81,
+                89
+              ],
+              "text": "第五十三条第二項第二号中「資本」を「資本金」に改め、同項第三号中「執行役」の下に「、会計参与」を加え、同条第六項第二号中「資本」を「資本金」に改め、同項第五号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第七項中「資本」を「資本金」に改める。"
+            },
+            {
+              "anchor": "CA14253",
+              "paragraph": 16684,
+              "span": [
+                92,
+                100
+              ],
+              "text": "第五十三条第二項第二号中「資本」を「資本金」に改め、同項第三号中「執行役」の下に「、会計参与」を加え、同条第六項第二号中「資本」を「資本金」に改め、同項第五号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第七項中「資本」を「資本金」に改める。"
+            },
+            {
+              "anchor": "CA14494",
+              "paragraph": 16925,
+              "span": [
+                42,
+                50
+              ],
+              "text": "第二条第一項中「左の」を「次の」に改め、同項第三号中「社債募集の委託を受けた会社又は担保附社債信託法（明治三十八年法律第五十二号）の受託会社」を「社債管理者又は担保付社債信託法（明治三十八年法律第五十二号）第二条第一項に規定する信託契約の受託会社（第三項において「受託会社」という。）」に改め、同条第三項中「社債募集の委託を受けた会社又は担保附社債信託法の」を「社債管理者又は」に改める。"
+            },
+            {
+              "anchor": "CA14494",
+              "paragraph": 16925,
+              "span": [
+                80,
+                88
+              ],
+              "text": "第二条第一項中「左の」を「次の」に改め、同項第三号中「社債募集の委託を受けた会社又は担保附社債信託法（明治三十八年法律第五十二号）の受託会社」を「社債管理者又は担保付社債信託法（明治三十八年法律第五十二号）第二条第一項に規定する信託契約の受託会社（第三項において「受託会社」という。）」に改め、同条第三項中「社債募集の委託を受けた会社又は担保附社債信託法の」を「社債管理者又は」に改める。"
+            },
+            {
+              "anchor": "CA14494",
+              "paragraph": 16925,
+              "span": [
+                169,
+                177
+              ],
+              "text": "第二条第一項中「左の」を「次の」に改め、同項第三号中「社債募集の委託を受けた会社又は担保附社債信託法（明治三十八年法律第五十二号）の受託会社」を「社債管理者又は担保付社債信託法（明治三十八年法律第五十二号）第二条第一項に規定する信託契約の受託会社（第三項において「受託会社」という。）」に改め、同条第三項中「社債募集の委託を受けた会社又は担保附社債信託法の」を「社債管理者又は」に改める。"
+            },
+            {
+              "anchor": "CA14760",
+              "paragraph": 17196,
+              "span": [
+                92,
+                100
+              ],
+              "text": "第十四条の見出しを「（担保付社債の抵当権の設定の登記等に係る課税の特例）」に改め、同条第一項中「信託契約による物上担保附社債」を「担保付社債」に、「当該社債」を「当該担保付社債」に、「担保附社債信託法」を「担保付社債信託法」に、「社債発行」を「担保付社債発行」に、「社債の」を「担保付社債の」に、「発行金額」を「当該担保付社債の金額の合計額」に改め、同条第二項中「物上担保附社債」を「担保付社債」に、「社債の発行金額の総額」を「担保付社債の金額の合計額」に、「当該発行金額」を「当該担保付社債の金額」に改め、同条第三項中「信託契約による物上担保附社債」を「担保付社債」に改める。"
+            },
+            {
+              "anchor": "CA14760",
+              "paragraph": 17196,
+              "span": [
+                103,
+                111
+              ],
+              "text": "第十四条の見出しを「（担保付社債の抵当権の設定の登記等に係る課税の特例）」に改め、同条第一項中「信託契約による物上担保附社債」を「担保付社債」に、「当該社債」を「当該担保付社債」に、「担保附社債信託法」を「担保付社債信託法」に、「社債発行」を「担保付社債発行」に、「社債の」を「担保付社債の」に、「発行金額」を「当該担保付社債の金額の合計額」に改め、同条第二項中「物上担保附社債」を「担保付社債」に、「社債の発行金額の総額」を「担保付社債の金額の合計額」に、「当該発行金額」を「当該担保付社債の金額」に改め、同条第三項中「信託契約による物上担保附社債」を「担保付社債」に改める。"
+            },
+            {
+              "anchor": "CA15199",
+              "paragraph": 17639,
+              "span": [
+                11,
+                19
+              ],
+              "text": "第十条第九項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第十一項第二号中「短期商工債券」を「短期商工債」に改め、同項第三号中「第五十四条の三の二第一項」を「第五十四条の四第一項」に、「短期債券」を「短期債」に改め、同項第四号中「第六十一条の二第一項」を「第六十一条の十第一項」に改め、同項第五号中「（特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律（平成十二年法律第九十七号）附則第二条第一項の規定によりなおその効力を有するものとされる同法第一条の規定による改正前の特定目的会社による特定資産の流動化に関する法律（平成十年法律第百五号）第二条第六項に規定する特定短期社債（第十五項において「旧特定短期社債」という。）を含む。）」を削り、同項第六号中「短期農林債券」を「短期農林債」に改め、同項第七号中イを削り、ロをイとし、ハをロとし、同号ニ中「ハ」を「ロ」に改め、同号ニを同号ハとし、同条第十五項中「（旧特定短期社債を含む。）」を削り、同条第十九項中「商法、担保附社債信託法」を「担保付社債信託法」に改め、同条第二十三項及び第二十四項中「第二十項」を「第十九項」に改め、同条第二十五項中「第二十項ただし書及び第二十一項」を「第十九項ただし書及び第二十項」に改め、同条第十八項を削る。"
+            },
+            {
+              "anchor": "CA15199",
+              "paragraph": 17639,
+              "span": [
+                22,
+                30
+              ],
+              "text": "第十条第九項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第十一項第二号中「短期商工債券」を「短期商工債」に改め、同項第三号中「第五十四条の三の二第一項」を「第五十四条の四第一項」に、「短期債券」を「短期債」に改め、同項第四号中「第六十一条の二第一項」を「第六十一条の十第一項」に改め、同項第五号中「（特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律（平成十二年法律第九十七号）附則第二条第一項の規定によりなおその効力を有するものとされる同法第一条の規定による改正前の特定目的会社による特定資産の流動化に関する法律（平成十年法律第百五号）第二条第六項に規定する特定短期社債（第十五項において「旧特定短期社債」という。）を含む。）」を削り、同項第六号中「短期農林債券」を「短期農林債」に改め、同項第七号中イを削り、ロをイとし、ハをロとし、同号ニ中「ハ」を「ロ」に改め、同号ニを同号ハとし、同条第十五項中「（旧特定短期社債を含む。）」を削り、同条第十九項中「商法、担保附社債信託法」を「担保付社債信託法」に改め、同条第二十三項及び第二十四項中「第二十項」を「第十九項」に改め、同条第二十五項中「第二十項ただし書及び第二十一項」を「第十九項ただし書及び第二十項」に改め、同条第十八項を削る。"
+            },
+            {
+              "anchor": "CA15199",
+              "paragraph": 17639,
+              "span": [
+                448,
+                456
+              ],
+              "text": "第十条第九項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第十一項第二号中「短期商工債券」を「短期商工債」に改め、同項第三号中「第五十四条の三の二第一項」を「第五十四条の四第一項」に、「短期債券」を「短期債」に改め、同項第四号中「第六十一条の二第一項」を「第六十一条の十第一項」に改め、同項第五号中「（特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律（平成十二年法律第九十七号）附則第二条第一項の規定によりなおその効力を有するものとされる同法第一条の規定による改正前の特定目的会社による特定資産の流動化に関する法律（平成十年法律第百五号）第二条第六項に規定する特定短期社債（第十五項において「旧特定短期社債」という。）を含む。）」を削り、同項第六号中「短期農林債券」を「短期農林債」に改め、同項第七号中イを削り、ロをイとし、ハをロとし、同号ニ中「ハ」を「ロ」に改め、同号ニを同号ハとし、同条第十五項中「（旧特定短期社債を含む。）」を削り、同条第十九項中「商法、担保附社債信託法」を「担保付社債信託法」に改め、同条第二十三項及び第二十四項中「第二十項」を「第十九項」に改め、同条第二十五項中「第二十項ただし書及び第二十一項」を「第十九項ただし書及び第二十項」に改め、同条第十八項を削る。"
+            },
+            {
+              "anchor": "CA15199",
+              "paragraph": 17639,
+              "span": [
+                459,
+                467
+              ],
+              "text": "第十条第九項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第十一項第二号中「短期商工債券」を「短期商工債」に改め、同項第三号中「第五十四条の三の二第一項」を「第五十四条の四第一項」に、「短期債券」を「短期債」に改め、同項第四号中「第六十一条の二第一項」を「第六十一条の十第一項」に改め、同項第五号中「（特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律（平成十二年法律第九十七号）附則第二条第一項の規定によりなおその効力を有するものとされる同法第一条の規定による改正前の特定目的会社による特定資産の流動化に関する法律（平成十年法律第百五号）第二条第六項に規定する特定短期社債（第十五項において「旧特定短期社債」という。）を含む。）」を削り、同項第六号中「短期農林債券」を「短期農林債」に改め、同項第七号中イを削り、ロをイとし、ハをロとし、同号ニ中「ハ」を「ロ」に改め、同号ニを同号ハとし、同条第十五項中「（旧特定短期社債を含む。）」を削り、同条第十九項中「商法、担保附社債信託法」を「担保付社債信託法」に改め、同条第二十三項及び第二十四項中「第二十項」を「第十九項」に改め、同条第二十五項中「第二十項ただし書及び第二十一項」を「第十九項ただし書及び第二十項」に改め、同条第十八項を削る。"
+            },
+            {
+              "anchor": "CA17114",
+              "paragraph": 19554,
+              "span": [
+                43,
+                51
+              ],
+              "text": "第五十四条第三項第五号中「（昭和二十三年法律第二十五号）」を削り、同条第四項第九号中「担保附社債信託法」を「担保付社債信託法」に、「担保附社債に」を「担保付社債に」に改め、同条第六項第一号ロ中「短期商工債券」を「短期商工債」に改め、同号ハ中「第五十四条の三の二第一項」を「第五十四条の四第一項」に、「短期債券」を「短期債」に改め、同号ニ中「第六十一条の二第一項」を「第六十一条の十第一項」に改め、同号ホ中「（特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律（平成十二年法律第九十七号）附則第二条第一項の規定によりなおその効力を有するものとされる同法第一条の規定による改正前の特定目的会社による特定資産の流動化に関する法律（平成十年法律第百五号）第二条第六項に規定する特定短期社債を含む。）」を削り、同号ヘ中「短期農林債券」を「短期農林債」に改め、同号ト中（１）を削り、（２）を（１）とし、（３）を（２）とし、同号ト（４）中「（３）の元本」を「（２）の元本」に改め、同号ト（４）を同号ト（３）とし、同条第九項中「商法、担保附社債信託法」を「担保付社債信託法」に改め、同条第十項を削る。"
+            },
+            {
+              "anchor": "CA17114",
+              "paragraph": 19554,
+              "span": [
+                54,
+                62
+              ],
+              "text": "第五十四条第三項第五号中「（昭和二十三年法律第二十五号）」を削り、同条第四項第九号中「担保附社債信託法」を「担保付社債信託法」に、「担保附社債に」を「担保付社債に」に改め、同条第六項第一号ロ中「短期商工債券」を「短期商工債」に改め、同号ハ中「第五十四条の三の二第一項」を「第五十四条の四第一項」に、「短期債券」を「短期債」に改め、同号ニ中「第六十一条の二第一項」を「第六十一条の十第一項」に改め、同号ホ中「（特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律（平成十二年法律第九十七号）附則第二条第一項の規定によりなおその効力を有するものとされる同法第一条の規定による改正前の特定目的会社による特定資産の流動化に関する法律（平成十年法律第百五号）第二条第六項に規定する特定短期社債を含む。）」を削り、同号ヘ中「短期農林債券」を「短期農林債」に改め、同号ト中（１）を削り、（２）を（１）とし、（３）を（２）とし、同号ト（４）中「（３）の元本」を「（２）の元本」に改め、同号ト（４）を同号ト（３）とし、同条第九項中「商法、担保附社債信託法」を「担保付社債信託法」に改め、同条第十項を削る。"
+            },
+            {
+              "anchor": "CA17114",
+              "paragraph": 19554,
+              "span": [
+                468,
+                476
+              ],
+              "text": "第五十四条第三項第五号中「（昭和二十三年法律第二十五号）」を削り、同条第四項第九号中「担保附社債信託法」を「担保付社債信託法」に、「担保附社債に」を「担保付社債に」に改め、同条第六項第一号ロ中「短期商工債券」を「短期商工債」に改め、同号ハ中「第五十四条の三の二第一項」を「第五十四条の四第一項」に、「短期債券」を「短期債」に改め、同号ニ中「第六十一条の二第一項」を「第六十一条の十第一項」に改め、同号ホ中「（特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律（平成十二年法律第九十七号）附則第二条第一項の規定によりなおその効力を有するものとされる同法第一条の規定による改正前の特定目的会社による特定資産の流動化に関する法律（平成十年法律第百五号）第二条第六項に規定する特定短期社債を含む。）」を削り、同号ヘ中「短期農林債券」を「短期農林債」に改め、同号ト中（１）を削り、（２）を（１）とし、（３）を（２）とし、同号ト（４）中「（３）の元本」を「（２）の元本」に改め、同号ト（４）を同号ト（３）とし、同条第九項中「商法、担保附社債信託法」を「担保付社債信託法」に改め、同条第十項を削る。"
+            },
+            {
+              "anchor": "CA17114",
+              "paragraph": 19554,
+              "span": [
+                479,
+                487
+              ],
+              "text": "第五十四条第三項第五号中「（昭和二十三年法律第二十五号）」を削り、同条第四項第九号中「担保附社債信託法」を「担保付社債信託法」に、「担保附社債に」を「担保付社債に」に改め、同条第六項第一号ロ中「短期商工債券」を「短期商工債」に改め、同号ハ中「第五十四条の三の二第一項」を「第五十四条の四第一項」に、「短期債券」を「短期債」に改め、同号ニ中「第六十一条の二第一項」を「第六十一条の十第一項」に改め、同号ホ中「（特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律（平成十二年法律第九十七号）附則第二条第一項の規定によりなおその効力を有するものとされる同法第一条の規定による改正前の特定目的会社による特定資産の流動化に関する法律（平成十年法律第百五号）第二条第六項に規定する特定短期社債を含む。）」を削り、同号ヘ中「短期農林債券」を「短期農林債」に改め、同号ト中（１）を削り、（２）を（１）とし、（３）を（２）とし、同号ト（４）中「（３）の元本」を「（２）の元本」に改め、同号ト（４）を同号ト（３）とし、同条第九項中「商法、担保附社債信託法」を「担保付社債信託法」に改め、同条第十項を削る。"
+            },
+            {
+              "anchor": "CA17276",
+              "paragraph": 19716,
+              "span": [
+                15,
+                23
+              ],
+              "text": "第二十八条ノ七第一項第二号中「担保附社債信託法」を「担保付社債信託法」に、「担保附社債ニ」を「担保付社債ニ」に改め、同条第二項中「商法及担保附社債信託法」を「担保付社債信託法」に改める。"
+            },
+            {
+              "anchor": "CA17276",
+              "paragraph": 19716,
+              "span": [
+                26,
+                34
+              ],
+              "text": "第二十八条ノ七第一項第二号中「担保附社債信託法」を「担保付社債信託法」に、「担保附社債ニ」を「担保付社債ニ」に改め、同条第二項中「商法及担保附社債信託法」を「担保付社債信託法」に改める。"
+            },
+            {
+              "anchor": "CA17276",
+              "paragraph": 19716,
+              "span": [
+                68,
+                76
+              ],
+              "text": "第二十八条ノ七第一項第二号中「担保附社債信託法」を「担保付社債信託法」に、「担保附社債ニ」を「担保付社債ニ」に改め、同条第二項中「商法及担保附社債信託法」を「担保付社債信託法」に改める。"
+            },
+            {
+              "anchor": "CA17276",
+              "paragraph": 19716,
+              "span": [
+                79,
+                87
+              ],
+              "text": "第二十八条ノ七第一項第二号中「担保附社債信託法」を「担保付社債信託法」に、「担保附社債ニ」を「担保付社債ニ」に改め、同条第二項中「商法及担保附社債信託法」を「担保付社債信託法」に改める。"
+            },
+            {
+              "anchor": "CA17314",
+              "paragraph": 19762,
+              "span": [
+                445,
+                453
+              ],
+              "text": "第九条の八第六項第一号ロ中「短期商工債券」を「短期商工債」に改め、同号ハ中「第五十四条の三の二第一項」を「第五十四条の四第一項」に、「短期債券」を「短期債」に改め、同号ニ中「第六十一条の二第一項」を「第六十一条の十第一項」に改め、同号ホ中「（特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律（平成十二年法律第九十七号）附則第二条第一項の規定によりなおその効力を有するものとされる同法第一条の規定による改正前の特定目的会社による特定資産の流動化に関する法律（平成十年法律第百五号）第二条第六項（定義）に規定する特定短期社債（第二号の二において「旧特定短期社債」という。）を含む。）」を削り、同号ヘ中「短期農林債券」を「短期農林債」に改め、同号ト（１）を削り、同号ト（２）を同号ト（１）とし、同号ト（３）を同号ト（２）とし、同号ト（４）中「（３）」を「（２）」に改め、同号ト（４）を同号ト（３）とし、同項第二号の二中「（旧特定短期社債を含む。）」を削り、同条第九項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第十項を削り、同条第十一項中「第九項」を「前項」に、「商法、担保附社債信託法」を「担保付社債信託法」に改め、同項を同条第十項とする。"
+            },
+            {
+              "anchor": "CA17314",
+              "paragraph": 19762,
+              "span": [
+                456,
+                464
+              ],
+              "text": "第九条の八第六項第一号ロ中「短期商工債券」を「短期商工債」に改め、同号ハ中「第五十四条の三の二第一項」を「第五十四条の四第一項」に、「短期債券」を「短期債」に改め、同号ニ中「第六十一条の二第一項」を「第六十一条の十第一項」に改め、同号ホ中「（特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律（平成十二年法律第九十七号）附則第二条第一項の規定によりなおその効力を有するものとされる同法第一条の規定による改正前の特定目的会社による特定資産の流動化に関する法律（平成十年法律第百五号）第二条第六項（定義）に規定する特定短期社債（第二号の二において「旧特定短期社債」という。）を含む。）」を削り、同号ヘ中「短期農林債券」を「短期農林債」に改め、同号ト（１）を削り、同号ト（２）を同号ト（１）とし、同号ト（３）を同号ト（２）とし、同号ト（４）中「（３）」を「（２）」に改め、同号ト（４）を同号ト（３）とし、同項第二号の二中「（旧特定短期社債を含む。）」を削り、同条第九項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第十項を削り、同条第十一項中「第九項」を「前項」に、「商法、担保附社債信託法」を「担保付社債信託法」に改め、同項を同条第十項とする。"
+            },
+            {
+              "anchor": "CA17314",
+              "paragraph": 19762,
+              "span": [
+                501,
+                509
+              ],
+              "text": "第九条の八第六項第一号ロ中「短期商工債券」を「短期商工債」に改め、同号ハ中「第五十四条の三の二第一項」を「第五十四条の四第一項」に、「短期債券」を「短期債」に改め、同号ニ中「第六十一条の二第一項」を「第六十一条の十第一項」に改め、同号ホ中「（特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律（平成十二年法律第九十七号）附則第二条第一項の規定によりなおその効力を有するものとされる同法第一条の規定による改正前の特定目的会社による特定資産の流動化に関する法律（平成十年法律第百五号）第二条第六項（定義）に規定する特定短期社債（第二号の二において「旧特定短期社債」という。）を含む。）」を削り、同号ヘ中「短期農林債券」を「短期農林債」に改め、同号ト（１）を削り、同号ト（２）を同号ト（１）とし、同号ト（３）を同号ト（２）とし、同号ト（４）中「（３）」を「（２）」に改め、同号ト（４）を同号ト（３）とし、同項第二号の二中「（旧特定短期社債を含む。）」を削り、同条第九項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第十項を削り、同条第十一項中「第九項」を「前項」に、「商法、担保附社債信託法」を「担保付社債信託法」に改め、同項を同条第十項とする。"
+            },
+            {
+              "anchor": "CA17314",
+              "paragraph": 19762,
+              "span": [
+                512,
+                520
+              ],
+              "text": "第九条の八第六項第一号ロ中「短期商工債券」を「短期商工債」に改め、同号ハ中「第五十四条の三の二第一項」を「第五十四条の四第一項」に、「短期債券」を「短期債」に改め、同号ニ中「第六十一条の二第一項」を「第六十一条の十第一項」に改め、同号ホ中「（特定目的会社による特定資産の流動化に関する法律等の一部を改正する法律（平成十二年法律第九十七号）附則第二条第一項の規定によりなおその効力を有するものとされる同法第一条の規定による改正前の特定目的会社による特定資産の流動化に関する法律（平成十年法律第百五号）第二条第六項（定義）に規定する特定短期社債（第二号の二において「旧特定短期社債」という。）を含む。）」を削り、同号ヘ中「短期農林債券」を「短期農林債」に改め、同号ト（１）を削り、同号ト（２）を同号ト（１）とし、同号ト（３）を同号ト（２）とし、同号ト（４）中「（３）」を「（２）」に改め、同号ト（４）を同号ト（３）とし、同項第二号の二中「（旧特定短期社債を含む。）」を削り、同条第九項第二号中「担保附社債信託法」を「担保付社債信託法」に改め、同条第十項を削り、同条第十一項中「第九項」を「前項」に、「商法、担保附社債信託法」を「担保付社債信託法」に改め、同項を同条第十項とする。"
+            },
+            {
+              "anchor": "CA19186",
+              "paragraph": 21645,
+              "span": [
+                11,
+                19
+              ],
+              "text": "第三十条ノ二第一項中「担保附社債信託法」を「担保付社債信託法」に、「社債ノ」を「担保付社債ノ」に、「左ノ」を「次ノ」に改め、同条第二項中「担保附社債信託法」を「担保付社債信託法」に、「社債ノ」を「担保付社債ノ」に改める。"
+            },
+            {
+              "anchor": "CA19186",
+              "paragraph": 21645,
+              "span": [
+                22,
+                30
+              ],
+              "text": "第三十条ノ二第一項中「担保附社債信託法」を「担保付社債信託法」に、「社債ノ」を「担保付社債ノ」に、「左ノ」を「次ノ」に改め、同条第二項中「担保附社債信託法」を「担保付社債信託法」に、「社債ノ」を「担保付社債ノ」に改める。"
+            },
+            {
+              "anchor": "CA19186",
+              "paragraph": 21645,
+              "span": [
+                69,
+                77
+              ],
+              "text": "第三十条ノ二第一項中「担保附社債信託法」を「担保付社債信託法」に、「社債ノ」を「担保付社債ノ」に、「左ノ」を「次ノ」に改め、同条第二項中「担保附社債信託法」を「担保付社債信託法」に、「社債ノ」を「担保付社債ノ」に改める。"
+            },
+            {
+              "anchor": "CA19186",
+              "paragraph": 21645,
+              "span": [
+                80,
+                88
+              ],
+              "text": "第三十条ノ二第一項中「担保附社債信託法」を「担保付社債信託法」に、「社債ノ」を「担保付社債ノ」に、「左ノ」を「次ノ」に改め、同条第二項中「担保附社債信託法」を「担保付社債信託法」に、「社債ノ」を「担保付社債ノ」に改める。"
+            }
+          ],
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm"
+        }
+      ],
+      "relation_source": {
+        "archive": "api/ndl-index/32d4dd0b04e50dcb16fc069a8d09ed8a688a687a4e8b3ba81bde6e54d2509c3c.json",
+        "sha256": "3695c8ba05596eeb815d56cc84202281692f64d415dab0acdcede06de54966da",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000102829"
+      }
+    }
+  ],
+  "rechecked": [
+    {
+      "anchored_paragraphs": 306,
+      "archive": "ndl/house-enactments/3a73873750f624109f91e679053b8246ab9ed0b9e702449e0b10a6648916e38d.html",
+      "bytes": 50526,
+      "duplicate_anchors": [],
+      "law": "322AC0000000132",
+      "legal_paragraphs": 307,
+      "page_title": "法律第百三十二号（昭二二・一一・一九）",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "8e227c3f358dc372c8378aa77829f9fa4761358a1342a5e78066024a9fbcb352",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00119471119132.htm"
+    },
+    {
+      "anchored_paragraphs": 68,
+      "archive": "ndl/house-enactments/590b657a04f1507fd2678b3e801552403f67d0465dcee026d8c77051288794c3.html",
+      "bytes": 16435,
+      "duplicate_anchors": [],
+      "law": "323AC0000000120",
+      "legal_paragraphs": 69,
+      "page_title": "法律第百二十号（昭二三・七・一〇）",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "e4c99b58f8f709f8d92d32705eb3f5493fee2e244c577f99f1d61688c307e8a8",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480710120.htm"
+    },
+    {
+      "anchored_paragraphs": 145,
+      "archive": "ndl/house-enactments/85f2c9d6270ab904853e883be216b69ec96ee7d05a7a83b5baddbad8faf7dab4.html",
+      "bytes": 30415,
+      "duplicate_anchors": [],
+      "law": "323AC0000000205",
+      "legal_paragraphs": 146,
+      "page_title": "法律第二百五号（昭二三・七・三〇）",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "e88cfb1e9a5284f9de1291a06de1e6dc2ae1c673f71052e079ae925260130e16",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00219480730205.htm"
+    },
+    {
+      "anchored_paragraphs": 475,
+      "archive": "ndl/house-enactments/6071cd6797a927843711c032afa3d78a9028eb046bcead1c43d086b8c0c5ad51.html",
+      "bytes": 73681,
+      "duplicate_anchors": [],
+      "law": "324AC0000000181",
+      "legal_paragraphs": 499,
+      "page_title": "法律第百八十一号（昭二四・六・一）",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "607d9d58ca762bf89c4de5c425093c1f0126fa39425f0ddf93c95e66f4186bf1",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00519490601181.htm"
+    },
+    {
+      "anchored_paragraphs": 3755,
+      "archive": "ndl/house-enactments/631fdf666682566a703843aad465e6133ca13877192c684aaa891dd415e0c160.html",
+      "bytes": 732421,
+      "duplicate_anchors": [],
+      "law": "325AC0000000226",
+      "legal_paragraphs": 3896,
+      "page_title": "法律第二百二十六号（昭二五・七・三一）",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "b1d7e37f3450c494a6307dfb8a3a7d9725b06f613b6bfc54b1926533c350f2cd",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00819500731226.htm"
+    },
+    {
+      "anchored_paragraphs": 233,
+      "archive": "ndl/house-enactments/cae6f1cf84787f8ab727b74a342226ed679a05590f0da0af293582f133a4c61b.html",
+      "bytes": 49600,
+      "duplicate_anchors": [],
+      "law": "326AC0100000198",
+      "legal_paragraphs": 241,
+      "page_title": "証券投資信託法",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "2d27c4c71f0a853c0a169119ebc72374a313ba0700c8374bbc4bf4991b1bb08c",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01019510604198.htm"
+    },
+    {
+      "anchored_paragraphs": 376,
+      "archive": "ndl/house-enactments/ebca139124b385e9b91aa86a2272a97f0e8e2e7dfe8cd8383b26fdfbd90965d9.html",
+      "bytes": 55632,
+      "duplicate_anchors": [],
+      "law": "326AC1000000238",
+      "legal_paragraphs": 389,
+      "page_title": "法律第二百三十八号（昭二六・六・一五）",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "20bd16f4c33c00f7433e6aa3a4da33ffb655be355df072c7c594187237a59510",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01019510615238.htm"
+    },
+    {
+      "anchored_paragraphs": 125,
+      "archive": "ndl/house-enactments/24dc667aa4e7b7272c822ce06cf75e5b4aa445eecaaea69450fe9835372d9e7a.html",
+      "bytes": 30400,
+      "duplicate_anchors": [],
+      "law": "327AC0000000187",
+      "legal_paragraphs": 126,
+      "page_title": "長期信用銀行法",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "793471fd8f80680a4f7f2bb904f4333ecfb1ca8325102ddf20700d0891cea6ea",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520612187.htm"
+    },
+    {
+      "anchored_paragraphs": 492,
+      "archive": "ndl/house-enactments/617d41aadfdd9f5e1a77993d9b5c7426ac802f12aead913c298126cc6ce0dbc7.html",
+      "bytes": 75749,
+      "duplicate_anchors": [],
+      "law": "328AC0100000227",
+      "legal_paragraphs": 508,
+      "page_title": "法律第二百二十七号（昭二八・八・一七）",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "517ef0629a2559b558bd106a0961fef2822d61148d5f1f8ff4556f04a201b7fb",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01619530817227.htm"
+    },
+    {
+      "anchored_paragraphs": 350,
+      "archive": "ndl/house-enactments/0c80864e4a854d84af325bfe1eada494c1bd1e7c486a26ec2df0da47742fb54c.html",
+      "bytes": 71730,
+      "duplicate_anchors": [],
+      "law": "334AC0000000127",
+      "legal_paragraphs": 386,
+      "page_title": "法律第百二十七号（昭三四・四・一三）",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "c153e5914813b1b6ce0455e8920ac2fe3f5597b8fa97e9876b32a2a898eb35c0",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/03119590413127.htm"
+    },
+    {
+      "anchored_paragraphs": 843,
+      "archive": "ndl/house-enactments/5fa101719c2acfe72cf2be74a6cf40c6f5c5edda88523499fd67619fcb7f5d80.html",
+      "bytes": 147750,
+      "duplicate_anchors": [],
+      "law": "354AC0000000004",
+      "legal_paragraphs": 887,
+      "page_title": "法律第四号（昭五四・三・三○）",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "adf45cf3acebf02864833fbb8b3aa6bcf784366b4d8ba5c28a98d4b596e94a8e",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/08719790330004.htm"
+    },
+    {
+      "anchored_paragraphs": 314,
+      "archive": "ndl/house-enactments/9714fe687b2d56c2c793073aad866c876640b5cd9a6ca5f1355262b434b685aa.html",
+      "bytes": 62204,
+      "duplicate_anchors": [],
+      "law": "356AC0000000059",
+      "legal_paragraphs": 326,
+      "page_title": "法律第五十九号（昭五六・六・一）",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "6c8730f8ed9d799a2cd36f41162625d7c471a6938195193e18b60023bce55f6a",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/09419810601059.htm"
+    },
+    {
+      "anchored_paragraphs": 356,
+      "archive": "ndl/house-enactments/4eae69924ca62fb8dc1519fe3e281db0bcc2e976641ca1a15c0d77bd6901ca61.html",
+      "bytes": 65091,
+      "duplicate_anchors": [],
+      "law": "361AC0000000092",
+      "legal_paragraphs": 365,
+      "page_title": "法律第九十ニ号（昭六一・一二・四）",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "e12e2a8efef4c89c4a652ba5d9670de3a5925e0433284d0b687dda89bb50b3d4",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10719861204092.htm"
+    },
+    {
+      "anchored_paragraphs": 828,
+      "archive": "ndl/house-enactments/2cd60fd39ad2fc6d776bfc40976c1a255fd6b6731042f2300b85675df3cfad6e.html",
+      "bytes": 252683,
+      "duplicate_anchors": [],
+      "law": "363AC0000000108",
+      "legal_paragraphs": 1218,
+      "page_title": "法律第百八号（昭六三・一二・三〇）",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "b8ff1b8b56ca6a5f93f8584dda0c523e1c8363f10017fc143099b1862c79427d",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/11319881230108.htm"
+    },
+    {
+      "anchored_paragraphs": 429,
+      "archive": "ndl/house-enactments/6956d438957e3724ed9137bba6ec9bab0755aa6f0724d8069760ddd3b97444e5.html",
+      "bytes": 75531,
+      "duplicate_anchors": [],
+      "law": "401AC0000000091",
+      "legal_paragraphs": 467,
+      "page_title": "法律第九十一号（平元・一二・二二）",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "df561a688dcfa230fbe2b8141f47048cec22f498c9b55fff96efdd91e789192c",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/11619891222091.htm"
+    },
+    {
+      "anchored_paragraphs": 2080,
+      "archive": "ndl/house-enactments/b50f69405f7b08f28c3a7e28c04668612e56895ff0aa7808369a3366a4f01a49.html",
+      "bytes": 491210,
+      "duplicate_anchors": [
+        "CA00005",
+        "CA00007",
+        "CA00008",
+        "CA00009",
+        "CA00010",
+        "CA00011",
+        "CA00012",
+        "CA00013",
+        "CA00014",
+        "CA00015",
+        "CA00016",
+        "CA00017",
+        "CA00018",
+        "CA00019",
+        "CA00020",
+        "CA00021",
+        "CA00022",
+        "CA00023",
+        "CA00024",
+        "CA00026",
+        "CA00027",
+        "CA00028",
+        "CA00029",
+        "CA00030",
+        "CA00031",
+        "CA00032",
+        "CA00033",
+        "CA00034",
+        "CA00035",
+        "CA00036",
+        "CA00037",
+        "CA00038",
+        "CA00039",
+        "CA00040",
+        "CA00041",
+        "CA00042",
+        "CA00044",
+        "CA00045",
+        "CA00046",
+        "CA00047",
+        "CA00048",
+        "CA00049",
+        "CA00050",
+        "CA00051",
+        "CA00052",
+        "CA00053",
+        "CA00054",
+        "CA00055",
+        "CA00057",
+        "CA00058",
+        "CA00059",
+        "CA00060",
+        "CA00061",
+        "CA00062",
+        "CA00063",
+        "CA00064",
+        "CA00065",
+        "CA00066"
+      ],
+      "law": "407AC0000000105",
+      "legal_paragraphs": 2081,
+      "page_title": "保険業法",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "df08535da4da6de5dd557f0d3289d5b978cb6be2ee22264c729570c3d14aaa4f",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13219950607105.htm"
+    },
+    {
+      "anchored_paragraphs": 1425,
+      "archive": "ndl/house-enactments/7a7fb4081534dbe88461e7a6344ddd9ae6629cb1aad134e6634280d93270030c.html",
+      "bytes": 218373,
+      "duplicate_anchors": [],
+      "law": "408AC0000000109",
+      "legal_paragraphs": 1537,
+      "page_title": "法律第百九号（平八・六・二六）",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "ff197f6b423e144c34742f58c37e674f503ef2972c6b64246f86d76ab4296102",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13619960626109.htm"
+    },
+    {
+      "anchored_paragraphs": 895,
+      "archive": "ndl/house-enactments/da881630c7d118fa3e22cbf162f5f8cd95b26ffce35dbb9795ae3a593519ce32.html",
+      "bytes": 182937,
+      "duplicate_anchors": [],
+      "law": "410AC0000000105",
+      "legal_paragraphs": 920,
+      "page_title": "特定目的会社による特定資産の流動化に関する法律",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "c79a069602e8815e56fdf3e756f45a144da274be930ce2cb4eb4f66438526683",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h142105.htm"
+    },
+    {
+      "anchored_paragraphs": 1129,
+      "archive": "ndl/house-enactments/462c671fa6f46bb6fc65d901035e5b5704a25e67806e104f99642d79cf11eec4.html",
+      "bytes": 205427,
+      "duplicate_anchors": [],
+      "law": "411AC0000000225",
+      "legal_paragraphs": 1163,
+      "page_title": "民事再生法",
+      "previous_anchored_paragraphs": 0,
+      "sha256": "da682ce049714c242d54cebd03097adf2100b39874fa54edfc7e1f8fc6721601",
+      "title_occurrences": [],
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h146225.htm"
+    }
+  ],
+  "title_pattern": "[担擔]保[付附]社債信託法"
+}

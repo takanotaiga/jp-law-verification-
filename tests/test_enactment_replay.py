@@ -8,6 +8,7 @@ import unittest
 
 from jplaw.enactment_replay import NAMESPACE, audit, generate, parse_printed_article, replay, substitutions
 from jplaw.enactments import EnactedLaw, inventory
+from jplaw.house_legacy_audit import expanded_inventory, occurrences, predecessor_inventory
 from jplaw.prove import check
 
 
@@ -16,6 +17,24 @@ def load(path):
 
 
 class EnactmentReplayTests(unittest.TestCase):
+    def test_house_legacy_layout_keeps_document_anchors_and_title_offsets(self):
+        source = (
+            '<p align="justify">サイト案内</p><div id="mainlayout">'
+            '<a name="CA01"></a><p class="hj1pj">第一条　擔保附社債信託法</p>'
+            '<div><p class="hj4pj">２　本文</p></div>'
+            '<a name="CA02"></a><p align="justify">第二条　本文</p>'
+            '</div><p align="justify">著作権情報</p>'
+        ).encode("cp932")
+        self.assertEqual(EnactedLaw(source).paragraphs, [])
+        document = EnactedLaw(source, expanded_layout=True)
+        self.assertEqual(document.paragraphs, [
+            ("CA01", "第一条　擔保附社債信託法"), (None, "２　本文"), ("CA02", "第二条　本文"),
+        ])
+        hit, = occurrences(document, r"[担擔]保[付附]社債信託法")
+        start, stop = hit["span"]
+        self.assertEqual(hit["text"][start:stop], "擔保附社債信託法")
+        self.assertEqual((hit["paragraph"], hit["anchor"]), (1, "CA01"))
+
     def test_substitutions_distinguish_same_paragraph_items(self):
         instruction = "第二条第七項第一号中「九十センチメートル」を「七十三センチメートル」に改め、同項第三号中「千円」を「八百円」に改める。"
         rules = substitutions(instruction)
@@ -63,6 +82,23 @@ class EnactmentReplayTests(unittest.TestCase):
 
 @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "Requires archived official publications")
 class OfficialEnactmentReplayTests(unittest.TestCase):
+    def test_expanded_layout_and_predecessor_sources_replay(self):
+        root = Path("data")
+        evidence = load("evidence/historical-house-legacy-audit.json")
+        old = Path("evidence/historical-enactment-inventory.json").read_bytes()
+        ndl = load("evidence/historical-ndl-index-gaps.json")
+        self.assertEqual(expanded_inventory(root, old, offline=True), evidence["rechecked"])
+        self.assertEqual(predecessor_inventory(root, ndl, evidence["law"], evidence["before"],
+                                               evidence["title_pattern"], offline=True), evidence["predecessor_events"])
+        self.assertEqual(len(evidence["rechecked"]), 19)
+        self.assertTrue(all(row["anchored_paragraphs"] > 0 for row in evidence["rechecked"]))
+        self.assertEqual(len(evidence["predecessor_events"]), 35)
+        self.assertTrue(all(row["house"] or row["gazette"] for row in evidence["predecessor_events"]))
+        corporate_security, = [record["house"][0] for record in evidence["predecessor_events"]
+                               if record["event"]["related_ndl_id"] == "0000050328"]
+        self.assertTrue(any("担保附社債信託法" in hit["text"] and "改正する" in hit["text"]
+                            for hit in corporate_security["title_occurrences"]))
+
     def test_complete_inventory_and_postal_replay(self):
         ndl = load("evidence/historical-ndl-index-gaps.json")
         root = Path("data")
