@@ -13,3 +13,12 @@ example : classify 100 99 100 .unknown = .needsFinalityEvidence := by decide
 
 #print axioms JPVerify.CivilTransition.finalityBoundary
 #print axioms JPVerify.CivilTransition.missingEvidenceDoesNotAuthorize
+
+example : classifyDisposition 100 99 100 = .deemedNewDisposition := by decide
+example : classifyDisposition 100 100 100 = .outsideClause := by decide
+example : classifyDisposition 100 99 99 = .outsideClause := by decide
+example : classify 100 99 100 (.finalOn 99) = .outsideClause ∧
+    classifyDisposition 100 99 100 = .deemedNewDisposition := by decide
+
+#print axioms JPVerify.CivilTransition.dispositionBoundary
+#print axioms JPVerify.CivilTransition.priorDispositionAndFinalApplication

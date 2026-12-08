@@ -1,10 +1,10 @@
 namespace JPVerify.CivilTransition
 
 /-!
-Model of the pending-application condition in Act No. 24 of 2021,
-Supplementary Provisions Article 2(2). The input is assumed to describe
-an application already identified as one under former Civil Code Article 918(2).
-The commencement day remains a parameter.
+Model of Act No. 24 of 2021, Supplementary Provisions Article 2.
+The inputs are assumed to describe dispositions or applications already
+identified under former Civil Code Article 918(2), including the cross-
+application cases listed in paragraph 1. Commencement remains a parameter.
 -/
 
 inductive Finality where
@@ -47,5 +47,32 @@ theorem missingEvidenceDoesNotAuthorize (commencement filed observation : Nat) :
     classify commencement filed observation .unknown ≠ .deemedNewApplication := by
   simp [classify]
   split <;> simp
+
+inductive DispositionResult where
+  | deemedNewDisposition
+  | outsideClause
+  deriving DecidableEq, Repr
+
+/-- Paragraph 1 considers the date of the disposition itself. -/
+def classifyDisposition (commencement issued observation : Nat) : DispositionResult :=
+  if issued < commencement ∧ commencement ≤ observation then
+    .deemedNewDisposition
+  else
+    .outsideClause
+
+theorem dispositionBoundary (commencement issued observation : Nat) :
+    classifyDisposition commencement issued observation = .deemedNewDisposition ↔
+      issued < commencement ∧ commencement ≤ observation := by
+  by_cases window : issued < commencement ∧ commencement ≤ observation
+  · simp [classifyDisposition, window.1, window.2]
+  · simp [classifyDisposition, window]
+
+theorem priorDispositionAndFinalApplication (commencement event observation judgment : Nat)
+    (before : event < commencement) (after : commencement ≤ observation)
+    (priorFinality : judgment < commencement) :
+    classifyDisposition commencement event observation = .deemedNewDisposition ∧
+      classify commencement event observation (.finalOn judgment) = .outsideClause := by
+  exact ⟨(dispositionBoundary commencement event observation).mpr ⟨before, after⟩,
+    by simp [classify, before, after, priorFinality]⟩
 
 end JPVerify.CivilTransition
