@@ -64,6 +64,12 @@ Certificates use Lean's kernel at trust level zero. They use explicit proof term
 
 `make bond-delegation-audit` compares the Japanese text of Enforcement Regulation Article 169 in the Ministry of Justice publication and e-Gov. It checks the exact ratio boundary for an identified kind of bond while preserving unresolved edition applicability. [Evidence and reproduction](GOALS.md#会社法施行規則第169条の数値条件)
 
+`make digital-procedures-audit` reconstructs three citations to former Article 3(1) of the Act on the Use of Information and Communications Technology in Administrative Procedures. It verifies the title change, commencement evidence, and whether the 37 reconciled amendment records reach Article 3. Annex operations retain physical table-cell coordinates. [Evidence and reproduction](GOALS.md#旧行政手続オンライン化法第3条の履歴復元)
+
+`make electronic-filing-fee-audit` checks the selected vessel-registration and hydrology fees for the three exact citing revisions. Lean replays the ordinary and electronic fees, the daily-flow-chart reduction, and outcomes when applicability evidence is missing. The fee model requires case-level evidence of the legal prerequisites for the electronic channel. [Evidence and reproduction](GOALS.md#電子申請手数料の数値条件)
+
+`make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 19 reconstructed and 42 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
+
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
 
 ## Data operations and coverage limits

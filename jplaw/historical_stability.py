@@ -5,17 +5,19 @@ import json
 from pathlib import Path
 import re
 from tempfile import TemporaryDirectory
+import xml.etree.ElementTree as ET
 
 from .amendment_graph import NEXT_HEADING, numbered_footprint, printed
 from .amendment_inventory import audit as audit_inventory, general_date
+from .appendix_scope import annex_observation, annex_projection, inserted_scopes
 from .article_replacement import linked_date
 from .audit import independent
 from .cite import NUM, number
 from .dated_enactment import comparison_articles, text_matrix, xml_record
 from .enactment_replay import parse_printed_article
-from .enactments import cohort, house_document
+from .enactments import HOUSE_PATH, HOUSE_SITE, cohort, house_document
 from .history_target_refresh import verify_source_spans
-from .ndl_history import law_number_key
+from .ndl_history import announcement_date, get_json, law_number_key
 from .prove import check, lean_list, lean_string
 from .replacement_baseline import catalogue_clauses, region, text_at
 from .source import digest, json_bytes, write_atomic
@@ -30,14 +32,53 @@ GROUP_TAIL = re.compile(
     rf"(?:の[{LEVELS}]名を次のように改める。|の(?:次|前)に次の{NUM}[{LEVELS}条]を加える。"
     rf"|中第{NUM}条(?:の{NUM})*の次に次の{NUM}[{LEVELS}条]を加える。)"
 )
-LIST_LEAD = re.compile(rf"第({NUM})条　次に掲げる法律の規定中「[^」]+」を「[^」]+」に改め、"
-                       r"「[^」]+」の下に「[^」]+」を加える。")
-LIST_ROW = re.compile(rf"({NUM})　(.+)（([^（）]+)）((?:附則)?第{NUM}条.+)")
+LIST_REPLACEMENT = r"「[^」]+」を「[^」]+」に"
+LIST_INSERTION = r"「[^」]+」の下に「[^」]+」を加え"
+LIST_LEAD = re.compile(rf"第({NUM})条　次に掲げる法律の規定中"
+                       rf"(?:(?:{LIST_REPLACEMENT}(?:改め)?|{LIST_INSERTION})、)*"
+                       rf"(?:{LIST_REPLACEMENT}改め|{LIST_INSERTION})る。")
+LIST_ROW = re.compile(rf"({NUM})　(.+)（([^（）]+)）((?:附則)?第{NUM}条.*)")
 PARENT_SUPPLEMENT_EDIT = re.compile(rf"附則第{NUM}項及び第{NUM}項を削り、附則第{NUM}項の見出し及び項番号を削る。")
 
 
 def nat(text):
     return int(number(text))
+
+
+def commencement_witness(root, spec, historical_title, *, offline):
+    if "alias_path" not in spec:
+        return linked_date(root, spec, offline=offline)
+    raw, source = xml_record(root, spec["xml"], offline=offline)
+    _, _, sentences = independent(raw)
+    alias = sentences[spec["alias_path"]]
+    statement = sentences[spec["commencement_path"]]
+    date = re.fullmatch(r"この政令は、法の施行の日（(.+日)）から施行する。", statement)
+    if (law_number_key(source["law_number"]) != law_number_key(spec["law_number"]) or
+            ET.fromstring(raw).findtext(".//Law/LawBody/LawTitle") != f"{historical_title}施行令" or
+            not alias.startswith(f"{historical_title}（以下「法」という。）") or date is None):
+        raise ValueError("Cabinet order does not attest commencement of the historical law")
+    observed = announcement_date(date[1])
+    if observed is None:
+        raise ValueError("Undated commencement witness")
+    return {"source": source, "statement": statement, "commencement_path": spec["commencement_path"],
+            "qualification": alias, "qualification_path": spec["alias_path"], "date": observed}
+
+
+def title_witness(root, spec, catalogue, historical_title, law_number, cutoff, *, offline):
+    event, = [event for event in catalogue["events"] if event["related_ndl_id"] == spec["ndl_id"]]
+    number_text = re.search(r"法律第(\d+)号$", law_number_key(event["announcement"]))
+    if (event["relation"] != "改正" or not event["promulgated"] or event["promulgated"] <= cutoff or number_text is None or
+            not re.search(r"法律一条・附則.+条による改正〕$", event["note"]) or
+            not spec["url"].endswith(event["promulgated"].replace("-", "") + f"{int(number_text[1]):03d}.htm")):
+        raise ValueError("Title amendment does not identify a later indexed publication")
+    document, source = house_document(root, spec["url"], expected=spec["sha256"], offline=offline, expanded_layout=True)
+    index = document.at(spec["opening"])
+    lines = document.paragraphs[index:index + 3]
+    expected = [f"第一条　{historical_title}（{law_number}）の一部を次のように改正する。",
+                "題名を次のように改める。", catalogue["title"]]
+    if [printed(text) for _, text in lines] != expected:
+        raise ValueError("Title amendment does not establish the historical and indexed titles")
+    return {"event": event, "publication": source, "statements": [list(row) for row in lines]}
 
 
 def groups_in(block):
@@ -89,8 +130,7 @@ def original_divisions(document, main_anchor, articles):
             chain.append([level, 0 if heading[3] else nat(heading[1])])
         if anchor in by_anchor:
             snapshots[by_anchor[anchor]] = chain.copy()
-    if len(snapshots) != len(articles) or any(not path or any(n == 0 for _, n in path)
-                                              for path in snapshots.values()):
+    if len(snapshots) != len(articles) or any(n == 0 for path in snapshots.values() for _, n in path):
         raise ValueError("Watched text is not in an identified House main-provision division")
     return snapshots
 
@@ -121,8 +161,11 @@ def specialist_block(document, config, event, title, law_number):
         clause = None
     else:
         match = LIST_LEAD.fullmatch(lead)
-        if (match is None or (True, nat(match[1])) not in catalogue_clauses(event) or
-                not NEXT_HEADING.fullmatch(text_at(document, config["stop"]))):
+        first = document.at(config["start"])
+        supplemental = any(printed(t) == "附　則" for _, t in document.paragraphs[:first])
+        stop = text_at(document, config["stop"])
+        if (match is None or (supplemental, nat(match[1])) not in catalogue_clauses(event) or
+                not (NEXT_HEADING.fullmatch(stop) or not supplemental and stop == "附　則")):
             raise ValueError("Unexpected multi-law amendment directive")
         entries = [(a, LIST_ROW.fullmatch(printed(t))) for a, t in body[1:]]
         if any(row is None or nat(row[1]) != index for index, (_, row) in enumerate(entries, 1)):
@@ -131,7 +174,7 @@ def specialist_block(document, config, event, title, law_number):
                   if row[2] == title and law_number_key(row[3]) == law_number_key(law_number)]
         if [a for a, _ in chosen] != [config["listed"]]:
             raise ValueError("Incorrect listed amendment target")
-        clause = [True, nat(match[1])]
+        clause = [supplemental, nat(match[1])]
     return clause, [(a, printed(t)) for a, t in chosen], {
         "source_opening": list(body[0]), "following_heading": [config["stop"], text_at(document, config["stop"])],
         "block_paragraphs": len(body), "block_sha256": sha256(json_bytes(body)).hexdigest(),
@@ -139,13 +182,18 @@ def specialist_block(document, config, event, title, law_number):
     }
 
 
-def review_amendments(review, catalogue, inventory, documents, watched, paths):
+def review_amendments(review, catalogue, inventory, documents, watched, paths, historical_title):
     rows = {r["ndl_id"]: r for r in review["amendments"]}
-    events = {r["ndl_event"]["related_ndl_id"]: r["ndl_event"] for r in inventory["records"]
-              if r["inventory_status"] == "both"}
+    ndl_only = {r["law_number"] for r in inventory["records"] if r["inventory_status"] == "ndl-only"}
+    if ndl_only != set(review.get("reviewed_ndl_only", [])):
+        raise ValueError("Reconciled inventory contains a new or missing NDL-only amendment")
+    events = {r["ndl_event"]["related_ndl_id"]: r["ndl_event"] for r in inventory["records"] if r["ndl_event"]}
     if (inventory["undated_ndl_events"] or len(inventory["records"]) != len(events) or
             len(rows) != len(review["amendments"]) or rows.keys() != events.keys()):
         raise ValueError("Reviewed sources do not cover the reconciled amendment inventory")
+    insertion = review.get("inserted_amendments")
+    placement = inserted_scopes(insertion, catalogue, events, documents, historical_title, review["law_number"],
+                                watched) if insertion else None
     reviewed = []
     for key, event in events.items():
         row = rows[key]
@@ -162,25 +210,37 @@ def review_amendments(review, catalogue, inventory, documents, watched, paths):
             title = documents[target][0].title.strip()
             num = events[target]["announcement"]
         else:
-            title, num = catalogue["title"], review["law_number"]
+            title, num = historical_title, review["law_number"]
         try:
-            if row.get("kind"):
+            if placement and key in {insertion["carrier"], insertion["inserter"]}:
+                body, annexes, record = placement
+                clause = ["inserted-amendment-pair", 11] if key == insertion["carrier"] else [False, 18]
+                scope = scoped([], watched, paths)
+                scope["group_operations"] = annexes
+            elif row.get("kind"):
                 clause, body, record = specialist_block(document, row, event, title, num)
+                scope = scoped(body, watched, paths)
             else:
                 clause, body, record = region(document, {**row, "target_ndl_id": target or catalogue["ndl_id"]},
                                               event, title, num)
                 if len(catalogue_clauses(event)) != 1:
                     raise ValueError("Several amendment clauses require separate review")
-            if indirect:
-                supplemental, parent_number = catalogue_clauses(events[target])[0]
-                if row.get("supplement_only"):
-                    if (supplemental or len(body) != 1 or not PARENT_SUPPLEMENT_EDIT.fullmatch(body[0][1])):
-                        raise ValueError("Cannot separate an indirect supplementary change from its parent")
-                    scope = {**scoped([], [], []), "watched_supplement": False, "edited_supplement": True}
+                if indirect:
+                    supplemental, parent_number = catalogue_clauses(events[target])[0]
+                    if row.get("supplement_only"):
+                        if (supplemental or len(body) != 1 or not PARENT_SUPPLEMENT_EDIT.fullmatch(body[0][1])):
+                            raise ValueError("Cannot separate an indirect supplementary change from its parent")
+                        scope = {**scoped([], [], []), "watched_supplement": False, "edited_supplement": True}
+                    else:
+                        scope = scoped(body, [parent_number], [])
+                elif row.get("annex_projection"):
+                    main, annexes = annex_projection(document, row["start"], body, watched)
+                    if not annexes:
+                        raise ValueError("Reviewed annex operation was not present")
+                    scope = scoped(main, watched, paths)
+                    scope["group_operations"].extend(annexes)
                 else:
-                    scope = scoped(body, [parent_number], [])
-            else:
-                scope = scoped(body, watched, paths)
+                    scope = scoped(body, watched, paths)
         except ValueError as exc:
             raise ValueError(f"Amendment {key}: {exc}") from exc
         reviewed.append({**record, "publication_id": key, "clause": clause, "source_block": body,
@@ -217,12 +277,20 @@ def audit(root, ndl, review, *, offline):
     if original_source["url"].replace("https://", "http://", 1) not in {
             row["url"].replace("https://", "http://", 1) for row in catalogue["links"]}:
         raise ValueError("Original House publication is not indexed to the law")
-    linked = linked_date(root, review["commencement_witness"], offline=offline)
+    historical_title = review.get("historical_title", catalogue["title"])
+    if "historical_title" in review and (
+            original.title.strip() != historical_title or ET.fromstring(raw).findtext(".//Law/LawBody/LawTitle") !=
+            historical_title):
+        raise ValueError("Original and comparator do not identify the reviewed historical title")
     statement = text_at(original, review["original"]["commencement"])
-    if not statement.startswith("１　") or "ただし" in statement:
+    if "ただし" in statement:
         raise ValueError("Original commencement cannot be scoped to the watched main provisions")
-    window = general_date(statement[2:], catalogue["promulgated"])
-    if window is None or not window["earliest"] <= linked["date"] <= window["latest"] or any(
+    window = general_date(statement.removeprefix("１　"), catalogue["promulgated"])
+    if window is None:
+        raise ValueError("Original commencement rule is unsupported")
+    linked = commencement_witness(root, review["commencement_witness"], historical_title, offline=offline) if (
+        "commencement_witness" in review) else {"date": window["latest"], "kind": "statutory-upper-bound"}
+    if not window["earliest"] <= linked["date"] <= window["latest"] or any(
             not linked["date"] <= cite["asof"] <= comparison["date"] for cite in citations):
         raise ValueError("Citation falls outside the supported date interval")
     transition_evidence = [list(row) for row in original.section(*review["original"]["transition"])]
@@ -233,10 +301,19 @@ def audit(root, ndl, review, *, offline):
                   r["ndl_event"]["related_ndl_id"] == row["ndl_id"]]
         date_text = event["promulgated"].replace("-", "")
         number_text = re.search(r"法律第(\d+)号$", law_number_key(event["announcement"]))
+        relation = None
         if not number_text or not row["url"].endswith(date_text + f"{int(number_text[1]):03d}.htm"):
-            raise ValueError("Amendment House publication number or date differs")
-        documents[row["ndl_id"]] = house_document(root, row["url"], expected=row["sha256"], offline=offline,
-                                                   expanded_layout=True)
+            route, relation = get_json(root, "detail/relationUrl", {"lawId": row["ndl_id"]}, offline=offline)
+            expected = HOUSE_PATH.fullmatch(row["url"])
+            links = [HOUSE_PATH.fullmatch(r["disp_uri"]) for r in route["relation_url_law_list"]
+                     if r["site_nm"] == HOUSE_SITE and r["disp_uri"]]
+            if expected is None or not any(link and link[1] == expected[1] for link in links):
+                raise ValueError("Amendment House publication number or date differs")
+        document, source = house_document(root, row["url"], expected=row["sha256"], offline=offline,
+                                          expanded_layout=True)
+        if relation is not None:
+            source["ndl_link"] = relation
+        documents[row["ndl_id"]] = document, source
     watched = sorted({int(cite["address"][0]) for cite in citations})
     if set(watched) != {int(key) for key in review["articles"]}:
         raise ValueError("Reviewed article set differs from historical citations")
@@ -252,7 +329,8 @@ def audit(root, ndl, review, *, offline):
         if text_matrix(base) != text_matrix(after[article]):
             raise ValueError(f"Enacted text differs from comparison for Article {article}")
         articles[str(article)] = {"original": base, "comparison": after[article], "division": paths[article]}
-    scoped_reviews = review_amendments(review, catalogue, inventory, documents, watched, [paths[a] for a in watched])
+    scoped_reviews = review_amendments(review, catalogue, inventory, documents, watched,
+                                      [paths[a] for a in watched], historical_title)
     results = []
     for cite in citations:
         article, paragraph, item = cite["address"]
@@ -262,12 +340,22 @@ def audit(root, ndl, review, *, offline):
             raise ValueError("Source cites an address outside the compared article")
         results.append({"citation": cite, "units": units, "status": "article-text-stable-under-reviewed-inventory"})
 
-    return {"law": law, "comparison_xml": comparison, "citation_sources": citation_sources,
+    report = {"law": law, "comparison_xml": comparison, "citation_sources": citation_sources,
             "original_publication": original_source, "inventory": inventory,
             "publications": {key: media for key, (_, media) in documents.items()},
             "commencement": {"source": linked, "clause": statement, "window": window},
             "transition": transition_evidence, "articles": articles, "scoped_reviews": scoped_reviews,
             "results": results, "legal_applicability": "unverified"}
+    if "historical_title" in review:
+        report["titles"] = {"historical": historical_title, "indexed": catalogue["title"],
+                            "law_number": review["law_number"], "ndl_id": catalogue["ndl_id"]}
+        if "title_amendment" in review:
+            report["titles"]["amendment"] = title_witness(root, review["title_amendment"], catalogue, historical_title,
+                                                        review["law_number"], comparison["date"], offline=offline)
+    if "annex_comparisons" in review:
+        report["publication_observations"] = [annex_observation(recipe, scoped_reviews, comparison, sentences)
+                                              for recipe in review["annex_comparisons"]]
+    return report
 
 
 def generate(report):

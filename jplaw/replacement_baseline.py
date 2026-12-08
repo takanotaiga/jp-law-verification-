@@ -83,7 +83,10 @@ def region(document, spec, event, target_title, target_number):
         raise ValueError("Incomplete amendment block")
     following = document.paragraphs[last] if spec["stop"] else None
     if following and not NEXT_HEADING.fullmatch(printed(following[1])):
-        raise ValueError("Amendment block ends inside an instruction")
+        heading = printed(following[1])
+        if not (re.fullmatch(r"[CD]B\d+", following[0] or "") and re.fullmatch(r"（[^（）]+）", heading)
+                and heading == spec.get("reviewed_following_heading")):
+            raise ValueError("Amendment block ends inside an instruction")
     block = [(anchor, printed(raw)) for anchor, raw in document.paragraphs[first:last]]
     supplemental = any(printed(t) == "附　則" for _, t in document.paragraphs[:first])
     clause = supplemental, spec["clause"]

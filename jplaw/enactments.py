@@ -33,6 +33,10 @@ class EnactedLaw(HTMLParser):
         self.anchor = None
         self.paragraph = None
         self.paragraphs = []
+        self.paragraph_cells = []
+        self.tables = []
+        self.table_count = 0
+        self.current_cell = None
         self.expanded_layout = expanded_layout
         self.paragraph_classes = HOUSE_PARAGRAPH_CLASSES if expanded_layout else CURRENT_PARAGRAPH_CLASSES
         self.main_depth = 0
@@ -47,11 +51,22 @@ class EnactedLaw(HTMLParser):
             self.main_depth += 1
         elif tag == "a" and "name" in attrs:
             self.anchor = attrs["name"]
+        elif tag == "table":
+            self.table_count += 1
+            self.tables.append([self.table_count, 0, 0, False])
+        elif tag == "tr" and self.tables:
+            self.tables[-1][1] += 1
+            self.tables[-1][2:] = [0, False]
+        elif tag in {"td", "th"} and self.tables:
+            self.tables[-1][2] += 1
+            self.tables[-1][3] = True
         elif tag == "p":
             self.handle_endtag("p")
             legacy_alignment = self.expanded_layout and self.main_depth and attrs.get("align") == "justify"
             if attrs.get("class") in self.paragraph_classes or legacy_alignment:
                 self.paragraph = []
+                if self.tables and all(self.tables[-1]):
+                    self.current_cell = tuple(self.tables[-1][:3])
 
     def handle_data(self, data):
         if self.in_title:
@@ -64,12 +79,18 @@ class EnactedLaw(HTMLParser):
             self.in_title = False
         elif tag == "div" and self.main_depth:
             self.main_depth -= 1
+        elif tag == "table" and self.tables:
+            self.tables.pop()
+        elif tag in {"td", "th", "tr"} and self.tables:
+            self.tables[-1][3] = False
         elif tag == "p" and self.paragraph is not None:
             text = "".join(self.paragraph).strip()
             if text:
                 self.paragraphs.append((self.anchor, text))
+                self.paragraph_cells.append(self.current_cell)
             self.paragraph = None
             self.anchor = None
+            self.current_cell = None
 
     def at(self, anchor):
         positions = [index for index, (key, _) in enumerate(self.paragraphs) if key == anchor]

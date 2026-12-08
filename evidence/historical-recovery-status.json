@@ -1,0 +1,1776 @@
+{
+  "cohort_count": 61,
+  "inputs": {
+    "historical-civil-rehabilitation-replay.json": "e6e86b19d6e34e7b589bc5102ee6ca9c4f6a34156ea46f84cd52cc0802ee996d",
+    "historical-company-act-replay.json": "b9274451b43614b39f8aa1b4be8f17d22007e90673730235cff4a6c079dcb22d",
+    "historical-digital-procedures-replay.json": "7c585f63f3b8c744dc6f50871679014061c3c7569e0eb56bd6d43f2010090326",
+    "historical-ndl-index-gaps.json": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df",
+    "historical-postal-replay.json": "a2136aefc21a643c220ad3ce6ebac713e233040b3dc09ee70dab9c5719c027af",
+    "historical-real-property-replay.json": "c6bd66995a0c6f853aab4d33cba58dff7034df20864774868d22b5ea84d31e36",
+    "historical-secured-bonds-comparison.json": "7e01c866db768ef872133c99d0b2739e1b76cfcc1fc47ed11e51fa9b8e2787aa",
+    "historical-trust-and-corporations-replay.json": "eb5e829d7685e48813222696d384dd9b7ce5fb74d0339118d53925fd56e151be"
+  },
+  "reconstructed": 19,
+  "records": [
+    {
+      "citation": {
+        "address": [
+          "348",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "129AC0000000089"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治二十九年法律第八十九号）第三百四十八条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          3,
+          24
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "129AC0000000089",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "民法"
+    },
+    {
+      "citation": {
+        "address": [
+          "374",
+          "",
+          ""
+        ],
+        "asof": "2009-01-05",
+        "law_candidates": [
+          "129AC0000000089"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[23]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治二十九年法律第八十九号）第三百七十四条",
+        "revision": "138AC0000000053_20090105_416AC0000000088",
+        "source_sha256": "1e2ca47cb5dfe2f5ba897ac603456b221b3060e00d8cd3fba13d6fcaaba505d1",
+        "span": [
+          3,
+          24
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "129AC0000000089",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "民法"
+    },
+    {
+      "citation": {
+        "address": [
+          "423",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "129AC0000000089"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治二十九年法律第八十九号）第四百二十三条",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          3,
+          24
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "129AC0000000089",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "民法"
+    },
+    {
+      "citation": {
+        "address": [
+          "515",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "132AC0000000048"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治三十二年法律第四十八号）第五百十五条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          67,
+          87
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "132AC0000000048",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "商法"
+    },
+    {
+      "citation": {
+        "address": [
+          "2",
+          "1",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "138AC0000000052"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[1]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "quote": "明治三十八年法律第五十二号）第二条第一項",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          9,
+          29
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-secured-bonds-comparison.json",
+      "law": "138AC0000000052",
+      "legal_applicability": "unverified",
+      "text_status": "article-reconstructed-under-reviewed-inventory",
+      "title": "担保付社債信託法"
+    },
+    {
+      "citation": {
+        "address": [
+          "4_2",
+          "",
+          ""
+        ],
+        "asof": "2007-09-02",
+        "law_candidates": [
+          "140AC0000000045"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治四十年法律第四十五号）第四条の二",
+        "revision": "117DF1000000032_20070902_419AC0000000038",
+        "source_sha256": "9a5fdc8585486e172db060fb358dcd642070cae0f1fc1f3d4bc66fe3170485e4",
+        "span": [
+          14,
+          32
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "140AC0000000045",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "刑法"
+    },
+    {
+      "citation": {
+        "address": [
+          "2",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "140AC0000000045"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治四十年法律第四十五号）第二条",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          46,
+          62
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "140AC0000000045",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "刑法"
+    },
+    {
+      "citation": {
+        "address": [
+          "2",
+          "9",
+          "1"
+        ],
+        "asof": "2010-04-01",
+        "law_candidates": [
+          "322AC0000000067"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十二年法律第六十七号）第二条第九項第一号",
+        "revision": "130AC0000000029_20100401_422AC0000000020",
+        "source_sha256": "6822d1fae8bd09000e6408eb222f8506f91d4e11a5188b45b048a86216009630",
+        "span": [
+          47,
+          70
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "322AC0000000067",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "地方自治法"
+    },
+    {
+      "citation": {
+        "address": [
+          "252_19",
+          "1",
+          ""
+        ],
+        "asof": "2016-04-01",
+        "law_candidates": [
+          "322AC0000000067"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[4]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十二年法律第六十七号）第二百五十二条の十九第一項",
+        "revision": "132AC0000000048_20160401_426AC0000000042",
+        "source_sha256": "83d8da010462f1aa911763caf5ab8eabda1aedb5e856fa459176b344f3cfbddb",
+        "span": [
+          72,
+          99
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "322AC0000000067",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "地方自治法"
+    },
+    {
+      "citation": {
+        "address": [
+          "252_19",
+          "1",
+          ""
+        ],
+        "asof": "2015-04-01",
+        "law_candidates": [
+          "322AC0000000067"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十二年法律第六十七号）第二百五十二条の十九第一項",
+        "revision": "210AC0000000057_20150401_426AC0000000051",
+        "source_sha256": "c8df7f454c7445f9fc6797ca2e6e9349606eb733e7b09b1d62f738f52e27f1e5",
+        "span": [
+          24,
+          51
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "322AC0000000067",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "地方自治法"
+    },
+    {
+      "citation": {
+        "address": [
+          "10",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "322AC0000000132"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[8]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十二年法律第百三十二号）第十条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          8,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "322AC0000000132",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "農業協同組合法"
+    },
+    {
+      "citation": {
+        "address": [
+          "114",
+          "",
+          ""
+        ],
+        "asof": "2016-04-01",
+        "law_candidates": [
+          "322IO0000000165"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十二年勅令第百六十五号）第百十四条",
+        "revision": "132M10001000024_20160401_428M60000800024",
+        "source_sha256": "040f56a69d252e5861eedd2407b4a51a744c00281cfd13db97ef195042dd363b",
+        "span": [
+          49,
+          69
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "322IO0000000165",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "予算決算及び会計令"
+    },
+    {
+      "citation": {
+        "address": [
+          "114",
+          "",
+          ""
+        ],
+        "asof": "2016-04-01",
+        "law_candidates": [
+          "322IO0000000165"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十二年勅令第百六十五号）第百十四条",
+        "revision": "132M10001000024_20160401_428M60000800025",
+        "source_sha256": "81d5de5c4ab37ad833887f9107fb540c4c1062ce31693037cafb2e76106efd9e",
+        "span": [
+          49,
+          69
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "322IO0000000165",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "予算決算及び会計令"
+    },
+    {
+      "citation": {
+        "address": [
+          "8",
+          "",
+          ""
+        ],
+        "asof": "2013-01-01",
+        "law_candidates": [
+          "323AC0000000120"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十三年法律第百二十号）第八条",
+        "revision": "141AC0000000053_20130101_423AC0000000053",
+        "source_sha256": "a29f232427c0c49f5a34485e3e2f53530753acc5aa07a52e90488915fd1886b1",
+        "span": [
+          58,
+          75
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "323AC0000000120",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "国家行政組織法"
+    },
+    {
+      "citation": {
+        "address": [
+          "54_5",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "323AC0000000205"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "quote": "昭和二十三年法律第二百五号）第五十四条の五",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          4,
+          25
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "323AC0000000205",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "医療法"
+    },
+    {
+      "citation": {
+        "address": [
+          "9_8",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "324AC0000000181"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十四年法律第百八十一号）第九条の八",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          11,
+          31
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "324AC0000000181",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "中小企業等協同組合法"
+    },
+    {
+      "citation": {
+        "address": [
+          "1",
+          "1",
+          "14"
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "325AC0000000226"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百二十六号）第一条第一項第十四号",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          80,
+          106
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "325AC0000000226",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "地方税法"
+    },
+    {
+      "citation": {
+        "address": [
+          "1_2",
+          "",
+          ""
+        ],
+        "asof": "2004-07-01",
+        "law_candidates": [
+          "325M50000040031"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十五年大蔵省令第三十一号）第一条の二",
+        "revision": "205M10000040030_20040701_416M60000040048",
+        "source_sha256": "61d3bfba6debd113a70a0a5260bd176de1fbc615d2a8c04a20188749e684e557",
+        "span": [
+          36,
+          57
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "325M50000040031",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "日本銀行の公庫預託金取扱規程"
+    },
+    {
+      "citation": {
+        "address": [
+          "139_8",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "326AC0100000198"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[3]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "quote": "昭和二十六年法律第百九十八号）第百三十九条の八",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          17,
+          40
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "326AC0100000198",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "投資信託及び投資法人に関する法律"
+    },
+    {
+      "citation": {
+        "address": [
+          "53",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "326AC1000000238"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十六年法律第二百三十八号）第五十三条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          6,
+          27
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "326AC1000000238",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "信用金庫法"
+    },
+    {
+      "citation": {
+        "address": [
+          "6",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "327AC0000000187"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十七年法律第百八十七号）第六条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          8,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "327AC0000000187",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "長期信用銀行法"
+    },
+    {
+      "citation": {
+        "address": [
+          "58_2",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "328AC0100000227"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[7]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十八年法律第二百二十七号）第五十八条の二",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          6,
+          29
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "328AC0100000227",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "労働金庫法"
+    },
+    {
+      "citation": {
+        "address": [
+          "29",
+          "",
+          ""
+        ],
+        "asof": "2016-12-16",
+        "law_candidates": [
+          "334AC0000000127"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[23]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和三十四年法律第百二十七号）第二十九条",
+        "revision": "334AC0000000121_20161216_428AC0000000108",
+        "source_sha256": "3b85ff4f5c8c19517e5142f6a2a5523ecc938756fea956ce32304cefe312a48d",
+        "span": [
+          639,
+          659
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "334AC0000000127",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "商標法"
+    },
+    {
+      "citation": {
+        "address": [
+          "2",
+          "2",
+          ""
+        ],
+        "asof": "2016-04-01",
+        "law_candidates": [
+          "338M50000800041"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和三十八年運輸省令第四十一号）第二条第二項",
+        "revision": "132M10001000024_20160401_428M60000800024",
+        "source_sha256": "040f56a69d252e5861eedd2407b4a51a744c00281cfd13db97ef195042dd363b",
+        "span": [
+          98,
+          120
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "338M50000800041",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "船舶安全法施行規則"
+    },
+    {
+      "citation": {
+        "address": [
+          "2",
+          "2",
+          ""
+        ],
+        "asof": "2016-04-01",
+        "law_candidates": [
+          "338M50000800041"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和三十八年運輸省令第四十一号）第二条第二項",
+        "revision": "132M10001000024_20160401_428M60000800025",
+        "source_sha256": "81d5de5c4ab37ad833887f9107fb540c4c1062ce31693037cafb2e76106efd9e",
+        "span": [
+          98,
+          120
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "338M50000800041",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "船舶安全法施行規則"
+    },
+    {
+      "citation": {
+        "address": [
+          "156",
+          "1",
+          ""
+        ],
+        "asof": "2005-04-01",
+        "law_candidates": [
+          "354AC0000000004"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和五十四年法律第四号）第百五十六条第一項",
+        "revision": "126IO0000000261_20050401_416CO0000000419",
+        "source_sha256": "d5334a1879d566aed020eb18c3a1f1c114d04dc94c47215b64af30f6ab1bbf81",
+        "span": [
+          6,
+          27
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "354AC0000000004",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "民事執行法"
+    },
+    {
+      "citation": {
+        "address": [
+          "82",
+          "",
+          ""
+        ],
+        "asof": "2011-06-30",
+        "law_candidates": [
+          "354AC0000000004"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[57]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和五十四年法律第四号）第八十二条",
+        "revision": "138AC0000000054_20110630_422AC0000000065",
+        "source_sha256": "7c9aaf7484aca40ee112456b9754c4c714687aea26be0c4ecb3606fcc58d6645",
+        "span": [
+          6,
+          23
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "354AC0000000004",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "民事執行法"
+    },
+    {
+      "citation": {
+        "address": [
+          "10",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "356AC0000000059"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和五十六年法律第五十九号）第十条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          4,
+          21
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "356AC0000000059",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "銀行法"
+    },
+    {
+      "citation": {
+        "address": [
+          "2",
+          "14",
+          ""
+        ],
+        "asof": "2012-10-01",
+        "law_candidates": [
+          "356AC0000000059"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和五十六年法律第五十九号）第二条第十四項",
+        "revision": "205M10000040032_20121001_424M60000040056",
+        "source_sha256": "c544daf0984e6456b850362444e6881278793c57f9314ef1ee510f0c27336cb8",
+        "span": [
+          158,
+          179
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "356AC0000000059",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "銀行法"
+    },
+    {
+      "citation": {
+        "address": [
+          "3",
+          "1",
+          ""
+        ],
+        "asof": "2009-01-05",
+        "law_candidates": [
+          "361AC0000000092"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[29]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和六十一年法律第九十二号）第三条第一項",
+        "revision": "138AC0000000053_20090105_416AC0000000088",
+        "source_sha256": "1e2ca47cb5dfe2f5ba897ac603456b221b3060e00d8cd3fba13d6fcaaba505d1",
+        "span": [
+          6,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "361AC0000000092",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "鉄道事業法"
+    },
+    {
+      "citation": {
+        "address": [
+          "62",
+          "1",
+          ""
+        ],
+        "asof": "2014-04-01",
+        "law_candidates": [
+          "361AC0000000092"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[25]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和六十一年法律第九十二号）第六十二条第一項",
+        "revision": "138M10001000037_20140401_426M60000800044",
+        "source_sha256": "4b4a5a78ea7408b38c6ab990173cc0c0f0b95a7502d10ce0da062e879a8ef8ac",
+        "span": [
+          35,
+          57
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "361AC0000000092",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "鉄道事業法"
+    },
+    {
+      "citation": {
+        "address": [
+          "18_2",
+          "",
+          ""
+        ],
+        "asof": "2006-10-01",
+        "law_candidates": [
+          "361AC0000000092"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[27]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和六十一年法律第九十二号）第十八条の二",
+        "revision": "210AC0000000076_20061001_418AC0000000019",
+        "source_sha256": "41765f63496d3fbb1931b164c465572b44f02e9f5669ce417875dda738111c97",
+        "span": [
+          6,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "361AC0000000092",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "鉄道事業法"
+    },
+    {
+      "citation": {
+        "address": [
+          "47",
+          "2",
+          ""
+        ],
+        "asof": "2009-04-01",
+        "law_candidates": [
+          "363AC0000000108"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和六十三年法律第百八号）第四十七条第二項",
+        "revision": "133IO0000000052_20090401_421CO0000000107",
+        "source_sha256": "e1820d74c3a05124a17c4e28d2e3760267930a6e8582404ae13098e80db45ce0",
+        "span": [
+          5,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "363AC0000000108",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "消費税法"
+    },
+    {
+      "citation": {
+        "address": [
+          "56",
+          "",
+          ""
+        ],
+        "asof": "2009-01-05",
+        "law_candidates": [
+          "401AC0000000091"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成元年法律第九十一号）第五十六条",
+        "revision": "211AC0000000062_20090105_416AC0000000088",
+        "source_sha256": "313754362a02544f8f6bea8136223e2f613a34c72410c757df24585b81ef82ca",
+        "span": [
+          23,
+          40
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "401AC0000000091",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "民事保全法"
+    },
+    {
+      "citation": {
+        "address": [
+          "97",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "407AC0000000105"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成七年法律第百五号）第九十七条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          5,
+          21
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "407AC0000000105",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "保険業法"
+    },
+    {
+      "citation": {
+        "address": [
+          "2",
+          "5",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "407AC0000000105"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "quote": "平成七年法律第百五号）第二条第五項",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          16,
+          33
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "407AC0000000105",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "保険業法"
+    },
+    {
+      "citation": {
+        "address": [
+          "10",
+          "2",
+          ""
+        ],
+        "asof": "2011-06-30",
+        "law_candidates": [
+          "408AC0000000109"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[55]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成八年法律第百九号）第十条第二項",
+        "revision": "138AC0000000054_20110630_422AC0000000065",
+        "source_sha256": "7c9aaf7484aca40ee112456b9754c4c714687aea26be0c4ecb3606fcc58d6645",
+        "span": [
+          6,
+          23
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "408AC0000000109",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "民事訴訟法"
+    },
+    {
+      "citation": {
+        "address": [
+          "126",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "410AC0000000105"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[5]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "quote": "平成十年法律第百五号）第百二十六条",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          13,
+          30
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "410AC0000000105",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "資産の流動化に関する法律"
+    },
+    {
+      "citation": {
+        "address": [
+          "239",
+          "1",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "411AC0000000225"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[1]/Article[5]/Paragraph[1]/Item[10]/Subitem1[2]/Subitem1Sentence[1]/Column[1]/Sentence[1]",
+        "quote": "平成十一年法律第二百二十五号）第二百三十九条第一項",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          6,
+          31
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-civil-rehabilitation-replay.json",
+      "law": "411AC0000000225",
+      "legal_applicability": "unverified",
+      "text_status": "paragraph-slice-reconstructed",
+      "title": "民事再生法"
+    },
+    {
+      "citation": {
+        "address": [
+          "278",
+          "1",
+          ""
+        ],
+        "asof": "2009-01-05",
+        "law_candidates": [
+          "413AC0000000075"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十三年法律第七十五号）第二百七十八条第一項",
+        "revision": "138AC0000000053_20090105_416AC0000000088",
+        "source_sha256": "1e2ca47cb5dfe2f5ba897ac603456b221b3060e00d8cd3fba13d6fcaaba505d1",
+        "span": [
+          78,
+          101
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "413AC0000000075",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "社債、株式等の振替に関する法律"
+    },
+    {
+      "citation": {
+        "address": [
+          "54",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "413AC0000000093"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成十三年法律第九十三号）第五十四条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          8,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "413AC0000000093",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "農林中央金庫法"
+    },
+    {
+      "citation": {
+        "address": [
+          "2",
+          "3",
+          ""
+        ],
+        "asof": "2012-10-01",
+        "law_candidates": [
+          "414AC0000000099"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[9]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十四年法律第九十九号）第二条第三項",
+        "revision": "132AC0000000095_20121001_424AC0000000030",
+        "source_sha256": "85483b427c16616278464d03fde017fa35d0206b010e2d5775b28578224c8239",
+        "span": [
+          32,
+          51
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-postal-replay.json",
+      "law": "414AC0000000099",
+      "legal_applicability": "unverified",
+      "text_status": "article-slice-reconstructed-from-reviewed-enactments",
+      "title": "民間事業者による信書の送達に関する法律"
+    },
+    {
+      "citation": {
+        "address": [
+          "2",
+          "6",
+          ""
+        ],
+        "asof": "2009-04-01",
+        "law_candidates": [
+          "414AC0000000099"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十四年法律第九十九号）第二条第六項",
+        "revision": "133IO0000000052_20090401_421CO0000000107",
+        "source_sha256": "e1820d74c3a05124a17c4e28d2e3760267930a6e8582404ae13098e80db45ce0",
+        "span": [
+          57,
+          76
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-postal-replay.json",
+      "law": "414AC0000000099",
+      "legal_applicability": "unverified",
+      "text_status": "article-slice-reconstructed-from-reviewed-enactments",
+      "title": "民間事業者による信書の送達に関する法律"
+    },
+    {
+      "citation": {
+        "address": [
+          "2",
+          "6",
+          ""
+        ],
+        "asof": "2012-10-01",
+        "law_candidates": [
+          "414AC0000000099"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十四年法律第九十九号）第二条第六項",
+        "revision": "205M10000040032_20121001_424M60000040056",
+        "source_sha256": "c544daf0984e6456b850362444e6881278793c57f9314ef1ee510f0c27336cb8",
+        "span": [
+          24,
+          43
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-postal-replay.json",
+      "law": "414AC0000000099",
+      "legal_applicability": "unverified",
+      "text_status": "article-slice-reconstructed-from-reviewed-enactments",
+      "title": "民間事業者による信書の送達に関する法律"
+    },
+    {
+      "citation": {
+        "address": [
+          "2",
+          "3",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "414AC0000000099"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[2]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十四年法律第九十九号）第二条第三項",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          80,
+          99
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-postal-replay.json",
+      "law": "414AC0000000099",
+      "legal_applicability": "unverified",
+      "text_status": "article-slice-reconstructed-from-reviewed-enactments",
+      "title": "民間事業者による信書の送達に関する法律"
+    },
+    {
+      "citation": {
+        "address": [
+          "3",
+          "1",
+          ""
+        ],
+        "asof": "2016-04-01",
+        "law_candidates": [
+          "414AC0000000151"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[2]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+        "quote": "平成十四年法律第百五十一号）第三条第一項",
+        "revision": "132M10001000024_20160401_428M60000800024",
+        "source_sha256": "040f56a69d252e5861eedd2407b4a51a744c00281cfd13db97ef195042dd363b",
+        "span": [
+          31,
+          51
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-digital-procedures-replay.json",
+      "law": "414AC0000000151",
+      "legal_applicability": "unverified",
+      "text_status": "article-text-stable-under-reviewed-inventory",
+      "title": "情報通信技術を活用した行政の推進等に関する法律"
+    },
+    {
+      "citation": {
+        "address": [
+          "3",
+          "1",
+          ""
+        ],
+        "asof": "2016-04-01",
+        "law_candidates": [
+          "414AC0000000151"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[2]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+        "quote": "平成十四年法律第百五十一号）第三条第一項",
+        "revision": "132M10001000024_20160401_428M60000800025",
+        "source_sha256": "81d5de5c4ab37ad833887f9107fb540c4c1062ce31693037cafb2e76106efd9e",
+        "span": [
+          31,
+          51
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-digital-procedures-replay.json",
+      "law": "414AC0000000151",
+      "legal_applicability": "unverified",
+      "text_status": "article-text-stable-under-reviewed-inventory",
+      "title": "情報通信技術を活用した行政の推進等に関する法律"
+    },
+    {
+      "citation": {
+        "address": [
+          "3",
+          "1",
+          ""
+        ],
+        "asof": "2004-03-31",
+        "law_candidates": [
+          "414AC0000000151"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十四年法律第百五十一号）第三条第一項",
+        "revision": "203M10001000011_20040331_416M60000400047",
+        "source_sha256": "d516cd57a56e2b5654fc4bab98cbc975fd1952241e290584daadc903794095a4",
+        "span": [
+          26,
+          46
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-digital-procedures-replay.json",
+      "law": "414AC0000000151",
+      "legal_applicability": "unverified",
+      "text_status": "article-text-stable-under-reviewed-inventory",
+      "title": "情報通信技術を活用した行政の推進等に関する法律"
+    },
+    {
+      "citation": {
+        "address": [
+          "83",
+          "1",
+          "1"
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "416AC0000000123"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十六年法律第百二十三号）第八十三条第一項第一号",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          29,
+          54
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-real-property-replay.json",
+      "law": "416AC0000000123",
+      "legal_applicability": "unverified",
+      "text_status": "article-slice-reconstructed",
+      "title": "不動産登記法"
+    },
+    {
+      "citation": {
+        "address": [
+          "59",
+          "",
+          ""
+        ],
+        "asof": "2011-06-30",
+        "law_candidates": [
+          "416AC0000000123"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十六年法律第百二十三号）第五十九条",
+        "revision": "138AC0000000054_20110630_422AC0000000065",
+        "source_sha256": "7c9aaf7484aca40ee112456b9754c4c714687aea26be0c4ecb3606fcc58d6645",
+        "span": [
+          42,
+          61
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-real-property-replay.json",
+      "law": "416AC0000000123",
+      "legal_applicability": "unverified",
+      "text_status": "article-slice-reconstructed",
+      "title": "不動産登記法"
+    },
+    {
+      "citation": {
+        "address": [
+          "3",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "416AC0000000154"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十六年法律第百五十四号）第三条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          103,
+          120
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "416AC0000000154",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "信託業法"
+    },
+    {
+      "citation": {
+        "address": [
+          "702",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "417AC0000000086"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十七年法律第八十六号）第七百二条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          13,
+          31
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-company-act-replay.json",
+      "law": "417AC0000000086",
+      "legal_applicability": "unverified",
+      "text_status": "article-text-stable-under-reviewed-inventory",
+      "title": "会社法"
+    },
+    {
+      "citation": {
+        "address": [
+          "939",
+          "",
+          ""
+        ],
+        "asof": "2014-04-01",
+        "law_candidates": [
+          "417AC0000000086"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十七年法律第八十六号）第九百三十九条",
+        "revision": "138M10001000037_20140401_426M60000800044",
+        "source_sha256": "4b4a5a78ea7408b38c6ab990173cc0c0f0b95a7502d10ce0da062e879a8ef8ac",
+        "span": [
+          39,
+          59
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-company-act-replay.json",
+      "law": "417AC0000000086",
+      "legal_applicability": "unverified",
+      "text_status": "article-text-stable-under-reviewed-inventory",
+      "title": "会社法"
+    },
+    {
+      "citation": {
+        "address": [
+          "30",
+          "1",
+          ""
+        ],
+        "asof": "2013-01-01",
+        "law_candidates": [
+          "417AC0000000086"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成十七年法律第八十六号）第三十条第一項",
+        "revision": "141AC0000000053_20130101_423AC0000000053",
+        "source_sha256": "a29f232427c0c49f5a34485e3e2f53530753acc5aa07a52e90488915fd1886b1",
+        "span": [
+          4,
+          24
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-company-act-replay.json",
+      "law": "417AC0000000086",
+      "legal_applicability": "unverified",
+      "text_status": "article-text-stable-under-reviewed-inventory",
+      "title": "会社法"
+    },
+    {
+      "citation": {
+        "address": [
+          "879",
+          "3",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "417AC0000000086"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十七年法律第八十六号）第八百七十九条第三項",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          89,
+          112
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-company-act-replay.json",
+      "law": "417AC0000000086",
+      "legal_applicability": "unverified",
+      "text_status": "article-text-stable-under-reviewed-inventory",
+      "title": "会社法"
+    },
+    {
+      "citation": {
+        "address": [
+          "94",
+          "",
+          ""
+        ],
+        "asof": "2012-10-01",
+        "law_candidates": [
+          "417AC0000000097"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十七年法律第九十七号）第九十四条",
+        "revision": "205M10000040032_20121001_424M60000040056",
+        "source_sha256": "c544daf0984e6456b850362444e6881278793c57f9314ef1ee510f0c27336cb8",
+        "span": [
+          36,
+          54
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "417AC0000000097",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "郵政民営化法"
+    },
+    {
+      "citation": {
+        "address": [
+          "13",
+          "",
+          ""
+        ],
+        "asof": "2013-01-01",
+        "law_candidates": [
+          "418AC0000000048"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成十八年法律第四十八号）第十三条",
+        "revision": "141AC0000000053_20130101_423AC0000000053",
+        "source_sha256": "a29f232427c0c49f5a34485e3e2f53530753acc5aa07a52e90488915fd1886b1",
+        "span": [
+          53,
+          70
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-trust-and-corporations-replay.json",
+      "law": "418AC0000000048",
+      "legal_applicability": "unverified",
+      "text_status": "article-slice-reconstructed",
+      "title": "一般社団法人及び一般財団法人に関する法律"
+    },
+    {
+      "citation": {
+        "address": [
+          "54",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "418AC0000000108"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十八年法律第百八号）第五十四条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          10,
+          27
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-trust-and-corporations-replay.json",
+      "law": "418AC0000000108",
+      "legal_applicability": "unverified",
+      "text_status": "article-slice-reconstructed",
+      "title": "信託法"
+    },
+    {
+      "citation": {
+        "address": [
+          "258",
+          "1",
+          ""
+        ],
+        "asof": "2009-01-05",
+        "law_candidates": [
+          "418AC0000000108"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十八年法律第百八号）第二百五十八条第一項",
+        "revision": "211AC0000000062_20090105_416AC0000000088",
+        "source_sha256": "313754362a02544f8f6bea8136223e2f613a34c72410c757df24585b81ef82ca",
+        "span": [
+          4,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-trust-and-corporations-replay.json",
+      "law": "418AC0000000108",
+      "legal_applicability": "unverified",
+      "text_status": "article-slice-reconstructed",
+      "title": "信託法"
+    },
+    {
+      "citation": {
+        "address": [
+          "2",
+          "9",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "418AC0000000108"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[11]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十八年法律第百八号）第二条第九項",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          126,
+          144
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "evidence": "historical-trust-and-corporations-replay.json",
+      "law": "418AC0000000108",
+      "legal_applicability": "unverified",
+      "text_status": "article-slice-reconstructed",
+      "title": "信託法"
+    },
+    {
+      "citation": {
+        "address": [
+          "21",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "419AC0000000074"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成十九年法律第七十四号）第二十一条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          14,
+          32
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "419AC0000000074",
+      "legal_applicability": "unverified",
+      "text_status": "unverified",
+      "title": "株式会社商工組合中央金庫法"
+    }
+  ],
+  "unverified": 42,
+  "unverified_by_law": {
+    "129AC0000000089": 3,
+    "132AC0000000048": 1,
+    "140AC0000000045": 2,
+    "322AC0000000067": 3,
+    "322AC0000000132": 1,
+    "322IO0000000165": 2,
+    "323AC0000000120": 1,
+    "323AC0000000205": 1,
+    "324AC0000000181": 1,
+    "325AC0000000226": 1,
+    "325M50000040031": 1,
+    "326AC0100000198": 1,
+    "326AC1000000238": 1,
+    "327AC0000000187": 1,
+    "328AC0100000227": 1,
+    "334AC0000000127": 1,
+    "338M50000800041": 2,
+    "354AC0000000004": 2,
+    "356AC0000000059": 2,
+    "361AC0000000092": 3,
+    "363AC0000000108": 1,
+    "401AC0000000091": 1,
+    "407AC0000000105": 2,
+    "408AC0000000109": 1,
+    "410AC0000000105": 1,
+    "413AC0000000075": 1,
+    "413AC0000000093": 1,
+    "416AC0000000154": 1,
+    "417AC0000000097": 1,
+    "419AC0000000074": 1
+  }
+}

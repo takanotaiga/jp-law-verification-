@@ -1,0 +1,149 @@
+{
+  "activity_rates_yen": {
+    "fullCalendarYearHydrology": [
+      5100,
+      2600
+    ],
+    "initialVesselRegistration": [
+      20100,
+      19900
+    ],
+    "shorterHydrologyPeriod": [
+      2550,
+      1300
+    ]
+  },
+  "assumptions": [
+    "edition identity and activity are established independently",
+    "former Article 3(1), its exclusions and implementing rules govern the electronic route",
+    "hydrology concerns one measurement location or station and one documented period",
+    "hydrology paragraph 3 applies independently to the rates under paragraphs 1 and 2"
+  ],
+  "evaluation": {
+    "oracle": "independently-transcribed-public-fee-table",
+    "worlds": 243
+  },
+  "historical_sha256": "7c585f63f3b8c744dc6f50871679014061c3c7569e0eb56bd6d43f2010090326",
+  "schedule_exclusion": {
+    "case_level_schedule_coverage": "unverified",
+    "egov": {
+      "amendment": "平成二十六年法律第七十四号",
+      "archive": "api/historical-text/414AC0000000151_20161101_426AC0000000074.xml",
+      "date": "2016-11-01",
+      "law_number": "平成十四年法律第百五十一号",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "414AC0000000151_20161101_426AC0000000074",
+      "sha256": "79b78a0aed1b114395278b8564b96f42ee1dd5bf24810fe50498e900e37cc37d",
+      "text": "別表の上欄に掲げる法律の同表の中欄に掲げる規定に基づく手続等については、それぞれ同表の下欄に定めるこの法律の規定は、適用しない。",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000151_20161101_426AC0000000074?response_format=xml"
+    },
+    "house": {
+      "anchor": "CA00041",
+      "archive": "ndl/house-enactments/f493a6def92a8c6c5642b622210c4e9a93b8b699435c22c830fed65e0a6925bd.html",
+      "bytes": 33100,
+      "page_title": "行政手続等における情報通信の技術の利用に関する法律",
+      "sha256": "1dc7228c714b89964abb50c2d43da3b25b236d4e45a12c1ddf1766f8bc9a991c",
+      "text": "第七条　別表の上欄に掲げる法律の同表の中欄に掲げる規定に基づく手続等については、それぞれ同表の下欄に定めるこの法律の規定は、適用しない。",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15520021213151.htm"
+    }
+  },
+  "sources": {
+    "hydrology": {
+      "citation_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "citation_text": "行政手続等における情報通信の技術の利用に関する法律（平成十四年法律第百五十一号）第三条第一項ノ規定ニ依リ同項ニ規定スル電子情報処理組織ヲ使用シテ前条ノ申請ヲ為ス場合ニ於ケル第一項ノ規定ノ適用ニ付テハ同項中「五千百円」トアルハ「二千六百円」ト、「二千五百五十円」トアルハ「千三百円」トス",
+      "context": {
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "調査図表類ノ交付ヲ申請セムトスル者ハ第一号書式ノ申請書ヲ差出スヘシ",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[1]/List[1]/ListSentence[1]/Sentence[1]": "流量ニ関スル調査図表類",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[1]/List[2]/ListSentence[1]/Sentence[1]": "一流量測定地点（又ハ一測水所）",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[1]/List[3]/ListSentence[1]/Column[1]/Sentence[1]": "一暦年分ニ付",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[1]/List[3]/ListSentence[1]/Column[2]/Sentence[1]": "五千百円",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[1]/List[4]/ListSentence[1]/Column[1]/Sentence[1]": "一暦年ニ於ケル調査期間一年未満ノモノニ付",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[1]/List[4]/ListSentence[1]/Column[2]/Sentence[1]": "二千五百五十円",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "調査図表類ノ交付ヲ申請セムトスル者ハ左ノ手数料ヲ納付スベシ",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "前二項ノ場合ニ於テ毎日ノ流量ニ関スル図表ノ交付ヲ受ケサルモノノ手数料ハ各其ノ半額トス"
+      },
+      "rates_yen": [
+        5100,
+        2600,
+        2550,
+        1300
+      ],
+      "xml": {
+        "amendment": "平成十六年経済産業省令第四十七号",
+        "archive": "api/historical-text/203M10001000011_20040331_416M60000400047.xml",
+        "date": "2004-03-31",
+        "law_number": "大正三年逓信省令第十一号",
+        "revision": "203M10001000011_20040331_416M60000400047",
+        "sha256": "d516cd57a56e2b5654fc4bab98cbc975fd1952241e290584daadc903794095a4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/203M10001000011_20040331_416M60000400047?response_format=xml"
+      }
+    },
+    "vessel": [
+      {
+        "citation_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[2]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+        "citation_text": "二万百円（行政手続等における情報通信の技術の利用に関する法律（平成十四年法律第百五十一号）第三条第一項ノ規定ニ依リ同項ニ規定スル電子情報処理組織ヲ使用シテ（以下「電子情報処理組織ニ依リ」ト謂フ）登録ヲ申請スル場合ニ於テハ一万九千九百円）",
+        "context": {
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[2]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[1]/Sentence[1]": "初メテ登録ヲ申請スルトキ",
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "船舶ノ登録ヲ申請スル者ハ左ノ各号ニ相当スル手数料ヲ納付スベシ"
+        },
+        "rates_yen": [
+          20100,
+          19900
+        ],
+        "xml": {
+          "amendment": "平成二十八年国土交通省令第二十四号",
+          "archive": "api/historical-text/132M10001000024_20160401_428M60000800024.xml",
+          "date": "2016-04-01",
+          "law_number": "明治三十二年逓信省令第二十四号",
+          "revision": "132M10001000024_20160401_428M60000800024",
+          "sha256": "040f56a69d252e5861eedd2407b4a51a744c00281cfd13db97ef195042dd363b",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/132M10001000024_20160401_428M60000800024?response_format=xml"
+        }
+      },
+      {
+        "citation_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[2]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+        "citation_text": "二万百円（行政手続等における情報通信の技術の利用に関する法律（平成十四年法律第百五十一号）第三条第一項ノ規定ニ依リ同項ニ規定スル電子情報処理組織ヲ使用シテ（以下「電子情報処理組織ニ依リ」ト謂フ）登録ヲ申請スル場合ニ於テハ一万九千九百円）",
+        "context": {
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[2]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[1]/Sentence[1]": "初メテ登録ヲ申請スルトキ",
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "船舶ノ登録ヲ申請スル者ハ左ノ各号ニ相当スル手数料ヲ納付スベシ"
+        },
+        "rates_yen": [
+          20100,
+          19900
+        ],
+        "xml": {
+          "amendment": "平成二十八年国土交通省令第二十五号",
+          "archive": "api/historical-text/132M10001000024_20160401_428M60000800025.xml",
+          "date": "2016-04-01",
+          "law_number": "明治三十二年逓信省令第二十四号",
+          "revision": "132M10001000024_20160401_428M60000800025",
+          "sha256": "81d5de5c4ab37ad833887f9107fb540c4c1062ce31693037cafb2e76106efd9e",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/132M10001000024_20160401_428M60000800025?response_format=xml"
+        }
+      }
+    ]
+  },
+  "target": {
+    "address": [
+      3,
+      1
+    ],
+    "historical_title": "行政手続等における情報通信の技術の利用に関する法律",
+    "law": "414AC0000000151",
+    "legal_applicability": "unverified",
+    "source": {
+      "address": [
+        1,
+        0
+      ],
+      "anchor": "CA00024",
+      "source": "第三条　行政機関等は、申請等のうち当該申請等に関する他の法令の規定により書面等により行うこととしているものについては、当該法令の規定にかかわらず、主務省令で定めるところにより、電子情報処理組織（行政機関等の使用に係る電子計算機（入出力装置を含む。以下同じ。）と申請等をする者の使用に係る電子計算機とを電気通信回線で接続した電子情報処理組織をいう。）を使用して行わせることができる。",
+      "text": "行政機関等は、申請等のうち当該申請等に関する他の法令の規定により書面等により行うこととしているものについては、当該法令の規定にかかわらず、主務省令で定めるところにより、電子情報処理組織（行政機関等の使用に係る電子計算機（入出力装置を含む。以下同じ。）と申請等をする者の使用に係る電子計算機とを電気通信回線で接続した電子情報処理組織をいう。）を使用して行わせることができる。"
+    }
+  },
+  "unverified": [
+    "any other schedule rows and combined or repeated applications",
+    "edition applicability to a concrete case or any day outside the reviewed revisions",
+    "administrative authorization, applicable implementing rules, exclusions and transitional facts"
+  ]
+}

@@ -2,6 +2,7 @@ PYTHON ?= python3
 ASOF ?= 2026-12-08
 
 .PHONY: check acquire index analyze proof audit history-candidate-audit history-unqualified-item-audit history-gap-audit archival-citation-audit postal-enactment-audit dated-enactment-audit historical-body-audit real-property-audit civil-rehabilitation-audit house-legacy-audit secured-bonds-inventory secured-bonds-audit company-act-audit bond-administration-audit bond-delegation-audit report run
+.PHONY: digital-procedures-audit electronic-filing-fee-audit historical-recovery-status
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -167,6 +168,25 @@ bond-delegation-audit:
 		--output evidence/bond-delegation-applicability.json \
 		--lean-output evidence/cases/BondDelegationCertificates.lean \
 		--proof-manifest evidence/bond-delegation-certificates.json
+
+digital-procedures-audit:
+	lake build
+	$(PYTHON) -m jplaw.historical_stability --verify \
+		--review research/digital-procedures-stability.json \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--output evidence/historical-digital-procedures-replay.json \
+		--lean-output evidence/cases/DigitalProceduresHistoricalCertificates.lean \
+		--proof-manifest evidence/historical-digital-procedures-certificates.json
+
+electronic-filing-fee-audit: digital-procedures-audit
+	$(PYTHON) -m jplaw.electronic_filing_fees --verify \
+		--historical evidence/historical-digital-procedures-replay.json \
+		--output evidence/electronic-filing-fees.json \
+		--lean-output evidence/cases/ElectronicFilingFeeCertificates.lean \
+		--proof-manifest evidence/electronic-filing-fee-certificates.json
+
+historical-recovery-status:
+	$(PYTHON) -m jplaw.historical_recovery_status --verify --output evidence/historical-recovery-status.json
 
 report:
 	$(PYTHON) -m jplaw.changes

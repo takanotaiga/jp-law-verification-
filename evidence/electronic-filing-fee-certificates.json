@@ -1,0 +1,41 @@
+{
+  "bindings": {
+    "3e8204ff5b55902aa2db49ae52818fed4f233c334c2cc30d83e9144c6d6468dc": {
+      "kind": "independent-fee-oracle",
+      "worlds": 243
+    },
+    "4cc344755f1a772ed1a9761ebea0b82981b2d11a49a4299ad7cbdaaa4fa94ed6": {
+      "activity": "fullCalendarYearHydrology",
+      "kind": "positive-electronic-fee-reduction",
+      "reduction_yen": 2500
+    },
+    "5d60fd0a2206d4a91a3e7dee9f9fdef24c46e38c1b7a5e4b080a4ccd086fc89c": {
+      "activity": "shorterHydrologyPeriod",
+      "kind": "positive-electronic-fee-reduction",
+      "reduction_yen": 1250
+    },
+    "7a7fbd5a63c9cd1221fb49f9628237dde1dffc9b978cdf305421bbc0e7f1e271": {
+      "activity": "initialVesselRegistration",
+      "kind": "positive-electronic-fee-reduction",
+      "reduction_yen": 200
+    },
+    "d7e8e55c1f1120379b6abfa140e568a4124963e0113c5a9aaed3219a8608263e": {
+      "kind": "same-day-vessel-edition-agreement",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[2]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+      "revisions": [
+        "132M10001000024_20160401_428M60000800024",
+        "132M10001000024_20160401_428M60000800025"
+      ]
+    },
+    "e020b0c00557c5dd4591586200e3007a8c08cf4aff7020fb3d1a8078059ae9d6": {
+      "article": 7,
+      "egov_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "house_anchor": "CA00041",
+      "kind": "schedule-exclusion-source-agreement"
+    }
+  },
+  "lean_sha256": "40282221fd288ac11925111ba50dc0f3dc637a5117e73231dc288511c65e4630",
+  "namespace": "JPVerify.ElectronicFilingFeeCertificates",
+  "predicate_sha256": "84e76711485838ba1b800ec345f109ccc7a00f5358b5be95fb1a6505793fe56c",
+  "report_sha256": "42d0ee7f0631298aad93e5f785f2577014d99f8a5412d1be772aadf7482ea307"
+}
