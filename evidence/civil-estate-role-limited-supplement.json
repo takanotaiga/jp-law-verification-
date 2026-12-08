@@ -1,0 +1,38 @@
+{
+  "interpretation_status": "Manually mapped; independent legal review pending.",
+  "model": "JPVerify/CivilEstateRole.lean",
+  "model_sha256": "712acc63acabc92c06b6b3ecec06f11fbd6aeb7ef4d33887f960a159d72009fc",
+  "phrases": {
+    "appointment": {
+      "quote": "施行日前に旧民法第九百五十二条第一項の規定により選任された相続財産の管理人",
+      "span": [
+        0,
+        37
+      ]
+    },
+    "deemed_role": {
+      "quote": "新民法第九百五十二条第一項の規定により選任された相続財産の清算人とみなす。",
+      "span": [
+        83,
+        120
+      ]
+    },
+    "limited_purpose": {
+      "quote": "新民法第九百四十条第一項及び第九百五十三条から第九百五十六条までの規定の適用については",
+      "span": [
+        39,
+        82
+      ]
+    }
+  },
+  "source": {
+    "amendment": "令和三年四月二八日法律第二四号",
+    "locator": "129AC0000000089_20260624_508AC0000000045/129AC0000000089_20260624_508AC0000000045.xml",
+    "parallel_source": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210428024.htm",
+    "path": "/Law[1]/LawBody[1]/SupplProvision[57]/Article[4]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+    "revision": "129AC0000000089_20260624_508AC0000000045",
+    "sentence": "施行日前に旧民法第九百五十二条第一項の規定により選任された相続財産の管理人は、新民法第九百四十条第一項及び第九百五十三条から第九百五十六条までの規定の適用については、新民法第九百五十二条第一項の規定により選任された相続財産の清算人とみなす。",
+    "sha256": "4bbaa55efa592c2529a30e2a1aa6b653d11da3b61341ccc235d7d99571e650b7",
+    "type": "bulk"
+  }
+}

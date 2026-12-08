@@ -9,11 +9,20 @@
         ],
         "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
         "text": "相続人が数人ある場合には、家庭裁判所は、相続人の中から、相続財産の管理人を選任しなければならない。"
+      },
+      {
+        "address": [
+          "952",
+          "1",
+          ""
+        ],
+        "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[6]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "text": "前条の場合には、家庭裁判所は、利害関係人又は検察官の請求によって、相続財産の管理人を選任しなければならない。"
       }
     ],
     "interpretation_status": "Manually mapped; independent legal review pending.",
     "model": "JPVerify/CivilEstateRole.lean",
-    "model_sha256": "de104150008c6ec540dde071295670e119acaba3293ac8294f95096bc2a9d3ba",
+    "model_sha256": "712acc63acabc92c06b6b3ecec06f11fbd6aeb7ef4d33887f960a159d72009fc",
     "source": {
       "date": "2023-03-31",
       "law": "129AC0000000089",
@@ -31,11 +40,65 @@
         ],
         "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[2]/Subsection[2]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
         "text": "相続人が数人ある場合には、家庭裁判所は、相続人の中から、相続財産の清算人を選任しなければならない。"
+      },
+      {
+        "address": [
+          "952",
+          "1",
+          ""
+        ],
+        "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[6]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "text": "前条の場合には、家庭裁判所は、利害関係人又は検察官の請求によって、相続財産の清算人を選任しなければならない。"
+      },
+      {
+        "address": [
+          "940",
+          "1",
+          ""
+        ],
+        "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[4]/Section[3]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "text": "相続の放棄をした者は、その放棄の時に相続財産に属する財産を現に占有しているときは、相続人又は第九百五十二条第一項の相続財産の清算人に対して当該財産を引き渡すまでの間、自己の財産におけるのと同一の注意をもって、その財産を保存しなければならない。"
+      },
+      {
+        "address": [
+          "953",
+          "",
+          ""
+        ],
+        "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[6]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "text": "第二十七条から第二十九条までの規定は、前条第一項の相続財産の清算人（以下この章において単に「相続財産の清算人」という。）について準用する。"
+      },
+      {
+        "address": [
+          "954",
+          "",
+          ""
+        ],
+        "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[6]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "text": "相続財産の清算人は、相続債権者又は受遺者の請求があるときは、その請求をした者に相続財産の状況を報告しなければならない。"
+      },
+      {
+        "address": [
+          "955",
+          "",
+          ""
+        ],
+        "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[6]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "text": "相続人のあることが明らかになったときは、第九百五十一条の法人は、成立しなかったものとみなす。"
+      },
+      {
+        "address": [
+          "956",
+          "",
+          ""
+        ],
+        "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[6]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "text": "相続財産の清算人の代理権は、相続人が相続の承認をした時に消滅する。"
       }
     ],
     "interpretation_status": "Manually mapped; independent legal review pending.",
     "model": "JPVerify/CivilEstateRole.lean",
-    "model_sha256": "de104150008c6ec540dde071295670e119acaba3293ac8294f95096bc2a9d3ba",
+    "model_sha256": "712acc63acabc92c06b6b3ecec06f11fbd6aeb7ef4d33887f960a159d72009fc",
     "source": {
       "date": "2023-04-01",
       "law": "129AC0000000089",

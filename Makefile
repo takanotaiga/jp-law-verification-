@@ -30,6 +30,7 @@ audit:
 	$(PYTHON) -m jplaw.basis_binding evidence/civil-former-basis-binding.json
 	$(PYTHON) -m jplaw.basis_binding evidence/civil-estate-role-editions.json
 	$(PYTHON) -m jplaw.model_binding evidence/civil-estate-role-supplement.json
+	$(PYTHON) -m jplaw.model_binding evidence/civil-estate-role-limited-supplement.json
 
 report:
 	$(PYTHON) -m jplaw.changes
