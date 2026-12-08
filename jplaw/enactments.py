@@ -25,7 +25,7 @@ HOUSE_PARAGRAPH_CLASSES = CURRENT_PARAGRAPH_CLASSES | {"hj1pj", "hj4pj"}
 class EnactedLaw(HTMLParser):
     """Retain House legal paragraphs and their document-local anchor IDs."""
 
-    def __init__(self, raw, *, expanded_layout=False):
+    def __init__(self, raw, *, expanded_layout=False, unstyled_legal_paragraphs=False):
         super().__init__(convert_charrefs=True)
         self.raw_text = raw.decode("cp932")
         self.title = ""
@@ -38,6 +38,7 @@ class EnactedLaw(HTMLParser):
         self.table_count = 0
         self.current_cell = None
         self.expanded_layout = expanded_layout
+        self.unstyled_legal_paragraphs = unstyled_legal_paragraphs
         self.paragraph_classes = HOUSE_PARAGRAPH_CLASSES if expanded_layout else CURRENT_PARAGRAPH_CLASSES
         self.main_depth = 0
         self.feed(self.raw_text)
@@ -63,7 +64,9 @@ class EnactedLaw(HTMLParser):
         elif tag == "p":
             self.handle_endtag("p")
             legacy_alignment = self.expanded_layout and self.main_depth and attrs.get("align") == "justify"
-            if attrs.get("class") in self.paragraph_classes or legacy_alignment:
+            unstyled_anchor = (self.unstyled_legal_paragraphs and self.main_depth and not attrs
+                               and re.fullmatch(r"[CD][AB][0-9]{5}", self.anchor or "") is not None)
+            if attrs.get("class") in self.paragraph_classes or legacy_alignment or unstyled_anchor:
                 self.paragraph = []
                 if self.tables and all(self.tables[-1]):
                     self.current_cell = tuple(self.tables[-1][:3])

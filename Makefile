@@ -5,7 +5,7 @@ ASOF ?= 2026-12-08
 .PHONY: digital-procedures-audit electronic-filing-fee-audit historical-recovery-status
 .PHONY: railway-history-audit railway-permission-audit
 .PHONY: civil-modernization-audit civil-mortgage-priority-audit
-.PHONY: local-government-history-audit municipal-designation-audit local-government-transition-audit local-government-commencement-audit
+.PHONY: local-government-history-audit municipal-designation-audit local-government-transition-audit local-government-commencement-audit local-government-definition-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -254,6 +254,15 @@ local-government-commencement-audit: local-government-transition-audit
 		--output evidence/local-government-commencement.json \
 		--lean-output evidence/cases/LocalGovernmentCommencementCertificates.lean \
 		--proof-manifest evidence/local-government-commencement-certificates.json
+
+local-government-definition-audit: local-government-history-audit
+	lake build
+	$(PYTHON) -m jplaw.local_government_definition --verify \
+		--historical evidence/local-government-history.json \
+		--review research/local-government-definition.json \
+		--output evidence/local-government-definition.json \
+		--lean-output evidence/cases/LocalGovernmentDefinitionCertificates.lean \
+		--proof-manifest evidence/local-government-definition-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes

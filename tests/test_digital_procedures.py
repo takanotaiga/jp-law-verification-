@@ -8,7 +8,9 @@ import unittest
 from jplaw.appendix_scope import annex_projection
 from jplaw.electronic_filing_fees import NAMESPACE as FEE_NAMESPACE, audit as audit_fees, generate as generate_fees
 from jplaw.enactments import EnactedLaw
-from jplaw.historical_recovery_status import LOCAL_ARCHIVE, LOCAL_COMMENCEMENT, LOCAL_TRANSITIONS, RECOVERIES, reconcile
+from jplaw.historical_recovery_status import (
+    LOCAL_ARCHIVE, LOCAL_COMMENCEMENT, LOCAL_DEFINITION, LOCAL_TRANSITIONS, RECOVERIES, reconcile,
+)
 from jplaw.historical_stability import NAMESPACE, audit, generate
 from jplaw.prove import check
 from jplaw.source import json_bytes
@@ -87,6 +89,7 @@ class DigitalProceduresTests(unittest.TestCase):
             (directory / LOCAL_ARCHIVE).symlink_to((evidence / LOCAL_ARCHIVE).resolve())
             (directory / LOCAL_TRANSITIONS).symlink_to((evidence / LOCAL_TRANSITIONS).resolve())
             (directory / LOCAL_COMMENCEMENT).symlink_to((evidence / LOCAL_COMMENCEMENT).resolve())
+            (directory / LOCAL_DEFINITION).symlink_to((evidence / LOCAL_DEFINITION).resolve())
             changed = load(REPLAY)
             changed["results"].append(changed["results"][0])
             (directory / REPLAY.name).write_bytes(json_bytes(changed))

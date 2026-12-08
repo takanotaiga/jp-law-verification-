@@ -24,6 +24,7 @@ RECOVERIES = {
 LOCAL_ARCHIVE = "local-government-history.json"
 LOCAL_TRANSITIONS = "local-government-transition.json"
 LOCAL_COMMENCEMENT = "local-government-commencement.json"
+LOCAL_DEFINITION = "local-government-definition.json"
 
 
 def citation_key(law, citation):
@@ -87,6 +88,14 @@ def reconcile(directory):
         raise ValueError("Local Autonomy Act commencement data differs from the unresolved citation scope")
     for key in observed:
         references[key]["commencement_evidence"] = LOCAL_COMMENCEMENT
+    definition = read(LOCAL_DEFINITION)
+    definition_citation = definition["citation"]
+    key = citation_key(LOCAL_GOVERNMENT, definition_citation)
+    if (definition["law"] != LOCAL_GOVERNMENT or definition["provision"] != ["2", "9", "1"]
+            or observed.get(key) != definition_citation or definition_citation["address"] != definition["provision"]
+            or not {"citation-date-text", "legal-applicability"} <= set(definition["unverified"])):
+        raise ValueError("Local Autonomy Act definition audit differs from the unresolved citation")
+    references[key]["definition_amendment_evidence"] = LOCAL_DEFINITION
     records = [references[key] for key in sorted(references)]
     pending = [row for row in records if row["text_status"] == "unverified"]
     return {"inputs": inputs, "cohort_count": len(records), "reconstructed": len(records) - len(pending),

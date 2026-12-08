@@ -1,0 +1,526 @@
+{
+  "0000086186": {
+    "regions": [
+      {
+        "end": "CB00078",
+        "kind": "list",
+        "sha256": "c19d992dd09deaf4ab4203c5ba12b7d0bfa64b8d315b28e05d7c8da0bd93141d",
+        "start": "CA00039"
+      }
+    ]
+  },
+  "0000086262": {
+    "regions": [
+      {
+        "end": 1192,
+        "kind": "body",
+        "sha256": "e1571f0866b3b3d6da1c93e300a2be90143a66c0ac28e86eaf2674d43cf4fb26",
+        "start": 1184
+      },
+      {
+        "end": 7595,
+        "kind": "annex",
+        "sha256": "e754062dddb1ce1966df510bdbc3a2eb29fc0281499af378501e4baac9814e25",
+        "start": 7593
+      }
+    ]
+  },
+  "0000086288": {
+    "regions": [
+      {
+        "end": null,
+        "kind": "annex",
+        "sha256": "98791a55159373ed113d2741ad474e38b567262be3d33b050aa7cd03d930ed69",
+        "start": "DA00146"
+      }
+    ]
+  },
+  "0000086312": {
+    "regions": [
+      {
+        "end": "DB00328",
+        "kind": "annex",
+        "sha256": "d152a067790aa1fbd2b6a465d71dd7477e2377bfccc17caa68f86bfb60dd1e38",
+        "start": "DA00326"
+      }
+    ]
+  },
+  "0000086929": {
+    "regions": [
+      {
+        "end": "DB00031",
+        "kind": "body",
+        "sha256": "74337bbbe5d3a19415c2f8ca3828246feed3826d27453253b46217d6733a7d89",
+        "start": "DA00029"
+      }
+    ]
+  },
+  "0000086938": {
+    "regions": [
+      {
+        "end": "DB00029",
+        "exclusions": {
+          "DA00027": {
+            "reason": "Replacement for Annex I, River Act row, Item 1(b), introduced by DA00026.",
+            "sha256": "70e3a454a19b3d8654903824098f42260be6220735cb51f2e2b4f8b62e479320"
+          }
+        },
+        "kind": "annex",
+        "sha256": "f6b85f173c4d6344f8b5c4dabcc4416367fb277b9e6d2d356869d7691d0e8f08",
+        "start": "DA00025"
+      }
+    ]
+  },
+  "0000087045": {
+    "regions": [
+      {
+        "end": null,
+        "kind": "annex",
+        "sha256": "cd26e61b6080adb635c0aeb08bc5e323acbc115277f07b61a68baecf9b9172d5",
+        "start": "DA00272"
+      }
+    ]
+  },
+  "0000087115": {
+    "regions": [
+      {
+        "end": "DA00008",
+        "kind": "body",
+        "sha256": "6cccda4c13a242607efd4be1c914b25ef65f8cb3c605ce5b2229d330b925afe1",
+        "start": "CA00002"
+      }
+    ]
+  },
+  "0000090302": {
+    "regions": [
+      {
+        "end": "DB00223",
+        "kind": "list",
+        "sha256": "89037495a9d1e1c261de0bbb777596ea27aac76b07932a732a838c8eb752f74c",
+        "start": "DA00212"
+      }
+    ]
+  },
+  "0000091123": {
+    "regions": [
+      {
+        "end": "DB00023",
+        "kind": "body",
+        "sha256": "cff20fc0766bbc11c8c4e1395ab12cc376503f16e6eb96b0d2c1b476dca58779",
+        "start": "DA00018"
+      }
+    ]
+  },
+  "0000091259": {
+    "regions": [
+      {
+        "end": "DB00206",
+        "kind": "list",
+        "sha256": "06d5548476db30e4120c65465d8a71ed238d408e71959b5dd86e43ed2c4028a5",
+        "start": "CA00194"
+      }
+    ]
+  },
+  "0000092143": {
+    "regions": [
+      {
+        "end": "CB00052",
+        "kind": "body",
+        "sha256": "4b4a07d85490bdbdb27481a7e18446be3eb73a590ef9c5f0d580d182322498b9",
+        "start": "CA00003"
+      }
+    ]
+  },
+  "0000092586": {
+    "regions": [
+      {
+        "end": "CB00062",
+        "kind": "list",
+        "sha256": "ed29c5c9421b8339e8d4ff6c5400b3c758fa5952190434782a7e261ca073aabf",
+        "start": "CA00031"
+      }
+    ]
+  },
+  "0000093042": {
+    "regions": [
+      {
+        "end": "DA00675",
+        "kind": "annex",
+        "sha256": "7f9f2bb525530412b41404936701f13b8df4aca1d8d88e7cf86b0f30d30970e8",
+        "start": "DA00672"
+      },
+      {
+        "end": "DA00717",
+        "kind": "annex",
+        "prior_qualification": "DA00672",
+        "sha256": "af969e218647885817aa40b36b5011595a86847ce322f55a6a02143343bca012",
+        "start": "DA00714"
+      }
+    ]
+  },
+  "0000093461": {
+    "regions": [
+      {
+        "end": "DB00140",
+        "kind": "body",
+        "sha256": "09aed8953c062b1f15fec9cc23d6c22f7411631b56cc9bfa4971c9ac426e4e58",
+        "start": "DA00138"
+      }
+    ]
+  },
+  "0000095401": {
+    "regions": [
+      {
+        "end": "DB00141",
+        "kind": "annex",
+        "sha256": "b445bba5149ba4bdf0014c4a81e520e7d275b9452e7913a59fa3fe28b56801c6",
+        "start": "DA00139"
+      }
+    ]
+  },
+  "0000095408": {
+    "regions": [
+      {
+        "end": "DA00020",
+        "kind": "body",
+        "sha256": "2e868a16a78d5ff7530bb83851370613b7bd448e4d4f32191d4b9c3d13dc8584",
+        "start": "CA00002"
+      }
+    ]
+  },
+  "0000098245": {
+    "regions": [
+      {
+        "end": "DA00072",
+        "exclusions": {
+          "6": {
+            "reason": "Former subsection in the table of contents at CA00003.",
+            "sha256": "2dd0ad002355460a820e6ff127594cab2341b1163a9dee45c98e24d5d8cdfe2b"
+          },
+          "7": {
+            "reason": "New subsection in the table of contents at CA00003.",
+            "sha256": "54cd3aa9fa865cc20b54712b859dbe8b8e03db043e36bf536ad6a5a7fbb7b867"
+          },
+          "9": {
+            "reason": "End of table-of-contents replacement at CA00003.",
+            "sha256": "caa6ba8e298929cfd853c295ff8ca1e537e25f3567056815d060680af99f912d"
+          },
+          "CA00003": {
+            "reason": "The Local Autonomy Act table of contents only.",
+            "sha256": "80887267e2bdbb4ba9a8d8aab7829e81aa94324eb6b1dbaba7a2820c9fb4461f"
+          },
+          "CA00004": {
+            "reason": "Opening quotation for the table of contents at CA00003.",
+            "sha256": "b269e4a0914bdda584d38bae797de9bd901ca4c150034266a3e4f1b22e3ddd7e"
+          },
+          "CA00005": {
+            "reason": "Closing quotation for the table of contents at CA00003.",
+            "sha256": "d93a835d0f2787bcb1a759ad3a1b8fbea56d742d0b99720dbbb9ea8ace1926f8"
+          },
+          "CA00028": {
+            "reason": "Adds Part II Chapter VII Section 4 and opens a contiguous payload beginning at Article 202-4. Article 2 belongs to Part I.",
+            "sha256": "b08ac6fb11488db48fe7754bdd500e37db586f8a4e6c45f3cd60209e5f934103"
+          },
+          "CA00029": {
+            "reason": "Heading of the inserted Section 4, immediately after CA00028.",
+            "sha256": "54cd3aa9fa865cc20b54712b859dbe8b8e03db043e36bf536ad6a5a7fbb7b867"
+          }
+        },
+        "kind": "body",
+        "sha256": "94da8179757755c161b57475d76f8bd0ef74ce674a8ba64b2f9c62d7246f9355",
+        "start": "CA00002"
+      }
+    ]
+  },
+  "0000098251": {
+    "regions": [
+      {
+        "end": "DB00042",
+        "kind": "list",
+        "sha256": "3f613edc0973fe87d779c1287de3fbdcccda50d0a45ccf767fed33971e260f90",
+        "start": "DA00039"
+      }
+    ]
+  },
+  "0000098254": {
+    "regions": [
+      {
+        "end": "DB00383",
+        "kind": "annex",
+        "sha256": "9dc338ff87cbd8e595421a4b7e6fd2055fda31a094ab282589b94ece4d7e6028",
+        "start": "DA00380"
+      }
+    ]
+  },
+  "0000098358": {
+    "regions": [
+      {
+        "end": "DB00164",
+        "kind": "body",
+        "sha256": "128d0159e914dc8c49f6c5f946dc8eaf899f898236c0a3a7c2ddac50579fd3a9",
+        "start": "DA00147"
+      }
+    ]
+  },
+  "0000099496": {
+    "regions": [
+      {
+        "end": "DB00178",
+        "kind": "body",
+        "sha256": "97210cd22a2e85aad3ca26c96d8ef224c912f2069f4c3599a1f94a0b319d2f4d",
+        "start": "DA00169"
+      }
+    ]
+  },
+  "0000099729": {
+    "regions": [
+      {
+        "end": "DB00022",
+        "kind": "list",
+        "sha256": "303130be730fc3cb1aa6949bd2dfe15cd28690567156b85cc12c989efb699770",
+        "start": "DA00016"
+      }
+    ]
+  },
+  "0000103909": {
+    "regions": [
+      {
+        "end": "DA00021",
+        "kind": "annex",
+        "sha256": "029e399fdc73879e7d7ec0a0e0ceef77030d6a4b9a0e33551192e825cd22f230",
+        "special_boundary": "３　第二条の規定の施行の日前にされた政治資金団体に対する寄附及び政治資金団体のする寄附については、なお従前の例による。",
+        "start": "DA00019"
+      }
+    ]
+  },
+  "0000103910": {
+    "regions": [
+      {
+        "end": null,
+        "kind": "annex",
+        "sha256": "8fbfad4ab73c2685372f2cf37e1c656cd7e1e5908a80f84c7f5f96d2e9df0684",
+        "start": "DA00009"
+      }
+    ]
+  },
+  "0000103921": {
+    "regions": [
+      {
+        "end": "DA01378",
+        "kind": "body",
+        "sha256": "4a64c3470dde191bc3198497c6a3b4e1a968992be089163fddd8a3500553e302",
+        "start": "DA01374"
+      },
+      {
+        "end": "DB01380",
+        "kind": "annex",
+        "sha256": "fe7e40ab63f57410dd86cdc6654f273bd091b2f877d53826a9be57960a5ace0b",
+        "start": "DA01378"
+      }
+    ]
+  },
+  "0000103926": {
+    "regions": [
+      {
+        "end": "DB00285",
+        "kind": "list",
+        "sha256": "0974d79598126e970efbdda4305ecd938529d009dc3e67b62f6656ea95b5fbe8",
+        "start": "DA00276"
+      }
+    ]
+  },
+  "0000106761": {
+    "regions": [
+      {
+        "end": "CB01324",
+        "kind": "body",
+        "sha256": "a69b65b093ccc5e8ba71eeaf552bb5d500d8262fc439882c51c7326d3690fccf",
+        "start": "CA01248"
+      }
+    ]
+  },
+  "0000106802": {
+    "regions": [
+      {
+        "end": "DA00117",
+        "exclusions": {
+          "CA00006": {
+            "reason": "Insert one article after Article 100 within Part II Chapter VI Section II. The insertion is uniquely located at Article 100.",
+            "sha256": "b47d3ed92f95729417a387a5375f257eddaa51f407aa53f9e3f6371e5a52d2c7"
+          }
+        },
+        "kind": "body",
+        "sha256": "6a62d35ce3f35d2774fcc20310ea1ae9e190b5d884eab1b41384b1a91711db01",
+        "start": "CA00002"
+      }
+    ]
+  },
+  "0000106841": {
+    "regions": [
+      {
+        "end": "CB00223",
+        "kind": "body",
+        "sha256": "64f34f5fece4a1f47b15ffd3e56c0c2a92714abc0bcf153871be2bb77e4f456e",
+        "start": "CA00220"
+      }
+    ]
+  },
+  "0000108449": {
+    "regions": [
+      {
+        "end": "DB00253",
+        "kind": "list",
+        "sha256": "16d78d6f47d86cc285094e20043a0242e763657bc27d5f9f84c7b4cd89fb3de0",
+        "start": "DA00250"
+      }
+    ]
+  },
+  "0000109687": {
+    "regions": [
+      {
+        "end": "DB00206",
+        "kind": "annex",
+        "sha256": "3ded7a10a52f6a747d12638345c417da10c752680fcb52a69c9306261f94fc95",
+        "start": "DA00203"
+      }
+    ]
+  },
+  "0000109718": {
+    "regions": [
+      {
+        "end": null,
+        "kind": "annex",
+        "sha256": "445c4d7c9d639b038644482888c9f995f809f8e23957312f4c456e657184c5e6",
+        "start": "DA00078"
+      }
+    ]
+  },
+  "0000109736": {
+    "regions": [
+      {
+        "end": null,
+        "kind": "list",
+        "sha256": "7191b0b2f408e72444b44d9c90f8105350a248ac886aefe6018411bed04edb2e",
+        "start": "DA00023"
+      }
+    ]
+  },
+  "0000109762": {
+    "regions": [
+      {
+        "end": "DB00309",
+        "exclusions": {
+          "DA00308": {
+            "reason": "Inserted Annex I Road Act row Item 1(c), commanded by DA00307.",
+            "sha256": "1675a9d9ac88ffe1495164ac8d5e35f0d9e4a0f4ed68323cd7ab5c576ec5633b"
+          }
+        },
+        "kind": "annex",
+        "sha256": "a1df99fe19cd1ecd72a71d4d4cfa369ae031cedb834a09fa6f6e6851c82acf28",
+        "start": "DA00306"
+      }
+    ]
+  },
+  "0000110289": {
+    "regions": [
+      {
+        "end": "DB00618",
+        "kind": "body",
+        "sha256": "1559b8b493f763ae2a2039a1eb9002a6c5870a5607e901cb57f525476862f92c",
+        "start": "DA00616"
+      }
+    ]
+  },
+  "0000110475": {
+    "regions": [
+      {
+        "end": "DB00571",
+        "exclusions": {
+          "DA00570": {
+            "reason": "Inserted item 4 under Article 240(4), anchored to DA00569. Its Article 2 is a citation to the Electronically Recorded Monetary Claims Act.",
+            "sha256": "3dac6178adcdcdb944895d3ab4fddc9281802f494ae049cb46e9bfab0e39339e"
+          }
+        },
+        "kind": "body",
+        "sha256": "88c08d837a00ee7f853c286ee424ba5ab35c9270631a46855210ffad571e0aa7",
+        "start": "DA00568"
+      }
+    ]
+  },
+  "0000113548": {
+    "regions": [
+      {
+        "end": null,
+        "kind": "list",
+        "sha256": "a24253ebd4b6fb50410d073f5335ffcf7f1068f4c0b47538658ecb8f72eee852",
+        "start": "DA00051"
+      }
+    ]
+  },
+  "0000113638": {
+    "regions": [
+      {
+        "end": "DB01011",
+        "kind": "body",
+        "sha256": "27a4aba75114d0ffd15eab69a8c80aa02d57678801f082366912ddce5bf86b79",
+        "start": "DA01008"
+      }
+    ]
+  },
+  "0000114102": {
+    "regions": [
+      {
+        "end": "DA00014",
+        "exclusions": {
+          "CA00006": {
+            "reason": "Amends and renumbers Article 203 and inserts a new Article 203 in its prior position. Chapter 8 qualifies that uniquely identified insertion.",
+            "sha256": "95163b6219d9d725a0fdce3e2dd8f6adf9004d95d9b90e1e72a88cbd10ab70ff"
+          }
+        },
+        "kind": "body",
+        "sha256": "c8b6cd0893c61f5bc7277462a31f567b47b0c11203eb7e0b12f1aca9a059e4e8",
+        "start": "CA00002"
+      }
+    ]
+  },
+  "0000117591": {
+    "regions": [
+      {
+        "end": "DB00060",
+        "kind": "list",
+        "sha256": "64e0fbf0bb532b7c768b529ef1817075fca60bb5e71696f22af4179abb01bf9d",
+        "start": "DA00055"
+      }
+    ]
+  },
+  "0000117665": {
+    "regions": [
+      {
+        "end": null,
+        "kind": "annex",
+        "sha256": "71e91e1d9ada9449ff09873bc65a0334fddbeee049faf2be94c37da9f16c0f58",
+        "start": "DA00162"
+      }
+    ]
+  },
+  "0000117818": {
+    "regions": [
+      {
+        "end": "DB00502",
+        "kind": "body",
+        "sha256": "1b277fefe30e4c62adc1dbf07c9a84c42eca7377cf1f67fecaaeb65c1609e38e",
+        "start": "DA00491"
+      }
+    ]
+  },
+  "0000119769": {
+    "regions": [
+      {
+        "end": "DB00081",
+        "kind": "annex",
+        "sha256": "8094f50424f30a646dc89c9e2cd9d73c4b487ee4c6186b61814aab803fcd1e8c",
+        "start": "DA00078"
+      }
+    ]
+  }
+}
