@@ -62,6 +62,8 @@ Certificates use Lean's kernel at trust level zero. They use explicit proof term
 
 `make bond-administration-audit` reconstructs the required historical text and checks the express non-application of Company Act Article 702 under Secured Bonds Trust Act Article 2(3). The source-bound model distinguishes the issuer duty, trust-company duty, exemptions and unresolved case facts. An independent enumerator supplies the expected verdicts for Lean replay. [Evidence and reproduction](GOALS.md#会社法第702条の適用除外の形式検証)
 
+`make bond-delegation-audit` compares the Japanese text of Enforcement Regulation Article 169 in the Ministry of Justice publication and e-Gov. It checks the exact ratio boundary for an identified kind of bond while preserving unresolved edition applicability. [Evidence and reproduction](GOALS.md#会社法施行規則第169条の数値条件)
+
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
 
 ## Data operations and coverage limits

@@ -1,7 +1,7 @@
 PYTHON ?= python3
 ASOF ?= 2026-12-08
 
-.PHONY: check acquire index analyze proof audit history-candidate-audit history-unqualified-item-audit history-gap-audit archival-citation-audit postal-enactment-audit dated-enactment-audit historical-body-audit real-property-audit civil-rehabilitation-audit house-legacy-audit secured-bonds-inventory secured-bonds-audit company-act-audit bond-administration-audit report run
+.PHONY: check acquire index analyze proof audit history-candidate-audit history-unqualified-item-audit history-gap-audit archival-citation-audit postal-enactment-audit dated-enactment-audit historical-body-audit real-property-audit civil-rehabilitation-audit house-legacy-audit secured-bonds-inventory secured-bonds-audit company-act-audit bond-administration-audit bond-delegation-audit report run
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -159,6 +159,14 @@ bond-administration-audit: company-act-audit secured-bonds-audit
 		--output evidence/bond-administration-applicability.json \
 		--lean-output evidence/cases/BondAdministrationCertificates.lean \
 		--proof-manifest evidence/bond-administration-certificates.json
+
+bond-delegation-audit:
+	lake build
+	$(PYTHON) -m jplaw.delegated_bond_exception --verify \
+		--review research/bond-delegation.json \
+		--output evidence/bond-delegation-applicability.json \
+		--lean-output evidence/cases/BondDelegationCertificates.lean \
+		--proof-manifest evidence/bond-delegation-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes

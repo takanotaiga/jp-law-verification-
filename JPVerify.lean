@@ -13,3 +13,4 @@ import JPVerify.ReplacementBaseline
 import JPVerify.ReplacementTimeline
 import JPVerify.HistoricalStability
 import JPVerify.BondAdministration
+import JPVerify.BondDelegation

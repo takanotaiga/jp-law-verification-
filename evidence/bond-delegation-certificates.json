@@ -1,0 +1,20 @@
+{
+  "bindings": {
+    "06c50223f529343ac31a425e493778a9d1f5aac0e446fed0fbdc3ae0f9c5e792": {
+      "kind": "numeric-oracle-replay",
+      "worlds": 162
+    },
+    "28afc2fa5598219b39bb383173dc3f051672a0e301312fb31530c7729ea3e2f8": {
+      "egov_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[4]/Chapter[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "kind": "historical-source-agreement"
+    },
+    "77bb195b868857a6ffdf33062504f66aedf543473574ca1907a1328827ce8156": {
+      "kind": "arithmetic-equivalence",
+      "regulation_article": 169
+    }
+  },
+  "lean_sha256": "3b38801fd0799891ff0f8969b8448026175ee17cc4164b17de72dd56abd69405",
+  "namespace": "JPVerify.BondDelegationCertificates",
+  "predicate_sha256": "11d4751a2036751f296b9f66a27d8307db4bbaf797d68a0929e79d8cd92d09cc",
+  "report_sha256": "016a14c8541af3e4560834cadab0aa19d9fdde2e2e0eb1477a53b9d794449781"
+}
