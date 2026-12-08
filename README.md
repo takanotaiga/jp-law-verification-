@@ -100,7 +100,9 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make local-government-archived-text-audit` verifies retired e-Gov HTML captures of the Local Autonomy Act against the archival CDX index. It reproduces two omissions in a 2015 capture after the enacted commencement dates, replays both insertions, and compares the complete paragraph with later legacy HTML and current API XML. [Evidence and reproduction](GOALS.md#旧e-gov保存版の本文と施行日の照合)
 
-`make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 25 reconstructed and 36 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
+`make legacy-civil-preservation-audit` checks legacy e-Gov displays for 28 dated citations. It reconstructs Civil Preservation Act Article 56 at its 2009 citation date from the enacted amendment, corroborated commencement evidence and two original HTML captures. [Evidence and reproduction](GOALS.md#旧e-govの28照会と民事保全法第56条の復元)
+
+`make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 26 reconstructed and 35 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
 

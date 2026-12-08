@@ -20,12 +20,14 @@ RECOVERIES = {
     "digital-procedures-replay": "article-text-stable-under-reviewed-inventory",
     "railway-replay": "unit-reconstructed-from-reviewed-dated-amendments",
     "civil-modernization-replay": "whole-article-reconstructed-from-reviewed-replacement",
+    "civil-preservation-html-replay": "whole-article-reconstructed-from-dated-legacy-bracket",
 }
 LOCAL_ARCHIVE = "local-government-history.json"
 LOCAL_TRANSITIONS = "local-government-transition.json"
 LOCAL_COMMENCEMENT = "local-government-commencement.json"
 LOCAL_DEFINITION = "local-government-definition.json"
 LOCAL_ARCHIVED_TEXT = "local-government-archived-text.json"
+LEGACY_COMPARISONS = "legacy-citation-comparison.json"
 
 
 def citation_key(law, citation):
@@ -109,6 +111,22 @@ def reconcile(directory):
         raise ValueError("Incomplete archival comparison of the Local Autonomy Act citations")
     for key in capture_comparisons:
         references[key]["archived_display_evidence"] = LOCAL_ARCHIVED_TEXT
+    legacy = read(LEGACY_COMPARISONS)
+    targets = {}
+    for comparison in legacy["comparisons"]:
+        cite = comparison["citation"]
+        key = citation_key(comparison["law"], cite)
+        record = references.get(key)
+        if (not record or record["citation"] != cite or key in targets or comparison["law"] == LOCAL_GOVERNMENT
+                or comparison["citation_date_text"] != "unverified" or comparison["legal_applicability"] != "unverified"):
+            raise ValueError("Unmatched or duplicated legacy e-Gov citation comparison")
+        targets[key] = record
+    eligible = {key for key, row in references.items() if row["law"][3:5] == "AC" and row["law"] != LOCAL_GOVERNMENT
+                and row["text_status"] in {"unverified", RECOVERIES["civil-preservation-html-replay"]}}
+    if targets.keys() != eligible:
+        raise ValueError("The legacy HTML comparison does not cover the eligible historical citations")
+    for row in targets.values():
+        row["legacy_egov_evidence"] = LEGACY_COMPARISONS
     records = [references[key] for key in sorted(references)]
     pending = [row for row in records if row["text_status"] == "unverified"]
     return {"inputs": inputs, "cohort_count": len(records), "reconstructed": len(records) - len(pending),

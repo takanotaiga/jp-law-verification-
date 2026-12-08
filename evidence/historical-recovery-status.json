@@ -2,6 +2,7 @@
   "cohort_count": 61,
   "inputs": {
     "historical-civil-modernization-replay.json": "fadfc06cfb34203de40eb506d4161410f795f0002670ba6938af346086eeb49d",
+    "historical-civil-preservation-html-replay.json": "a53881bbb0e68492c5ceddf60688de1f63aa459f8bfa254ac0549f0d251cf8df",
     "historical-civil-rehabilitation-replay.json": "e6e86b19d6e34e7b589bc5102ee6ca9c4f6a34156ea46f84cd52cc0802ee996d",
     "historical-company-act-replay.json": "b9274451b43614b39f8aa1b4be8f17d22007e90673730235cff4a6c079dcb22d",
     "historical-digital-procedures-replay.json": "7c585f63f3b8c744dc6f50871679014061c3c7569e0eb56bd6d43f2010090326",
@@ -11,13 +12,14 @@
     "historical-real-property-replay.json": "c6bd66995a0c6f853aab4d33cba58dff7034df20864774868d22b5ea84d31e36",
     "historical-secured-bonds-comparison.json": "7e01c866db768ef872133c99d0b2739e1b76cfcc1fc47ed11e51fa9b8e2787aa",
     "historical-trust-and-corporations-replay.json": "eb5e829d7685e48813222696d384dd9b7ce5fb74d0339118d53925fd56e151be",
+    "legacy-citation-comparison.json": "37e8f5a849e13f85f2cbee9fe226d3c04d6f7b82db04f8277b8edb69e211c0e1",
     "local-government-archived-text.json": "7bf3cd40f80b7ea6622181f1a42b58bf13bca44e628a456758a6e206a31afe58",
     "local-government-commencement.json": "22b7fe88b7ee020139d90bace683ffbf13263a985039b4f6af9e5b5cdf80fbc8",
     "local-government-definition.json": "a9237553b42511592f341508beced7576a62c328a90174ab8a181a67638d8739",
     "local-government-history.json": "6a8b3ab1636ff14c606d0fcddc311fc9b02ac2b016c8d86971fd6e8c4ed6ee6d",
     "local-government-transition.json": "082c494df1eb27c4aa24b2912bd74e2823ef93a60475446a56059f2a954ffa65"
   },
-  "reconstructed": 25,
+  "reconstructed": 26,
   "records": [
     {
       "citation": {
@@ -130,6 +132,7 @@
         "targets": []
       },
       "law": "132AC0000000048",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "商法"
@@ -187,6 +190,7 @@
         "targets": []
       },
       "law": "140AC0000000045",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "刑法"
@@ -215,6 +219,7 @@
         "targets": []
       },
       "law": "140AC0000000045",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "刑法"
@@ -339,6 +344,7 @@
         "targets": []
       },
       "law": "322AC0000000132",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "農業協同組合法"
@@ -423,6 +429,7 @@
         "targets": []
       },
       "law": "323AC0000000120",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "国家行政組織法"
@@ -451,6 +458,7 @@
         "targets": []
       },
       "law": "323AC0000000205",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "医療法"
@@ -479,6 +487,7 @@
         "targets": []
       },
       "law": "324AC0000000181",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "中小企業等協同組合法"
@@ -507,6 +516,7 @@
         "targets": []
       },
       "law": "325AC0000000226",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "地方税法"
@@ -563,6 +573,7 @@
         "targets": []
       },
       "law": "326AC0100000198",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "投資信託及び投資法人に関する法律"
@@ -591,6 +602,7 @@
         "targets": []
       },
       "law": "326AC1000000238",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "信用金庫法"
@@ -619,6 +631,7 @@
         "targets": []
       },
       "law": "327AC0000000187",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "長期信用銀行法"
@@ -647,6 +660,7 @@
         "targets": []
       },
       "law": "328AC0100000227",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "労働金庫法"
@@ -675,6 +689,7 @@
         "targets": []
       },
       "law": "334AC0000000127",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "商標法"
@@ -759,6 +774,7 @@
         "targets": []
       },
       "law": "354AC0000000004",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "民事執行法"
@@ -787,6 +803,7 @@
         "targets": []
       },
       "law": "354AC0000000004",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "民事執行法"
@@ -815,6 +832,7 @@
         "targets": []
       },
       "law": "356AC0000000059",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "銀行法"
@@ -843,6 +861,7 @@
         "targets": []
       },
       "law": "356AC0000000059",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "銀行法"
@@ -958,6 +977,7 @@
         "targets": []
       },
       "law": "363AC0000000108",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "消費税法"
@@ -985,9 +1005,11 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-civil-preservation-html-replay.json",
       "law": "401AC0000000091",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "text_status": "whole-article-reconstructed-from-dated-legacy-bracket",
       "title": "民事保全法"
     },
     {
@@ -1014,6 +1036,7 @@
         "targets": []
       },
       "law": "407AC0000000105",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "保険業法"
@@ -1042,6 +1065,7 @@
         "targets": []
       },
       "law": "407AC0000000105",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "保険業法"
@@ -1070,6 +1094,7 @@
         "targets": []
       },
       "law": "408AC0000000109",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "民事訴訟法"
@@ -1098,6 +1123,7 @@
         "targets": []
       },
       "law": "410AC0000000105",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "資産の流動化に関する法律"
@@ -1155,6 +1181,7 @@
         "targets": []
       },
       "law": "413AC0000000075",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "社債、株式等の振替に関する法律"
@@ -1183,6 +1210,7 @@
         "targets": []
       },
       "law": "413AC0000000093",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "農林中央金庫法"
@@ -1472,6 +1500,7 @@
         "targets": []
       },
       "law": "416AC0000000154",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "信託業法"
@@ -1616,6 +1645,7 @@
         "targets": []
       },
       "law": "417AC0000000097",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "郵政民営化法"
@@ -1760,12 +1790,13 @@
         "targets": []
       },
       "law": "419AC0000000074",
+      "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "株式会社商工組合中央金庫法"
     }
   ],
-  "unverified": 36,
+  "unverified": 35,
   "unverified_by_law": {
     "132AC0000000048": 1,
     "140AC0000000045": 2,
@@ -1786,7 +1817,6 @@
     "354AC0000000004": 2,
     "356AC0000000059": 2,
     "363AC0000000108": 1,
-    "401AC0000000091": 1,
     "407AC0000000105": 2,
     "408AC0000000109": 1,
     "410AC0000000105": 1,

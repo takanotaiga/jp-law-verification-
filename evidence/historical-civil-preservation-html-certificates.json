@@ -1,0 +1,115 @@
+{
+  "bindings": {
+    "640550b4146fe5f3bc4a3fb2f3e4310a02b875324d425ccdb376d5172d1565b1": {
+      "citation": {
+        "address": [
+          "56",
+          "",
+          ""
+        ],
+        "asof": "2009-01-05",
+        "law_candidates": [
+          "401AC0000000091"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成元年法律第九十一号）第五十六条",
+        "revision": "211AC0000000062_20090105_416AC0000000088",
+        "source_sha256": "313754362a02544f8f6bea8136223e2f613a34c72410c757df24585b81ef82ca",
+        "span": [
+          23,
+          40
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "before-commencement",
+      "report_sha256": "a53881bbb0e68492c5ceddf60688de1f63aa459f8bfa254ac0549f0d251cf8df"
+    },
+    "97d4a65d8a2940b92ee303492b03097539e28a16da4daa884e39762186210643": {
+      "citation": {
+        "address": [
+          "56",
+          "",
+          ""
+        ],
+        "asof": "2009-01-05",
+        "law_candidates": [
+          "401AC0000000091"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成元年法律第九十一号）第五十六条",
+        "revision": "211AC0000000062_20090105_416AC0000000088",
+        "source_sha256": "313754362a02544f8f6bea8136223e2f613a34c72410c757df24585b81ef82ca",
+        "span": [
+          23,
+          40
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "companion-amendment-excludes-article-56",
+      "report_sha256": "a53881bbb0e68492c5ceddf60688de1f63aa459f8bfa254ac0549f0d251cf8df"
+    },
+    "a7eb77e2ae809c5e11daab2f3dea0f7f717863046cb7240ee9ba516d04b16bfa": {
+      "citation": {
+        "address": [
+          "56",
+          "",
+          ""
+        ],
+        "asof": "2009-01-05",
+        "law_candidates": [
+          "401AC0000000091"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成元年法律第九十一号）第五十六条",
+        "revision": "211AC0000000062_20090105_416AC0000000088",
+        "source_sha256": "313754362a02544f8f6bea8136223e2f613a34c72410c757df24585b81ef82ca",
+        "span": [
+          23,
+          40
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "as-of-citation",
+      "report_sha256": "a53881bbb0e68492c5ceddf60688de1f63aa459f8bfa254ac0549f0d251cf8df"
+    },
+    "d76bc7c322bad9496f7aa2835c3ef71f80c693aa0e7b13e3b3a94ebcd07a1f62": {
+      "citation": {
+        "address": [
+          "56",
+          "",
+          ""
+        ],
+        "asof": "2009-01-05",
+        "law_candidates": [
+          "401AC0000000091"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成元年法律第九十一号）第五十六条",
+        "revision": "211AC0000000062_20090105_416AC0000000088",
+        "source_sha256": "313754362a02544f8f6bea8136223e2f613a34c72410c757df24585b81ef82ca",
+        "span": [
+          23,
+          40
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "agrees-with-xml",
+      "report_sha256": "a53881bbb0e68492c5ceddf60688de1f63aa459f8bfa254ac0549f0d251cf8df"
+    }
+  },
+  "kernel_inputs": {
+    "JPVerify/ArticleTextHistory.lean": "a793b6f9981cc40df365d8dc385931f2d706bd71f9c98e739a5fdd70236e6601",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "lean_sha256": "9d8336958b3315f879418eb8410c84781743a7a6c7792c83524e310b2553f56a",
+  "namespace": "JPVerify.CivilPreservationLegacyCertificates",
+  "report_sha256": "a53881bbb0e68492c5ceddf60688de1f63aa459f8bfa254ac0549f0d251cf8df"
+}

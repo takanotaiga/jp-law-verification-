@@ -1,0 +1,1328 @@
+{
+  "bindings": {
+    "0095164187188f73166dbeb56435eeaaa61388b0eed66229cdde4036c6cf8286": {
+      "after": {
+        "archive": "api/legacy-egov/697bd00a60b479a793e6ceff26be034935fee3726171690c3f074dda2a5b3148.html",
+        "bytes": 957448,
+        "captured_utc": "2015-01-06T18:14:33+00:00",
+        "cdx_archive": "api/legacy-egov/22a2010e398ece910650ca7ca56f7f8891fc9b69e1773d32459e2ac45be5b510.json",
+        "cdx_record": {
+          "digest": "K25ISDG2JEJDZU2JKYBPQMOP2QIOHFMX",
+          "length": "121239",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/S26/S26HO198.html",
+          "statuscode": "200",
+          "timestamp": "20150106181433",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s26/s26ho198.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS26%2FS26HO198.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+        "sha256": "697bd00a60b479a793e6ceff26be034935fee3726171690c3f074dda2a5b3148",
+        "timestamp": "20150106181433",
+        "url": "https://web.archive.org/web/20150106181433id_/http://law.e-gov.go.jp/htmldata/S26/S26HO198.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000013900800000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/ca9f8501dbe164969e39900f3081b0630a0673e7ec71edfd002cf63216ffb8be.html",
+        "bytes": 880661,
+        "captured_utc": "2014-09-29T17:36:35+00:00",
+        "cdx_archive": "api/legacy-egov/22a2010e398ece910650ca7ca56f7f8891fc9b69e1773d32459e2ac45be5b510.json",
+        "cdx_record": {
+          "digest": "5PN5QGEJTZTNAUTAYWYNGQF3JUHTZ7WZ",
+          "length": "112397",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/S26/S26HO198.html",
+          "statuscode": "200",
+          "timestamp": "20140929173635",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s26/s26ho198.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS26%2FS26HO198.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+        "sha256": "ca9f8501dbe164969e39900f3081b0630a0673e7ec71edfd002cf63216ffb8be",
+        "timestamp": "20140929173635",
+        "url": "https://web.archive.org/web/20140929173635id_/http://law.e-gov.go.jp/htmldata/S26/S26HO198.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000013900800000001000000000000000000",
+      "citation": {
+        "address": [
+          "139_8",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "326AC0100000198"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[3]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "quote": "昭和二十六年法律第百九十八号）第百三十九条の八",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          17,
+          40
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "326AC0100000198",
+      "status": "bracketing-displays-agree"
+    },
+    "1b32066133a9b0b17c80b253d892ade53ca13ae6fe7fa9cad20c0fecbb01eec7": {
+      "after": {
+        "archive": "api/legacy-egov/80f67a9d490c4291db6ed31117641480f00a2cffd484b7f311bd95cd3e7246d3.html",
+        "bytes": 695600,
+        "captured_utc": "2015-09-01T01:11:46+00:00",
+        "cdx_archive": "api/legacy-egov/7c6a2f193aeced5ea9079aade9a401dff49dfd4618a03d0d9e1ed257d4db0721.json",
+        "cdx_record": {
+          "digest": "YITSSSMJMHG57FB6THSWUAUAJJYHJPHA",
+          "length": "97866",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S24/S24HO181.html",
+          "statuscode": "200",
+          "timestamp": "20150901011146",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s24/s24ho181.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS24%2FS24HO181.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+        "sha256": "80f67a9d490c4291db6ed31117641480f00a2cffd484b7f311bd95cd3e7246d3",
+        "timestamp": "20150901011146",
+        "url": "https://web.archive.org/web/20150901011146id_/http://law.e-gov.go.jp:80/htmldata/S24/S24HO181.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000000900800000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/2b6dfa190b98bc430a43534c40833fb0f93781509051d3a7126f8908233dc828.html",
+        "bytes": 700602,
+        "captured_utc": "2015-03-24T11:29:17+00:00",
+        "cdx_archive": "api/legacy-egov/7c6a2f193aeced5ea9079aade9a401dff49dfd4618a03d0d9e1ed257d4db0721.json",
+        "cdx_record": {
+          "digest": "74WUHSA3VP6BYMUZ4AOUI2DCLEGTWIAZ",
+          "length": "98397",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/S24/S24HO181.html",
+          "statuscode": "200",
+          "timestamp": "20150324112917",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s24/s24ho181.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS24%2FS24HO181.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+        "sha256": "2b6dfa190b98bc430a43534c40833fb0f93781509051d3a7126f8908233dc828",
+        "timestamp": "20150324112917",
+        "url": "https://web.archive.org/web/20150324112917id_/http://law.e-gov.go.jp/htmldata/S24/S24HO181.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000000900800000001000000000000000000",
+      "citation": {
+        "address": [
+          "9_8",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "324AC0000000181"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十四年法律第百八十一号）第九条の八",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          11,
+          31
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "324AC0000000181",
+      "status": "bracketing-displays-agree"
+    },
+    "241e5fb1f1522d433e22101c8e0aa3826b47a9f8d1bc3feaa0e9a02ce6670338": {
+      "after": {
+        "archive": "api/legacy-egov/6260a66e49705af07e4569215c7dd56625c6c0f9a02f1d44741937d3d8732071.html",
+        "bytes": 295017,
+        "captured_utc": "2005-04-10T06:16:02+00:00",
+        "cdx_archive": "api/legacy-egov/eadf801e7ee1ffc389f8d5324c680e4ad981f54d18aae7e6b1e7d531943bcb47.json",
+        "cdx_record": {
+          "digest": "F4O3EB3I23CNQJ5F6ICT5ZLLYJ7L4DFT",
+          "length": "46132",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S54/S54HO004.html",
+          "statuscode": "200",
+          "timestamp": "20050410061602",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s54/s54ho004.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS54%2FS54HO004.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20040331&to=20060402",
+        "sha256": "6260a66e49705af07e4569215c7dd56625c6c0f9a02f1d44741937d3d8732071",
+        "timestamp": "20050410061602",
+        "url": "https://web.archive.org/web/20050410061602id_/http://law.e-gov.go.jp:80/htmldata/S54/S54HO004.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000015600000000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/6260a66e49705af07e4569215c7dd56625c6c0f9a02f1d44741937d3d8732071.html",
+        "bytes": 295017,
+        "captured_utc": "2005-03-01T06:52:56+00:00",
+        "cdx_archive": "api/legacy-egov/eadf801e7ee1ffc389f8d5324c680e4ad981f54d18aae7e6b1e7d531943bcb47.json",
+        "cdx_record": {
+          "digest": "F4O3EB3I23CNQJ5F6ICT5ZLLYJ7L4DFT",
+          "length": "46059",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S54/S54HO004.html",
+          "statuscode": "200",
+          "timestamp": "20050301065256",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s54/s54ho004.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS54%2FS54HO004.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20040331&to=20060402",
+        "sha256": "6260a66e49705af07e4569215c7dd56625c6c0f9a02f1d44741937d3d8732071",
+        "timestamp": "20050301065256",
+        "url": "https://web.archive.org/web/20050301065256id_/http://law.e-gov.go.jp:80/htmldata/S54/S54HO004.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000015600000000001000000000000000000",
+      "citation": {
+        "address": [
+          "156",
+          "1",
+          ""
+        ],
+        "asof": "2005-04-01",
+        "law_candidates": [
+          "354AC0000000004"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和五十四年法律第四号）第百五十六条第一項",
+        "revision": "126IO0000000261_20050401_416CO0000000419",
+        "source_sha256": "d5334a1879d566aed020eb18c3a1f1c114d04dc94c47215b64af30f6ab1bbf81",
+        "span": [
+          6,
+          27
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "354AC0000000004",
+      "status": "bracketing-displays-agree"
+    },
+    "2620c5c0875f47bc0b040c44fb50fabf81fbec6169b049f8b8c43c35e9bdb1b8": {
+      "after": {
+        "archive": "api/legacy-egov/59c00450bbff735f4502b6d643cb73decb4a6ce3b0063f40d815451d17867226.html",
+        "bytes": 6135652,
+        "captured_utc": "2015-02-10T03:33:54+00:00",
+        "cdx_archive": "api/legacy-egov/06eddece746e7ee8ed032f60b75206a946e41502cf6f08a2182aef0cad46182c.json",
+        "cdx_record": {
+          "digest": "5EGVVKSXZCWLVBKWXOV6UUSQMOB3ROBY",
+          "length": "840129",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S25/S25HO226.html",
+          "statuscode": "200",
+          "timestamp": "20150210033354",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s25/s25ho226.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS25%2FS25HO226.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+        "sha256": "59c00450bbff735f4502b6d643cb73decb4a6ce3b0063f40d815451d17867226",
+        "timestamp": "20150210033354",
+        "url": "https://web.archive.org/web/20150210033354id_/http://law.e-gov.go.jp:80/htmldata/S25/S25HO226.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000000100000000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/d622c02fba2b1338e77d228590fcbc34f2e39ad6490f9e6be9da992a9d79d9ef.html",
+        "bytes": 6111288,
+        "captured_utc": "2014-07-01T14:53:48+00:00",
+        "cdx_archive": "api/legacy-egov/06eddece746e7ee8ed032f60b75206a946e41502cf6f08a2182aef0cad46182c.json",
+        "cdx_record": {
+          "digest": "SUYSQ4HLBAO5BKBQ5QE5IRYQ2QWZZXM2",
+          "length": "837385",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/S25/S25HO226.html",
+          "statuscode": "200",
+          "timestamp": "20140701145348",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s25/s25ho226.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS25%2FS25HO226.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+        "sha256": "d622c02fba2b1338e77d228590fcbc34f2e39ad6490f9e6be9da992a9d79d9ef",
+        "timestamp": "20140701145348",
+        "url": "https://web.archive.org/web/20140701145348id_/http://law.e-gov.go.jp/htmldata/S25/S25HO226.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000000100000000001000000000000000000",
+      "citation": {
+        "address": [
+          "1",
+          "1",
+          "14"
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "325AC0000000226"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百二十六号）第一条第一項第十四号",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          80,
+          106
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "325AC0000000226",
+      "status": "bracketing-displays-agree"
+    },
+    "2f4689e901d45c4931270eebf52f3520f5ad1d1d26930bc99db753363d8b8420": {
+      "after": {
+        "archive": "api/legacy-egov/3648551d373de99e990837337bb9d044c536ffe50c3208947a6e632c58cc6ef3.html",
+        "bytes": 913895,
+        "captured_utc": "2015-03-11T14:51:36+00:00",
+        "cdx_archive": "api/legacy-egov/42774a9ca43d41139713b3995b2c38b473e4cf633bcdc06ef776c7b68e372d81.json",
+        "cdx_record": {
+          "digest": "2ERPVHEQTOERIOWQ2PEQMOMSGFXWXCI3",
+          "length": "119537",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/H10/H10HO105.html",
+          "statuscode": "200",
+          "timestamp": "20150311145136",
+          "urlkey": "jp,go,e-gov,law)/htmldata/h10/h10ho105.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH10%2FH10HO105.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+        "sha256": "3648551d373de99e990837337bb9d044c536ffe50c3208947a6e632c58cc6ef3",
+        "timestamp": "20150311145136",
+        "url": "https://web.archive.org/web/20150311145136id_/http://law.e-gov.go.jp:80/htmldata/H10/H10HO105.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000012600000000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/256ee318e48d5287db3a837579a5955906ff48e74cbc0b66ad82bb14d73004ef.html",
+        "bytes": 911152,
+        "captured_utc": "2014-02-07T03:08:18+00:00",
+        "cdx_archive": "api/legacy-egov/42774a9ca43d41139713b3995b2c38b473e4cf633bcdc06ef776c7b68e372d81.json",
+        "cdx_record": {
+          "digest": "KUSIM6YMASI3BJHZAIF7ORMFHQWTM7A6",
+          "length": "119522",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/H10/H10HO105.html",
+          "statuscode": "200",
+          "timestamp": "20140207030818",
+          "urlkey": "jp,go,e-gov,law)/htmldata/h10/h10ho105.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH10%2FH10HO105.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+        "sha256": "256ee318e48d5287db3a837579a5955906ff48e74cbc0b66ad82bb14d73004ef",
+        "timestamp": "20140207030818",
+        "url": "https://web.archive.org/web/20140207030818id_/http://law.e-gov.go.jp/htmldata/H10/H10HO105.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000012600000000001000000000000000000",
+      "citation": {
+        "address": [
+          "126",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "410AC0000000105"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[5]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "quote": "平成十年法律第百五号）第百二十六条",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          13,
+          30
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "410AC0000000105",
+      "status": "bracketing-displays-agree"
+    },
+    "31f4c3bf129a9d0caaa8a60431c6dede1da4d7c68d33858d794f544fbfb3e857": {
+      "after": {
+        "archive": "api/legacy-egov/82f2bbd15d5f8a2932737467d605cfb165bf7293b042e5ffdbe889f5788d9f0e.html",
+        "bytes": 562044,
+        "captured_utc": "2013-01-20T06:51:46+00:00",
+        "cdx_archive": "api/legacy-egov/9c1c2d5a3fbf38316a2891bb8e6fbf14fa28755c6c677c13cd6dd10c5b71b6d7.json",
+        "cdx_record": {
+          "digest": "DUKOZZRRQMBKWBIQQHH34B6X7CC3VVMT",
+          "length": "84052",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/S56/S56HO059.html",
+          "statuscode": "200",
+          "timestamp": "20130120065146",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s56/s56ho059.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS56%2FS56HO059.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20111001&to=20131002",
+        "sha256": "82f2bbd15d5f8a2932737467d605cfb165bf7293b042e5ffdbe889f5788d9f0e",
+        "timestamp": "20130120065146",
+        "url": "https://web.archive.org/web/20130120065146id_/http://law.e-gov.go.jp/htmldata/S56/S56HO059.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000000200000000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/84dd48249ef1ea945ae9c21575116edd5526e7efa60b42328eed61560ace5955.html",
+        "bytes": 558997,
+        "captured_utc": "2012-08-25T21:17:04+00:00",
+        "cdx_archive": "api/legacy-egov/9c1c2d5a3fbf38316a2891bb8e6fbf14fa28755c6c677c13cd6dd10c5b71b6d7.json",
+        "cdx_record": {
+          "digest": "ADMQGHY5ASO5UD35BTGRDNUNLJPXGR6M",
+          "length": "83353",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S56/S56HO059.html",
+          "statuscode": "200",
+          "timestamp": "20120825211704",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s56/s56ho059.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS56%2FS56HO059.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20111001&to=20131002",
+        "sha256": "84dd48249ef1ea945ae9c21575116edd5526e7efa60b42328eed61560ace5955",
+        "timestamp": "20120825211704",
+        "url": "https://web.archive.org/web/20120825211704id_/http://law.e-gov.go.jp:80/htmldata/S56/S56HO059.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000000200000000001000000000000000000",
+      "citation": {
+        "address": [
+          "2",
+          "14",
+          ""
+        ],
+        "asof": "2012-10-01",
+        "law_candidates": [
+          "356AC0000000059"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和五十六年法律第五十九号）第二条第十四項",
+        "revision": "205M10000040032_20121001_424M60000040056",
+        "source_sha256": "c544daf0984e6456b850362444e6881278793c57f9314ef1ee510f0c27336cb8",
+        "span": [
+          158,
+          179
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "356AC0000000059",
+      "status": "bracketing-displays-agree"
+    },
+    "45c4122a4aea3ea86a74e61f0707cb9d437729d338a029797826dae24edc5bf4": {
+      "after": {
+        "archive": "api/legacy-egov/6eea58d4ed4ab6ed0fb5fe0026514c5f3bbfb3698dfb89f960ef4eaa3e36eddf.html",
+        "bytes": 2265761,
+        "captured_utc": "2015-10-04T12:25:36+00:00",
+        "cdx_archive": "api/legacy-egov/acaeb1b30e91772cbc02145e861cf3967a79d04bd7e387a1eb962c1841aeec66.json",
+        "cdx_record": {
+          "digest": "FA2HUWYUXQYLVVXNRFRCQARYOLJB2GMZ",
+          "length": "311633",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/H07/H07HO105.html",
+          "statuscode": "200",
+          "timestamp": "20151004122536",
+          "urlkey": "jp,go,e-gov,law)/htmldata/h07/h07ho105.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH07%2FH07HO105.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+        "sha256": "6eea58d4ed4ab6ed0fb5fe0026514c5f3bbfb3698dfb89f960ef4eaa3e36eddf",
+        "timestamp": "20151004122536",
+        "url": "https://web.archive.org/web/20151004122536id_/http://law.e-gov.go.jp:80/htmldata/H07/H07HO105.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000009700000000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/b504c2cc934e1c9f229cab0886ce3b1219d87cc99d7cc278308b902aa0cbe4a4.html",
+        "bytes": 2191625,
+        "captured_utc": "2015-03-29T13:29:24+00:00",
+        "cdx_archive": "api/legacy-egov/acaeb1b30e91772cbc02145e861cf3967a79d04bd7e387a1eb962c1841aeec66.json",
+        "cdx_record": {
+          "digest": "DGQ3C62SQZNOQBRMI3KM7ZXNAPD7H26C",
+          "length": "303823",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/H07/H07HO105.html",
+          "statuscode": "200",
+          "timestamp": "20150329132924",
+          "urlkey": "jp,go,e-gov,law)/htmldata/h07/h07ho105.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH07%2FH07HO105.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+        "sha256": "b504c2cc934e1c9f229cab0886ce3b1219d87cc99d7cc278308b902aa0cbe4a4",
+        "timestamp": "20150329132924",
+        "url": "https://web.archive.org/web/20150329132924id_/http://law.e-gov.go.jp/htmldata/H07/H07HO105.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000009700000000001000000000000000000",
+      "citation": {
+        "address": [
+          "97",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "407AC0000000105"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成七年法律第百五号）第九十七条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          5,
+          21
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "407AC0000000105",
+      "status": "bracketing-displays-agree"
+    },
+    "464f5f0ce23442baa136bf1ae7da28e72fb4e502560df8e0778e5d9debf244ca": {
+      "after": {
+        "archive": "api/legacy-egov/1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425.html",
+        "bytes": 863110,
+        "captured_utc": "2015-06-11T06:53:26+00:00",
+        "cdx_archive": "api/legacy-egov/c81eeb31d79d8f87bf2dbdb665eb303929ad797ef40cf09ce98128e6ebfe24d9.json",
+        "cdx_record": {
+          "digest": "NFKNOZKUZYAW72O5XUQQJADVBFFBHWKK",
+          "length": "121164",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S22/S22HO132.html",
+          "statuscode": "200",
+          "timestamp": "20150611065326",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s22/s22ho132.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS22%2FS22HO132.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+        "sha256": "1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425",
+        "timestamp": "20150611065326",
+        "url": "https://web.archive.org/web/20150611065326id_/http://law.e-gov.go.jp:80/htmldata/S22/S22HO132.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000001000000000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425.html",
+        "bytes": 863110,
+        "captured_utc": "2015-04-29T19:19:42+00:00",
+        "cdx_archive": "api/legacy-egov/c81eeb31d79d8f87bf2dbdb665eb303929ad797ef40cf09ce98128e6ebfe24d9.json",
+        "cdx_record": {
+          "digest": "NFKNOZKUZYAW72O5XUQQJADVBFFBHWKK",
+          "length": "121355",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/S22/S22HO132.html",
+          "statuscode": "200",
+          "timestamp": "20150429191942",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s22/s22ho132.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS22%2FS22HO132.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+        "sha256": "1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425",
+        "timestamp": "20150429191942",
+        "url": "https://web.archive.org/web/20150429191942id_/http://law.e-gov.go.jp/htmldata/S22/S22HO132.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000001000000000001000000000000000000",
+      "citation": {
+        "address": [
+          "10",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "322AC0000000132"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[8]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十二年法律第百三十二号）第十条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          8,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "322AC0000000132",
+      "status": "bracketing-displays-agree"
+    },
+    "48bb0c251816e9680686c6d4338038448a2930fb92dbe98de3c002918edcd923": {
+      "after": {
+        "archive": "api/legacy-egov/63104bd21dc2c7cf7bc80febdd91934833441a8bb33d6bb14e9c5d42925b08ba.html",
+        "bytes": 443666,
+        "captured_utc": "2010-02-18T15:33:55+00:00",
+        "cdx_archive": "api/legacy-egov/172329067ce0a0e166b3cd717411afff7fbb6b9c3608452790d7fa595b15b512.json",
+        "cdx_record": {
+          "digest": "M4LDFHYVKUGE3NDFGO3EHWXYUEPZKRQT",
+          "length": "70222",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S63/S63HO108.html",
+          "statuscode": "200",
+          "timestamp": "20100218153355",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s63/s63ho108.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS63%2FS63HO108.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20080331&to=20100402",
+        "sha256": "63104bd21dc2c7cf7bc80febdd91934833441a8bb33d6bb14e9c5d42925b08ba",
+        "timestamp": "20100218153355",
+        "url": "https://web.archive.org/web/20100218153355id_/http://law.e-gov.go.jp:80/htmldata/S63/S63HO108.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000004700000000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/1814f752da07e28275aa11b1e041dbbadfc124790dbf83df0dc9dc46c5697e20.html",
+        "bytes": 442264,
+        "captured_utc": "2009-02-11T05:15:55+00:00",
+        "cdx_archive": "api/legacy-egov/172329067ce0a0e166b3cd717411afff7fbb6b9c3608452790d7fa595b15b512.json",
+        "cdx_record": {
+          "digest": "Q7SHB5AV3EMKXAB2AZAT6KP6KRS3UUNV",
+          "length": "70071",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S63/S63HO108.html",
+          "statuscode": "200",
+          "timestamp": "20090211051555",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s63/s63ho108.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS63%2FS63HO108.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20080331&to=20100402",
+        "sha256": "1814f752da07e28275aa11b1e041dbbadfc124790dbf83df0dc9dc46c5697e20",
+        "timestamp": "20090211051555",
+        "url": "https://web.archive.org/web/20090211051555id_/http://law.e-gov.go.jp:80/htmldata/S63/S63HO108.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000004700000000001000000000000000000",
+      "citation": {
+        "address": [
+          "47",
+          "2",
+          ""
+        ],
+        "asof": "2009-04-01",
+        "law_candidates": [
+          "363AC0000000108"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和六十三年法律第百八号）第四十七条第二項",
+        "revision": "133IO0000000052_20090401_421CO0000000107",
+        "source_sha256": "e1820d74c3a05124a17c4e28d2e3760267930a6e8582404ae13098e80db45ce0",
+        "span": [
+          5,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "363AC0000000108",
+      "status": "bracketing-displays-agree"
+    },
+    "5630f1d2051c1a6549578850f11b128ee5b03155fac4c68f68dda487ad244164": {
+      "after": {
+        "archive": "api/legacy-egov/a8b0d74ea51fc8d684dec55030f3df73f90b7c5b81bc82a81933756d4728f7e4.html",
+        "bytes": 604290,
+        "captured_utc": "2015-09-05T23:39:15+00:00",
+        "cdx_archive": "api/legacy-egov/5f2a6cc1a3d563cf3013fddac46dcfb707b46cfee4e3010f6bbdbe3b3cae7d29.json",
+        "cdx_record": {
+          "digest": "4AQKGKZ2Z6JTKG6AGWHZ24BYQ2RPYRGL",
+          "length": "83696",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S26/S26HO238.html",
+          "statuscode": "200",
+          "timestamp": "20150905233915",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s26/s26ho238.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS26%2FS26HO238.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+        "sha256": "a8b0d74ea51fc8d684dec55030f3df73f90b7c5b81bc82a81933756d4728f7e4",
+        "timestamp": "20150905233915",
+        "url": "https://web.archive.org/web/20150905233915id_/http://law.e-gov.go.jp:80/htmldata/S26/S26HO238.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000005300000000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/d046fcf32abe8e4754ce4e5f13a3ce3b58f975df7291e41b8197c255827a7ce0.html",
+        "bytes": 603771,
+        "captured_utc": "2015-04-13T06:06:57+00:00",
+        "cdx_archive": "api/legacy-egov/5f2a6cc1a3d563cf3013fddac46dcfb707b46cfee4e3010f6bbdbe3b3cae7d29.json",
+        "cdx_record": {
+          "digest": "YYLQNZ3YFZJSFINRBCDJECYRMWCOLDEL",
+          "length": "82962",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S26/S26HO238.html",
+          "statuscode": "200",
+          "timestamp": "20150413060657",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s26/s26ho238.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS26%2FS26HO238.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+        "sha256": "d046fcf32abe8e4754ce4e5f13a3ce3b58f975df7291e41b8197c255827a7ce0",
+        "timestamp": "20150413060657",
+        "url": "https://web.archive.org/web/20150413060657id_/http://law.e-gov.go.jp:80/htmldata/S26/S26HO238.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000005300000000001000000000000000000",
+      "citation": {
+        "address": [
+          "53",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "326AC1000000238"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十六年法律第二百三十八号）第五十三条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          6,
+          27
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "326AC1000000238",
+      "status": "bracketing-displays-agree"
+    },
+    "5fccf17ab531f345c6d4da25d27aa1c22d62a33d62bcd372d31f68b835938f19": {
+      "after": {
+        "archive": "api/legacy-egov/6c541b578d5d3d0d3317d1ddbfea6563860a6ddad8f84ac5f8bfdcdb7a3391d8.html",
+        "bytes": 420075,
+        "captured_utc": "2017-01-18T02:05:59+00:00",
+        "cdx_archive": "api/legacy-egov/eee56cb67a0e4252227c019c1669caa3060ebac0ea85a0e9f21e9fca6a3d9c01.json",
+        "cdx_record": {
+          "digest": "GCLMQA7S2R7IHU3YJOKSEIXMQJNVF5PW",
+          "length": "58190",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/S34/S34HO127.html",
+          "statuscode": "200",
+          "timestamp": "20170118020559",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s34/s34ho127.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS34%2FS34HO127.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20151216&to=20171217",
+        "sha256": "6c541b578d5d3d0d3317d1ddbfea6563860a6ddad8f84ac5f8bfdcdb7a3391d8",
+        "timestamp": "20170118020559",
+        "url": "https://web.archive.org/web/20170118020559id_/http://law.e-gov.go.jp/htmldata/S34/S34HO127.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000002900000000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/6c541b578d5d3d0d3317d1ddbfea6563860a6ddad8f84ac5f8bfdcdb7a3391d8.html",
+        "bytes": 420075,
+        "captured_utc": "2016-12-01T01:47:20+00:00",
+        "cdx_archive": "api/legacy-egov/eee56cb67a0e4252227c019c1669caa3060ebac0ea85a0e9f21e9fca6a3d9c01.json",
+        "cdx_record": {
+          "digest": "GCLMQA7S2R7IHU3YJOKSEIXMQJNVF5PW",
+          "length": "58703",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S34/S34HO127.html",
+          "statuscode": "200",
+          "timestamp": "20161201014720",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s34/s34ho127.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS34%2FS34HO127.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20151216&to=20171217",
+        "sha256": "6c541b578d5d3d0d3317d1ddbfea6563860a6ddad8f84ac5f8bfdcdb7a3391d8",
+        "timestamp": "20161201014720",
+        "url": "https://web.archive.org/web/20161201014720id_/http://law.e-gov.go.jp:80/htmldata/S34/S34HO127.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000002900000000001000000000000000000",
+      "citation": {
+        "address": [
+          "29",
+          "",
+          ""
+        ],
+        "asof": "2016-12-16",
+        "law_candidates": [
+          "334AC0000000127"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[23]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和三十四年法律第百二十七号）第二十九条",
+        "revision": "334AC0000000121_20161216_428AC0000000108",
+        "source_sha256": "3b85ff4f5c8c19517e5142f6a2a5523ecc938756fea956ce32304cefe312a48d",
+        "span": [
+          639,
+          659
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "334AC0000000127",
+      "status": "bracketing-displays-agree"
+    },
+    "60fae5891286e206cced17e7c89006976a7fd333c018c29157a3add647d07bab": {
+      "after": {
+        "archive": "api/legacy-egov/4f999bb54f7036f9f8b3aae217c7f762a5a3862a25606bdc39d2e8cf885d1b00.html",
+        "bytes": 596706,
+        "captured_utc": "2015-11-01T15:53:15+00:00",
+        "cdx_archive": "api/legacy-egov/db03fcdf2e8dc92f5f6a86897ffb0b24c7ef69fac225c2e8e4ec762cc0e3c76e.json",
+        "cdx_record": {
+          "digest": "WVRVXYADSGZVBYMLXM63HQL5VAWLQ6VX",
+          "length": "89335",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S56/S56HO059.html",
+          "statuscode": "200",
+          "timestamp": "20151101155315",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s56/s56ho059.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS56%2FS56HO059.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+        "sha256": "4f999bb54f7036f9f8b3aae217c7f762a5a3862a25606bdc39d2e8cf885d1b00",
+        "timestamp": "20151101155315",
+        "url": "https://web.archive.org/web/20151101155315id_/http://law.e-gov.go.jp:80/htmldata/S56/S56HO059.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000001000000000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/d985e9976efc1a8756c340a65716f6b2bf8f589902a97c7602deca478695b18a.html",
+        "bytes": 599411,
+        "captured_utc": "2015-04-19T03:51:50+00:00",
+        "cdx_archive": "api/legacy-egov/db03fcdf2e8dc92f5f6a86897ffb0b24c7ef69fac225c2e8e4ec762cc0e3c76e.json",
+        "cdx_record": {
+          "digest": "PX5WODZWNIFHIJYRWYWBCTJ7RV5LVBVV",
+          "length": "89619",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S56/S56HO059.html",
+          "statuscode": "200",
+          "timestamp": "20150419035150",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s56/s56ho059.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS56%2FS56HO059.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+        "sha256": "d985e9976efc1a8756c340a65716f6b2bf8f589902a97c7602deca478695b18a",
+        "timestamp": "20150419035150",
+        "url": "https://web.archive.org/web/20150419035150id_/http://law.e-gov.go.jp:80/htmldata/S56/S56HO059.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000001000000000001000000000000000000",
+      "citation": {
+        "address": [
+          "10",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "356AC0000000059"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和五十六年法律第五十九号）第十条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          4,
+          21
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "356AC0000000059",
+      "status": "bracketing-displays-agree"
+    },
+    "636669a158dff8b42e013a8f2a540308e9de7738fabbb25f7a6c47c0e6ce7184": {
+      "after": {
+        "archive": "api/legacy-egov/311ef7edd23ddc4c2c488615a8b436ad5055c98f7a61f343a77e977f80ef168f.html",
+        "bytes": 200294,
+        "captured_utc": "2007-09-30T22:11:13+00:00",
+        "cdx_archive": "api/legacy-egov/227f8af1beab0c113d4a44fb8e35745bf05c1cf9e98b9054209c87e959b44988.json",
+        "cdx_record": {
+          "digest": "YCELAMWU4LIDDK6XUDOBKWD6D32BIORX",
+          "length": "28619",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/M40/M40HO045.html",
+          "statuscode": "200",
+          "timestamp": "20070930221113",
+          "urlkey": "jp,go,e-gov,law)/htmldata/m40/m40ho045.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FM40%2FM40HO045.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20060901&to=20080902",
+        "sha256": "311ef7edd23ddc4c2c488615a8b436ad5055c98f7a61f343a77e977f80ef168f",
+        "timestamp": "20070930221113",
+        "url": "https://web.archive.org/web/20070930221113id_/http://law.e-gov.go.jp/htmldata/M40/M40HO045.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000000400200000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/311ef7edd23ddc4c2c488615a8b436ad5055c98f7a61f343a77e977f80ef168f.html",
+        "bytes": 200294,
+        "captured_utc": "2007-08-26T16:25:44+00:00",
+        "cdx_archive": "api/legacy-egov/227f8af1beab0c113d4a44fb8e35745bf05c1cf9e98b9054209c87e959b44988.json",
+        "cdx_record": {
+          "digest": "YCELAMWU4LIDDK6XUDOBKWD6D32BIORX",
+          "length": "28635",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/M40/M40HO045.html",
+          "statuscode": "200",
+          "timestamp": "20070826162544",
+          "urlkey": "jp,go,e-gov,law)/htmldata/m40/m40ho045.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FM40%2FM40HO045.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20060901&to=20080902",
+        "sha256": "311ef7edd23ddc4c2c488615a8b436ad5055c98f7a61f343a77e977f80ef168f",
+        "timestamp": "20070826162544",
+        "url": "https://web.archive.org/web/20070826162544id_/http://law.e-gov.go.jp:80/htmldata/M40/M40HO045.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000000400200000001000000000000000000",
+      "citation": {
+        "address": [
+          "4_2",
+          "",
+          ""
+        ],
+        "asof": "2007-09-02",
+        "law_candidates": [
+          "140AC0000000045"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治四十年法律第四十五号）第四条の二",
+        "revision": "117DF1000000032_20070902_419AC0000000038",
+        "source_sha256": "9a5fdc8585486e172db060fb358dcd642070cae0f1fc1f3d4bc66fe3170485e4",
+        "span": [
+          14,
+          32
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "140AC0000000045",
+      "status": "bracketing-displays-agree"
+    },
+    "64090f287a17474ff74740d1b1d6e9846f8ce19e914afe4cd43235b5ebc8e181": {
+      "after": {
+        "archive": "api/legacy-egov/c24f0e93d8a1333f191ad491cd020f8d84da25932dd68e87987409b5a1fd7de5.html",
+        "bytes": 94806,
+        "captured_utc": "2009-02-13T16:04:35+00:00",
+        "cdx_archive": "api/legacy-egov/254f3f148afbc3efc2932ed0b1bfb231112198a942341ee5e599331efb57641d.json",
+        "cdx_record": {
+          "digest": "TNCN45UVH3XFS435GG7WUFUZ7N7FOJBC",
+          "length": "14642",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/H01/H01HO091.html",
+          "statuscode": "200",
+          "timestamp": "20090213160435",
+          "urlkey": "jp,go,e-gov,law)/htmldata/h01/h01ho091.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH01%2FH01HO091.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20080105&to=20100106",
+        "sha256": "c24f0e93d8a1333f191ad491cd020f8d84da25932dd68e87987409b5a1fd7de5",
+        "timestamp": "20090213160435",
+        "url": "https://web.archive.org/web/20090213160435id_/http://law.e-gov.go.jp:80/htmldata/H01/H01HO091.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000005600000000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/1f347bd4b8c496333978ffaf9620c7bec569b198cfa7a777c2e259dcb590a576.html",
+        "bytes": 95543,
+        "captured_utc": "2008-09-20T11:33:10+00:00",
+        "cdx_archive": "api/legacy-egov/254f3f148afbc3efc2932ed0b1bfb231112198a942341ee5e599331efb57641d.json",
+        "cdx_record": {
+          "digest": "RSOQEBTWOVHJJDPHIOVJK5HFSX5TWW5U",
+          "length": "14868",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/H01/H01HO091.html",
+          "statuscode": "200",
+          "timestamp": "20080920113310",
+          "urlkey": "jp,go,e-gov,law)/htmldata/h01/h01ho091.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH01%2FH01HO091.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20080105&to=20100106",
+        "sha256": "1f347bd4b8c496333978ffaf9620c7bec569b198cfa7a777c2e259dcb590a576",
+        "timestamp": "20080920113310",
+        "url": "https://web.archive.org/web/20080920113310id_/http://law.e-gov.go.jp:80/htmldata/H01/H01HO091.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000005600000000001000000000000000000",
+      "citation": {
+        "address": [
+          "56",
+          "",
+          ""
+        ],
+        "asof": "2009-01-05",
+        "law_candidates": [
+          "401AC0000000091"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成元年法律第九十一号）第五十六条",
+        "revision": "211AC0000000062_20090105_416AC0000000088",
+        "source_sha256": "313754362a02544f8f6bea8136223e2f613a34c72410c757df24585b81ef82ca",
+        "span": [
+          23,
+          40
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "401AC0000000091",
+      "status": "bracketing-displays-differ"
+    },
+    "6960a64aeb4d4c4234eacb6116ce0e679e0d7c0085f1d1f5894eb5b21d0f57cc": {
+      "after": {
+        "archive": "api/legacy-egov/977ef9143573f0c22c6116206726ea0315a772d9ea729b62ce08d79f1b719430.html",
+        "bytes": 271164,
+        "captured_utc": "2016-03-05T11:40:59+00:00",
+        "cdx_archive": "api/legacy-egov/0eae2cad78554458608f146f688f56b5667bcd9d0260ec4d4a7b12b094d7890a.json",
+        "cdx_record": {
+          "digest": "5KONN4X3LOOSGBZT5FZXMDCOCHPR3ZBG",
+          "length": "42766",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/H19/H19HO074.html",
+          "statuscode": "200",
+          "timestamp": "20160305114059",
+          "urlkey": "jp,go,e-gov,law)/htmldata/h19/h19ho074.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH19%2FH19HO074.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+        "sha256": "977ef9143573f0c22c6116206726ea0315a772d9ea729b62ce08d79f1b719430",
+        "timestamp": "20160305114059",
+        "url": "https://web.archive.org/web/20160305114059id_/http://law.e-gov.go.jp/htmldata/H19/H19HO074.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000002100000000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/ac4272dbf01e568056531c2070d7fe7ab33bbc125de1bbfd859a5a7aff98d6b5.html",
+        "bytes": 271214,
+        "captured_utc": "2015-03-28T03:32:00+00:00",
+        "cdx_archive": "api/legacy-egov/0eae2cad78554458608f146f688f56b5667bcd9d0260ec4d4a7b12b094d7890a.json",
+        "cdx_record": {
+          "digest": "WZSF4EWMKDYEQVZ2TZH7JIZSDYGV5LUL",
+          "length": "41498",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/H19/H19HO074.html",
+          "statuscode": "200",
+          "timestamp": "20150328033200",
+          "urlkey": "jp,go,e-gov,law)/htmldata/h19/h19ho074.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH19%2FH19HO074.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+        "sha256": "ac4272dbf01e568056531c2070d7fe7ab33bbc125de1bbfd859a5a7aff98d6b5",
+        "timestamp": "20150328033200",
+        "url": "https://web.archive.org/web/20150328033200id_/http://law.e-gov.go.jp:80/htmldata/H19/H19HO074.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000002100000000001000000000000000000",
+      "citation": {
+        "address": [
+          "21",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "419AC0000000074"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成十九年法律第七十四号）第二十一条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          14,
+          32
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "419AC0000000074",
+      "status": "bracketing-displays-agree"
+    },
+    "86b0ec83922cd1bf2d625cca9d91d4f7f68ec722e010a78cf83ca82c3e469127": {
+      "after": {
+        "archive": "api/legacy-egov/1c86d23d368ff1e16febf1f080b76d502226795833f0c76ff342ac51e751c229.html",
+        "bytes": 57171,
+        "captured_utc": "2013-01-06T10:29:38+00:00",
+        "cdx_archive": "api/legacy-egov/bdafb3a2df25c8c5d0a17573575ac0402c40614961902e5add4708cbcdec55c8.json",
+        "cdx_record": {
+          "digest": "ECRUEVNKZPXWRUI6KYLOGEECWHWUL7G2",
+          "length": "10461",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/S23/S23HO120.html",
+          "statuscode": "200",
+          "timestamp": "20130106102938",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s23/s23ho120.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS23%2FS23HO120.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20120101&to=20140102",
+        "sha256": "1c86d23d368ff1e16febf1f080b76d502226795833f0c76ff342ac51e751c229",
+        "timestamp": "20130106102938",
+        "url": "https://web.archive.org/web/20130106102938id_/http://law.e-gov.go.jp/htmldata/S23/S23HO120.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000000800000000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/1c86d23d368ff1e16febf1f080b76d502226795833f0c76ff342ac51e751c229.html",
+        "bytes": 57171,
+        "captured_utc": "2012-12-07T10:31:12+00:00",
+        "cdx_archive": "api/legacy-egov/bdafb3a2df25c8c5d0a17573575ac0402c40614961902e5add4708cbcdec55c8.json",
+        "cdx_record": {
+          "digest": "ECRUEVNKZPXWRUI6KYLOGEECWHWUL7G2",
+          "length": "10365",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S23/S23HO120.html",
+          "statuscode": "200",
+          "timestamp": "20121207103112",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s23/s23ho120.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS23%2FS23HO120.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20120101&to=20140102",
+        "sha256": "1c86d23d368ff1e16febf1f080b76d502226795833f0c76ff342ac51e751c229",
+        "timestamp": "20121207103112",
+        "url": "https://web.archive.org/web/20121207103112id_/http://law.e-gov.go.jp:80/htmldata/S23/S23HO120.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000000800000000001000000000000000000",
+      "citation": {
+        "address": [
+          "8",
+          "",
+          ""
+        ],
+        "asof": "2013-01-01",
+        "law_candidates": [
+          "323AC0000000120"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十三年法律第百二十号）第八条",
+        "revision": "141AC0000000053_20130101_423AC0000000053",
+        "source_sha256": "a29f232427c0c49f5a34485e3e2f53530753acc5aa07a52e90488915fd1886b1",
+        "span": [
+          58,
+          75
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "323AC0000000120",
+      "status": "bracketing-displays-agree"
+    },
+    "8d39e2b852190a59b56c4b7645cd043cc133ddd3b27e1b2769c08b82f35c8692": {
+      "after": {
+        "archive": "api/legacy-egov/b1b256f77f3bc3e300479b82bb3e1fdc28bb232c3ecf62490f06b0b7404c6f51.html",
+        "bytes": 394757,
+        "captured_utc": "2015-10-17T23:54:58+00:00",
+        "cdx_archive": "api/legacy-egov/af35d122acdaab5a71ef8b6688737a2b721761ab5ee46b4ebcaabb06c364c7a6.json",
+        "cdx_record": {
+          "digest": "LEWAMKXWWMD2CLUIS3T4OKUGT6ADWVU2",
+          "length": "57390",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/H16/H16HO154.html",
+          "statuscode": "200",
+          "timestamp": "20151017235458",
+          "urlkey": "jp,go,e-gov,law)/htmldata/h16/h16ho154.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH16%2FH16HO154.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+        "sha256": "b1b256f77f3bc3e300479b82bb3e1fdc28bb232c3ecf62490f06b0b7404c6f51",
+        "timestamp": "20151017235458",
+        "url": "https://web.archive.org/web/20151017235458id_/http://law.e-gov.go.jp:80/htmldata/H16/H16HO154.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000000300000000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/11965d5ac55f3194f5e17c0e410ad08b6f390d48c1f057056347026fca5973f0.html",
+        "bytes": 395718,
+        "captured_utc": "2015-01-14T04:09:43+00:00",
+        "cdx_archive": "api/legacy-egov/af35d122acdaab5a71ef8b6688737a2b721761ab5ee46b4ebcaabb06c364c7a6.json",
+        "cdx_record": {
+          "digest": "IA3ICDISDACVBTR6ZJ25I42Y64GX7IAE",
+          "length": "57709",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/H16/H16HO154.html",
+          "statuscode": "200",
+          "timestamp": "20150114040943",
+          "urlkey": "jp,go,e-gov,law)/htmldata/h16/h16ho154.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH16%2FH16HO154.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+        "sha256": "11965d5ac55f3194f5e17c0e410ad08b6f390d48c1f057056347026fca5973f0",
+        "timestamp": "20150114040943",
+        "url": "https://web.archive.org/web/20150114040943id_/http://law.e-gov.go.jp:80/htmldata/H16/H16HO154.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000000300000000001000000000000000000",
+      "citation": {
+        "address": [
+          "3",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "416AC0000000154"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十六年法律第百五十四号）第三条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          103,
+          120
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "416AC0000000154",
+      "status": "bracketing-displays-agree"
+    },
+    "92a52f39df9bc3d68ae3f019b30610d8bdb59595357e29af24f5f51131cf77ec": {
+      "after": {
+        "archive": "api/legacy-egov/c4c76560a0f0008428dbb48c92c7bbf8b74e52df5f40314e2b3df30831b5b694.html",
+        "bytes": 208560,
+        "captured_utc": "2014-12-07T22:31:08+00:00",
+        "cdx_archive": "api/legacy-egov/b4249d9e43b2fde904b4264dac40cf5d682312b577a2fd4bec097169a72ea452.json",
+        "cdx_record": {
+          "digest": "VII7AW4LFGBWHRNTCOUPSVOYOFA2WQS4",
+          "length": "30352",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/M40/M40HO045.html",
+          "statuscode": "200",
+          "timestamp": "20141207223108",
+          "urlkey": "jp,go,e-gov,law)/htmldata/m40/m40ho045.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FM40%2FM40HO045.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+        "sha256": "c4c76560a0f0008428dbb48c92c7bbf8b74e52df5f40314e2b3df30831b5b694",
+        "timestamp": "20141207223108",
+        "url": "https://web.archive.org/web/20141207223108id_/http://law.e-gov.go.jp/htmldata/M40/M40HO045.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000000200000000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/e1eb657be9d6f41610fb12c92f6bb9c93d247d201576306f649616489ff9538a.html",
+        "bytes": 208554,
+        "captured_utc": "2014-08-12T03:17:25+00:00",
+        "cdx_archive": "api/legacy-egov/b4249d9e43b2fde904b4264dac40cf5d682312b577a2fd4bec097169a72ea452.json",
+        "cdx_record": {
+          "digest": "GQKX3WBF6HMW2SL7N3K3RZHON4Z2MWSD",
+          "length": "30444",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/M40/M40HO045.html",
+          "statuscode": "200",
+          "timestamp": "20140812031725",
+          "urlkey": "jp,go,e-gov,law)/htmldata/m40/m40ho045.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FM40%2FM40HO045.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+        "sha256": "e1eb657be9d6f41610fb12c92f6bb9c93d247d201576306f649616489ff9538a",
+        "timestamp": "20140812031725",
+        "url": "https://web.archive.org/web/20140812031725id_/http://law.e-gov.go.jp/htmldata/M40/M40HO045.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000000200000000001000000000000000000",
+      "citation": {
+        "address": [
+          "2",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "140AC0000000045"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治四十年法律第四十五号）第二条",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          46,
+          62
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "140AC0000000045",
+      "status": "bracketing-displays-agree"
+    },
+    "a9b6b48dd424f51d32e5d85874a5f25f117464901ac42f3123202fe12d493e60": {
+      "after": {
+        "archive": "api/legacy-egov/3f41481d3fecfb33fcf7c2427847d788b4f145936a31124606db513f8e44ad69.html",
+        "bytes": 358667,
+        "captured_utc": "2015-02-07T20:25:14+00:00",
+        "cdx_archive": "api/legacy-egov/f5e9f6a14b5f0859ad65fcd537891344b37aa3c762fc7b4f1ac543936e979393.json",
+        "cdx_record": {
+          "digest": "7PB3K35XAGXF7T4TETNWAO2CLWPHSUKP",
+          "length": "57540",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S23/S23HO205.html",
+          "statuscode": "200",
+          "timestamp": "20150207202514",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s23/s23ho205.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS23%2FS23HO205.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+        "sha256": "3f41481d3fecfb33fcf7c2427847d788b4f145936a31124606db513f8e44ad69",
+        "timestamp": "20150207202514",
+        "url": "https://web.archive.org/web/20150207202514id_/http://law.e-gov.go.jp:80/htmldata/S23/S23HO205.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000005400500000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/f5176a2821a3fa1e1691b271b929ac0a66cdbae90534886691101c449effc784.html",
+        "bytes": 321730,
+        "captured_utc": "2014-07-12T05:03:28+00:00",
+        "cdx_archive": "api/legacy-egov/f5e9f6a14b5f0859ad65fcd537891344b37aa3c762fc7b4f1ac543936e979393.json",
+        "cdx_record": {
+          "digest": "YORPNUPNPPS2ATZ7V5SUHHY7UODXJ4KX",
+          "length": "51285",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/S23/S23HO205.html",
+          "statuscode": "200",
+          "timestamp": "20140712050328",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s23/s23ho205.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS23%2FS23HO205.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+        "sha256": "f5176a2821a3fa1e1691b271b929ac0a66cdbae90534886691101c449effc784",
+        "timestamp": "20140712050328",
+        "url": "https://web.archive.org/web/20140712050328id_/http://law.e-gov.go.jp/htmldata/S23/S23HO205.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000005400500000001000000000000000000",
+      "citation": {
+        "address": [
+          "54_5",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "323AC0000000205"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "quote": "昭和二十三年法律第二百五号）第五十四条の五",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          4,
+          25
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "323AC0000000205",
+      "status": "bracketing-displays-agree"
+    },
+    "c87dba46c807b242d989178d68fae7295539cbb89218983f39e0be852804064d": {
+      "after": {
+        "archive": "api/legacy-egov/4a3ecb331d3810b6922e8c8df3bebe351f7d0402a68cd011206aef47a4fb8312.html",
+        "bytes": 449476,
+        "captured_utc": "2015-09-01T01:11:36+00:00",
+        "cdx_archive": "api/legacy-egov/11a558458ba0c0e8d68a923bc5ef253cb4789a46f50854f05cb43d21ab29c569.json",
+        "cdx_record": {
+          "digest": "KCC6P2LM4VELYSTE6EXMWMYGJSM7VXGF",
+          "length": "60313",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/M32/M32HO048.html",
+          "statuscode": "200",
+          "timestamp": "20150901011136",
+          "urlkey": "jp,go,e-gov,law)/htmldata/m32/m32ho048.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FM32%2FM32HO048.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+        "sha256": "4a3ecb331d3810b6922e8c8df3bebe351f7d0402a68cd011206aef47a4fb8312",
+        "timestamp": "20150901011136",
+        "url": "https://web.archive.org/web/20150901011136id_/http://law.e-gov.go.jp:80/htmldata/M32/M32HO048.html"
+      },
+      "after_anchor": "1000000000000000000000000000000000000000000000051500000000001000000000000000000",
+      "before": {
+        "archive": "api/legacy-egov/a68b421af2a725ab2fca716efe779f139b0c2c79c66152ac994ba1947abef152.html",
+        "bytes": 448419,
+        "captured_utc": "2015-03-19T13:19:20+00:00",
+        "cdx_archive": "api/legacy-egov/11a558458ba0c0e8d68a923bc5ef253cb4789a46f50854f05cb43d21ab29c569.json",
+        "cdx_record": {
+          "digest": "6JSEXP7NTRTLUEFLZ3SLS27YEXU2EDGH",
+          "length": "60277",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/M32/M32HO048.html",
+          "statuscode": "200",
+          "timestamp": "20150319131920",
+          "urlkey": "jp,go,e-gov,law)/htmldata/m32/m32ho048.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FM32%2FM32HO048.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+        "sha256": "a68b421af2a725ab2fca716efe779f139b0c2c79c66152ac994ba1947abef152",
+        "timestamp": "20150319131920",
+        "url": "https://web.archive.org/web/20150319131920id_/http://law.e-gov.go.jp/htmldata/M32/M32HO048.html"
+      },
+      "before_anchor": "1000000000000000000000000000000000000000000000051500000000001000000000000000000",
+      "citation": {
+        "address": [
+          "515",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "132AC0000000048"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治三十二年法律第四十八号）第五百十五条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          67,
+          87
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "132AC0000000048",
+      "status": "bracketing-displays-agree"
+    }
+  },
+  "lean_sha256": "4ef6e5334efa26afb9ead36899cac15dd6d17498110274f573a69474f097d30d",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "namespace": "JPVerify.LegacyCitationComparisonCertificates",
+  "report_sha256": "37e8f5a849e13f85f2cbee9fe226d3c04d6f7b82db04f8277b8edb69e211c0e1"
+}

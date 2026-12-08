@@ -7,7 +7,7 @@ import json
 import re
 from urllib.parse import urlencode, urlsplit
 
-from .source import fetch
+from .source import fetch, write_atomic
 
 
 ARCHIVE = "https://web.archive.org"
@@ -65,8 +65,7 @@ def captures(root, source_path, window, *, offline):
         replay = f"{ARCHIVE}/web/{timestamp}id_/{row['original']}"
         path = directory / f"{spec['sha256']}.html"
 
-        def verify(candidate):
-            raw = candidate.read_bytes()
+        def verified(raw):
             if (sha256(raw).hexdigest() != spec["sha256"]
                     or b32encode(sha1(raw).digest()).decode("ascii") != row["digest"]):
                 raise ValueError(f"Legacy e-Gov capture digest differs at {timestamp}")
@@ -74,15 +73,22 @@ def captures(root, source_path, window, *, offline):
 
         if not re.fullmatch(r"[a-f0-9]{64}", spec["sha256"]):
             raise ValueError("Invalid legacy capture SHA-256")
-        if not path.exists():
+        retained = spec.get("retained_html")
+        if retained is not None:
+            restored = verified(retained.encode("ascii"))
+            if not path.exists():
+                write_atomic(path, restored)
+        elif not path.exists():
             if offline:
                 raise ValueError(f"Missing legacy e-Gov capture at {timestamp}")
-            fetch(replay, path, verify)
-        raw = verify(path)
-        yield raw, {"timestamp": timestamp, "captured_utc": instant.isoformat(), "sha256": spec["sha256"],
-                    "cdx_url": url, "cdx_record": row, "cdx_archive": str(index.relative_to(root)),
-                    "url": replay, "archive": str(path.relative_to(root)),
-                    "bytes": len(raw)}
+            fetch(replay, path, lambda candidate: verified(candidate.read_bytes()))
+        raw = verified(path.read_bytes())
+        origin = {"timestamp": timestamp, "captured_utc": instant.isoformat(), "sha256": spec["sha256"],
+                  "cdx_url": url, "cdx_record": row, "cdx_archive": str(index.relative_to(root)),
+                  "url": replay, "archive": str(path.relative_to(root)), "bytes": len(raw)}
+        if retained is not None:
+            origin["retained_response"] = True
+        yield raw, origin
 
 
 class LegacyDocument(HTMLParser):

@@ -1,0 +1,288 @@
+{
+  "amending": {
+    "edit": {
+      "left": "法人を代表する者その他法人の役員として登記された者について、その職務の執行を停止し、若しくはその職務を代行する者を選任する仮処分命令又はその仮処分命令を変更し、若しくは取り消す決定がされた場合には、裁判所書記官は、法人の本店又は主たる事務所",
+      "new": "の所在地（外国法人にあっては、各事務所の所在地）を管轄する",
+      "old": "及び支店又は従たる事務所の所在地の",
+      "right": "登記所にその登記を嘱託しなければならない。ただし、これらの事項が登記すべきものでないときは、この限りでない。",
+      "source": {
+        "anchor": "CA02072",
+        "paragraph": 2137,
+        "text": "第五十六条中「及び支店又は従たる事務所の所在地の」を「の所在地（外国法人にあっては、各事務所の所在地）を管轄する」に改める。"
+      }
+    },
+    "opening": {
+      "anchor": "CA02071",
+      "paragraph": 2136,
+      "text": "第二百三十六条　民事保全法（平成元年法律第九十一号）の一部を次のように改正する。"
+    },
+    "publication": {
+      "archive": "ndl/house-enactments/17206682e53e22329d413ce1abff3fb2de58a696de5fe178a8ae870dc27cac65.html",
+      "bytes": 927636,
+      "page_title": "一般社団法人及び一般財団法人に関する法律及び公益社団法人及び公益財団法人の認定等に関する法律の施行に伴う関係法律の整備等に関する法律",
+      "sha256": "e59810cf88eebccf0ba826d33ceeb19e4edb879bf12de7ed56fc0e909b113b8d",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060602050.htm"
+    }
+  },
+  "assumptions": [
+    "bounded-by-matched-captures-and-reviewed-commencement-materials",
+    "unlisted-changes-to-statutory-text-not-inferred",
+    "no-case-applicability-conclusion"
+  ],
+  "catalogue": {
+    "history": {
+      "archive": "api/ndl-index/36bb21b78206ebdc6c26544c6e1b05efa985a54567da453ad8253f08a06c3175.json",
+      "sha256": "f22ff1f7c3998eed09ffa170b0bf1f6c0c1ff5a5ff28488f9c884af0dd5ad1db",
+      "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000076062"
+    },
+    "id": "0000076062",
+    "promulgated_in_bracket_or_undated": []
+  },
+  "citation": {
+    "address": [
+      "56",
+      "",
+      ""
+    ],
+    "asof": "2009-01-05",
+    "law_candidates": [
+      "401AC0000000091"
+    ],
+    "legal_applicability": "unverified",
+    "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+    "quote": "平成元年法律第九十一号）第五十六条",
+    "revision": "211AC0000000062_20090105_416AC0000000088",
+    "source_sha256": "313754362a02544f8f6bea8136223e2f613a34c72410c757df24585b81ef82ca",
+    "span": [
+      23,
+      40
+    ],
+    "status": "edition-unavailable",
+    "targets": []
+  },
+  "date": {
+    "alias": {
+      "anchor": "CA00009",
+      "paragraph": 45,
+      "text": "第二条　前条の規定による廃止前の中間法人法（以下「旧中間法人法」という。）の規定による有限責任中間法人であってこの法律の施行の際現に存するもの（以下「旧有限責任中間法人」という。）は、この法律の施行の日（以下「施行日」という。）以後は、この款の定めるところにより、一般社団法人及び一般財団法人に関する法律（平成十八年法律第四十八号。以下「一般社団・財団法人法」という。）の規定による一般社団法人として存続するものとする。"
+    },
+    "date": "2008-12-01",
+    "excluded_exception_articles": [
+      133,
+      134,
+      135,
+      137,
+      138,
+      142,
+      169
+    ],
+    "implementation_order": {
+      "edition": {
+        "amendment": "",
+        "archive": "api/historical-text/419CO0000000038_20081201_000000000000000.xml",
+        "date": "2008-12-01",
+        "law_number": "平成十九年政令第三十八号",
+        "revision": "419CO0000000038_20081201_000000000000000",
+        "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038_20081201_000000000000000?response_format=xml"
+      },
+      "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "text": "この政令は、法の施行の日から施行する。"
+    },
+    "ministry": {
+      "date": "2008-12-01",
+      "sha256": "3cbab9f602b1415c01d05cca95f14ded1ac7b87a65f9b45d2a2d07a46b1b9206",
+      "text": "第一条　この省令は、一般社団法人及び一般財団法人に関する法律の施行の日(平成二十年十二月一日)から施行する。",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=74aa2163&dataType=0&pageNo=1#e000000046"
+    },
+    "setting_order_catalogue": {
+      "id": "0000111099",
+      "sources": {
+        "detail": {
+          "archive": "api/ndl-index/6fb95234b21e6dd3c2b98711781652293b8f0fca0e2ef773800ee5ade98a5a46.json",
+          "sha256": "ba9676fa683e226365d950a9a521b54a0546ae8b0e25d58a1ddf42258275ad89",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000111099"
+        },
+        "history": {
+          "archive": "api/ndl-index/f3542ac2b5cd9dc1fd750aac67534c313a4135d10442ad854f81f047d7a2c52c.json",
+          "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000111099"
+        },
+        "links": {
+          "archive": "api/ndl-index/e457d502a40d66c28d5f7771952dcc25a6f72eb0748d2b9a44cc310f775da32c.json",
+          "sha256": "373a557a06d4f3e58df5512baa8a8bc7820227d0514ed891b7e6c3fc6ded129a",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000111099"
+        }
+      },
+      "title": "一般社団法人及び一般財団法人に関する法律の施行期日を定める政令"
+    },
+    "source": {
+      "anchor": "DA06187",
+      "paragraph": 6252,
+      "text": "１　この法律は、一般社団・財団法人法の施行の日から施行する。ただし、第百三十三条第一項及び第三項（第三号に係る部分に限る。）、第百三十四条、第百三十五条第二項（第四号に係る部分に限る。）、第百三十七条、第百三十八条第一項、第百四十二条（公益法人認定法第四十七条の規定を準用する部分に限る。）並びに第百六十九条（内閣府設置法附則第二条第一項に一号を加える改正規定中特例民法法人の監督に関する関係行政機関の事務の調整に係る部分を除く。）の規定は、公益法人認定法附則第一項第二号に掲げる規定の施行の日から施行する。"
+    }
+  },
+  "inputs": {
+    "captures": "37e8f5a849e13f85f2cbee9fe226d3c04d6f7b82db04f8277b8edb69e211c0e1",
+    "review": "f54b7306cd196b79a209e6bc997a8350a1fdea3f5cfbbca7407e304d30482597"
+  },
+  "later": {
+    "day_jst": "2009-02-14",
+    "projection": {
+      "article_anchor": "1000000000000000000000000000000000000000000000005600000000001000000000000000000",
+      "html_title": "民事保全法",
+      "latest_amendment": "平成一八年六月二日法律第五〇号",
+      "printed_number": "平成元年十二月二十二日法律第九十一号",
+      "printed_title": "民事保全法",
+      "printed_uncommenced": [],
+      "status": "observed",
+      "units": [
+        {
+          "anchors": [
+            "1000000000000000000000000000000000000000000000005600000000001000000000000000000"
+          ],
+          "children": [],
+          "class": "item",
+          "label": "第五十六条",
+          "text": "法人を代表する者その他法人の役員として登記された者について、その職務の執行を停止し、若しくはその職務を代行する者を選任する仮処分命令又はその仮処分命令を変更し、若しくは取り消す決定がされた場合には、裁判所書記官は、法人の本店又は主たる事務所の所在地（外国法人にあっては、各事務所の所在地）を管轄する登記所にその登記を嘱託しなければならない。ただし、これらの事項が登記すべきものでないときは、この限りでない。"
+        }
+      ]
+    },
+    "source": {
+      "archive": "api/legacy-egov/c24f0e93d8a1333f191ad491cd020f8d84da25932dd68e87987409b5a1fd7de5.html",
+      "bytes": 94806,
+      "captured_utc": "2009-02-13T16:04:35+00:00",
+      "cdx_archive": "api/legacy-egov/254f3f148afbc3efc2932ed0b1bfb231112198a942341ee5e599331efb57641d.json",
+      "cdx_record": {
+        "digest": "TNCN45UVH3XFS435GG7WUFUZ7N7FOJBC",
+        "length": "14642",
+        "mimetype": "text/html",
+        "original": "http://law.e-gov.go.jp:80/htmldata/H01/H01HO091.html",
+        "statuscode": "200",
+        "timestamp": "20090213160435",
+        "urlkey": "jp,go,e-gov,law)/htmldata/h01/h01ho091.html"
+      },
+      "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH01%2FH01HO091.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20080105&to=20100106",
+      "sha256": "c24f0e93d8a1333f191ad491cd020f8d84da25932dd68e87987409b5a1fd7de5",
+      "timestamp": "20090213160435",
+      "url": "https://web.archive.org/web/20090213160435id_/http://law.e-gov.go.jp:80/htmldata/H01/H01HO091.html"
+    }
+  },
+  "law": "401AC0000000091",
+  "legal_applicability": "unverified",
+  "parallel_change": {
+    "boundary": {
+      "anchor": "DB02231",
+      "paragraph": 4132,
+      "text": "（前払式証票の規制等に関する法律の一部改正）"
+    },
+    "directive": {
+      "anchor": "DA02230",
+      "paragraph": 4131,
+      "text": "第四条第一項中「社債等の振替に関する法律」を「社債、株式等の振替に関する法律」に、「第百二十九条第一項」を「第三百条第一項」に、「振替社債等」を「振替債」に改める。"
+    },
+    "indirect_directive": {
+      "anchor": "CA14137",
+      "paragraph": 16568,
+      "text": "附則第百五条及び第百六条中「第三百条第一項」を「第二百七十八条第一項」に改める。"
+    },
+    "indirect_review_sha256": "1f026228890be475e675706f6e935dee32ee59a6f5e5737646097f8340fdab00",
+    "indirect_reviewed_paragraphs": 2522,
+    "indirect_source": {
+      "archive": "ndl/house-enactments/336a33c2c738f3df8b4b07d820b250fa52843c8f34fc162371597ca690a696b3.html",
+      "bytes": 4433233,
+      "page_title": "会社法の施行に伴う関係法律の整備等に関する法律",
+      "sha256": "1418e20943c72fe9b1965319cb980cdd7097466b7e50c0e1c6334ef59289382b",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm"
+    },
+    "opening": {
+      "anchor": "DA02229",
+      "paragraph": 4130,
+      "text": "第百五条　民事保全法（平成元年法律第九十一号）の一部を次のように改正する。"
+    },
+    "operated_article": "4",
+    "pending_source": {
+      "archive": "ndl/house-enactments/91c9c4fd8f3afa0478dadcd8c5d0f0031613b25f9de572c3816d102018955397.html",
+      "bytes": 747831,
+      "page_title": "株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律",
+      "sha256": "73bb3f637c23362b5f98d4fd8896d65c42d4928b726a639052904ef7341812fe",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040609088.htm"
+    }
+  },
+  "prior": {
+    "day_jst": "2008-09-20",
+    "projection": {
+      "article_anchor": "1000000000000000000000000000000000000000000000005600000000001000000000000000000",
+      "html_title": "民事保全法",
+      "latest_amendment": "平成一八年六月二日法律第五〇号",
+      "printed_number": "平成元年十二月二十二日法律第九十一号",
+      "printed_title": "民事保全法",
+      "printed_uncommenced": [
+        {
+          "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%88%ea%96%40%8b%e3%88%ea&H_NO=%95%bd%90%ac%8f%5c%98%5a%94%4e%98%5a%8c%8e%8b%e3%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%94%aa%8d%86&H_PATH=/miseko/H01HO091/H16HO088.html",
+          "law_number": "平成16年法律第88号",
+          "printed": "平成十六年六月九日法律第八十八号"
+        },
+        {
+          "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%88%ea%96%40%8b%e3%88%ea&H_NO=%95%bd%90%ac%8f%5c%94%aa%94%4e%98%5a%8c%8e%93%f1%93%fa%96%40%97%a5%91%e6%8c%dc%8f%5c%8d%86&H_PATH=/miseko/H01HO091/H18HO050.html",
+          "law_number": "平成18年法律第50号",
+          "printed": "平成十八年六月二日法律第五十号"
+        }
+      ],
+      "status": "observed",
+      "units": [
+        {
+          "anchors": [
+            "1000000000000000000000000000000000000000000000005600000000001000000000000000000"
+          ],
+          "children": [],
+          "class": "item",
+          "label": "第五十六条",
+          "text": "法人を代表する者その他法人の役員として登記された者について、その職務の執行を停止し、若しくはその職務を代行する者を選任する仮処分命令又はその仮処分命令を変更し、若しくは取り消す決定がされた場合には、裁判所書記官は、法人の本店又は主たる事務所及び支店又は従たる事務所の所在地の登記所にその登記を嘱託しなければならない。ただし、これらの事項が登記すべきものでないときは、この限りでない。"
+        }
+      ]
+    },
+    "source": {
+      "archive": "api/legacy-egov/1f347bd4b8c496333978ffaf9620c7bec569b198cfa7a777c2e259dcb590a576.html",
+      "bytes": 95543,
+      "captured_utc": "2008-09-20T11:33:10+00:00",
+      "cdx_archive": "api/legacy-egov/254f3f148afbc3efc2932ed0b1bfb231112198a942341ee5e599331efb57641d.json",
+      "cdx_record": {
+        "digest": "RSOQEBTWOVHJJDPHIOVJK5HFSX5TWW5U",
+        "length": "14868",
+        "mimetype": "text/html",
+        "original": "http://law.e-gov.go.jp:80/htmldata/H01/H01HO091.html",
+        "statuscode": "200",
+        "timestamp": "20080920113310",
+        "urlkey": "jp,go,e-gov,law)/htmldata/h01/h01ho091.html"
+      },
+      "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH01%2FH01HO091.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20080105&to=20100106",
+      "sha256": "1f347bd4b8c496333978ffaf9620c7bec569b198cfa7a777c2e259dcb590a576",
+      "timestamp": "20080920113310",
+      "url": "https://web.archive.org/web/20080920113310id_/http://law.e-gov.go.jp:80/htmldata/H01/H01HO091.html"
+    }
+  },
+  "status": "whole-article-reconstructed-from-dated-legacy-bracket",
+  "text": "法人を代表する者その他法人の役員として登記された者について、その職務の執行を停止し、若しくはその職務を代行する者を選任する仮処分命令又はその仮処分命令を変更し、若しくは取り消す決定がされた場合には、裁判所書記官は、法人の本店又は主たる事務所の所在地（外国法人にあっては、各事務所の所在地）を管轄する登記所にその登記を嘱託しなければならない。ただし、これらの事項が登記すべきものでないときは、この限りでない。",
+  "xml_comparison": {
+    "edition": {
+      "amendment": "平成二十三年法律第五十三号",
+      "archive": "api/historical-text/401AC0000000091_20130101_423AC0000000053.xml",
+      "date": "2013-01-01",
+      "law_number": "平成元年法律第九十一号",
+      "revision": "401AC0000000091_20130101_423AC0000000053",
+      "sha256": "9f78bb8406c19ae37247d392c57452cc07cdb25a28d98f5db3367128c40a314e",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000091_20130101_423AC0000000053?response_format=xml"
+    },
+    "source_sentences": [
+      {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "text": "法人を代表する者その他法人の役員として登記された者について、その職務の執行を停止し、若しくはその職務を代行する者を選任する仮処分命令又はその仮処分命令を変更し、若しくは取り消す決定がされた場合には、裁判所書記官は、法人の本店又は主たる事務所の所在地（外国法人にあっては、各事務所の所在地）を管轄する登記所にその登記を嘱託しなければならない。"
+      },
+      {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "text": "ただし、これらの事項が登記すべきものでないときは、この限りでない。"
+      }
+    ]
+  }
+}

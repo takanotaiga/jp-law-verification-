@@ -1,0 +1,30 @@
+{
+  "amending": {
+    "sha256": "e59810cf88eebccf0ba826d33ceeb19e4edb879bf12de7ed56fc0e909b113b8d",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060602050.htm"
+  },
+  "comparison": {
+    "revision": "401AC0000000091_20130101_423AC0000000053",
+    "sha256": "9f78bb8406c19ae37247d392c57452cc07cdb25a28d98f5db3367128c40a314e"
+  },
+  "date": {
+    "implementation": {
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9"
+    },
+    "ministry_sha256": "3cbab9f602b1415c01d05cca95f14ded1ac7b87a65f9b45d2a2d07a46b1b9206",
+    "setting_order": {
+      "id": "0000111099",
+      "law_number": "平成19年政令第275号"
+    }
+  },
+  "indirect": {
+    "scope_sha256": "1f026228890be475e675706f6e935dee32ee59a6f5e5737646097f8340fdab00",
+    "sha256": "1418e20943c72fe9b1965319cb980cdd7097466b7e50c0e1c6334ef59289382b",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm"
+  },
+  "pending": {
+    "sha256": "73bb3f637c23362b5f98d4fd8896d65c42d4928b726a639052904ef7341812fe",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040609088.htm"
+  }
+}

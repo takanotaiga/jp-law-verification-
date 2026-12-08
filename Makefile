@@ -12,6 +12,7 @@ ASOF ?= 2026-12-08
 .PHONY: local-government-phased-amendment-audit
 .PHONY: local-government-facility-text-audit
 .PHONY: local-government-archived-text-audit
+.PHONY: legacy-citation-comparison-audit legacy-civil-preservation-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -335,6 +336,23 @@ local-government-archived-text-audit: local-government-definition-audit local-go
 		--output evidence/local-government-archived-text.json \
 		--lean-output evidence/cases/LocalGovernmentArchivedTextCertificates.lean \
 		--proof-manifest evidence/local-government-archived-text-certificates.json
+
+legacy-citation-comparison-audit:
+	$(PYTHON) -m jplaw.legacy_citation_comparison --verify \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--review research/legacy-citation-comparison.json \
+		--output evidence/legacy-citation-comparison.json \
+		--lean-output evidence/cases/LegacyCitationComparisonCertificates.lean \
+		--proof-manifest evidence/legacy-citation-comparison-certificates.json
+
+legacy-civil-preservation-audit: legacy-citation-comparison-audit
+	lake build
+	$(PYTHON) -m jplaw.legacy_civil_preservation --verify \
+		--captures evidence/legacy-citation-comparison.json \
+		--review research/legacy-civil-preservation.json \
+		--output evidence/historical-civil-preservation-html-replay.json \
+		--lean-output evidence/cases/CivilPreservationLegacyCertificates.lean \
+		--proof-manifest evidence/historical-civil-preservation-html-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes
