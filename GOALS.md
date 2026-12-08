@@ -121,3 +121,9 @@ e-Gov の民法時点指定本文では、2023年3月31日版に第918条第2項
 他法令参照で本文未取得だった候補1,040版を、引用件数の多い順、同数なら版ID順に並べ、上位24版をすべて取得した。独立構造監査で差異は0件。前回と同一の2,607引用・2,814候補組を再照合し、候補版を固定した比較で、本文未取得だった283組の対象条項を確認できた。少なくとも一つの候補版で対象条項を確認できる引用は257件増加した。既存の候補と引用元の版は比較中に変更していない。法的適用は未検証。統合テスト18件が通過した。
 
 取得は `python -m jplaw.history_text --all --batch-size 24 --citation-report evidence/historical-cross-references.json --output evidence/history-citation-priority-batch.json`。比較は前回と同じ五つの取得記録を指定して `jplaw.history_crossrefs` を再実行し、`--baseline evidence/historical-cross-references.json` を付ける。 [取得記録](evidence/history-citation-priority-batch.json) · [比較結果](evidence/history-citation-priority-evaluation.json)
+
+## 同日施行の候補を時点指定APIと照合
+
+複数版候補のある他法令参照を参照先法令と日付の組で集約した。APIの下限日以降の185組から、乱数種424で32組を選んだ。該当する49引用すべてで、時点指定APIが返した版が履歴候補に含まれ、その本文に対象条項が存在した。うち42引用では、選ばれた版の本文がローカルで未取得だった。保存したAPI応答のハッシュと、49件の条項パス・番号・有効フラグを独立Expatパーサーで検証した。これは標本の結果であり、候補版が複数ある全引用の成績や経過措置の適用を示すものではない。
+
+実行時に分割HTTP応答が途中で途切れたため、未完了の応答を公開せずに再試行するよう取得処理を修正した。再試行テストを含む19件が通過した。再現は前回の優先取得後レポートを入力とし、`python -m jplaw.crossref_asof --report data/historical-cross-references-after-priority.json --output evidence/historical-crossrefs-asof-sample.json`。 [照合結果](evidence/historical-crossrefs-asof-sample.json)

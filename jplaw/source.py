@@ -2,6 +2,7 @@
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from hashlib import file_digest
+from http.client import IncompleteRead
 from pathlib import Path
 from urllib.error import HTTPError
 from urllib.parse import urlencode
@@ -56,7 +57,7 @@ def fetch(url, path, validate=lambda path: None):
             validate(tmp)
             os.replace(tmp, path)
             return
-        except (OSError, ValueError, ET.ParseError, zipfile.BadZipFile) as exc:
+        except (OSError, ValueError, ET.ParseError, zipfile.BadZipFile, IncompleteRead) as exc:
             if isinstance(exc, HTTPError):
                 if exc.code not in {408, 429, 500, 502, 503, 504}:
                     raise
@@ -64,6 +65,8 @@ def fetch(url, path, validate=lambda path: None):
                 if retry_after.isdigit():
                     wait = max(wait, int(retry_after))
             if attempt == 3:
+                if isinstance(exc, IncompleteRead):
+                    raise OSError("Incomplete HTTP response after retries") from exc
                 raise
             time.sleep(wait)
         finally:

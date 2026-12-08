@@ -1,5 +1,7 @@
 from copy import deepcopy
 from datetime import date
+from http.client import IncompleteRead
+from io import BytesIO
 import json
 import os
 from pathlib import Path
@@ -7,6 +9,7 @@ import shutil
 import sqlite3
 import tempfile
 import unittest
+from unittest.mock import patch
 import zipfile
 
 from jplaw.audit import independent
@@ -20,8 +23,31 @@ from jplaw.index import parse
 from jplaw.model_binding import verify, verify_file
 from jplaw.prove import check
 from jplaw.semantic import signals
-from jplaw.source import manifest
+from jplaw.source import fetch, manifest
 from jplaw.transition_refs import amendment_key
+
+
+class AcquisitionTests(unittest.TestCase):
+    def test_chunk_interruption_retries_without_publishing_partial_body(self):
+        class Response(BytesIO):
+            headers = {}
+
+        class IncompleteResponse(Response):
+            def read(self, size=-1):
+                chunk = super().read(size)
+                if not chunk:
+                    raise IncompleteRead(b"")
+                return chunk
+
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "body.xml"
+            with patch("jplaw.source.urlopen",
+                       side_effect=[IncompleteResponse(b"partial"), Response(b"complete")]) as requests:
+                with patch("jplaw.source.time.sleep"):
+                    fetch("https://laws.e-gov.go.jp/", path)
+            self.assertEqual(requests.call_count, 2)
+            self.assertEqual(path.read_bytes(), b"complete")
+            self.assertEqual(list(Path(folder).iterdir()), [path])
 
 
 class HistoricalEditionTests(unittest.TestCase):

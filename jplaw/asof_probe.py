@@ -34,10 +34,13 @@ def probe(root, law, dates, addresses):
         header, nodes, _ = parse(raw, revision, "api", url, {})
         edition = Edition(node[1:] for node in nodes)
         results = []
-        for article, paragraph in addresses:
-            matches = edition.targets.get((edition.main, article, paragraph, ""), ())
-            results.append({"article": article, "paragraph": paragraph,
-                            "paths": [p for p, deleted, hidden in matches if not deleted and not hidden]})
+        for article, paragraph, item in addresses:
+            matches = edition.targets.get((edition.main, article, paragraph, item), ())
+            result = {"article": article, "paragraph": paragraph,
+                      "paths": [p for p, deleted, hidden in matches if not deleted and not hidden]}
+            if item:
+                result["item"] = item
+            results.append(result)
         rows.append({"date": date_label, "url": url, "revision": revision,
                      "sha256": header[10], "main_provision": edition.main,
                      "addresses": results, "legal_applicability": "unverified"})
@@ -57,7 +60,7 @@ def main():
         article, _, paragraph = address.partition(":")
         if not xml_order(article) or (paragraph and not xml_order(paragraph)):
             parser.error("Invalid article or paragraph number")
-        addresses.append((article, paragraph))
+        addresses.append((article, paragraph, ""))
     if not LAW_ID.fullmatch(args.law):
         parser.error("Invalid law ID")
     write_atomic(args.output, json_bytes(probe(args.data, args.law, args.asof, addresses)))
