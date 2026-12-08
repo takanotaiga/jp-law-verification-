@@ -1,0 +1,558 @@
+{
+  "bindings": {
+    "1f9d0a5aa2734fee4491aef0cd7652da9422f3634a89c0b753399999c86779d1": {
+      "date_source": {
+        "archive": "ndl/house-enactments/77edd4c84483278e170f193a5efa36e07f759dae05cdbc27f8c2d401cce0de49.html",
+        "bytes": 325213,
+        "ndl_link": {
+          "archive": "api/ndl-index/5841958d5acb37ee1f2de6f2d60aab3cba4df05554afe0ca5eb81f6c2bcad361.json",
+          "sha256": "79310a78ad93c612d8f8d672a89e1bd4bff1fef6eade620cef76e80334fc519c",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000042425"
+        },
+        "page_title": "公職選挙法",
+        "sha256": "b2749a75e431162a9cb56cdd6af7b27426fbf8fa3aa856bf8107fec631fc4191",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500415100.htm"
+      },
+      "earlier": {
+        "archive": "ndl/house-enactments/a740adb1b97add20f09243f688b46f1cebbf03722bda02467ecf8348cc6f0d98.html",
+        "bytes": 71581,
+        "page_title": "法律第百一号（昭二五・四・一五）",
+        "sha256": "e8e4d3210b293ebaa98c979e892fc9b60b70341e85a0070a15652222adb139a5",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500415101.htm"
+      },
+      "kind": "separate-retroactive-application-and-commencement",
+      "later": {
+        "archive": "ndl/house-enactments/ca6ca7641755f170f966aeefd99ffc56e32eb50916bffc44f8ff09ce6bf19dec.html",
+        "bytes": 26932,
+        "page_title": "法律第百四十三号（昭二五・五・四）",
+        "sha256": "d2edbef33f5cdb7bf29092a7dc0b688ffa76f6bd1d63c38c5130561a96ffc752",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500504143.htm"
+      },
+      "source": {
+        "anchor": "DA00088",
+        "paragraph": 97,
+        "text": "１　この法律は、昭和二十五年五月十五日から施行する。但し、附則第八項の規定は、昭和二十五年四月三十日から適用する。"
+      },
+      "witness": {
+        "anchor": "DA01074",
+        "paragraph": 1411,
+        "text": "１　この法律は、昭和二十五年五月一日から施行する。"
+      }
+    },
+    "3d4ac0796d38cf24efb66079615badb5a8cea39d8ee9cda64ac644a4933f4237": {
+      "body_sha256": "19a9f0ab815519f066aae9bf582364af3c50f5fbab89ca1f9455cb41849d9c5a",
+      "earlier": {
+        "archive": "ndl/house-enactments/d39d2e6686e6fbbed5d9439c8285a41c33b4a52985829f92f86f9a9e253350ce.html",
+        "bytes": 324057,
+        "page_title": "公職選挙法の一部を改正する法律",
+        "sha256": "13ca5a62d3e5a93096d5512585485fff702c662ef9cd097340382701f63c0b8e",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12819940204002.htm"
+      },
+      "kind": "original-amending-clause-excludes-article-two",
+      "later": {
+        "archive": "ndl/house-enactments/a1ccd248fe45ab15f43250ae4a82288d0bebed8f6ac1989aedf285af55475f62.html",
+        "bytes": 137334,
+        "page_title": "法律第百四号（平六・一一・二五）",
+        "sha256": "3bc65b7bf7a59a2d5f272e268415e0ebe6caa5fcefb7c4b15bf6b62265539103",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13119941125104.htm"
+      },
+      "target": {
+        "anchor": "DA00559",
+        "paragraph": 646,
+        "text": "第九条　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+      }
+    },
+    "41367b5d802859b19470b9fa6279cd4c4c2cf78aa7a40294cb727822034c6ea0": {
+      "article": 144,
+      "earlier": {
+        "archive": "ndl/house-enactments/a740adb1b97add20f09243f688b46f1cebbf03722bda02467ecf8348cc6f0d98.html",
+        "bytes": 71581,
+        "page_title": "法律第百一号（昭二五・四・一五）",
+        "sha256": "e8e4d3210b293ebaa98c979e892fc9b60b70341e85a0070a15652222adb139a5",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500415101.htm"
+      },
+      "instruction": {
+        "anchor": "DA00101",
+        "paragraph": 110,
+        "text": "第三条の規定による地方自治法第百二十八条及び第百四十四条の改正規定中「裁決若しくは」を「裁決又は」に改め、「又は前条の規定による決定若しくは判決」を削る。"
+      },
+      "kind": "replay-the-named-text-operations",
+      "later": {
+        "archive": "ndl/house-enactments/ca6ca7641755f170f966aeefd99ffc56e32eb50916bffc44f8ff09ce6bf19dec.html",
+        "bytes": 26932,
+        "page_title": "法律第百四十三号（昭二五・五・四）",
+        "sha256": "d2edbef33f5cdb7bf29092a7dc0b688ffa76f6bd1d63c38c5130561a96ffc752",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500504143.htm"
+      },
+      "operand": {
+        "anchor": "CA00087",
+        "paragraph": 121,
+        "text": "第百四十四条　普通地方公共団体の長は、公職選挙法第二百二条第一項若しくは第二百六条第一項の異議の申立、第二百二条第三項若しくは第二百六条第三項の訴願の提起、第二百三条第一項、第二百七条第一項若しくは第二百十条から第二百十二条までの訴訟の提起に対する決定、裁決若しくは判決又は前条の規定による決定若しくは判決が確定するまでは、その職を失わない。"
+      }
+    },
+    "546e3fa79db7e2096f1a1504df92be369282d2c30ef006cbcd80efc48459a058": {
+      "calendar": {
+        "amendment": {
+          "anchor": "CA00018",
+          "paragraph": 19,
+          "text": "附則第一条中「第十八条の改正規定」の下に「（「第六条第四項」を「第六条第五項」に改める部分に限る。）」を加える。"
+        },
+        "concordance": [
+          {
+            "revision": "322AC0000000067_20170401_427AC0000000050",
+            "sentence": {
+              "path": "/Law[1]/LawBody[1]/SupplProvision[147]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "この法律は、公職選挙法の一部を改正する法律（平成六年法律第二号）の施行の日の属する年の翌年の一月一日から施行する。"
+            },
+            "sha256": "4019cf472a5c422124cd71401a2d58ab69c9b3812d86a4ee0ff6ac5281029946",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20170401_427AC0000000050?response_format=xml"
+          },
+          {
+            "revision": "322AC0000000067_20170401_428AC0000000021",
+            "sentence": {
+              "path": "/Law[1]/LawBody[1]/SupplProvision[147]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "この法律は、公職選挙法の一部を改正する法律（平成六年法律第二号）の施行の日の属する年の翌年の一月一日から施行する。"
+            },
+            "sha256": "8cb0646101272001175e160a76b2a9eced62322ea8442d6dddb063b59aa9265a",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20170401_428AC0000000021?response_format=xml"
+          },
+          {
+            "revision": "322AC0000000067_20170401_428AC0000000039",
+            "sentence": {
+              "path": "/Law[1]/LawBody[1]/SupplProvision[147]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "この法律は、公職選挙法の一部を改正する法律（平成六年法律第二号）の施行の日の属する年の翌年の一月一日から施行する。"
+            },
+            "sha256": "e751a864eff3e6c7264928e4766881552c52eef38a43d6bdbb8cf11810dfbef3",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20170401_428AC0000000039?response_format=xml"
+          },
+          {
+            "revision": "322AC0000000067_20170401_429AC0000000004",
+            "sentence": {
+              "path": "/Law[1]/LawBody[1]/SupplProvision[147]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "この法律は、公職選挙法の一部を改正する法律（平成六年法律第二号）の施行の日の属する年の翌年の一月一日から施行する。"
+            },
+            "sha256": "900d49d477c62b3250b069f58a604a39482fc4f9b9d227f8050b664e7f3f0449",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20170401_429AC0000000004?response_format=xml"
+          }
+        ],
+        "exception_after": "第三条第二項の改正規定、同条第三項及び第四項の改正規定、同条に一項を加える改正規定、第六条の改正規定、第七条の改正規定（「を含む」を「及び前条の規定によりその例によることとされる場合を含む」に改める部分を除く。）、第七条の二第一項の改正規定、第十八条の改正規定（「第六条第四項」を「第六条第五項」に改める部分に限る。）並びに第十八条の二の改正規定（「第六条第四項」を「第六条第五項」に改める部分、「同条第三項」を「同条第四項」に改める部分及び「前二項」と、第七条」を「第一項及び第二項」と、第六条の三中「主として活動を行う区域」とあるのは「政治資金パーティーの開催場所」と、第七条第一項」に改める部分（第六条の三に係る部分を除く。）に限る。）並びに次条及び附則第三条の規定は、同法の施行の日から施行する。",
+        "general": "この法律は、公職選挙法の一部を改正する法律（平成六年法律第二号）の施行の日の属する年の翌年の一月一日から施行する。",
+        "general_window": {
+          "earliest": "1995-01-01",
+          "latest": "1995-01-01"
+        },
+        "original": [
+          {
+            "anchor": "DA00081",
+            "paragraph": 82,
+            "text": "第一条　この法律は、公職選挙法の一部を改正する法律（平成六年法律第二号）の施行の日の属する年の翌年の一月一日から施行する。ただし、第三条第二項の改正規定、同条第三項及び第四項の改正規定、同条に一項を加える改正規定、第六条の改正規定、第七条の改正規定（「を含む」を「及び前条の規定によりその例によることとされる場合を含む」に改める部分を除く。）、第七条の二第一項の改正規定、第十八条の改正規定並びに第十八条の二の改正規定（「第六条第四項」を「第六条第五項」に改める部分、「同条第三項」を「同条第四項」に改める部分及び「前二項」と、第七条」を「第一項及び第二項」と、第六条の三中「主として活動を行う区域」とあるのは「政治資金パーティーの開催場所」と、第七条第一項」に改める部分（第六条の三に係る部分を除く。）に限る。）並びに次条及び附則第三条の規定は、同法の施行の日から施行する。"
+          }
+        ],
+        "rules": [
+          {
+            "applies": false,
+            "reason": "The commencement exception lists particular amendments of the Political Funds Control Act, next Article 2, and supplementary Article 3. The later insertion narrows the named Article 18 edit without altering the general commencement rule or adding the Local Autonomy Act amendment to the exception.",
+            "window": null
+          }
+        ]
+      },
+      "earlier": {
+        "archive": "ndl/house-enactments/2a479e835315b10334619a846677bc4e71b436952d05efa6816709d7c32b45c8.html",
+        "bytes": 37879,
+        "page_title": "法律第四号（平六・二・四）",
+        "sha256": "ca248b1df2db9e30b42ae7de1283dd0d5b83868d9de7a4f1300b2037ed9a5dc6",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12819940204004.htm"
+      },
+      "kind": "selected-post-amendment-calendar",
+      "later": {
+        "archive": "ndl/house-enactments/92f21959595bdb0b50f7c8621cd9328cd140b41e9bf06268ee79efc730bc6a61.html",
+        "bytes": 11912,
+        "page_title": "法律第十二号（平六・三・一一）",
+        "sha256": "828a1d5819f52afd5a0f40d7aeab841951b0fa6391387235b059e9391264506f",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12919940311012.htm"
+      },
+      "later_act_effect": {
+        "source": {
+          "anchor": "DA00023",
+          "paragraph": 24,
+          "text": "この法律は、公布の日から施行する。"
+        },
+        "window": {
+          "earliest": "1994-03-11",
+          "kind": "on-publication",
+          "latest": "1994-03-11"
+        }
+      },
+      "target": {
+        "anchor": "DA00103",
+        "paragraph": 104,
+        "text": "第十条　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+      }
+    },
+    "58298f9f0314ddc3579c148ee3ac69c76df1dc120bf46beabf9e51987a369462": {
+      "earlier": {
+        "archive": "ndl/house-enactments/d39d2e6686e6fbbed5d9439c8285a41c33b4a52985829f92f86f9a9e253350ce.html",
+        "bytes": 324057,
+        "page_title": "公職選挙法の一部を改正する法律",
+        "sha256": "13ca5a62d3e5a93096d5512585485fff702c662ef9cd097340382701f63c0b8e",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12819940204002.htm"
+      },
+      "kind": "renumbering",
+      "later": {
+        "archive": "ndl/house-enactments/a1ccd248fe45ab15f43250ae4a82288d0bebed8f6ac1989aedf285af55475f62.html",
+        "bytes": 137334,
+        "page_title": "法律第百四号（平六・一一・二五）",
+        "sha256": "3bc65b7bf7a59a2d5f272e268415e0ebe6caa5fcefb7c4b15bf6b62265539103",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13119941125104.htm"
+      },
+      "source": {
+        "anchor": "CA02034",
+        "paragraph": 2038,
+        "text": "附則第十七条を附則第十八条とし、附則第九条から附則第十六条までを一条ずつ繰り下げ、附則第八条の次に次の一条を加える。"
+      },
+      "target": {
+        "anchor": "DA00559",
+        "paragraph": 646,
+        "text": "第九条　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+      }
+    },
+    "6a9fa8dbaf6aea703d8d497b35dded3f4edc863f7da7dd6fc59ef881daacf8f2": {
+      "earlier": {
+        "archive": "ndl/house-enactments/a740adb1b97add20f09243f688b46f1cebbf03722bda02467ecf8348cc6f0d98.html",
+        "bytes": 71581,
+        "page_title": "法律第百一号（昭二五・四・一五）",
+        "sha256": "e8e4d3210b293ebaa98c979e892fc9b60b70341e85a0070a15652222adb139a5",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500415101.htm"
+      },
+      "kind": "align-abridged-paragraph-number",
+      "later": {
+        "archive": "ndl/house-enactments/ca6ca7641755f170f966aeefd99ffc56e32eb50916bffc44f8ff09ce6bf19dec.html",
+        "bytes": 26932,
+        "page_title": "法律第百四十三号（昭二五・五・四）",
+        "sha256": "d2edbef33f5cdb7bf29092a7dc0b688ffa76f6bd1d63c38c5130561a96ffc752",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500504143.htm"
+      },
+      "revisions": [
+        "322AC0000000067_20170401_427AC0000000050",
+        "322AC0000000067_20170401_428AC0000000021",
+        "322AC0000000067_20170401_428AC0000000039",
+        "322AC0000000067_20170401_429AC0000000004"
+      ],
+      "source": {
+        "anchor": "DA00088",
+        "paragraph": 97,
+        "text": "１　この法律は、昭和二十五年五月十五日から施行する。但し、附則第八項の規定は、昭和二十五年四月三十日から適用する。"
+      }
+    },
+    "7482f4193879add8a6f2e063fc62fc6de2d6a1c00585c147452913f6b8dbcb31": {
+      "article": 128,
+      "earlier": {
+        "archive": "ndl/house-enactments/a740adb1b97add20f09243f688b46f1cebbf03722bda02467ecf8348cc6f0d98.html",
+        "bytes": 71581,
+        "page_title": "法律第百一号（昭二五・四・一五）",
+        "sha256": "e8e4d3210b293ebaa98c979e892fc9b60b70341e85a0070a15652222adb139a5",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500415101.htm"
+      },
+      "instruction": {
+        "anchor": "DA00101",
+        "paragraph": 110,
+        "text": "第三条の規定による地方自治法第百二十八条及び第百四十四条の改正規定中「裁決若しくは」を「裁決又は」に改め、「又は前条の規定による決定若しくは判決」を削る。"
+      },
+      "kind": "replay-the-named-text-operations",
+      "later": {
+        "archive": "ndl/house-enactments/ca6ca7641755f170f966aeefd99ffc56e32eb50916bffc44f8ff09ce6bf19dec.html",
+        "bytes": 26932,
+        "page_title": "法律第百四十三号（昭二五・五・四）",
+        "sha256": "d2edbef33f5cdb7bf29092a7dc0b688ffa76f6bd1d63c38c5130561a96ffc752",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500504143.htm"
+      },
+      "operand": {
+        "anchor": "CA00082",
+        "paragraph": 116,
+        "text": "第百二十八条　普通地方公共団体の議会の議員は、公職選挙法第二百二条第一項若しくは第二百六条第一項の異議の申立、第二百二条第三項若しくは第二百六条第三項の訴願の提起、第二百三条第一項、第二百七条第一項若しくは第二百十条から第二百十二条までの訴訟の提起に対する決定、裁決若しくは判決又は前条の規定による決定若しくは判決が確定するまでは、その職を失わない。"
+      }
+    },
+    "81c231b73ce77b3217c7d10d48c07f9c4c568ef06360a5f3b302183da46b6afe": {
+      "body_sha256": "a6562aca515e564bad1784ff846490696fe672e4a0fdf537b81f2e956ea22858",
+      "earlier": {
+        "archive": "ndl/house-enactments/2a479e835315b10334619a846677bc4e71b436952d05efa6816709d7c32b45c8.html",
+        "bytes": 37879,
+        "page_title": "法律第四号（平六・二・四）",
+        "sha256": "ca248b1df2db9e30b42ae7de1283dd0d5b83868d9de7a4f1300b2037ed9a5dc6",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12819940204004.htm"
+      },
+      "kind": "original-amending-clause-excludes-article-two",
+      "later": {
+        "archive": "ndl/house-enactments/92f21959595bdb0b50f7c8621cd9328cd140b41e9bf06268ee79efc730bc6a61.html",
+        "bytes": 11912,
+        "page_title": "法律第十二号（平六・三・一一）",
+        "sha256": "828a1d5819f52afd5a0f40d7aeab841951b0fa6391387235b059e9391264506f",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12919940311012.htm"
+      },
+      "target": {
+        "anchor": "DA00103",
+        "paragraph": 104,
+        "text": "第十条　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+      }
+    },
+    "8e242a57e5d2aeef2237da2cdf44ad62ba453095ea71435915bf9fdcbd5421fd": {
+      "earlier": {
+        "archive": "ndl/house-enactments/2a479e835315b10334619a846677bc4e71b436952d05efa6816709d7c32b45c8.html",
+        "bytes": 37879,
+        "page_title": "法律第四号（平六・二・四）",
+        "sha256": "ca248b1df2db9e30b42ae7de1283dd0d5b83868d9de7a4f1300b2037ed9a5dc6",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12819940204004.htm"
+      },
+      "kind": "renumbering",
+      "later": {
+        "archive": "ndl/house-enactments/92f21959595bdb0b50f7c8621cd9328cd140b41e9bf06268ee79efc730bc6a61.html",
+        "bytes": 11912,
+        "page_title": "法律第十二号（平六・三・一一）",
+        "sha256": "828a1d5819f52afd5a0f40d7aeab841951b0fa6391387235b059e9391264506f",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12919940311012.htm"
+      },
+      "source": {
+        "anchor": "CA00019",
+        "paragraph": 20,
+        "text": "附則中第十七条を第十八条とし、第九条から第十六条までを一条ずつ繰り下げ、第八条の次に次の一条を加える。"
+      },
+      "target": {
+        "anchor": "DA00103",
+        "paragraph": 104,
+        "text": "第十条　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+      }
+    },
+    "9ebd25d8a6c850fb5945fcf7dc3da615f58b4850a6be9d43fcbb689e4caac09e": {
+      "dependency": {
+        "anchor": "CA02033",
+        "paragraph": 2037,
+        "text": "附則第一条中「この法律による改正後の公職選挙法第十三条第一項に規定する法律の施行の日」を「公職選挙法の一部を改正する法律の一部を改正する法律（平成六年法律第百四号）の公布の日から起算して一月を経過した日」に改め、同条ただし書中「附則第十条」を「附則第十一条」に改める。"
+      },
+      "earlier": {
+        "archive": "ndl/house-enactments/2a479e835315b10334619a846677bc4e71b436952d05efa6816709d7c32b45c8.html",
+        "bytes": 37879,
+        "page_title": "法律第四号（平六・二・四）",
+        "sha256": "ca248b1df2db9e30b42ae7de1283dd0d5b83868d9de7a4f1300b2037ed9a5dc6",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12819940204004.htm"
+      },
+      "kind": "first-of-following-calendar-year",
+      "later": {
+        "archive": "ndl/house-enactments/92f21959595bdb0b50f7c8621cd9328cd140b41e9bf06268ee79efc730bc6a61.html",
+        "bytes": 11912,
+        "page_title": "法律第十二号（平六・三・一一）",
+        "sha256": "828a1d5819f52afd5a0f40d7aeab841951b0fa6391387235b059e9391264506f",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12919940311012.htm"
+      },
+      "source": [
+        {
+          "anchor": "DA00081",
+          "paragraph": 82,
+          "text": "第一条　この法律は、公職選挙法の一部を改正する法律（平成六年法律第二号）の施行の日の属する年の翌年の一月一日から施行する。ただし、第三条第二項の改正規定、同条第三項及び第四項の改正規定、同条に一項を加える改正規定、第六条の改正規定、第七条の改正規定（「を含む」を「及び前条の規定によりその例によることとされる場合を含む」に改める部分を除く。）、第七条の二第一項の改正規定、第十八条の改正規定並びに第十八条の二の改正規定（「第六条第四項」を「第六条第五項」に改める部分、「同条第三項」を「同条第四項」に改める部分及び「前二項」と、第七条」を「第一項及び第二項」と、第六条の三中「主として活動を行う区域」とあるのは「政治資金パーティーの開催場所」と、第七条第一項」に改める部分（第六条の三に係る部分を除く。）に限る。）並びに次条及び附則第三条の規定は、同法の施行の日から施行する。"
+        }
+      ],
+      "upstream": {
+        "archive": "ndl/house-enactments/d39d2e6686e6fbbed5d9439c8285a41c33b4a52985829f92f86f9a9e253350ce.html",
+        "bytes": 324057,
+        "page_title": "公職選挙法の一部を改正する法律",
+        "sha256": "13ca5a62d3e5a93096d5512585485fff702c662ef9cd097340382701f63c0b8e",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12819940204002.htm"
+      }
+    },
+    "c44bff76f6173e303e8eaf7860b4fcda057caf088f6cb6304bb7675b713ff664": {
+      "calendar": {
+        "amendment": {
+          "anchor": "CA02033",
+          "paragraph": 2037,
+          "text": "附則第一条中「この法律による改正後の公職選挙法第十三条第一項に規定する法律の施行の日」を「公職選挙法の一部を改正する法律の一部を改正する法律（平成六年法律第百四号）の公布の日から起算して一月を経過した日」に改め、同条ただし書中「附則第十条」を「附則第十一条」に改める。"
+        },
+        "concordance": [
+          {
+            "revision": "322AC0000000067_20170401_427AC0000000050",
+            "sentence": {
+              "path": "/Law[1]/LawBody[1]/SupplProvision[146]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "この法律は、公職選挙法の一部を改正する法律の一部を改正する法律（平成六年法律第百四号）の公布の日から起算して一月を経過した日から施行する。"
+            },
+            "sha256": "4019cf472a5c422124cd71401a2d58ab69c9b3812d86a4ee0ff6ac5281029946",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20170401_427AC0000000050?response_format=xml"
+          },
+          {
+            "revision": "322AC0000000067_20170401_428AC0000000021",
+            "sentence": {
+              "path": "/Law[1]/LawBody[1]/SupplProvision[146]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "この法律は、公職選挙法の一部を改正する法律の一部を改正する法律（平成六年法律第百四号）の公布の日から起算して一月を経過した日から施行する。"
+            },
+            "sha256": "8cb0646101272001175e160a76b2a9eced62322ea8442d6dddb063b59aa9265a",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20170401_428AC0000000021?response_format=xml"
+          },
+          {
+            "revision": "322AC0000000067_20170401_428AC0000000039",
+            "sentence": {
+              "path": "/Law[1]/LawBody[1]/SupplProvision[146]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "この法律は、公職選挙法の一部を改正する法律の一部を改正する法律（平成六年法律第百四号）の公布の日から起算して一月を経過した日から施行する。"
+            },
+            "sha256": "e751a864eff3e6c7264928e4766881552c52eef38a43d6bdbb8cf11810dfbef3",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20170401_428AC0000000039?response_format=xml"
+          },
+          {
+            "revision": "322AC0000000067_20170401_429AC0000000004",
+            "sentence": {
+              "path": "/Law[1]/LawBody[1]/SupplProvision[146]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "この法律は、公職選挙法の一部を改正する法律の一部を改正する法律（平成六年法律第百四号）の公布の日から起算して一月を経過した日から施行する。"
+            },
+            "sha256": "900d49d477c62b3250b069f58a604a39482fc4f9b9d227f8050b664e7f3f0449",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20170401_429AC0000000004?response_format=xml"
+          }
+        ],
+        "exception_after": "目次の改正規定「第二百三十一条　（兇器携帯罪）」第二百三十二条　（投票所、開票所、選挙会場等における兇器携帯罪）を「第二百三十一条　（凶器携帯罪）」第二百三十二条　（投票所、開票所、選挙会場等における凶器携帯罪）に、「第二百三十四条　（選挙犯罪のせん動罪）」を「第二百三十四条　（選挙犯罪の煽動罪）」に、「第二百三十八条　（立会人の義務懈怠罪）」を「第二百三十八条　（立会人の義務を怠る罪）」に、「第二百四十五条　（選挙期日後の挨拶行為の制限違反）」を「第二百四十五条　（選挙期日後のあいさつ行為の制限違反）」に改める部分に限る。）、第十一条第一項第四号及び第百四十三条第十六項第二号の改正規定、同条に一項を加える改正規定、第百四十七条、第百四十七条の二、第二百二十一条、第二百二十三条、第二百二十四条の三第二項及び第二百二十五条の改正規定、第二百二十六条第二項の改正規定（「十万円」を「三十万円」に改める部分に限る。）、第二百二十七条の改正規定（「十万円」を「三十万円」に改める部分に限る。）、第二百二十八条第一項の改正規定（「十万円」を「三十万円」に改める部分に限る。）及び同条第二項の改正規定、第二百三十条から第二百三十二条までの改正規定、第二百三十四条の改正規定、第二百三十五条第一項の改正規定（「十万円」を「三十万円」に改める部分に限る。）及び同条第二項の改正規定、第二百三十五条の二から第二百三十七条までの改正規定、第二百三十七条の二の改正規定（「十万円」を「三十万円」に改める部分に限る。）、第二百三十八条の改正規定、第二百三十八条の二第一項の改正規定（「十万円」を「三十万円」に改める部分に限る。）、第二百三十九条第一項の改正規定（「十万円」を「三十万円」に改める部分に限る。）及び同条第二項の改正規定（「十万円」を「三十万円」に改める部分に限る。）、第二百三十九条の二の改正規定、第二百四十条第一項の改正規定（「十万円」を「三十万円」に改める部分に限る。）及び同条第二項の改正規定（「十万円」を「三十万円」に改める部分に限る。）、第二百四十一条の改正規定（「十万円」を「三十万円」に改める部分に限る。）、第二百四十二条第一項の改正規定（「五万円」を「二十万円」に改める部分に限る。）及び同条第二項の改正規定（「五万円」を「二十万円」に改める部分に限る。）、第二百四十二条の二の改正規定、第二百四十三条第一項の改正規定（「二十万円」を「五十万円」に改める部分及び第五号の次に一号を加える部分に限る。）及び同条第二項の改正規定（「二十万円」を「五十万円」に改める部分に限る。）、第二百四十四条の改正規定（「十万円」を「三十万円」に改める部分及び第四号に係る部分に限る。）、第二百四十五条から第二百四十九条の五まで及び第二百五十一条の改正規定、第二百五十二条の二第一項の改正規定（「三十万円」を「百万円」に改める部分に限る。）及び同条第二項の改正規定並びに第二百五十二条の三第一項の改正規定（「三十万円」を「百万円」に改める部分に限る。）及び同条第二項の改正規定並びに次条第四項及び附則第六条の規定並びに附則第十一条中最高裁判所裁判官国民審査法（昭和二十二年法律第百三十六号）第四十四条及び第四十六条から第四十八条までの改正規定は、公布の日から起算して三月を経過した日から施行する。",
+        "general": "この法律は、公職選挙法の一部を改正する法律の一部を改正する法律（平成六年法律第百四号）の公布の日から起算して一月を経過した日から施行する。",
+        "general_window": {
+          "earliest": "1994-12-25",
+          "kind": "fixed-elapsed-calendar-time",
+          "latest": "1994-12-25"
+        },
+        "original": [
+          {
+            "anchor": "DA00534",
+            "paragraph": 615,
+            "text": "第一条　この法律は、この法律による改正後の公職選挙法第十三条第一項に規定する法律の施行の日から施行する。ただし、目次の改正規定"
+          },
+          {
+            "anchor": "DA00535",
+            "paragraph": 616,
+            "text": "「"
+          },
+          {
+            "anchor": null,
+            "paragraph": 617,
+            "text": "第二百三十一条　（兇器携帯罪）"
+          },
+          {
+            "anchor": null,
+            "paragraph": 618,
+            "text": "」"
+          },
+          {
+            "anchor": "DA00536",
+            "paragraph": 619,
+            "text": "第二百三十二条　（投票所、開票所、選挙会場等における兇器携帯罪）"
+          },
+          {
+            "anchor": null,
+            "paragraph": 620,
+            "text": "を"
+          },
+          {
+            "anchor": "DA00537",
+            "paragraph": 621,
+            "text": "「"
+          },
+          {
+            "anchor": null,
+            "paragraph": 622,
+            "text": "第二百三十一条　（凶器携帯罪）"
+          },
+          {
+            "anchor": null,
+            "paragraph": 623,
+            "text": "」"
+          },
+          {
+            "anchor": "DA00538",
+            "paragraph": 624,
+            "text": "第二百三十二条　（投票所、開票所、選挙会場等における凶器携帯罪）"
+          },
+          {
+            "anchor": null,
+            "paragraph": 625,
+            "text": "に、「第二百三十四条　（選挙犯罪のせん動罪）」を「第二百三十四条　（選挙犯罪の煽動罪）」に、「第二百三十八条　（立会人の義務懈怠罪）」を「第二百三十八条　（立会人の義務を怠る罪）」に、「第二百四十五条　（選挙期日後の挨拶行為の制限違反）」を「第二百四十五条　（選挙期日後のあいさつ行為の制限違反）」に改める部分に限る。）、第十一条第一項第四号及び第百四十三条第十六項第二号の改正規定、同条に一項を加える改正規定、第百四十七条、第百四十七条の二、第二百二十一条、第二百二十三条、第二百二十四条の三第二項及び第二百二十五条の改正規定、第二百二十六条第二項の改正規定（「十万円」を「三十万円」に改める部分に限る。）、第二百二十七条の改正規定（「十万円」を「三十万円」に改める部分に限る。）、第二百二十八条第一項の改正規定（「十万円」を「三十万円」に改める部分に限る。）及び同条第二項の改正規定、第二百三十条から第二百三十二条までの改正規定、第二百三十四条の改正規定、第二百三十五条第一項の改正規定（「十万円」を「三十万円」に改める部分に限る。）及び同条第二項の改正規定、第二百三十五条の二から第二百三十七条までの改正規定、第二百三十七条の二の改正規定（「十万円」を「三十万円」に改める部分に限る。）、第二百三十八条の改正規定、第二百三十八条の二第一項の改正規定（「十万円」を「三十万円」に改める部分に限る。）、第二百三十九条第一項の改正規定（「十万円」を「三十万円」に改める部分に限る。）及び同条第二項の改正規定（「十万円」を「三十万円」に改める部分に限る。）、第二百三十九条の二の改正規定、第二百四十条第一項の改正規定（「十万円」を「三十万円」に改める部分に限る。）及び同条第二項の改正規定（「十万円」を「三十万円」に改める部分に限る。）、第二百四十一条の改正規定（「十万円」を「三十万円」に改める部分に限る。）、第二百四十二条第一項の改正規定（「五万円」を「二十万円」に改める部分に限る。）及び同条第二項の改正規定（「五万円」を「二十万円」に改める部分に限る。）、第二百四十二条の二の改正規定、第二百四十三条第一項の改正規定（「二十万円」を「五十万円」に改める部分及び第五号の次に一号を加える部分に限る。）及び同条第二項の改正規定（「二十万円」を「五十万円」に改める部分に限る。）、第二百四十四条の改正規定（「十万円」を「三十万円」に改める部分及び第四号に係る部分に限る。）、第二百四十五条から第二百四十九条の五まで及び第二百五十一条の改正規定、第二百五十二条の二第一項の改正規定（「三十万円」を「百万円」に改める部分に限る。）及び同条第二項の改正規定並びに第二百五十二条の三第一項の改正規定（「三十万円」を「百万円」に改める部分に限る。）及び同条第二項の改正規定並びに次条第四項及び附則第六条の規定並びに附則第十条中最高裁判所裁判官国民審査法（昭和二十二年法律第百三十六号）第四十四条及び第四十六条から第四十八条までの改正規定は、公布の日から起算して三月を経過した日から施行する。"
+          }
+        ],
+        "rules": [
+          {
+            "applies": false,
+            "reason": "The original proviso names main-law edits, supplementary Article 2(4) and Article 6, and the specified judicial-review amendment formerly in supplementary Article 10. The substitution renames that judicial-review amendment to Article 11. It does not cover the Local Autonomy Act amendment originally in Article 9 and shifted to Article 10.",
+            "window": null
+          }
+        ]
+      },
+      "earlier": {
+        "archive": "ndl/house-enactments/d39d2e6686e6fbbed5d9439c8285a41c33b4a52985829f92f86f9a9e253350ce.html",
+        "bytes": 324057,
+        "page_title": "公職選挙法の一部を改正する法律",
+        "sha256": "13ca5a62d3e5a93096d5512585485fff702c662ef9cd097340382701f63c0b8e",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12819940204002.htm"
+      },
+      "kind": "selected-post-amendment-calendar",
+      "later": {
+        "archive": "ndl/house-enactments/a1ccd248fe45ab15f43250ae4a82288d0bebed8f6ac1989aedf285af55475f62.html",
+        "bytes": 137334,
+        "page_title": "法律第百四号（平六・一一・二五）",
+        "sha256": "3bc65b7bf7a59a2d5f272e268415e0ebe6caa5fcefb7c4b15bf6b62265539103",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13119941125104.htm"
+      },
+      "later_act_effect": {
+        "source": {
+          "anchor": "DA02049",
+          "paragraph": 2070,
+          "text": "この法律中、第一条の規定は公布の日から、第二条の規定は公布の日から起算して一月を超えない範囲内において政令で定める日から施行する。"
+        },
+        "window": {
+          "earliest": "1994-11-25",
+          "latest": "1994-11-25"
+        }
+      },
+      "target": {
+        "anchor": "DA00559",
+        "paragraph": 646,
+        "text": "第九条　地方自治法（昭和二十二年法律第六十七号）の一部を次のように改正する。"
+      }
+    },
+    "d17ef280b6ab441c8cfdba367aaf26facc9e336068c18fc58b13a29b5b1a04c8": {
+      "case": "0000079798",
+      "earlier": {
+        "archive": "ndl/house-enactments/d39d2e6686e6fbbed5d9439c8285a41c33b4a52985829f92f86f9a9e253350ce.html",
+        "bytes": 324057,
+        "page_title": "公職選挙法の一部を改正する法律",
+        "sha256": "13ca5a62d3e5a93096d5512585485fff702c662ef9cd097340382701f63c0b8e",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12819940204002.htm"
+      },
+      "kind": "calendar-change-before-commencement-and-before-definition",
+      "later": {
+        "archive": "ndl/house-enactments/a1ccd248fe45ab15f43250ae4a82288d0bebed8f6ac1989aedf285af55475f62.html",
+        "bytes": 137334,
+        "page_title": "法律第百四号（平六・一一・二五）",
+        "sha256": "3bc65b7bf7a59a2d5f272e268415e0ebe6caa5fcefb7c4b15bf6b62265539103",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13119941125104.htm"
+      }
+    },
+    "e1db79d6de141292b20ec367b08d466610ed572d5bc94feff4a9d2b6bd481355": {
+      "case": "0000079800",
+      "earlier": {
+        "archive": "ndl/house-enactments/2a479e835315b10334619a846677bc4e71b436952d05efa6816709d7c32b45c8.html",
+        "bytes": 37879,
+        "page_title": "法律第四号（平六・二・四）",
+        "sha256": "ca248b1df2db9e30b42ae7de1283dd0d5b83868d9de7a4f1300b2037ed9a5dc6",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12819940204004.htm"
+      },
+      "kind": "calendar-change-before-commencement-and-before-definition",
+      "later": {
+        "archive": "ndl/house-enactments/92f21959595bdb0b50f7c8621cd9328cd140b41e9bf06268ee79efc730bc6a61.html",
+        "bytes": 11912,
+        "page_title": "法律第十二号（平六・三・一一）",
+        "sha256": "828a1d5819f52afd5a0f40d7aeab841951b0fa6391387235b059e9391264506f",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12919940311012.htm"
+      }
+    }
+  },
+  "kernel_inputs": {
+    "JPVerify/AmendmentCalendar.lean": "f5c553926a66cd9c0b2ab2e04f1480bff9737c9095aadb00313222d20e16ae0a",
+    "JPVerify/AmendmentScope.lean": "5add4488898047362ce364eb62767d4a1ecec83b0529ba87268261c7fa027a6a",
+    "JPVerify/CommencementSchedule.lean": "715f2dc6c5ad103c4b3614483a4cff679b1516712a182a875d70005fee7a59d1",
+    "JPVerify/EnactedCommencement.lean": "f796cc83e9f2cfedac0817877879cb5758f80fef079e9bf4e73179a4dc8aa49b",
+    "JPVerify/EnactmentReplay.lean": "09c909ee6db959062172e2e04e75dcc28591650ffbce4da9a16672b9927cc2a3",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "lean_sha256": "d8db749c093888ee8f63f81c3efea430013746960929a8a1ebe185e7a7e95885",
+  "namespace": "JPVerify.AmendmentCalendarCertificates",
+  "report_sha256": "9f43474b286223e8a5679ba2a64ef16e90040e0023e4bcefb87e2c852604afa0"
+}

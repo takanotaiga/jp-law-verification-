@@ -1,0 +1,119 @@
+{
+  "chronological_amendments": [
+    {
+      "calendar_source": "0000080574",
+      "change_opening": "CA00002",
+      "change_schedule": "DA02049",
+      "change_stop": "CA02037",
+      "later": "0000080574",
+      "original": "0000079798",
+      "schedule": "DA00534",
+      "schedule_sha256": "1e6506814b02992075a571a74a5b030b2825d0d18a507b7970403c176c7f2d43",
+      "schedule_stop": "DB00539",
+      "selector_review": "The original proviso names main-law edits, supplementary Article 2(4) and Article 6, and the specified judicial-review amendment formerly in supplementary Article 10. The substitution renames that judicial-review amendment to Article 11. It does not cover the Local Autonomy Act amendment originally in Article 9 and shifted to Article 10.",
+      "shift": "CA02034",
+      "target": [
+        "DA00559",
+        "DB00563"
+      ],
+      "update": "CA02033"
+    },
+    {
+      "calendar_source": "0000079798",
+      "change_opening": "CA00002",
+      "change_schedule": "DA00023",
+      "later": "0000079873",
+      "original": "0000079800",
+      "schedule": "DA00081",
+      "schedule_sha256": "768dff3b94c39448a51d94b8865d3b7a2b613fd459a6c2905f99433b867966e3",
+      "schedule_stop": "DB00082",
+      "selector_review": "The commencement exception lists particular amendments of the Political Funds Control Act, next Article 2, and supplementary Article 3. The later insertion narrows the named Article 18 edit without altering the general commencement rule or adding the Local Autonomy Act amendment to the exception.",
+      "shift": "CA00019",
+      "target": [
+        "DA00103",
+        "DB00107"
+      ],
+      "update": "CA00018"
+    }
+  ],
+  "laws": [
+    {
+      "id": "0000079798",
+      "law_number": "平成6年法律第2号"
+    },
+    {
+      "id": "0000079800",
+      "law_number": "平成6年法律第4号"
+    },
+    {
+      "id": "0000080574",
+      "law_number": "平成6年法律第104号"
+    },
+    {
+      "id": "0000042426",
+      "law_number": "昭和25年法律第101号"
+    },
+    {
+      "id": "0000042525",
+      "law_number": "昭和25年法律第143号"
+    },
+    {
+      "id": "0000079873",
+      "law_number": "平成6年法律第12号",
+      "publication": {
+        "archive": "ndl/house-enactments/92f21959595bdb0b50f7c8621cd9328cd140b41e9bf06268ee79efc730bc6a61.html",
+        "bytes": 11912,
+        "page_title": "法律第十二号（平六・三・一一）",
+        "sha256": "828a1d5819f52afd5a0f40d7aeab841951b0fa6391387235b059e9391264506f",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12919940311012.htm"
+      }
+    },
+    {
+      "id": "0000042425",
+      "law_number": "昭和25年法律第100号",
+      "publication": {
+        "archive": "ndl/house-enactments/77edd4c84483278e170f193a5efa36e07f759dae05cdbc27f8c2d401cce0de49.html",
+        "bytes": 325213,
+        "page_title": "公職選挙法",
+        "sha256": "b2749a75e431162a9cb56cdd6af7b27426fbf8fa3aa856bf8107fec631fc4191",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00719500415100.htm"
+      }
+    }
+  ],
+  "retroactive_amendments": [
+    {
+      "base_schedule": "DA01074",
+      "date_source": "0000042425",
+      "gazette_pages": [
+        {
+          "page": 9,
+          "sha256": "6ab1887b467b21bd1e907b01a2b9982c0ac97c6892b2dd8ccc2f36c8a773e78e",
+          "transcription": "この法律は、昭和二十五年五月十五日から施行する。但し、附則第八項の規定は、昭和二十五年四月三十日から適用する。",
+          "url": "https://dl.ndl.go.jp/api/iiif/2963536/R0000015/full/1800,/0/default.jpg",
+          "viewer": "https://dl.ndl.go.jp/pid/2963536/1/15"
+        },
+        {
+          "page": 10,
+          "sha256": "593484df2010597b3dc5bec0948c6f5656d898633e8c2edc29c8e092b1d726d9",
+          "transcription": "８　公職選挙法の施行及びこれに伴う関係法令の整理等に関する法律（昭和二十五年法律第百一号）の一部を次のように改正する。第三条の規定による地方自治法第百二十八条及び第百四十四条の改正規定中「裁決若しくは」を「裁決又は」に改め、「又は前条の規定による決定若しくは判決」を削る。",
+          "url": "https://dl.ndl.go.jp/api/iiif/2963536/R0000016/full/1800,/0/default.jpg",
+          "viewer": "https://dl.ndl.go.jp/pid/2963536/1/16"
+        }
+      ],
+      "later": "0000042525",
+      "later_opening": "DA00100",
+      "later_operation": "DA00101",
+      "later_schedule": "DA00088",
+      "original": "0000042426",
+      "original_schedule": "DA00286",
+      "original_target": [
+        "CA00065",
+        "CB00099"
+      ],
+      "replaced_articles": [
+        "CA00082",
+        "CA00087"
+      ]
+    }
+  ]
+}
