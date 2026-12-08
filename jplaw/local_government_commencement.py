@@ -36,6 +36,7 @@ ELAPSED = re.compile(rf"この法律は、公布の日から起算して({NUM})(
 DEADLINE_BY_DATE = re.compile(rf"この法律は、({LEGAL_DATE})までの間において政令で定める日から施行する。")
 INTRODUCED_ALIAS = re.compile(rf"({LEGAL_DATE})（以下「施行日」という。）から施行する。$")
 NEXT_MONTH = "この法律は、公布の日の属する月の翌月の初日（公布の日が月の初日であるときは、その日）から施行する。"
+KERNEL_SOURCES = ("lean-toolchain", "JPVerify/CommencementSchedule.lean", "JPVerify/ArticleTextHistory.lean")
 
 
 def reviewed_opening(document, recipe):
@@ -502,9 +503,8 @@ def main():
     result = evaluate(args.data, *(json.loads(raw) for _, raw in inputs), offline=args.offline)
     result["inputs"] = {key + "_sha256": sha256(raw).hexdigest() for key, raw in inputs}
     raw, (lean, bindings) = json_bytes(result), generate(result)
-    sources = ("lean-toolchain", "JPVerify/CommencementSchedule.lean", "JPVerify/ArticleTextHistory.lean")
     manifest = json_bytes({"report_sha256": sha256(raw).hexdigest(), "lean_sha256": sha256(lean).hexdigest(),
-                           "kernel_inputs": {name: sha256(Path(name).read_bytes()).hexdigest() for name in sources},
+                           "kernel_inputs": {name: sha256(Path(name).read_bytes()).hexdigest() for name in KERNEL_SOURCES},
                            "namespace": NAMESPACE, "bindings": bindings})
     artifacts = [(args.output, raw), (args.lean_output, lean), (args.proof_manifest, manifest)]
     if args.verify and any(path.read_bytes() != body for path, body in artifacts):

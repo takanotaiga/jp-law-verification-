@@ -1,4 +1,5 @@
 from copy import deepcopy
+from hashlib import sha256
 import json
 import os
 from pathlib import Path
@@ -6,7 +7,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from jplaw.local_government_commencement import (
-    IMMIGRATION, NAMESPACE, census_general, date_status, evaluate, generate,
+    IMMIGRATION, KERNEL_SOURCES, NAMESPACE, census_general, date_status, evaluate, generate,
 )
 from jplaw.prove import check
 from jplaw.source import json_bytes
@@ -17,6 +18,7 @@ TRANSITIONS = Path("evidence/local-government-transition.json")
 REVIEW = Path("research/local-government-commencement.json")
 REPORT = Path("evidence/local-government-commencement.json")
 CERTIFICATES = Path("evidence/cases/LocalGovernmentCommencementCertificates.lean")
+MANIFEST = Path("evidence/local-government-commencement-certificates.json")
 
 
 def read(path):
@@ -24,6 +26,13 @@ def read(path):
 
 
 class LocalGovernmentCommencementTests(unittest.TestCase):
+    def test_tracked_certificate_manifest_follows_imported_lean_sources(self):
+        manifest = read(MANIFEST)
+        self.assertEqual(manifest["kernel_inputs"], {name: sha256(Path(name).read_bytes()).hexdigest()
+                                                     for name in KERNEL_SOURCES})
+        self.assertEqual(manifest["report_sha256"], sha256(REPORT.read_bytes()).hexdigest())
+        self.assertEqual(manifest["lean_sha256"], sha256(CERTIFICATES.read_bytes()).hexdigest())
+
     def test_published_and_application_dates_stay_separate(self):
         printed = "この法律は、公布の日から、これを施行し、海上保安庁法施行の日（昭和二十三年五月一日）から、これを適用する。"
         window, application = census_general([printed], "1948-06-03")
