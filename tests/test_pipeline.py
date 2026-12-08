@@ -14,6 +14,7 @@ import zipfile
 
 from jplaw.audit import independent
 from jplaw.cite import Titles, citations, key, legal_address_node, number
+from jplaw.crossref_asof_audit import address_paths
 from jplaw.history_audit import audit as audit_history
 from jplaw.history_crossrefs import compare_reports
 from jplaw.history_evaluation import evaluation_dates
@@ -51,6 +52,19 @@ class AcquisitionTests(unittest.TestCase):
 
 
 class HistoricalEditionTests(unittest.TestCase):
+    def test_asof_audit_excludes_hidden_and_table_local_addresses(self):
+        main = "/Law[1]/LawBody[1]/MainProvision[1]"
+        article = main + "/Article[1]"
+        paragraph = article + "/Paragraph[1]"
+        table_paragraph = paragraph + "/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Paragraph[1]"
+        nodes = {
+            article: ("Article", "4", 0, 0, 0),
+            paragraph: ("Paragraph", "1", 0, 0, 0),
+            table_paragraph: ("Paragraph", "1", 0, 0, 0),
+            article + "/Paragraph[2]": ("Paragraph", "1", 0, 1, 0),
+        }
+        self.assertEqual(address_paths(nodes, ["4", "1", ""]), [paragraph])
+
     def test_paired_comparison_requires_same_citations_and_candidates(self):
         citation = {"revision": "source", "source_sha256": "digest", "path": "path",
                     "span": [0, 1], "quote": "一"}
