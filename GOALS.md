@@ -133,3 +133,11 @@ e-Gov の民法時点指定本文では、2023年3月31日版に第918条第2項
 前回の履歴参照レポートにおいて候補版が複数ある248引用のうち、APIが対応する2017年4月1日以降の246引用をすべて照合した。185組の法令・日付についてAPI取得が成功し、246引用すべてでAPIが返した版が履歴候補に含まれ、対象条項が存在した。160引用は照会前に選択版の本文がローカルで未取得だった。残る2引用はAPIの対応下限前。独立監査で185応答のハッシュ、246引用の文字位置、246対象パスがすべて一致した。隠し要素と表内の同番号を除外するテストも追加し、統合テスト20件が通過した。対象は今回のレポートの候補複数ケースに限る。
 
 再現は前回の優先取得後レポートに対し、`python -m jplaw.crossref_asof --sample-size 185 --report data/historical-cross-references-after-priority.json --output evidence/historical-crossrefs-asof-full.json`、続いて `python -m jplaw.crossref_asof_audit --report evidence/historical-crossrefs-asof-full.json --output evidence/historical-crossrefs-asof-full-audit.json`。 [照合結果](evidence/historical-crossrefs-asof-full.json) · [独立監査](evidence/historical-crossrefs-asof-full-audit.json)
+
+## 時点指定で確認した246引用の Lean 証明書
+
+時点指定 API で対象条項を確認した246引用について、応答版が記録済み候補に含まれ、引用の条・項・号が XML から独立に復元した番号と一致し、参照先に削除・非表示・引用の各フラグがないことを Lean で検証した。証明書の生成前に Expat で全件の原文と対象パスを確認する。各証明は引用元・参照先の版、パス、原文ハッシュに対応する。番号、候補版、有効フラグを変えた変異は Lean が拒否した。証明の対象は記録した版と XML の構造であり、経過措置を含む法的適用は別途検証が必要。
+
+独立した再検査は `JPLAW_INTEGRATION=1 make check`。再生成は、優先取得後の比較用レポートの元JSONを使って `python -m jplaw.crossref_proof --report evidence/historical-crossrefs-asof-full.json --baseline data/historical-cross-references-after-priority.json --lean-output evidence/cases/HistoricalCitationTargets.lean --output evidence/historical-crossrefs-certificates.json`。 [証明書](evidence/cases/HistoricalCitationTargets.lean) · [原文対応](evidence/historical-crossrefs-certificates.json)
+
+証明書の再検査を含む統合テスト22件が通過した。

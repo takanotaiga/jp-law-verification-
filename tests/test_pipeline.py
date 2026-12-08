@@ -24,7 +24,7 @@ from jplaw.index import parse
 from jplaw.model_binding import verify, verify_file
 from jplaw.prove import check
 from jplaw.semantic import signals
-from jplaw.source import fetch, manifest
+from jplaw.source import digest, fetch, manifest
 from jplaw.transition_refs import amendment_key
 
 
@@ -184,6 +184,30 @@ class GrammarTests(unittest.TestCase):
 @unittest.skipUnless(shutil.which("lean") and Path(".lake/build/lib/lean/JPVerify/Core.olean").exists(),
                      "Build Lean and activate the pinned toolchain")
 class ProofTests(unittest.TestCase):
+    def test_historical_report_certificates_replay(self):
+        manifest = json.loads(Path("evidence/historical-crossrefs-certificates.json").read_bytes())
+        source = Path("evidence/cases/HistoricalCitationTargets.lean")
+        self.assertEqual(digest(source), manifest["certificate_sha256"])
+        self.assertEqual(len(manifest["bindings"]), manifest["certificates"])
+        success, output = check(source, manifest["bindings"])
+        self.assertTrue(success, output)
+
+    def test_historical_target_certificate_rejects_wrong_witness(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "BadTarget.lean"
+            ident = "c" * 64
+            for witness in ('⟨"other", ["4"], false, false, false⟩',
+                            '⟨"rev", ["5"], false, false, false⟩',
+                            '⟨"rev", ["4"], false, true, false⟩'):
+                body = ("import JPVerify.HistoricalCitation\n"
+                        "open JPVerify.HistoricalCitation\n"
+                        f'theorem cert_{ident} : VerifiedTarget ["rev"] ["4"] {witness} := by decide\n'
+                        f"#print axioms cert_{ident}\n")
+                path.write_text(body)
+                success, output = check(path, [ident])
+                self.assertFalse(success)
+                self.assertIn("is false", output)
+
     def test_mutations_fail_kernel_replay(self):
         cert = "e" * 64
         with tempfile.TemporaryDirectory() as folder:

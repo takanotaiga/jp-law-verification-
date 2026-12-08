@@ -1,0 +1,100 @@
+"""Compile independently bound historical citation witnesses into Lean certificates."""
+import argparse
+from hashlib import sha256
+import json
+from pathlib import Path
+
+from .asof_probe import inspect_response
+from .audit import independent
+from .crossref_asof_audit import audit
+from .prove import check, lean_list, lean_string
+from .source import json_bytes, write_atomic
+
+
+def citation_key(revision, path, span):
+    return revision, path, tuple(span)
+
+
+def generate(data, report, baseline):
+    bound = audit(data, report)
+    if bound["mismatches"]:
+        raise ValueError(f"Source binding failed: {bound['mismatches']}")
+    citations = {citation_key(row["revision"], row["path"], row["span"]): row
+                 for row in baseline["references"]}
+    header = "import JPVerify.HistoricalCitation\nopen JPVerify.HistoricalCitation\n"
+    statements, mappings = [], {}
+    for group in report["observations"]:
+        if "error" in group:
+            continue
+        raw = (data / "api/asof-text" / group["law"] / f"{group['date']}.xml").read_bytes()
+        revision = inspect_response(raw, group["law"])
+        if revision != group["edition"]:
+            raise ValueError("Target revision differs from response")
+        _, nodes, _ = independent(raw)
+        for row in group["results"]:
+            if row["status"] != "address-present":
+                continue
+            key = citation_key(row["source_revision"], row["source_path"], row["span"])
+            source = citations[key]
+            if any(source[field] != row[field] for field in ("quote", "address", "source_sha256")):
+                raise ValueError("Citation differs from baseline")
+            if source["asof"] != group["date"] or source["law_candidates"] != [group["law"]]:
+                raise ValueError("Date or law differs from baseline")
+            candidates = sorted({target["revision"] for target in source["targets"]})
+            expected = [number for number in source["address"] if number]
+            path, = row["paths"]
+            levels, flags, parent = [], [False, False, False], path
+            expected_kinds = ["Article", "Paragraph", "Item"][:len(expected)]
+            for expected_kind in reversed(expected_kinds):
+                kind, number, deleted, hidden, quoted = nodes[parent]
+                if kind != expected_kind:
+                    raise ValueError(f"Unexpected XML level: {kind}")
+                levels.append(number)
+                flags = [bool(a or b) for a, b in zip(flags, (deleted, hidden, quoted))]
+                parent = parent.rsplit("/", 1)[0]
+            witness = list(reversed(levels))
+            identifier = sha256(json_bytes([key, revision, path])).hexdigest()
+            if identifier in mappings:
+                raise ValueError("Duplicate certificate witness")
+            candidate_values = lean_list(candidates, lean_string)
+            address_value = lean_list(expected, lean_string)
+            target_value = lean_list(witness, lean_string)
+            fields = ", ".join("true" if flag else "false" for flag in flags)
+            statements.append(f"theorem cert_{identifier} : VerifiedTarget {candidate_values} "
+                              f"{address_value} ⟨{lean_string(revision)}, {target_value}, {fields}⟩ := by decide\n"
+                              f"#print axioms cert_{identifier}")
+            mappings[identifier] = {"source": key, "source_sha256": row["source_sha256"],
+                                    "target_revision": revision, "target_path": path,
+                                    "target_sha256": group["sha256"], "target_address": witness}
+    if not mappings:
+        raise ValueError("No positive target witnesses to certify")
+    return header + "\n" + "\n\n".join(statements) + "\n", mappings
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--data", type=Path, default=Path("data"))
+    parser.add_argument("--report", type=Path, required=True)
+    parser.add_argument("--baseline", type=Path, required=True)
+    parser.add_argument("--lean-output", type=Path, required=True)
+    parser.add_argument("--output", type=Path, required=True)
+    args = parser.parse_args()
+    report_raw = args.report.read_bytes()
+    baseline_raw = args.baseline.read_bytes()
+    report = json.loads(report_raw)
+    if report["report_sha256"] != sha256(baseline_raw).hexdigest():
+        raise ValueError("Baseline report hash differs from the recorded input")
+    lean, ids = generate(args.data, report, json.loads(baseline_raw))
+    write_atomic(args.lean_output, lean.encode())
+    ok, log = check(args.lean_output, ids)
+    if not ok:
+        raise SystemExit(log)
+    write_atomic(args.output, json_bytes({"report_sha256": sha256(report_raw).hexdigest(),
+                 "baseline_sha256": sha256(baseline_raw).hexdigest(),
+                 "certificate_sha256": sha256(lean.encode()).hexdigest(),
+                 "certificates": len(ids), "bindings": ids}))
+    print(f"Lean checked {len(ids)} certificates at trust 0")
+
+
+if __name__ == "__main__":
+    main()

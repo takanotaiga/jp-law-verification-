@@ -1,0 +1,4355 @@
+{
+  "baseline_sha256": "0f5ae05142d696fc2811de9b9981b76b3eac01357b18e2ef8d29b257184ad20c",
+  "bindings": {
+    "014abb984a45113183a7c93c393c29fec85a4ed0efbac41375646d6f8488d323": {
+      "source": [
+        "416AC0000000075_20250601_504AC0000000068",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          46,
+          62
+        ]
+      ],
+      "source_sha256": "ba777a4374297fd8d89a8cfb18899b40b953d7b7f4bfd16dc3261038649444e3",
+      "target_address": [
+        "2"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]",
+      "target_revision": "140AC0000000045_20250601_505AC0000000028",
+      "target_sha256": "cba1a1d713de32c5c58d9b4f7be683ffed3271440ea6c5dfa6b7dace6fe0598a"
+    },
+    "025e0a221fb2ee0399105976ea38f7e67c611774bb95103d41fa2313db5d606b": {
+      "source": [
+        "417AC0000000086_20241121_506AC0000000032",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          1193,
+          1213
+        ]
+      ],
+      "source_sha256": "5bbdaa201edc936342601343f553de4dbc0589a252c446acd16959cc13b0234b",
+      "target_address": [
+        "194",
+        "4"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[2]/Section[13]/Article[14]/Paragraph[4]",
+      "target_revision": "410AC0000000105_20241101_505AC0000000080",
+      "target_sha256": "3327612fc6b3d45d30e76fa385d4c7edd8e0ad71be0bfbaec7b760bcb1573bb8"
+    },
+    "0330a21ff671ff815e0fe7499d2b15457bac6a0830de4d907176d969e51a4ee3": {
+      "source": [
+        "138AC0000000052_20210301_501AC0000000071",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          3,
+          24
+        ]
+      ],
+      "source_sha256": "70c202b17bcd1eeb18e095ac381deb405789587fb4a702b2d10aead736fd0fc4",
+      "target_address": [
+        "348"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[1]/Article[7]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "0498d0aa08a234911bddf425a10cc7c2449d5f5f6eca5f6ee19d77481cb87f91": {
+      "source": [
+        "334AC0000000121_20170530_428AC0000000051",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          116,
+          138
+        ]
+      ],
+      "source_sha256": "c847b54bdf47490b7027ede2c599ac08e9799b9216ed055424f5e99f7c0b1883",
+      "target_address": [
+        "14",
+        "3"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[3]",
+      "target_revision": "334AC0000000123_20160401_427AC0000000055",
+      "target_sha256": "3f6d67ebd2f8009fe713f0611ce4dd08691d44f5d64e16dab38f28c6a433b21a"
+    },
+    "05ad4d636fc10071cfc5aac67ffecdef7c11e4baa6ec597ed02732e3e68da541": {
+      "source": [
+        "417AC0000000086_20220901_501AC0000000070",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          840,
+          866
+        ]
+      ],
+      "source_sha256": "cc66f386cb09ae498ef8ba02f6df7c43b30ef1478421578f8331d66461cf82b0",
+      "target_address": [
+        "91_4",
+        "4"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[5]/Paragraph[4]",
+      "target_revision": "328AC0100000227_20220901_503AC0000000046",
+      "target_sha256": "768fb2efbc2522efd3b1694ae839ebe2167313a1653c26a3cb07458ed6a273a3"
+    },
+    "072177b21c9419a32010810c8f45cad287afbc2333806be3767d41686a9079c5": {
+      "source": [
+        "334AC0000000121_20201001_501AC0000000003",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "095fce38178d61e3dc302ba891e75ac50b0e85b7d23f6ee256c912277043b3c6",
+      "target_address": [
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]",
+      "target_revision": "322AC0000000026_20200401_501AC0000000044",
+      "target_sha256": "027ad361a9d5a2cfd2e08ece648bf7309eeb40486b2f0ac079a5049b5dc9945e"
+    },
+    "0746ef9a01d3eb9d9b1337ae8870a1106b461182d32190370ecd530f5a5a2c28": {
+      "source": [
+        "334AC0000000121_20220401_503AC0000000037",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[4]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+        [
+          78,
+          98
+        ]
+      ],
+      "source_sha256": "3b5ff60adf4caa0bcb7bbb781be9fb381311120e8363fb79305115b59114b33c",
+      "target_address": [
+        "719"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[5]/Article[11]",
+      "target_revision": "129AC0000000089_20220401_503AC0000000037",
+      "target_sha256": "18f533c2a999cf7facdb472f37b003b016f5bca0ca80e4cc04b89c0e8257b7c3"
+    },
+    "084868a94e3bbb0f29a42fa03216061621befac71c27f43b9826545b1643bbf7": {
+      "source": [
+        "417AC0000000086_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[2]/Section[1]/Article[15]/Paragraph[6]/ParagraphSentence[1]/Sentence[2]",
+        [
+          25,
+          44
+        ]
+      ],
+      "source_sha256": "d48e9482975f2dd3e72ee0d5597004d20d77e50e7878d5f5c4cc9fd6e8325f7b",
+      "target_address": [
+        "114"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[4]/Chapter[2]/Article[1]",
+      "target_revision": "423AC0000000051_20260521_507AC0000000039",
+      "target_sha256": "18d008d9471d8bc0ee089d3547ef1b8c79e9e1486472cf37a55ddcd871321609"
+    },
+    "08f08166483bb33838ab79399eb109c4800d080704173f1bfc011a770d098e2a": {
+      "source": [
+        "417AC0000000086_20220610_504AC0000000061",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[1]/Section[7]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          3,
+          25
+        ]
+      ],
+      "source_sha256": "0c697ea8e8f8b5606d5e542d068903a7f5feb07e6a238475094dd66e4fb8c406",
+      "target_address": [
+        "93",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20220401_503AC0000000037",
+      "target_sha256": "18f533c2a999cf7facdb472f37b003b016f5bca0ca80e4cc04b89c0e8257b7c3"
+    },
+    "09e3ea5113766b3d5be785055e6ff7ad3c35a9fb4103df4532630974099bf5d0": {
+      "source": [
+        "417AC0000000086_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[1]/Section[7]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          3,
+          25
+        ]
+      ],
+      "source_sha256": "08c5c56464a09e3be8bca907705ec2860ff536d54805646b5abb468b32759c5f",
+      "target_address": [
+        "93",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "0a5ec4777af54b45abfa6bdd92133d30a21247366ee1b811279f3500e37ab432": {
+      "source": [
+        "417AC0000000086_20220610_504AC0000000061",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          969,
+          997
+        ]
+      ],
+      "source_sha256": "0c697ea8e8f8b5606d5e542d068903a7f5feb07e6a238475094dd66e4fb8c406",
+      "target_address": [
+        "25_23_2",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[29]/Paragraph[6]",
+      "target_revision": "343AC1000000089_20220401_504AC0000000007",
+      "target_sha256": "7225bd423106bf7db9c77e822131f31035beb25d9248b4a4af9b39fbab528008"
+    },
+    "0aede7768e7a69a2b29d032fd6116efcf5b0a04debd4ba88045ea03dd0c51d6f": {
+      "source": [
+        "417AC0000000086_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          1093,
+          1116
+        ]
+      ],
+      "source_sha256": "2b679f00742226251d0a46c352883773d3c3c4c96c11ef3e206b587ff1deae58",
+      "target_address": [
+        "96_2",
+        "4"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Article[2]/Paragraph[4]",
+      "target_revision": "413AC0000000093_20170602_429AC0000000049",
+      "target_sha256": "9c5fc16f4df7a8658e3b980ed098e0330e7c934085683fc6bff8fdb71e04161e"
+    },
+    "0b3271740652a99ac16d85194a8ba9d4a6baa62bad9238438e1ff160022e4639": {
+      "source": [
+        "138AC0000000053_20220401_503AC0000000037",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[23]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        [
+          3,
+          24
+        ]
+      ],
+      "source_sha256": "5cdd55e8dfcb68bc1c6d05bfd628cfdd66515c433bb96a00ef447f5b903093e8",
+      "target_address": [
+        "374"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[10]/Section[2]/Article[2]",
+      "target_revision": "129AC0000000089_20220401_503AC0000000037",
+      "target_sha256": "18f533c2a999cf7facdb472f37b003b016f5bca0ca80e4cc04b89c0e8257b7c3"
+    },
+    "0c025d7885f089e6a38d51b0fa40f306a8ec8029a815592761f4841ec8455bf9": {
+      "source": [
+        "334AC0000000121_20220401_503AC0000000037",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[11]/Article[2]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+        [
+          61,
+          81
+        ]
+      ],
+      "source_sha256": "3b5ff60adf4caa0bcb7bbb781be9fb381311120e8363fb79305115b59114b33c",
+      "target_address": [
+        "60",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "415AC0000000057_20220401_503AC0000000037",
+      "target_sha256": "e266d0b4ac864ea541a9b3209ccabf8f96184e71b3d71a2ea4323acd2bb9755e"
+    },
+    "0c71a72a4dce552d3b761135b31791aafcd282880d6279b23486b8f57a1b1a0e": {
+      "source": [
+        "417AC0000000086_20230601_504AC0000000061",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[1]/Section[7]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          3,
+          25
+        ]
+      ],
+      "source_sha256": "26f15b22bd5d4b0921c09e2d231ed703eb90d3b9d40f3f3b44f41af55a301fb9",
+      "target_address": [
+        "93",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20230401_503AC0000000061",
+      "target_sha256": "34e5877eb83d8b8c0ca9c2575b6db6f0b57d29f0638eb4dff92f5ec49d554bfc"
+    },
+    "0e70dcb4aac4e60c3358d91bf6aa8b88bfed5af8351adbac3a7ab3c858b8741e": {
+      "source": [
+        "417AC0000000086_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          786,
+          812
+        ]
+      ],
+      "source_sha256": "2b679f00742226251d0a46c352883773d3c3c4c96c11ef3e206b587ff1deae58",
+      "target_address": [
+        "91_4",
+        "4"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[14]/Article[5]/Paragraph[4]",
+      "target_revision": "328AC0100000227_20170602_429AC0000000049",
+      "target_sha256": "44eec315753e963fdc16efb3fbc07522c41f8c85e6ce26bba5af140d5ce6a314"
+    },
+    "10bf5d3129d1fa65dc1470bac4aac6b9e6d9e8fda95f78cec3e78ee5f3cf798d": {
+      "source": [
+        "416AC0000000075_20201001_501AC0000000018",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          80,
+          106
+        ]
+      ],
+      "source_sha256": "4c7df7ebc814f3e76a67062d16a1e19872d4873540e464621aa1cbeeb173d2d0",
+      "target_address": [
+        "1",
+        "1",
+        "14"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]",
+      "target_revision": "325AC0000000226_20201001_502AC0000000058",
+      "target_sha256": "b353fc83e92b81640c7d5d2b325f001cb182ebf336c9cf3f9fd06fa2cea70a31"
+    },
+    "11433bc2ab363fad24c6560ca0653010c07ab48e0c25e4dfb40d984f6f4a6cee": {
+      "source": [
+        "334AC0000000121_20200401_501AC0000000003",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "f0845238527f18a055d25d71abdd0e44f30cc7ae0c653ce32b4a86b86d3c6660",
+      "target_address": [
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]",
+      "target_revision": "322AC0000000026_20200401_501AC0000000044",
+      "target_sha256": "027ad361a9d5a2cfd2e08ece648bf7309eeb40486b2f0ac079a5049b5dc9945e"
+    },
+    "11e9de963372a5cfc664b9ed0ae733c38129b5091daa77016e8de038801dce6a": {
+      "source": [
+        "129AC0000000089_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[7]/Section[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          24
+        ]
+      ],
+      "source_sha256": "ebfc2614944f89ac71a7cd6e37c681874dfc0bb5bf5f6fcdea4ce83b7a6c1db7",
+      "target_address": [
+        "195"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5"
+    },
+    "13d97f183a8f0aef871e393d84d9906755162400c7a7e5bb9e5aa33b8c4d3bf7": {
+      "source": [
+        "417AC0000000086_20210301_501AC0000000070",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[1]/Section[7]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          3,
+          25
+        ]
+      ],
+      "source_sha256": "93392e82261dfca4ceaf117a978b3a0d82bbef631cb4f8bc114eb63dc49d3bea",
+      "target_address": [
+        "93",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "15c0c841dc312dcdd1ae6cefc20c9ac9fc75c353b878d39aa5a21664b3d3a397": {
+      "source": [
+        "417AC0000000086_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          73,
+          100
+        ]
+      ],
+      "source_sha256": "08c5c56464a09e3be8bca907705ec2860ff536d54805646b5abb468b32759c5f",
+      "target_address": [
+        "252_19",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "322AC0000000067_20200401_502AC0000000008",
+      "target_sha256": "735bb34d79d85dc288f409fbee125f30a2d8307a479813f6c0b1199fc4d2d58f"
+    },
+    "179a7c33911365c67c36b148cc432f28b84dfaf7f42cddbdf0d0075a72189fc2": {
+      "source": [
+        "334AC0000000121_20200401_501AC0000000003",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[7]/ItemSentence[1]/Sentence[1]",
+        [
+          32,
+          51
+        ]
+      ],
+      "source_sha256": "f0845238527f18a055d25d71abdd0e44f30cc7ae0c653ce32b4a86b86d3c6660",
+      "target_address": [
+        "2",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]",
+      "target_revision": "415AC0000000118_20200401_429AC0000000054",
+      "target_sha256": "6cc8e986080983369876adc1cf2a05740a51aef816d7ec02c8cda7ca22f02c00"
+    },
+    "1818f9f51f98c45ad1d356ef8d184c615ab77d0c3ca480691b228a06a71249f0": {
+      "source": [
+        "334AC0000000121_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          116,
+          138
+        ]
+      ],
+      "source_sha256": "acda45674945079ed12c6e001539b851b8948dd3a56208601369a78d5bde307f",
+      "target_address": [
+        "14",
+        "3"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[3]",
+      "target_revision": "334AC0000000123_20160401_427AC0000000055",
+      "target_sha256": "3f6d67ebd2f8009fe713f0611ce4dd08691d44f5d64e16dab38f28c6a433b21a"
+    },
+    "1a11a40db262109ddb9055d809025a7e95f26cefd2f441fdfb16f5368f2f14a5": {
+      "source": [
+        "417AC0000000086_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          984,
+          1012
+        ]
+      ],
+      "source_sha256": "d48e9482975f2dd3e72ee0d5597004d20d77e50e7878d5f5c4cc9fd6e8325f7b",
+      "target_address": [
+        "25_23_2",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[29]/Paragraph[6]",
+      "target_revision": "343AC1000000089_20251001_507AC1000000077",
+      "target_sha256": "cc5d12edaa7117dba7b1ed7dbe57b846a6252a337fd7fd96aa6364377c267f3c"
+    },
+    "1a52bb2f3ae3cb62a924bbb6930fbfdd2a718b47011efc4c8ca5f4f771a70e47": {
+      "source": [
+        "132AC0000000048_20190401_430AC0000000029",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[4]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          72,
+          99
+        ]
+      ],
+      "source_sha256": "d1bb5b9ce37fd9c78e3ae33652f5606eee0588e55ee38da22e24c097f8c906d7",
+      "target_address": [
+        "252_19",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "322AC0000000067_20190401_431AC0000000006",
+      "target_sha256": "32fd0a6237f5b5a99de639a564e406b56804202b7aa98a60b06e98b264cbb584"
+    },
+    "1aca13f45bef7c51a9a13739a8633ad810136cc22e8797819f2fc7ca9e9098c9": {
+      "source": [
+        "138AC0000000054_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        [
+          28,
+          52
+        ]
+      ],
+      "source_sha256": "aa14a26d3f1fb4525f7c4817dd3339edefda18ae935cb153a6063aa2ba2b5e79",
+      "target_address": [
+        "424",
+        "3"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[2]/Subsection[3]/Division[1]/Article[1]/Paragraph[3]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "1dd66b025136808e28dba20b75a0bef23260d7639658aebb39e23815dd7d0b25": {
+      "source": [
+        "417AC0000000086_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          147,
+          172
+        ]
+      ],
+      "source_sha256": "7298f36e5afe23cdbf617204dff843bbd72b05de0257357e5d4c71bba8a6bbe7",
+      "target_address": [
+        "121",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[22]/Paragraph[5]",
+      "target_revision": "323AC0000000242_20200401_502AC0000000008",
+      "target_sha256": "8416d97528b0560cd1bb5c4115a8c4418a57c45a9a3c09d6dabef3eaad5d2e64"
+    },
+    "20df0c0c1684a1973060b21231705a2b70af0a7f7ab18c88a831eb00d53ca2c2": {
+      "source": [
+        "138AC0000000053_20170530_428AC0000000051",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[29]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          6,
+          26
+        ]
+      ],
+      "source_sha256": "d3bb122fdb968bda9eae8656e8a5589125c88f30ab340439fccf8e5fbf4c7086",
+      "target_address": [
+        "3",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[1]/Paragraph[1]",
+      "target_revision": "361AC0000000092_20160401_428AC0000000019",
+      "target_sha256": "1e3c8407ff42f8d8d5899e0e807d9d227d9ef2537c0fc59d7ae4be828f901edb"
+    },
+    "20ed9521515663b954ccbddc83e9cf8fd4d5e5b4a237fe2dafead7e05062d027": {
+      "source": [
+        "417AC0000000086_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          992,
+          1010
+        ]
+      ],
+      "source_sha256": "7298f36e5afe23cdbf617204dff843bbd72b05de0257357e5d4c71bba8a6bbe7",
+      "target_address": [
+        "67_2"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[2]/Section[2]/Subsection[10]/Article[7]",
+      "target_revision": "407AC0000000105_20200401_502AC0000000008",
+      "target_sha256": "df4cf332b0bff0064684616fe4b71c9cce54de8683011bfe70400a441df5f6ec"
+    },
+    "22c7d1f6aa1de4064ece226334f7e6bf30b12aa451737f4b3be7b0ca7e3f562a": {
+      "source": [
+        "416AC0000000075_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        [
+          89,
+          112
+        ]
+      ],
+      "source_sha256": "4f7995967e3ef960aedc5db8f868818726fd9715633a49baeb6ba99317d528bf",
+      "target_address": [
+        "879",
+        "3"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[3]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]",
+      "target_revision": "417AC0000000086_20200401_501AC0000000002",
+      "target_sha256": "7298f36e5afe23cdbf617204dff843bbd72b05de0257357e5d4c71bba8a6bbe7"
+    },
+    "238da20d1fd4de82e17209c3ae0fb28541c464f3e9e33682d4eeaaba507a893e": {
+      "source": [
+        "417AC0000000086_20210301_501AC0000000070",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[2]/Subsection[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          81,
+          102
+        ]
+      ],
+      "source_sha256": "93392e82261dfca4ceaf117a978b3a0d82bbef631cb4f8bc114eb63dc49d3bea",
+      "target_address": [
+        "197",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[2]/Paragraph[1]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5"
+    },
+    "243daa819d0f5cedcf0abfd20e6bab59f3c189d0405cbe0b6eacdc06c9204194": {
+      "source": [
+        "417AC0000000086_20260723_508AC0000000064",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[2]/Subsection[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          81,
+          102
+        ]
+      ],
+      "source_sha256": "371706e723ed87657a987853ba9d23a88f1ef8204eb55cb501f5d792bd0ae380",
+      "target_address": [
+        "197",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[2]/Paragraph[1]",
+      "target_revision": "354AC0000000004_20260521_505AC0000000053",
+      "target_sha256": "9084fcc52f7dcc805f44f17e5280d0055c65e9cb9926772948ae066c6656eaf0"
+    },
+    "288d11a6581b3a6ee432c7096afd0a411d4feac21b82228624382422163b6547": {
+      "source": [
+        "416AC0000000075_20230401_503AC0000000024",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          80,
+          106
+        ]
+      ],
+      "source_sha256": "63eca8fa26f77f79f429cf553d895fee3cde0060fabd870dce8dacdfc905e240",
+      "target_address": [
+        "1",
+        "1",
+        "14"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]",
+      "target_revision": "325AC0000000226_20230401_505AC0000000001",
+      "target_sha256": "086ccf0be883b4006d04e264ff7fab5b7c37b724705f9e0c5506b8aad3e52384"
+    },
+    "29145a1532939378ed95d6947ca7f98d314333604051fa8485c1cdb9093697c6": {
+      "source": [
+        "417AC0000000086_20170401_428AC0000000062",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          478,
+          501
+        ]
+      ],
+      "source_sha256": "1098fa7fe34d2f4eec5756c09a22566f66577c2a1b0341ca5821197eabc1e54e",
+      "target_address": [
+        "11",
+        "9"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[5]/Paragraph[9]",
+      "target_revision": "325AC0000000239_20160401_426AC0000000072",
+      "target_sha256": "33dc53fdceaa21ff6063f44e432479af76d967d549b2657ecaaf3141183edc0c"
+    },
+    "295ec57ddce55bcd0feb831d726afa8cb8e8e85054f5f86842764b38004dbb9d": {
+      "source": [
+        "416AC0000000075_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        [
+          89,
+          112
+        ]
+      ],
+      "source_sha256": "e5b32861e02638faae1bf1d867b623b6d3b9fa79c1188a400e5e235a1fdc2d32",
+      "target_address": [
+        "879",
+        "3"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[3]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]",
+      "target_revision": "417AC0000000086_20200401_501AC0000000002",
+      "target_sha256": "7298f36e5afe23cdbf617204dff843bbd72b05de0257357e5d4c71bba8a6bbe7"
+    },
+    "29b4b4d9ddbdb6029f3dbff913a44813ecc52232e1268a4abf9806a3421ec63d": {
+      "source": [
+        "416AC0000000075_20191211_501AC0000000071",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          80,
+          106
+        ]
+      ],
+      "source_sha256": "93bfee8d580b69cfd20bdf1dcb7efa00509de5b13a7791d715bded2b3c9152df",
+      "target_address": [
+        "1",
+        "1",
+        "14"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]",
+      "target_revision": "325AC0000000226_20191001_431AC0000000002",
+      "target_sha256": "bfee7e1a8306d511ff78642041783bc4a910c4261b450abe54427616bef12ccb"
+    },
+    "29bd74cf0affbcd4c8abdbc6355bfc7ec9a3c55172947d5c928e229c319d74bb": {
+      "source": [
+        "417AC0000000086_20260723_508AC0000000064",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          478,
+          503
+        ]
+      ],
+      "source_sha256": "371706e723ed87657a987853ba9d23a88f1ef8204eb55cb501f5d792bd0ae380",
+      "target_address": [
+        "45_2",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[26]/Paragraph[6]",
+      "target_revision": "325AC1000000197_20260521_505AC0000000063",
+      "target_sha256": "eb8468ce6cf68ef4d7350b6d862c067816473432fee5efb2525c61a4a426422c"
+    },
+    "2a087cf0e248a63654f1279b37d8a7222009f52ebe58efcb354e51971abb9b30": {
+      "source": [
+        "417AC0000000086_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[2]/Subsection[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          81,
+          102
+        ]
+      ],
+      "source_sha256": "d48e9482975f2dd3e72ee0d5597004d20d77e50e7878d5f5c4cc9fd6e8325f7b",
+      "target_address": [
+        "197",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[2]/Paragraph[1]",
+      "target_revision": "354AC0000000004_20260521_505AC0000000053",
+      "target_sha256": "9084fcc52f7dcc805f44f17e5280d0055c65e9cb9926772948ae066c6656eaf0"
+    },
+    "2ad826ddd53a52e166a7adde7f63f1da0d46bee2d20feba6d3deb66a00e9a036": {
+      "source": [
+        "417AC0000000086_20240522_506AC0000000032",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          547,
+          570
+        ]
+      ],
+      "source_sha256": "7018d682bb77ae46db8a7cae0d23749b5f4acb7c6f3733052400e31f4f3888cb",
+      "target_address": [
+        "11",
+        "9"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[5]/Paragraph[9]",
+      "target_revision": "325AC0000000239_20240401_505AC0000000079",
+      "target_sha256": "06b1ef33dc82919b33f3ede017bd8f65a34228928fd2a64a27d16a6a6678b9a1"
+    },
+    "2ffc9ed2cba53a27bd12d0d148d4c008cc6c3c0ac0d0d46357b1f64914e45f11": {
+      "source": [
+        "416AC0000000075_20240524_506AC0000000038",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+        [
+          4,
+          25
+        ]
+      ],
+      "source_sha256": "30bb043fc29e65e8c64801147a69921c94888a7f2be5688c3c13cd07d3915f44",
+      "target_address": [
+        "54_5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[5]/Article[4]",
+      "target_revision": "323AC0000000205_20240401_505AC0000000031",
+      "target_sha256": "77117435d9b8499879a648c2f3b4e16c8c9b6dffc7dea43cc2c3bee3a94508ef"
+    },
+    "30220d3a281293de681e4952a1757a092cec428636bb6a9fca30d360e7b7be75": {
+      "source": [
+        "417AC0000000086_20170401_428AC0000000062",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[1]/Section[3]/Article[2]/Paragraph[10]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+        [
+          31,
+          51
+        ]
+      ],
+      "source_sha256": "1098fa7fe34d2f4eec5756c09a22566f66577c2a1b0341ca5821197eabc1e54e",
+      "target_address": [
+        "2",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]",
+      "target_revision": "323AC0000000025_20160401_427AC0000000063",
+      "target_sha256": "1cdacdf93802f364f33b44cb81d2daac3d6df5c53470c7ba2fc7e0b3bd875b00"
+    },
+    "30e1d0a82cb12324a4d262fa6dd42804279495ab7e6e4a905855f8311350df36": {
+      "source": [
+        "417AC0000000086_20201201_430AC0000000095",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          332,
+          353
+        ]
+      ],
+      "source_sha256": "26d63800ba7d98f6a8622ae0f376ad0b084f997f528c922a227be8b58581d3ab",
+      "target_address": [
+        "266"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Article[1]",
+      "target_revision": "414AC0000000154_20200401_502AC0000000008",
+      "target_sha256": "0a8a3774f1fbe04ee5aed98c8c844bf5365dbe1f2e41f12a00ccb1c0887ee1b9"
+    },
+    "318839c4594bb7be56869f7773cf2eb3c1f70c53275f4576edd49423822c1312": {
+      "source": [
+        "416AC0000000075_20240524_506AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+        [
+          16,
+          33
+        ]
+      ],
+      "source_sha256": "994073d6245fd0530123ec57cc233b4f1f27df39df80589bc2db544b6996f841",
+      "target_address": [
+        "2",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[2]/Paragraph[5]",
+      "target_revision": "407AC0000000105_20240401_505AC0000000079",
+      "target_sha256": "3735feb4b261782adb35282638444b4c938fd084f24215d5ef8b21a6d1395bec"
+    },
+    "35c17f8a33a26e49ce02bb5efa8426348df2a32523a5cf42f9f7880039b6f3c1": {
+      "source": [
+        "417AC0000000086_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          18,
+          43
+        ]
+      ],
+      "source_sha256": "2b679f00742226251d0a46c352883773d3c3c4c96c11ef3e206b587ff1deae58",
+      "target_address": [
+        "97_4",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[4]/Paragraph[5]",
+      "target_revision": "322AC0000000132_20170602_429AC0000000052",
+      "target_sha256": "a460110a8bf9bbd7d1ba420f4c90a6e70bb24b622e74a75eac241d2cb0595c85"
+    },
+    "36931479286e98cfc20e644599a9699a7ae4899860942cea296341677f6dc229": {
+      "source": [
+        "417AC0000000086_20260624_508AC0000000046",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          338,
+          359
+        ]
+      ],
+      "source_sha256": "7600e4f393ac2afbc72d9c1aefa127f4557af96e5a1015a7e9f3f963b0ce1ba3",
+      "target_address": [
+        "266"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Article[1]",
+      "target_revision": "414AC0000000154_20260521_505AC0000000053",
+      "target_sha256": "f739c8ecbec911c3b76d2bb5a17e0397e3b7ab1a403c5db7eca5e06349b2ac67"
+    },
+    "370fcc3120d514cc67778b336cddd438d7196ba57cca09710e9c5f907cfec401": {
+      "source": [
+        "417AC0000000086_20240522_506AC0000000032",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          1395,
+          1415
+        ]
+      ],
+      "source_sha256": "7018d682bb77ae46db8a7cae0d23749b5f4acb7c6f3733052400e31f4f3888cb",
+      "target_address": [
+        "29",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[5]/Subsection[1]/Article[1]/Paragraph[6]",
+      "target_revision": "502AC1000000078_20221001_504AC1000000071",
+      "target_sha256": "112f97209751204dfa23e8ee2b2089251484e7a13f5f47cfedd83fce8c48810c"
+    },
+    "3714e5ce76c793f50a34c90811c56c58961a554e6e319b4dc0fa158c18941423": {
+      "source": [
+        "417AC0000000086_20240522_506AC0000000032",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          1150,
+          1168
+        ]
+      ],
+      "source_sha256": "7018d682bb77ae46db8a7cae0d23749b5f4acb7c6f3733052400e31f4f3888cb",
+      "target_address": [
+        "67_2"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[2]/Section[2]/Subsection[10]/Article[7]",
+      "target_revision": "407AC0000000105_20240401_505AC0000000079",
+      "target_sha256": "3735feb4b261782adb35282638444b4c938fd084f24215d5ef8b21a6d1395bec"
+    },
+    "37cecae483597556c2d8abde757f99c4def2ba17ee09eca99b71d7055e74a135": {
+      "source": [
+        "417AC0000000086_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          663,
+          689
+        ]
+      ],
+      "source_sha256": "2b679f00742226251d0a46c352883773d3c3c4c96c11ef3e206b587ff1deae58",
+      "target_address": [
+        "87_4",
+        "4"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[5]/Paragraph[4]",
+      "target_revision": "326AC1000000238_20170602_429AC0000000049",
+      "target_sha256": "e65f8a74be83adc0e353bf427c2c5a85afab9f23d32fa1a38d48ab8bf9f7fe75"
+    },
+    "3926d68e527510ac3957a013f3f7743f91dce244d6acadee709578f3f685b497": {
+      "source": [
+        "417AC0000000086_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[1]/Section[1]/Article[1]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+        [
+          6,
+          25
+        ]
+      ],
+      "source_sha256": "d48e9482975f2dd3e72ee0d5597004d20d77e50e7878d5f5c4cc9fd6e8325f7b",
+      "target_address": [
+        "75",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[4]/Section[2]/Article[1]/Paragraph[5]",
+      "target_revision": "408AC0000000109_20260521_507AC0000000039",
+      "target_sha256": "75e94fb8e87253c8e25b89d15a2066541f835f2274d074e57b5807ee08fa02d9"
+    },
+    "3aee4dd85d8690a9963b60236f66bf5fe8f75fdb6de3cb5a69fbdf6154b3553c": {
+      "source": [
+        "132AC0000000048_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[4]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          72,
+          99
+        ]
+      ],
+      "source_sha256": "ac604bb948966e7370b72fa7a3d48c38da87d6cc46af9f33aac60a0bcd1ecf6f",
+      "target_address": [
+        "252_19",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "322AC0000000067_20200401_502AC0000000008",
+      "target_sha256": "735bb34d79d85dc288f409fbee125f30a2d8307a479813f6c0b1199fc4d2d58f"
+    },
+    "3cdb1f5fb2ca06c770836a760948cfd9827235429640e4c61c0705c595c4fa26": {
+      "source": [
+        "138AC0000000052_20250401_505AC0000000079",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          29,
+          54
+        ]
+      ],
+      "source_sha256": "1421aea90fedc91edc2f3820c1e3f00b0354cbeb5b56a28bb75b087ccd535f5d",
+      "target_address": [
+        "83",
+        "1",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[4]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20240401_505AC0000000063",
+      "target_sha256": "1a1ae56198a9a6d6c81e51e600bcef4cc9a7c52ff2d4bced15265b4cbaf8e60b"
+    },
+    "3e0eebb9a2a1922c449337e35c927852410fb70b9aa960714d2d4f71e15dfef8": {
+      "source": [
+        "417AC0000000086_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          201,
+          223
+        ]
+      ],
+      "source_sha256": "7298f36e5afe23cdbf617204dff843bbd72b05de0257357e5d4c71bba8a6bbe7",
+      "target_address": [
+        "255"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[1]",
+      "target_revision": "411AC0000000225_20200401_501AC0000000002",
+      "target_sha256": "e4a8b5a9367f76b6f38ac0dfe0e220d569b3aba594072cce50bcb526c4685bdb"
+    },
+    "40484d5f33f6db6dbaa8cb9488ae047c5cdd856d84467041b6f56bef0e25000a": {
+      "source": [
+        "416AC0000000075_20260401_506AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          80,
+          106
+        ]
+      ],
+      "source_sha256": "c39ce1fff8848ef50e09fb919a2e47740245111de9f3151643806ce0ca84d513",
+      "target_address": [
+        "1",
+        "1",
+        "14"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]",
+      "target_revision": "325AC0000000226_20260401_508AC0000000002",
+      "target_sha256": "5ac756847de8de10ef6e6fc1db4e9ed55b04b248d3095ebc7b157d5264aa2265"
+    },
+    "42976abd6a83c2e508b26ee34b23c9596ec5482515539bdd5fbacdd647ba876e": {
+      "source": [
+        "334AC0000000121_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[23]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          51,
+          69
+        ]
+      ],
+      "source_sha256": "930d0050bc2a974481d689367709c70d453141a26995ac745fa288a305b61a0d",
+      "target_address": [
+        "2",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[6]",
+      "target_revision": "405AC0000000047_20260521_507AC0000000039",
+      "target_sha256": "93e5ea650d4423e5f2116d9427a738967b47baee6b9121604a41fb17179e2dcb"
+    },
+    "4299c1fa2eec4a08dbf169600acc31743dc74c5c5029453702c6d7d6a18e1d0a": {
+      "source": [
+        "417AC0000000086_20230601_504AC0000000061",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[1]/Section[3]/Article[2]/Paragraph[10]/Item[3]/ItemSentence[1]/Column[1]/Sentence[1]",
+        [
+          88,
+          110
+        ]
+      ],
+      "source_sha256": "26f15b22bd5d4b0921c09e2d231ed703eb90d3b9d40f3f3b44f41af55a301fb9",
+      "target_address": [
+        "16_2",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[13]/Paragraph[5]",
+      "target_revision": "323AC0000000103_20230401_504AC0000000041",
+      "target_sha256": "2cbdc92468af2bdf41db757bfe9894ea8dd98b282fea5ed402553a7ca10432a8"
+    },
+    "42c5f27198935db6cfbc2c57ae96f182886ab791b4d4517094d5175b56f3a9c7": {
+      "source": [
+        "416AC0000000075_20201001_501AC0000000018",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          3,
+          27
+        ]
+      ],
+      "source_sha256": "4c7df7ebc814f3e76a67062d16a1e19872d4873540e464621aa1cbeeb173d2d0",
+      "target_address": [
+        "423",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[2]/Subsection[2]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "43a6dffb1e3038b13a50de7ab7ff9214d51d258db4614d2dc21dfaf5a6e878a6": {
+      "source": [
+        "417AC0000000086_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          184,
+          207
+        ]
+      ],
+      "source_sha256": "2b679f00742226251d0a46c352883773d3c3c4c96c11ef3e206b587ff1deae58",
+      "target_address": [
+        "33",
+        "7"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[5]/Article[1]/Paragraph[7]",
+      "target_revision": "324AC0000000181_20170602_429AC0000000049",
+      "target_sha256": "72f8204471f4ce9552a9662da32d3b5604f0f87ecf63fb14537ec62dab1ae905"
+    },
+    "43f5af385a612bb75255ee7c4a92cae4009aaf95c5473f042a5f31b9d47c9bc6": {
+      "source": [
+        "334AC0000000121_20220401_503AC0000000042",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[9]/Paragraph[9]/ParagraphSentence[1]/Sentence[1]",
+        [
+          4,
+          27
+        ]
+      ],
+      "source_sha256": "49bfcf645485c4c99093c604da4435aa08196da034787023ba55fbcb5e21c528",
+      "target_address": [
+        "5_2",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]/Paragraph[1]",
+      "target_revision": "334AC0000000125_20220401_503AC0000000042",
+      "target_sha256": "e50965d7de8d0a8888e4f41e7f15db94ff43a5952493fb6794ec37f6fab24913"
+    },
+    "4400aacc9311c707cdc8fa947e305c85abfabab69c532f556fd30dbfaa452336": {
+      "source": [
+        "129AC0000000089_20210519_503AC0000000037",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[7]/Section[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          24
+        ]
+      ],
+      "source_sha256": "f7acb9bd6abf872b441fe3102027c40fdec04a900e52aba3a6744d94f89e9fcb",
+      "target_address": [
+        "195"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5"
+    },
+    "46dc71a517f4e43686cc3c7ec3427192f06ed49b70f7cc04f609bfd942fbce4e": {
+      "source": [
+        "416AC0000000075_20200401_501AC0000000031",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          80,
+          106
+        ]
+      ],
+      "source_sha256": "0267e4860a8672da2e6cbec14c3710bb9ec5773a70951de192e1bf58ea819f1d",
+      "target_address": [
+        "1",
+        "1",
+        "14"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]",
+      "target_revision": "325AC0000000226_20200401_502AC0000000005",
+      "target_sha256": "18f8a2890f03939b78f88fea6883e90bc215fd82983b0f8583bed34fa1b5c213"
+    },
+    "496075f19a055e6949031408a82e49d7963a05a821587c1fa24c09a050481391": {
+      "source": [
+        "129AC0000000089_20210901_503AC0000000037",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[7]/Section[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          24
+        ]
+      ],
+      "source_sha256": "28f83819985e72dfe7ac54ec70e81b7b174160c3f3ec5a8ea195a7b13edb4e63",
+      "target_address": [
+        "195"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5"
+    },
+    "4a0608ee9cbbe05b314b8ecda1b01b9a763066956ef76e0860fa80e23375a45a": {
+      "source": [
+        "210AC0000000076_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[25]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          22,
+          48
+        ]
+      ],
+      "source_sha256": "bd33b168e68608ba08ebbbb406e6b3af63a20794706cb4e86771f05bd5f0f4c3",
+      "target_address": [
+        "548_2",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[2]/Section[1]/Subsection[5]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "4bd39357a7d2f95ed5c45b86dae5db9769af0886165eb8777a57793033181a39": {
+      "source": [
+        "417AC0000000086_20200829_502AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          201,
+          223
+        ]
+      ],
+      "source_sha256": "a8993cfb893dd31636209e114ed23fd7fe8cbec7e340a3c3b3b24dbb69d627f2",
+      "target_address": [
+        "255"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[1]",
+      "target_revision": "411AC0000000225_20200401_501AC0000000002",
+      "target_sha256": "e4a8b5a9367f76b6f38ac0dfe0e220d569b3aba594072cce50bcb526c4685bdb"
+    },
+    "4c7711fec2b9f870673fa0c569c6bc927baa4548843c065f7edf799a7a5198ab": {
+      "source": [
+        "417AC0000000086_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          338,
+          359
+        ]
+      ],
+      "source_sha256": "d48e9482975f2dd3e72ee0d5597004d20d77e50e7878d5f5c4cc9fd6e8325f7b",
+      "target_address": [
+        "266"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Article[1]",
+      "target_revision": "414AC0000000154_20260521_505AC0000000053",
+      "target_sha256": "f739c8ecbec911c3b76d2bb5a17e0397e3b7ab1a403c5db7eca5e06349b2ac67"
+    },
+    "4d474b8f10cda39084b47f92a86a3a9c918a31187878340273a6990521b8e062": {
+      "source": [
+        "417AC0000000086_20221101_502AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          855,
+          881
+        ]
+      ],
+      "source_sha256": "55ec3c648a59f32160d97a327d6733a4a6b5cb20e0d9c66de9225692b12cc3bf",
+      "target_address": [
+        "91_4",
+        "4"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[5]/Paragraph[4]",
+      "target_revision": "328AC0100000227_20220901_503AC0000000046",
+      "target_sha256": "768fb2efbc2522efd3b1694ae839ebe2167313a1653c26a3cb07458ed6a273a3"
+    },
+    "4f146c6e4484ad90c5d6ce34d8e640b222d0f7d9158088493c67d6b6b0556661": {
+      "source": [
+        "416AC0000000075_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          3,
+          27
+        ]
+      ],
+      "source_sha256": "e5b32861e02638faae1bf1d867b623b6d3b9fa79c1188a400e5e235a1fdc2d32",
+      "target_address": [
+        "423",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[2]/Subsection[2]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "4f6b737be64d4b0a72ac65f7eda645b726334ae2cb49a5575bbd95ad1ff239d7": {
+      "source": [
+        "138AC0000000052_20240401_505AC0000000079",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+        [
+          5,
+          21
+        ]
+      ],
+      "source_sha256": "b584ea27e3dd53290009b30a09d7d78c54dd7615d2e645547ffdda865188923a",
+      "target_address": [
+        "97"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[3]/Article[1]",
+      "target_revision": "407AC0000000105_20240401_505AC0000000079",
+      "target_sha256": "3735feb4b261782adb35282638444b4c938fd084f24215d5ef8b21a6d1395bec"
+    },
+    "4f9f91d0f9a3661e6406b0504ee5d1af1585480024a03eb71a70cb5f497999db": {
+      "source": [
+        "417AC0000000086_20241121_506AC0000000032",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          547,
+          570
+        ]
+      ],
+      "source_sha256": "5bbdaa201edc936342601343f553de4dbc0589a252c446acd16959cc13b0234b",
+      "target_address": [
+        "11",
+        "9"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[5]/Paragraph[9]",
+      "target_revision": "325AC0000000239_20240401_505AC0000000079",
+      "target_sha256": "06b1ef33dc82919b33f3ede017bd8f65a34228928fd2a64a27d16a6a6678b9a1"
+    },
+    "51374708c78b7cd42303d7daeeddc303d2e974a1d8c88c000996828ba1d8ece7": {
+      "source": [
+        "417AC0000000086_20220525_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          18,
+          43
+        ]
+      ],
+      "source_sha256": "4ec62faa102d04645cfde321effb2bcccb455adcceaef9639a3698ca79a86b15",
+      "target_address": [
+        "97_4",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Article[4]/Paragraph[5]",
+      "target_revision": "322AC0000000132_20220401_503AC0000000054",
+      "target_sha256": "040c52360ad395b45f476a2ae2dc8648a911b67b26856580938739357b4d7103"
+    },
+    "53f8769fa2aa82bfa59e88983926fa3a41888fc112903c9d187c6715573489a2": {
+      "source": [
+        "211AC0000000070_20170401_427AC0000000031",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[35]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+        [
+          99,
+          126
+        ]
+      ],
+      "source_sha256": "ce633df7c49779d737573896f34039991d562edd7c152dab42d5de3da6d73327",
+      "target_address": [
+        "252_19",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "322AC0000000067_20170401_429AC0000000004",
+      "target_sha256": "900d49d477c62b3250b069f58a604a39482fc4f9b9d227f8050b664e7f3f0449"
+    },
+    "54b1f3c0d70d36c7d7ecfbaad41058a4df9f34b680936c18fc326e84e892999c": {
+      "source": [
+        "138AC0000000052_20240401_505AC0000000079",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[8]/ItemSentence[1]/Sentence[1]",
+        [
+          8,
+          26
+        ]
+      ],
+      "source_sha256": "b584ea27e3dd53290009b30a09d7d78c54dd7615d2e645547ffdda865188923a",
+      "target_address": [
+        "10"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Article[1]",
+      "target_revision": "322AC0000000132_20240401_505AC0000000079",
+      "target_sha256": "b5ceb605b526a85003572f731b9c9a3f3b3a75cb2de18564ab1fcac1acaec5f8"
+    },
+    "560a24ccef1fbb8073ea7e42f212842b07c30602cb24c251bfd1db6ef3c0061d": {
+      "source": [
+        "417AC0000000086_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[1]/Section[3]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        [
+          31,
+          51
+        ]
+      ],
+      "source_sha256": "2b679f00742226251d0a46c352883773d3c3c4c96c11ef3e206b587ff1deae58",
+      "target_address": [
+        "2",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]",
+      "target_revision": "356AC0000000059_20170602_429AC0000000049",
+      "target_sha256": "235f2c6b6fba3606f1e3a9f48eb06cde944ebe2bae443a0dd801c4b665e5f0af"
+    },
+    "5864fe0c0c2897b8c74be80b8983e6cbc2ecdf8869b48346c2e0e2a300c08f4f": {
+      "source": [
+        "417AC0000000086_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          950,
+          972
+        ]
+      ],
+      "source_sha256": "2b679f00742226251d0a46c352883773d3c3c4c96c11ef3e206b587ff1deae58",
+      "target_address": [
+        "8_2",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[9]/Paragraph[5]",
+      "target_revision": "353AC0000000036_20170602_429AC0000000045",
+      "target_sha256": "588e8dc4cf89d9c81809e4349dd0d0f520c95b8d1bfe79d8e077c0257553bb59"
+    },
+    "58b72cfcd735772a55dca3cf9cc7d08af1d56fde86dbebd868ac9cd2c184f5c6": {
+      "source": [
+        "417AC0000000086_20200829_502AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          401,
+          421
+        ]
+      ],
+      "source_sha256": "a8993cfb893dd31636209e114ed23fd7fe8cbec7e340a3c3b3b24dbb69d627f2",
+      "target_address": [
+        "265"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[1]",
+      "target_revision": "416AC0000000075_20200401_501AC0000000031",
+      "target_sha256": "0267e4860a8672da2e6cbec14c3710bb9ec5773a70951de192e1bf58ea819f1d"
+    },
+    "5a861c6bdf14f864ba47765ebd02be16e000a20ba2833797cfa0b2008303d4e6": {
+      "source": [
+        "334AC0000000121_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "3b6ffa0a1eae27513e86953ed7c2a429a1e530aea3f28419a2c39939b32255d7",
+      "target_address": [
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]",
+      "target_revision": "322AC0000000026_20200401_501AC0000000044",
+      "target_sha256": "027ad361a9d5a2cfd2e08ece648bf7309eeb40486b2f0ac079a5049b5dc9945e"
+    },
+    "5c841d3ae532771cbdc3bd5fa729f4c506f8578ca7b72f11f5b0be723fd242e0": {
+      "source": [
+        "416AC0000000075_20210428_503AC0000000024",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          80,
+          106
+        ]
+      ],
+      "source_sha256": "76ee98ccbb6c86585b7701b76808a8570dcadc02158fc65b322c04e416294491",
+      "target_address": [
+        "1",
+        "1",
+        "14"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]",
+      "target_revision": "325AC0000000226_20210401_503AC1000000019",
+      "target_sha256": "98800e90d7158f5ede73e3f5dad82b1e495dada44b4ef6dfe6a87493faca173b"
+    },
+    "5d3f5e5e7effa4104b61132d2aa7205367dacfeac9f7d321537f2560feee4f0e": {
+      "source": [
+        "334AC0000000121_20220401_503AC0000000042",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "49bfcf645485c4c99093c604da4435aa08196da034787023ba55fbcb5e21c528",
+      "target_address": [
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]",
+      "target_revision": "322AC0000000026_20200401_501AC0000000044",
+      "target_sha256": "027ad361a9d5a2cfd2e08ece648bf7309eeb40486b2f0ac079a5049b5dc9945e"
+    },
+    "5de6d6a2fd430472b08b042d2962e95eeb07b1beaec64c34fabd3503dc417a0f": {
+      "source": [
+        "117DF1000000032_20170810_429AC0000000067",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          14,
+          32
+        ]
+      ],
+      "source_sha256": "6ee191db163c435f99542109716e8f62021621a356027dc7394368f12a6cc1cf",
+      "target_address": [
+        "4_2"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[6]",
+      "target_revision": "140AC0000000045_20170713_429AC0000000072",
+      "target_sha256": "a1743dc9ff76a65e19cd69909250a262961de3cf7a224387a5349ac4daa2fd72"
+    },
+    "5e3bebed741532a5f3ed98801f00de719f5b173fdfeae932f4dd1c4379d7dbe7": {
+      "source": [
+        "416AC0000000075_20240401_505AC0000000034",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          80,
+          106
+        ]
+      ],
+      "source_sha256": "e04ac331844c32c6df0005e81edf1a07f097d18a532c8af4a43a85eacebbdbaf",
+      "target_address": [
+        "1",
+        "1",
+        "14"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]",
+      "target_revision": "325AC0000000226_20240401_506AC0000000004",
+      "target_sha256": "05018d7d4782ef6b5ea455b79ac71e56fdcc4470ff0d07f3390bc283f6881f38"
+    },
+    "608b0ee88214f674dad6e9783d872e8bfbb20ff32aaa4dde11c8f5e4acfe60a9": {
+      "source": [
+        "416AC0000000075_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[1]/Article[5]/Paragraph[1]/Item[10]/Subitem1[2]/Subitem1Sentence[1]/Column[1]/Sentence[1]",
+        [
+          6,
+          31
+        ]
+      ],
+      "source_sha256": "4f7995967e3ef960aedc5db8f868818726fd9715633a49baeb6ba99317d528bf",
+      "target_address": [
+        "239",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[1]/Paragraph[1]",
+      "target_revision": "411AC0000000225_20200401_501AC0000000002",
+      "target_sha256": "e4a8b5a9367f76b6f38ac0dfe0e220d569b3aba594072cce50bcb526c4685bdb"
+    },
+    "6183f8bbaeb6f593e8c97e30754973dffcc00bef3b0e7fef88287c68458b2585": {
+      "source": [
+        "334AC0000000121_20190517_501AC0000000003",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "9f6fcbe7e022585d1fa3b528d3a40c95c370c9f5782467c706ea36e38a927f5d",
+      "target_address": [
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]",
+      "target_revision": "322AC0000000026_20190401_430AC0000000039",
+      "target_sha256": "1f33e985afedc53c7885eba43ea02b455617d06b0dcc05707344673093cb2559"
+    },
+    "61931811d309e64407a1bc8d5e660682b7d64eb585dfea760e18c06455cb4a9b": {
+      "source": [
+        "211AC0000000070_20170401_427AC0000000031",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          16,
+          35
+        ]
+      ],
+      "source_sha256": "ce633df7c49779d737573896f34039991d562edd7c152dab42d5de3da6d73327",
+      "target_address": [
+        "2",
+        "2"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]",
+      "target_revision": "314AC0000000073_20170401_428AC0000000087",
+      "target_sha256": "5749e8431aa20cd71cb9f18e54270d248b096dc69a9e1e289ae55ef1b9df2d47"
+    },
+    "61a40c76ff8543e3a7bca99fd62dffc0ea65381e24fcb8265acccb86643172de": {
+      "source": [
+        "334AC0000000121_20201001_501AC0000000003",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[4]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+        [
+          78,
+          98
+        ]
+      ],
+      "source_sha256": "095fce38178d61e3dc302ba891e75ac50b0e85b7d23f6ee256c912277043b3c6",
+      "target_address": [
+        "719"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[5]/Article[11]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "627a5c5f017b3883252c742df2ff37066595329f2d996154c75d49b06eeb170b": {
+      "source": [
+        "133AC0000000065_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[22]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          22,
+          48
+        ]
+      ],
+      "source_sha256": "f07e8a8713d3c64739220f3de671fef264a803821e883fa342c2c7d35ac69e37",
+      "target_address": [
+        "548_2",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[2]/Section[1]/Subsection[5]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "6492c0aec0389d4a749d098b6b33189c3c47f8ef36cb4589c630f7860eb0c689": {
+      "source": [
+        "417AC0000000086_20260624_508AC0000000046",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          407,
+          427
+        ]
+      ],
+      "source_sha256": "7600e4f393ac2afbc72d9c1aefa127f4557af96e5a1015a7e9f3f963b0ce1ba3",
+      "target_address": [
+        "265"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[1]",
+      "target_revision": "416AC0000000075_20260521_505AC0000000053",
+      "target_sha256": "ced65276bf02617de498d5347ddfd188a9fb2aaf23250a5b2a64816caea73eb4"
+    },
+    "64dd01551d05d137d6aaff7bc1386afac578174eb27477943cc660da0eae124c": {
+      "source": [
+        "334AC0000000121_20210521_503AC0000000042",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "101b8a65b6e5ba2722e49a7b2e3f6c67ab5d03ec36a6d514e8ef1232a9eccc1a",
+      "target_address": [
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]",
+      "target_revision": "322AC0000000026_20200401_501AC0000000044",
+      "target_sha256": "027ad361a9d5a2cfd2e08ece648bf7309eeb40486b2f0ac079a5049b5dc9945e"
+    },
+    "653896260472b4a196fcedddc1421cc8ada1f5deb95acb0d1a2b27467d3c50f6": {
+      "source": [
+        "417AC0000000086_20260624_508AC0000000046",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[4]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "7600e4f393ac2afbc72d9c1aefa127f4557af96e5a1015a7e9f3f963b0ce1ba3",
+      "target_address": [
+        "56"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[6]",
+      "target_revision": "401AC0000000091_20260521_505AC0000000053",
+      "target_sha256": "bee084df68e9e2eab97985fb61b027dde863c3e78e009c394cf0136f868a77fb"
+    },
+    "679935d04ed94227df6f87ee77dbca38b5f6d9ef751fd9fd9c09c572844fa45c": {
+      "source": [
+        "417AC0000000086_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[4]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "d48e9482975f2dd3e72ee0d5597004d20d77e50e7878d5f5c4cc9fd6e8325f7b",
+      "target_address": [
+        "56"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[6]",
+      "target_revision": "401AC0000000091_20260521_505AC0000000053",
+      "target_sha256": "bee084df68e9e2eab97985fb61b027dde863c3e78e009c394cf0136f868a77fb"
+    },
+    "679a52ec636c0f4495ff6aaad210bf2db518e26c864cffebb94d4bf352a1d4bb": {
+      "source": [
+        "416AC0000000075_20240524_506AC0000000038",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+        [
+          16,
+          33
+        ]
+      ],
+      "source_sha256": "30bb043fc29e65e8c64801147a69921c94888a7f2be5688c3c13cd07d3915f44",
+      "target_address": [
+        "2",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[2]/Paragraph[5]",
+      "target_revision": "407AC0000000105_20240401_505AC0000000079",
+      "target_sha256": "3735feb4b261782adb35282638444b4c938fd084f24215d5ef8b21a6d1395bec"
+    },
+    "6871596086a713ca55cfae15ba9cee9797e9de93f207873b9e29707af7aea9d4": {
+      "source": [
+        "417AC0000000086_20250601_504AC0000000068",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[8]/Article[12]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        [
+          42,
+          58
+        ]
+      ],
+      "source_sha256": "0e2b6ce8c9d9a5562b8e7f33cfcc9199c242b5919345126dde5a1923e78627f1",
+      "target_address": [
+        "2"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]",
+      "target_revision": "140AC0000000045_20250601_505AC0000000028",
+      "target_sha256": "cba1a1d713de32c5c58d9b4f7be683ffed3271440ea6c5dfa6b7dace6fe0598a"
+    },
+    "68ab0597aa6df8bf3fe4068ccd74e9c250eec8e7f4ef68e41be62acedba54b31": {
+      "source": [
+        "417AC0000000086_20200829_502AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[2]/Subsection[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          81,
+          102
+        ]
+      ],
+      "source_sha256": "a8993cfb893dd31636209e114ed23fd7fe8cbec7e340a3c3b3b24dbb69d627f2",
+      "target_address": [
+        "197",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[2]/Paragraph[1]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5"
+    },
+    "69970d8f8d7cd7ce1200878265d5f8043851a615203d6516048efca3f5e63f12": {
+      "source": [
+        "416AC0000000075_20200401_501AC0000000031",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        [
+          89,
+          112
+        ]
+      ],
+      "source_sha256": "0267e4860a8672da2e6cbec14c3710bb9ec5773a70951de192e1bf58ea819f1d",
+      "target_address": [
+        "879",
+        "3"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[3]/Section[3]/Subsection[1]/Article[1]/Paragraph[3]",
+      "target_revision": "417AC0000000086_20200401_501AC0000000002",
+      "target_sha256": "7298f36e5afe23cdbf617204dff843bbd72b05de0257357e5d4c71bba8a6bbe7"
+    },
+    "69ab51d8b72360bd4b4d982353c4478198b0eadf4c81d802a90e88f1fb8be371": {
+      "source": [
+        "417AC0000000086_20260501_506AC0000000032",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          984,
+          1012
+        ]
+      ],
+      "source_sha256": "e45986c262dc9530dcab6bee12ecac162b2cec8a0731fb9b4588a611959657d4",
+      "target_address": [
+        "25_23_2",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[29]/Paragraph[6]",
+      "target_revision": "343AC1000000089_20251001_507AC1000000077",
+      "target_sha256": "cc5d12edaa7117dba7b1ed7dbe57b846a6252a337fd7fd96aa6364377c267f3c"
+    },
+    "69d0d062d033d7ba425d872f6f85a55ac5a9f17c904f967be8232acc3bded623": {
+      "source": [
+        "417AC0000000086_20230601_504AC0000000061",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[6]/Paragraph[3]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          5,
+          26
+        ]
+      ],
+      "source_sha256": "26f15b22bd5d4b0921c09e2d231ed703eb90d3b9d40f3f3b44f41af55a301fb9",
+      "target_address": [
+        "43"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[19]",
+      "target_revision": "326AC1000000237_20230401_505AC0000000003",
+      "target_sha256": "040e586c364dab1154ab1cd6bc246f82787fac5b03d48cde427339fc3029291c"
+    },
+    "69de19646900a54c2d2506c11852c6775b7e1a80d1749dfbd78dadb7281dd4e2": {
+      "source": [
+        "417AC0000000086_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          992,
+          1010
+        ]
+      ],
+      "source_sha256": "08c5c56464a09e3be8bca907705ec2860ff536d54805646b5abb468b32759c5f",
+      "target_address": [
+        "67_2"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[2]/Section[2]/Subsection[10]/Article[7]",
+      "target_revision": "407AC0000000105_20200401_502AC0000000008",
+      "target_sha256": "df4cf332b0bff0064684616fe4b71c9cce54de8683011bfe70400a441df5f6ec"
+    },
+    "69ecf4d60b404a5d7c8b773ec7209b2d04bfd8e9f58e53f74ab9b86b5b0d8901": {
+      "source": [
+        "417AC0000000086_20250606_507AC0000000057",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[8]/Article[12]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        [
+          42,
+          58
+        ]
+      ],
+      "source_sha256": "7d2403f2992ff4affac7e1dbf2b06b08ea7dc172b627aff521ab10c7bb571773",
+      "target_address": [
+        "2"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]",
+      "target_revision": "140AC0000000045_20250601_505AC0000000028",
+      "target_sha256": "cba1a1d713de32c5c58d9b4f7be683ffed3271440ea6c5dfa6b7dace6fe0598a"
+    },
+    "6b043e96b0ca9a1032304188518fab31a37b45ef8e8152686402d9bf4482ea4f": {
+      "source": [
+        "334AC0000000121_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[7]/ItemSentence[1]/Sentence[1]",
+        [
+          32,
+          51
+        ]
+      ],
+      "source_sha256": "3b6ffa0a1eae27513e86953ed7c2a429a1e530aea3f28419a2c39939b32255d7",
+      "target_address": [
+        "2",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]",
+      "target_revision": "415AC0000000118_20200401_429AC0000000054",
+      "target_sha256": "6cc8e986080983369876adc1cf2a05740a51aef816d7ec02c8cda7ca22f02c00"
+    },
+    "6ea5c2a90ff02e57556ade7e6e595907e1b94948fd84cc8debd9a536ec8a1bb5": {
+      "source": [
+        "417AC0000000086_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          147,
+          172
+        ]
+      ],
+      "source_sha256": "08c5c56464a09e3be8bca907705ec2860ff536d54805646b5abb468b32759c5f",
+      "target_address": [
+        "121",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[22]/Paragraph[5]",
+      "target_revision": "323AC0000000242_20200401_502AC0000000008",
+      "target_sha256": "8416d97528b0560cd1bb5c4115a8c4418a57c45a9a3c09d6dabef3eaad5d2e64"
+    },
+    "6ed0ca46fe2154ccb12ebe90b05d142f9c03a1744814812470fa689625683dc9": {
+      "source": [
+        "416AC0000000075_20240401_505AC0000000034",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+        [
+          4,
+          25
+        ]
+      ],
+      "source_sha256": "e04ac331844c32c6df0005e81edf1a07f097d18a532c8af4a43a85eacebbdbaf",
+      "target_address": [
+        "54_5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[5]/Article[4]",
+      "target_revision": "323AC0000000205_20240401_505AC0000000031",
+      "target_sha256": "77117435d9b8499879a648c2f3b4e16c8c9b6dffc7dea43cc2c3bee3a94508ef"
+    },
+    "70b3d747100a561b1b05e9ae16fe8b711eb808f03adc32a2d6f926784b8c3e50": {
+      "source": [
+        "334AC0000000121_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "930d0050bc2a974481d689367709c70d453141a26995ac745fa288a305b61a0d",
+      "target_address": [
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]",
+      "target_revision": "322AC0000000026_20260401_507AC0000000068",
+      "target_sha256": "53749ef012ef17cd7bd1386b9413eb8958883dc5cc0435f6f12fc38dcc2e5a0a"
+    },
+    "719751b2872cacae1608f4eb31c1ea5b5fc8f79f1a4caecd7a861d7cd048d620": {
+      "source": [
+        "417AC0000000086_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[5]/Paragraph[3]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          5,
+          26
+        ]
+      ],
+      "source_sha256": "2b679f00742226251d0a46c352883773d3c3c4c96c11ef3e206b587ff1deae58",
+      "target_address": [
+        "43"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[19]",
+      "target_revision": "326AC1000000237_20170401_429AC0000000004",
+      "target_sha256": "bf8393fc505225d361bca833211577c5d72e137bf3960fcdd07cbdcc8a10d9b9"
+    },
+    "72217b9d564c9b9f1fd72adf1480749d507bbbdbf365ace726e1cc7c036f02af": {
+      "source": [
+        "417AC0000000086_20241121_506AC0000000032",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          1395,
+          1415
+        ]
+      ],
+      "source_sha256": "5bbdaa201edc936342601343f553de4dbc0589a252c446acd16959cc13b0234b",
+      "target_address": [
+        "29",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[5]/Subsection[1]/Article[1]/Paragraph[6]",
+      "target_revision": "502AC1000000078_20221001_504AC1000000071",
+      "target_sha256": "112f97209751204dfa23e8ee2b2089251484e7a13f5f47cfedd83fce8c48810c"
+    },
+    "7308f6877a08fe95a0e4856df5db9243f02d0757b5da650b5ad6f0faaa38ae19": {
+      "source": [
+        "417AC0000000086_20240522_506AC0000000032",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[1]/Section[3]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        [
+          89,
+          109
+        ]
+      ],
+      "source_sha256": "7018d682bb77ae46db8a7cae0d23749b5f4acb7c6f3733052400e31f4f3888cb",
+      "target_address": [
+        "2",
+        "2"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]",
+      "target_revision": "416AC0000000154_20240401_505AC0000000079",
+      "target_sha256": "068d781e083e1c75c8345860a7feb41521ae842b7f4a5ad6e8ddafce6157be34"
+    },
+    "73bdb935db4ea8cb2520ecfddcddf13f55832fdc6842ee3bca878e1ceed92057": {
+      "source": [
+        "416AC0000000075_20201001_501AC0000000018",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[1]/Article[5]/Paragraph[1]/Item[10]/Subitem1[2]/Subitem1Sentence[1]/Column[1]/Sentence[1]",
+        [
+          6,
+          31
+        ]
+      ],
+      "source_sha256": "4c7df7ebc814f3e76a67062d16a1e19872d4873540e464621aa1cbeeb173d2d0",
+      "target_address": [
+        "239",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[1]/Paragraph[1]",
+      "target_revision": "411AC0000000225_20200401_501AC0000000002",
+      "target_sha256": "e4a8b5a9367f76b6f38ac0dfe0e220d569b3aba594072cce50bcb526c4685bdb"
+    },
+    "73c007a34e5a9e201ccf8a174bf3ccaa076ec9787032626c2f814ea235fe8d5d": {
+      "source": [
+        "334AC0000000121_20230401_503AC0000000024",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[4]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+        [
+          78,
+          98
+        ]
+      ],
+      "source_sha256": "203ab5cc8a689dccc30bb89f3b887dd5716f113aa1b01d8b3cbb7123cfbb0133",
+      "target_address": [
+        "719"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[5]/Article[11]",
+      "target_revision": "129AC0000000089_20230401_503AC0000000061",
+      "target_sha256": "34e5877eb83d8b8c0ca9c2575b6db6f0b57d29f0638eb4dff92f5ec49d554bfc"
+    },
+    "76191c760499087f2d223b771c18930463bf08d11aad88b50efb9139613938ee": {
+      "source": [
+        "417AC0000000086_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          147,
+          172
+        ]
+      ],
+      "source_sha256": "2b679f00742226251d0a46c352883773d3c3c4c96c11ef3e206b587ff1deae58",
+      "target_address": [
+        "121",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[21]/Paragraph[5]",
+      "target_revision": "323AC0000000242_20170602_429AC0000000049",
+      "target_sha256": "0d8ac0859e779a4838db83febc0c6ca87a23f53255c25b121970dad845c12201"
+    },
+    "764716fdcfc026f931ec87b40d93d69863d28b24c6e5e7c10d61a93df4d0bcca": {
+      "source": [
+        "417AC0000000086_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          184,
+          207
+        ]
+      ],
+      "source_sha256": "08c5c56464a09e3be8bca907705ec2860ff536d54805646b5abb468b32759c5f",
+      "target_address": [
+        "33",
+        "7"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[5]/Article[1]/Paragraph[7]",
+      "target_revision": "324AC0000000181_20200401_502AC0000000008",
+      "target_sha256": "8d2694c14313fd68653dca09bb9c7fc3fb82f15ed42546fe087b1ada51edcdc8"
+    },
+    "77f9e3cd4fa5013e45bf1b9841f1af7f71e02c01494aa4b3778098e4691500ba": {
+      "source": [
+        "417AC0000000086_20200829_502AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[1]/Section[7]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          3,
+          25
+        ]
+      ],
+      "source_sha256": "a8993cfb893dd31636209e114ed23fd7fe8cbec7e340a3c3b3b24dbb69d627f2",
+      "target_address": [
+        "93",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "7805dd05d081331ffa21744666e8ad23e470a2aa5b0c4ec36b66843577efbae6": {
+      "source": [
+        "417AC0000000086_20170401_428AC0000000062",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          915,
+          943
+        ]
+      ],
+      "source_sha256": "1098fa7fe34d2f4eec5756c09a22566f66577c2a1b0341ca5821197eabc1e54e",
+      "target_address": [
+        "25_23_2",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[29]/Paragraph[6]",
+      "target_revision": "343AC1000000089_20160401_427AC0000000064",
+      "target_sha256": "220965d39ae805aae3107636cc35267367bdc21d380b13c0a725bb424027da6b"
+    },
+    "7969a950754fffe9e5948a35130f7142a940438f91f2e6a70a4b20ab407a6ef1": {
+      "source": [
+        "334AC0000000121_20220525_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "80031b4da62f54d9f00f153d6680fb5646e1e6e044b929ee1a0aae5b4df0a49e",
+      "target_address": [
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]",
+      "target_revision": "322AC0000000026_20200401_501AC0000000044",
+      "target_sha256": "027ad361a9d5a2cfd2e08ece648bf7309eeb40486b2f0ac079a5049b5dc9945e"
+    },
+    "7aacc78231ae2e08a6f630c8fc6561bbea9a2409eede3486107e940db2bc9d20": {
+      "source": [
+        "417AC0000000086_20200829_502AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          332,
+          353
+        ]
+      ],
+      "source_sha256": "a8993cfb893dd31636209e114ed23fd7fe8cbec7e340a3c3b3b24dbb69d627f2",
+      "target_address": [
+        "266"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Article[1]",
+      "target_revision": "414AC0000000154_20200401_502AC0000000008",
+      "target_sha256": "0a8a3774f1fbe04ee5aed98c8c844bf5365dbe1f2e41f12a00ccb1c0887ee1b9"
+    },
+    "7b07f1054556ae942d699ed19145ac8d4580fc8eefd8c8490c688624c31ff06c": {
+      "source": [
+        "417AC0000000086_20190517_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          915,
+          943
+        ]
+      ],
+      "source_sha256": "571e5b60106facf948e7cf7c8f8cfe458334f74018ba80747d3e2ff061d76ec6",
+      "target_address": [
+        "25_23_2",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[29]/Paragraph[6]",
+      "target_revision": "343AC1000000089_20190401_430AC0000000071",
+      "target_sha256": "4ba90d01c7d7af60bf58b09528bd412f894a05452c531ccab245adf2b949677f"
+    },
+    "7c50044c77319885f089ce6a86bc68c0a34159a4db431426396e7a1c849c59e6": {
+      "source": [
+        "417AC0000000086_20230601_504AC0000000061",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          1395,
+          1415
+        ]
+      ],
+      "source_sha256": "26f15b22bd5d4b0921c09e2d231ed703eb90d3b9d40f3f3b44f41af55a301fb9",
+      "target_address": [
+        "29",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[5]/Subsection[1]/Article[1]/Paragraph[6]",
+      "target_revision": "502AC1000000078_20221001_504AC1000000071",
+      "target_sha256": "112f97209751204dfa23e8ee2b2089251484e7a13f5f47cfedd83fce8c48810c"
+    },
+    "7c6a8f25b63ff09266f04fa4565d5ae2fce278e77c1f83d2a12c95c3411af9c1": {
+      "source": [
+        "417AC0000000086_20220525_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[1]/Section[7]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          3,
+          25
+        ]
+      ],
+      "source_sha256": "4ec62faa102d04645cfde321effb2bcccb455adcceaef9639a3698ca79a86b15",
+      "target_address": [
+        "93",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20220401_503AC0000000037",
+      "target_sha256": "18f533c2a999cf7facdb472f37b003b016f5bca0ca80e4cc04b89c0e8257b7c3"
+    },
+    "7d76ab1125e2e0a9565b8d34425ba1bebca34a2844da99036462a1f217fdc37b": {
+      "source": [
+        "417AC0000000086_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          478,
+          503
+        ]
+      ],
+      "source_sha256": "d48e9482975f2dd3e72ee0d5597004d20d77e50e7878d5f5c4cc9fd6e8325f7b",
+      "target_address": [
+        "45_2",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[26]/Paragraph[6]",
+      "target_revision": "325AC1000000197_20260521_505AC0000000063",
+      "target_sha256": "eb8468ce6cf68ef4d7350b6d862c067816473432fee5efb2525c61a4a426422c"
+    },
+    "7f3d877db6a61753b8c0ced1471117e293b7d875012244b1677ba145c38349f0": {
+      "source": [
+        "417AC0000000086_20260624_508AC0000000046",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          207,
+          229
+        ]
+      ],
+      "source_sha256": "7600e4f393ac2afbc72d9c1aefa127f4557af96e5a1015a7e9f3f963b0ce1ba3",
+      "target_address": [
+        "255"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[1]",
+      "target_revision": "411AC0000000225_20260521_505AC0000000053",
+      "target_sha256": "da2392c74699822c76b236727f8715ce62c5e848ba399de1e785d52dfb045663"
+    },
+    "8130c459a377c69e0da4c2d9a26d9121a05ea1911595163daa537cb76ddf9f82": {
+      "source": [
+        "417AC0000000086_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          18,
+          43
+        ]
+      ],
+      "source_sha256": "7298f36e5afe23cdbf617204dff843bbd72b05de0257357e5d4c71bba8a6bbe7",
+      "target_address": [
+        "97_4",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Article[4]/Paragraph[5]",
+      "target_revision": "322AC0000000132_20200401_502AC0000000008",
+      "target_sha256": "3b4de787f920caf1445f0f46441f4528742d1a7c11b320da9eeb620c5f5a9588"
+    },
+    "815f35459c9ba9d88710d1316f4b7565fff614bf2a15cc3a88b23bbb428f291f": {
+      "source": [
+        "143AC0000000054_20240401_506AC0000000009",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          31,
+          48
+        ]
+      ],
+      "source_sha256": "a7107d125762040fdff8293fcbfae80cd9fa91fdaa44d6fdb5a8b01de9add566",
+      "target_address": [
+        "2"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]",
+      "target_revision": "329AC0000000061_20240401_506AC0000000009",
+      "target_sha256": "45932c3eeb120396d65f8737bedee8fa4b630dd20b5f6b0e9e25c1be6f43dc71"
+    },
+    "82c7c3f231ffebd4d0531972e1b3f2dbdc8887231e84d141123a6818231af524": {
+      "source": [
+        "416AC0000000075_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          80,
+          106
+        ]
+      ],
+      "source_sha256": "e5b32861e02638faae1bf1d867b623b6d3b9fa79c1188a400e5e235a1fdc2d32",
+      "target_address": [
+        "1",
+        "1",
+        "14"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]",
+      "target_revision": "325AC0000000226_20200401_502AC0000000005",
+      "target_sha256": "18f8a2890f03939b78f88fea6883e90bc215fd82983b0f8583bed34fa1b5c213"
+    },
+    "839b5b775c55c950ac09ac651128996b4ca540664a32408c04da4f8f81813171": {
+      "source": [
+        "417AC0000000086_20201201_430AC0000000095",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          532,
+          555
+        ]
+      ],
+      "source_sha256": "26d63800ba7d98f6a8622ae0f376ad0b084f997f528c922a227be8b58581d3ab",
+      "target_address": [
+        "11",
+        "9"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[5]/Paragraph[9]",
+      "target_revision": "325AC0000000239_20200612_502AC0000000050",
+      "target_sha256": "0a6cd3badc1d7b9718bddc50dfcfea91bf43f472a0bc4a50981baf2d5626feb8"
+    },
+    "844c1ef7c63cde6a886e44426ff8527322b4d19f5a047c916c473d0803d0dcde": {
+      "source": [
+        "417AC0000000086_20201201_430AC0000000095",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          73,
+          100
+        ]
+      ],
+      "source_sha256": "26d63800ba7d98f6a8622ae0f376ad0b084f997f528c922a227be8b58581d3ab",
+      "target_address": [
+        "252_19",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "322AC0000000067_20201201_501AC0000000062",
+      "target_sha256": "384df26e121dc00118707ce9e00e008d941c0ba4f284b18fa449674e012f026c"
+    },
+    "8467509c136fcbce0ada10ec167d69f185f5b68a1f5fd6ccdccb53d59c16157e": {
+      "source": [
+        "416AC0000000075_20240524_506AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+        [
+          4,
+          25
+        ]
+      ],
+      "source_sha256": "994073d6245fd0530123ec57cc233b4f1f27df39df80589bc2db544b6996f841",
+      "target_address": [
+        "54_5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[5]/Article[4]",
+      "target_revision": "323AC0000000205_20240401_505AC0000000031",
+      "target_sha256": "77117435d9b8499879a648c2f3b4e16c8c9b6dffc7dea43cc2c3bee3a94508ef"
+    },
+    "8526f211a51ba9d87a0674e4962e8fe6ab78c38c9ce33e1f8ad64399e429c562": {
+      "source": [
+        "132AC0000000048_20230401_503AC0000000061",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[4]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          72,
+          99
+        ]
+      ],
+      "source_sha256": "74de78b37026452adc1633e8564218081f72e5da0f912092424ab7377a2ddaf2",
+      "target_address": [
+        "252_19",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "322AC0000000067_20230401_504AC0000000104",
+      "target_sha256": "814654bc536aaad5aef84fb982eb7d3c2743b3173fcead538bb87f9a6f8f48f1"
+    },
+    "85a22c7ebe9b2e9adfc66f6fa0f2232b0718d968b86df0879591c8b88504c530": {
+      "source": [
+        "416AC0000000075_20230401_503AC0000000024",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          3,
+          27
+        ]
+      ],
+      "source_sha256": "63eca8fa26f77f79f429cf553d895fee3cde0060fabd870dce8dacdfc905e240",
+      "target_address": [
+        "423",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[2]/Subsection[2]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20230401_503AC0000000061",
+      "target_sha256": "34e5877eb83d8b8c0ca9c2575b6db6f0b57d29f0638eb4dff92f5ec49d554bfc"
+    },
+    "85b1d5615d103fa9fb8ffad19bce13fdd2558cddccc444ad660424a43b122e7b": {
+      "source": [
+        "334AC0000000121_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[4]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+        [
+          72,
+          92
+        ]
+      ],
+      "source_sha256": "3b6ffa0a1eae27513e86953ed7c2a429a1e530aea3f28419a2c39939b32255d7",
+      "target_address": [
+        "719"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[5]/Article[11]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "877606db22da8de0ea108a9dda24efb4f5274cabed92512997ec11ef93efec7c": {
+      "source": [
+        "416AC0000000075_20240401_505AC0000000034",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+        [
+          16,
+          33
+        ]
+      ],
+      "source_sha256": "e04ac331844c32c6df0005e81edf1a07f097d18a532c8af4a43a85eacebbdbaf",
+      "target_address": [
+        "2",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[2]/Paragraph[5]",
+      "target_revision": "407AC0000000105_20240401_505AC0000000079",
+      "target_sha256": "3735feb4b261782adb35282638444b4c938fd084f24215d5ef8b21a6d1395bec"
+    },
+    "8827798b2c598206a4656f5f80304d4f29e941284b23ae993ccd284f3c2732f0": {
+      "source": [
+        "417AC0000000086_20190517_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[1]/Section[3]/Article[2]/Paragraph[10]/Item[3]/ItemSentence[1]/Column[1]/Sentence[1]",
+        [
+          71,
+          93
+        ]
+      ],
+      "source_sha256": "571e5b60106facf948e7cf7c8f8cfe458334f74018ba80747d3e2ff061d76ec6",
+      "target_address": [
+        "16_2",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[13]/Paragraph[5]",
+      "target_revision": "323AC0000000103_20190401_430AC0000000033",
+      "target_sha256": "bfa4763e77f9a36dca9caa9ad084755dc6a3d714573231b9a54ec981e1f8c46a"
+    },
+    "8af1bf57ffe3328a0085a20a13ad91dac646de1fec2afb329ed6a1371fe1a49d": {
+      "source": [
+        "334AC0000000121_20200401_501AC0000000003",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[23]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        [
+          639,
+          659
+        ]
+      ],
+      "source_sha256": "f0845238527f18a055d25d71abdd0e44f30cc7ae0c653ce32b4a86b86d3c6660",
+      "target_address": [
+        "29"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[16]",
+      "target_revision": "334AC0000000127_20200401_501AC0000000003",
+      "target_sha256": "960aaa5c569aef5a8334f0ed6acff1437c07c9549abbb0939fdccdeb9fafd9af"
+    },
+    "8d7717f9235787b2d17ea526301b984115ebc1815c316a9ffc8a55f149222c96": {
+      "source": [
+        "334AC0000000121_20200401_501AC0000000003",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[4]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+        [
+          72,
+          92
+        ]
+      ],
+      "source_sha256": "f0845238527f18a055d25d71abdd0e44f30cc7ae0c653ce32b4a86b86d3c6660",
+      "target_address": [
+        "719"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[5]/Article[11]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "8dd92808ff6cd2c74caf373a59842b73bc06c91c08329525ae4274c4db435d4a": {
+      "source": [
+        "416AC0000000075_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[2]/Article[15]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+        [
+          6,
+          22
+        ]
+      ],
+      "source_sha256": "b9b9f43df25b516e40f2121b95b0bff6eedd5db3eb5db9a7a6dcf76088fbfb8e",
+      "target_address": [
+        "18"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[8]",
+      "target_revision": "401AC0000000091_20260521_505AC0000000053",
+      "target_sha256": "bee084df68e9e2eab97985fb61b027dde863c3e78e009c394cf0136f868a77fb"
+    },
+    "8f3f4f792228c86563e40a69dee317f23a317bff4b4cb50a0962453a2d6722c1": {
+      "source": [
+        "417AC0000000086_20260624_508AC0000000046",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[2]/Subsection[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          81,
+          102
+        ]
+      ],
+      "source_sha256": "7600e4f393ac2afbc72d9c1aefa127f4557af96e5a1015a7e9f3f963b0ce1ba3",
+      "target_address": [
+        "197",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[2]/Paragraph[1]",
+      "target_revision": "354AC0000000004_20260521_505AC0000000053",
+      "target_sha256": "9084fcc52f7dcc805f44f17e5280d0055c65e9cb9926772948ae066c6656eaf0"
+    },
+    "900aff55ed78573ceb9955f617832cdc2f76845ef1f4f83c6b766bf755e8a079": {
+      "source": [
+        "138AC0000000052_20240401_505AC0000000079",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          29,
+          54
+        ]
+      ],
+      "source_sha256": "b584ea27e3dd53290009b30a09d7d78c54dd7615d2e645547ffdda865188923a",
+      "target_address": [
+        "83",
+        "1",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[4]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "416AC0000000123_20240401_505AC0000000063",
+      "target_sha256": "1a1ae56198a9a6d6c81e51e600bcef4cc9a7c52ff2d4bced15265b4cbaf8e60b"
+    },
+    "90772379d73bb513e66e9f260568254cae41236f86926cc0fa4f3bf40c28d115": {
+      "source": [
+        "417AC0000000086_20240522_506AC0000000032",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          73,
+          100
+        ]
+      ],
+      "source_sha256": "7018d682bb77ae46db8a7cae0d23749b5f4acb7c6f3733052400e31f4f3888cb",
+      "target_address": [
+        "252_19",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "322AC0000000067_20240401_505AC0000000073",
+      "target_sha256": "72404017c9c7078a23ffe70c59b7bb16b11e0386476aa101bf6f868152104007"
+    },
+    "936d3071f57dc66e900ec12af01119deaca047bb1fa354e3be84befae77a7a06": {
+      "source": [
+        "417AC0000000086_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          332,
+          353
+        ]
+      ],
+      "source_sha256": "08c5c56464a09e3be8bca907705ec2860ff536d54805646b5abb468b32759c5f",
+      "target_address": [
+        "266"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Article[1]",
+      "target_revision": "414AC0000000154_20200401_502AC0000000008",
+      "target_sha256": "0a8a3774f1fbe04ee5aed98c8c844bf5365dbe1f2e41f12a00ccb1c0887ee1b9"
+    },
+    "93f210b12db27e9037e693c77d7951c451bf4c9ad8eb8b5e7abfcdca255af9ff": {
+      "source": [
+        "129AC0000000089_20200401_501AC0000000034",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[7]/Section[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          24
+        ]
+      ],
+      "source_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f",
+      "target_address": [
+        "195"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5"
+    },
+    "9465fb40926206fb495104bdd3a873e99bd959c2c49eb5a5d42d722e8e3d0835": {
+      "source": [
+        "417AC0000000086_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          407,
+          427
+        ]
+      ],
+      "source_sha256": "d48e9482975f2dd3e72ee0d5597004d20d77e50e7878d5f5c4cc9fd6e8325f7b",
+      "target_address": [
+        "265"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[1]",
+      "target_revision": "416AC0000000075_20260521_505AC0000000053",
+      "target_sha256": "ced65276bf02617de498d5347ddfd188a9fb2aaf23250a5b2a64816caea73eb4"
+    },
+    "955a82296bd3b1853a30a7a898dfc4e7ab3d652cd9da09fa2fc3206a026636c4": {
+      "source": [
+        "138AC0000000054_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[57]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "aa14a26d3f1fb4525f7c4817dd3339edefda18ae935cb153a6063aa2ba2b5e79",
+      "target_address": [
+        "82"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Division[2]/Article[44]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5"
+    },
+    "9666e2c25795e92051570b722c556fa63665f4c8bb253fa542486089f75860bf": {
+      "source": [
+        "138AC0000000052_20240401_505AC0000000079",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+        [
+          8,
+          26
+        ]
+      ],
+      "source_sha256": "b584ea27e3dd53290009b30a09d7d78c54dd7615d2e645547ffdda865188923a",
+      "target_address": [
+        "54"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]",
+      "target_revision": "413AC0000000093_20240401_505AC0000000079",
+      "target_sha256": "868890627062682e732dc2fc481091fbad9fc4a3f630fcd8433b2e8f19b50edd"
+    },
+    "97e7e36291372c28d166084b464e35b7c2da6a4ffda0ae9ade373c4ab2cbcac6": {
+      "source": [
+        "417AC0000000086_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          73,
+          100
+        ]
+      ],
+      "source_sha256": "7298f36e5afe23cdbf617204dff843bbd72b05de0257357e5d4c71bba8a6bbe7",
+      "target_address": [
+        "252_19",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "322AC0000000067_20200401_502AC0000000008",
+      "target_sha256": "735bb34d79d85dc288f409fbee125f30a2d8307a479813f6c0b1199fc4d2d58f"
+    },
+    "98a0fc599dcfc836c28a62cca0203bd49c6974ec7abd15f2e64a4b8a8f1aaf9a": {
+      "source": [
+        "417AC0000000086_20260624_508AC0000000046",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          478,
+          503
+        ]
+      ],
+      "source_sha256": "7600e4f393ac2afbc72d9c1aefa127f4557af96e5a1015a7e9f3f963b0ce1ba3",
+      "target_address": [
+        "45_2",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[26]/Paragraph[6]",
+      "target_revision": "325AC1000000197_20260521_505AC0000000063",
+      "target_sha256": "eb8468ce6cf68ef4d7350b6d862c067816473432fee5efb2525c61a4a426422c"
+    },
+    "993c0c47eab1628c67d58d3fe7d20d31e01750dea63f86e7670f0e0c6227899c": {
+      "source": [
+        "417AC0000000086_20230614_505AC0000000053",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          1327,
+          1348
+        ]
+      ],
+      "source_sha256": "21540746bcadacfb020ccba5271c184551df6d356ee2d29126412ce5111ea68e",
+      "target_address": [
+        "20",
+        "4"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[8]/Paragraph[4]",
+      "target_revision": "421AC0000000059_20230601_504AC0000000097",
+      "target_sha256": "42baab1fa1b917061369eb9a0415f991f0240eae9024b3019ecf278e37940dc4"
+    },
+    "9b602b26e9db75ba1e037d5eac27cce0807e405052413f436ca5d6f4d7e5a807": {
+      "source": [
+        "417AC0000000086_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[2]/Subsection[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          81,
+          102
+        ]
+      ],
+      "source_sha256": "7298f36e5afe23cdbf617204dff843bbd72b05de0257357e5d4c71bba8a6bbe7",
+      "target_address": [
+        "197",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[2]/Paragraph[1]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5"
+    },
+    "9bf91db882dd409e604e684fc564c48900b94745df01bbc759387d2bb687a5f4": {
+      "source": [
+        "417AC0000000086_20221001_502AC1000000078",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          73,
+          100
+        ]
+      ],
+      "source_sha256": "d2a5efd77be96d5e8329045e1e42e3b37891430265a307564512cc338bc04423",
+      "target_address": [
+        "252_19",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "322AC0000000067_20221001_504AC0000000053",
+      "target_sha256": "5c824a28a630e8e36a62c5cb275dcaebde97f8cde87697e4fb8605d9581265c8"
+    },
+    "9cf11ef418219e184cd957e95f304642f2ae6330ac1a0570ea9b5a729c07c3ec": {
+      "source": [
+        "334AC0000000121_20180609_430AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          116,
+          138
+        ]
+      ],
+      "source_sha256": "88c533827f11d96d5c3669827689c090494f8e0f2a5662f708c136df00e4410b",
+      "target_address": [
+        "14",
+        "3"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[3]",
+      "target_revision": "334AC0000000123_20160401_427AC0000000055",
+      "target_sha256": "3f6d67ebd2f8009fe713f0611ce4dd08691d44f5d64e16dab38f28c6a433b21a"
+    },
+    "9f68940d542b53f54cca1adccd098b3026df357e8c0a245089435b629b80d1f2": {
+      "source": [
+        "334AC0000000121_20210621_503AC0000000042",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "f7296554b9c651ed10526b258781cf3883ec9a8fa55dd16abf3fc0d7e1acca67",
+      "target_address": [
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]",
+      "target_revision": "322AC0000000026_20200401_501AC0000000044",
+      "target_sha256": "027ad361a9d5a2cfd2e08ece648bf7309eeb40486b2f0ac079a5049b5dc9945e"
+    },
+    "9f6cf3d0a12e7ba7583cf0fcd359465a3da741deddc31dd85c4743b46ba27f24": {
+      "source": [
+        "417AC0000000086_20220525_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          186,
+          209
+        ]
+      ],
+      "source_sha256": "4ec62faa102d04645cfde321effb2bcccb455adcceaef9639a3698ca79a86b15",
+      "target_address": [
+        "33",
+        "7"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[5]/Article[1]/Paragraph[7]",
+      "target_revision": "324AC0000000181_20220401_503AC0000000054",
+      "target_sha256": "3d4fb3af6277ae0dfa4705b4e8baf46c78d372013922df5859070fca347b342c"
+    },
+    "9ffdbdd3d7d79633da20d54410b86ecbe809b0e5cd0161f4f9c230a24960a1a4": {
+      "source": [
+        "417AC0000000086_20230601_504AC0000000061",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          1327,
+          1348
+        ]
+      ],
+      "source_sha256": "26f15b22bd5d4b0921c09e2d231ed703eb90d3b9d40f3f3b44f41af55a301fb9",
+      "target_address": [
+        "20",
+        "4"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[8]/Paragraph[4]",
+      "target_revision": "421AC0000000059_20230601_504AC0000000097",
+      "target_sha256": "42baab1fa1b917061369eb9a0415f991f0240eae9024b3019ecf278e37940dc4"
+    },
+    "a15e767e881ae916d7d0e70b37d642742e2414018920fa377290ddd007111e3e": {
+      "source": [
+        "417AC0000000086_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          950,
+          972
+        ]
+      ],
+      "source_sha256": "7298f36e5afe23cdbf617204dff843bbd72b05de0257357e5d4c71bba8a6bbe7",
+      "target_address": [
+        "8_2",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[9]/Paragraph[5]",
+      "target_revision": "353AC0000000036_20200401_502AC0000000008",
+      "target_sha256": "fc7ce1c1497e4acd37eac5ad9183de13b0763012f85617a91f99af22131b8617"
+    },
+    "a1eaba62099986e634262fe345058eeb5c4015d6413188538ee2d903a11b6bf1": {
+      "source": [
+        "129AC0000000089_20200401_429AC0000000044",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[7]/Section[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          24
+        ]
+      ],
+      "source_sha256": "48478990b067291baca3f6b109cc4d1c3c8fd3902476031fac1dc659aa553163",
+      "target_address": [
+        "195"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5"
+    },
+    "a2b694dca2d37081f1b807bdd65abfbfd2d53a0b91a5508825b3a9fa6d7c2d38": {
+      "source": [
+        "417AC0000000086_20201201_430AC0000000095",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[1]/Section[7]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          3,
+          25
+        ]
+      ],
+      "source_sha256": "26d63800ba7d98f6a8622ae0f376ad0b084f997f528c922a227be8b58581d3ab",
+      "target_address": [
+        "93",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "a971a85010d9f327a736661988010c2b59ac3b86fece38c67d61132aa5ea4dfe": {
+      "source": [
+        "416AC0000000075_20241118_506AC0000000038",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[5]/ItemSentence[1]/Column[1]/Sentence[1]",
+        [
+          13,
+          30
+        ]
+      ],
+      "source_sha256": "6c5f1f5b2b348568e93b0b7a1cf5533c4676387a78393abbf5349c492b23cbc0",
+      "target_address": [
+        "126"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[2]/Section[6]/Subsection[1]/Article[6]",
+      "target_revision": "410AC0000000105_20241101_505AC0000000080",
+      "target_sha256": "3327612fc6b3d45d30e76fa385d4c7edd8e0ad71be0bfbaec7b760bcb1573bb8"
+    },
+    "a98c07c7071f4cbf18b4f8d87d37a662fc99c27c3a99916c5524b8f4447124da": {
+      "source": [
+        "132AC0000000048_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[4]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          72,
+          99
+        ]
+      ],
+      "source_sha256": "dc977383252e72a4152137973102c16eba321f19d2c58cec08a5ab19217d63fa",
+      "target_address": [
+        "252_19",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "322AC0000000067_20170602_429AC0000000046",
+      "target_sha256": "6f3c125595f78bf2ff96601e383d0c6fa8400803b2d750cb78ebdf2afe7aee24"
+    },
+    "a9f3cf106b17c328b9fac80cdddad4070d0400a038989b34983c3e7b3847f5c9": {
+      "source": [
+        "417AC0000000086_20251001_505AC0000000053",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          984,
+          1012
+        ]
+      ],
+      "source_sha256": "4deecec4c0ee1f4730e4896afa21a8725906fcfc1f33edb067a8a83c563291d1",
+      "target_address": [
+        "25_23_2",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[29]/Paragraph[6]",
+      "target_revision": "343AC1000000089_20251001_507AC1000000077",
+      "target_sha256": "cc5d12edaa7117dba7b1ed7dbe57b846a6252a337fd7fd96aa6364377c267f3c"
+    },
+    "aa45c6ad29442004ab3221d484364abf3afa171fd3b80064471218c1a5217591": {
+      "source": [
+        "138AC0000000054_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          42,
+          61
+        ]
+      ],
+      "source_sha256": "aa14a26d3f1fb4525f7c4817dd3339edefda18ae935cb153a6063aa2ba2b5e79",
+      "target_address": [
+        "59"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Subsection[1]/Article[1]",
+      "target_revision": "416AC0000000123_20200401_430AC0000000072",
+      "target_sha256": "078434059f6702861895fe2dbefa16934c7ae8d3350e699fc96a2f308558cc26"
+    },
+    "ac22fde7e77468b2eca61af555759a8ed3cc54e146d47693df7f97cb6efa4a6a": {
+      "source": [
+        "129AC0000000089_20220401_430AC0000000059",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[7]/Section[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          24
+        ]
+      ],
+      "source_sha256": "61d7520467827e546a4a89e4e8cf802c3138274925e277302129fb0b56aec48a",
+      "target_address": [
+        "195"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5"
+    },
+    "ad67e353bf5915b8dfb75f2b2f4ef9b815b257a39b152499f13f1af3ed3eac23": {
+      "source": [
+        "138AC0000000052_20240401_505AC0000000079",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[7]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          29
+        ]
+      ],
+      "source_sha256": "b584ea27e3dd53290009b30a09d7d78c54dd7615d2e645547ffdda865188923a",
+      "target_address": [
+        "58_2"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[2]",
+      "target_revision": "328AC0100000227_20240401_505AC0000000079",
+      "target_sha256": "bd38930f8f1cafd6baaec1b52351aeba396c75b07eff21bf77e6cae7445e2b93"
+    },
+    "aec94a091d757637f95deec971eb3796a36bd5b22d82108d173525d7689607f8": {
+      "source": [
+        "210AC0000000076_20200610_502AC0000000041",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[25]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          22,
+          48
+        ]
+      ],
+      "source_sha256": "444a04e796d7b4722ee294e3a54511ac0fad074cf579d7d16d9afcbe90d19b17",
+      "target_address": [
+        "548_2",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[2]/Section[1]/Subsection[5]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "aef88f34ce731057ecc770818a469d0700f23abb8660b69154287bc03571542e": {
+      "source": [
+        "334AC0000000121_20181230_428AC0000000108",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          116,
+          138
+        ]
+      ],
+      "source_sha256": "8a74cfbd120fa3f542f219a24c5ac94b969c652700bf219feb0d360ee3cdc988",
+      "target_address": [
+        "14",
+        "3"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[3]",
+      "target_revision": "334AC0000000123_20160401_427AC0000000055",
+      "target_sha256": "3f6d67ebd2f8009fe713f0611ce4dd08691d44f5d64e16dab38f28c6a433b21a"
+    },
+    "afc7187c2f6516a0feaabf2e2571f6947164b0c867bc7542b8df2e96677cb705": {
+      "source": [
+        "416AC0000000075_20260401_506AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+        [
+          4,
+          25
+        ]
+      ],
+      "source_sha256": "c39ce1fff8848ef50e09fb919a2e47740245111de9f3151643806ce0ca84d513",
+      "target_address": [
+        "54_5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[5]/Article[4]",
+      "target_revision": "323AC0000000205_20260401_507AC0000000087",
+      "target_sha256": "3acd3416766eeb84c94f28ab9a83c6b98d2f1db93677b787ac7c7dc3e14dab09"
+    },
+    "b12f03ccf1aa5309ca1ec03dfce7f1c2c425bd69f7f149f0e3d86053e055479b": {
+      "source": [
+        "334AC0000000121_20230401_503AC0000000024",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[7]/ItemSentence[1]/Sentence[1]",
+        [
+          32,
+          51
+        ]
+      ],
+      "source_sha256": "203ab5cc8a689dccc30bb89f3b887dd5716f113aa1b01d8b3cbb7123cfbb0133",
+      "target_address": [
+        "2",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]",
+      "target_revision": "415AC0000000118_20230401_504AC0000000076",
+      "target_sha256": "a981b8072b1318e8236fd1e17eb01364405af936ca843227e89c4a2a5dcc6d0d"
+    },
+    "b26399177d9febd589d5d15bfc2eb5c0d42fa9c2b26cadb2f226d3c7f4833159": {
+      "source": [
+        "417AC0000000086_20250501_506AC0000000032",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          73,
+          100
+        ]
+      ],
+      "source_sha256": "5b6622511b6963a4a201330ba4ed001289ae206b1f53af1be794e70a661468b0",
+      "target_address": [
+        "252_19",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[13]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "322AC0000000067_20250401_507AC0000000014",
+      "target_sha256": "76dd2d9c191fe70baa6bc3a640c8ccef7217216dc1f0080de0a7a7deaa63563b"
+    },
+    "b287126b426d3cdb8a142888373c4ee70f6071249bcba2a3ee6e789a40882374": {
+      "source": [
+        "211AC0000000070_20170401_427AC0000000031",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          34,
+          56
+        ]
+      ],
+      "source_sha256": "ce633df7c49779d737573896f34039991d562edd7c152dab42d5de3da6d73327",
+      "target_address": [
+        "7",
+        "1",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[1]/Paragraph[1]/Item[1]",
+      "target_revision": "322AC0000000050_20160401_427AC0000000017",
+      "target_sha256": "1dc5d179fbc7617532719f4346d7dfdb65ed58c3767f0886e3c0abde8ce4e445"
+    },
+    "b31115b2dd63cb8827ea982ab7dfc8015b44eead51995034f646649cfc01762f": {
+      "source": [
+        "417AC0000000086_20170401_428AC0000000062",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          73,
+          100
+        ]
+      ],
+      "source_sha256": "1098fa7fe34d2f4eec5756c09a22566f66577c2a1b0341ca5821197eabc1e54e",
+      "target_address": [
+        "252_19",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "322AC0000000067_20170401_429AC0000000004",
+      "target_sha256": "900d49d477c62b3250b069f58a604a39482fc4f9b9d227f8050b664e7f3f0449"
+    },
+    "b41eaa58f1ebec42b95a9ae271db232f63a15cbdad4e88e40bf1fbc5a6bda571": {
+      "source": [
+        "334AC0000000121_20180530_430AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          116,
+          138
+        ]
+      ],
+      "source_sha256": "fce0cc3926ef4887295f7b45313b4035aa192c80c60f51471b8a56009e44bdb0",
+      "target_address": [
+        "14",
+        "3"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[3]",
+      "target_revision": "334AC0000000123_20160401_427AC0000000055",
+      "target_sha256": "3f6d67ebd2f8009fe713f0611ce4dd08691d44f5d64e16dab38f28c6a433b21a"
+    },
+    "b5db3224025a5c03688a6fb58879f28682d4f4e5b8b751561cd7801d77714e06": {
+      "source": [
+        "417AC0000000086_20250501_506AC0000000032",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          547,
+          570
+        ]
+      ],
+      "source_sha256": "5b6622511b6963a4a201330ba4ed001289ae206b1f53af1be794e70a661468b0",
+      "target_address": [
+        "11",
+        "9"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[5]/Paragraph[9]",
+      "target_revision": "325AC0000000239_20240401_505AC0000000079",
+      "target_sha256": "06b1ef33dc82919b33f3ede017bd8f65a34228928fd2a64a27d16a6a6678b9a1"
+    },
+    "b654ccea176d2101d49f558b9bb4574fea32e71dde18576b9497bd3b53cad6a8": {
+      "source": [
+        "334AC0000000121_20220401_503AC0000000042",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[23]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        [
+          639,
+          659
+        ]
+      ],
+      "source_sha256": "49bfcf645485c4c99093c604da4435aa08196da034787023ba55fbcb5e21c528",
+      "target_address": [
+        "29"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[16]",
+      "target_revision": "334AC0000000127_20220401_503AC0000000042",
+      "target_sha256": "7b8db8fe295c1f7e8f00e04e8dfff9c926968b21e1770d746ea1511cd18510e4"
+    },
+    "b655a91221ef23f2116ab7050dbdf63799f350ed07b8cfefedd0fd264c0acb9f": {
+      "source": [
+        "417AC0000000086_20220525_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          73,
+          100
+        ]
+      ],
+      "source_sha256": "4ec62faa102d04645cfde321effb2bcccb455adcceaef9639a3698ca79a86b15",
+      "target_address": [
+        "252_19",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "322AC0000000067_20220525_504AC0100000052",
+      "target_sha256": "20cef99bad9bc31c824fac6baf8c104ee9e8601f219d11a8194553945074c375"
+    },
+    "b7c1fe873718df662c73250cfbcde06a02805a6237cf437c96d4f65a93fb7fce": {
+      "source": [
+        "416AC0000000075_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[1]/Article[5]/Paragraph[1]/Item[10]/Subitem1[2]/Subitem1Sentence[1]/Column[1]/Sentence[1]",
+        [
+          6,
+          31
+        ]
+      ],
+      "source_sha256": "b9b9f43df25b516e40f2121b95b0bff6eedd5db3eb5db9a7a6dcf76088fbfb8e",
+      "target_address": [
+        "239",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[1]/Paragraph[1]",
+      "target_revision": "411AC0000000225_20260521_505AC0000000053",
+      "target_sha256": "da2392c74699822c76b236727f8715ce62c5e848ba399de1e785d52dfb045663"
+    },
+    "b8388b64683a92108889296312893491f617a7a4f47be4e9173e7218ff76910d": {
+      "source": [
+        "417AC0000000086_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[2]/Subsection[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          81,
+          102
+        ]
+      ],
+      "source_sha256": "08c5c56464a09e3be8bca907705ec2860ff536d54805646b5abb468b32759c5f",
+      "target_address": [
+        "197",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[2]/Paragraph[1]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5"
+    },
+    "b96e705a5bb56af82c27202ccc7894814ba3f8d921a88f269215750808d76025": {
+      "source": [
+        "334AC0000000121_20220401_503AC0000000037",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[23]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        [
+          639,
+          659
+        ]
+      ],
+      "source_sha256": "3b5ff60adf4caa0bcb7bbb781be9fb381311120e8363fb79305115b59114b33c",
+      "target_address": [
+        "29"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[16]",
+      "target_revision": "334AC0000000127_20220401_503AC0000000042",
+      "target_sha256": "7b8db8fe295c1f7e8f00e04e8dfff9c926968b21e1770d746ea1511cd18510e4"
+    },
+    "b97d1f57281340ca7aeb9de02c5e480851ce5b0eba0e0d9f8a558e33f9d20985": {
+      "source": [
+        "417AC0000000086_20221001_502AC1000000078",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          1278,
+          1298
+        ]
+      ],
+      "source_sha256": "d2a5efd77be96d5e8329045e1e42e3b37891430265a307564512cc338bc04423",
+      "target_address": [
+        "29",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[5]/Subsection[1]/Article[1]/Paragraph[6]",
+      "target_revision": "502AC1000000078_20221001_504AC1000000071",
+      "target_sha256": "112f97209751204dfa23e8ee2b2089251484e7a13f5f47cfedd83fce8c48810c"
+    },
+    "badef18f9b9733abaed802948726f396d95cc21d39405ca58de485b3940bd0d5": {
+      "source": [
+        "416AC0000000075_20220525_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          80,
+          106
+        ]
+      ],
+      "source_sha256": "ed1548c35c4994e703ea38bfa6d627c015b26cbae0d500ecc6cf634de90a4736",
+      "target_address": [
+        "1",
+        "1",
+        "14"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]",
+      "target_revision": "325AC0000000226_20220401_504AC0000000001",
+      "target_sha256": "a12af6e9db1385e72f1ef16fa0c8fec67e44207ad925de08c8d9aad6aa8c1a91"
+    },
+    "bb0670ca2126c1596669f7c0d0155b9d5247dabba7be36feebab57dba6a9eb2e": {
+      "source": [
+        "417AC0000000086_20260624_508AC0000000046",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          984,
+          1012
+        ]
+      ],
+      "source_sha256": "7600e4f393ac2afbc72d9c1aefa127f4557af96e5a1015a7e9f3f963b0ce1ba3",
+      "target_address": [
+        "25_23_2",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[29]/Paragraph[6]",
+      "target_revision": "343AC1000000089_20251001_507AC1000000077",
+      "target_sha256": "cc5d12edaa7117dba7b1ed7dbe57b846a6252a337fd7fd96aa6364377c267f3c"
+    },
+    "bb991d0bdc4fb23ae10da509f364f15b1845d17e05f87ad0d380dafb617182e4": {
+      "source": [
+        "417AC0000000086_20190517_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          147,
+          172
+        ]
+      ],
+      "source_sha256": "571e5b60106facf948e7cf7c8f8cfe458334f74018ba80747d3e2ff061d76ec6",
+      "target_address": [
+        "121",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[22]/Paragraph[5]",
+      "target_revision": "323AC0000000242_20190401_430AC0000000095",
+      "target_sha256": "9760aad8669fb2a01d3f4a8f5eccdb8abbb38ae1b01c99fe034bb5e6b47e256d"
+    },
+    "bf95746aab11182a7d9cd3bdf682068fba7080db606266ce0fb3580e0bc6eabc": {
+      "source": [
+        "416AC0000000075_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          80,
+          106
+        ]
+      ],
+      "source_sha256": "4f7995967e3ef960aedc5db8f868818726fd9715633a49baeb6ba99317d528bf",
+      "target_address": [
+        "1",
+        "1",
+        "14"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]",
+      "target_revision": "325AC0000000226_20200401_502AC0000000005",
+      "target_sha256": "18f8a2890f03939b78f88fea6883e90bc215fd82983b0f8583bed34fa1b5c213"
+    },
+    "c0d49256767323dcb859f3596245d7963faca8fd20a5eade62da7b43b4a14ad7": {
+      "source": [
+        "416AC0000000075_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          80,
+          106
+        ]
+      ],
+      "source_sha256": "0154058ee83d338d873a4f6794a2c500bc59ccaeee07352aed5ce61097220347",
+      "target_address": [
+        "1",
+        "1",
+        "14"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]",
+      "target_revision": "325AC0000000226_20170602_429AC0000000046",
+      "target_sha256": "6039c85805cfbb2bb7d298900ad92edec4cded0df17d7e2fd61487a17d871c31"
+    },
+    "c1c5e1e440a854889daf78fd146b7d9e90817860e591befbed7dbdc4d48ded4d": {
+      "source": [
+        "334AC0000000121_20230401_503AC0000000042",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[4]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+        [
+          78,
+          98
+        ]
+      ],
+      "source_sha256": "893ae65576418ec9aa19a65f91ce0d47318ecafbc1fd8678914eed983cbcbf49",
+      "target_address": [
+        "719"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[5]/Article[11]",
+      "target_revision": "129AC0000000089_20230401_503AC0000000061",
+      "target_sha256": "34e5877eb83d8b8c0ca9c2575b6db6f0b57d29f0638eb4dff92f5ec49d554bfc"
+    },
+    "c25ae1ac586507995be78a3ae596fa2b1ad6716e7c08986ae99eac5190901fe4": {
+      "source": [
+        "334AC0000000121_20210519_503AC0000000037",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "437fb34dd3ef69b0bd259055ba245e9a18f63ba235864198fe4eddbe5ae30c83",
+      "target_address": [
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]",
+      "target_revision": "322AC0000000026_20200401_501AC0000000044",
+      "target_sha256": "027ad361a9d5a2cfd2e08ece648bf7309eeb40486b2f0ac079a5049b5dc9945e"
+    },
+    "c365ece159e0bca78f4fe4bcda7aafe9db85cca4cbaad1df2d95bbc539a04f41": {
+      "source": [
+        "138AC0000000052_20240401_505AC0000000079",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          27
+        ]
+      ],
+      "source_sha256": "b584ea27e3dd53290009b30a09d7d78c54dd7615d2e645547ffdda865188923a",
+      "target_address": [
+        "53"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[1]",
+      "target_revision": "326AC1000000238_20240401_505AC0000000079",
+      "target_sha256": "d4e2ee603a015b4a0e51c14f93ab352e7343414b3acecbe2f3df41c4a4b01891"
+    },
+    "c56b54b334d4cad321dce14da7e0d6ad85b7586b275813e71fd09aba599cfd24": {
+      "source": [
+        "417AC0000000086_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[1]/Section[7]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          3,
+          25
+        ]
+      ],
+      "source_sha256": "7298f36e5afe23cdbf617204dff843bbd72b05de0257357e5d4c71bba8a6bbe7",
+      "target_address": [
+        "93",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "c6c068d07206847dfa0ef7108f3a626a472e4205ef69953b6e3d4024023fd16a": {
+      "source": [
+        "417AC0000000086_20220525_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          840,
+          866
+        ]
+      ],
+      "source_sha256": "4ec62faa102d04645cfde321effb2bcccb455adcceaef9639a3698ca79a86b15",
+      "target_address": [
+        "91_4",
+        "4"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[5]/Paragraph[4]",
+      "target_revision": "328AC0100000227_20220401_503AC0000000054",
+      "target_sha256": "28c979f5b4d317dbcd8c1d52391f61330063ddc97aecba2b54dd7b63c77780b8"
+    },
+    "c776a58ebb98a57fb65d8d9f7701fd805869a7eae75d2ae34a8dc5f626910704": {
+      "source": [
+        "417AC0000000086_20260723_508AC0000000064",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          338,
+          359
+        ]
+      ],
+      "source_sha256": "371706e723ed87657a987853ba9d23a88f1ef8204eb55cb501f5d792bd0ae380",
+      "target_address": [
+        "266"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Article[1]",
+      "target_revision": "414AC0000000154_20260521_505AC0000000053",
+      "target_sha256": "f739c8ecbec911c3b76d2bb5a17e0397e3b7ab1a403c5db7eca5e06349b2ac67"
+    },
+    "c78648c0eb90a1e5f58a316136accf3cdf51232b9fd194d8a33dc00cbd0a21ec": {
+      "source": [
+        "334AC0000000121_20220525_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[4]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+        [
+          78,
+          98
+        ]
+      ],
+      "source_sha256": "80031b4da62f54d9f00f153d6680fb5646e1e6e044b929ee1a0aae5b4df0a49e",
+      "target_address": [
+        "719"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[5]/Article[11]",
+      "target_revision": "129AC0000000089_20220401_503AC0000000037",
+      "target_sha256": "18f533c2a999cf7facdb472f37b003b016f5bca0ca80e4cc04b89c0e8257b7c3"
+    },
+    "c83482a56373d8b556f207f99390f07b02a8e588c54975f7c7c277eb8381612d": {
+      "source": [
+        "138AC0000000052_20240401_505AC0000000079",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+        [
+          8,
+          26
+        ]
+      ],
+      "source_sha256": "b584ea27e3dd53290009b30a09d7d78c54dd7615d2e645547ffdda865188923a",
+      "target_address": [
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]",
+      "target_revision": "327AC0000000187_20240401_505AC0000000079",
+      "target_sha256": "42bed5f569e3285bd064c2a940a6cd7316b0c55d1a5df6382973cf2a50babb69"
+    },
+    "c8432a28844961944645a4729bcb5c179178ce2a73e7f6ef07222f140d080aae": {
+      "source": [
+        "416AC0000000075_20210301_501AC0000000071",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          3,
+          27
+        ]
+      ],
+      "source_sha256": "78ec23d71c580ec42743039f7ecffeff4a4d863dee521b1b123fd5b142439e01",
+      "target_address": [
+        "423",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[2]/Subsection[2]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "c904cc67e3df31deed6a3a72c7f3cb58ac9ca2522b035518c0e08a8ad5f4d451": {
+      "source": [
+        "417AC0000000086_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          184,
+          207
+        ]
+      ],
+      "source_sha256": "7298f36e5afe23cdbf617204dff843bbd72b05de0257357e5d4c71bba8a6bbe7",
+      "target_address": [
+        "33",
+        "7"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[5]/Article[1]/Paragraph[7]",
+      "target_revision": "324AC0000000181_20200401_502AC0000000008",
+      "target_sha256": "8d2694c14313fd68653dca09bb9c7fc3fb82f15ed42546fe087b1ada51edcdc8"
+    },
+    "cc1ab2de2ba619c19f720e43e28a536c140695141299704d93d8769620d3cdce": {
+      "source": [
+        "417AC0000000086_20170401_428AC0000000062",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[5]/Paragraph[3]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          5,
+          26
+        ]
+      ],
+      "source_sha256": "1098fa7fe34d2f4eec5756c09a22566f66577c2a1b0341ca5821197eabc1e54e",
+      "target_address": [
+        "43"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[19]",
+      "target_revision": "326AC1000000237_20170401_429AC0000000004",
+      "target_sha256": "bf8393fc505225d361bca833211577c5d72e137bf3960fcdd07cbdcc8a10d9b9"
+    },
+    "cc94861e8b7baca7f8660ab98562040a9fbdd9f7cc1b53db1e5b43b84f8f316b": {
+      "source": [
+        "334AC0000000121_20220401_503AC0000000037",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[9]/Paragraph[9]/ParagraphSentence[1]/Sentence[1]",
+        [
+          4,
+          27
+        ]
+      ],
+      "source_sha256": "3b5ff60adf4caa0bcb7bbb781be9fb381311120e8363fb79305115b59114b33c",
+      "target_address": [
+        "5_2",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]/Paragraph[1]",
+      "target_revision": "334AC0000000125_20220401_503AC0000000042",
+      "target_sha256": "e50965d7de8d0a8888e4f41e7f15db94ff43a5952493fb6794ec37f6fab24913"
+    },
+    "ccc755d717be87e21588b32cd22de846e912a88a75f64eb4e714e8bb1a08e526": {
+      "source": [
+        "417AC0000000086_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          332,
+          353
+        ]
+      ],
+      "source_sha256": "7298f36e5afe23cdbf617204dff843bbd72b05de0257357e5d4c71bba8a6bbe7",
+      "target_address": [
+        "266"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Article[1]",
+      "target_revision": "414AC0000000154_20200401_502AC0000000008",
+      "target_sha256": "0a8a3774f1fbe04ee5aed98c8c844bf5365dbe1f2e41f12a00ccb1c0887ee1b9"
+    },
+    "cd0eceba1109646c3ece9ccdf12ea51a6be6a0de496e5ea92e64ca62ff276e2b": {
+      "source": [
+        "210AC0000000076_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[23]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          6,
+          26
+        ]
+      ],
+      "source_sha256": "b68b31bed52315bde89998f30d56b76280102ea5427249e0c7eb82a54194f109",
+      "target_address": [
+        "18_2"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[17]",
+      "target_revision": "361AC0000000092_20160401_428AC0000000019",
+      "target_sha256": "1e3c8407ff42f8d8d5899e0e807d9d227d9ef2537c0fc59d7ae4be828f901edb"
+    },
+    "cdbf82672df8df44027004676ab7953989a6d12c129e4bf80daed44bfe7ea2b6": {
+      "source": [
+        "334AC0000000121_20190401_430AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "c019e7ff0c2185149e98efd4b26272bcfcf2f35f15fcd88050218a65fc3c4ead",
+      "target_address": [
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]",
+      "target_revision": "322AC0000000026_20190401_430AC0000000039",
+      "target_sha256": "1f33e985afedc53c7885eba43ea02b455617d06b0dcc05707344673093cb2559"
+    },
+    "cdedb0d4b5740a1b82b3d59c1ea83fceb3aed147d2bdddaa4d2148a7426d7210": {
+      "source": [
+        "417AC0000000086_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          207,
+          229
+        ]
+      ],
+      "source_sha256": "d48e9482975f2dd3e72ee0d5597004d20d77e50e7878d5f5c4cc9fd6e8325f7b",
+      "target_address": [
+        "255"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[1]",
+      "target_revision": "411AC0000000225_20260521_505AC0000000053",
+      "target_sha256": "da2392c74699822c76b236727f8715ce62c5e848ba399de1e785d52dfb045663"
+    },
+    "cdfb9c3ab4856090d005dc25215c19643445b07c3e4d4348a6954b0179622a45": {
+      "source": [
+        "417AC0000000086_20260723_508AC0000000064",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          207,
+          229
+        ]
+      ],
+      "source_sha256": "371706e723ed87657a987853ba9d23a88f1ef8204eb55cb501f5d792bd0ae380",
+      "target_address": [
+        "255"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[1]",
+      "target_revision": "411AC0000000225_20260521_505AC0000000053",
+      "target_sha256": "da2392c74699822c76b236727f8715ce62c5e848ba399de1e785d52dfb045663"
+    },
+    "cefc4b730182070f20f154efd2b52d239f5cd57b9241f44a75ca7934fe1057ee": {
+      "source": [
+        "416AC0000000075_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[1]/Article[5]/Paragraph[1]/Item[10]/Subitem1[2]/Subitem1Sentence[1]/Column[1]/Sentence[1]",
+        [
+          6,
+          31
+        ]
+      ],
+      "source_sha256": "e5b32861e02638faae1bf1d867b623b6d3b9fa79c1188a400e5e235a1fdc2d32",
+      "target_address": [
+        "239",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[1]/Paragraph[1]",
+      "target_revision": "411AC0000000225_20200401_501AC0000000002",
+      "target_sha256": "e4a8b5a9367f76b6f38ac0dfe0e220d569b3aba594072cce50bcb526c4685bdb"
+    },
+    "d04b9ef6372d29d29aefa8b693d9f723a3ba5f15b4babc7eba32f0c5c42f65a6": {
+      "source": [
+        "129AC0000000089_20200401_430AC0000000072",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[7]/Section[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          24
+        ]
+      ],
+      "source_sha256": "9801bb90fb4699cf1de0b73553603153c437b151dc29e32df47e873a5be68c11",
+      "target_address": [
+        "195"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5"
+    },
+    "d1fd43c14bb88baff175a322f4731ab76903f087dd9ccf96a96c29397a158cd2": {
+      "source": [
+        "416AC0000000075_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          80,
+          106
+        ]
+      ],
+      "source_sha256": "b9b9f43df25b516e40f2121b95b0bff6eedd5db3eb5db9a7a6dcf76088fbfb8e",
+      "target_address": [
+        "1",
+        "1",
+        "14"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]",
+      "target_revision": "325AC0000000226_20260521_508AC0000000002",
+      "target_sha256": "c8c44ec945a4db3773a017e8d3be1497c604e4ae92bdf0bdb896fc123c6ce5b3"
+    },
+    "d203e3345077d54131749f0c1d6a14c7200a6ec871fac974dfeb4b35c39787f8": {
+      "source": [
+        "211AC0000000070_20170401_427AC0000000031",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[7]/ItemSentence[1]/Sentence[1]",
+        [
+          29,
+          46
+        ]
+      ],
+      "source_sha256": "ce633df7c49779d737573896f34039991d562edd7c152dab42d5de3da6d73327",
+      "target_address": [
+        "50"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]/Article[1]",
+      "target_revision": "357AC0000000080_20170401_428AC0000000114",
+      "target_sha256": "ef90d9b44407a5cbdfeba8f01645b03930ba2c28d4ebcb3ef4932f7a033aeabb"
+    },
+    "d319da96dde0618997a00b6e72a56f9eb7c9bc3679d505467bb2e89b254964d2": {
+      "source": [
+        "417AC0000000086_20240522_506AC0000000032",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[1]/Section[3]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        [
+          31,
+          51
+        ]
+      ],
+      "source_sha256": "7018d682bb77ae46db8a7cae0d23749b5f4acb7c6f3733052400e31f4f3888cb",
+      "target_address": [
+        "2",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]",
+      "target_revision": "356AC0000000059_20240401_505AC0000000079",
+      "target_sha256": "44490e8796b26d2dfbde6cc10ea4a365ec0d58adf755d1733ca5e902100b8c6a"
+    },
+    "d38a676c44f6d2acfa6b656aea2fad98d16e3d68c985e46e7829f181491d7d66": {
+      "source": [
+        "334AC0000000121_20220617_504AC0000000068",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[11]/Article[2]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+        [
+          61,
+          81
+        ]
+      ],
+      "source_sha256": "78a8420ef2d322e2a8215433dc3a8b0b3a9f2950541c8dafca7048ba7c635281",
+      "target_address": [
+        "60",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "415AC0000000057_20220617_504AC0000000068",
+      "target_sha256": "5c0ed899ad143a03c8426beb7f8302634e03ccd553e529998ff907e5420f1a6e"
+    },
+    "d65e414a53dab5a6957610e6a5a289e4febd4fa3bc370c23289e91b1e420fa4c": {
+      "source": [
+        "138AC0000000052_20240401_505AC0000000079",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          103,
+          120
+        ]
+      ],
+      "source_sha256": "b584ea27e3dd53290009b30a09d7d78c54dd7615d2e645547ffdda865188923a",
+      "target_address": [
+        "3"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[1]",
+      "target_revision": "416AC0000000154_20240401_505AC0000000079",
+      "target_sha256": "068d781e083e1c75c8345860a7feb41521ae842b7f4a5ad6e8ddafce6157be34"
+    },
+    "da624d820360ed1d59d04de02981fd05ea789fc03157b8ba48c688954e714216": {
+      "source": [
+        "417AC0000000086_20221101_502AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          1293,
+          1313
+        ]
+      ],
+      "source_sha256": "55ec3c648a59f32160d97a327d6733a4a6b5cb20e0d9c66de9225692b12cc3bf",
+      "target_address": [
+        "29",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[5]/Subsection[1]/Article[1]/Paragraph[6]",
+      "target_revision": "502AC1000000078_20221001_504AC1000000071",
+      "target_sha256": "112f97209751204dfa23e8ee2b2089251484e7a13f5f47cfedd83fce8c48810c"
+    },
+    "dafcdacb997c7e0d482c3f3440da6240b9a7222aaf2e6b44aaf47b31ae92cb83": {
+      "source": [
+        "417AC0000000086_20260723_508AC0000000064",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          984,
+          1012
+        ]
+      ],
+      "source_sha256": "371706e723ed87657a987853ba9d23a88f1ef8204eb55cb501f5d792bd0ae380",
+      "target_address": [
+        "25_23_2",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[29]/Paragraph[6]",
+      "target_revision": "343AC1000000089_20251001_507AC1000000077",
+      "target_sha256": "cc5d12edaa7117dba7b1ed7dbe57b846a6252a337fd7fd96aa6364377c267f3c"
+    },
+    "dc661bc78f149b8d9d98ae629ad2c2c14ffb69a04f32e62d41d4514d96e9bc68": {
+      "source": [
+        "334AC0000000121_20211001_503AC0000000042",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "199569495e6e6a637119747892ac922597fd75687a1a260fba8bac0874126a76",
+      "target_address": [
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]",
+      "target_revision": "322AC0000000026_20200401_501AC0000000044",
+      "target_sha256": "027ad361a9d5a2cfd2e08ece648bf7309eeb40486b2f0ac079a5049b5dc9945e"
+    },
+    "df0cf60459790539e3e0916e671e05aee05c9f1768d62c795e9c3066e3a92cc4": {
+      "source": [
+        "334AC0000000121_20230401_503AC0000000042",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[7]/ItemSentence[1]/Sentence[1]",
+        [
+          32,
+          51
+        ]
+      ],
+      "source_sha256": "893ae65576418ec9aa19a65f91ce0d47318ecafbc1fd8678914eed983cbcbf49",
+      "target_address": [
+        "2",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]",
+      "target_revision": "415AC0000000118_20230401_504AC0000000076",
+      "target_sha256": "a981b8072b1318e8236fd1e17eb01364405af936ca843227e89c4a2a5dcc6d0d"
+    },
+    "df1d57eec58668cc1fdc6a711d22f684c94837f44ef421a3baf4221954f24142": {
+      "source": [
+        "334AC0000000121_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[23]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        [
+          639,
+          659
+        ]
+      ],
+      "source_sha256": "3b6ffa0a1eae27513e86953ed7c2a429a1e530aea3f28419a2c39939b32255d7",
+      "target_address": [
+        "29"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[16]",
+      "target_revision": "334AC0000000127_20200401_501AC0000000003",
+      "target_sha256": "960aaa5c569aef5a8334f0ed6acff1437c07c9549abbb0939fdccdeb9fafd9af"
+    },
+    "e108f950187680d9a5985d37cece90a74ca96c9b0cc393016898369fffe08fdb": {
+      "source": [
+        "417AC0000000086_20190517_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[5]/Paragraph[3]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          5,
+          26
+        ]
+      ],
+      "source_sha256": "571e5b60106facf948e7cf7c8f8cfe458334f74018ba80747d3e2ff061d76ec6",
+      "target_address": [
+        "43"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[19]",
+      "target_revision": "326AC1000000237_20190401_430AC0000000033",
+      "target_sha256": "dea558b7397dc1559f80ba0416e0d23ce7ea1d3104c64015209cfd5436129b25"
+    },
+    "e162917fae766ab5f59ef91ef0a9c8ad3462f38259bb4b4eb09bf3f467849796": {
+      "source": [
+        "417AC0000000086_20260723_508AC0000000064",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          407,
+          427
+        ]
+      ],
+      "source_sha256": "371706e723ed87657a987853ba9d23a88f1ef8204eb55cb501f5d792bd0ae380",
+      "target_address": [
+        "265"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[1]",
+      "target_revision": "416AC0000000075_20260521_505AC0000000053",
+      "target_sha256": "ced65276bf02617de498d5347ddfd188a9fb2aaf23250a5b2a64816caea73eb4"
+    },
+    "e2269823ffdcad127885095441eed5d12b5e8e14d26de134faffcc5f7727fc6e": {
+      "source": [
+        "129AC0000000089_20220401_503AC0000000037",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[7]/Section[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          24
+        ]
+      ],
+      "source_sha256": "18f533c2a999cf7facdb472f37b003b016f5bca0ca80e4cc04b89c0e8257b7c3",
+      "target_address": [
+        "195"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5"
+    },
+    "e2b4244d2d7204b6e6dcea8363c3d416e449d7dd2554514e86085d07700a884a": {
+      "source": [
+        "211AC0000000070_20170401_427AC0000000031",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          87,
+          106
+        ]
+      ],
+      "source_sha256": "ce633df7c49779d737573896f34039991d562edd7c152dab42d5de3da6d73327",
+      "target_address": [
+        "69"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[5]",
+      "target_revision": "424AC0000000065_20170401_428AC0000000114",
+      "target_sha256": "a7ab4287488fb841d666b15d980c6553a6c4467bce18e1bd5638df3a517a3ed1"
+    },
+    "e2f8eaa851cda7b850c09653b4f44b3af378839ef4d34272099b631e6f537561": {
+      "source": [
+        "417AC0000000086_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          401,
+          421
+        ]
+      ],
+      "source_sha256": "08c5c56464a09e3be8bca907705ec2860ff536d54805646b5abb468b32759c5f",
+      "target_address": [
+        "265"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[1]",
+      "target_revision": "416AC0000000075_20200401_501AC0000000031",
+      "target_sha256": "0267e4860a8672da2e6cbec14c3710bb9ec5773a70951de192e1bf58ea819f1d"
+    },
+    "e38b022faecb8abb6518a05c8b18ab80b653933476423cb1cbe3e254a611e699": {
+      "source": [
+        "417AC0000000086_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          950,
+          972
+        ]
+      ],
+      "source_sha256": "08c5c56464a09e3be8bca907705ec2860ff536d54805646b5abb468b32759c5f",
+      "target_address": [
+        "8_2",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[9]/Paragraph[5]",
+      "target_revision": "353AC0000000036_20200401_502AC0000000008",
+      "target_sha256": "fc7ce1c1497e4acd37eac5ad9183de13b0763012f85617a91f99af22131b8617"
+    },
+    "e3c8c394f6fba1683c2cf836c626e575c51f4bf60809faa81082162b91ea0785": {
+      "source": [
+        "417AC0000000086_20201201_430AC0000000095",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[2]/Subsection[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          81,
+          102
+        ]
+      ],
+      "source_sha256": "26d63800ba7d98f6a8622ae0f376ad0b084f997f528c922a227be8b58581d3ab",
+      "target_address": [
+        "197",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[2]/Paragraph[1]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5"
+    },
+    "e4133ac6b609c1af42ed340a1b1da6247fe0e2bdd13820ebb1ca6587defdf166": {
+      "source": [
+        "416AC0000000075_20200401_501AC0000000031",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+        [
+          16,
+          33
+        ]
+      ],
+      "source_sha256": "0267e4860a8672da2e6cbec14c3710bb9ec5773a70951de192e1bf58ea819f1d",
+      "target_address": [
+        "2",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[2]/Paragraph[5]",
+      "target_revision": "407AC0000000105_20200401_502AC0000000008",
+      "target_sha256": "df4cf332b0bff0064684616fe4b71c9cce54de8683011bfe70400a441df5f6ec"
+    },
+    "e4fac865b06f336f75b92756a3bbebf31da6793dcd7900a522cb063ca3ceeaae": {
+      "source": [
+        "417AC0000000086_20230614_505AC0000000053",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          1395,
+          1415
+        ]
+      ],
+      "source_sha256": "21540746bcadacfb020ccba5271c184551df6d356ee2d29126412ce5111ea68e",
+      "target_address": [
+        "29",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[5]/Subsection[1]/Article[1]/Paragraph[6]",
+      "target_revision": "502AC1000000078_20221001_504AC1000000071",
+      "target_sha256": "112f97209751204dfa23e8ee2b2089251484e7a13f5f47cfedd83fce8c48810c"
+    },
+    "e777d5ff021201de8e9c444d5e1502526ba24ae8d6e49daacc47e5cdc5312928": {
+      "source": [
+        "417AC0000000086_20220525_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          969,
+          997
+        ]
+      ],
+      "source_sha256": "4ec62faa102d04645cfde321effb2bcccb455adcceaef9639a3698ca79a86b15",
+      "target_address": [
+        "25_23_2",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[29]/Paragraph[6]",
+      "target_revision": "343AC1000000089_20220401_504AC0000000007",
+      "target_sha256": "7225bd423106bf7db9c77e822131f31035beb25d9248b4a4af9b39fbab528008"
+    },
+    "e7b3194d1c384924ca4cbb1cb1205b151be7ad34a5ff5cb03c0f4fc99447679a": {
+      "source": [
+        "417AC0000000086_20170602_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          73,
+          100
+        ]
+      ],
+      "source_sha256": "2b679f00742226251d0a46c352883773d3c3c4c96c11ef3e206b587ff1deae58",
+      "target_address": [
+        "252_19",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "322AC0000000067_20170602_429AC0000000046",
+      "target_sha256": "6f3c125595f78bf2ff96601e383d0c6fa8400803b2d750cb78ebdf2afe7aee24"
+    },
+    "e8a68eb1adc74861107047918973a88e647a03a0e8dd2df76104a6f9f94dbe07": {
+      "source": [
+        "211AC0000000070_20170401_427AC0000000031",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[1]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+        [
+          13,
+          31
+        ]
+      ],
+      "source_sha256": "ce633df7c49779d737573896f34039991d562edd7c152dab42d5de3da6d73327",
+      "target_address": [
+        "9",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[1]",
+      "target_revision": "414AC0000000103_20160401_426AC0000000069",
+      "target_sha256": "91b212743da89fb97c5ec48c6a4da8af0a976877933a4d83278fda6ed5b47914"
+    },
+    "e9a8a1d63a00d0c15d8a24992a028ca2c2f916dacf7553cca9fa066850a434de": {
+      "source": [
+        "416AC0000000075_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          3,
+          27
+        ]
+      ],
+      "source_sha256": "4f7995967e3ef960aedc5db8f868818726fd9715633a49baeb6ba99317d528bf",
+      "target_address": [
+        "423",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[2]/Subsection[2]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "ea14a246fe925d41f1edfa4ab869292842155440b7d6071f59a508009363979d": {
+      "source": [
+        "334AC0000000121_20210428_503AC0000000024",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "c2f5330bbd395ffc6d2ca2425d91dc3790118e0bb194094811917f62f97ba41f",
+      "target_address": [
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]",
+      "target_revision": "322AC0000000026_20200401_501AC0000000044",
+      "target_sha256": "027ad361a9d5a2cfd2e08ece648bf7309eeb40486b2f0ac079a5049b5dc9945e"
+    },
+    "eb88c75560d8cfb8651a2d355ae03484fefde35ec48780337b3d1d414b5948a0": {
+      "source": [
+        "416AC0000000075_20260521_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+        [
+          4,
+          25
+        ]
+      ],
+      "source_sha256": "b9b9f43df25b516e40f2121b95b0bff6eedd5db3eb5db9a7a6dcf76088fbfb8e",
+      "target_address": [
+        "54_5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[5]/Article[4]",
+      "target_revision": "323AC0000000205_20260401_507AC0000000087",
+      "target_sha256": "3acd3416766eeb84c94f28ab9a83c6b98d2f1db93677b787ac7c7dc3e14dab09"
+    },
+    "ebb166d1b8a6715e93d1c34d1feca96d3be20bfa1e7a04b7b8841369f6a26644": {
+      "source": [
+        "138AC0000000052_20240401_505AC0000000079",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          4,
+          21
+        ]
+      ],
+      "source_sha256": "b584ea27e3dd53290009b30a09d7d78c54dd7615d2e645547ffdda865188923a",
+      "target_address": [
+        "10"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[1]",
+      "target_revision": "356AC0000000059_20240401_505AC0000000079",
+      "target_sha256": "44490e8796b26d2dfbde6cc10ea4a365ec0d58adf755d1733ca5e902100b8c6a"
+    },
+    "ed48b3497a5c3519a8b510ac444dd055ad36d7690778093f552b46082baa0224": {
+      "source": [
+        "417AC0000000086_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          18,
+          43
+        ]
+      ],
+      "source_sha256": "08c5c56464a09e3be8bca907705ec2860ff536d54805646b5abb468b32759c5f",
+      "target_address": [
+        "97_4",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Article[4]/Paragraph[5]",
+      "target_revision": "322AC0000000132_20200401_502AC0000000008",
+      "target_sha256": "3b4de787f920caf1445f0f46441f4528742d1a7c11b320da9eeb620c5f5a9588"
+    },
+    "ed9ee181c89b8f9a22af4a444b06d44c5ceec1a5dcaf7c8e54397be8bede91df": {
+      "source": [
+        "334AC0000000121_20190401_430AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          116,
+          138
+        ]
+      ],
+      "source_sha256": "c019e7ff0c2185149e98efd4b26272bcfcf2f35f15fcd88050218a65fc3c4ead",
+      "target_address": [
+        "14",
+        "3"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[3]",
+      "target_revision": "334AC0000000123_20160401_427AC0000000055",
+      "target_sha256": "3f6d67ebd2f8009fe713f0611ce4dd08691d44f5d64e16dab38f28c6a433b21a"
+    },
+    "ede1744a11c3be19e76e94d2f1c8cb484566adc5e45a4d53398c4a29d462ae1c": {
+      "source": [
+        "417AC0000000086_20200829_502AC0000000033",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          530,
+          553
+        ]
+      ],
+      "source_sha256": "a8993cfb893dd31636209e114ed23fd7fe8cbec7e340a3c3b3b24dbb69d627f2",
+      "target_address": [
+        "11",
+        "9"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[5]/Paragraph[9]",
+      "target_revision": "325AC0000000239_20200612_502AC0000000050",
+      "target_sha256": "0a6cd3badc1d7b9718bddc50dfcfea91bf43f472a0bc4a50981baf2d5626feb8"
+    },
+    "ef23fe84abe2010cf9059c0475a0135ffdb41046aba98da75de9624f3db1ed11": {
+      "source": [
+        "417AC0000000086_20240522_506AC0000000032",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[2]/Subsection[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          81,
+          102
+        ]
+      ],
+      "source_sha256": "7018d682bb77ae46db8a7cae0d23749b5f4acb7c6f3733052400e31f4f3888cb",
+      "target_address": [
+        "197",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[2]/Paragraph[1]",
+      "target_revision": "354AC0000000004_20240401_505AC0000000017",
+      "target_sha256": "ecea6b6c95371ac04e88107342125c461d60336efce24e5cf6255bd86ef52a40"
+    },
+    "f0293ab846b0faba96ed190f0c7021dcfa16a3f4cde413190a715387e9ab9320": {
+      "source": [
+        "416AC0000000075_20241118_506AC0000000038",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[3]/ItemSentence[1]/Column[1]/Sentence[1]",
+        [
+          17,
+          40
+        ]
+      ],
+      "source_sha256": "6c5f1f5b2b348568e93b0b7a1cf5533c4676387a78393abbf5349c492b23cbc0",
+      "target_address": [
+        "139_8"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[9]/Article[7]",
+      "target_revision": "326AC0100000198_20241101_505AC0000000080",
+      "target_sha256": "e4ea64628322e8d4b263818a81b332a786e66d1e3304b32d622abfe7eaa3a0c8"
+    },
+    "f0f0cd91fefc1f4f30a5a030fbce5e109dc3ca593db9af415fafb3b318f3be08": {
+      "source": [
+        "129AC0000000089_20210428_503AC0000000024",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[7]/Section[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          24
+        ]
+      ],
+      "source_sha256": "388f6393cbf890df3140eea3a6812818b8b573fd28bf2f23fdad10696d91715f",
+      "target_address": [
+        "195"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]",
+      "target_revision": "354AC0000000004_20200401_501AC0000000002",
+      "target_sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5"
+    },
+    "f2700efca01acd70285a1c7e2c6d5497d99de36d9b681a50fcec6fa3955bce08": {
+      "source": [
+        "334AC0000000121_20220401_503AC0000000042",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[4]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+        [
+          78,
+          98
+        ]
+      ],
+      "source_sha256": "49bfcf645485c4c99093c604da4435aa08196da034787023ba55fbcb5e21c528",
+      "target_address": [
+        "719"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[5]/Article[11]",
+      "target_revision": "129AC0000000089_20220401_503AC0000000037",
+      "target_sha256": "18f533c2a999cf7facdb472f37b003b016f5bca0ca80e4cc04b89c0e8257b7c3"
+    },
+    "f2923f64090df639f50991ff6759b59217f8736c9f96170925beb672bca972df": {
+      "source": [
+        "416AC0000000075_20200401_501AC0000000031",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          3,
+          27
+        ]
+      ],
+      "source_sha256": "0267e4860a8672da2e6cbec14c3710bb9ec5773a70951de192e1bf58ea819f1d",
+      "target_address": [
+        "423",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[2]/Subsection[2]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20200401_501AC0000000034",
+      "target_sha256": "488c6edc4df3cae9d27e49d6b24005a7f3de9424b6455fecca801304c96ae18f"
+    },
+    "f3752b693ce9c2d6b82bc9c06ea1e83d0c55a63f712a833646114beab8eb1a45": {
+      "source": [
+        "417AC0000000086_20221001_502AC1000000078",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          840,
+          866
+        ]
+      ],
+      "source_sha256": "d2a5efd77be96d5e8329045e1e42e3b37891430265a307564512cc338bc04423",
+      "target_address": [
+        "91_4",
+        "4"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[5]/Paragraph[4]",
+      "target_revision": "328AC0100000227_20220901_503AC0000000046",
+      "target_sha256": "768fb2efbc2522efd3b1694ae839ebe2167313a1653c26a3cb07458ed6a273a3"
+    },
+    "f3b39eea9966397164ba7a4ecb6e3459dd1dfb79a48d646a7178daaaab583130": {
+      "source": [
+        "417AC0000000086_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          201,
+          223
+        ]
+      ],
+      "source_sha256": "08c5c56464a09e3be8bca907705ec2860ff536d54805646b5abb468b32759c5f",
+      "target_address": [
+        "255"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[1]",
+      "target_revision": "411AC0000000225_20200401_501AC0000000002",
+      "target_sha256": "e4a8b5a9367f76b6f38ac0dfe0e220d569b3aba594072cce50bcb526c4685bdb"
+    },
+    "f3d7aae411ff391b469ee39b137b0f998e5be4d6a347420e59e2e08371cf6679": {
+      "source": [
+        "334AC0000000121_20220401_503AC0000000042",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[11]/Article[2]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+        [
+          61,
+          81
+        ]
+      ],
+      "source_sha256": "49bfcf645485c4c99093c604da4435aa08196da034787023ba55fbcb5e21c528",
+      "target_address": [
+        "60",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "415AC0000000057_20220401_503AC0000000037",
+      "target_sha256": "e266d0b4ac864ea541a9b3209ccabf8f96184e71b3d71a2ea4323acd2bb9755e"
+    },
+    "f3e48cdc658278431b6f87ebd2717aed7429f704c5107bbcf291b5fa880a519d": {
+      "source": [
+        "417AC0000000086_20260723_508AC0000000064",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[4]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "371706e723ed87657a987853ba9d23a88f1ef8204eb55cb501f5d792bd0ae380",
+      "target_address": [
+        "56"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[6]",
+      "target_revision": "401AC0000000091_20260521_505AC0000000053",
+      "target_sha256": "bee084df68e9e2eab97985fb61b027dde863c3e78e009c394cf0136f868a77fb"
+    },
+    "f43431d80a7f839c983312ffb86d70b63c799e22ca952c0f9e186ef10ef88eff": {
+      "source": [
+        "129AC0000000089_20240401_504AC0000000102",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[7]/Section[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          24
+        ]
+      ],
+      "source_sha256": "de77c57e87b34d9103521be8532228a4c6046fcc1494fabb109260fd1e8400e1",
+      "target_address": [
+        "195"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]",
+      "target_revision": "354AC0000000004_20240401_505AC0000000017",
+      "target_sha256": "ecea6b6c95371ac04e88107342125c461d60336efce24e5cf6255bd86ef52a40"
+    },
+    "f67399cc37d172dc604d2c76fdbe44298c8f00cd9ad5420264eb1a7dc918e597": {
+      "source": [
+        "416AC0000000075_20200401_501AC0000000031",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[1]/Article[5]/Paragraph[1]/Item[10]/Subitem1[2]/Subitem1Sentence[1]/Column[1]/Sentence[1]",
+        [
+          6,
+          31
+        ]
+      ],
+      "source_sha256": "0267e4860a8672da2e6cbec14c3710bb9ec5773a70951de192e1bf58ea819f1d",
+      "target_address": [
+        "239",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[1]/Paragraph[1]",
+      "target_revision": "411AC0000000225_20200401_501AC0000000002",
+      "target_sha256": "e4a8b5a9367f76b6f38ac0dfe0e220d569b3aba594072cce50bcb526c4685bdb"
+    },
+    "f83be3c67b16cb2cd57782ae02f10d1a3d8f2e84b11a1255c5d4a62b9517c6d0": {
+      "source": [
+        "417AC0000000086_20260501_506AC0000000032",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          73,
+          100
+        ]
+      ],
+      "source_sha256": "e45986c262dc9530dcab6bee12ecac162b2cec8a0731fb9b4588a611959657d4",
+      "target_address": [
+        "252_19",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[13]/Section[1]/Article[1]/Paragraph[1]",
+      "target_revision": "322AC0000000067_20260401_508AC0000000008",
+      "target_sha256": "d2e24dc54dc6a125a36602975664cf06549c05399a6e34c2ac793d912e987596"
+    },
+    "f8d1b928fffc1b34ddcf78544294ce2dcde2efc9c634ec96669dcae687061cac": {
+      "source": [
+        "417AC0000000086_20201201_430AC0000000095",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          201,
+          223
+        ]
+      ],
+      "source_sha256": "26d63800ba7d98f6a8622ae0f376ad0b084f997f528c922a227be8b58581d3ab",
+      "target_address": [
+        "255"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[1]",
+      "target_revision": "411AC0000000225_20200401_501AC0000000002",
+      "target_sha256": "e4a8b5a9367f76b6f38ac0dfe0e220d569b3aba594072cce50bcb526c4685bdb"
+    },
+    "f8d74ce38a4e7194536002171561e243be721e7632db07a368ff1b1da9693cfb": {
+      "source": [
+        "416AC0000000075_20251001_505AC0000000053",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          80,
+          106
+        ]
+      ],
+      "source_sha256": "fd027b41831034124b025afbdd6edfee3074029861c5ecaa89b38562dca0391d",
+      "target_address": [
+        "1",
+        "1",
+        "14"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]",
+      "target_revision": "325AC0000000226_20251001_507AC0000000007",
+      "target_sha256": "fe34f88fde25d870b07c766c8893ace3e7af82a088e763a0cc7f86fc5356896b"
+    },
+    "f9fa9005167d46da2baef6e24f0b8758fbfd72414ad28c25b5e25e84e6982c99": {
+      "source": [
+        "143AC0000000054_20200401_502AC0000000009",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          31,
+          48
+        ]
+      ],
+      "source_sha256": "4f33799e9fb41328487babbf59891ff21012bf1927387809dfb4ad74e1ad6829",
+      "target_address": [
+        "2"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]",
+      "target_revision": "329AC0000000061_20200401_502AC0000000009",
+      "target_sha256": "d11d1abbadf6ff0407fffc822db62acf338eef08e4f13be83e0ab8b8b8e79097"
+    },
+    "fb361a2acab7e5b6f4f1b92c4ae5afd9945a52d0cbc08b876abceee29f56028c": {
+      "source": [
+        "417AC0000000086_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[3]/Subsection[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          401,
+          421
+        ]
+      ],
+      "source_sha256": "7298f36e5afe23cdbf617204dff843bbd72b05de0257357e5d4c71bba8a6bbe7",
+      "target_address": [
+        "265"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[1]",
+      "target_revision": "416AC0000000075_20200401_501AC0000000031",
+      "target_sha256": "0267e4860a8672da2e6cbec14c3710bb9ec5773a70951de192e1bf58ea819f1d"
+    },
+    "fc84c0b4247f40ce24c34a35e9b895b9cf5e02f27e5f7af7e25fd98afd3251e9": {
+      "source": [
+        "334AC0000000121_20220401_503AC0000000037",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[3]/Article[4]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          6,
+          23
+        ]
+      ],
+      "source_sha256": "3b5ff60adf4caa0bcb7bbb781be9fb381311120e8363fb79305115b59114b33c",
+      "target_address": [
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]",
+      "target_revision": "322AC0000000026_20200401_501AC0000000044",
+      "target_sha256": "027ad361a9d5a2cfd2e08ece648bf7309eeb40486b2f0ac079a5049b5dc9945e"
+    },
+    "fce6b2cfcc23ed9c5b13a49bcc820a277c8f4ecf6cc769f385af6f8c6cbe37ac": {
+      "source": [
+        "416AC0000000075_20220525_504AC0000000048",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          3,
+          27
+        ]
+      ],
+      "source_sha256": "ed1548c35c4994e703ea38bfa6d627c015b26cbae0d500ecc6cf634de90a4736",
+      "target_address": [
+        "423",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[2]/Subsection[2]/Article[1]/Paragraph[1]",
+      "target_revision": "129AC0000000089_20220401_503AC0000000037",
+      "target_sha256": "18f533c2a999cf7facdb472f37b003b016f5bca0ca80e4cc04b89c0e8257b7c3"
+    },
+    "fdfd35fb77494d7f33c87893190e032f3da163fe54e273c32a2f9772c6601916": {
+      "source": [
+        "416AC0000000075_20200401_429AC0000000045",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+        [
+          16,
+          33
+        ]
+      ],
+      "source_sha256": "4f7995967e3ef960aedc5db8f868818726fd9715633a49baeb6ba99317d528bf",
+      "target_address": [
+        "2",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[2]/Paragraph[5]",
+      "target_revision": "407AC0000000105_20200401_502AC0000000008",
+      "target_sha256": "df4cf332b0bff0064684616fe4b71c9cce54de8683011bfe70400a441df5f6ec"
+    },
+    "fe1aade098a9ac95639e51d95b02cb8f9bd06bbc4bc9da95674490dc932e21f9": {
+      "source": [
+        "417AC0000000086_20250501_506AC0000000032",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[7]/Chapter[5]/Section[2]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        [
+          1395,
+          1415
+        ]
+      ],
+      "source_sha256": "5b6622511b6963a4a201330ba4ed001289ae206b1f53af1be794e70a661468b0",
+      "target_address": [
+        "29",
+        "6"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[5]/Subsection[1]/Article[1]/Paragraph[6]",
+      "target_revision": "502AC1000000078_20221001_504AC1000000071",
+      "target_sha256": "112f97209751204dfa23e8ee2b2089251484e7a13f5f47cfedd83fce8c48810c"
+    },
+    "feea2ed918e130f59016ea929ff1a51284f6cacafd7b14aa359edba13f7e5662": {
+      "source": [
+        "416AC0000000075_20200401_501AC0000000002",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+        [
+          16,
+          33
+        ]
+      ],
+      "source_sha256": "e5b32861e02638faae1bf1d867b623b6d3b9fa79c1188a400e5e235a1fdc2d32",
+      "target_address": [
+        "2",
+        "5"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[2]/Paragraph[5]",
+      "target_revision": "407AC0000000105_20200401_502AC0000000008",
+      "target_sha256": "df4cf332b0bff0064684616fe4b71c9cce54de8683011bfe70400a441df5f6ec"
+    },
+    "fefae7a2af1504e7e3b1778064fd6a402b24dc672427483009ebf80d602dc39b": {
+      "source": [
+        "143AC0000000054_20220401_504AC0000000005",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        [
+          31,
+          48
+        ]
+      ],
+      "source_sha256": "66d64c230aeea35dbe9517c2f221deb251fcbdae58111a53e2218773d3613076",
+      "target_address": [
+        "2"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]",
+      "target_revision": "329AC0000000061_20220401_504AC0000000005",
+      "target_sha256": "90f5710597a31d77a8ef7fa5a626f27eb3615f97e5c171d500ce046cb8d02b14"
+    }
+  },
+  "certificate_sha256": "4097601518a9f8afd123038a98878e2871d7a1616753e0a55149986edcdf1aa5",
+  "certificates": 246,
+  "report_sha256": "53ed570c0a0319cb7df2ed0f4c7eb054123e91132635ef1a7e6e45272127544f"
+}
