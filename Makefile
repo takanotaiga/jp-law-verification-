@@ -104,12 +104,16 @@ history-backlog-source-audit:
 
 HISTORY_SOURCE_SECOND_MANIFESTS = --manifest evidence/history-source-512-priority-batch.json \
 	--manifest evidence/history-source-512-retry.json --manifest evidence/resident-register-date-selected-body.json
+HISTORY_SOURCE_THIRD_MANIFESTS = --manifest evidence/history-source-third-priority-batch.json \
+	--manifest evidence/history-source-third-priority-retry.json
 
 history-retained-proof-check:
 	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-256-target-certificates.json \
 		--shard-dir evidence/cases/HistoricalSourcePriorityTargets
 	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-512-target-certificates.json \
 		--shard-dir evidence/cases/HistoricalSourceSecondPriorityTargets
+	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-third-priority-target-certificates.json \
+		--shard-dir evidence/cases/HistoricalSourceThirdPriorityTargets
 
 history-source-priority-audit: history-backlog-source-audit
 	lake build
@@ -134,8 +138,15 @@ history-source-third-priority-audit: history-backlog-source-audit
 		--manifest evidence/history-source-256-priority-batch.json $(HISTORY_SOURCE_SECOND_MANIFESTS) \
 		--output data/history-backlog-source-after-priority.json
 	$(PYTHON) -m jplaw.history_target_refresh --verify --report data/history-backlog-source-after-priority.json \
-		--manifest evidence/history-source-third-priority-batch.json --manifest evidence/history-source-third-priority-retry.json \
+		$(HISTORY_SOURCE_THIRD_MANIFESTS) \
 		--counts-only --verify-source-spans --output evidence/history-source-third-priority-target-summary.json
+	$(PYTHON) -m jplaw.history_target_refresh --report data/history-backlog-source-after-priority.json \
+		$(HISTORY_SOURCE_THIRD_MANIFESTS) --changes-only --verify-source-spans \
+		--output data/history-source-third-priority-target-changes.json
+	lake build
+	$(PYTHON) -m jplaw.history_candidate_proof --verify --baseline data/history-backlog-source-after-priority.json \
+		--report data/history-source-third-priority-target-changes.json $(HISTORY_SOURCE_THIRD_MANIFESTS) \
+		--shard-dir evidence/cases/HistoricalSourceThirdPriorityTargets --output evidence/history-source-third-priority-target-certificates.json
 
 history-cessation-audit:
 	$(PYTHON) -m jplaw.history_cessation --verify --output evidence/history-cessation-boundaries.json

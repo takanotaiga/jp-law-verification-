@@ -3,9 +3,9 @@
   "by_law_type": {
     "Act": {
       "acquisition-failed": 5,
-      "archived": 2580,
+      "archived": 2582,
       "indexed": 3036,
-      "not-acquired": 10217
+      "not-acquired": 10215
     },
     "Act,CabinetOrder": {
       "indexed": 20,
@@ -49,9 +49,9 @@
     },
     "PreviousEnforced": {
       "acquisition-failed": 5,
-      "archived": 2647,
+      "archived": 2649,
       "indexed": 40,
-      "not-acquired": 40748
+      "not-acquired": 40746
     },
     "Repeal": {
       "archived": 4,
@@ -65,9 +65,9 @@
   },
   "counts": {
     "acquisition-failed": 5,
-    "archived": 2654,
+    "archived": 2656,
     "indexed": 10949,
-    "not-acquired": 40821
+    "not-acquired": 40819
   },
   "definition": "Indexed/archived describe local presence; acquisition-failed is a recorded batch failure without a local copy. Integrity verification is separate.",
   "historical_revision_count": 54429,
@@ -82,8 +82,8 @@
   ],
   "law_count": 9585,
   "missing_body_ledger": {
-    "records": 40826,
-    "sha256": "2e959375f714350a1f05f49fb6403a3321683a40817133fbccaba577884e664f"
+    "records": 40824,
+    "sha256": "c8097da0c41d953a19c2044e4498c09ee15305edcd73a2d22941460eea1ed8d0"
   },
   "missing_catalogs": []
 }
