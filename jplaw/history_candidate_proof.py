@@ -1,6 +1,7 @@
 """Certify historical citation targets in the recorded candidate editions."""
 import argparse
 from collections import defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from hashlib import sha256
 import json
@@ -39,7 +40,7 @@ def validate_report(data, report, baseline, checksums, *, witness_nodes=None):
     return prior["references"], changes
 
 
-def generate(data, report, baseline, checksums):
+def generate_statements(data, report, baseline, checksums):
     witness_nodes = {}
     prior, changes = validate_report(data, report, baseline, checksums, witness_nodes=witness_nodes)
     prior_status = {(citation_key(ref["revision"], ref["path"], ref["span"]), target["revision"]): target["status"]
@@ -70,7 +71,41 @@ def generate(data, report, baseline, checksums):
 
     if not bindings:
         raise ValueError("No newly confirmed candidate targets to certify")
+    return statements, bindings
+
+
+def generate(data, report, baseline, checksums):
+    statements, bindings = generate_statements(data, report, baseline, checksums)
     return certificate_module(statements, NAMESPACE), bindings
+
+
+def proof_files(statements, identifiers, lean_output, shard_dir, shard_size):
+    if lean_output is not None:
+        return [(lean_output, certificate_module(statements, NAMESPACE).encode(), identifiers)]
+    return [(shard_dir / f"CandidateTargets{offset // shard_size + 1:04}.lean",
+             certificate_module(statements[offset:offset + shard_size], NAMESPACE).encode(),
+             identifiers[offset:offset + shard_size]) for offset in range(0, len(statements), shard_size)]
+
+
+def check_files(files, *, verify, workers):
+    if verify and any(path.read_bytes() != source for path, source, _ in files):
+        raise ValueError("Existing certificate artifacts differ from rebound evidence")
+    with TemporaryDirectory() as directory:
+        jobs = []
+        for index, (path, source, identifiers) in enumerate(files):
+            if not verify:
+                path = Path(directory) / f"CandidateTargets{index:04}.lean"
+                path.write_bytes(source)
+            jobs.append((path, identifiers))
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            futures = [pool.submit(check, path, identifiers, axiom_free=True, namespace=NAMESPACE)
+                       for path, identifiers in jobs]
+            for (path, identifiers), future in zip(jobs, futures, strict=True):
+                ok, log = future.result()
+                if not ok:
+                    errors = [line for line in log.splitlines() if "does not depend on any axioms" not in line]
+                    detail = "\n".join(errors[-20:]) if errors else "The expected axiom-free declarations differ"
+                    raise SystemExit(f"{path.name} failed kernel replay for {len(identifiers)} declarations\n{detail}")
 
 
 def main():
@@ -79,10 +114,16 @@ def main():
     parser.add_argument("--report", type=Path, required=True)
     parser.add_argument("--baseline", type=Path, required=True)
     parser.add_argument("--manifest", type=Path, action="append", required=True)
-    parser.add_argument("--lean-output", type=Path, required=True)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--lean-output", type=Path)
+    mode.add_argument("--shard-dir", type=Path, help="Store each independently checkable Lean module in this directory")
+    parser.add_argument("--shard-size", type=int, default=512)
+    parser.add_argument("--workers", type=int, choices=range(1, 5), default=2)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--verify", action="store_true", help="Rebind and check the existing certificate artifacts")
     args = parser.parse_args()
+    if args.shard_size < 1:
+        parser.error("The shard size must be positive")
     report_raw = args.report.read_bytes()
     baseline_raw = args.baseline.read_bytes()
     report = json.loads(report_raw)
@@ -92,30 +133,26 @@ def main():
     manifests = sorted(digest(path) for path in args.manifest)
     if sorted(report["manifests"].values()) != manifests:
         raise ValueError("Acquisition manifest hashes differ from the recorded inputs")
-    lean, bindings = generate(args.data, report, json.loads(baseline_raw), manifest_checksums(args.manifest))
-    source = lean.encode()
+    statements, bindings = generate_statements(args.data, report, json.loads(baseline_raw), manifest_checksums(args.manifest))
+    files = proof_files(statements, list(bindings), args.lean_output, args.shard_dir, args.shard_size)
+    file_hashes = ({"certificate_sha256": sha256(files[0][1]).hexdigest()} if args.lean_output else
+                   {"certificate_shards": [{"file": path.name, "sha256": sha256(source).hexdigest(),
+                                            "certificates": len(identifiers)} for path, source, identifiers in files]})
     metadata = json_bytes({"report_sha256": sha256(report_raw).hexdigest(), "baseline_sha256": baseline_sha256,
-                           "acquisition_manifest_sha256": manifests, "certificate_sha256": sha256(source).hexdigest(),
+                           "acquisition_manifest_sha256": manifests, **file_hashes,
                            "certificates": len(bindings), "bindings": bindings,
                            "namespace": NAMESPACE,
                            "predicate_sha256": digest(Path("JPVerify/HistoricalCitation.lean")),
                            "claim_scope": "Recorded historical candidate and address in its archived XML",
                            "legal_applicability": "unverified"})
-    if args.verify:
-        if args.lean_output.read_bytes() != source or args.output.read_bytes() != metadata:
-            raise ValueError("Existing certificate artifacts differ from rebound evidence")
-        ok, log = check(args.lean_output, bindings, axiom_free=True, namespace=NAMESPACE)
-    else:
-        with TemporaryDirectory() as directory:
-            path = Path(directory) / "CandidateTargets.lean"
-            path.write_bytes(source)
-            ok, log = check(path, bindings, axiom_free=True, namespace=NAMESPACE)
-    if not ok:
-        raise SystemExit(log)
+    if args.verify and args.output.read_bytes() != metadata:
+        raise ValueError("Existing certificate manifest differs from rebound evidence")
+    check_files(files, verify=args.verify, workers=args.workers)
     if not args.verify:
-        write_atomic(args.lean_output, source)
+        for path, source, _ in files:
+            write_atomic(path, source)
         write_atomic(args.output, metadata)
-    print(f"Lean checked {len(bindings)} candidate target certificates at trust 0 without axioms")
+    print(f"Lean checked {len(bindings)} candidate target certificates at trust 0 without axioms in {len(files)} modules")
 
 
 if __name__ == "__main__":

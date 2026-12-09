@@ -115,6 +115,10 @@ def main():
                       help="Include only references with newly checked targets, plus full comparison counts")
     mode.add_argument("--summary-only", action="store_true",
                       help="Report comparison counts and source coordinates for targets still missing a body")
+    mode.add_argument("--counts-only", action="store_true",
+                      help="Keep counts and hashes without repeating the source reference rows")
+    mode.add_argument("--nonpresent-only", action="store_true",
+                      help="Retain newly checked citations whose candidate edition did not supply an active address")
     parser.add_argument("--manifest", type=Path, action="append",
                         help="Only read new targets listed in these acquisition manifests and verify their hashes")
     parser.add_argument("--verify-source-spans", action="store_true",
@@ -135,11 +139,19 @@ def main():
     result["date_before"] = args.before.isoformat() if args.before else None
     if args.manifest:
         result["manifests"] = {str(path): sha256(path.read_bytes()).hexdigest() for path in args.manifest}
-    if args.changes_only or args.verify_source_spans:
+    if args.nonpresent_only:
+        changes = []
+        for old, new in zip(prior["references"], result["references"], strict=True):
+            nonpresent = [target for previous, target in zip(old["targets"], new["targets"], strict=True)
+                          if previous["status"] == "body-unavailable"
+                          and target["status"] not in {"body-unavailable", "address-present"}]
+            if nonpresent:
+                changes.append({**new, "new_nonpresent_targets": nonpresent})
+    elif args.changes_only or args.verify_source_spans:
         changes = [new for old, new in zip(prior["references"], result["references"], strict=True)
                    if old["targets"] != new["targets"]]
     if args.verify_source_spans:
-        result["source_span_audit"] = verify_source_spans(args.data, changes)
+        result["source_span_audit"] = verify_source_spans(args.data, changes, explicit_addresses=args.nonpresent_only)
     if args.changes_only:
         result["references"] = changes
         result["partial_references"] = True
@@ -153,6 +165,11 @@ def main():
                     "revision", "source_sha256", "path", "span", "quote", "asof", "address", "law_candidates"
                 )}, "body_unavailable": missing})
         result["body_unavailable"] = unavailable
+    if args.counts_only:
+        result.pop("references")
+    if args.nonpresent_only:
+        result["references"] = changes
+        result["reference_selection"] = "newly-checked-nonpresent-targets"
     encoded = json_bytes(result)
     if args.verify:
         if args.output.read_bytes() != encoded:

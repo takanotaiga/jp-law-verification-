@@ -133,6 +133,8 @@ make history-backlog-audit
 
 この809版の走査を使って未保存の参照先を優先取得した。256版に続き、512版の試行では初回502版と再試行9版を保存し、計767版の独立XML監査で差異はなかった。再試行後も1版はHTTP 404。全履歴台帳の集計時点では54,429版中41,339版が未保存だった。 [256版の監査](evidence/history-source-256-priority-xml-audit.json) · [502版の監査](evidence/history-source-512-priority-xml-audit.json) · [再試行](evidence/history-source-512-retry.json) · [残件台帳のハッシュ](evidence/history-coverage-after-source-priority.json)
 
+追加取得分と別途取得した時点指定の候補を使い、当初未保存だった9,242組を再照合した。9,234組で参照先が存在し、8組では対象条項が見つからなかった。8,856引用で初めて少なくとも1版の参照先を確認した。合計の本文未保存は4,285組。最初の256版の5,345組をLeanで一括検査するとスタック上限に達した。独立して検査できる11ファイルに分け、全件がtrust 0で公理依存ゼロとなり、同じファイルを原XMLから再生成する再検査も通過した。証明が確認するのは記録した候補版での条項の存在である。 [全体の再照合集計](evidence/history-source-priority-target-summary.json) · [対象条項が見つからなかった8組](evidence/history-source-priority-nonpresent.json) · [最初の5,345組の証明台帳](evidence/history-source-256-target-certificates.json)
+
 再試行後に残った住民基本台帳法の1版について、版IDを指定したXML・JSONはともに404004だった。同じ2026年4月1日と5月21日の時点指定APIが返した別の候補版には、地方税法の5引用が指す第33条が存在した。この候補版は版ID指定でも同じ原XMLを取得でき、独立構造監査で差異はなかった。404だった版の本文は未確認。 [公式応答と5引用](evidence/history-source-resident-register-availability.json) · [別候補版の取得記録](evidence/resident-register-date-selected-body.json) · [構造監査](evidence/resident-register-date-selected-xml-audit.json)
 
 先行取得192版を版ID順に読み、本則の有効な引用外の先頭10万文で抽出部分を比較した。事前の法令番号検索を加えると、詳細な文法を適用する文は1,686文になり、該当する1,432引用の本文・文字位置・番号は旧方式と一致した。この部分の処理時間は3.247秒から0.207秒に短縮した。本文の展開と解析、候補版の照合はこの計測に含まない。 [先行取得記録](evidence/history-192-priority-batch.json) · [抽出処理](jplaw/history_crossrefs.py)
@@ -150,6 +152,10 @@ make history-backlog-audit
 地方税法第73条の4第1項第32号が参照する、廃止前の農業機械化促進法第16条第1項第1・3〜5号を原文で特定した。2018年4月1日の廃止版にも4号の本文が残っている。公布文から地方税法の改文を再現すると2018年の施行日版と2024年版に一致した。施行令第37条の9の5も同じ旧法の範囲を指定し、事務所用・宿舎用の不動産を除外する。施行令の3版を照合し、公理依存ゼロのLean証明6件を再検査した。政令の改正文原本と個々の取得事案への適用は未検証。 [本文・委任先・証明](evidence/agricultural-mechanization-repeal.json)
 
 地方税法第34条第7項第1号ロの参照先である廃止直前の簡易生命保険法第3条を公布文から復元した。2007年の廃止版と2017〜2020年の4版の「政府保証」の本文は復元結果と一致した。整備法附則第2条は旧契約の定義に第3条を引用し、附則第16条第1項は施行前に効力を生じた旧契約のために存続する規定から第3条を除く。公理依存ゼロのLean証明3件で原文からの改文と経過措置の範囲を照合した。 `make history-pre-repeal-audit` で両方を再検査できる。 [復元本文と保存条件](evidence/postal-life-insurance-repeal.json) · [公布文](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16320051021102.htm#DA01139)
+
+固定走査で廃止前の法令を明示した106引用すべてについて、その原文を上記の二つの照合済み本文と比較した。54版の原XMLにある簡易生命保険法への54引用と農業機械化促進法への52引用は、対応する照合済み本文と一字ずつ一致した。 `make history-pre-repeal-coverage-audit` で、法令番号と「廃止前の」の原文位置を含めて再検査できる。照合版ごとの個別適用は未検証。 [全文一致と範囲](evidence/history-pre-repeal-coverage.json)
+
+廃止・失効境界を要確認とした残る6引用は、原文で3箇所だった。4引用は地方税法第586条第2項第1号の5の同じ規定で、令和3年法律第19号の改正と2021年4月1日の時点指定XMLが後継法への差替えを示す。2引用は個人情報保護法の同じ旧版にあり、令和3年法律第37号と2022年4月1日の時点指定XMLで、統合後の定義と内部参照を確認した。旧法本文の未保存だった2版は版ID指定で取得し、独立XML監査で差異はなかった。 [6引用と改正文](evidence/history-source-cessation-cases.json) · [追加取得](evidence/history-source-cessation-bodies.json) · [構造監査](evidence/history-source-cessation-xml-audit.json)
 
 この4省令のうち本文が未保存だった3省令の7版を版ID指定で取得した。独立XML解析で全7版に差異はなかった。給与法の時点別再現で保存した1版と合わせ、未保存は42,111版になった。再現は `python -m jplaw.history_text --replay-manifest evidence/history-cessation-predecessors.json --output data/history-cessation-replay.json` と `make history-cessation-audit`。 [取得記録](evidence/history-cessation-predecessors.json) · [独立XML監査](evidence/history-cessation-predecessors-audit.json) · [残件台帳のハッシュ](evidence/history-coverage-after-cessation.json)
 

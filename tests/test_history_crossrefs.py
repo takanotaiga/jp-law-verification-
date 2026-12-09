@@ -5,6 +5,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from jplaw.history_crossrefs import source_witnesses, target_result
+from jplaw.history_candidate_proof import check_files, proof_files
 from jplaw.history_text import read_history_body
 from jplaw.cite import Edition
 
@@ -15,6 +16,19 @@ class HistoricalCrossReferenceTests(unittest.TestCase):
         address = ["16", "1", "1"]
         self.assertEqual(target_result(revision, address, None, None)["status"], "body-unavailable")
         self.assertEqual(target_result(revision, address, Edition([]), "sha")["status"], "main-provision-unavailable")
+
+    def test_independent_lean_modules_require_every_claim(self):
+        identifiers = [digit * 64 for digit in "abc"]
+        statements = [f"theorem cert_{name} : True := True.intro\n#print axioms cert_{name}" for name in identifiers]
+        with TemporaryDirectory() as temporary:
+            shards = proof_files(statements, identifiers, None, Path(temporary), 2)
+            self.assertEqual([ids for _, _, ids in shards], [identifiers[:2], identifiers[2:]])
+            check_files(shards, verify=False, workers=2)
+            path, contents, ids = shards[-1]
+            self.assertIn(ids[0].encode(), contents)
+            corrupt = (path, contents.replace(b": True := True.intro", b": False := True.intro"), ids)
+            with self.assertRaisesRegex(SystemExit, "failed kernel replay"):
+                check_files([shards[0], corrupt], verify=False, workers=2)
 
     @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "requires pinned historical XML")
     def test_resume_checks_bytes_and_restores_a_damaged_receipt(self):

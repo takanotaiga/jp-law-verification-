@@ -1,0 +1,40 @@
+{
+  "comparison": {
+    "after": {
+      "address-absent": 12,
+      "address-present": 21906,
+      "body-unavailable": 4285,
+      "main-provision-unavailable": 35
+    },
+    "before": {
+      "address-absent": 4,
+      "address-present": 12672,
+      "body-unavailable": 13527,
+      "main-provision-unavailable": 35
+    },
+    "changed_pairs": {
+      "body-unavailable -> address-absent": 8,
+      "body-unavailable -> address-present": 9234
+    },
+    "citations": 22124,
+    "citations_newly_present_in_at_least_one_candidate": 8856
+  },
+  "date_before": null,
+  "edition_results": {
+    "address-absent": 12,
+    "address-present": 21906,
+    "body-unavailable": 4285,
+    "main-provision-unavailable": 35
+  },
+  "manifests": {
+    "evidence/history-source-256-priority-batch.json": "d7704a32faec28169ce5afa9561ea0b2d57ea9cb9f7d61d69c911b1c25526354",
+    "evidence/history-source-512-priority-batch.json": "66200ff19ccc05465bfe5fb50045593d28478469e240d4170314c8b208444fb9",
+    "evidence/history-source-512-retry.json": "311103b1d0a921200c1b1e7712537821d0822519417c6c25db70a9bd85403fdd",
+    "evidence/resident-register-date-selected-body.json": "f954505febff2d2fccc9328086299b719066128b3436042d0e7aadbf6c2c568a"
+  },
+  "source_report_sha256": "4b7b886353dfb2627d680f36e8707463b25bf9f537a565360eb931032c190531",
+  "source_span_audit": {
+    "revisions": 684,
+    "spans": 8864
+  }
+}
