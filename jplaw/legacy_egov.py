@@ -126,13 +126,16 @@ class LegacyDocument(HTMLParser):
         if tag == "title":
             self.in_title = True
         elif tag == "div":
-            div = {"class": attrs.get("class"), "anchors": [], "label": [], "text": [], "children": []}
+            div = {"class": attrs.get("class"), "anchors": [], "label": [], "text": [], "children": [], "breaks": []}
             self.divs.append(div)
             if self.stack:
                 self.stack[-1]["children"].append(div)
             self.stack.append(div)
         elif tag == "b":
             self.bold = True
+        elif tag == "br" and self.stack and not self.bold:
+            div = self.stack[-1]
+            div["breaks"].append(len(div["text"]))
         elif tag == "a":
             anchor = attrs.get("name", "")
             if self.stack and anchor:

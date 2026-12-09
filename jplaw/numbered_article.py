@@ -3,7 +3,7 @@ import re
 
 from .audit import independent
 from .cite import NUM, key, number
-from .legacy_location import ITEM, address_fields
+from .legacy_location import IROHA, ITEM, KANJI_ENUMERATOR, address_fields
 
 
 ROOT = "/Law[1]/LawBody[1]/MainProvision[1]"
@@ -12,7 +12,8 @@ ROUTE = re.compile(r"/Paragraph\[\d+\](?:/Item\[\d+\](?:/Subitem\d+\[\d+\])*)?")
 SENTENCE = re.compile(r"(.+)/(Paragraph|Item|Subitem\d+)Sentence\[1\](?:/Column\[(\d+)\])?/Sentence\[(\d+)\]")
 LEGAL_NUMBER = re.compile(r"[1-9]\d*(?:_[1-9]\d*)*")
 PAREN_NUMBER = re.compile(rf"[（(]({NUM})[）)]")
-IROHA = "イロハニホヘトチリヌルヲワカヨタレソツネナラムウヰノオクヤマケフコエテアサキユメミシヱヒモセス"
+PAREN_KANJI_NUMBER = re.compile(rf"[（(]({KANJI_ENUMERATOR})[）)]")
+LEGACY_SUBITEM_DEPTH = {"para1": 3, "para2": 4, "para3": 5}
 
 
 def check_order(units):
@@ -28,6 +29,7 @@ def archive_article(projection, article):
     if projection["status"] != "observed":
         raise ValueError("The legal article is missing from the legacy display")
     result = []
+    active = {}
 
     def visit(row, prefix):
         depth = len(prefix)
@@ -52,25 +54,31 @@ def archive_article(projection, article):
                 raise ValueError("Legacy article has an unexpected paragraph or item class")
         else:
             label = row["label"]
-            match = PAREN_NUMBER.fullmatch(label)
-            if not anchors and row["class"] == "para1" and len(label) == 1 and label in IROHA:
+            level = row["class"]
+            if not anchors and level == "para1" and len(label) == 1 and label in IROHA:
                 suffix = IROHA.index(label) + 1
-            elif not anchors and row["class"] == "para2" and match:
+            elif not anchors and level == "para2" and (match := PAREN_NUMBER.fullmatch(label)):
+                suffix = int(number(match[1]))
+            elif not anchors and level == "para3" and (match := PAREN_KANJI_NUMBER.fullmatch(label)):
                 suffix = int(number(match[1]))
             else:
                 raise ValueError("Unsupported printed legacy subitem label")
-            address = [*prefix, str(suffix)]
+            depth = LEGACY_SUBITEM_DEPTH[level]
+            parent = active.get(depth - 1)
+            if not parent or len(prefix) >= depth or parent[:len(prefix)] != prefix:
+                raise ValueError("A legacy subitem has no preceding parent at its printed level")
+            address = [*parent, str(suffix)]
         if not all(LEGAL_NUMBER.fullmatch(part) for part in address):
             raise ValueError("Invalid legacy legal number")
         result.append({"address": address, "label": row["label"], "anchors": anchors, "original": row["text"],
                        "text": row["text"].replace("\r", "").replace("\n", "")})
-        kana_parent = None
+        # Retired e-Gov sometimes flattens several printed indentation levels
+        # into siblings. Only preceding ancestors in the current branch apply.
+        active[len(address)] = address
+        for obsolete in tuple(level for level in active if level > len(address)):
+            del active[obsolete]
         for child in row["children"]:
-            # The HTML can render para2 as a sibling of the most recent para1.
-            # Its visual level still places it within that kana subitem.
-            visit(child, kana_parent if child["class"] == "para2" and kana_parent else address)
-            if child["class"] == "para1":
-                kana_parent = [*address, str(IROHA.index(child["label"]) + 1)]
+            visit(child, address)
 
     for row in projection["units"]:
         visit(row, [])

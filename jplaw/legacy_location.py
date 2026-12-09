@@ -11,6 +11,9 @@ HEADING = re.compile(r"<body[^>]*>\s*<b>\s*([^<]+?)\s*<br\s*/?>\s*[（(]([^<]+?)
 ARTICLE = re.compile(rf"第({NUM})条((?:の{NUM})*)")
 ITEM = re.compile(rf"({NUM})((?:の{NUM})*)")
 PARAGRAPH = re.compile(rf"○?({NUM})")
+IROHA = "イロハニホヘトチリヌルヲワカヨタレソツネナラムウヰノオクヤマケフコエテアサキユメミシヱヒモセス"
+KANJI_ENUMERATOR = r"[〇零一二三四五六七八九十百千万億]+"
+INLINE_SUBITEM = re.compile(rf"([{IROHA}]|[（(][0-9０-９]+[）)]|[（(]{KANJI_ENUMERATOR}[）)])　(.+)", re.S)
 
 
 def statute_path(law):
@@ -43,12 +46,36 @@ def printed_label(div):
     return "".join(div["label"]).strip()
 
 
-def text_tree(div):
-    return {"class": div["class"], "label": printed_label(div), "text": own_text(div), "anchors": div["anchors"],
-            "children": [text_tree(child) for child in div["children"]]}
+def inline_tree(div):
+    if div["class"] != "number" or div["children"] or not div["breaks"]:
+        return None
+    chunks = div["text"]
+    bounds = [0, *div["breaks"], len(chunks)]
+    lines = ["".join(chunks[a:b]).strip() for a, b in zip(bounds, bounds[1:])]
+    if not lines[1].startswith("イ　"):
+        return None
+    children = []
+    for line in lines[1:]:
+        parsed = INLINE_SUBITEM.fullmatch(line)
+        if not parsed:
+            raise ValueError("A line-broken legacy item has an unsupported enumerator")
+        label, text = parsed.groups()
+        level = "para1" if label in IROHA else "para2" if label[1:-1].isdecimal() else "para3"
+        children.append({"class": level, "label": label, "text": text, "anchors": [], "children": []})
+    return lines[0], children
 
 
-def locate(document, address):
+def text_tree(div, *, inline_subitems):
+    if inline_subitems and (inline := inline_tree(div)):
+        text, children = inline
+    else:
+        text = own_text(div)
+        children = [text_tree(child, inline_subitems=inline_subitems) for child in div["children"]]
+    return {"class": div["class"], "label": printed_label(div), "text": text, "anchors": div["anchors"],
+            "children": children}
+
+
+def locate(document, address, *, inline_subitems=False):
     article, paragraph, item = address
     labels = [div for div in document.divs if div["class"] == "item" and
               (heading := ARTICLE.fullmatch(printed_label(div))) and key(*heading.groups()) == article]
@@ -79,13 +106,14 @@ def locate(document, address):
             [int(n) for n, _ in series] != sorted({int(n) for n, _ in series})):
         return {"status": "ambiguous-paragraph-order"}
     if not paragraph:
-        return {"status": "observed", "article_anchor": first[0], "units": [text_tree(div) for _, div in series]}
+        return {"status": "observed", "article_anchor": first[0],
+                "units": [text_tree(div, inline_subitems=inline_subitems) for _, div in series]}
     paragraphs = [div for n, div in series if n == paragraph]
     if len(paragraphs) != 1:
         return {"status": "paragraph-anchor-absent"}
     parent = paragraphs[0]
     if not item:
-        return {"status": "observed", "article_anchor": first[0], "units": [text_tree(parent)]}
+        return {"status": "observed", "article_anchor": first[0], "units": [text_tree(parent, inline_subitems=inline_subitems)]}
     found = []
     for div in parent["children"]:
         if div["class"] != "number":
@@ -99,10 +127,10 @@ def locate(document, address):
             found.append(div)
     if len(found) != 1:
         return {"status": "item-anchor-absent" if not found else "ambiguous-item"}
-    return {"status": "observed", "article_anchor": first[0], "units": [text_tree(found[0])]}
+    return {"status": "observed", "article_anchor": first[0], "units": [text_tree(found[0], inline_subitems=inline_subitems)]}
 
 
-def project(raw, authority, address):
+def project(raw, authority, address, *, inline_subitems=False):
     try:
         markup = raw.decode("cp932")
     except UnicodeDecodeError:
@@ -124,7 +152,7 @@ def project(raw, authority, address):
         return {"status": "ambiguous-latest-amendment-label"}
     pending = [{"printed": "".join(terms).strip(), "law_number": law_number_key("".join(terms).strip()), "href": href}
                for href, terms in document.miseko.items()]
-    return {**locate(document, address), "printed_title": title, "printed_number": printed_number,
+    return {**locate(document, address, inline_subitems=inline_subitems), "printed_title": title, "printed_number": printed_number,
             "html_title": "".join(document.title).strip(), "latest_amendment": amendments[0],
             "printed_uncommenced": pending}
 
