@@ -13,7 +13,8 @@ from pathlib import Path
 import re
 import sqlite3
 
-from .cite import EDITION_CUE, LAW_ONLY, Citation, Edition, Titles, citations, normalized_law_number
+from .cite import (CURRENT_GRAMMAR, EDITION_CUE, LAW_ONLY, LEGACY_GRAMMAR, Citation, Edition, Titles,
+                   citations, normalized_law_number)
 from .history_lookup import cessation_at, date_candidates
 from .history_refs import CONTEXT_CUE
 from .history_text import archived_revision_ids, manifest_checksums, read_history_body
@@ -33,7 +34,7 @@ def explicit_pre_cessation(text, start):
     return None
 
 
-def source_witnesses(root, revision, checksum, cache, extractor):
+def source_witnesses(root, revision, checksum, cache, extractor, grammar=CURRENT_GRAMMAR):
     body = read_history_body(root, revision)
     if body is None:
         raise ValueError(f"Missing archived body: {revision}")
@@ -54,7 +55,7 @@ def source_witnesses(root, revision, checksum, cache, extractor):
     for _, locator, _, scope, _, _, _, active, quoted, text in sentences:
         # A number accepted by the empty title registry must occur in the source.
         if active and not quoted and scope == MAIN_SCOPE and LAW_ONLY.search(text):
-            witnesses.extend((locator, text, cite) for cite in citations(text, titles)
+            witnesses.extend((locator, text, cite) for cite in citations(text, titles, grammar=grammar)
                              if LAW_ONLY.fullmatch(cite.law) and cite.article and not cite.relative and not cite.supplement)
     if receipt:
         encoded = [(locator, text, asdict(cite)) for locator, text, cite in witnesses]
@@ -63,18 +64,18 @@ def source_witnesses(root, revision, checksum, cache, extractor):
     return witnesses, False
 
 
-def iter_source_witnesses(root, expected, cache, extractor, workers):
+def iter_source_witnesses(root, expected, cache, extractor, workers, grammar=CURRENT_GRAMMAR):
     revisions = iter(sorted(expected.items()))
     if workers == 1:
         for revision, checksum in revisions:
-            yield revision, checksum, *source_witnesses(root, revision, checksum, cache, extractor)
+            yield revision, checksum, *source_witnesses(root, revision, checksum, cache, extractor, grammar)
         return
 
     # Keep only a bounded set of projections in memory and emit catalogue order.
     with ProcessPoolExecutor(max_workers=workers, mp_context=get_context("spawn")) as pool:
         pending = deque()
         for revision, checksum in revisions:
-            pending.append((revision, checksum, pool.submit(source_witnesses, root, revision, checksum, cache, extractor)))
+            pending.append((revision, checksum, pool.submit(source_witnesses, root, revision, checksum, cache, extractor, grammar)))
             if len(pending) >= workers * 2:
                 earliest, expected_hash, future = pending.popleft()
                 yield earliest, expected_hash, *future.result()
@@ -136,7 +137,7 @@ def target_observations(db, root, indexed, revision, addresses, cache, projector
 
 
 def evaluate(db, root, manifests, *, source_cache=None, source_workers=1, target_cache=None,
-             target_checksums=None, metrics=None, progress=None):
+             target_checksums=None, grammar=CURRENT_GRAMMAR, metrics=None, progress=None):
     numbers = defaultdict(set)
     for law, number in db.execute("SELECT DISTINCT law,number FROM revision WHERE number<>''"):
         numbers[normalized_law_number(number)].add(law)
@@ -163,14 +164,14 @@ def evaluate(db, root, manifests, *, source_cache=None, source_workers=1, target
         return candidates, cessation_at(catalog, day, candidates)
 
     dependencies = [digest(Path(__file__).with_name(module)) for module in ("cite.py", "history_text.py", "index.py", "source.py")]
-    extractor = sha256(json_bytes([MAIN_SCOPE, getsource(source_witnesses), *dependencies])).hexdigest() if source_cache else None
+    extractor = sha256(json_bytes([MAIN_SCOPE, grammar, getsource(source_witnesses), *dependencies])).hexdigest() if source_cache else None
     projector = None
     if target_cache:
         index_context = [list(row) for row in db.execute("SELECT key,value FROM run_metadata ORDER BY key")]
         inputs = [getsource(target_edition), getsource(target_result), getsource(target_observations), index_context, *dependencies]
         projector = sha256(json_bytes(inputs)).hexdigest()
     rows, pending, reused = [], defaultdict(list), 0
-    projections = iter_source_witnesses(root, expected, source_cache, extractor, source_workers)
+    projections = iter_source_witnesses(root, expected, source_cache, extractor, source_workers, grammar)
     for position, (revision, checksum, witnesses, reused_source) in enumerate(projections, 1):
         source_law = revision.split("_", 1)[0]
         reused += int(reused_source)
@@ -287,6 +288,8 @@ def main():
     parser.add_argument("--target-manifest", type=Path, action="append",
                         help="Use only these archived candidate bodies, in addition to the baseline index")
     parser.add_argument("--baseline", type=Path, help="Compare with an earlier report of the same citation set")
+    parser.add_argument("--grammar", choices=(CURRENT_GRAMMAR, LEGACY_GRAMMAR), default=CURRENT_GRAMMAR,
+                        help="Use the original grammar only when replaying an earlier scan")
     args = parser.parse_args()
     if args.source_cache and args.target_cache and args.source_cache.resolve() == args.target_cache.resolve():
         parser.error("Use distinct paths for source and target checkpoints")
@@ -295,7 +298,7 @@ def main():
         db.execute("BEGIN")
         report = evaluate(db, args.data, args.manifest, source_cache=args.source_cache, source_workers=args.source_workers,
                           target_cache=args.target_cache,
-                          target_checksums=pinned,
+                          target_checksums=pinned, grammar=args.grammar,
                           progress=lambda message: print(message, flush=True))
     if args.baseline:
         report["comparison"] = compare_reports(json.loads(args.baseline.read_bytes()), report)

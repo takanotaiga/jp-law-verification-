@@ -1,0 +1,756 @@
+{
+  "asof": "2026-12-08",
+  "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "current": {
+    "authenticated_controls": [
+      {
+        "lawful_target": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[41]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        "revision": "426M6000000A005_20260626_508M60004008019",
+        "source_sha256": "68a94954f81a7b01eb0c9402f6cf4398a6dfd9ee0295850d34d03c120cb05d19",
+        "source_text": "建築士法第五条の二第一項（同法第十条の十九第一項の規定により読み替えて適用する場合を含む。）若しくは第二項の一級建築士の住所等の届出の受理、その届出に係る事実についての審査又はその届出に対する応答に関する事務",
+        "unchanged_parse": {
+          "article": "5_2",
+          "law": "建築士法",
+          "paragraph": "1",
+          "quote": "建築士法第五条の二第一項",
+          "span": [
+            0,
+            12
+          ]
+        }
+      },
+      {
+        "lawful_target": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[42]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        "revision": "426M6000000A005_20260626_508M60004008019",
+        "source_sha256": "68a94954f81a7b01eb0c9402f6cf4398a6dfd9ee0295850d34d03c120cb05d19",
+        "source_text": "建築士法第五条の二第一項（同法第十条の二十一第一項の規定により読み替えて適用する場合を含む。）若しくは第二項の二級建築士若しくは木造建築士の住所等の届出の受理、その届出に係る事実についての審査又はその届出に対する応答に関する事務",
+        "unchanged_parse": {
+          "article": "5_2",
+          "law": "建築士法",
+          "paragraph": "1",
+          "quote": "建築士法第五条の二第一項",
+          "span": [
+            0,
+            12
+          ]
+        }
+      },
+      {
+        "lawful_target": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[7]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[260]/Item[5]/ItemSentence[1]/Sentence[1]",
+        "revision": "414M60000008013_20260614_508M60000008075",
+        "source_sha256": "e13fb32ce7c5d8da310b4dd2c491e5696e6f1720698146b8d9e73c5c9c404eeb",
+        "source_text": "建築士法第八条の二の届出の受理又はその届出に係る事実についての審査",
+        "unchanged_parse": {
+          "article": "8_2",
+          "law": "建築士法",
+          "paragraph": "",
+          "quote": "建築士法第八条の二",
+          "span": [
+            0,
+            9
+          ]
+        }
+      },
+      {
+        "lawful_target": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[7]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[54]/Paragraph[1]/Item[3]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "revision": "506M60004008009_20260626_508M60004008019",
+        "source_sha256": "273f314dc125f9921aee697e62f91a173b16c53670f7bc5e5b2632b2dc250e6e",
+        "source_text": "建築士法第八条の二（第一号に限る。）の一級建築士の死亡の届出に係る事実についての審査に関する事務",
+        "unchanged_parse": {
+          "article": "8_2",
+          "law": "建築士法",
+          "paragraph": "",
+          "quote": "建築士法第八条の二",
+          "span": [
+            0,
+            9
+          ]
+        }
+      }
+    ],
+    "counts_by_following_token": {
+      "分の": 1,
+      "歳": 2,
+      "級": 2,
+      "部": 20
+    },
+    "observations": [
+      {
+        "existing_article": "285_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[7]/Section[2]/Subsection[2]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "第二百八十五条の一部",
+        "revision": "322AC0000000067_20261203_508AC0000000027",
+        "source_text": "一部事務組合の管理者（第二百八十七条の三第二項の規定により管理者に代えて理事会を置く第二百八十五条の一部事務組合にあつては、理事会）又は広域連合の長（第二百九十一条の十三において準用する第二百八十七条の三第二項の規定により長に代えて理事会を置く広域連合にあつては、理事会）に係る第百五十条第一項又は第二項の方針及びこれに基づき整備する体制については、これらの者を市町村長（第二百五十二条の十九第一項に規定する指定都市の市長を除く。）とみなして、第百五十条第二項から第九項までの規定を準用する。",
+        "span": [
+          42,
+          52
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "285_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[3]/Section[2]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "第二百八十五条の一部",
+        "revision": "322AC0000000067_20261203_508AC0000000027",
+        "source_text": "一部事務組合の議会の議員又は管理者（第二百八十七条の三第二項の規定により管理者に代えて理事会を置く第二百八十五条の一部事務組合にあつては、理事）その他の職員は、第九十二条第二項、第百四十一条第二項及び第百九十六条第三項（これらの規定を適用し又は準用する場合を含む。）の規定にかかわらず、当該一部事務組合の構成団体の議会の議員又は長その他の職員と兼ねることができる。",
+        "span": [
+          49,
+          59
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "285_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[3]/Section[2]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "第二百八十五条の一部",
+        "revision": "322AC0000000067_20261203_508AC0000000027",
+        "source_text": "第二百八十五条の一部事務組合の規約には、その議会の議決すべき事件のうち当該一部事務組合を組織する市町村又は特別区の一部に係るものその他特別の必要があるものの議決の方法について特別の規定を設けることができる。",
+        "span": [
+          0,
+          10
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "285_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[3]/Section[2]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "第二百八十五条の一部",
+        "revision": "322AC0000000067_20261203_508AC0000000027",
+        "source_text": "第二百八十五条の一部事務組合には、当該一部事務組合の規約で定めるところにより、管理者に代えて、理事をもつて組織する理事会を置くことができる。",
+        "span": [
+          0,
+          10
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "285_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[3]/Section[2]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "第二百八十五条の一部",
+        "revision": "322AC0000000067_20261203_508AC0000000027",
+        "source_text": "一部事務組合の管理者（前条第二項の規定により管理者に代えて理事会を置く第二百八十五条の一部事務組合にあつては、理事会。第二百九十一条第一項及び第二項において同じ。）は、当該一部事務組合の議会の議決すべき事件のうち政令で定める重要なものについて当該議会の議決を求めようとするときは、あらかじめ、これを当該一部事務組合の構成団体の長に通知しなければならない。",
+        "span": [
+          35,
+          45
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "285_1",
+        "following_word_start": "部",
+        "in_text_quotation": true,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[3]/Section[3]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "quote": "第二百八十五条の一部",
+        "revision": "322AC0000000067_20261203_508AC0000000027",
+        "source_text": "この場合において、第二百八十七条の三第二項中「第二百八十五条の一部事務組合」とあるのは「広域連合」と、第二百八十九条中「第二百八十六条、第二百八十六条の二又は前条」とあるのは「第二百九十一条の三第一項、第三項若しくは第四項又は第二百九十一条の十第一項」と読み替えるものとする。",
+        "span": [
+          23,
+          33
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "285_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "第二百八十五条の一部",
+        "revision": "325AC0000000144_20261001_507AC0000000087",
+        "source_text": "町村が一部事務組合又は広域連合を設けて福祉事務所を設置した場合には、この法律の適用については、その一部事務組合又は広域連合を福祉事務所を設置する町村とみなし、その一部事務組合の管理者（地方自治法（昭和二十二年法律第六十七号）第二百八十七条の三第二項の規定により管理者に代えて理事会を置く同法第二百八十五条の一部事務組合にあつては、理事会）又は広域連合の長（同法第二百九十一条の十三において準用する同法第二百八十七条の三第二項の規定により長に代えて理事会を置く広域連合にあつては、理事会）を福祉事務所を管理する町村長とみなす。",
+        "span": [
+          145,
+          155
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "285_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[18]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "第二百八十五条の一部",
+        "revision": "325CO0000000148_20261001_508CO0000000274",
+        "source_text": "町村が一部事務組合又は広域連合を設けて福祉事務所を設置した場合には、この政令の適用については、その一部事務組合又は広域連合を福祉事務所を設置する町村とみなし、その一部事務組合の管理者（地方自治法第二百八十七条の三第二項の規定により管理者に代えて理事会を置く同法第二百八十五条の一部事務組合にあつては、理事会）又は広域連合の長（同法第二百九十一条の十三において準用する同法第二百八十七条の三第二項の規定により長に代えて理事会を置く広域連合にあつては、理事会）を福祉事務所を管理する町村長とみなす。",
+        "span": [
+          130,
+          140
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "20_7_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/SupplProvision[22]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "quote": "第二十条の七の一部",
+        "revision": "329AC0000000164_20260703_508AC0000000053",
+        "source_text": "ただし、第一条中防衛庁設置法第十四条の二の改正規定、同法第三十一条の改正規定（防衛医科大学校に係る部分に限る。）、同法第三十三条の次に二条を加える改正規定及び同法第三十八条の改正規定並びに第二条中自衛隊法第三十三条及び第四十八条第一項の改正規定、同法第六十四条の次に一条を加える改正規定並びに同法第九十八条の次に一条を加える改正規定は、公布の日から起算して六月をこえない範囲内において政令で定める日から、第二条中自衛隊法第二十条の改正規定、同法第二十条の七の一部を改め、同条を同法第二十条の八とし、同法第二十条の六を同法第二十条の七とし、同法第二十条の五を同法第二十条の六とし、同法第二十条の四の次に一条を加える改正規定、同法第二十一条第一項の改正規定及び同法別表第三の改正規定（南西航空混成団に係る部分に限る。）は、昭和四十八年七月一日から施行する。",
+        "span": [
+          222,
+          231
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "20_7_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/SupplProvision[36]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "quote": "第二十条の七の一部",
+        "revision": "329AC0000000165_20261001_507AC0000000044",
+        "source_text": "ただし、第一条中防衛庁設置法第十四条の二の改正規定、同法第三十一条の改正規定（防衛医科大学校に係る部分に限る。）、同法第三十三条の次に二条を加える改正規定及び同法第三十八条の改正規定並びに第二条中自衛隊法第三十三条及び第四十八条第一項の改正規定、同法第六十四条の次に一条を加える改正規定並びに同法第九十八条の次に一条を加える改正規定は、公布の日から起算して六月をこえない範囲内において政令で定める日から、第二条中自衛隊法第二十条の改正規定、同法第二十条の七の一部を改め、同条を同法第二十条の八とし、同法第二十条の六を同法第二十条の七とし、同法第二十条の五を同法第二十条の六とし、同法第二十条の四の次に一条を加える改正規定、同法第二十一条第一項の改正規定及び同法別表第三の改正規定（南西航空混成団に係る部分に限る。）は、昭和四十八年七月一日から施行する。",
+        "span": [
+          222,
+          231
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "285_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[5]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "第二百八十五条の一部",
+        "revision": "331AC0000000162_20260401_507AC0000000068",
+        "source_text": "第二十一条に規定する事務の一部を処理する組合のうち、第二十三条第一項の条例の定めるところにより、その処理する第二十一条に規定する事務の全てをその管理者（地方自治法第二百八十七条の三第二項の規定により管理者に代えて理事会を置く同法第二百八十五条の一部事務組合にあつては、理事会）又は長（同法第二百九十一条の十三において準用する同法第二百八十七条の三第二項の規定により長に代えて理事会を置く広域連合にあつては、理事会。第八項及び第十項において同じ。）が管理し、及び執行するものとしたものには、教育委員会を置かない。",
+        "span": [
+          114,
+          124
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "7_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/SupplProvision[34]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "quote": "第七条の一部",
+        "revision": "335M50000002060_20260901_506M60000002067",
+        "source_text": "目次の改正規定、第七条の一部を改め、第七条の三を第七条の五とし、第七条の二を第七条の四とし、第七条の次に二条を加える改正規定、別記様式第二の次に一様式を加える改正規定、別記様式第三の改正規定及び同様式の次に一様式を加える改正規定",
+        "span": [
+          8,
+          14
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "285_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "第二百八十五条の一部",
+        "revision": "336AC0000000238_20250601_504AC0000000068",
+        "source_text": "町村が一部事務組合又は広域連合を設けて福祉事務所を設置した場合には、この法律の規定の適用については、その一部事務組合又は広域連合を福祉事務所を設置する町村とみなし、その一部事務組合の管理者（地方自治法第二百八十七条の三第二項の規定により管理者に代えて理事会を置く同法第二百八十五条の一部事務組合にあつては、理事会）又は広域連合の長（同法第二百九十一条の十三において準用する同法第二百八十七条の三第二項の規定により長に代えて理事会を置く広域連合にあつては、理事会）を福祉事務所を管理する町村長とみなす。",
+        "span": [
+          133,
+          143
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "285_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[7]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "第二百八十五条の一部",
+        "revision": "339AC0000000134_20250601_504AC0000000068",
+        "source_text": "町村が一部事務組合又は広域連合を設けて福祉事務所を設置した場合には、この法律の規定の適用については、その一部事務組合又は広域連合を福祉事務所を設置する町村とみなし、その一部事務組合の管理者（地方自治法第二百八十七条の三第二項の規定により管理者に代えて理事会を置く同法第二百八十五条の一部事務組合にあつては、理事会）又は広域連合の長（同法第二百九十一条の十三において準用する同法第二百八十七条の三第二項の規定により長に代えて理事会を置く広域連合にあつては、理事会）を福祉事務所を管理する町村長とみなす。",
+        "span": [
+          133,
+          143
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "20_2_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/SupplProvision[29]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "quote": "第二十条の二の一部",
+        "revision": "360M50400000001_20260812_508M60400000017",
+        "source_text": "ただし、第一条中風俗営業等の規制及び業務の適正化等に関する法律施行規則第八条に一項を加える改正規定、同規則第九条第二項の改正規定、同規則第十八条の見出しの一部を改め、同条第二項の次に二項を加える改正規定、同規則第二十条の二の一部を改め、同条に二号を加える改正規定、同規則第三十一条に一号を加える改正規定、同規則第三十三条第四項の一部を改め、同項に三号を加える改正規定、同規則第三十四条第二項及び第三項の一部を改め、同条第四項を削る改正規定、同規則第四十四条第二項の一部を改め、同項を同条第三項とし、同条第一項の次に一項を加える改正規定、同規則第四十七条の次に二条を加える改正規定、同規則別記様式第二号の次に一様式を加える改正規定、同規則別記様式第三号の次に一様式を加える改正規定、同規則別記様式第十一号の改正規定、同規則別記様式第十二号の一部を改め、同様式の次に一様式を加える改正規定、同規則別記様式第十三号の改正規定並びに同規則別記様式第十七号の次に二様式を加える改正規定は、平成十四年七月一日から施行する。",
+        "span": [
+          105,
+          114
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "285_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[16]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "第二百八十五条の一部",
+        "revision": "363CO0000000360_20261101_507CO0000000125",
+        "source_text": "地方自治法（昭和二十二年法律第六十七号）第二百八十五条（相互に関連する事務の共同処理）の一部事務組合が特別会計を設けて次に掲げる事業以外の事業を行う場合において、当該一部事務組合が、同法第二百八十七条の三第一項（第二百八十五条の一部事務組合に関する特則）の規定に基づき、その規約において当該事業に係る事件の議決の方法について特別の規定を設けたときは、当該事業に係る法第六十条の規定の適用については、当該事業は、同条第一項本文の一般会計に係る業務として行う事業とみなす。",
+        "span": [
+          106,
+          116
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "285_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "第二百八十五条の一部",
+        "revision": "404AC0000000076_20250601_504AC0000000068",
+        "source_text": "都道府県は、第六条第七項の規定による同意を得た基本計画（前条第一項の規定による変更の同意を得たときは、その変更後のもの。以下「同意基本計画」という。）の達成に資するため、当該都道府県と一部事務組合又は広域連合との協議により規約を定め、都道府県の事務の一部を、当該一部事務組合又は広域連合に委託して、当該一部事務組合の管理者（地方自治法第二百八十七条の三第二項の規定により管理者に代えて理事会を置く同法第二百八十五条の一部事務組合にあっては、理事会。以下同じ。）又は広域連合の長（同法第二百九十一条の十三において準用する同法第二百八十七条の三第二項の規定により長に代えて理事会を置く広域連合にあっては、理事会。以下同じ。）に管理させ、及び執行させることができる。",
+        "span": [
+          200,
+          210
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "19_100",
+        "following_word_start": "分の",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[37]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "第十九条の百分の",
+        "revision": "415M60000080051_20260807_508M60000080028",
+        "source_text": "法第十九条の百分の十五を超えない範囲内において文部科学省令で定める金額は、毎事業年度の発売金額の総額（以下「発売総額」という。）をそれぞれ次の表の上欄に掲げる金額に区分して、それぞれの金額に同表の下欄に掲げる率を乗じて得た金額を合計した金額（第四項において「通常限度額」という。）とする。",
+        "span": [
+          1,
+          9
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "285_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[7]/Paragraph[4]/Item[2]/ItemSentence[1]/Sentence[1]",
+        "quote": "第二百八十五条の一部",
+        "revision": "416AC0000000059_20260924_506AC0000000065",
+        "source_text": "次条第二項の規定により通知を受けた日の翌日から起算して三十日を経過する日（その日が市町村の合併の日以後の日である場合にあっては、当該市町村の合併の日の前日）又は市町村の合併の日から起算して三十日前の日のうちいずれか遅い日までに当該一部事務組合又は当該広域連合を組織する地方公共団体から当該一部事務組合の管理者（地方自治法第二百八十七条の三第二項の規定により管理者に代えて理事会を置く同法第二百八十五条の一部事務組合にあっては、理事会。次項及び次条において同じ。）又は当該広域連合の長（同法第二百九十一条の十三において準用する同法第二百八十七条の三第二項の規定により長に代えて理事会を置く広域連合にあっては、理事会。次項及び次条において同じ。）に第一項の規定の適用について異議の申出があった場合",
+        "span": [
+          193,
+          203
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "285_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]/Article[14]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "第二百八十五条の一部",
+        "revision": "426M60000008085_20261015_508M60004008021",
+        "source_text": "都道府県知事、市町村長、一部事務組合の管理者（地方自治法（昭和二十二年法律第六十七号）第二百八十七条の三第二項の規定により管理者に代えて理事会を置く同法第二百八十五条の一部事務組合にあっては、理事会。次項において同じ。）若しくは広域連合の長（同法第二百九十一条の十三において準用する同法第二百八十七条の三第二項の規定により長に代えて理事会を置く広域連合にあっては、理事会。次項において同じ。）又は被災者生活再建支援法（平成十年法律第六十六号）第六条第一項に基づき内閣総理大臣が指定した被災者生活再建支援法人（次項及び次条第一項において「支援法人」という。）は、機構に、次に掲げる事務に係る法第二十三条第一項に規定する電子計算機及び法第二条第十五項に規定する電気通信回線の一部の設置及び管理に関する事務（以下「利用特定個人情報の提供の求め等に係る電子計算機の設置等関連事務」という。）を行わせることができる。",
+        "span": [
+          76,
+          86
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "bounded_proposal": {
+          "article": "8_2",
+          "following_occupational_grade": "一級建築士",
+          "quote": "建築士法第八条の二",
+          "span": [
+            0,
+            9
+          ]
+        },
+        "existing_article": "8_2_1",
+        "existing_parse": {
+          "article": "8_2_1",
+          "law": "建築士法",
+          "paragraph": "",
+          "quote": "建築士法第八条の二の一",
+          "span": [
+            0,
+            11
+          ]
+        },
+        "following_word_start": "級",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[41]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+        "quote": "第八条の二の一級",
+        "revision": "426M6000000A005_20260626_508M60004008019",
+        "source_article": "15_3",
+        "source_text": "建築士法第八条の二の一級建築士の死亡等の届出の受理、その届出に係る事実についての審査又はその届出に対する応答に関する事務",
+        "span": [
+          4,
+          12
+        ],
+        "status": "confirmed-architect-grade-token-boundary"
+      },
+      {
+        "bounded_proposal": {
+          "article": "8_2",
+          "following_occupational_grade": "二級建築士",
+          "quote": "建築士法第八条の二",
+          "span": [
+            0,
+            9
+          ]
+        },
+        "existing_article": "8_2_2",
+        "existing_parse": {
+          "article": "8_2_2",
+          "law": "建築士法",
+          "paragraph": "",
+          "quote": "建築士法第八条の二の二",
+          "span": [
+            0,
+            11
+          ]
+        },
+        "following_word_start": "級",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[42]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+        "quote": "第八条の二の二級",
+        "revision": "426M6000000A005_20260626_508M60004008019",
+        "source_article": "15_4",
+        "source_text": "建築士法第八条の二の二級建築士若しくは木造建築士の死亡等の届出の受理、その届出に係る事実についての審査又はその届出に対する応答に関する事務",
+        "span": [
+          4,
+          12
+        ],
+        "status": "confirmed-architect-grade-token-boundary"
+      },
+      {
+        "existing_article": "41_70",
+        "following_word_start": "歳",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "第四十一条の七十歳",
+        "revision": "427M60000100135_20251001_507M60000100092",
+        "source_text": "被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律（平成二十四年法律第六十三号。以下「平成二十四年一元化法」という。）附則第九十四条の規定による改正前の国民年金法等の一部を改正する法律（平成十六年法律第百四号。以下この条において「平成二十四年一元化法改正前の平成十六年改正法」という。）附則第四十一条の規定により厚生年金保険法（昭和二十九年法律第百十五号）第二十七条に規定する事業主が厚生労働大臣に届け出ることを要しないものとされた平成二十四年一元化法改正前の平成十六年改正法附則第四十一条の七十歳以上の使用される者について、厚生年金保険法施行規則（昭和二十九年厚生省令第三十七号）第十五条の二の規定を準用する。",
+        "span": [
+          251,
+          260
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "41_70",
+        "following_word_start": "歳",
+        "in_text_quotation": true,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "quote": "第四十一条の七十歳",
+        "revision": "427M60000100135_20251001_507M60000100092",
+        "source_text": "この場合において、同条中「当該事実があつた日から五日以内（法第六条第一項第三号に規定する船舶に使用される七十歳以上の使用される者（以下「船員たる七十歳以上の使用される者」という。）に係る届出にあつては、十日以内。第十九条の五第四項及び第二十二条の二において同じ。）に」とあるのは「平成二十四年一元化法の施行の日以後速やかに」と、「事項」とあるのは「事項及び平成二十四年一元化法附則第九十四条の規定による改正前の国民年金法等の一部を改正する法律（平成十六年法律第百四号。以下この条において「平成二十四年一元化法改正前の平成十六年改正法」という。）附則四十一条の規定により法第二十七条に規定する事業主が厚生労働大臣に届け出ることを要しないものとされた平成二十四年一元化法改正前の平成十六年改正法附則第四十一条の七十歳以上の使用される者に係る届出である旨」と読み替えるものとする。",
+        "span": [
+          347,
+          356
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      },
+      {
+        "existing_article": "13_3_1",
+        "following_word_start": "部",
+        "in_text_quotation": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[8]/ItemSentence[1]/Sentence[1]",
+        "quote": "第十三条の三の一部",
+        "revision": "508M60000002026_20260401_000000000000000",
+        "source_text": "児童扶養手当法第十三条の三の一部支給停止に係る機能を備えること。",
+        "span": [
+          7,
+          16
+        ],
+        "status": "lexical-lead-not-individually-adjudicated"
+      }
+    ],
+    "reviewed_architect_grade_hits": 2,
+    "scope": "Current enforced, active, unquoted XML path stream under MainProvision and SupplProvision.",
+    "screened_sentences": 2184745,
+    "source_editions": {
+      "322AC0000000067_20261203_508AC0000000027": {
+        "sha256": "8d6b419e7f9808c0cd78bbc54445ba5d555dbb4765db52cedae7ed8ca68ee001",
+        "title": "地方自治法"
+      },
+      "325AC0000000144_20261001_507AC0000000087": {
+        "sha256": "96741ed527b0fd611ecec68205f73dae7f2522fd9af9cadabe68622104d499aa",
+        "title": "生活保護法"
+      },
+      "325CO0000000148_20261001_508CO0000000274": {
+        "sha256": "156f027015ec80df10aa82eedcb4b5a042cb4f3e39727a582483633145a54290",
+        "title": "生活保護法施行令"
+      },
+      "329AC0000000164_20260703_508AC0000000053": {
+        "sha256": "75ad51067e88ab9d2dd8aa51fc59ee3f5adc9b95461a8442e0267742d9822d78",
+        "title": "防衛省設置法"
+      },
+      "329AC0000000165_20261001_507AC0000000044": {
+        "sha256": "4532de22beebdcec88d9581094aab0cb67fce8034e82bf0e1b1562c49f770211",
+        "title": "自衛隊法"
+      },
+      "331AC0000000162_20260401_507AC0000000068": {
+        "sha256": "4b734905087fc2f67058691cf78ded2203295548bb489b9edbd37532b044869a",
+        "title": "地方教育行政の組織及び運営に関する法律"
+      },
+      "335M50000002060_20260901_506M60000002067": {
+        "sha256": "b4bf9d22e15fb463ecac5e64b35358a32bce9b850308db7cb6601e17f45ec216",
+        "title": "道路交通法施行規則"
+      },
+      "336AC0000000238_20250601_504AC0000000068": {
+        "sha256": "1b893ec27ca9b3fc9b6b0565de2821d7272e308c9b8568d43db16f6d9b18a628",
+        "title": "児童扶養手当法"
+      },
+      "339AC0000000134_20250601_504AC0000000068": {
+        "sha256": "1ed08bf05d84f05eda1c1b82e6b015b960848d16d6b54703208fe7b73cbc0855",
+        "title": "特別児童扶養手当等の支給に関する法律"
+      },
+      "360M50400000001_20260812_508M60400000017": {
+        "sha256": "4d7affb985a0765ed8eb02919ed85aa65caf75107b587ed4392415dc0ac762ab",
+        "title": "風俗営業等の規制及び業務の適正化等に関する法律施行規則"
+      },
+      "363CO0000000360_20261101_507CO0000000125": {
+        "sha256": "e23c71efa918aecee2d96d95d08129b08bc8cd6f37a789c87ee3a6d07619261f",
+        "title": "消費税法施行令"
+      },
+      "404AC0000000076_20250601_504AC0000000068": {
+        "sha256": "3369884d9d512c7d5a876231761ed20a588eaac0c635911bc716bd665156bb7e",
+        "title": "地方拠点都市地域の整備及び産業業務施設の再配置の促進に関する法律"
+      },
+      "415M60000080051_20260807_508M60000080028": {
+        "sha256": "40200d1956a5f2401e5de136da6fd594a16b5c71cd82cdcff88326a046dca7e2",
+        "title": "独立行政法人日本スポーツ振興センターに関する省令"
+      },
+      "416AC0000000059_20260924_506AC0000000065": {
+        "sha256": "45a350ea74ef52388e60651f6466d97a8937e47d917f5a632ab7038947992237",
+        "title": "市町村の合併の特例に関する法律"
+      },
+      "426M60000008085_20261015_508M60004008021": {
+        "sha256": "9dd6ef20c93dfd4422226fafaaf9c525f2a6b4ca43999409bef00af9eafee9e1",
+        "title": "行政手続における特定の個人を識別するための番号の利用等に関する法律に規定する個人番号、個人番号カード、特定個人情報の提供等に関する命令"
+      },
+      "426M6000000A005_20260626_508M60004008019": {
+        "sha256": "68a94954f81a7b01eb0c9402f6cf4398a6dfd9ee0295850d34d03c120cb05d19",
+        "title": "行政手続における特定の個人を識別するための番号の利用等に関する法律別表の主務省令で定める事務を定める命令"
+      },
+      "427M60000100135_20251001_507M60000100092": {
+        "sha256": "012106b2604b78dea6774834e2fd8bec62c4dcf6246c94c4ad9f919ef97061d1",
+        "title": "被用者年金制度の一元化等を図るための厚生年金保険法等の一部を改正する法律の施行に伴う経過措置に関する省令"
+      },
+      "508M60000002026_20260401_000000000000000": {
+        "sha256": "d7380fb4b84b1fafbca517598d1605eb56a970be6ca2270c6c7d88199a002c7e",
+        "title": "地方公共団体情報システムの標準化に関する法律第二条第一項に規定する標準化対象事務を定める政令に規定するデジタル庁令・総務省令で定める事務を定める命令第十条に規定する事務の処理に係るシステムに必要とされる機能等に関する標準化基準を定める内閣府令"
+      }
+    },
+    "target": {
+      "articles": {
+        "10_19": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[27]",
+          "sentence_rows": {
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "中央指定登録機関が一級建築士登録等事務を行う場合における第五条第二項から第四項まで及び第六項、第五条の二第一項、第六条並びに第十条の三の規定の適用については、これらの規定（第五条第二項、第五条の二第一項並びに第十条の三第一項各号及び第二項第二号を除く。）中「一級建築士免許証」とあるのは「一級建築士免許証明書」と、「国土交通大臣」とあり、及び「国土交通省」とあるのは「中央指定登録機関」と、「国に」とあるのは「中央指定登録機関に」と、第五条第二項中「国土交通大臣」とあるのは「中央指定登録機関（第十条の四第一項に規定する中央指定登録機関をいう。以下同じ。）」と、「一級建築士又は」とあるのは「前項の規定により一級建築士名簿に登録をし、又は」と、同項及び第五条の二第一項中「一級建築士免許証」とあるのは「一級建築士免許証明書」とする。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "中央指定登録機関が一級建築士登録等事務を行う場合において、第五条第一項の規定による登録を受けようとする者は、実費を勘案して政令で定める額の手数料を中央指定登録機関に納付しなければならない。",
+            "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "第一項の規定により読み替えて適用する第五条第六項及び第十条の三第六項の規定並びに前項の規定により中央指定登録機関に納められた手数料は、中央指定登録機関の収入とする。"
+          }
+        },
+        "10_21": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[29]",
+          "sentence_rows": {
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "都道府県指定登録機関が二級建築士等登録事務を行う場合における第五条第二項から第四項まで、第五条の二第一項及び第六条の規定の適用については、これらの規定（第五条第二項及び第五条の二第一項を除く。）中「都道府県知事」とあるのは「都道府県指定登録機関」と、第五条第二項中「都道府県知事」とあるのは「都道府県指定登録機関（第十条の二十第一項に規定する都道府県指定登録機関をいう。以下同じ。）」と、「一級建築士又は二級建築士若しくは木造建築士の免許を与えた」とあるのは「一級建築士の免許を与え、又は前項の規定により二級建築士名簿若しくは木造建築士名簿に登録をした」と、同項、同条第三項及び第四項並びに第五条の二第一項中「二級建築士免許証」とあるのは「二級建築士免許証明書」と、「木造建築士免許証」とあるのは「木造建築士免許証明書」と、第六条第一項中「都道府県」とあるのは「都道府県指定登録機関」とする。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "都道府県は、地方自治法（昭和二十二年法律第六十七号）第二百二十七条の規定に基づき二級建築士若しくは木造建築士の登録又は二級建築士免許証若しくは木造建築士免許証の書換え交付若しくは再交付に係る手数料を徴収する場合においては、前条の規定により都道府県指定登録機関が行う二級建築士若しくは木造建築士の登録又は二級建築士免許証明書若しくは木造建築士免許証明書の書換え交付若しくは再交付を受けようとする者に、条例で定めるところにより、当該手数料を当該都道府県指定登録機関に納めさせ、その収入とすることができる。"
+          }
+        },
+        "5_2": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]",
+          "sentence_rows": {
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "一級建築士、二級建築士又は木造建築士は、一級建築士免許証、二級建築士免許証又は木造建築士免許証の交付の日から三十日以内に、住所その他の国土交通省令で定める事項を、一級建築士にあつては国土交通大臣に、二級建築士又は木造建築士にあつては免許を受けた都道府県知事及び住所地の都道府県知事に届け出なければならない。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "一級建築士、二級建築士又は木造建築士は、前項の国土交通省令で定める事項に変更があつたときは、その日から三十日以内に、その旨を、一級建築士にあつては国土交通大臣に、二級建築士又は木造建築士にあつては免許を受けた都道府県知事及び住所地の都道府県知事（都道府県の区域を異にして住所を変更したときは、変更前の住所地の都道府県知事）に届け出なければならない。",
+            "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "前項に規定するもののほか、都道府県の区域を異にして住所を変更した二級建築士又は木造建築士は、同項の期間内に第一項の国土交通省令で定める事項を変更後の住所地の都道府県知事に届け出なければならない。"
+          }
+        },
+        "8_2": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[7]",
+          "sentence_rows": {
+            "Paragraph[1]/Item[1]/ItemSentence[1]/Column[1]/Sentence[1]": "死亡したとき",
+            "Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]": "その相続人",
+            "Paragraph[1]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]": "第七条第二号又は第三号に該当するに至つたとき",
+            "Paragraph[1]/Item[2]/ItemSentence[1]/Column[2]/Sentence[1]": "本人",
+            "Paragraph[1]/Item[3]/ItemSentence[1]/Column[1]/Sentence[1]": "心身の故障により一級建築士、二級建築士又は木造建築士の業務を適正に行うことができない場合に該当するものとして国土交通省令で定める場合に該当するに至つたとき",
+            "Paragraph[1]/Item[3]/ItemSentence[1]/Column[2]/Sentence[1]": "本人又はその法定代理人若しくは同居の親族",
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "一級建築士、二級建築士又は木造建築士が次の各号に掲げる場合のいずれかに該当することとなつたときは、当該各号に定める者は、その日（第一号の場合にあつては、その事実を知つた日）から三十日以内に、その旨を、一級建築士にあつては国土交通大臣に、二級建築士又は木造建築士にあつては免許を受けた都道府県知事に届け出なければならない。"
+          }
+        }
+      },
+      "revision": "325AC1000000202_20260731_508AC1000000074",
+      "sha256": "fdcec4628c583f4d971c32ae1f7b6cfb5452ee9999f6b0f89f5c0009e2b68a89",
+      "wrong_article_paths": []
+    }
+  },
+  "historical_case": {
+    "exact_target": {
+      "metadata": {
+        "amendment_enforcement_date": "2016-04-01",
+        "amendment_law_id": "426AC0000000069",
+        "amendment_law_num": "平成二十六年法律第六十九号",
+        "amendment_promulgate_date": "2014-06-13",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二号",
+        "law_revision_id": "325AC1000000202_20160401_426AC0000000069",
+        "law_title": "建築士法",
+        "main_provision": {
+          "direct_children": [
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter"
+          ],
+          "present": true,
+          "structural_units": 131,
+          "xml_article_elements": 188
+        }
+      },
+      "revision": "325AC1000000202_20160401_426AC0000000069",
+      "sha256": "8e85c78bc8c60280a9a43ab313ee3f93ef7328b53162e30a0a47f7043e1a54ae",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC1000000202_20160401_426AC0000000069?response_format=xml"
+    },
+    "lexical_evidence": {
+      "bounded_proposal": {
+        "article": "12",
+        "following_occupational_grade": "一級建築士",
+        "quote": "昭和二十五年法律第二百二号）第十二条",
+        "span": [
+          5,
+          23
+        ]
+      },
+      "existing_parse": {
+        "article": "12_1",
+        "law": "昭和二十五年法律第二百二号",
+        "paragraph": "",
+        "quote": "昭和二十五年法律第二百二号）第十二条の一",
+        "span": [
+          5,
+          25
+        ]
+      }
+    },
+    "source": {
+      "address": [
+        "12_1",
+        "",
+        ""
+      ],
+      "ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+        },
+        {
+          "kind": "Section",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]"
+        },
+        {
+          "kind": "Article",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]"
+        },
+        {
+          "kind": "Item",
+          "number": "5",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[5]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]"
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+      "quote": "昭和二十五年法律第二百二号）第十二条の一",
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2017-04-01",
+          "amendment_law_id": "429M60000100016",
+          "amendment_law_num": "平成二十九年厚生労働省令第十六号",
+          "amendment_promulgate_date": "2017-03-10",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和四十八年労働省令第三号",
+          "law_revision_id": "348M50002000003_20170401_429M60000100016",
+          "law_title": "労働安全コンサルタント及び労働衛生コンサルタント規則",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 26,
+            "xml_article_elements": 45
+          }
+        },
+        "revision": "348M50002000003_20170401_429M60000100016",
+        "sha256": "fd581f8fe309c3756aab6d8993ecae818d68e2466d8d664ed9afa4b6192f061b",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/348M50002000003_20170401_429M60000100016?response_format=xml"
+      },
+      "source_text": "建築士法（昭和二十五年法律第二百二号）第十二条の一級建築士試験に合格した者（以下「一級建築士試験合格者」という。）",
+      "span": [
+        5,
+        25
+      ]
+    },
+    "witness": {
+      "corrected_address": [
+        "12",
+        "",
+        ""
+      ],
+      "observed_continuation": "級建築士試験に合格",
+      "target": {
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "一級建築士試験及び二級建築士試験は、設計及び工事監理に必要な知識及び技能について行う。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]",
+        "scope": {
+          "type": "main"
+        },
+        "xml_flags": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "historical_scan_sha256": "a6d5eb7c0beb32a0221846d788aa3b54a0e30376647ccef0ce0437eb76c89dce",
+  "limits": [
+    "The neighbor scan counts only the specified character continuations. Its non-grade matches are leads and remain unadjudicated.",
+    "The source pipeline and its frozen historical scans were not modified."
+  ],
+  "proposed_rule": "Inside a reference explicitly bound to the Architect Act, treat its final の/ノ followed by the recognized lexical grade 一級建築士 or 二級建築士 as the start of the occupational phrase. Preserve any true earlier article suffixes and do not truncate an ordinary provision citation followed by a paragraph or item marker."
+}

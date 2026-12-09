@@ -1,0 +1,24 @@
+{
+  "bindings": {
+    "1822244dc32b980b2e99213cac2a627e97c41a789789a3cdbaf796aac6c048fa": {
+      "source": [
+        "348M50002000003_20170401_429M60000100016",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        [
+          5,
+          23
+        ]
+      ],
+      "source_sha256": "fd581f8fe309c3756aab6d8993ecae818d68e2466d8d664ed9afa4b6192f061b",
+      "target_address": [
+        "12"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]",
+      "target_revision": "325AC1000000202_20160401_426AC0000000069",
+      "target_sha256": "8e85c78bc8c60280a9a43ab313ee3f93ef7328b53162e30a0a47f7043e1a54ae"
+    }
+  },
+  "lean_sha256": "f0c48bc11fbe96c9d95cfda9f879920c2f4de684947e0f4ee2d450e9dbb11dde",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "report_sha256": "0e20747dd4ebdf51bb1fa5666c06c43937e0406fd743b4e24ab746c03f0e33ed"
+}

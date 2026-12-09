@@ -152,6 +152,24 @@ e-Govの8版を選択し、1版をキャッシュした時点で取得プロセ�
 
 参照先を確認できていない引用を優先し、版ID指定で1,024候補版を要求した。XML応答の再試行を含めて1,023版を取得し、12,974,524要素、1,985,094構造節点、4,242,624文を独立に再解析して差異はなかった。住民基本台帳法の1版は再試行でもHTTP 404だった。別の個別調査で取得した8版を含め、保存済み本文は54,429版中22,899版（42.07%）。未保存31,530版は失敗記録あり15版、記録なし31,515版。 [取得台帳](evidence/history-national-first-target-priority-batch.json) · [再試行](evidence/history-national-first-target-priority-retry.json) · [独立XML監査](evidence/history-national-first-target-priority-xml-audit.json) · [再試行の独立XML監査](evidence/history-national-first-target-priority-retry-xml-audit.json) · [履歴本文台帳](evidence/history-coverage-after-national-first-target-priority.json)
 
+固定した版ID順バッチの参照結果では、7,135引用で初めて候補版に対象条項を確認した。新規照合の7,141組のうち本則が空の5組、対象条項が見つからない1組は個別審査に回した。本文がない引用・候補版の組は10,478から3,337に減った。`make history-national-first-target-priority-audit` が原XMLと照会元の該当範囲から再生する。 [比較と引用範囲の照合](evidence/history-national-first-target-priority-summary.json)
+
+この7,135組すべてに14モジュールの公理依存ゼロのLean証明を生成して再検査した。履歴参照の証明は140モジュールで66,881件。本則が空だった5組は、2017年4月1日の時点指定版で防衛省の職員の給与等に関する法律施行令第17条の3第1項の「自衛官等」の定義を確認した。残り1組は船員法施行規則に旧条番号が残る同日候補で、2024年4月1日の時点指定版では引用の条番号と参照先の条番号がいずれも第12条の2の43だった。公布時の改正文と個別適用は未検証。 [追加の証明台帳](evidence/history-national-first-target-priority-certificates.json) · [6組の時点照合](evidence/history-national-first-target-nonpresent.json)
+
+住民基本台帳法の版ID指定で取得できなかった1版に対する2引用は、2026年6月1日の時点指定版と取得済みの同日2版で第30条の7第4項を確認した。比較した前後の版を含め、第30条の7の全4項は一致した。引用は両規則の前日版にもあった。令和4年法律第96号の住民基本台帳法に関する改正が及ぶ範囲は別表で、附則が日程を共有する規定から、厚労省の施行通知の日付と照合した。欠けている版の全文と経過措置の個別適用は未検証。 [2引用と同日版の照合](evidence/history-resident-register-same-day.json) · [厚労省の施行通知](https://www.mhlw.go.jp/content/10900000/001706819.pdf)
+
+### 建築士の等級と条番号の境界
+
+本則・附則の現行2,184,745文を対象に、条番号に連続する数詞と後続の文字を監査した。確認した25箇所のうち「級」が後続する2箇所は、建築士法第8条の2を参照する「の一級建築士」「の二級建築士」で、「一」「二」は条番号に含まれない。履歴本文では「建築士法…第十二条の一級建築士試験」の1箇所で同じ誤りを確認した。4件の原文対照では、本来の枝番号や項番号を保持した。残る23箇所の後続語は候補の集計にとどめた。 [現行と履歴の原文・取得元](evidence/architect-grade-citation-boundary.json)
+
+建築士法への明示参照で「の一級建築士」「の二級建築士」と続く場合に限り、引用範囲の終端を修正した。2,048履歴版の9,656引用を両文法で再実行し、変わったのは前記の第12条への1引用だった。同一候補版のXMLで条項が見つからない結果は37組から36組に減り、修正された引用を公理依存ゼロのLean証明で再検査した。既存の記録は旧文法でバイト単位に再現した。 [全件差分と修正後の原文](evidence/history-architect-grade-grammar-replay.json) · [証明台帳](evidence/history-architect-grade-grammar-replay-certificates.json)
+
+3番目のバッチの本則で未検出だった37組は、30引用・29の法令と文字列の組に対応した。独立原文照合では、時点指定版でも字面どおりの条項がなかった12組、時点指定版で引用元の字面が変わった6組、時点指定版に参照先があった3組、日付APIの対応開始日前の15組、前記の抽出誤り1組だった。法的な参照欠陥の有無はこの分類だけでは判定していない。 [全37組の引用元と時点指定版](evidence/history-national-second-spread-scope-inventory.json)
+
+### 公共工事の前払金保証の引用番号
+
+地方公務員等共済組合法施行規程第53条第1項第9号の2017年4月1日・7月31日の日付指定本文は、公共工事の前払金保証事業に関する法律の番号を「昭和二十七年法律第八十四号」と記した。衆議院の制定原文では第84号は夏時刻法を廃止する法律で、保証事業会社と前払金を定める法律は第184号。8月1日の版ID指定2版および時点指定本文では「百」が入っていた。第53条の18構造単位では当該号だけが変わった。関連省令の施行日程に第53条の改文は見つからず、官報原本と別立ての訂正有無は未検証。 [全版の引用・原公布文・書誌照会](evidence/history-public-work-guarantee-number.json) · [証明台帳](evidence/history-public-work-guarantee-number-certificates.json)
+
 ### 履歴参照の候補版を全件照合
 
 以前の履歴参照レポートで版候補を得た2,400引用を対象に、手元になかった本文をe-Govの版ID指定で取得した。新たに86法令809版を保存した。独立XML監査で11,569,383要素、2,611,266構造ノード、2,801,042文を照合し、差異は0件だった。新規本文の照合で940引用の原文範囲を再検査し、1,161の引用・候補版の組に対象条項があることを確認した。新規1,161組の証明は Lean の trust 0 で公理依存ゼロだった。独立解析で照合した対象節点と祖先の情報を証明生成に再利用し、224.88秒で保存済み証明書の再生成と検査を終えた。 [各版の構造監査](evidence/history-backlog-batch-audit.json) · [追加分の原文照合](evidence/history-backlog-target-changes.json) · [証明書台帳](evidence/history-backlog-certificates.json)

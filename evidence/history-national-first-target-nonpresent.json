@@ -1,0 +1,1327 @@
+{
+  "baseline_sha256": "231e807bf6c98396fc4691a712fccf080275a569bc0c829dc38b0eb56b484cca",
+  "insurance_payroll": {
+    "catalogue": {
+      "latest_date_candidates": [
+        "327CO0000000368_20170401_429CO0000000043",
+        "327CO0000000368_20170401_429CO0000000104"
+      ],
+      "sha256": "622f440f02a2b44a3f6276f392265afb3a3eca1a1fcb72f74c54a2b23e01330b"
+    },
+    "date_selected_metadata": {
+      "amendment_enforcement_date": "2017-04-01",
+      "amendment_law_id": "429CO0000000104",
+      "amendment_law_num": "平成二十九年政令第百四号",
+      "amendment_promulgate_date": "2017-03-31",
+      "current_revision_status": "PreviousEnforced",
+      "law_number": "昭和二十七年政令第三百六十八号",
+      "law_revision_id": "327CO0000000368_20170401_429CO0000000104",
+      "law_title": "防衛省の職員の給与等に関する法律施行令",
+      "main_provision": {
+        "direct_children": [
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article",
+          "Article"
+        ],
+        "present": true,
+        "structural_units": 117,
+        "xml_article_elements": 225
+      }
+    },
+    "dated_selection": {
+      "asof": "2017-04-01",
+      "json": {
+        "bytes": 2957918,
+        "http": 200,
+        "key": "327CO0000000368-2017-04-01.json",
+        "media_type": "application/json",
+        "revision": "327CO0000000368_20170401_429CO0000000104",
+        "sha256": "7a2ba58a600b9a4fd5e56a97e24997799c62bf38369e74ea9b8615e2c2e5a313",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/327CO0000000368?asof=2017-04-01&response_format=json"
+      },
+      "json_whitespace_only_nodes": 1942,
+      "revision": "327CO0000000368_20170401_429CO0000000104",
+      "same_ordered_elements_attributes_and_nonblank_text": true,
+      "tree_sha256": "d24100ddf55258ac1a63d9cc1922617ddd99a4e20e11def2625e7abb4fd6e858",
+      "xml": {
+        "bytes": 2828844,
+        "http": 200,
+        "key": "327CO0000000368-2017-04-01.xml",
+        "media_type": "application/xml",
+        "revision": "327CO0000000368_20170401_429CO0000000104",
+        "sha256": "6266d545cebb3d4733ab50696eb3156bcd6ff72bfbc9cdb81127fc01a348a184",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/327CO0000000368?asof=2017-04-01&response_format=xml"
+      }
+    },
+    "disposition": "empty-exact-xml-date-selected-alternative-address-present",
+    "empty_exact": {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "429CO0000000043",
+        "amendment_law_num": "平成二十九年政令第四十三号",
+        "amendment_promulgate_date": "2017-03-23",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十七年政令第三百六十八号",
+        "law_revision_id": "327CO0000000368_20170401_429CO0000000043",
+        "law_title": "防衛省の職員の給与等に関する法律施行令",
+        "main_provision": {
+          "direct_children": [],
+          "present": true,
+          "structural_units": 0,
+          "xml_article_elements": 0
+        }
+      },
+      "revision": "327CO0000000368_20170401_429CO0000000043",
+      "sha256": "786954300e1c2175c6f308ccdb9ff54e368e566a83c7e75ba33b3f00e01b356b",
+      "shape": {
+        "main_children": 0,
+        "status": "empty-main-and-supplement-xml",
+        "supplement_children": 0,
+        "xml_sentences": 0
+      },
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/327CO0000000368_20170401_429CO0000000043?response_format=xml"
+    },
+    "exact_alternative": {
+      "asof": null,
+      "json": {
+        "bytes": 2957918,
+        "http": 200,
+        "key": "327CO0000000368_20170401_429CO0000000104.json",
+        "media_type": "application/json",
+        "revision": "327CO0000000368_20170401_429CO0000000104",
+        "sha256": "7a2ba58a600b9a4fd5e56a97e24997799c62bf38369e74ea9b8615e2c2e5a313",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/327CO0000000368_20170401_429CO0000000104?response_format=json"
+      },
+      "json_whitespace_only_nodes": 1942,
+      "revision": "327CO0000000368_20170401_429CO0000000104",
+      "same_ordered_elements_attributes_and_nonblank_text": true,
+      "tree_sha256": "d24100ddf55258ac1a63d9cc1922617ddd99a4e20e11def2625e7abb4fd6e858",
+      "xml": {
+        "bytes": 2828844,
+        "http": 200,
+        "key": "327CO0000000368_20170401_429CO0000000104.xml",
+        "media_type": "application/xml",
+        "revision": "327CO0000000368_20170401_429CO0000000104",
+        "sha256": "6266d545cebb3d4733ab50696eb3156bcd6ff72bfbc9cdb81127fc01a348a184",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/327CO0000000368_20170401_429CO0000000104?response_format=xml"
+      }
+    },
+    "source_occurrences": [
+      {
+        "address": [
+          "17_3",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+          },
+          {
+            "kind": "Article",
+            "number": "43_3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[14]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[14]/Paragraph[5]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[14]/Paragraph[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[14]/Paragraph[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+        "quote": "昭和二十七年政令第三百六十八号）第十七条の三第一項",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429CO0000000098",
+            "amendment_law_num": "平成二十九年政令第九十八号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "大正十五年勅令第二百四十三号",
+            "law_revision_id": "215IO0000000243_20170401_429CO0000000098",
+            "law_title": "健康保険法施行令",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 109,
+              "xml_article_elements": 225
+            }
+          },
+          "revision": "215IO0000000243_20170401_429CO0000000098",
+          "sha256": "db5b70339baafeacdaf57baebb9cf009bc367b4163a3cea436f3bc2ca019fde5",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/215IO0000000243_20170401_429CO0000000098?response_format=xml"
+        },
+        "source_text": "基準日において国家公務員共済組合法の規定に基づく共済組合の組合員（防衛省の職員の給与等に関する法律施行令（昭和二十七年政令第三百六十八号）第十七条の三第一項に規定する自衛官等（以下この項において「自衛官等」という。）を除く。）である者又はその被扶養者（自衛官等の被扶養者を含む。）である者",
+        "span": [
+          53,
+          78
+        ]
+      },
+      {
+        "address": [
+          "17_3",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+          },
+          {
+            "kind": "Section",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[5]"
+          },
+          {
+            "kind": "Article",
+            "number": "109_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[5]/Article[15]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[5]/Article[15]/Paragraph[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[5]/Article[15]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[2]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[5]/Article[15]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[2]/Sentence[1]",
+        "quote": "昭和二十七年政令第三百六十八号）第十七条の三第一項",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "423M60000100132",
+            "amendment_law_num": "平成二十三年厚生労働省令第百三十二号",
+            "amendment_promulgate_date": "2011-10-21",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "大正十五年内務省令第三十六号",
+            "law_revision_id": "215M10000008036_20170401_423M60000100132",
+            "law_title": "健康保険法施行規則",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 279,
+              "xml_article_elements": 442
+            }
+          },
+          "revision": "215M10000008036_20170401_423M60000100132",
+          "sha256": "00ce9d0a55a67b2f5a4bacaf0b814b29be2a0e0f54025d1f7d58b9b2d183313e",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/215M10000008036_20170401_423M60000100132?response_format=xml"
+        },
+        "source_text": "国家公務員共済組合法の規定に基づく共済組合の組合員（防衛省の職員の給与等に関する法律施行令（昭和二十七年政令第三百六十八号）第十七条の三第一項に規定する自衛官等（以下この条及び第百九条の四において「自衛官等」という。）を除く。）であった期間",
+        "span": [
+          46,
+          71
+        ]
+      },
+      {
+        "address": [
+          "17_3",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+          },
+          {
+            "kind": "Section",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[5]"
+          },
+          {
+            "kind": "Article",
+            "number": "109_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[5]/Article[15]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[5]/Article[15]/Paragraph[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[5]/Article[15]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[2]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[5]/Article[15]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[2]/Sentence[1]",
+        "quote": "昭和二十七年政令第三百六十八号）第十七条の三第一項",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429M60000100015",
+            "amendment_law_num": "平成二十九年厚生労働省令第十五号",
+            "amendment_promulgate_date": "2017-03-09",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "大正十五年内務省令第三十六号",
+            "law_revision_id": "215M10000008036_20170401_429M60000100015",
+            "law_title": "健康保険法施行規則",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 283,
+              "xml_article_elements": 446
+            }
+          },
+          "revision": "215M10000008036_20170401_429M60000100015",
+          "sha256": "aefa8b2e5e7215c4c45b501fd243bab4a1246ad7664e677a8363f8f843ada11e",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/215M10000008036_20170401_429M60000100015?response_format=xml"
+        },
+        "source_text": "国家公務員共済組合法の規定に基づく共済組合の組合員（防衛省の職員の給与等に関する法律施行令（昭和二十七年政令第三百六十八号）第十七条の三第一項に規定する自衛官等（以下この条及び第百九条の四において「自衛官等」という。）を除く。）であった期間",
+        "span": [
+          46,
+          71
+        ]
+      },
+      {
+        "address": [
+          "17_3",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]"
+          },
+          {
+            "kind": "Article",
+            "number": "100",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[15]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[15]/Paragraph[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[15]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[2]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[15]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[2]/Sentence[1]",
+        "quote": "昭和二十七年政令第三百六十八号）第十七条の三第一項",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429M60000100015",
+            "amendment_law_num": "平成二十九年厚生労働省令第十五号",
+            "amendment_promulgate_date": "2017-03-09",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和十五年厚生省令第五号",
+            "law_revision_id": "315M10000100005_20170401_429M60000100015",
+            "law_title": "船員保険法施行規則",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 231,
+              "xml_article_elements": 400
+            }
+          },
+          "revision": "315M10000100005_20170401_429M60000100015",
+          "sha256": "146fba76e50510b967b138bcb13d64c23ea91e56121ec73419e8be66908a3f7e",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/315M10000100005_20170401_429M60000100015?response_format=xml"
+        },
+        "source_text": "国家公務員共済組合法の規定に基づく共済組合の組合員（防衛省の職員の給与等に関する法律施行令（昭和二十七年政令第三百六十八号）第十七条の三第一項に規定する自衛官等（以下「自衛官等」という。）を除く。）であった期間",
+        "span": [
+          46,
+          71
+        ]
+      },
+      {
+        "address": [
+          "17_3",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]"
+          },
+          {
+            "kind": "Article",
+            "number": "100",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[15]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[15]/Paragraph[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[15]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[2]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[15]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[2]/Sentence[1]",
+        "quote": "昭和二十七年政令第三百六十八号）第十七条の三第一項",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429M60000100034",
+            "amendment_law_num": "平成二十九年厚生労働省令第三十四号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和十五年厚生省令第五号",
+            "law_revision_id": "315M10000100005_20170401_429M60000100034",
+            "law_title": "船員保険法施行規則",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 231,
+              "xml_article_elements": 400
+            }
+          },
+          "revision": "315M10000100005_20170401_429M60000100034",
+          "sha256": "de6ea2b6d7862b7f45fba38eee9ce9158b7ec8679c04a7604ff53f93c2f836b4",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/315M10000100005_20170401_429M60000100034?response_format=xml"
+        },
+        "source_text": "国家公務員共済組合法の規定に基づく共済組合の組合員（防衛省の職員の給与等に関する法律施行令（昭和二十七年政令第三百六十八号）第十七条の三第一項に規定する自衛官等（以下「自衛官等」という。）を除く。）であった期間",
+        "span": [
+          46,
+          71
+        ]
+      }
+    ],
+    "target_witness": {
+      "address": [
+        "17_3",
+        "1",
+        ""
+      ],
+      "ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Article",
+          "number": "17_3",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[71]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[71]/Paragraph[1]"
+        }
+      ],
+      "direct_sentences": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[71]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "text": "自衛官、自衛官候補生、訓練招集等に応じている予備自衛官等、学生及び生徒（以下第十七条の八までにおいて「自衛官等」という。）が公務又は通勤によらないで負傷し、又は疾病にかかつた場合において国が行う療養の給付又は入院時食事療養費、入院時生活療養費、保険外併用療養費若しくは療養費の支給の対象となるべき療養の範囲は、次に掲げるものとする。"
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[71]/Paragraph[1]"
+    }
+  },
+  "legal_applicability": "unverified",
+  "maritime_proviso": {
+    "citation": {
+      "address": [
+        "12_2_44",
+        "",
+        ""
+      ],
+      "ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+        },
+        {
+          "kind": "Article",
+          "number": "11",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[30]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[30]/Paragraph[2]"
+        },
+        {
+          "kind": "Item",
+          "number": "19",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[30]/Paragraph[2]/Item[19]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[30]/Paragraph[2]/Item[19]/ItemSentence[1]/Sentence[1]"
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[30]/Paragraph[2]/Item[19]/ItemSentence[1]/Sentence[1]",
+      "quote": "昭和四十六年運輸省令第三十八号）第十二条の二の四十四",
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "506M60000800003",
+          "amendment_law_num": "令和六年国土交通省令第三号",
+          "amendment_promulgate_date": "2024-01-19",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年運輸省令第二十三号",
+          "law_revision_id": "322M40000800023_20240401_506M60000800003",
+          "law_title": "船員法施行規則",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 212,
+            "xml_article_elements": 321
+          }
+        },
+        "revision": "322M40000800023_20240401_506M60000800003",
+        "sha256": "196389126849957f4b964e829818cc096a33f876255e4e5475b3f22e92c54a11",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322M40000800023_20240401_506M60000800003?response_format=xml"
+      },
+      "source_text": "国際航海に従事する船舶において事故その他の理由による例外的な船舶発生廃棄物（海洋汚染等及び海上災害の防止に関する法律（昭和四十五年法律第百三十六号）第十条の三第一項に規定する船舶発生廃棄物をいう。）の排出を行つたとき（海洋汚染等及び海上災害の防止に関する法律施行規則（昭和四十六年運輸省令第三十八号）第十二条の二の四十四ただし書の場合を除く。）。",
+      "span": [
+        134,
+        160
+      ]
+    },
+    "complete_normalized_article_tree_sha256": "fee6ccd0b4f6c63ea25d43c2998831fcf8eb1b053add862e2e27ff80483a5c11",
+    "dated_target_exact_alternative": {
+      "asof": null,
+      "json": {
+        "bytes": 1201707,
+        "http": 200,
+        "key": "346M50000800038_20240401_506M60000800048.json",
+        "media_type": "application/json",
+        "revision": "346M50000800038_20240401_506M60000800048",
+        "sha256": "85d5033d32e1b4e717c2581907244e72315a0134d2766f73e2bf894370e6cf71",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000800038_20240401_506M60000800048?response_format=json"
+      },
+      "json_whitespace_only_nodes": 147,
+      "revision": "346M50000800038_20240401_506M60000800048",
+      "same_ordered_elements_attributes_and_nonblank_text": true,
+      "tree_sha256": "1d29dd4d425d1f83aa45ea655e9c95c5ae53c224d8002ddb2e9dcd54ec2febc1",
+      "xml": {
+        "bytes": 1178199,
+        "http": 200,
+        "key": "346M50000800038_20240401_506M60000800048.xml",
+        "media_type": "application/xml",
+        "revision": "346M50000800038_20240401_506M60000800048",
+        "sha256": "43648c47f357c40cd56f38f8bbe2d521f202091f11cfa618df0be4d6a7a46f84",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000800038_20240401_506M60000800048?response_format=xml"
+      }
+    },
+    "disposition": "same-day-exact-source-retains-former-number-date-selected-source-renumbered",
+    "initial_exact_absence": {
+      "metadata": {
+        "amendment_enforcement_date": "2024-04-01",
+        "amendment_law_id": "506M60000800026",
+        "amendment_law_num": "令和六年国土交通省令第二十六号",
+        "amendment_promulgate_date": "2024-03-29",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和四十六年運輸省令第三十八号",
+        "law_revision_id": "346M50000800038_20240401_506M60000800026",
+        "law_title": "海洋汚染等及び海上災害の防止に関する法律施行規則",
+        "main_provision": {
+          "direct_children": [
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter"
+          ],
+          "present": true,
+          "structural_units": 256,
+          "xml_article_elements": 397
+        }
+      },
+      "revision": "346M50000800038_20240401_506M60000800026",
+      "sha256": "ae0fa392dbaae70e6bcf4f85098f4cedb59cc4f0060974181906def73ac4458a",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000800038_20240401_506M60000800026?response_format=xml"
+    },
+    "initial_exact_target_former_provision_at_new_number": {
+      "address": [
+        "12_2_43",
+        "",
+        ""
+      ],
+      "ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "2_3",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+        },
+        {
+          "kind": "Article",
+          "number": "12_2_43",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]"
+        }
+      ],
+      "direct_sentences": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "text": "国際航海に従事する船舶の船長は、当該船舶において事故その他の理由による例外的な船舶発生廃棄物の排出を行つたときは、次に掲げる事項を航海日誌に記載するものとする。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+          "text": "ただし、法第十条の四第二項の規定により、船舶発生廃棄物記録簿にこれらに相当する事項の記載を行つた場合（第十二条の三の六第二項の規定により、電磁的記録に記録を行つた場合を含む。）は、この限りでない。"
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]"
+    },
+    "normalized_article_fields": [
+      "Article/@Num",
+      "ArticleTitle"
+    ],
+    "scope": "The corresponding proviso's location and original wording are verified. The promulgated amendment directive and its application to individual records remain unverified.",
+    "source_dated_series": [
+      {
+        "asof": "2024-03-31",
+        "selection": {
+          "asof": "2024-03-31",
+          "json": {
+            "bytes": 953914,
+            "http": 200,
+            "key": "322M40000800023-2024-03-31.json",
+            "media_type": "application/json",
+            "revision": "322M40000800023_20231201_505M60000800091",
+            "sha256": "5ecfc29d8ae74277be415bed2d963cb650c095ac48a55b4782eeb0f40c13c0ad",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/322M40000800023?asof=2024-03-31&response_format=json"
+          },
+          "json_whitespace_only_nodes": 13,
+          "revision": "322M40000800023_20231201_505M60000800091",
+          "same_ordered_elements_attributes_and_nonblank_text": true,
+          "tree_sha256": "788dcc44e3089e37c9ab6571e3628bd33f80cf0b5083880ebbe9d83f099dd3e1",
+          "xml": {
+            "bytes": 915204,
+            "http": 200,
+            "key": "322M40000800023-2024-03-31.xml",
+            "media_type": "application/xml",
+            "revision": "322M40000800023_20231201_505M60000800091",
+            "sha256": "1cfabfb332a3c31cce38b68d2726e97d04a7ef370a6fc6c52646e7a9da540d30",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/322M40000800023?asof=2024-03-31&response_format=xml"
+          }
+        },
+        "source_item": {
+          "address": [
+            "11",
+            "2",
+            "19"
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+            },
+            {
+              "kind": "Article",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[30]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[30]/Paragraph[2]"
+            },
+            {
+              "kind": "Item",
+              "number": "19",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[30]/Paragraph[2]/Item[19]"
+            },
+            {
+              "kind": "Sentence",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[30]/Paragraph[2]/Item[19]/ItemSentence[1]/Sentence[1]"
+            }
+          ],
+          "cited_number": "第十二条の二の四十四",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[30]/Paragraph[2]/Item[19]/ItemSentence[1]/Sentence[1]",
+          "revision": "322M40000800023_20231201_505M60000800091",
+          "span": [
+            133,
+            171
+          ],
+          "text": "国際航海に従事する船舶において事故その他の理由による例外的な船舶発生廃棄物（海洋汚染等及び海上災害の防止に関する法律（昭和四十五年法律第百三十六号）第十条の三第一項に規定する船舶発生廃棄物をいう。）の排出を行つたとき（海洋汚染等及び海上災害の防止に関する法律施行規則（昭和四十六年運輸省令第三十八号）第十二条の二の四十四ただし書の場合を除く。）。"
+        }
+      },
+      {
+        "asof": "2024-04-01",
+        "selection": {
+          "asof": "2024-04-01",
+          "json": {
+            "bytes": 999297,
+            "http": 200,
+            "key": "322M40000800023-2024-04-01.json",
+            "media_type": "application/json",
+            "revision": "322M40000800023_20240401_506M60000800026",
+            "sha256": "182931cea51704fcb081e17504d4534e99cf3228e9e26af2baf8e17d7a6b4655",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/322M40000800023?asof=2024-04-01&response_format=json"
+          },
+          "json_whitespace_only_nodes": 13,
+          "revision": "322M40000800023_20240401_506M60000800026",
+          "same_ordered_elements_attributes_and_nonblank_text": true,
+          "tree_sha256": "3513602236198897d7004db6ac5adf8dc676a196e8ff36e219cf8b330464b80a",
+          "xml": {
+            "bytes": 960382,
+            "http": 200,
+            "key": "322M40000800023-2024-04-01.xml",
+            "media_type": "application/xml",
+            "revision": "322M40000800023_20240401_506M60000800026",
+            "sha256": "3d088b1be630c3bf002d389a2535ed12c272c70e89e702aa53932dbeb2f86ef5",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/322M40000800023?asof=2024-04-01&response_format=xml"
+          }
+        },
+        "source_item": {
+          "address": [
+            "11",
+            "2",
+            "19"
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+            },
+            {
+              "kind": "Article",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[30]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[30]/Paragraph[2]"
+            },
+            {
+              "kind": "Item",
+              "number": "19",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[30]/Paragraph[2]/Item[19]"
+            },
+            {
+              "kind": "Sentence",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[30]/Paragraph[2]/Item[19]/ItemSentence[1]/Sentence[1]"
+            }
+          ],
+          "cited_number": "第十二条の二の四十三",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[30]/Paragraph[2]/Item[19]/ItemSentence[1]/Sentence[1]",
+          "revision": "322M40000800023_20240401_506M60000800026",
+          "span": [
+            133,
+            171
+          ],
+          "text": "国際航海に従事する船舶において事故その他の理由による例外的な船舶発生廃棄物（海洋汚染等及び海上災害の防止に関する法律（昭和四十五年法律第百三十六号）第十条の三第一項に規定する船舶発生廃棄物をいう。）の排出を行つたとき（海洋汚染等及び海上災害の防止に関する法律施行規則（昭和四十六年運輸省令第三十八号）第十二条の二の四十三ただし書の場合を除く。）。"
+        }
+      },
+      {
+        "asof": "2026-12-08",
+        "selection": {
+          "asof": "2026-12-08",
+          "json": {
+            "bytes": 1096574,
+            "http": 200,
+            "key": "322M40000800023-2026-12-08.json",
+            "media_type": "application/json",
+            "revision": "322M40000800023_20261001_508M60000800082",
+            "sha256": "a59d7da1a98633eeae86d29c8b708a4822a17cd73644e58839bdd0510fadbffd",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/322M40000800023?asof=2026-12-08&response_format=json"
+          },
+          "json_whitespace_only_nodes": 13,
+          "revision": "322M40000800023_20261001_508M60000800082",
+          "same_ordered_elements_attributes_and_nonblank_text": true,
+          "tree_sha256": "3bcf67e15463834325ebe3580925ebc5a329e467197a8dfacd496abd4e02c35c",
+          "xml": {
+            "bytes": 1056596,
+            "http": 200,
+            "key": "322M40000800023-2026-12-08.xml",
+            "media_type": "application/xml",
+            "revision": "322M40000800023_20261001_508M60000800082",
+            "sha256": "b3b5f247368b6524456df0f5910b042c60c38cfcad7e56c09c7e11c9aca8eb76",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/322M40000800023?asof=2026-12-08&response_format=xml"
+          }
+        },
+        "source_item": {
+          "address": [
+            "11",
+            "2",
+            "19"
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+            },
+            {
+              "kind": "Article",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[31]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[31]/Paragraph[2]"
+            },
+            {
+              "kind": "Item",
+              "number": "19",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[31]/Paragraph[2]/Item[19]"
+            },
+            {
+              "kind": "Sentence",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[31]/Paragraph[2]/Item[19]/ItemSentence[1]/Sentence[1]"
+            }
+          ],
+          "cited_number": "第十二条の二の四十三",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[31]/Paragraph[2]/Item[19]/ItemSentence[1]/Sentence[1]",
+          "revision": "322M40000800023_20261001_508M60000800082",
+          "span": [
+            133,
+            171
+          ],
+          "text": "国際航海に従事する船舶において事故その他の理由による例外的な船舶発生廃棄物（海洋汚染等及び海上災害の防止に関する法律（昭和四十五年法律第百三十六号）第十条の三第一項に規定する船舶発生廃棄物をいう。）の排出を行つたとき（海洋汚染等及び海上災害の防止に関する法律施行規則（昭和四十六年運輸省令第三十八号）第十二条の二の四十三ただし書の場合を除く。）。"
+        }
+      }
+    ],
+    "target_catalogue": {
+      "latest_date_candidates": [
+        "346M50000800038_20240401_506M60000800026",
+        "346M50000800038_20240401_506M60000800048"
+      ],
+      "sha256": "9192b3441921944d89228ca5c261c2a88eef4d7fc3e4e96bbf4ca8a112b5f518"
+    },
+    "target_dated_series": [
+      {
+        "asof": "2024-03-31",
+        "formerly_numbered_article_present": true,
+        "selection": {
+          "asof": "2024-03-31",
+          "json": {
+            "bytes": 1204299,
+            "http": 200,
+            "key": "346M50000800038-2024-03-31.json",
+            "media_type": "application/json",
+            "revision": "346M50000800038_20230101_504M60000800055",
+            "sha256": "347a8929481206465a1ea6e42fda6a91723b732d4256a751dda62fb35a36765e",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000800038?asof=2024-03-31&response_format=json"
+          },
+          "json_whitespace_only_nodes": 147,
+          "revision": "346M50000800038_20230101_504M60000800055",
+          "same_ordered_elements_attributes_and_nonblank_text": true,
+          "tree_sha256": "c1c4215645712f655b08922a2c94c48a8abbc36f14267d9236a95d7e7567c84e",
+          "xml": {
+            "bytes": 1179618,
+            "http": 200,
+            "key": "346M50000800038-2024-03-31.xml",
+            "media_type": "application/xml",
+            "revision": "346M50000800038_20230101_504M60000800055",
+            "sha256": "cc97d895ece38e76f8e75d1c49ab9a4768fd1a4d7d5e02a310921e8b228645f2",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000800038?asof=2024-03-31&response_format=xml"
+          }
+        },
+        "witness": {
+          "address": [
+            "12_2_44",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2_3",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+            },
+            {
+              "kind": "Article",
+              "number": "12_2_44",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "国際航海に従事する船舶の船長は、当該船舶において事故その他の理由による例外的な船舶発生廃棄物の排出を行つたときは、次に掲げる事項を航海日誌に記載するものとする。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+              "text": "ただし、法第十条の四第二項の規定により、船舶発生廃棄物記録簿にこれらに相当する事項の記載を行つた場合（第十二条の三の六第二項の規定により、電磁的記録に記録を行つた場合を含む。）は、この限りでない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]"
+        }
+      },
+      {
+        "asof": "2024-04-01",
+        "formerly_numbered_article_present": false,
+        "selection": {
+          "asof": "2024-04-01",
+          "json": {
+            "bytes": 1201707,
+            "http": 200,
+            "key": "346M50000800038-2024-04-01.json",
+            "media_type": "application/json",
+            "revision": "346M50000800038_20240401_506M60000800048",
+            "sha256": "85d5033d32e1b4e717c2581907244e72315a0134d2766f73e2bf894370e6cf71",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000800038?asof=2024-04-01&response_format=json"
+          },
+          "json_whitespace_only_nodes": 147,
+          "revision": "346M50000800038_20240401_506M60000800048",
+          "same_ordered_elements_attributes_and_nonblank_text": true,
+          "tree_sha256": "1d29dd4d425d1f83aa45ea655e9c95c5ae53c224d8002ddb2e9dcd54ec2febc1",
+          "xml": {
+            "bytes": 1178199,
+            "http": 200,
+            "key": "346M50000800038-2024-04-01.xml",
+            "media_type": "application/xml",
+            "revision": "346M50000800038_20240401_506M60000800048",
+            "sha256": "43648c47f357c40cd56f38f8bbe2d521f202091f11cfa618df0be4d6a7a46f84",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000800038?asof=2024-04-01&response_format=xml"
+          }
+        },
+        "witness": {
+          "address": [
+            "12_2_43",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2_3",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+            },
+            {
+              "kind": "Article",
+              "number": "12_2_43",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "国際航海に従事する船舶の船長は、当該船舶において事故その他の理由による例外的な船舶発生廃棄物の排出を行つたときは、次に掲げる事項を航海日誌に記載するものとする。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+              "text": "ただし、法第十条の四第二項の規定により、船舶発生廃棄物記録簿にこれらに相当する事項の記載を行つた場合（第十二条の三の六第二項の規定により、電磁的記録に記録を行つた場合を含む。）は、この限りでない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]"
+        }
+      },
+      {
+        "asof": "2024-04-02",
+        "formerly_numbered_article_present": false,
+        "selection": {
+          "asof": "2024-04-02",
+          "json": {
+            "bytes": 1201707,
+            "http": 200,
+            "key": "346M50000800038-2024-04-02.json",
+            "media_type": "application/json",
+            "revision": "346M50000800038_20240401_506M60000800048",
+            "sha256": "85d5033d32e1b4e717c2581907244e72315a0134d2766f73e2bf894370e6cf71",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000800038?asof=2024-04-02&response_format=json"
+          },
+          "json_whitespace_only_nodes": 147,
+          "revision": "346M50000800038_20240401_506M60000800048",
+          "same_ordered_elements_attributes_and_nonblank_text": true,
+          "tree_sha256": "1d29dd4d425d1f83aa45ea655e9c95c5ae53c224d8002ddb2e9dcd54ec2febc1",
+          "xml": {
+            "bytes": 1178199,
+            "http": 200,
+            "key": "346M50000800038-2024-04-02.xml",
+            "media_type": "application/xml",
+            "revision": "346M50000800038_20240401_506M60000800048",
+            "sha256": "43648c47f357c40cd56f38f8bbe2d521f202091f11cfa618df0be4d6a7a46f84",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000800038?asof=2024-04-02&response_format=xml"
+          }
+        },
+        "witness": {
+          "address": [
+            "12_2_43",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2_3",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+            },
+            {
+              "kind": "Article",
+              "number": "12_2_43",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "国際航海に従事する船舶の船長は、当該船舶において事故その他の理由による例外的な船舶発生廃棄物の排出を行つたときは、次に掲げる事項を航海日誌に記載するものとする。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+              "text": "ただし、法第十条の四第二項の規定により、船舶発生廃棄物記録簿にこれらに相当する事項の記載を行つた場合（第十二条の三の六第二項の規定により、電磁的記録に記録を行つた場合を含む。）は、この限りでない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]"
+        }
+      },
+      {
+        "asof": "2026-12-08",
+        "formerly_numbered_article_present": false,
+        "selection": {
+          "asof": "2026-12-08",
+          "json": {
+            "bytes": 1216383,
+            "http": 200,
+            "key": "346M50000800038-2026-12-08.json",
+            "media_type": "application/json",
+            "revision": "346M50000800038_20260214_507M60000800090",
+            "sha256": "65666ab12ec3eeeea67ec8c14c15ba8a654e364c01c464b37ee0a72a6edd0867",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000800038?asof=2026-12-08&response_format=json"
+          },
+          "json_whitespace_only_nodes": 147,
+          "revision": "346M50000800038_20260214_507M60000800090",
+          "same_ordered_elements_attributes_and_nonblank_text": true,
+          "tree_sha256": "ba9f40121c9e2f209a97120303e836677abad76a4423fd2ef23906d2526507e6",
+          "xml": {
+            "bytes": 1191111,
+            "http": 200,
+            "key": "346M50000800038-2026-12-08.xml",
+            "media_type": "application/xml",
+            "revision": "346M50000800038_20260214_507M60000800090",
+            "sha256": "f73b3895e12aad660057b79cf5f0b4b7c0d4f441e20c0f1544d5e1b16a97b7d5",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000800038?asof=2026-12-08&response_format=xml"
+          }
+        },
+        "witness": {
+          "address": [
+            "12_2_43",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2_3",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+            },
+            {
+              "kind": "Article",
+              "number": "12_2_43",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "国際航海に従事する船舶の船長は、当該船舶において事故その他の理由による例外的な船舶発生廃棄物の排出を行つたときは、次に掲げる事項を航海日誌に記載するものとする。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+              "text": "ただし、法第十条の四第二項の規定により、船舶発生廃棄物記録簿にこれらに相当する事項の記載を行つた場合（第十二条の三の六第二項の規定により、電磁的記録に記録を行つた場合を含む。）は、この限りでない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]"
+        }
+      }
+    ]
+  },
+  "positive_legal_defects": 0,
+  "responses_sha256": "3ef9dfdc021611c14ed1315ab51044cc0843dc269af7bdbb43c39e17eade61e4",
+  "reviewed_citation_sites": 6,
+  "reviewed_pairs": {
+    "address-absent": 1,
+    "main-provision-unavailable": 5
+  }
+}

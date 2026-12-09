@@ -1,0 +1,85 @@
+{
+  "comparison_locations": 9656,
+  "current_edition_statuses": {
+    "address-absent": 36,
+    "address-present": 4487,
+    "body-unavailable": 913,
+    "main-provision-unavailable": 118
+  },
+  "current_report_sha256": "457c71c2d1249291f0e28aefce90a7f3410897cfc40c551e8d05ee43e7a646d1",
+  "independent_source_span": {
+    "revisions": 1,
+    "spans": 1
+  },
+  "legacy_edition_statuses": {
+    "address-absent": 37,
+    "address-present": 4486,
+    "body-unavailable": 913,
+    "main-provision-unavailable": 118
+  },
+  "legacy_report_sha256": "a6d5eb7c0beb32a0221846d788aa3b54a0e30376647ccef0ce0437eb76c89dce",
+  "legal_applicability": "unverified",
+  "lexical_case_sha256": "c218729863df74d52caaf88ebc1efd2aae3eab31e2b60da4df9682a72df800b0",
+  "original": {
+    "address": [
+      "12_1",
+      "",
+      ""
+    ],
+    "asof": "2017-04-01",
+    "law_candidates": [
+      "325AC1000000202"
+    ],
+    "legal_applicability": "unverified",
+    "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+    "quote": "昭和二十五年法律第二百二号）第十二条の一",
+    "revision": "348M50002000003_20170401_429M60000100016",
+    "source_sha256": "fd581f8fe309c3756aab6d8993ecae818d68e2466d8d664ed9afa4b6192f061b",
+    "span": [
+      5,
+      25
+    ],
+    "status": "edition-candidates",
+    "targets": [
+      {
+        "paths": [],
+        "revision": "325AC1000000202_20160401_426AC0000000069",
+        "source_sha256": "8e85c78bc8c60280a9a43ab313ee3f93ef7328b53162e30a0a47f7043e1a54ae",
+        "status": "address-absent"
+      }
+    ]
+  },
+  "revised": {
+    "address": [
+      "12",
+      "",
+      ""
+    ],
+    "asof": "2017-04-01",
+    "law_candidates": [
+      "325AC1000000202"
+    ],
+    "legal_applicability": "unverified",
+    "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[2]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+    "quote": "昭和二十五年法律第二百二号）第十二条",
+    "revision": "348M50002000003_20170401_429M60000100016",
+    "source_sha256": "fd581f8fe309c3756aab6d8993ecae818d68e2466d8d664ed9afa4b6192f061b",
+    "span": [
+      5,
+      23
+    ],
+    "status": "edition-candidates",
+    "targets": [
+      {
+        "paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]"
+        ],
+        "revision": "325AC1000000202_20160401_426AC0000000069",
+        "source_sha256": "8e85c78bc8c60280a9a43ab313ee3f93ef7328b53162e30a0a47f7043e1a54ae",
+        "status": "address-present"
+      }
+    ]
+  },
+  "source_revisions": 2048,
+  "unchanged": 9655
+}

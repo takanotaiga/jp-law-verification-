@@ -1,0 +1,894 @@
+{
+  "asof": "2026-06-01",
+  "batch_exact_failure": {
+    "error": "HTTP Error 404: Not Found",
+    "history_sha256": "3e9acffb89f33887206a365dc746e971fc52f226e299c70c16ffdfb8cc7ed268",
+    "revision": "342AC0000000081_20260601_504AC0000000096",
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20260601_504AC0000000096?response_format=xml"
+  },
+  "inputs": {
+    "evidence/history-national-first-target-priority-batch.json": "d2ff8ecdc3a65623b0a968ce20f331f785b073da1cc18b352ba950092762a87b",
+    "evidence/history-national-first-target-priority-retry.json": "813daec941a72a3ff028588d9fd687994b27053f2920e3a8b93fa35f309fc63a"
+  },
+  "legal_applicability": "unverified",
+  "limits": [
+    "Both quoted clauses refer to the definition for a local exception and are present before and after the recorded Ministry Order 53 date.",
+    "The unavailable Act 96 exact body remains unavailable. Date-selected and two independent same-day exact XML receipts establish the observed address and wording.",
+    "Reviewed amendments target schedules of the Resident Register Act. Consequences for separately authorised information provision and individual situations are unverified.",
+    "The Ministry's June 1 notice dates Act 96 Article 6 and Ministry Order 53. House commencement item 4 assigns Article 6 and supplementary Articles 32 and 33 the same commencement date. The Cabinet Order 397 body was unavailable from the tested e-Gov endpoint."
+  ],
+  "publications": {
+    "act38": {
+      "adjustment": [
+        [
+          "DA00106",
+          "第二条　この法律の施行の日が出入国管理及び難民認定法等の一部を改正する法律（令和六年法律第五十九号）の施行の日（次条において「入管法等改正法施行日」という。）前である場合には、同法第三条のうち行政手続における特定の個人を識別するための番号の利用等に関する法律別表三十一の二の項の改正規定中「別表三十一の二の項」とあるのは、「別表三十一の三の項」とする。"
+        ],
+        [
+          "DA00107",
+          "第三条　この法律の施行の日が入管法等改正法施行日前である場合には、入管法等改正法施行日の前日までの間における第二条の規定による改正後の住民基本台帳法別表第一の規定の適用については、同表の四十の二の項中「同法第十九条の十五の二第六項の特定在留カードの交付、同法第十九条の十五の四第二項の特定在留カードの返納、同条第三項の在留カードの交付、同法」とあるのは「同法」と、同表の四十の三の項中「、同法第十六条の特別永住者証明書の返納、同法第十六条の二第七項の特定特別永住者証明書の交付、同法第十六条の三第二項の特定特別永住者証明書の返納又は同条第三項の特別永住者証明書の交付」とあるのは「又は同法第十六条の特別永住者証明書の返納」とする。"
+        ]
+      ],
+      "commencement": [
+        "DA00104",
+        "第一条　この法律は、公布の日から起算して一年三月を超えない範囲内において政令で定める日から施行する。ただし、附則第四条の規定は、公布の日から施行する。"
+      ],
+      "schedule_regions": [
+        {
+          "directives": [
+            [
+              "CA00058",
+              "一"
+            ],
+            [
+              "CA00060",
+              "一"
+            ],
+            [
+              "CA00062",
+              "一"
+            ],
+            [
+              "CA00064",
+              "一"
+            ],
+            [
+              "CA00066",
+              "一"
+            ],
+            [
+              "CA00068",
+              "一"
+            ],
+            [
+              "CA00070",
+              "一"
+            ],
+            [
+              "CA00072",
+              "一"
+            ],
+            [
+              "CA00074",
+              "一"
+            ],
+            [
+              "CA00076",
+              "一"
+            ],
+            [
+              "CA00078",
+              "一"
+            ],
+            [
+              "CA00080",
+              "一"
+            ],
+            [
+              "CA00082",
+              "一"
+            ],
+            [
+              "CA00083",
+              "二"
+            ],
+            [
+              "CA00085",
+              "二"
+            ],
+            [
+              "CA00087",
+              "三"
+            ],
+            [
+              "CA00089",
+              "三"
+            ],
+            [
+              "CA00091",
+              "三"
+            ],
+            [
+              "CA00092",
+              "四"
+            ],
+            [
+              "CA00094",
+              "四"
+            ],
+            [
+              "CA00096",
+              "五"
+            ],
+            [
+              "CA00099",
+              "五"
+            ],
+            [
+              "CA00101",
+              "五"
+            ]
+          ],
+          "inserted_numbered_rows": [
+            "CA00097",
+            "CA00098",
+            "CA00100"
+          ],
+          "start": "CA00057",
+          "stop": "DA00102",
+          "table_cells": 42,
+          "title": "第二条　住民基本台帳法（昭和四十二年法律第八十一号）の一部を次のように改正する。"
+        }
+      ],
+      "source": {
+        "archive": "ndl/house-enactments/7fc99c1adcbac4f85d4668c71b866e6599b029c9203d0115586c8145156778f5.html",
+        "bytes": 61977,
+        "page_title": "行政手続における特定の個人を識別するための番号の利用等に関する法律及び住民基本台帳法の一部を改正する法律",
+        "sha256": "7e9442c216accadd40d577086e967d3a9dae1b66cd286b5f177aed130f54f6ef",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250523038.htm"
+      }
+    },
+    "act66": {
+      "commencement": [
+        "DA00232",
+        "第一条　この法律は、公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。ただし、附則第八条の規定は、公布の日から施行する。"
+      ],
+      "schedule_regions": [
+        {
+          "directives": [
+            [
+              "DA00242",
+              "一"
+            ]
+          ],
+          "inserted_numbered_rows": [],
+          "start": "DA00241",
+          "stop": "DB00243",
+          "table_cells": 0,
+          "title": "第四条　住民基本台帳法（昭和四十二年法律第八十一号）の一部を次のように改正する。"
+        }
+      ],
+      "source": {
+        "archive": "ndl/house-enactments/63b813b22084d5b4d12780ae1be245e498edc792f9a61f6b5fe4fb3f9ece4f3a.html",
+        "bytes": 81220,
+        "page_title": "資金決済に関する法律の一部を改正する法律",
+        "sha256": "8e1a276a5c4081f56f7dd97b8ed695697fed7cc60f513421c5e6006cfe07f601",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250613066.htm"
+      }
+    },
+    "act96": {
+      "adjustment": [
+        [
+          "DA01064",
+          "第三十三条　附則第一条第四号に掲げる規定の施行の日がデジタル社会の形成を図るための関係法律の整備に関する法律（令和三年法律第三十七号）附則第一条第十号に掲げる規定の施行の日前である場合には、前条のうち、住民基本台帳法別表第一の改正規定中「五十七の二十二の項を五十七の二十三の項とし、五十七の十八の項から五十七の二十一の項」とあるのは「五十七の五の項を五十七の六の項とし、五十七の二の項から五十七の四の項」と、「五十七の十七の項」とあるのは「五十七の項」と、「五十七の十八　社会保険診療報酬支払基金」とあるのは「五十七の二　社会保険診療報酬支払基金」と、同法別表第三の五の六の項、別表第四の三の項及び別表第五第六号の四の改正規定中「五の六の項」とあるのは「五の五の項」と、「第六号の四」とあるのは「第六号の三」とする。"
+        ],
+        [
+          "DA01065",
+          "２　前項の場合において、デジタル社会の形成を図るための関係法律の整備に関する法律第二十八条のうち、住民基本台帳法別表第一中五十七の五の項を五十七の二十一の項とし、同項の次に次のように加える改正規定中「五十七の五の項を五十七の二十一の項」とあるのは「五十七の六の項を五十七の二十二の項」と、「五十七の二十二」とあるのは「五十七の二十三」と、同表中五十七の四の項を五十七の二十の項とし、五十七の三の項を五十七の十九の項とし、五十七の二の項を五十七の十八の項とし、五十七の項の次に次のように加える改正規定中「五十七の四の項を五十七の二十の項とし、五十七の三の項を五十七の十九の項とし、五十七の二の項を五十七の十八の項とし」とあるのは「五十七の五の項を五十七の二十一の項とし、五十七の二の項から五十七の四の項までを十六項ずつ繰り下げ」とする。"
+        ]
+      ],
+      "commencement_exception": [
+        "DA00969",
+        "四　第六条及び第七条の規定並びに第十三条中新型インフルエンザ等対策特別措置法第二十八条第五項から第七項までの改正規定並びに附則第十五条の規定、附則第二十一条中地方自治法別表第一予防接種法（昭和二十三年法律第六十八号）の項の改正規定並びに附則第三十二条及び第三十三条の規定　公布の日から起算して三年六月を超えない範囲内において政令で定める日"
+      ],
+      "schedule_regions": [
+        {
+          "directives": [
+            [
+              "DA01054",
+              "二"
+            ],
+            [
+              "DA01055",
+              "三"
+            ],
+            [
+              "DA01056",
+              "四"
+            ],
+            [
+              "DA01057",
+              "五"
+            ]
+          ],
+          "inserted_numbered_rows": [],
+          "start": "DA01053",
+          "stop": "DA01058",
+          "table_cells": 0,
+          "title": "第三十一条　住民基本台帳法の一部を次のように改正する。"
+        },
+        {
+          "directives": [
+            [
+              "DA01059",
+              "一"
+            ],
+            [
+              "DA01061",
+              "二"
+            ],
+            [
+              "DA01062",
+              "三"
+            ]
+          ],
+          "inserted_numbered_rows": [],
+          "start": "DA01058",
+          "stop": "DB01063",
+          "table_cells": 2,
+          "title": "第三十二条　住民基本台帳法の一部を次のように改正する。"
+        }
+      ],
+      "source": {
+        "archive": "ndl/house-enactments/6cb2ce2b38d0923d8f2bd108a77148bbc640d0f24ec57bc46107a9b04d272823.html",
+        "bytes": 278054,
+        "page_title": "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律",
+        "sha256": "6307c9dc991a060c958d237a679574e106782d7419d5fa9f0656bb24874eab6c",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21020221209096.htm"
+      }
+    },
+    "act96_commencement_notice": {
+      "archive": "official/mhlw/d47c688444b376dd3efcafc09eac301e4ad1112fb87797dfea1a6c884c905776.pdf",
+      "date": "2026-06-01",
+      "notice_number": "感発0601第２号",
+      "page": 1,
+      "printed_date": "令和８年６月１日",
+      "sha256": "533bb89af69422c12f0ba52be1a1584ab59b56aba7e4da16e1adc5b1984be0cc",
+      "statement_without_layout_whitespace": "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律（令和４年法律第96号。以下「改正法」という。）第６条による改正後の予防接種法（昭和23年法律第68号。以下「新法」という。）、予防接種法施行令の一部を改正する政令（令和８年政令第185号。以下「改正政令」という。）及び感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令（令和８年厚生労働省令第53号。以下「整備省令」という。）については、本日から施行されることとなったところである。",
+      "url": "https://www.mhlw.go.jp/content/10900000/001706819.pdf"
+    },
+    "act96_commencement_order_index": {
+      "announcement": "令和7年11月28日政令第397号",
+      "effect_status": "効力なし",
+      "events": [],
+      "links": [],
+      "ndl_id": "0000169456",
+      "promulgated": "2025-11-28",
+      "search": {
+        "archive": "api/ndl-index/592ae04e723160c18d1afa7abb7e27895f81b30176c6fdcac2914515840b9587.json",
+        "sha256": "30bbaf00084b6f4251dd398c7ffb7c274b688b3da5ca85037dc56b1b29f1d528",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/search/detail?fw=%E4%BB%A4%E5%92%8C7%E5%B9%B4%E6%94%BF%E4%BB%A4%E7%AC%AC397%E5%8F%B7&fwc=0"
+      },
+      "sources": {
+        "detail": {
+          "archive": "api/ndl-index/26024a5d82586eb5431c056ed8a059ee63f430b41563e0897b067cec79f67d68.json",
+          "sha256": "aeaae9adc194fe28abaa7864b4afacf9e278f166a8c6e9663ff2481e4d2ab7f0",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000169456"
+        },
+        "history": {
+          "archive": "api/ndl-index/7cc6a566196a71fc561475509369812af86cc7a560e8ecc3f224e409c6534bea.json",
+          "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000169456"
+        },
+        "links": {
+          "archive": "api/ndl-index/f7344470a2bd1275d97464a5e55558f35c6cfe81b6b2e1770233ab5770e6a11f.json",
+          "sha256": "373a557a06d4f3e58df5512baa8a8bc7820227d0514ed891b7e6c3fc6ded129a",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000169456"
+        }
+      },
+      "title": "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律の一部の施行期日を定める政令"
+    },
+    "ministry_order_53_index": {
+      "announcement": "令和8年3月31日厚生労働省令第53号",
+      "effect_status": "効力なし",
+      "events": [],
+      "links": [],
+      "ndl_id": "0000170760",
+      "promulgated": "2026-03-31",
+      "search": {
+        "archive": "api/ndl-index/e7bea1622eb756514944d042679e13417d940a9d736ce6ac496b22067311de90.json",
+        "sha256": "035c537bf590a1f2c60c46532dd487cfbfaa9d8d375ae90038864cac5cda6822",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/search/detail?fw=%E4%BB%A4%E5%92%8C8%E5%B9%B4%E5%8E%9A%E7%94%9F%E5%8A%B4%E5%83%8D%E7%9C%81%E4%BB%A4%E7%AC%AC53%E5%8F%B7&fwc=0"
+      },
+      "sources": {
+        "detail": {
+          "archive": "api/ndl-index/808ae9a58f41242e7dfd31dd8b05f525aebafa8c62c0ea26ddec945393d118eb.json",
+          "sha256": "76118f14f21e6fa8bbe20863e019666e90efc7ae2e6e84ab228dd2b3c61dd6b4",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000170760"
+        },
+        "history": {
+          "archive": "api/ndl-index/083c1ed30443d55f037f37614019efa0d89780cca3af9e88ccb8dd5a0f3ac6a6.json",
+          "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000170760"
+        },
+        "links": {
+          "archive": "api/ndl-index/605e47ce5ea3639400a6999070af8d8c5de37cdad5cba44aec96d6a9d1633586.json",
+          "sha256": "373a557a06d4f3e58df5512baa8a8bc7820227d0514ed891b7e6c3fc6ded129a",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000170760"
+        }
+      },
+      "title": "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律の一部の施行に伴う厚生労働省関係省令の整備等に関する省令"
+    }
+  },
+  "sources": [
+    {
+      "current_asof": {
+        "asof": "2026-06-01",
+        "revision": "215M10000008036_20260601_508M60000100053",
+        "sha256": "42cb00450ddca7cf3c0fec902c61720eb8de2549c148806208b1c0d2f988176b",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/215M10000008036?asof=2026-06-01&response_format=xml"
+      },
+      "exact_source": {
+        "amendment": "令和八年厚生労働省令第五十三号",
+        "archive": "api/historical-text/215M10000008036_20260601_508M60000100053.xml",
+        "date": "2026-06-01",
+        "law_number": "大正十五年内務省令第三十六号",
+        "revision": "215M10000008036_20260601_508M60000100053",
+        "sha256": "42cb00450ddca7cf3c0fec902c61720eb8de2549c148806208b1c0d2f988176b",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/215M10000008036_20260601_508M60000100053?response_format=xml"
+      },
+      "older_asof": {
+        "asof": "2026-05-31",
+        "revision": "215M10000008036_20260401_508M60000100054",
+        "sha256": "397e83586da69da8d346e5b8669254c2944469454310746df77e4a5b42e694b2",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/215M10000008036?asof=2026-05-31&response_format=xml"
+      },
+      "older_site": {
+        "address": [
+          "1",
+          "9"
+        ],
+        "article": "24",
+        "complete_numbered_unit": {
+          "address": [
+            "1",
+            "9"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[15]/Paragraph[1]/Item[9]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[15]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "被保険者の住所（当該被保険者が協会が管掌する健康保険の被保険者であって、厚生労働大臣が当該被保険者に係る機構保存本人確認情報（住民基本台帳法（昭和四十二年法律第八十一号）第三十条の七第四項に規定する機構保存本人確認情報をいう。以下同じ。）の提供を受けることができるときを除く。）"
+        },
+        "exception_context": "機構保存本人確認情報（住民基本台帳法（昭和四十二年法律第八十一号）第三十条の七第四項に規定する機構保存本人確認情報をいう。以下同じ。）の提供を受けることができるときを除く。）",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[15]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和四十二年法律第八十一号）第三十条の七第四項",
+        "span": [
+          71,
+          94
+        ],
+        "text": "被保険者の住所（当該被保険者が協会が管掌する健康保険の被保険者であって、厚生労働大臣が当該被保険者に係る機構保存本人確認情報（住民基本台帳法（昭和四十二年法律第八十一号）第三十条の七第四項に規定する機構保存本人確認情報をいう。以下同じ。）の提供を受けることができるときを除く。）"
+      },
+      "site": {
+        "address": [
+          "1",
+          "9"
+        ],
+        "article": "24",
+        "complete_numbered_unit": {
+          "address": [
+            "1",
+            "9"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[15]/Paragraph[1]/Item[9]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[15]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "被保険者の住所（当該被保険者が協会が管掌する健康保険の被保険者であって、厚生労働大臣が当該被保険者に係る機構保存本人確認情報（住民基本台帳法（昭和四十二年法律第八十一号）第三十条の七第四項に規定する機構保存本人確認情報をいう。以下同じ。）の提供を受けることができるときを除く。）"
+        },
+        "exception_context": "機構保存本人確認情報（住民基本台帳法（昭和四十二年法律第八十一号）第三十条の七第四項に規定する機構保存本人確認情報をいう。以下同じ。）の提供を受けることができるときを除く。）",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[15]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和四十二年法律第八十一号）第三十条の七第四項",
+        "span": [
+          71,
+          94
+        ],
+        "text": "被保険者の住所（当該被保険者が協会が管掌する健康保険の被保険者であって、厚生労働大臣が当該被保険者に係る機構保存本人確認情報（住民基本台帳法（昭和四十二年法律第八十一号）第三十条の七第四項に規定する機構保存本人確認情報をいう。以下同じ。）の提供を受けることができるときを除く。）"
+      }
+    },
+    {
+      "current_asof": {
+        "asof": "2026-06-01",
+        "revision": "315M10000100005_20260601_508M60000100053",
+        "sha256": "0d3852927a44dc5eb162811be64cc0832c43c16cb4530c7882614554edd333d4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/315M10000100005?asof=2026-06-01&response_format=xml"
+      },
+      "exact_source": {
+        "amendment": "令和八年厚生労働省令第五十三号",
+        "archive": "api/historical-text/315M10000100005_20260601_508M60000100053.xml",
+        "date": "2026-06-01",
+        "law_number": "昭和十五年厚生省令第五号",
+        "revision": "315M10000100005_20260601_508M60000100053",
+        "sha256": "0d3852927a44dc5eb162811be64cc0832c43c16cb4530c7882614554edd333d4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/315M10000100005_20260601_508M60000100053?response_format=xml"
+      },
+      "older_asof": {
+        "asof": "2026-05-31",
+        "revision": "315M10000100005_20260401_508M60000100054",
+        "sha256": "755532538d587e443dd9ca4986b4b5c0036021b9ca279dcd061bf31254d35b2d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/315M10000100005?asof=2026-05-31&response_format=xml"
+      },
+      "older_site": {
+        "address": [
+          "1"
+        ],
+        "article": "12",
+        "complete_numbered_unit": {
+          "address": [
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[13]/Paragraph[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]"
+          ],
+          "text": "船舶所有者は、第二十四条の規定による申出を受けたときは、遅滞なく、次に掲げる事項を記載した届書を厚生労働大臣に提出しなければならない（厚生労働大臣が当該被保険者に係る機構保存本人確認情報（住民基本台帳法（昭和四十二年法律第八十一号）第三十条の七第四項に規定する機構保存本人確認情報をいう。以下同じ。）の提供を受けることができるときは、この限りでない。）。この場合において、当該被保険者が同時に厚生年金保険の被保険者であるときは、個人番号又は基礎年金番号及び第三種被保険者に該当することの有無を付記しなければならない。"
+        },
+        "exception_context": "機構保存本人確認情報（住民基本台帳法（昭和四十二年法律第八十一号）第三十条の七第四項に規定する機構保存本人確認情報をいう。以下同じ。）の提供を受けることができるときは、この限りでない。）。",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和四十二年法律第八十一号）第三十条の七第四項",
+        "span": [
+          102,
+          125
+        ],
+        "text": "船舶所有者は、第二十四条の規定による申出を受けたときは、遅滞なく、次に掲げる事項を記載した届書を厚生労働大臣に提出しなければならない（厚生労働大臣が当該被保険者に係る機構保存本人確認情報（住民基本台帳法（昭和四十二年法律第八十一号）第三十条の七第四項に規定する機構保存本人確認情報をいう。以下同じ。）の提供を受けることができるときは、この限りでない。）。"
+      },
+      "site": {
+        "address": [
+          "1"
+        ],
+        "article": "12",
+        "complete_numbered_unit": {
+          "address": [
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[13]/Paragraph[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]"
+          ],
+          "text": "船舶所有者は、第二十四条の規定による申出を受けたときは、遅滞なく、次に掲げる事項を記載した届書を厚生労働大臣に提出しなければならない（厚生労働大臣が当該被保険者に係る機構保存本人確認情報（住民基本台帳法（昭和四十二年法律第八十一号）第三十条の七第四項に規定する機構保存本人確認情報をいう。以下同じ。）の提供を受けることができるときは、この限りでない。）。この場合において、当該被保険者が同時に厚生年金保険の被保険者であるときは、個人番号又は基礎年金番号及び第三種被保険者に該当することの有無を付記しなければならない。"
+        },
+        "exception_context": "機構保存本人確認情報（住民基本台帳法（昭和四十二年法律第八十一号）第三十条の七第四項に規定する機構保存本人確認情報をいう。以下同じ。）の提供を受けることができるときは、この限りでない。）。",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和四十二年法律第八十一号）第三十条の七第四項",
+        "span": [
+          102,
+          125
+        ],
+        "text": "船舶所有者は、第二十四条の規定による申出を受けたときは、遅滞なく、次に掲げる事項を記載した届書を厚生労働大臣に提出しなければならない（厚生労働大臣が当該被保険者に係る機構保存本人確認情報（住民基本台帳法（昭和四十二年法律第八十一号）第三十条の七第四項に規定する機構保存本人確認情報をいう。以下同じ。）の提供を受けることができるときは、この限りでない。）。"
+      }
+    }
+  ],
+  "status": "same-day-official-selected-address-present-exact-candidate-unavailable",
+  "target": {
+    "catalogue": {
+      "same_day": [
+        {
+          "abbrev": "住基法,住基台帳法",
+          "amendment_enforcement_comment": null,
+          "amendment_enforcement_date": "2026-06-01",
+          "amendment_law_id": "507AC0000000066",
+          "amendment_law_num": "令和七年法律第六十六号",
+          "amendment_law_title": "資金決済に関する法律の一部を改正する法律",
+          "amendment_law_title_kana": null,
+          "amendment_promulgate_date": "2025-06-13",
+          "amendment_scheduled_enforcement_date": null,
+          "amendment_type": "3",
+          "category": "民事",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "342AC0000000081_20260601_507AC0000000066",
+          "law_title": "住民基本台帳法",
+          "law_title_kana": "じゅうみんきほんだいちょうほう",
+          "law_type": "Act",
+          "mission": "New",
+          "remain_in_force": false,
+          "repeal_date": null,
+          "repeal_status": "None",
+          "updated": "2026-06-14T00:15:03+09:00"
+        },
+        {
+          "abbrev": "住基法,住基台帳法",
+          "amendment_enforcement_comment": null,
+          "amendment_enforcement_date": "2026-06-01",
+          "amendment_law_id": "507AC0000000038",
+          "amendment_law_num": "令和七年法律第三十八号",
+          "amendment_law_title": "行政手続における特定の個人を識別するための番号の利用等に関する法律及び住民基本台帳法の一部を改正する法律",
+          "amendment_law_title_kana": null,
+          "amendment_promulgate_date": "2025-05-23",
+          "amendment_scheduled_enforcement_date": null,
+          "amendment_type": "3",
+          "category": "民事",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "342AC0000000081_20260601_507AC0000000038",
+          "law_title": "住民基本台帳法",
+          "law_title_kana": "じゅうみんきほんだいちょうほう",
+          "law_type": "Act",
+          "mission": "New",
+          "remain_in_force": false,
+          "repeal_date": null,
+          "repeal_status": "None",
+          "updated": "2026-05-14T08:30:32+09:00"
+        },
+        {
+          "abbrev": "住基法,住基台帳法",
+          "amendment_enforcement_comment": null,
+          "amendment_enforcement_date": "2026-06-01",
+          "amendment_law_id": "504AC0000000096",
+          "amendment_law_num": "令和四年法律第九十六号",
+          "amendment_law_title": "感染症の予防及び感染症の患者に対する医療に関する法律等の一部を改正する法律",
+          "amendment_law_title_kana": null,
+          "amendment_promulgate_date": "2022-12-09",
+          "amendment_scheduled_enforcement_date": null,
+          "amendment_type": "3",
+          "category": "民事",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "342AC0000000081_20260601_504AC0000000096",
+          "law_title": "住民基本台帳法",
+          "law_title_kana": "じゅうみんきほんだいちょうほう",
+          "law_type": "Act",
+          "mission": "New",
+          "remain_in_force": false,
+          "repeal_date": null,
+          "repeal_status": "None",
+          "updated": "2026-04-09T13:27:35+09:00"
+        }
+      ],
+      "sha256": "3e9acffb89f33887206a365dc746e971fc52f226e299c70c16ffdfb8cc7ed268",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/342AC0000000081?response_format=json"
+    },
+    "date_selected": [
+      {
+        "article": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "都道府県知事は、前条第一項の規定による通知に係る本人確認情報を、機構に通知するものとする。"
+          },
+          {
+            "address": [
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "前項の規定による通知は、総務省令で定めるところにより、都道府県知事の使用に係る電子計算機から電気通信回線を通じて機構の使用に係る電子計算機に送信することによつて行うものとする。"
+          },
+          {
+            "address": [
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "第一項の規定による通知を受けた機構は、総務省令で定めるところにより、当該通知に係る本人確認情報を磁気ディスクに記録し、これを当該通知の日から政令で定める期間保存しなければならない。"
+          },
+          {
+            "address": [
+              "4"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "機構は、前項の規定により機構が保存する本人確認情報であつて同項の規定による保存期間が経過していないもの（以下「機構保存本人確認情報」という。）の全部又は一部が滅失したときは、当該機構保存本人確認情報の回復に必要な措置を講じなければならない。"
+          }
+        ],
+        "receipt": {
+          "asof": "2026-05-31",
+          "revision": "342AC0000000081_20260527_507AC0000000046",
+          "sha256": "6b291ea78e084700c212b4294428a97e9ecc0e0d1c79fd98f739c92b7424e923",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081?asof=2026-05-31&response_format=xml"
+        }
+      },
+      {
+        "article": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "都道府県知事は、前条第一項の規定による通知に係る本人確認情報を、機構に通知するものとする。"
+          },
+          {
+            "address": [
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "前項の規定による通知は、総務省令で定めるところにより、都道府県知事の使用に係る電子計算機から電気通信回線を通じて機構の使用に係る電子計算機に送信することによつて行うものとする。"
+          },
+          {
+            "address": [
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "第一項の規定による通知を受けた機構は、総務省令で定めるところにより、当該通知に係る本人確認情報を磁気ディスクに記録し、これを当該通知の日から政令で定める期間保存しなければならない。"
+          },
+          {
+            "address": [
+              "4"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "機構は、前項の規定により機構が保存する本人確認情報であつて同項の規定による保存期間が経過していないもの（以下「機構保存本人確認情報」という。）の全部又は一部が滅失したときは、当該機構保存本人確認情報の回復に必要な措置を講じなければならない。"
+          }
+        ],
+        "receipt": {
+          "asof": "2026-06-01",
+          "revision": "342AC0000000081_20260601_507AC0000000066",
+          "sha256": "e97c158ce8459436f01e8ab01532b8bd0e196186250954bdde348a72341beb4e",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081?asof=2026-06-01&response_format=xml"
+        }
+      },
+      {
+        "article": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "都道府県知事は、前条第一項の規定による通知に係る本人確認情報を、機構に通知するものとする。"
+          },
+          {
+            "address": [
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "前項の規定による通知は、総務省令で定めるところにより、都道府県知事の使用に係る電子計算機から電気通信回線を通じて機構の使用に係る電子計算機に送信することによつて行うものとする。"
+          },
+          {
+            "address": [
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "第一項の規定による通知を受けた機構は、総務省令で定めるところにより、当該通知に係る本人確認情報を磁気ディスクに記録し、これを当該通知の日から政令で定める期間保存しなければならない。"
+          },
+          {
+            "address": [
+              "4"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "機構は、前項の規定により機構が保存する本人確認情報であつて同項の規定による保存期間が経過していないもの（以下「機構保存本人確認情報」という。）の全部又は一部が滅失したときは、当該機構保存本人確認情報の回復に必要な措置を講じなければならない。"
+          }
+        ],
+        "receipt": {
+          "asof": "2026-06-02",
+          "revision": "342AC0000000081_20260601_507AC0000000066",
+          "sha256": "e97c158ce8459436f01e8ab01532b8bd0e196186250954bdde348a72341beb4e",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081?asof=2026-06-02&response_format=xml"
+        }
+      },
+      {
+        "article": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "都道府県知事は、前条第一項の規定による通知に係る本人確認情報を、機構に通知するものとする。"
+          },
+          {
+            "address": [
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "前項の規定による通知は、総務省令で定めるところにより、都道府県知事の使用に係る電子計算機から電気通信回線を通じて機構の使用に係る電子計算機に送信することによつて行うものとする。"
+          },
+          {
+            "address": [
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "第一項の規定による通知を受けた機構は、総務省令で定めるところにより、当該通知に係る本人確認情報を磁気ディスクに記録し、これを当該通知の日から政令で定める期間保存しなければならない。"
+          },
+          {
+            "address": [
+              "4"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "機構は、前項の規定により機構が保存する本人確認情報であつて同項の規定による保存期間が経過していないもの（以下「機構保存本人確認情報」という。）の全部又は一部が滅失したときは、当該機構保存本人確認情報の回復に必要な措置を講じなければならない。"
+          }
+        ],
+        "receipt": {
+          "asof": "2026-06-14",
+          "revision": "342AC0000000081_20260614_506AC0000000059",
+          "sha256": "4770d52834243ca6b196a7abaabdb8ded80a42e18b6e0b62f44fa3edb5dca8da",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081?asof=2026-06-14&response_format=xml"
+        }
+      }
+    ],
+    "definition": {
+      "address": [
+        "4"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]",
+      "sentences": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "text": "機構は、前項の規定により機構が保存する本人確認情報であつて同項の規定による保存期間が経過していないもの（以下「機構保存本人確認情報」という。）の全部又は一部が滅失したときは、当該機構保存本人確認情報の回復に必要な措置を講じなければならない。"
+    },
+    "exact_siblings": [
+      {
+        "article": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "都道府県知事は、前条第一項の規定による通知に係る本人確認情報を、機構に通知するものとする。"
+          },
+          {
+            "address": [
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "前項の規定による通知は、総務省令で定めるところにより、都道府県知事の使用に係る電子計算機から電気通信回線を通じて機構の使用に係る電子計算機に送信することによつて行うものとする。"
+          },
+          {
+            "address": [
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "第一項の規定による通知を受けた機構は、総務省令で定めるところにより、当該通知に係る本人確認情報を磁気ディスクに記録し、これを当該通知の日から政令で定める期間保存しなければならない。"
+          },
+          {
+            "address": [
+              "4"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "機構は、前項の規定により機構が保存する本人確認情報であつて同項の規定による保存期間が経過していないもの（以下「機構保存本人確認情報」という。）の全部又は一部が滅失したときは、当該機構保存本人確認情報の回復に必要な措置を講じなければならない。"
+          }
+        ],
+        "receipt": {
+          "amendment": "令和七年法律第三十八号",
+          "archive": "api/historical-text/342AC0000000081_20260601_507AC0000000038.xml",
+          "date": "2026-06-01",
+          "law_number": "昭和四十二年法律第八十一号",
+          "revision": "342AC0000000081_20260601_507AC0000000038",
+          "sha256": "6c869845073124abee164be8161b61249f43e9b184f5cd439b277e62d3136b06",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20260601_507AC0000000038?response_format=xml"
+        }
+      },
+      {
+        "article": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "都道府県知事は、前条第一項の規定による通知に係る本人確認情報を、機構に通知するものとする。"
+          },
+          {
+            "address": [
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "前項の規定による通知は、総務省令で定めるところにより、都道府県知事の使用に係る電子計算機から電気通信回線を通じて機構の使用に係る電子計算機に送信することによつて行うものとする。"
+          },
+          {
+            "address": [
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "第一項の規定による通知を受けた機構は、総務省令で定めるところにより、当該通知に係る本人確認情報を磁気ディスクに記録し、これを当該通知の日から政令で定める期間保存しなければならない。"
+          },
+          {
+            "address": [
+              "4"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "機構は、前項の規定により機構が保存する本人確認情報であつて同項の規定による保存期間が経過していないもの（以下「機構保存本人確認情報」という。）の全部又は一部が滅失したときは、当該機構保存本人確認情報の回復に必要な措置を講じなければならない。"
+          }
+        ],
+        "receipt": {
+          "amendment": "令和七年法律第六十六号",
+          "archive": "api/historical-text/342AC0000000081_20260601_507AC0000000066.xml",
+          "date": "2026-06-01",
+          "law_number": "昭和四十二年法律第八十一号",
+          "revision": "342AC0000000081_20260601_507AC0000000066",
+          "sha256": "e97c158ce8459436f01e8ab01532b8bd0e196186250954bdde348a72341beb4e",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20260601_507AC0000000066?response_format=xml"
+        }
+      }
+    ],
+    "missing_exact_receipts": [
+      {
+        "archive": "api/historical-gap/342AC0000000081_20260601_504AC0000000096/exact-xml.json",
+        "body": "<ErrorInfo><code>404004</code><message>指定のパラメータで取得できる法令本文ファイルは存在しません。</message></ErrorInfo>",
+        "final_url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20260601_504AC0000000096?response_format=xml",
+        "form": "structured-404004",
+        "response_format": "xml",
+        "sha256": "fefd684fee5333e34334eb16224948faf42e89e6a246164cf62aaaebf99c02c6",
+        "status": 404,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20260601_504AC0000000096?response_format=xml"
+      },
+      {
+        "archive": "api/historical-gap/342AC0000000081_20260601_504AC0000000096/exact-json.json",
+        "body": "{\"code\":\"404004\",\"message\":\"指定のパラメータで取得できる法令本文ファイルは存在しません。\"}",
+        "final_url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20260601_504AC0000000096?response_format=json",
+        "form": "structured-404004",
+        "response_format": "json",
+        "sha256": "5f8822968e4d74d1df85262fe2089a0391bcb525c5cf1def661028a21a172ead",
+        "status": 404,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20260601_504AC0000000096?response_format=json"
+      }
+    ],
+    "missing_revision": "342AC0000000081_20260601_504AC0000000096"
+  }
+}

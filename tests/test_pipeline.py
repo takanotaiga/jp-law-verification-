@@ -17,7 +17,7 @@ import zipfile
 
 from jplaw.audit import independent
 from jplaw.asof_probe import asof_urls, has_asof_archive, probe, read_asof_archive, read_asof_body
-from jplaw.cite import Edition, Titles, citations, key, legal_address_node, number
+from jplaw.cite import LEGACY_GRAMMAR, Edition, Titles, citations, key, legal_address_node, number
 from jplaw.crossref_asof import evaluate as evaluate_asof
 from jplaw.crossref_asof_audit import address_paths, audit as audit_asof, audit_catalog_dates, audit_census
 from jplaw.historical_repeal_refs import evaluate as evaluate_repeal_refs, repeal_date
@@ -533,6 +533,25 @@ class GrammarTests(unittest.TestCase):
         self.assertTrue(found[1].inherited)
         for item in found:
             self.assertEqual(text[item.start:item.end], item.quote)
+
+    def test_architect_grades_do_not_extend_the_article_number(self):
+        evidence = json.loads(Path("evidence/architect-grade-citation-boundary.json").read_bytes())
+        titles = Titles(["建築士法"])
+        historical = evidence["historical_case"]
+        source = historical["source"]["source_text"]
+        old = next(citations(source, titles, grammar=LEGACY_GRAMMAR))
+        current = next(citations(source, titles))
+        self.assertEqual((old.article, old.quote), ("12_1", "昭和二十五年法律第二百二号）第十二条の一"))
+        self.assertEqual((current.article, current.quote), ("12", "昭和二十五年法律第二百二号）第十二条"))
+        self.assertEqual(source[current.start:current.end], current.quote)
+        for grade in ("一級", "二級"):
+            text = f"建築士法第八条の二の{grade}建築士"
+            item = next(citations(text, titles))
+            self.assertEqual((item.article, item.quote), ("8_2", "建築士法第八条の二"))
+            self.assertEqual(text[item.end:], f"の{grade}建築士")
+        for row in evidence["current"]["authenticated_controls"]:
+            text = row["source_text"]
+            self.assertEqual(list(citations(text, titles)), list(citations(text, titles, grammar=LEGACY_GRAMMAR)))
 
     def test_overlap_does_not_duplicate_start(self):
         items = list(citations("第十条第一項第十二号の規定及び第二条", Titles(["第一項第十二号の規定及び"])))

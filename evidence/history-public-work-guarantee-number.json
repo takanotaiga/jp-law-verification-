@@ -1,0 +1,564 @@
+{
+  "conflicting_law_title": "夏時刻法を廃止する法律",
+  "correct_number": "昭和二十七年法律第百八十四号",
+  "finding_count": 1,
+  "gazette_access": {
+    "cdx_queries": {
+      "20170331": {
+        "captures": 4,
+        "sha256": "d0c5222c261235e378ea8914d94b0c30cfd2574392e3fd2f91a98bac206294db",
+        "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F20170331%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=1500"
+      },
+      "20170331-pdf": {
+        "captures": 0,
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F20170331%2F20170331g00070%2Fpdf%2F%2A&filter=statuscode%3A200&output=json&limit=1000"
+      },
+      "20170731": {
+        "captures": 0,
+        "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+        "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F20170731%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=1500"
+      }
+    },
+    "official_historical_service": "https://search.npb.go.jp/kanpou/",
+    "printed_2017_source_directives": "unverified",
+    "representative_frame": {
+      "cdx_digest": "Z3SLWW6QQDVUB6WWPHT6I4TROQIL6R3T",
+      "relative_pdf": "./pdf/20170331g000700114.pdf",
+      "sha256": "fe40b3c0dad1cfb25068ceacbc67833ffd607c36929bace421cafb347bb0f9b0",
+      "url": "https://web.archive.org/web/20170415111921id_/http://kanpou.npb.go.jp:80/20170331/20170331g00070/20170331g000700114f.html"
+    }
+  },
+  "legal_applicability": "unverified",
+  "limits": [
+    "The earlier exact and as-of consolidated XML directly encode the shortened number before citation parsing.",
+    "The change is bounded by selected July 31 and August 1 responses. Both listed August 1 exact candidates carry the correct number.",
+    "The consolidated commencement schedule of the first 2017 order specifies other provisions. The before/after Article 53 comparison isolates the number change in the first order's own projections.",
+    "NDL records identify the amending orders. The retained open Gazette archive search did not provide relevant page images.",
+    "The host's original promulgation, its first occurrence, and any printed correction or specific amending instruction remain unverified.",
+    "Legal effect in a particular payment or dispute remains unverified."
+  ],
+  "original_acts": [
+    {
+      "clauses": [
+        [
+          "CA00002",
+          "夏時刻法（昭和二十三年法律第二十九号）は、廃止する。"
+        ],
+        [
+          "DA00003",
+          "附　則"
+        ],
+        [
+          "DA00004",
+          "この法律は、公布の日から施行する。"
+        ]
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/5947b67fa17dd556d06eeed4663d5cccefb68477bf9a1830232b8b40874f2874.html",
+        "bytes": 6533,
+        "page_title": "法律第八十四号（昭二七・四・一一）",
+        "sha256": "6253531c923dce9a267370fd49bf63fc3a7ba0027340bda15c60d459e4ed7b91",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520411084.htm"
+      },
+      "ndl": {
+        "detail": {
+          "archive": "api/ndl-index/372f00ad3630f510402b75f05f7e8f10474fe0998811a944b6ac51df2683ece0.json",
+          "sha256": "fd05de437c63cd076e2533c6d34faead52746d6a8a1731660574f4484095517f",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000044609"
+        },
+        "history": {
+          "archive": "api/ndl-index/662ea5d6c17f6a1c2ed67a0eb7ca0b3b524c66de552d8422a3fff423652558d5.json",
+          "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000044609"
+        },
+        "links": {
+          "archive": "api/ndl-index/005c540289f281ad88935ba88cf2f1d65bdb220f1d8bf41b7424aabbfdeeb418.json",
+          "sha256": "780a59d3e104223463ce0dde87ef74fd67125d8a44ee22e714e32ecc866780da",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000044609"
+        }
+      },
+      "ndlid": "0000044609",
+      "number": "昭和二十七年法律第八十四号",
+      "promulgated": "1952-04-11",
+      "search": {
+        "archive": "api/ndl-index/a56e6ab142023e5109bb496134ac6957bc4243180f36d317c0fe2ff6faf1fa3c.json",
+        "sha256": "9b27e5effccdfbe1001f174099cc1d0d3007b38d8095b7fe0606d6242cc9a901",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/search/detail?fw=%E6%98%AD%E5%92%8C27%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC84%E5%8F%B7&fwc=0"
+      },
+      "title": "夏時刻法を廃止する法律"
+    },
+    {
+      "clauses": [
+        [
+          "CA00007",
+          "第二条　この法律において「公共工事」とは、国、日本国有鉄道、日本専売公社又は地方公共団体その他の公共団体の発注する土木建築に関する工事をいい、資源の開発等についての重要な土木建築に関する工事であつて、建設大臣の指定するものを含むものとする。"
+        ],
+        [
+          "CA00008",
+          "２　この法律において「前払金の保証」とは、公共工事に関してその発注者が前金払をする場合において、請負者から保証料を受け取り、当該請負者が債務を履行しないために発注者がその工事の請負契約を解除したときに、前金払をした額（出来形払をしたときは、その金額を加えた額）から当該工事の既済部分に対する代価に相当する額を控除した額（前金払をした額に出来形払をした額を加えた場合においては、前金払をした額を限度とする。以下「保証金」という。）の支払を当該請負者に代つて引き受けることをいう。"
+        ],
+        [
+          "CA00009",
+          "３　この法律において「前払金保証事業」とは、前払金の保証をすることを目的とする事業をいう。"
+        ],
+        [
+          "CA00010",
+          "４　この法律において「保証事業会社」とは、第五条の規定により建設大臣の登録を受けて前払金保証事業を営む会社をいう。"
+        ]
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/dc9667c90ea3cbb801739d296a798813b2f7eba7bc2c786c61c7a850baeaed12.html",
+        "bytes": 34592,
+        "page_title": "法律第百八十四号（昭二七・六・一二）",
+        "sha256": "fa0bac57913c6e1d038341a7585a1b6be22cebc97a0c5e4b69008453c1f81e31",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520612184.htm"
+      },
+      "ndl": {
+        "detail": {
+          "archive": "api/ndl-index/01b5833c0db1370ea7c60f417c651773693d119103e6b37c4a44fa845eafc65b.json",
+          "sha256": "bbde05741f7a4decf75f52140f08aac58254e7b7d4d3bcfe65a18fa274ca5b57",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000044829"
+        },
+        "history": {
+          "archive": "api/ndl-index/355252b658bdbe661ddfedcbfea315702ea55984b6dcfb224f306b065166be3e.json",
+          "sha256": "d4cf4e65fd26f6a1206264069512fb30936722020dfe57256d4db6f58733c470",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000044829"
+        },
+        "links": {
+          "archive": "api/ndl-index/186c3dab4b25329d7aac7b816ad780f6a3c23ae736250dc7b54069d824b2cb2c.json",
+          "sha256": "31eff68e76bc3496b0d8bff0911bd10c3d2851e7d4940793c7e3fe07cda300f7",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000044829"
+        }
+      },
+      "ndlid": "0000044829",
+      "number": "昭和二十七年法律第百八十四号",
+      "promulgated": "1952-06-12",
+      "search": {
+        "archive": "api/ndl-index/85c3691adbd4a7076eec693a23699c946dfbe65a716df694e28037bbefb0ab47.json",
+        "sha256": "93e05b4c05cea4c16c3b03040278f8fb0bd1e6453a401cc8e6963583f87f6d97",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/search/detail?fw=%E6%98%AD%E5%92%8C27%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC184%E5%8F%B7&fwc=0"
+      },
+      "title": "公共工事の前払金保証事業に関する法律"
+    }
+  ],
+  "printed_number": "昭和二十七年法律第八十四号",
+  "quote": "昭和二十七年法律第八十四号）第二条第四項",
+  "screen_observation_sha256": "21a8ab58cacdbe3fdcc931676537e3d0cb2bc0ca3bab242b16e229fe909ee79d",
+  "source": {
+    "asof": [
+      {
+        "catalogue_candidates": [
+          "337M5000008A001_20170401_429M6000008A001"
+        ],
+        "date": "2017-04-01",
+        "printed_number": "昭和二十七年法律第八十四号",
+        "revision": "337M5000008A001_20170401_429M6000008A001",
+        "sha256": "86bbf0ed522c627a16eb99a830a2d80bd1733beebed280c83637bfc5666e6ac4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/337M5000008A001?asof=2017-04-01&response_format=xml"
+      },
+      {
+        "catalogue_candidates": [
+          "337M5000008A001_20170401_429M6000008A001"
+        ],
+        "date": "2017-07-31",
+        "printed_number": "昭和二十七年法律第八十四号",
+        "revision": "337M5000008A001_20170401_429M6000008A001",
+        "sha256": "86bbf0ed522c627a16eb99a830a2d80bd1733beebed280c83637bfc5666e6ac4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/337M5000008A001?asof=2017-07-31&response_format=xml"
+      },
+      {
+        "catalogue_candidates": [
+          "337M5000008A001_20170801_429M6000008A001",
+          "337M5000008A001_20170801_429M6000008A002"
+        ],
+        "date": "2017-08-01",
+        "printed_number": "昭和二十七年法律第百八十四号",
+        "revision": "337M5000008A001_20170801_429M6000008A002",
+        "sha256": "0b38dd79c0e53676d6f2bdb6383bc3acdecc9d5d14eaf376ac96a02efe066301",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/337M5000008A001?asof=2017-08-01&response_format=xml"
+      }
+    ],
+    "boundary_candidates": [
+      "337M5000008A001_20170801_429M6000008A001",
+      "337M5000008A001_20170801_429M6000008A002"
+    ],
+    "catalogue": {
+      "sha256": "85f20ea2d634d5766ae46059dce69053ca0fab5e4524cc741ed0bd0e342952b0",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/337M5000008A001?response_format=json"
+    },
+    "exact_editions": [
+      {
+        "consolidated_supplementary_schedules": {
+          "平成二九年三月三一日内閣府・総務省・文部科学省令第一号": {
+            "clauses": [
+              "この命令は、次の各号に掲げる区分に応じ、それぞれ当該各号に定める日から施行する。"
+            ],
+            "extract_flag": "true",
+            "items": [
+              [
+                "一",
+                "別表第一号表及び附則別表第一の改正規定並びに附則第三条の規定",
+                "平成二十九年四月一日"
+              ],
+              [
+                "二",
+                "第百二十条の改正規定及び次条の規定",
+                "平成二十九年八月一日"
+              ],
+              [
+                "三",
+                "目次の改正規定及び第四章第二節中第百十九条の四の次に一条を加える改正規定",
+                "平成三十年一月一日"
+              ]
+            ],
+            "path": "/Law[1]/LawBody[1]/SupplProvision[107]/Article[1]/Paragraph[1]"
+          }
+        },
+        "item": {
+          "address": [
+            "1",
+            "9"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[6]/Article[18]/Paragraph[1]/Item[9]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[6]/Article[18]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "公共工事の前払金保証事業に関する法律（昭和二十七年法律第八十四号）第二条第四項に規定する保証事業会社により同条第二項に規定する前払金の保証された工事の代価"
+        },
+        "permission": {
+          "address": [
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[6]/Article[18]/Paragraph[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[6]/Article[18]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "会計単位の長は、次の各号に掲げる経費については、前金払をすることができる。"
+        },
+        "source": {
+          "amendment": "平成二十九年内閣府・総務省・文部科学省令第一号",
+          "archive": "api/historical-text/337M5000008A001_20170401_429M6000008A001.xml",
+          "date": "2017-04-01",
+          "law_number": "昭和三十七年総理府・文部省・自治省令第一号",
+          "revision": "337M5000008A001_20170401_429M6000008A001",
+          "sha256": "86bbf0ed522c627a16eb99a830a2d80bd1733beebed280c83637bfc5666e6ac4",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337M5000008A001_20170401_429M6000008A001?response_format=xml"
+        }
+      },
+      {
+        "consolidated_supplementary_schedules": {
+          "平成二九年三月三一日内閣府・総務省・文部科学省令第一号": {
+            "clauses": [
+              "この命令は、次の各号に掲げる区分に応じ、それぞれ当該各号に定める日から施行する。"
+            ],
+            "extract_flag": null,
+            "items": [
+              [
+                "一",
+                "別表第一号表及び附則別表第一の改正規定並びに附則第三条の規定",
+                "平成二十九年四月一日"
+              ],
+              [
+                "二",
+                "第百二十条の改正規定及び次条の規定",
+                "平成二十九年八月一日"
+              ],
+              [
+                "三",
+                "目次の改正規定及び第四章第二節中第百十九条の四の次に一条を加える改正規定",
+                "平成三十年一月一日"
+              ]
+            ],
+            "path": "/Law[1]/LawBody[1]/SupplProvision[107]/Article[1]/Paragraph[1]"
+          }
+        },
+        "item": {
+          "address": [
+            "1",
+            "9"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[6]/Article[18]/Paragraph[1]/Item[9]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[6]/Article[18]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "公共工事の前払金保証事業に関する法律（昭和二十七年法律第百八十四号）第二条第四項に規定する保証事業会社により同条第二項に規定する前払金の保証された工事の代価"
+        },
+        "permission": {
+          "address": [
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[6]/Article[18]/Paragraph[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[6]/Article[18]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "会計単位の長は、次の各号に掲げる経費については、前金払をすることができる。"
+        },
+        "source": {
+          "amendment": "平成二十九年内閣府・総務省・文部科学省令第一号",
+          "archive": "api/historical-text/337M5000008A001_20170801_429M6000008A001.xml",
+          "date": "2017-08-01",
+          "law_number": "昭和三十七年総理府・文部省・自治省令第一号",
+          "revision": "337M5000008A001_20170801_429M6000008A001",
+          "sha256": "07267bfbc998f57efc893aa546eac76708d9fbb151e5dabc5a6433b7f3585fb4",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337M5000008A001_20170801_429M6000008A001?response_format=xml"
+        }
+      },
+      {
+        "consolidated_supplementary_schedules": {
+          "平成二九年七月三一日内閣府・総務省・文部科学省令第二号": {
+            "clauses": [
+              "この命令は、平成二十九年八月一日から施行する。",
+              "ただし、別紙様式第二十五号の二の改正規定は、平成二十九年十月一日から施行する。"
+            ],
+            "extract_flag": null,
+            "items": [],
+            "path": "/Law[1]/LawBody[1]/SupplProvision[108]/Article[1]/Paragraph[1]"
+          },
+          "平成二九年三月三一日内閣府・総務省・文部科学省令第一号": {
+            "clauses": [
+              "この命令は、次の各号に掲げる区分に応じ、それぞれ当該各号に定める日から施行する。"
+            ],
+            "extract_flag": "false",
+            "items": [
+              [
+                "一",
+                "別表第一号表及び附則別表第一の改正規定並びに附則第三条の規定",
+                "平成二十九年四月一日"
+              ],
+              [
+                "二",
+                "第百二十条の改正規定及び次条の規定",
+                "平成二十九年八月一日"
+              ],
+              [
+                "三",
+                "目次の改正規定及び第四章第二節中第百十九条の四の次に一条を加える改正規定",
+                "平成三十年一月一日"
+              ]
+            ],
+            "path": "/Law[1]/LawBody[1]/SupplProvision[107]/Article[1]/Paragraph[1]"
+          }
+        },
+        "item": {
+          "address": [
+            "1",
+            "9"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[6]/Article[18]/Paragraph[1]/Item[9]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[6]/Article[18]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "公共工事の前払金保証事業に関する法律（昭和二十七年法律第百八十四号）第二条第四項に規定する保証事業会社により同条第二項に規定する前払金の保証された工事の代価"
+        },
+        "permission": {
+          "address": [
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[6]/Article[18]/Paragraph[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[6]/Article[18]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "会計単位の長は、次の各号に掲げる経費については、前金払をすることができる。"
+        },
+        "source": {
+          "amendment": "平成二十九年内閣府・総務省・文部科学省令第二号",
+          "archive": "api/historical-text/337M5000008A001_20170801_429M6000008A002.xml",
+          "date": "2017-08-01",
+          "law_number": "昭和三十七年総理府・文部省・自治省令第一号",
+          "revision": "337M5000008A001_20170801_429M6000008A002",
+          "sha256": "0b38dd79c0e53676d6f2bdb6383bc3acdecc9d5d14eaf376ac96a02efe066301",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337M5000008A001_20170801_429M6000008A002?response_format=xml"
+        }
+      },
+      {
+        "consolidated_supplementary_schedules": {
+          "平成二九年七月三一日内閣府・総務省・文部科学省令第二号": {
+            "clauses": [
+              "この命令は、平成二十九年八月一日から施行する。",
+              "ただし、別紙様式第二十五号の二の改正規定は、平成二十九年十月一日から施行する。"
+            ],
+            "extract_flag": null,
+            "items": [],
+            "path": "/Law[1]/LawBody[1]/SupplProvision[108]/Article[1]/Paragraph[1]"
+          },
+          "平成二九年三月三一日内閣府・総務省・文部科学省令第一号": {
+            "clauses": [
+              "この命令は、次の各号に掲げる区分に応じ、それぞれ当該各号に定める日から施行する。"
+            ],
+            "extract_flag": null,
+            "items": [
+              [
+                "一",
+                "別表第一号表及び附則別表第一の改正規定並びに附則第三条の規定",
+                "平成二十九年四月一日"
+              ],
+              [
+                "二",
+                "第百二十条の改正規定及び次条の規定",
+                "平成二十九年八月一日"
+              ],
+              [
+                "三",
+                "目次の改正規定及び第四章第二節中第百十九条の四の次に一条を加える改正規定",
+                "平成三十年一月一日"
+              ]
+            ],
+            "path": "/Law[1]/LawBody[1]/SupplProvision[107]/Article[1]/Paragraph[1]"
+          }
+        },
+        "item": {
+          "address": [
+            "1",
+            "9"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[6]/Article[18]/Paragraph[1]/Item[9]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[6]/Article[18]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "公共工事の前払金保証事業に関する法律（昭和二十七年法律第百八十四号）第二条第四項に規定する保証事業会社により同条第二項に規定する前払金の保証された工事の代価"
+        },
+        "permission": {
+          "address": [
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[6]/Article[18]/Paragraph[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[6]/Article[18]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "会計単位の長は、次の各号に掲げる経費については、前金払をすることができる。"
+        },
+        "source": {
+          "amendment": "令和八年内閣府・総務省・文部科学省令第五号",
+          "archive": "api/historical-text/337M5000008A001_20261001_508M6000008A005.xml",
+          "date": "2026-10-01",
+          "law_number": "昭和三十七年総理府・文部省・自治省令第一号",
+          "revision": "337M5000008A001_20261001_508M6000008A005",
+          "sha256": "f473f318fe0c647a0649917793a4e9936c915564e44a00aa4bcdce8f3c14755a",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337M5000008A001_20261001_508M6000008A005?response_format=xml"
+        }
+      }
+    ],
+    "order_1_phase_comparison": {
+      "article_53_in_consolidated_order_1_commencement_scope": false,
+      "changed_legal_addresses": [
+        [
+          "53",
+          "1",
+          "9"
+        ]
+      ],
+      "units_compared": 18
+    }
+  },
+  "source_address": [
+    "53",
+    "1",
+    "9"
+  ],
+  "source_amendment_catalogue": {
+    "orders": [
+      {
+        "detail": {
+          "archive": "api/ndl-index/81ac36f330077a8b16256e3fb65514759328fe359938796943d4e71a11de4167.json",
+          "sha256": "866503123014791dcc95fd3cca75b3629f944c8fa50ebba73c9fd8d28d781154",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000142065"
+        },
+        "event": {
+          "announcement_disp": "平成29年3月31日内閣府、総務省、文部科学省令第1号",
+          "disp_uri": null,
+          "law_nm": null,
+          "law_nm_use_div_cd": null,
+          "recognize_aspect": "改正",
+          "recognize_sentence": "平成29年3月31日号外　内閣府・総務・文部科学省令第1号〔第一〇一次改正〕",
+          "revice_law_id": "0000142065",
+          "target_revise_div_cd": "0",
+          "target_revise_div_nm": "改正無し"
+        },
+        "relations": {
+          "archive": "api/ndl-index/1da944c787395ed72fed7223726dd3e26614b87d45df663c0af978df44812a6e.json",
+          "sha256": "373a557a06d4f3e58df5512baa8a8bc7820227d0514ed891b7e6c3fc6ded129a",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000142065"
+        },
+        "title": "地方公務員等共済組合法施行規程の一部を改正する命令"
+      },
+      {
+        "detail": {
+          "archive": "api/ndl-index/e71440d9d908c99a2f6ad78bee66c7e78cc3c2ec8de7806f80db145100c71302.json",
+          "sha256": "4e621a037077dbd84f501195bf88ad25cbedc2ece5febe43684194e30486feb6",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000142965"
+        },
+        "event": {
+          "announcement_disp": "平成29年7月31日内閣府、総務省、文部科学省令第2号",
+          "disp_uri": null,
+          "law_nm": null,
+          "law_nm_use_div_cd": null,
+          "recognize_aspect": "改正",
+          "recognize_sentence": "平成29年7月31日号外　内閣府・総務・文部科学省令第2号〔地方公務員等共済組合法施行規程等の一部を改正する命令一・二条による改正〕",
+          "revice_law_id": "0000142965",
+          "target_revise_div_cd": "0",
+          "target_revise_div_nm": "改正無し"
+        },
+        "relations": {
+          "archive": "api/ndl-index/f7ccb0472bb8402b95f80f45308ea47dcd858cb85801f195fe97f98df34a0f5b.json",
+          "sha256": "373a557a06d4f3e58df5512baa8a8bc7820227d0514ed891b7e6c3fc6ded129a",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000142965"
+        },
+        "title": "地方公務員等共済組合法施行規程等の一部を改正する命令"
+      }
+    ],
+    "source": {
+      "archive": "api/ndl-index/c393a84ef2fb9c63e96884ee571b9dfa34d8a818494b74ad91efc0ac7ce1365e.json",
+      "sha256": "03a47dc945820d2113efce9fab08a9ed67eef899dfb9641286ad7d97d9a941ba",
+      "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000054171"
+    }
+  },
+  "source_law": "337M5000008A001",
+  "span": [
+    19,
+    39
+  ],
+  "status": "historical-printed-law-number-mismatch-with-corrected-later-consolidation",
+  "target": {
+    "asof": [
+      {
+        "date": "2017-04-01",
+        "revision": "327AC0000000184_20150501_426AC0000000091",
+        "sha256": "65027cfed08b59b25aaeffadd494ea9c09e8850bbba0e8ff21905c147676ad1f",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/327AC0000000184?asof=2017-04-01&response_format=xml"
+      },
+      {
+        "date": "2017-08-01",
+        "revision": "327AC0000000184_20150501_426AC0000000091",
+        "sha256": "65027cfed08b59b25aaeffadd494ea9c09e8850bbba0e8ff21905c147676ad1f",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/327AC0000000184?asof=2017-08-01&response_format=xml"
+      }
+    ],
+    "catalogue": {
+      "sha256": "051333732ce9d5cbc242f98b75109707c4d00574ce72aafc74d571f5657f7926",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/327AC0000000184?response_format=json"
+    },
+    "definitions": [
+      {
+        "address": [
+          "2"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "この法律において「前払金の保証」とは、公共工事に関してその発注者が前金払をする場合において、請負者から保証料を受け取り、当該請負者が債務を履行しないために発注者がその公共工事の請負契約を解除したときに、前金払をした額（出来形払をしたときは、その金額を加えた額）から当該公共工事の既済部分に対する代価に相当する額を控除した額（前金払をした額に出来形払をした額を加えた場合においては、前金払をした額を限度とする。以下「保証金」という。）の支払を当該請負者に代つて引き受けることをいう。"
+      },
+      {
+        "address": [
+          "4"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[4]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "この法律において「保証事業会社」とは、第五条の規定により国土交通大臣の登録を受けて前払金保証事業を営む会社をいう。"
+      }
+    ]
+  }
+}

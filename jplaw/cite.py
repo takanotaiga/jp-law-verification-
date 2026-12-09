@@ -61,6 +61,8 @@ EDITION_CUE = re.compile(
 GENERIC = re.compile(r"(?:法|令|条例|別表|別記|様式|付表|附表|規則)[のノ]?$")
 EXPLANATORY_END = re.compile(r"以下(?:(?:この|同)[条項節章款目編部](?:において|中)?)?同じ。\Z")
 PARENTHETICAL_LAW_HEAD = frozenset("法令律則程約条項号等")
+CURRENT_GRAMMAR = "architect-grade-boundary"
+LEGACY_GRAMMAR = "legacy"
 
 
 @dataclass(frozen=True)
@@ -99,7 +101,7 @@ def explanatory_asides(text):
     return ([], []) if stack else (nested, asides)
 
 
-def citations(text, titles):
+def citations(text, titles, *, grammar=CURRENT_GRAMMAR):
     end = 0
     external_seen = False
     external_end = 0
@@ -140,6 +142,12 @@ def citations(text, titles):
             start -= len(title)
             law = title
         end = match.end()
+        if (grammar == CURRENT_GRAMMAR and g["suffix"].endswith(("の一", "の二", "ノ一", "ノ二"))
+                and match.end("suffix") == end and text.startswith("級建築士", end)
+                and (law == "建築士法" or normalized_law_number(law) == "昭和25年法律第202号")):
+            # The last numeral begins the architect's grade, leaving earlier article suffixes intact.
+            g["suffix"] = g["suffix"][:-2]
+            end -= 2
         if g["item"] and not any(parts[:4]) and LAW_ONLY.fullmatch(text[max(0, start-70):end]):
             continue
         left_context = text[max(0, start-12):start]
