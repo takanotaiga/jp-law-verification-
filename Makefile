@@ -23,6 +23,7 @@ ASOF ?= 2026-12-08
 .PHONY: bond-transfer-history-audit
 .PHONY: foreign-measurement-fee-audit foreign-measurement-tariff-audit april-2016-citation-audit currency-payment-basis-audit
 .PHONY: currency-rule-census citation-probability-audit counted-reference-witness-audit counted-reference-index-audit counted-source-review-audit
+.PHONY: counted-supplement-audit counted-meti-ordinances-audit numbered-appendix-audit semantic-relation-audit local-citation-pilot-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -186,6 +187,42 @@ counted-source-review-audit:
 		--output evidence/counted-reference-source-review.json \
 		--lean-output evidence/cases/CountedSourceReviewCertificates.lean \
 		--proof-manifest evidence/counted-reference-source-review-certificates.json
+
+counted-supplement-audit:
+	$(PYTHON) -m jplaw.counted_supplement --verify \
+		--output evidence/counted-supplement.json --rows data/counted-supplement.jsonl
+	$(PYTHON) -m jplaw.counted_supplement_publication --verify \
+		--output evidence/counted-supplement-publication.json
+
+counted-meti-ordinances-audit:
+	$(PYTHON) -m jplaw.counted_meti_ordinances --verify
+
+numbered-appendix-audit:
+	$(PYTHON) -m jplaw.numbered_appendix --verify \
+		--report evidence/numbered-appendix-references.json --rows data/numbered-appendix-references.jsonl
+	$(PYTHON) -m jplaw.numbered_appendix_review --verify \
+		--report evidence/numbered-appendix-references.json --rows data/numbered-appendix-references.jsonl \
+		--output evidence/numbered-appendix-source-review.json
+
+semantic-relation-audit:
+	lake build
+	$(PYTHON) -m jplaw.same_article_opposition --verify \
+		--report evidence/same-article-opposition.json \
+		--lean-output evidence/cases/SameArticleOppositionCertificates.lean \
+		--manifest evidence/same-article-opposition-certificates.json
+	$(PYTHON) -m jplaw.opposition_sample --verify
+	$(PYTHON) -m jplaw.sprinkler_temperature --verify \
+		--report evidence/sprinkler-temperature.json \
+		--lean-output evidence/cases/SprinklerTemperatureCertificates.lean \
+		--manifest evidence/sprinkler-temperature-certificates.json
+
+local-citation-pilot-audit:
+	$(PYTHON) -m jplaw.local_citation_triage --verify --per-stratum 3 \
+		--sample evidence/citation-probability-sample.json \
+		--annotations evidence/citation-probability-annotations.json \
+		--baseline evidence/citation-probability-evaluation.json \
+		--cache evidence/local-citation-pilot-attempts.json \
+		--output evidence/local-citation-pilot-evaluation.json
 
 real-property-audit:
 	lake build

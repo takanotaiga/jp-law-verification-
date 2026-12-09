@@ -1,0 +1,2047 @@
+{
+  "asof": "2026-12-08",
+  "audited_revisions": 4282,
+  "audited_source_sentences": 98451,
+  "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "by_basis": {
+    "antecedent-or-range-unresolved": {
+      "antecedent-or-range-unresolved": 9379
+    },
+    "appendix-law-ambiguous": {
+      "appendix-law-ambiguous": 6
+    },
+    "appendix-law-unidentified": {
+      "appendix-law-unidentified": 7
+    },
+    "cross-law-edition-unverified": {
+      "cross-law-edition-unverified": 1260
+    },
+    "cross-law-temporal-review": {
+      "cross-law-temporal-review": 9
+    },
+    "explicit-local": {
+      "displayed-appendix-present": 1
+    },
+    "historical-or-substitution-appendix-context": {
+      "historical-or-substitution-appendix-context": 31
+    },
+    "implicit-appendix-owner-unverified": {
+      "implicit-appendix-owner-unverified": 29808
+    },
+    "named-law-as-of-inventory": {
+      "displayed-appendix-name-absent": 15,
+      "displayed-appendix-present": 880,
+      "displayed-nested-table-present": 64,
+      "nested-table-label-requires-review": 4,
+      "normalized-appendix-label-collision": 14,
+      "unparsed-target-labels": 3
+    },
+    "named-local": {
+      "displayed-appendix-name-absent": 18
+    },
+    "sentence-start-local-assumption": {
+      "displayed-appendix-name-absent": 270,
+      "displayed-appendix-present": 6773,
+      "displayed-nested-table-present": 27,
+      "nested-table-label-requires-review": 17,
+      "normalized-appendix-label-collision": 253,
+      "unparsed-target-labels": 137
+    }
+  },
+  "by_kind": {
+    "form": {
+      "antecedent-or-range-unresolved": 2527,
+      "appendix-law-ambiguous": 4,
+      "appendix-law-unidentified": 3,
+      "cross-law-edition-unverified": 133,
+      "displayed-appendix-name-absent": 243,
+      "displayed-appendix-present": 4056,
+      "historical-or-substitution-appendix-context": 521,
+      "implicit-appendix-owner-unverified": 21549,
+      "nonoperative-appendix-reference": 477,
+      "normalized-appendix-label-collision": 267,
+      "numbered-appendix-address-requires-review": 28,
+      "quoted-or-inactive-appendix-reference": 2252,
+      "supplementary-appendix-owner-unverified": 41353,
+      "unparsed-target-labels": 21
+    },
+    "table": {
+      "antecedent-or-range-unresolved": 6852,
+      "appendix-law-ambiguous": 2,
+      "appendix-law-unidentified": 4,
+      "cross-law-edition-unverified": 1127,
+      "cross-law-temporal-review": 9,
+      "displayed-appendix-name-absent": 60,
+      "displayed-appendix-present": 3598,
+      "displayed-nested-table-present": 91,
+      "historical-or-substitution-appendix-context": 939,
+      "implicit-appendix-owner-unverified": 8259,
+      "nested-table-label-requires-review": 21,
+      "nonoperative-appendix-reference": 4725,
+      "numbered-appendix-address-requires-review": 1666,
+      "quoted-or-inactive-appendix-reference": 7245,
+      "supplementary-appendix-owner-unverified": 61162,
+      "table-row-or-tariff-address-unverified": 2824,
+      "unparsed-target-labels": 119
+    }
+  },
+  "current_status_counts": {
+    "antecedent-or-range-unresolved": 5123,
+    "appendix-law-ambiguous": 6,
+    "appendix-law-unidentified": 7,
+    "cross-law-temporal-review": 9,
+    "displayed-appendix-name-absent": 282,
+    "displayed-appendix-present": 4087,
+    "displayed-nested-table-present": 75,
+    "historical-or-substitution-appendix-context": 1162,
+    "implicit-appendix-owner-unverified": 19924,
+    "nested-table-label-requires-review": 19,
+    "nonoperative-appendix-reference": 3171,
+    "normalized-appendix-label-collision": 97,
+    "numbered-appendix-address-requires-review": 1049,
+    "quoted-or-inactive-appendix-reference": 3104,
+    "supplementary-appendix-owner-unverified": 34251,
+    "table-row-or-tariff-address-unverified": 1784,
+    "unparsed-target-labels": 85
+  },
+  "examples": {
+    "antecedent-or-range-unresolved": [
+      {
+        "basis": "antecedent-or-range-unresolved",
+        "kind": "table",
+        "number": [
+          "2"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "別表二",
+        "revision": "132M10001000024_20250602_507M60000800062",
+        "source_sha256": "a3c69fa7799989a7bf503c8040f4e4fe0366f88285a01491a79f8e06814d355a",
+        "source_text": "船舶法第四条又ハ第九条ノ規定ニ依リ船舶ノ総トン数ノ測度又ハ改測ヲ受ケタルトキハ船舶所有者ハ当該管海官庁ノ指定スル所ニ従ヒ別表二船舶総トン数測度手数料表ニ定ムル測度手数料（情報通信技術活用法第六条第一項ノ規定ニ依リ同項ニ規定スル電子情報処理組織ヲ使用シテ船舶ノ総トン数ノ測度又ハ改測ヲ申請スル場合ニ於テハ別表二ノ二船舶総トン数測度手数料表ニ定ムル測度手数料）ヲ納付スヘシ",
+        "span": [
+          60,
+          63
+        ],
+        "status": "antecedent-or-range-unresolved",
+        "target_paths": [],
+        "target_revision": ""
+      },
+      {
+        "basis": "antecedent-or-range-unresolved",
+        "kind": "table",
+        "number": [
+          "2",
+          "2"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "別表二ノ二",
+        "revision": "132M10001000024_20250602_507M60000800062",
+        "source_sha256": "a3c69fa7799989a7bf503c8040f4e4fe0366f88285a01491a79f8e06814d355a",
+        "source_text": "船舶法第四条又ハ第九条ノ規定ニ依リ船舶ノ総トン数ノ測度又ハ改測ヲ受ケタルトキハ船舶所有者ハ当該管海官庁ノ指定スル所ニ従ヒ別表二船舶総トン数測度手数料表ニ定ムル測度手数料（情報通信技術活用法第六条第一項ノ規定ニ依リ同項ニ規定スル電子情報処理組織ヲ使用シテ船舶ノ総トン数ノ測度又ハ改測ヲ申請スル場合ニ於テハ別表二ノ二船舶総トン数測度手数料表ニ定ムル測度手数料）ヲ納付スヘシ",
+        "span": [
+          151,
+          156
+        ],
+        "status": "antecedent-or-range-unresolved",
+        "target_paths": [],
+        "target_revision": ""
+      }
+    ],
+    "appendix-law-ambiguous": [
+      {
+        "basis": "appendix-law-ambiguous",
+        "kind": "table",
+        "number": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "別表第一",
+        "revision": "336CO0000000153_20260401_508CO0000000085",
+        "source_sha256": "52ba5a1132a4688468afb651da71404efebbeebf0fa3c37144ba61ee7d123dd1",
+        "source_text": "別表に掲げる物品につき暫定法の別表第一の品名の欄に規定する政令で定める数量は、それぞれ別表の期間の欄に掲げる期間につき同表の下欄に掲げる数量とする。",
+        "span": [
+          15,
+          19
+        ],
+        "status": "appendix-law-ambiguous",
+        "target_paths": [],
+        "target_revision": ""
+      },
+      {
+        "basis": "appendix-law-ambiguous",
+        "kind": "table",
+        "number": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "別表第一",
+        "revision": "336CO0000000153_20260401_508CO0000000085",
+        "source_sha256": "52ba5a1132a4688468afb651da71404efebbeebf0fa3c37144ba61ee7d123dd1",
+        "source_text": "証明書の交付を受けた者は、当該証明書に係る物品につき暫定法の別表第一に掲げる税率のうち一定の数量を限度として定められている税率の適用を受けて当該物品を輸入しようとするときは、その輸入申告（特例申告（関税法（昭和二十九年法律第六十一号）第七条の二第二項に規定する特例申告をいう。以下この項において同じ。）に係る貨物にあつては、特例申告。以下この項において同じ。）に際し、当該証明書を税関長に提出しなければならない。",
+        "span": [
+          30,
+          34
+        ],
+        "status": "appendix-law-ambiguous",
+        "target_paths": [],
+        "target_revision": ""
+      }
+    ],
+    "appendix-law-unidentified": [
+      {
+        "basis": "appendix-law-unidentified",
+        "kind": "table",
+        "number": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/Item[2]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]",
+        "quote": "別表一",
+        "revision": "325M50000040054_19530807_328M50000040063",
+        "source_sha256": "974937a4b706cedc925c5dc3f575e89d587298a649e46672dee28d8783ebbc9d",
+        "source_text": "固定資産の耐用年数等に関する省令（昭和二十六年大蔵省令第五十号）別表一又は別表四に掲げる資産については、その基準日以後の使用可能年数を見積り、その年数を、当該資産について同表に定められた耐用年数を一・一五倍した年数から控除した年数",
+        "span": [
+          32,
+          35
+        ],
+        "status": "appendix-law-unidentified",
+        "target_paths": [],
+        "target_revision": ""
+      },
+      {
+        "basis": "appendix-law-unidentified",
+        "kind": "table",
+        "number": [
+          "2"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[1]/Item[8]/Subitem1[1]/Subitem1Sentence[1]/Column[2]/Sentence[1]",
+        "quote": "別表二",
+        "revision": "334AC0000000165_19621001_337AC0000000161",
+        "source_sha256": "9e6505f8822bfdaad6432ff2c0bf18e4764ebd237cc4abc581a42c5a2af9008a",
+        "source_text": "第一号に掲げる金額に準じて計算した金額（電話加入権を譲渡した者にあつては、当該譲渡の請求があつた時における旧電話規則（昭和十二年逓信省令第七十三号）第六十六条及び第八十条又は旧電信電話料金法（昭和二十三年法律第百五号）別表二に規定する加入料及び装置料（加入申込受理の場合の装置料をいう。）の合計額にその者が譲渡した電話加入権に係る加入電話の数を乗じて得た金額とする。ただし、その者が既に返還政令附則第十二項の規定により請求することができる金額を受領しているときは、これに相当する金額を控除した金額とする。）",
+        "span": [
+          109,
+          112
+        ],
+        "status": "appendix-law-unidentified",
+        "target_paths": [],
+        "target_revision": ""
+      }
+    ],
+    "cross-law-edition-unverified": [
+      {
+        "basis": "cross-law-edition-unverified",
+        "kind": "table",
+        "number": [
+          "1",
+          "5"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Article[6]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "別表第一の五",
+        "revision": "215M10000008036_20270801_508M60000100151",
+        "source_sha256": "4dfe2762f4cfaa343cd65156fb07247c65e50bd8a7991af52c2e89a7340b5fea",
+        "source_text": "日本の国籍を有しない者であって、出入国管理及び難民認定法（昭和二十六年政令第三百十九号。以下「入管法」という。）第七条第一項第二号の規定に基づく入管法別表第一の五の表の下欄に掲げる活動として法務大臣が定める活動のうち、本邦に相当期間滞在して、病院若しくは診療所に入院し疾病若しくは傷害について医療を受ける活動又は当該入院の前後に当該疾病若しくは傷害について継続して医療を受ける活動を行うもの及びこれらの活動を行う者の日常生活上の世話をする活動を行うもの",
+        "span": [
+          75,
+          81
+        ],
+        "status": "cross-law-edition-unverified",
+        "target_paths": [],
+        "target_revision": ""
+      },
+      {
+        "basis": "cross-law-edition-unverified",
+        "kind": "table",
+        "number": [
+          "1",
+          "5"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Article[6]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+        "quote": "別表第一の五",
+        "revision": "215M10000008036_20270801_508M60000100151",
+        "source_sha256": "4dfe2762f4cfaa343cd65156fb07247c65e50bd8a7991af52c2e89a7340b5fea",
+        "source_text": "日本の国籍を有しない者であって、入管法第七条第一項第二号の規定に基づく入管法別表第一の五の表の下欄に掲げる活動として法務大臣が定める活動のうち、本邦において一年を超えない期間滞在し、観光、保養その他これらに類似する活動を行うもの",
+        "span": [
+          38,
+          44
+        ],
+        "status": "cross-law-edition-unverified",
+        "target_paths": [],
+        "target_revision": ""
+      }
+    ],
+    "cross-law-temporal-review": [
+      {
+        "basis": "cross-law-temporal-review",
+        "kind": "table",
+        "number": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[8]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "別表第一",
+        "revision": "325M50000400088_20260601_508M60000400055",
+        "source_sha256": "f9f0a9a44ef2008640de1c5073b9f0ab30c9c8e7923f230df665826a209e348e",
+        "source_text": "試験を受けようとする者は、様式第三十一の受験願書に写真（旅券法施行規則（平成元年外務省令第十一号）別表第一に定める要件を満たしたもので、その裏面には、撮影年月日、氏名及び年齢を記載したもの）を添えて経済産業大臣の行う試験にあつては経済産業大臣（法第三十一条の三第一項の規定に基づき経済産業大臣が受験願書の受理の事務を含む試験事務を指定試験機関に行わせている場合にあつては、指定試験機関）に、都道府県知事の行う試験にあつては当該都道府県知事（法第三十一条の三第一項の規定に基づき都道府県知事が受験願書の受理の事務を含む試験事務を指定試験機関に行わせている場合にあつては、指定試験機関）に提出しなければならない。",
+        "span": [
+          49,
+          53
+        ],
+        "status": "cross-law-temporal-review",
+        "target_paths": [],
+        "target_revision": ""
+      },
+      {
+        "basis": "cross-law-temporal-review",
+        "kind": "table",
+        "number": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[9]/Article[11]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "別表第一",
+        "revision": "329M50000002040_20261016_508M60002000026",
+        "source_sha256": "fa8bc7da8418736759347f14465e7ea6f98b608ab3b9fc7cb3d776d0176140eb",
+        "source_text": "防衛省の職員の給与等に関する法律別表第一自衛隊教官俸給表の職務の級二級の隊員",
+        "span": [
+          16,
+          20
+        ],
+        "status": "cross-law-temporal-review",
+        "target_paths": [],
+        "target_revision": ""
+      }
+    ],
+    "displayed-appendix-name-absent": [
+      {
+        "basis": "sentence-start-local-assumption",
+        "kind": "table",
+        "number": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+        "quote": "別表第一",
+        "revision": "324M50000400064_20251012_507M60000400066",
+        "source_sha256": "5e606c74df1298a145b7a49c5a9c46536dd41557f8339209c1d095f4301e5a76",
+        "source_text": "別表第一で定める様式による輸出許可申請書二通",
+        "span": [
+          0,
+          4
+        ],
+        "status": "displayed-appendix-name-absent",
+        "target_paths": [],
+        "target_revision": "324M50000400064_20251012_507M60000400066",
+        "target_sha256": "5e606c74df1298a145b7a49c5a9c46536dd41557f8339209c1d095f4301e5a76"
+      },
+      {
+        "basis": "sentence-start-local-assumption",
+        "kind": "table",
+        "number": [
+          "1",
+          "2"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[2]/Sentence[1]",
+        "quote": "別表第一の二",
+        "revision": "324M50000400064_20251012_507M60000400066",
+        "source_sha256": "5e606c74df1298a145b7a49c5a9c46536dd41557f8339209c1d095f4301e5a76",
+        "source_text": "別表第一の二で定める様式による輸出承認申請書（同項第一号の三から第一号の八までのいずれかに該当する場合にあっては、別表第一の二の二で定める様式による輸出承認申請書、同項第二号に該当する場合にあっては、別表第二で定める様式による委託加工貿易契約による輸出承認申請書）三通（経済産業大臣が別に定める場合にあっては、二通）",
+        "span": [
+          0,
+          6
+        ],
+        "status": "displayed-appendix-name-absent",
+        "target_paths": [],
+        "target_revision": "324M50000400064_20251012_507M60000400066",
+        "target_sha256": "5e606c74df1298a145b7a49c5a9c46536dd41557f8339209c1d095f4301e5a76"
+      }
+    ],
+    "displayed-appendix-present": [
+      {
+        "basis": "sentence-start-local-assumption",
+        "kind": "form",
+        "number": [
+          "21"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Article[2]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+        "quote": "様式第二十一号",
+        "revision": "215M10000008036_20261028_508M60000100151",
+        "source_sha256": "5b101afa10f07144842203431e8dc7cb52e2fb725307ed335a844ffe1bcd12ab",
+        "source_text": "様式第二十一号",
+        "span": [
+          0,
+          7
+        ],
+        "status": "displayed-appendix-present",
+        "target_paths": [
+          "/Law[1]/LawBody[1]/AppdxStyle[37]"
+        ],
+        "target_revision": "215M10000008036_20261028_508M60000100151",
+        "target_sha256": "5b101afa10f07144842203431e8dc7cb52e2fb725307ed335a844ffe1bcd12ab"
+      },
+      {
+        "basis": "sentence-start-local-assumption",
+        "kind": "form",
+        "number": [
+          "22"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Article[2]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[2]/Sentence[1]",
+        "quote": "様式第二十二号",
+        "revision": "215M10000008036_20261028_508M60000100151",
+        "source_sha256": "5b101afa10f07144842203431e8dc7cb52e2fb725307ed335a844ffe1bcd12ab",
+        "source_text": "様式第二十二号",
+        "span": [
+          0,
+          7
+        ],
+        "status": "displayed-appendix-present",
+        "target_paths": [
+          "/Law[1]/LawBody[1]/AppdxStyle[38]"
+        ],
+        "target_revision": "215M10000008036_20261028_508M60000100151",
+        "target_sha256": "5b101afa10f07144842203431e8dc7cb52e2fb725307ed335a844ffe1bcd12ab"
+      }
+    ],
+    "displayed-nested-table-present": [
+      {
+        "basis": "named-law-as-of-inventory",
+        "kind": "table",
+        "number": [
+          "1",
+          "5"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Article[6]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "別表第一の五",
+        "revision": "215M10000008036_20261028_508M60000100151",
+        "source_sha256": "5b101afa10f07144842203431e8dc7cb52e2fb725307ed335a844ffe1bcd12ab",
+        "source_text": "日本の国籍を有しない者であって、出入国管理及び難民認定法（昭和二十六年政令第三百十九号。以下「入管法」という。）第七条第一項第二号の規定に基づく入管法別表第一の五の表の下欄に掲げる活動として法務大臣が定める活動のうち、本邦に相当期間滞在して、病院若しくは診療所に入院し疾病若しくは傷害について医療を受ける活動又は当該入院の前後に当該疾病若しくは傷害について継続して医療を受ける活動を行うもの及びこれらの活動を行う者の日常生活上の世話をする活動を行うもの",
+        "span": [
+          75,
+          81
+        ],
+        "status": "displayed-nested-table-present",
+        "target_paths": [
+          "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[5]"
+        ],
+        "target_revision": "326CO0000000319_20261001_508AC0000000032",
+        "target_sha256": "920d5ad9e149a2c52c99c0a981e10c89e3e4a1f162df9c91c886f802125735f2"
+      },
+      {
+        "basis": "named-law-as-of-inventory",
+        "kind": "table",
+        "number": [
+          "1",
+          "5"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Article[6]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+        "quote": "別表第一の五",
+        "revision": "215M10000008036_20261028_508M60000100151",
+        "source_sha256": "5b101afa10f07144842203431e8dc7cb52e2fb725307ed335a844ffe1bcd12ab",
+        "source_text": "日本の国籍を有しない者であって、入管法第七条第一項第二号の規定に基づく入管法別表第一の五の表の下欄に掲げる活動として法務大臣が定める活動のうち、本邦において一年を超えない期間滞在し、観光、保養その他これらに類似する活動を行うもの",
+        "span": [
+          38,
+          44
+        ],
+        "status": "displayed-nested-table-present",
+        "target_paths": [
+          "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[5]"
+        ],
+        "target_revision": "326CO0000000319_20261001_508AC0000000032",
+        "target_sha256": "920d5ad9e149a2c52c99c0a981e10c89e3e4a1f162df9c91c886f802125735f2"
+      }
+    ],
+    "historical-or-substitution-appendix-context": [
+      {
+        "basis": "",
+        "kind": "table",
+        "number": [
+          "5"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[1]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+        "quote": "別表第五",
+        "revision": "315M10000100005_20261001_508M60000100144",
+        "source_sha256": "353e8ec86449455a1012826eee145b9bc9e5f44a4680082f87692f79901a019a",
+        "source_text": "法第八十八条第一項に規定する障害年金の額は、障害の原因となった疾病又は負傷の発生した日が令和七年三月三十一日以前であるときは、最終標準報酬日額にその日に応じ別表第五に定める率を乗じて得た額（その額が四万六千三百三十円を超えるときは四万六千三百三十円）から労働者災害補償保険法第八条の三第二項において読み替えられた同法第八条の二第二項第二号に定める額（以下「最高限度額」という。）を控除した額に、障害の程度に応じて法別表第二に定める日数を乗じて得た額とする。",
+        "span": [
+          78,
+          82
+        ],
+        "status": "historical-or-substitution-appendix-context",
+        "target_paths": [],
+        "target_revision": ""
+      },
+      {
+        "basis": "",
+        "kind": "table",
+        "number": [
+          "2"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[1]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+        "quote": "別表第二",
+        "revision": "315M10000100005_20261001_508M60000100144",
+        "source_sha256": "353e8ec86449455a1012826eee145b9bc9e5f44a4680082f87692f79901a019a",
+        "source_text": "法第八十八条第一項に規定する障害年金の額は、障害の原因となった疾病又は負傷の発生した日が令和七年三月三十一日以前であるときは、最終標準報酬日額にその日に応じ別表第五に定める率を乗じて得た額（その額が四万六千三百三十円を超えるときは四万六千三百三十円）から労働者災害補償保険法第八条の三第二項において読み替えられた同法第八条の二第二項第二号に定める額（以下「最高限度額」という。）を控除した額に、障害の程度に応じて法別表第二に定める日数を乗じて得た額とする。",
+        "span": [
+          207,
+          211
+        ],
+        "status": "historical-or-substitution-appendix-context",
+        "target_paths": [],
+        "target_revision": ""
+      }
+    ],
+    "implicit-appendix-owner-unverified": [
+      {
+        "basis": "implicit-appendix-owner-unverified",
+        "kind": "table",
+        "number": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "別表一",
+        "revision": "132M10001000024_20250602_507M60000800062",
+        "source_sha256": "a3c69fa7799989a7bf503c8040f4e4fe0366f88285a01491a79f8e06814d355a",
+        "source_text": "管海官庁ハ別表一ノ書類ニ付テハ同表ニ定ムル期間之ヲ保存スベシ",
+        "span": [
+          5,
+          8
+        ],
+        "status": "implicit-appendix-owner-unverified",
+        "target_paths": [],
+        "target_revision": ""
+      },
+      {
+        "basis": "implicit-appendix-owner-unverified",
+        "kind": "table",
+        "number": [
+          "3"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[4]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "別表三",
+        "revision": "132M10001000024_20250602_507M60000800062",
+        "source_sha256": "a3c69fa7799989a7bf503c8040f4e4fe0366f88285a01491a79f8e06814d355a",
+        "source_text": "前項ノ測度手数料ハ外国ニ於テ測度又ハ改測ヲ受ケタル場合ニハ別表三外国ニ於ケル船舶総トン数測度手数料表（情報通信技術活用法第六条第一項ノ規定ニ依リ同項ニ規定スル電子情報処理組織ヲ使用シテ船舶ノ総トン数ノ測度又ハ改測ヲ申請スル場合ニ於テハ別表三ノ二外国ニ於ケル船舶総トン数測度手数料表）ノ定ムル所ニ依ル",
+        "span": [
+          29,
+          32
+        ],
+        "status": "implicit-appendix-owner-unverified",
+        "target_paths": [],
+        "target_revision": ""
+      }
+    ],
+    "nested-table-label-requires-review": [
+      {
+        "basis": "sentence-start-local-assumption",
+        "kind": "table",
+        "number": [
+          "2",
+          "39"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "別表第二の三九",
+        "revision": "324CO0000000378_20261016_508CO0000000325",
+        "source_sha256": "a7c1b2ea42b6844ea1c66b6e6dea3cb14ae345f3596b179d759964689a5b07cc",
+        "source_text": "別表第二の三九から四一まで及び四三の項の中欄に掲げる貨物（同表の四三の項の中欄に掲げる貨物にあつては、経済産業大臣が告示で定めるものを除く。）に係る第二条第一項の規定による承認の権限",
+        "span": [
+          0,
+          7
+        ],
+        "status": "nested-table-label-requires-review",
+        "target_paths": [],
+        "target_revision": "324CO0000000378_20261016_508CO0000000325",
+        "target_sha256": "a7c1b2ea42b6844ea1c66b6e6dea3cb14ae345f3596b179d759964689a5b07cc"
+      },
+      {
+        "basis": "sentence-start-local-assumption",
+        "kind": "table",
+        "number": [
+          "1",
+          "5"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        "quote": "別表第一の五",
+        "revision": "324CO0000000378_20261016_508CO0000000325",
+        "source_sha256": "a7c1b2ea42b6844ea1c66b6e6dea3cb14ae345f3596b179d759964689a5b07cc",
+        "source_text": "別表第一の五から一三まで又は一五の項の中欄に掲げる貨物であつて、総価額が百万円（別表第三の三に掲げる貨物にあつては、五万円）以下のもの（外国向け仮陸揚げ貨物を除く。）を別表第四に掲げる地域以外の地域を仕向地として輸出しようとするとき（別表第三に掲げる地域を仕向地として輸出しようとする場合にあつては、第三号のロ及びニのいずれの場合にも、又は同表に掲げる地域以外の地域を仕向地として輸出しようとする場合にあつては、同号のイ、ロ及びニのいずれの場合にも（別表第三の二に掲げる地域（イラク及び北朝鮮を除く。）を仕向地として輸出しようとする場合にあつては、同号のイからニまでのいずれの場合にも）該当しないときに限る。）。",
+        "span": [
+          0,
+          6
+        ],
+        "status": "nested-table-label-requires-review",
+        "target_paths": [],
+        "target_revision": "324CO0000000378_20261016_508CO0000000325",
+        "target_sha256": "a7c1b2ea42b6844ea1c66b6e6dea3cb14ae345f3596b179d759964689a5b07cc"
+      }
+    ],
+    "nonoperative-appendix-reference": [
+      {
+        "basis": "",
+        "kind": "table",
+        "number": [
+          "2204"
+        ],
+        "path": "/Law[1]/LawBody[1]/AppdxTable[3]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[2]/Sentence[1]",
+        "quote": "別表第二二〇四",
+        "revision": "143AC0000000054_20260601_508AC0000000005",
+        "source_sha256": "aa696dc4d29f91819e9e94c5679faa0319a07a09ca2eb1cd0221143576a690c8",
+        "source_text": "（１）　別表第二二〇四・一〇号から第二二〇四・二九号まで、第二二〇五・一〇号又は第二二〇五・九〇号の二に掲げる物品",
+        "span": [
+          4,
+          11
+        ],
+        "status": "nonoperative-appendix-reference",
+        "target_paths": [],
+        "target_revision": ""
+      },
+      {
+        "basis": "",
+        "kind": "table",
+        "number": [
+          "2208"
+        ],
+        "path": "/Law[1]/LawBody[1]/AppdxTable[3]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[2]/Sentence[1]",
+        "quote": "別表第二二〇八",
+        "revision": "143AC0000000054_20260601_508AC0000000005",
+        "source_sha256": "aa696dc4d29f91819e9e94c5679faa0319a07a09ca2eb1cd0221143576a690c8",
+        "source_text": "（２）　別表第二二〇八・九〇号の一の（二）のＢの（ｂ）に掲げる物品",
+        "span": [
+          4,
+          11
+        ],
+        "status": "nonoperative-appendix-reference",
+        "target_paths": [],
+        "target_revision": ""
+      }
+    ],
+    "normalized-appendix-label-collision": [
+      {
+        "basis": "sentence-start-local-assumption",
+        "kind": "form",
+        "number": [
+          "8"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[100]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[2]/Sentence[1]",
+        "quote": "別記第八号様式",
+        "revision": "325M50004000040_20261101_508M60000800085",
+        "source_sha256": "95ac3d4680945f2da197dc7e03df6b0640d8809186c67f10d725dbaae591f0ae",
+        "source_text": "別記第八号様式",
+        "span": [
+          0,
+          7
+        ],
+        "status": "normalized-appendix-label-collision",
+        "target_paths": [
+          "/Law[1]/LawBody[1]/AppdxStyle[10]",
+          "/Law[1]/LawBody[1]/AppdxStyle[11]"
+        ],
+        "target_revision": "325M50004000040_20261101_508M60000800085",
+        "target_sha256": "95ac3d4680945f2da197dc7e03df6b0640d8809186c67f10d725dbaae591f0ae"
+      },
+      {
+        "basis": "sentence-start-local-assumption",
+        "kind": "form",
+        "number": [
+          "42",
+          "7"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[100]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[3]/Sentence[1]",
+        "quote": "別記第四十二号の七様式",
+        "revision": "325M50004000040_20261101_508M60000800085",
+        "source_sha256": "95ac3d4680945f2da197dc7e03df6b0640d8809186c67f10d725dbaae591f0ae",
+        "source_text": "別記第四十二号の七様式",
+        "span": [
+          0,
+          11
+        ],
+        "status": "normalized-appendix-label-collision",
+        "target_paths": [
+          "/Law[1]/LawBody[1]/AppdxStyle[112]",
+          "/Law[1]/LawBody[1]/AppdxStyle[113]"
+        ],
+        "target_revision": "325M50004000040_20261101_508M60000800085",
+        "target_sha256": "95ac3d4680945f2da197dc7e03df6b0640d8809186c67f10d725dbaae591f0ae"
+      }
+    ],
+    "numbered-appendix-address-requires-review": [
+      {
+        "basis": "",
+        "kind": "table",
+        "number": [
+          "10"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[2]/Sentence[1]",
+        "quote": "別表第十",
+        "revision": "211M10000040020_20260924_508M60000040059",
+        "source_sha256": "61c233574d8d3726ab6fc440b31b682dddcbb7f4e184c15a96c85129fe502192",
+        "source_text": "別表第十号書式",
+        "span": [
+          0,
+          4
+        ],
+        "status": "numbered-appendix-address-requires-review",
+        "target_paths": [],
+        "target_revision": ""
+      },
+      {
+        "basis": "",
+        "kind": "table",
+        "number": [
+          "10"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[2]/Sentence[1]",
+        "quote": "別表第十",
+        "revision": "211M10000040020_20260924_508M60000040059",
+        "source_sha256": "61c233574d8d3726ab6fc440b31b682dddcbb7f4e184c15a96c85129fe502192",
+        "source_text": "別表第十号の二書式",
+        "span": [
+          0,
+          4
+        ],
+        "status": "numbered-appendix-address-requires-review",
+        "target_paths": [],
+        "target_revision": ""
+      }
+    ],
+    "quoted-or-inactive-appendix-reference": [
+      {
+        "basis": "",
+        "kind": "table",
+        "number": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[34]/Article[6]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "別表一",
+        "revision": "132M10001000024_20250602_507M60000800062",
+        "source_sha256": "a3c69fa7799989a7bf503c8040f4e4fe0366f88285a01491a79f8e06814d355a",
+        "source_text": "法附則第五条第二項の規定の適用を受ける船舶に対する新船舶法施行細則第五十条の規定の適用については、「総トン数」とあるのは「積量」と、「別表一船舶総トン数測度手数料表」とあるのは「船舶のトン数の測度に関する法律の施行に伴う運輸省関係省令の整備に関する省令附則別表一船舶積量測度手数料表」と、「別表二外国ニ於ケル船舶総トン数測度手数料表」とあるのは「船舶のトン数の測度に関する法律の施行に伴う運輸省関係省令の整備に関する省令附則別表二外国ニ於ケル船舶積量測度手数料表」とする。",
+        "span": [
+          67,
+          70
+        ],
+        "status": "quoted-or-inactive-appendix-reference",
+        "target_paths": [],
+        "target_revision": ""
+      },
+      {
+        "basis": "",
+        "kind": "table",
+        "number": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[34]/Article[6]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "別表一",
+        "revision": "132M10001000024_20250602_507M60000800062",
+        "source_sha256": "a3c69fa7799989a7bf503c8040f4e4fe0366f88285a01491a79f8e06814d355a",
+        "source_text": "法附則第五条第二項の規定の適用を受ける船舶に対する新船舶法施行細則第五十条の規定の適用については、「総トン数」とあるのは「積量」と、「別表一船舶総トン数測度手数料表」とあるのは「船舶のトン数の測度に関する法律の施行に伴う運輸省関係省令の整備に関する省令附則別表一船舶積量測度手数料表」と、「別表二外国ニ於ケル船舶総トン数測度手数料表」とあるのは「船舶のトン数の測度に関する法律の施行に伴う運輸省関係省令の整備に関する省令附則別表二外国ニ於ケル船舶積量測度手数料表」とする。",
+        "span": [
+          128,
+          131
+        ],
+        "status": "quoted-or-inactive-appendix-reference",
+        "target_paths": [],
+        "target_revision": ""
+      }
+    ],
+    "supplementary-appendix-owner-unverified": [
+      {
+        "basis": "",
+        "kind": "table",
+        "number": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[27]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "別表第一",
+        "revision": "129AC0000000089_20260624_508AC0000000045",
+        "source_sha256": "4bbaa55efa592c2529a30e2a1aa6b653d11da3b61341ccc235d7d99571e650b7",
+        "source_text": "新地方自治法第二条第九項第一号に規定する第一号法定受託事務については、できる限り新たに設けることのないようにするとともに、新地方自治法別表第一に掲げるもの及び新地方自治法に基づく政令に示すものについては、地方分権を推進する観点から検討を加え、適宜、適切な見直しを行うものとする。",
+        "span": [
+          67,
+          71
+        ],
+        "status": "supplementary-appendix-owner-unverified",
+        "target_paths": [],
+        "target_revision": ""
+      },
+      {
+        "basis": "",
+        "kind": "table",
+        "number": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[58]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "quote": "別表第一",
+        "revision": "129AC0000000089_20260624_508AC0000000045",
+        "source_sha256": "4bbaa55efa592c2529a30e2a1aa6b653d11da3b61341ccc235d7d99571e650b7",
+        "source_text": "第二十七条（住民基本台帳法別表第一から別表第五までの改正規定に限る。）、第四十五条、第四十七条及び第五十五条（行政手続における特定の個人を識別するための番号の利用等に関する法律別表第一及び別表第二の改正規定（同表の二十七の項の改正規定を除く。）に限る。）並びに附則第八条第一項、第五十九条から第六十三条まで、第六十七条及び第七十一条から第七十三条までの規定",
+        "span": [
+          13,
+          17
+        ],
+        "status": "supplementary-appendix-owner-unverified",
+        "target_paths": [],
+        "target_revision": ""
+      }
+    ],
+    "table-row-or-tariff-address-unverified": [
+      {
+        "basis": "",
+        "kind": "table",
+        "number": [
+          "3",
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "別表第三の一",
+        "revision": "323AC0000000168_20260624_508AC0000000046",
+        "source_sha256": "4797b44eabca496b928c457a5f66f79296c32ba11bad6208c13c10b85eb143da",
+        "source_text": "前条第一項の規定による記録の閲覧又は謄写の手数料については、その性質に反しない限り、民事訴訟費用等に関する法律（昭和四十六年法律第四十号）第七条から第十条まで及び別表第三の一の項の規定（同項上欄中「（事件の係属中に当事者等が請求するものを除く。）」とある部分を除く。）を準用する。",
+        "span": [
+          81,
+          87
+        ],
+        "status": "table-row-or-tariff-address-unverified",
+        "target_paths": [],
+        "target_revision": ""
+      },
+      {
+        "basis": "",
+        "kind": "table",
+        "number": [
+          "3",
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "別表第三の一",
+        "revision": "323AC0000000168_20270331_507AC0000000039",
+        "source_sha256": "08af12f4ed0965f75acc66a53f53ac2334bb40874cabc5c986fa35cff20f15df",
+        "source_text": "前条第一項の規定による記録の閲覧又は謄写の手数料については、その性質に反しない限り、民事訴訟費用等に関する法律（昭和四十六年法律第四十号）第七条から第十条まで及び別表第三の一の項の規定（同項上欄中「（事件の係属中に当事者等が請求するものを除く。）」とある部分を除く。）を準用する。",
+        "span": [
+          81,
+          87
+        ],
+        "status": "table-row-or-tariff-address-unverified",
+        "target_paths": [],
+        "target_revision": ""
+      }
+    ],
+    "unparsed-target-labels": [
+      {
+        "basis": "sentence-start-local-assumption",
+        "kind": "table",
+        "number": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "別表第一",
+        "revision": "322AC0000000063_20050321_417AC0000000004",
+        "source_sha256": "8b1c91b0b8d3ec321c6f252c3b7f76e2ade3514fa5712385c060e65a539a4756",
+        "source_text": "別表第一表の通り高等裁判所を、別表第二表の通り地方裁判所を、別表第三表の通り家庭裁判所を、別表第四表の通り簡易裁判所をそれぞれ設立する。",
+        "span": [
+          0,
+          4
+        ],
+        "status": "unparsed-target-labels",
+        "target_paths": [],
+        "target_revision": "322AC0000000063_20050321_417AC0000000004",
+        "target_sha256": "8b1c91b0b8d3ec321c6f252c3b7f76e2ade3514fa5712385c060e65a539a4756"
+      },
+      {
+        "basis": "sentence-start-local-assumption",
+        "kind": "table",
+        "number": [
+          "5"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "別表第五",
+        "revision": "322AC0000000063_20050321_417AC0000000004",
+        "source_sha256": "8b1c91b0b8d3ec321c6f252c3b7f76e2ade3514fa5712385c060e65a539a4756",
+        "source_text": "別表第五表の通り各高等裁判所、地方裁判所、家庭裁判所及び簡易裁判所の管轄区域を定める。",
+        "span": [
+          0,
+          4
+        ],
+        "status": "unparsed-target-labels",
+        "target_paths": [],
+        "target_revision": "322AC0000000063_20050321_417AC0000000004",
+        "target_sha256": "8b1c91b0b8d3ec321c6f252c3b7f76e2ade3514fa5712385c060e65a539a4756"
+      }
+    ]
+  },
+  "indexed_revisions": 10955,
+  "indexed_sentences": 7687724,
+  "limitations": [
+    "numbered 別表 and 様式 references only, using top-level printed labels and explicit nested table titles",
+    "supplements, unnumbered appendices, names inside images, and unresolved antecedents are not resolved",
+    "table rows, tariff codes and range endpoints without repeated appendix labels require separate resolution",
+    "bare sentence-initial names are local only under the recorded assumption",
+    "the chosen as-of cross-law edition and XML matches are evidence of display, not legal applicability",
+    "absence refers to supported labels in the indexed revision; it does not prove a legal defect"
+  ],
+  "named_exceptions": [
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[16]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表第一",
+      "revision": "332M50000100045_20260917_508M60001800001",
+      "source_sha256": "b76a0a4c36e57a1d7185ca50b74396a1aeb7bbd39c05b2a1fd462e635c0f7658",
+      "source_text": "写真（旅券法施行規則（令和四年外務省令第十号）別表第一に定める要件を満たしたものとする。）",
+      "span": [
+        23,
+        27
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "504M60000020010_20260701_508M60000020020",
+      "target_sha256": "e1cead9a7d52e97bfb02ad8142dadeb51426cbf55c14b32358d8a68c67789020"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[19]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "334M50400000002_20190401_431M60400000005",
+      "source_sha256": "bb5452e955af03340dea3f8541464e27be254795cbb33e42f0bb5e455f8fd64c",
+      "source_text": "化学第五研究室においては、化学兵器の禁止及び特定物質の規制等に関する法律施行令（平成七年政令第百九十二号）別表一の項の第三欄又は第四欄に掲げる物質及び同表二の項又は三の項の第三欄又は第四欄に掲げる物質の研究、実験、鑑定及び検査に関する事務（化学第三研究室の所掌に属するものを除く。）をつかさどる。",
+      "span": [
+        53,
+        56
+      ],
+      "status": "unparsed-target-labels",
+      "target_paths": [],
+      "target_revision": "407CO0000000192_20200607_502CO0000000176",
+      "target_sha256": "255841997fbffd21810870caa6f661a1b9a05b6083f02fced4e54c4befd69986"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[4]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+      "quote": "別表三",
+      "revision": "340M50000040012_20261001_505M60000040013",
+      "source_sha256": "8e7e98aa497e276acde595044aa5ab5d541385175a5370bb7c037468ca3f2993",
+      "source_text": "この場合において、別表十九及び別表十九の二の各表の書式に地方法人税法施行規則（平成二十六年財務省令第二十二号）別表三及び防衛特別法人税に関する省令（令和七年財務省令第三十一号）別表四の各表の書式に準じて当該各表に定める事項の全部又は一部の記載欄を付記するときに限り、国税庁長官は、併せて当該別表十九及び別表十九の二の各表の用紙の大きさを日本産業規格（産業標準化法（昭和二十四年法律第百八十五号）第二十条第一項（日本産業規格）に規定する日本産業規格をいう。）Ａ列四番とすることができる。",
+      "span": [
+        55,
+        58
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "426M60000040022_20260414_508M60000040040",
+      "target_sha256": "c41f552cf1d9995b62b00e9e364e99e0adbc5fa428797a78c256f5cce450ef0e"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "4"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[4]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+      "quote": "別表四",
+      "revision": "340M50000040012_20261001_505M60000040013",
+      "source_sha256": "8e7e98aa497e276acde595044aa5ab5d541385175a5370bb7c037468ca3f2993",
+      "source_text": "この場合において、別表十九及び別表十九の二の各表の書式に地方法人税法施行規則（平成二十六年財務省令第二十二号）別表三及び防衛特別法人税に関する省令（令和七年財務省令第三十一号）別表四の各表の書式に準じて当該各表に定める事項の全部又は一部の記載欄を付記するときに限り、国税庁長官は、併せて当該別表十九及び別表十九の二の各表の用紙の大きさを日本産業規格（産業標準化法（昭和二十四年法律第百八十五号）第二十条第一項（日本産業規格）に規定する日本産業規格をいう。）Ａ列四番とすることができる。",
+      "span": [
+        88,
+        91
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "507M60000040031_20260414_508M60000040042",
+      "target_sha256": "bb1fcead911edc92e89fd36eab1c082a2d43c0d5f0a9e532abf728db2d049571"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "4"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+      "quote": "別表四",
+      "revision": "341M50000002012_20050307_417M60000800012",
+      "source_sha256": "a919a56c3c014e53eeab86a8323ceb347768b49f269b30c6e743d580e27070a9",
+      "source_text": "この場合における分析の項目及び方法は、土じよう調査作業規程準則別表四に準ずるものとする。",
+      "span": [
+        31,
+        34
+      ],
+      "status": "unparsed-target-labels",
+      "target_paths": [],
+      "target_revision": "330M50000002003_20010106_412M50000002103",
+      "target_sha256": "ea0d13106543495380796e7e81571a571cdf65594f55f55336e047e9c4e757f5"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "form",
+      "number": [
+        "31",
+        "4"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[20]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "別記第三十一号の四様式",
+      "revision": "341M50002000023_20261001_508M60000100018",
+      "source_sha256": "776ad963291718f28358ea2454c5ee0f36fa94f38aa6806f966955cacc612cd4",
+      "source_text": "外国人雇用状況届出に係る外国人が特定技能の在留資格をもつて在留する者である場合にあつては、事業主は、前条第一項第五号に掲げる事項を、出入国管理及び難民認定法施行規則別記第三十一号の四様式による指定書により、確認しなければならない。",
+      "span": [
+        82,
+        93
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "356M50000010054_20261116_508M60000010052",
+      "target_sha256": "9cb766e7590723df673f598e5ceb98cd073645cb8c1ab9f8b82a5385c397dbab"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "form",
+      "number": [
+        "7",
+        "4"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[20]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "別記第七号の四様式",
+      "revision": "341M50002000023_20261001_508M60000100018",
+      "source_sha256": "776ad963291718f28358ea2454c5ee0f36fa94f38aa6806f966955cacc612cd4",
+      "source_text": "外国人雇用状況届出に係る外国人が特定活動の在留資格をもつて在留する者である場合にあつては、事業主は、前条第一項第六号に掲げる事項を、出入国管理及び難民認定法施行規則別記第七号の四様式による指定書により、確認しなければならない。",
+      "span": [
+        82,
+        91
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "356M50000010054_20261116_508M60000010052",
+      "target_sha256": "9cb766e7590723df673f598e5ceb98cd073645cb8c1ab9f8b82a5385c397dbab"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[22]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "別表第三",
+      "revision": "347M50000080028_20230401_505M60000080002",
+      "source_sha256": "01527e83bd5003c23ef13c2277f4bf971da8b0548b38b283dcc4920b8249cb3a",
+      "source_text": "昭和四十七年度における学校保健法施行令（昭和三十三年政令第百七十四号）第九条第三項の規定により、沖縄県教育委員会が行なう同県の区域内の各市町村ごとの医療に要する費用の援助に係る児童及び生徒の数の配分に当たり、その配分する数の基準となる数の算定の基礎となる昭和四十六年度の沖縄の区域内の児童及び生徒の数を計算する場合における学校保健法施行規則（昭和三十三年文部省令第十八号）別表第三の規定の適用については、教育区立の学校で小学校又は中学校に相当するものは当該教育区と区域を一にする市町村が設置していた小学校又は中学校と、琉球政府立の中学校に相当する学校で那覇教育区の区域内に設置されていたものは那覇市立の中学校と、沖縄の生活保護法による教育扶助を受けていた者は生活保護法による教育扶助を受けていた者とみなす。",
+      "span": [
+        186,
+        190
+      ],
+      "status": "unparsed-target-labels",
+      "target_paths": [],
+      "target_revision": "333M50000080018_20230508_505M60000080022",
+      "target_sha256": "1a67171ee9d01d6e440c33d00bfffe2073c44aa07c3e141d435bbc5c842e4c7e"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "別表第一",
+      "revision": "347M50000800030_20030707_415M60000800081",
+      "source_sha256": "d9e0d72ccdbfb351451af64167163eda4a93cdd1507b8d4bdc0096dba2441108",
+      "source_text": "国際観光ホテル整備法（昭和二十四年法律第二百七十九号）別表第一第七号の二又は別表第三第四号の三に掲げる基準については前項第一号に掲げる工事が行なわれた後において適用するものとし、同表第二号に掲げる基準については同項第二号に掲げる工事が行なわれた後において適用するものとする。",
+      "span": [
+        27,
+        31
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "324AC1000000279_20250601_504AC0000000068",
+      "target_sha256": "9192d26abc17eafab4841dba741f40cd19682e549bc3f0b5303493e9ad0f7f58"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "form",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[15]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "様式第三号",
+      "revision": "347M50002000032_20261001_508M60000100116",
+      "source_sha256": "07c50e4080f0aecd9fd02bc763838a57874aa1a37b5c4230417a5e32d94f1066",
+      "source_text": "法に基づく省令に定める様式（様式第十一号、様式第十二号、様式第二十一号の二の二、様式第二十一号の七、鉛則様式第三号、四アルキル鉛中毒予防規則（昭和四十七年労働省令第三十八号。以下「四アルキル則」という。）様式第三号、特化則様式第三号、高気圧作業安全衛生規則（昭和四十七年労働省令第四十号。以下「高圧則」という。）様式第二号、電離則様式第二号及び様式第二号の二、石綿則様式第三号並びに除染則様式第三号を除く。）は、必要な事項の最少限度を記載すべきことを定めるものであつて、これと異なる様式を用いることを妨げるものではない。",
+      "span": [
+        52,
+        57
+      ],
+      "status": "normalized-appendix-label-collision",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxStyle[7]",
+        "/Law[1]/LawBody[1]/AppdxStyle[8]"
+      ],
+      "target_revision": "347M50002000037_20261001_508M60000100116",
+      "target_sha256": "9a08f8355a8e38794771993d58f63cb845b097a16f5b032d6def04e599b27750"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "form",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[15]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "様式第三号",
+      "revision": "347M50002000032_20261001_508M60000100116",
+      "source_sha256": "07c50e4080f0aecd9fd02bc763838a57874aa1a37b5c4230417a5e32d94f1066",
+      "source_text": "法に基づく省令に定める様式（様式第十一号、様式第十二号、様式第二十一号の二の二、様式第二十一号の七、鉛則様式第三号、四アルキル鉛中毒予防規則（昭和四十七年労働省令第三十八号。以下「四アルキル則」という。）様式第三号、特化則様式第三号、高気圧作業安全衛生規則（昭和四十七年労働省令第四十号。以下「高圧則」という。）様式第二号、電離則様式第二号及び様式第二号の二、石綿則様式第三号並びに除染則様式第三号を除く。）は、必要な事項の最少限度を記載すべきことを定めるものであつて、これと異なる様式を用いることを妨げるものではない。",
+      "span": [
+        111,
+        116
+      ],
+      "status": "normalized-appendix-label-collision",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxStyle[7]",
+        "/Law[1]/LawBody[1]/AppdxStyle[8]"
+      ],
+      "target_revision": "347M50002000039_20261001_508M60000100116",
+      "target_sha256": "9c17c75c633812080f679de1d8a57bf2ee2085c1aab8df6c7d78208cd876cd53"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "form",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[15]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "様式第二号",
+      "revision": "347M50002000032_20261001_508M60000100116",
+      "source_sha256": "07c50e4080f0aecd9fd02bc763838a57874aa1a37b5c4230417a5e32d94f1066",
+      "source_text": "法に基づく省令に定める様式（様式第十一号、様式第十二号、様式第二十一号の二の二、様式第二十一号の七、鉛則様式第三号、四アルキル鉛中毒予防規則（昭和四十七年労働省令第三十八号。以下「四アルキル則」という。）様式第三号、特化則様式第三号、高気圧作業安全衛生規則（昭和四十七年労働省令第四十号。以下「高圧則」という。）様式第二号、電離則様式第二号及び様式第二号の二、石綿則様式第三号並びに除染則様式第三号を除く。）は、必要な事項の最少限度を記載すべきことを定めるものであつて、これと異なる様式を用いることを妨げるものではない。",
+      "span": [
+        165,
+        170
+      ],
+      "status": "normalized-appendix-label-collision",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxStyle[4]",
+        "/Law[1]/LawBody[1]/AppdxStyle[5]"
+      ],
+      "target_revision": "347M50002000041_20260401_508M60000100003",
+      "target_sha256": "df00a541214c1fa6f94ce172e353ebddf732d1761fd9ab85951fac26579da65e"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "form",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[15]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "様式第三号",
+      "revision": "347M50002000032_20261001_508M60000100116",
+      "source_sha256": "07c50e4080f0aecd9fd02bc763838a57874aa1a37b5c4230417a5e32d94f1066",
+      "source_text": "法に基づく省令に定める様式（様式第十一号、様式第十二号、様式第二十一号の二の二、様式第二十一号の七、鉛則様式第三号、四アルキル鉛中毒予防規則（昭和四十七年労働省令第三十八号。以下「四アルキル則」という。）様式第三号、特化則様式第三号、高気圧作業安全衛生規則（昭和四十七年労働省令第四十号。以下「高圧則」という。）様式第二号、電離則様式第二号及び様式第二号の二、石綿則様式第三号並びに除染則様式第三号を除く。）は、必要な事項の最少限度を記載すべきことを定めるものであつて、これと異なる様式を用いることを妨げるものではない。",
+      "span": [
+        183,
+        188
+      ],
+      "status": "normalized-appendix-label-collision",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxStyle[6]",
+        "/Law[1]/LawBody[1]/AppdxStyle[7]"
+      ],
+      "target_revision": "417M60000100021_20260401_508M60000100003",
+      "target_sha256": "76a2f24a08ff5fe5507209a5115126c961080e935c01de77ce20fc81b52f8ce4"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "1",
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[6]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表第１の２",
+      "revision": "351M50010000036_20260803_508M60000200055",
+      "source_sha256": "37d74c7970438c839e8f36db8f3e1c2aa8f0122f27fd33dcf25058c40f584727",
+      "source_text": "特定飼料の検定は、ロットごとに、飼料及び飼料添加物の成分規格等に関する省令（昭和五十一年農林省令第三十五号）別表第１の２の（１）に定める試験を実施して行うこと。",
+      "span": [
+        54,
+        60
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "351M50010000035_20260706_508M60000200001",
+      "target_sha256": "45431aefae32c00e06f6db3b44d33672169faaa5b3bc17059cf334cf036520e8"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "2",
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[6]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表第２の１",
+      "revision": "351M50010000036_20260803_508M60000200055",
+      "source_sha256": "37d74c7970438c839e8f36db8f3e1c2aa8f0122f27fd33dcf25058c40f584727",
+      "source_text": "特定添加物の検定は、飼料及び飼料添加物の成分規格等に関する省令別表第２の１、６、７及び８に定めるところにより、性状についての試験、確認試験及び力価試験を実施して行うこと。",
+      "span": [
+        31,
+        37
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "351M50010000035_20260706_508M60000200001",
+      "target_sha256": "45431aefae32c00e06f6db3b44d33672169faaa5b3bc17059cf334cf036520e8"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "1",
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[14]/Paragraph[5]/Item[2]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表第一の二",
+      "revision": "355CO0000000260_20260916_508CO0000000296",
+      "source_sha256": "22e8168c2a968d5a13029c602f23925c7dd6dab2605244493d096fe3f8d8fdbf",
+      "source_text": "輸出貿易管理令別表第一の二から一六までの項の中欄に掲げる貨物の外国相互間の移動を伴う当該貨物の売買、貸借又は贈与に関する取引（当該取引に係る貨物の船積地域又は仕向地が同令別表第三に掲げる地域であるものを除く。）であつて、次のいずれかに該当するもの",
+      "span": [
+        7,
+        13
+      ],
+      "status": "nested-table-label-requires-review",
+      "target_paths": [],
+      "target_revision": "324CO0000000378_20261016_508CO0000000325",
+      "target_sha256": "a7c1b2ea42b6844ea1c66b6e6dea3cb14ae345f3596b179d759964689a5b07cc"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "form",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[2]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "様式第三号",
+      "revision": "361M50002000020_20261001_508M60000100087",
+      "source_sha256": "352b220aefcedb0022c48fb6a37086640ddcb09b9ca93333bc9b9f7518fe32e8",
+      "source_text": "法第四十五条第十項に規定する派遣中の労働者を使用する事業者とみなされた者は、同項の健康診断の結果を記載した書面の作成を、当該派遣中の労働者が受けた健康診断の種類に応じ、労働安全衛生規則様式第五号、有機溶剤中毒予防規則（昭和四十七年労働省令第三十六号）様式第三号、鉛中毒予防規則（昭和四十七年労働省令第三十七号）様式第二号、四アルキル鉛中毒予防規則（昭和四十七年労働省令第三十八号）様式第二号、特定化学物質障害予防規則（昭和四十七年労働省令第三十九号）様式第二号、高気圧作業安全衛生規則（昭和四十七年労働省令第四十号）様式第一号、電離放射線障害防止規則（昭和四十七年労働省令第四十一号）様式第一号の二若しくは様式第一号の三、石綿障害予防規則（平成十七年厚生労働省令第二十一号）様式第二号又は東日本大震災により生じた放射性物質により汚染された土壌等を除染するための業務等に係る電離放射線障害防止規則（平成二十三年厚生労働省令第百五十二号）様式第二号によるそれぞれの書面の写しを作成することにより行わなければならない。",
+      "span": [
+        125,
+        130
+      ],
+      "status": "normalized-appendix-label-collision",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxStyle[7]",
+        "/Law[1]/LawBody[1]/AppdxStyle[8]"
+      ],
+      "target_revision": "347M50002000036_20261001_508M60000100116",
+      "target_sha256": "d12892eb77a09d37795d8aa88c06c6620fd282964ddf00fd0e6a674fa752e682"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "form",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[2]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "様式第二号",
+      "revision": "361M50002000020_20261001_508M60000100087",
+      "source_sha256": "352b220aefcedb0022c48fb6a37086640ddcb09b9ca93333bc9b9f7518fe32e8",
+      "source_text": "法第四十五条第十項に規定する派遣中の労働者を使用する事業者とみなされた者は、同項の健康診断の結果を記載した書面の作成を、当該派遣中の労働者が受けた健康診断の種類に応じ、労働安全衛生規則様式第五号、有機溶剤中毒予防規則（昭和四十七年労働省令第三十六号）様式第三号、鉛中毒予防規則（昭和四十七年労働省令第三十七号）様式第二号、四アルキル鉛中毒予防規則（昭和四十七年労働省令第三十八号）様式第二号、特定化学物質障害予防規則（昭和四十七年労働省令第三十九号）様式第二号、高気圧作業安全衛生規則（昭和四十七年労働省令第四十号）様式第一号、電離放射線障害防止規則（昭和四十七年労働省令第四十一号）様式第一号の二若しくは様式第一号の三、石綿障害予防規則（平成十七年厚生労働省令第二十一号）様式第二号又は東日本大震災により生じた放射性物質により汚染された土壌等を除染するための業務等に係る電離放射線障害防止規則（平成二十三年厚生労働省令第百五十二号）様式第二号によるそれぞれの書面の写しを作成することにより行わなければならない。",
+      "span": [
+        225,
+        230
+      ],
+      "status": "normalized-appendix-label-collision",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxStyle[5]",
+        "/Law[1]/LawBody[1]/AppdxStyle[6]"
+      ],
+      "target_revision": "347M50002000039_20261001_508M60000100116",
+      "target_sha256": "9c17c75c633812080f679de1d8a57bf2ee2085c1aab8df6c7d78208cd876cd53"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "form",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[2]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "様式第二号",
+      "revision": "361M50002000020_20261001_508M60000100087",
+      "source_sha256": "352b220aefcedb0022c48fb6a37086640ddcb09b9ca93333bc9b9f7518fe32e8",
+      "source_text": "法第四十五条第十項に規定する派遣中の労働者を使用する事業者とみなされた者は、同項の健康診断の結果を記載した書面の作成を、当該派遣中の労働者が受けた健康診断の種類に応じ、労働安全衛生規則様式第五号、有機溶剤中毒予防規則（昭和四十七年労働省令第三十六号）様式第三号、鉛中毒予防規則（昭和四十七年労働省令第三十七号）様式第二号、四アルキル鉛中毒予防規則（昭和四十七年労働省令第三十八号）様式第二号、特定化学物質障害予防規則（昭和四十七年労働省令第三十九号）様式第二号、高気圧作業安全衛生規則（昭和四十七年労働省令第四十号）様式第一号、電離放射線障害防止規則（昭和四十七年労働省令第四十一号）様式第一号の二若しくは様式第一号の三、石綿障害予防規則（平成十七年厚生労働省令第二十一号）様式第二号又は東日本大震災により生じた放射性物質により汚染された土壌等を除染するための業務等に係る電離放射線障害防止規則（平成二十三年厚生労働省令第百五十二号）様式第二号によるそれぞれの書面の写しを作成することにより行わなければならない。",
+      "span": [
+        337,
+        342
+      ],
+      "status": "normalized-appendix-label-collision",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxStyle[4]",
+        "/Law[1]/LawBody[1]/AppdxStyle[5]"
+      ],
+      "target_revision": "417M60000100021_20260401_508M60000100003",
+      "target_sha256": "76a2f24a08ff5fe5507209a5115126c961080e935c01de77ce20fc81b52f8ce4"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "form",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[2]/Paragraph[7]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "様式第二号",
+      "revision": "361M50002000020_20261001_508M60000100087",
+      "source_sha256": "352b220aefcedb0022c48fb6a37086640ddcb09b9ca93333bc9b9f7518fe32e8",
+      "source_text": "派遣元の事業の事業者は、法第四十五条第十項の規定により送付を受けた同項の書面を五年間（当該書面が特定化学物質障害予防規則様式第二号によるもの（同令第四十条第二項に規定する業務に係るものに限る。）、電離放射線障害防止規則様式第一号の二若しくは様式第一号の三によるものである場合（同令第五十七条ただし書の規定の例により同条の機関に引き渡す場合を除く。）又は東日本大震災により生じた放射性物質により汚染された土壌等を除染するための業務等に係る電離放射線障害防止規則様式第二号によるものである場合（同令第二十一条ただし書の規定の例により同条の機関に引き渡す場合を除く。）にあつては三十年間、石綿障害予防規則様式第二号によるものである場合にあつては当該労働者が常時当該業務に従事しないこととなつた日から四十年間）保存しなければならない。",
+      "span": [
+        60,
+        65
+      ],
+      "status": "normalized-appendix-label-collision",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxStyle[5]",
+        "/Law[1]/LawBody[1]/AppdxStyle[6]"
+      ],
+      "target_revision": "347M50002000039_20261001_508M60000100116",
+      "target_sha256": "9c17c75c633812080f679de1d8a57bf2ee2085c1aab8df6c7d78208cd876cd53"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "form",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[2]/Paragraph[7]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "様式第二号",
+      "revision": "361M50002000020_20261001_508M60000100087",
+      "source_sha256": "352b220aefcedb0022c48fb6a37086640ddcb09b9ca93333bc9b9f7518fe32e8",
+      "source_text": "派遣元の事業の事業者は、法第四十五条第十項の規定により送付を受けた同項の書面を五年間（当該書面が特定化学物質障害予防規則様式第二号によるもの（同令第四十条第二項に規定する業務に係るものに限る。）、電離放射線障害防止規則様式第一号の二若しくは様式第一号の三によるものである場合（同令第五十七条ただし書の規定の例により同条の機関に引き渡す場合を除く。）又は東日本大震災により生じた放射性物質により汚染された土壌等を除染するための業務等に係る電離放射線障害防止規則様式第二号によるものである場合（同令第二十一条ただし書の規定の例により同条の機関に引き渡す場合を除く。）にあつては三十年間、石綿障害予防規則様式第二号によるものである場合にあつては当該労働者が常時当該業務に従事しないこととなつた日から四十年間）保存しなければならない。",
+      "span": [
+        299,
+        304
+      ],
+      "status": "normalized-appendix-label-collision",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxStyle[4]",
+        "/Law[1]/LawBody[1]/AppdxStyle[5]"
+      ],
+      "target_revision": "417M60000100021_20260401_508M60000100003",
+      "target_sha256": "76a2f24a08ff5fe5507209a5115126c961080e935c01de77ce20fc81b52f8ce4"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "form",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[2]/Paragraph[8]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "様式第三号",
+      "revision": "361M50002000020_20261001_508M60000100087",
+      "source_sha256": "352b220aefcedb0022c48fb6a37086640ddcb09b9ca93333bc9b9f7518fe32e8",
+      "source_text": "法第四十五条第十項に規定する派遣中の労働者を使用する事業者とみなされた者は、同条第十四項の通知を、当該派遣中の労働者が受けた健康診断の種類に応じ、同項の医師又は歯科医師の意見が記載された労働安全衛生規則様式第五号、有機溶剤中毒予防規則様式第三号、鉛中毒予防規則様式第二号、四アルキル鉛中毒予防規則様式第二号、特定化学物質障害予防規則様式第二号、高気圧作業安全衛生規則様式第一号、電離放射線障害防止規則様式第一号の二若しくは様式第一号の三、石綿障害予防規則様式第二号又は東日本大震災により生じた放射性物質により汚染された土壌等を除染するための業務等に係る電離放射線障害防止規則様式第二号によるそれぞれの書面の写しを作成し、同項の派遣元の事業の事業者に送付することにより行わなければならない。",
+      "span": [
+        117,
+        122
+      ],
+      "status": "normalized-appendix-label-collision",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxStyle[7]",
+        "/Law[1]/LawBody[1]/AppdxStyle[8]"
+      ],
+      "target_revision": "347M50002000036_20261001_508M60000100116",
+      "target_sha256": "d12892eb77a09d37795d8aa88c06c6620fd282964ddf00fd0e6a674fa752e682"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "form",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[2]/Paragraph[8]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "様式第二号",
+      "revision": "361M50002000020_20261001_508M60000100087",
+      "source_sha256": "352b220aefcedb0022c48fb6a37086640ddcb09b9ca93333bc9b9f7518fe32e8",
+      "source_text": "法第四十五条第十項に規定する派遣中の労働者を使用する事業者とみなされた者は、同条第十四項の通知を、当該派遣中の労働者が受けた健康診断の種類に応じ、同項の医師又は歯科医師の意見が記載された労働安全衛生規則様式第五号、有機溶剤中毒予防規則様式第三号、鉛中毒予防規則様式第二号、四アルキル鉛中毒予防規則様式第二号、特定化学物質障害予防規則様式第二号、高気圧作業安全衛生規則様式第一号、電離放射線障害防止規則様式第一号の二若しくは様式第一号の三、石綿障害予防規則様式第二号又は東日本大震災により生じた放射性物質により汚染された土壌等を除染するための業務等に係る電離放射線障害防止規則様式第二号によるそれぞれの書面の写しを作成し、同項の派遣元の事業の事業者に送付することにより行わなければならない。",
+      "span": [
+        166,
+        171
+      ],
+      "status": "normalized-appendix-label-collision",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxStyle[5]",
+        "/Law[1]/LawBody[1]/AppdxStyle[6]"
+      ],
+      "target_revision": "347M50002000039_20261001_508M60000100116",
+      "target_sha256": "9c17c75c633812080f679de1d8a57bf2ee2085c1aab8df6c7d78208cd876cd53"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "form",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[2]/Paragraph[8]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "様式第二号",
+      "revision": "361M50002000020_20261001_508M60000100087",
+      "source_sha256": "352b220aefcedb0022c48fb6a37086640ddcb09b9ca93333bc9b9f7518fe32e8",
+      "source_text": "法第四十五条第十項に規定する派遣中の労働者を使用する事業者とみなされた者は、同条第十四項の通知を、当該派遣中の労働者が受けた健康診断の種類に応じ、同項の医師又は歯科医師の意見が記載された労働安全衛生規則様式第五号、有機溶剤中毒予防規則様式第三号、鉛中毒予防規則様式第二号、四アルキル鉛中毒予防規則様式第二号、特定化学物質障害予防規則様式第二号、高気圧作業安全衛生規則様式第一号、電離放射線障害防止規則様式第一号の二若しくは様式第一号の三、石綿障害予防規則様式第二号又は東日本大震災により生じた放射性物質により汚染された土壌等を除染するための業務等に係る電離放射線障害防止規則様式第二号によるそれぞれの書面の写しを作成し、同項の派遣元の事業の事業者に送付することにより行わなければならない。",
+      "span": [
+        227,
+        232
+      ],
+      "status": "normalized-appendix-label-collision",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxStyle[4]",
+        "/Law[1]/LawBody[1]/AppdxStyle[5]"
+      ],
+      "target_revision": "417M60000100021_20260401_508M60000100003",
+      "target_sha256": "76a2f24a08ff5fe5507209a5115126c961080e935c01de77ce20fc81b52f8ce4"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "1",
+        "5"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]",
+      "quote": "別表第一の五",
+      "revision": "403M50000400049_20260214_507M60000400072",
+      "source_sha256": "1b38fb1dac285e78f918592702c169ce970dd6729231413ef8e821e2f71b6974",
+      "source_text": "マイクロプロセッサ、マイクロコンピュータ、マイクロコントローラ、化合物半導体を用いた記憶素子用のもの、アナログデジタル変換用のもの、アナログデジタル変換機能を有しデジタル化されたデータを記録し、若しくは処理することができるもの、デジタルアナログ変換用のもの、信号処理用の電気光学的集積回路若しくは光集積回路、フィールドプログラマブルロジックデバイス、カスタム集積回路（ハからチまで若しくはルからヨまでのいずれかに該当する貨物であるかどうかの判断をすることができるもの又は輸出令別表第一の五から一五までの項の中欄のいずれかに該当する貨物に使用するように設計したものであるかどうかの判断をすることができるものを除く。以下この条において同じ。）、ＦＦＴプロセッサ、スタティック式のラム又は不揮発性メモリーであって、次のいずれかに該当するもの（民生用の自動車又は鉄道車両用に設計した集積回路を除く。）",
+      "span": [
+        238,
+        244
+      ],
+      "status": "nested-table-label-requires-review",
+      "target_paths": [],
+      "target_revision": "324CO0000000378_20261016_508CO0000000325",
+      "target_sha256": "a7c1b2ea42b6844ea1c66b6e6dea3cb14ae345f3596b179d759964689a5b07cc"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "1",
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[9]/Paragraph[2]/Item[17]/Subitem1[5]/Subitem1Sentence[1]/Sentence[1]",
+      "quote": "別表第一の二",
+      "revision": "410M50000400008_20251115_507M60000400071",
+      "source_sha256": "74693da8b8291f739bd358070c8467e590c4d94efd0e2265753d057b5e2cf78e",
+      "source_text": "令別表の二又は四から一五までの項の中欄に掲げるプログラム（オブジェクトコードのものに限り、経済産業大臣が告示で定めるものを除く。）の取引であって、貨物（輸出令別表第一の二又は四から一五までの項の中欄に掲げるものに限る。）の輸出に付随する据付、操作、保守若しくは修理のための必要最小限のもののうち、当該貨物の買主、荷受人又は需要者に対して提供する取引（輸出の許可を受けた日又は貨物の輸出契約の発効した日のいずれか遅い日以降に提供するものに限り、当該貨物の性能若しくは特性が当初提供したものより向上するもの又は当該貨物に対して新たな機能若しくは特性を提供するものを除く。）",
+      "span": [
+        79,
+        85
+      ],
+      "status": "nested-table-label-requires-review",
+      "target_paths": [],
+      "target_revision": "324CO0000000378_20261016_508CO0000000325",
+      "target_sha256": "a7c1b2ea42b6844ea1c66b6e6dea3cb14ae345f3596b179d759964689a5b07cc"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[5]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "別表第二",
+      "revision": "412M50001000064_20260401_508M60000008003",
+      "source_sha256": "59ec30f85f96e862f32676c995d0cc80da7e3010cecc1b20a4baf8ad64e0d5c9",
+      "source_text": "第二項の繰延資産比率、投資等比率及び貯蔵品比率は、それぞれ、接続会計規則別表第二様式第二に記載された第一種指定設備管理部門の電気通信事業固定資産の額に対する繰延資産及び投資その他の資産（第一種指定電気通信設備の管理運営に不可欠であり、かつ、収益の見込まれないものに限る。）の額の占める比率並びに電気通信事業会計規則別表第二様式第一に記載された固定資産の額から同表様式第一に記載された投資その他の資産の額を除いた額に対する貯蔵品の額の占める比率の実績値を基礎として算定する。",
+      "span": [
+        157,
+        161
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "360M50001000026_20260810_508M60000008107",
+      "target_sha256": "b81a4fbe64eb864cc70cfc181707b5f8fcfaafafd0efc45018194827e99d41c6"
+    },
+    {
+      "basis": "named-local",
+      "kind": "table",
+      "number": [
+        "7"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[2]/Article[3]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[3]/Sentence[1]",
+      "quote": "別表第七",
+      "revision": "414M60000008064_20260810_508M60000008107",
+      "source_sha256": "ed1a54d2ec635e61d40a67b7e277ce8c1f6b5b81048b3dd83a4931cd4667747c",
+      "source_text": "第一号基礎的電気通信役務の提供に係る第一種交付金及び第一種負担金算定等規則別表第七第二の固定資産帰属明細表の正味固定資産価額を基礎として",
+      "span": [
+        37,
+        41
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "414M60000008064_20260810_508M60000008107",
+      "target_sha256": "ed1a54d2ec635e61d40a67b7e277ce8c1f6b5b81048b3dd83a4931cd4667747c"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "1",
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表第１の１",
+      "revision": "415M60000002066_20250509_507M60000002045",
+      "source_sha256": "90d8f93b6cd73c5261b1857d14f23e198fab1b7d43479e5ac01baaf4f28c59b7",
+      "source_text": "飼料及び飼料添加物の成分規格等に関する省令（昭和五十一年農林省令第三十五号）別表第１の１の（１）のシの規定による定めをしようとするとき、同シの規定による飼料の安全性についての確認を行おうとするとき、同シただし書の規定により基準を定めようとするとき、同スの規定による定めをしようとするとき、同スの規定による飼料の安全性についての確認を行おうとするとき、同表の１の（２）のコの規定により基準を定めようとするとき、別表第２の２の規定による定めをしようとするとき、同２の規定による飼料添加物の安全性についての確認を行おうとするとき、同２ただし書の規定により基準を定めようとするとき又は同表の３の（８）の規定により基準を定めようとするとき。",
+      "span": [
+        38,
+        44
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "351M50010000035_20260706_508M60000200001",
+      "target_sha256": "45431aefae32c00e06f6db3b44d33672169faaa5b3bc17059cf334cf036520e8"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "1",
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[32]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[1]/Sentence[1]",
+      "quote": "別表第一の一",
+      "revision": "416M60000100051_20260528_508M60000100094",
+      "source_sha256": "c72a2ef7a0683395603328cfae9ec92982b16d5a63e840315199a4d46cd72a4c",
+      "source_text": "輸血用血液製剤（安全な血液製剤の安定供給の確保等に関する法律施行規則（昭和三十一年厚生省令第二十二号）別表第一の一に掲げるものをいう。）",
+      "span": [
+        51,
+        57
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "331M50000100022_20240326_506M60000100048",
+      "target_sha256": "88f2f9ae3dd6c5ed71bd3964d3e8ff1e0f743a36b5f27fd1412c1f62ff657d60"
+    },
+    {
+      "basis": "named-local",
+      "kind": "form",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[22]/TableColumn[3]/Sentence[1]",
+      "quote": "別記第三号様式",
+      "revision": "417M60000010027_20260202_508M60000010005",
+      "source_sha256": "19f806506760215e83b72a0c6b97fc720a39c024aaa2712e684c811edf548d41",
+      "source_text": "船舶登記規則別記第三号様式",
+      "span": [
+        6,
+        13
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "417M60000010027_20260202_508M60000010005",
+      "target_sha256": "19f806506760215e83b72a0c6b97fc720a39c024aaa2712e684c811edf548d41"
+    },
+    {
+      "basis": "named-local",
+      "kind": "form",
+      "number": [
+        "4"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[29]/TableColumn[3]/Sentence[1]",
+      "quote": "別記第四号様式",
+      "revision": "417M60000010027_20260202_508M60000010005",
+      "source_sha256": "19f806506760215e83b72a0c6b97fc720a39c024aaa2712e684c811edf548d41",
+      "source_text": "船舶登記規則別記第四号様式",
+      "span": [
+        6,
+        13
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "417M60000010027_20260202_508M60000010005",
+      "target_sha256": "19f806506760215e83b72a0c6b97fc720a39c024aaa2712e684c811edf548d41"
+    },
+    {
+      "basis": "named-local",
+      "kind": "form",
+      "number": [
+        "5"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[30]/TableColumn[3]/Sentence[1]",
+      "quote": "別記第五号様式",
+      "revision": "417M60000010027_20260202_508M60000010005",
+      "source_sha256": "19f806506760215e83b72a0c6b97fc720a39c024aaa2712e684c811edf548d41",
+      "source_text": "船舶登記規則別記第五号様式",
+      "span": [
+        6,
+        13
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "417M60000010027_20260202_508M60000010005",
+      "target_sha256": "19f806506760215e83b72a0c6b97fc720a39c024aaa2712e684c811edf548d41"
+    },
+    {
+      "basis": "named-local",
+      "kind": "form",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[17]/TableColumn[3]/Sentence[1]",
+      "quote": "別記第三号様式",
+      "revision": "417M60000010029_20260202_508M60000010005",
+      "source_sha256": "0580c7fe48c57fc58948b56eaa05089579f0757195381d4e03511e94bad528d0",
+      "source_text": "農業用動産抵当登記規則別記第三号様式",
+      "span": [
+        11,
+        18
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "417M60000010029_20260202_508M60000010005",
+      "target_sha256": "0580c7fe48c57fc58948b56eaa05089579f0757195381d4e03511e94bad528d0"
+    },
+    {
+      "basis": "named-local",
+      "kind": "form",
+      "number": [
+        "4"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[21]/TableColumn[3]/Sentence[1]",
+      "quote": "別記第四号様式",
+      "revision": "417M60000010029_20260202_508M60000010005",
+      "source_sha256": "0580c7fe48c57fc58948b56eaa05089579f0757195381d4e03511e94bad528d0",
+      "source_text": "農業用動産抵当登記規則別記第四号様式",
+      "span": [
+        11,
+        18
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "417M60000010029_20260202_508M60000010005",
+      "target_sha256": "0580c7fe48c57fc58948b56eaa05089579f0757195381d4e03511e94bad528d0"
+    },
+    {
+      "basis": "named-local",
+      "kind": "form",
+      "number": [
+        "5"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[22]/TableColumn[3]/Sentence[1]",
+      "quote": "別記第五号様式",
+      "revision": "417M60000010029_20260202_508M60000010005",
+      "source_sha256": "0580c7fe48c57fc58948b56eaa05089579f0757195381d4e03511e94bad528d0",
+      "source_text": "農業用動産抵当登記規則別記第五号様式",
+      "span": [
+        11,
+        18
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "417M60000010029_20260202_508M60000010005",
+      "target_sha256": "0580c7fe48c57fc58948b56eaa05089579f0757195381d4e03511e94bad528d0"
+    },
+    {
+      "basis": "named-local",
+      "kind": "form",
+      "number": [
+        "9"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[21]/TableColumn[3]/Sentence[1]",
+      "quote": "別記第九号様式",
+      "revision": "417M60000010030_20260202_508M60000010005",
+      "source_sha256": "95e169b59160b28dc267ae6fdb3ba633d085c08212b0d15db81775a80941ea4c",
+      "source_text": "建設機械登記規則別記第九号様式",
+      "span": [
+        8,
+        15
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "417M60000010030_20260202_508M60000010005",
+      "target_sha256": "95e169b59160b28dc267ae6fdb3ba633d085c08212b0d15db81775a80941ea4c"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "form",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[3]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[2]/Sentence[1]",
+      "quote": "第三号様式",
+      "revision": "420M60000800067_20261001_508M60000800082",
+      "source_sha256": "7d8f7232a735eff309a27b4b891a9897e15ee482e1a5f839dfc6830476ef8b84",
+      "source_text": "船員職業安定法施行規則（昭和二十三年運輸省令第三十二号）第三号様式による船員派遣事業許可申請書、同規則第四号様式による船員派遣事業計画書及び同規則第二十五条第二項各号に掲げる書類",
+      "span": [
+        28,
+        33
+      ],
+      "status": "normalized-appendix-label-collision",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxStyle[5]",
+        "/Law[1]/LawBody[1]/AppdxStyle[6]",
+        "/Law[1]/LawBody[1]/AppdxStyle[7]"
+      ],
+      "target_revision": "323M40000800032_20261001_508M60000800072",
+      "target_sha256": "b4380c2dcb3ec729f036b1798224a8f3a979826aca9d5032d2e045276887dcaf"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "form",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[3]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[2]/Sentence[1]",
+      "quote": "第三号様式",
+      "revision": "420M60000800067_20261001_508M60000800082",
+      "source_sha256": "7d8f7232a735eff309a27b4b891a9897e15ee482e1a5f839dfc6830476ef8b84",
+      "source_text": "船員職業安定法施行規則第三号様式による船員派遣事業許可有効期間更新申請書、同規則第四号様式による船員派遣事業計画書及び同規則第二十七条第三項各号に掲げる書類",
+      "span": [
+        11,
+        16
+      ],
+      "status": "normalized-appendix-label-collision",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxStyle[5]",
+        "/Law[1]/LawBody[1]/AppdxStyle[6]",
+        "/Law[1]/LawBody[1]/AppdxStyle[7]"
+      ],
+      "target_revision": "323M40000800032_20261001_508M60000800072",
+      "target_sha256": "b4380c2dcb3ec729f036b1798224a8f3a979826aca9d5032d2e045276887dcaf"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "1",
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "別表第一の一",
+      "revision": "421M60000400061_20100401_000000000000000",
+      "source_sha256": "597cecbc17b9ff52cf14fddd85c4b6bb67c47a30ee7b8853da81df44503cf114",
+      "source_text": "外国為替及び外国貿易法第五十五条の十第三項の特定重要貨物等は、外国為替令（昭和五十五年政令第二百六十号）別表の一から一五までの項の中欄に掲げる技術及び輸出貿易管理令（昭和二十四年政令第三百七十八号）別表第一の一から一五までの項の中欄に掲げる貨物とする。",
+      "span": [
+        99,
+        105
+      ],
+      "status": "nested-table-label-requires-review",
+      "target_paths": [],
+      "target_revision": "324CO0000000378_20261016_508CO0000000325",
+      "target_sha256": "a7c1b2ea42b6844ea1c66b6e6dea3cb14ae345f3596b179d759964689a5b07cc"
+    },
+    {
+      "basis": "named-local",
+      "kind": "table",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[1]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[2]/Sentence[2]",
+      "quote": "別表第二",
+      "revision": "423M60000008024_20260127_508M60000008006",
+      "source_sha256": "e72e186d2c8f529bc14df31519d1c24959e27a777a800938eb53cd3c40e2764b",
+      "source_text": "２　二以上の種類（第二種指定電気通信設備接続会計規則別表第二の役務の種類の欄に掲げる種類をいう。）の電気通信役務に共用される固定資産は、適正な基準によりそれぞれの役務の勘定に整理しなければならない。",
+      "span": [
+        26,
+        30
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "423M60000008024_20260127_508M60000008006",
+      "target_sha256": "e72e186d2c8f529bc14df31519d1c24959e27a777a800938eb53cd3c40e2764b"
+    },
+    {
+      "basis": "named-local",
+      "kind": "form",
+      "number": [
+        "6"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[9]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[3]/Sentence[1]",
+      "quote": "別記第六号様式",
+      "revision": "423M60000010043_20201228_502M60000010058",
+      "source_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581",
+      "source_text": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律の施行に伴う法務省関係省令の整備及び経過措置に関する省令（平成二十三年法務省令第四十三号）別記第六号様式",
+      "span": [
+        109,
+        116
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "423M60000010043_20201228_502M60000010058",
+      "target_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581"
+    },
+    {
+      "basis": "named-local",
+      "kind": "form",
+      "number": [
+        "7"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[9]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[3]/Sentence[1]",
+      "quote": "別記第七号様式",
+      "revision": "423M60000010043_20201228_502M60000010058",
+      "source_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581",
+      "source_text": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律の施行に伴う法務省関係省令の整備及び経過措置に関する省令（平成二十三年法務省令第四十三号）別記第七号様式",
+      "span": [
+        109,
+        116
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "423M60000010043_20201228_502M60000010058",
+      "target_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581"
+    },
+    {
+      "basis": "named-local",
+      "kind": "form",
+      "number": [
+        "8"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[9]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]",
+      "quote": "別記第八号様式",
+      "revision": "423M60000010043_20201228_502M60000010058",
+      "source_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581",
+      "source_text": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律の施行に伴う法務省関係省令の整備及び経過措置に関する省令（平成二十三年法務省令第四十三号）別記第八号様式",
+      "span": [
+        109,
+        116
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "423M60000010043_20201228_502M60000010058",
+      "target_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581"
+    },
+    {
+      "basis": "named-local",
+      "kind": "form",
+      "number": [
+        "9"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[9]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[3]/Sentence[1]",
+      "quote": "別記第九号様式",
+      "revision": "423M60000010043_20201228_502M60000010058",
+      "source_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581",
+      "source_text": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律の施行に伴う法務省関係省令の整備及び経過措置に関する省令（平成二十三年法務省令第四十三号）別記第九号様式（甲、乙、丙）",
+      "span": [
+        109,
+        116
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "423M60000010043_20201228_502M60000010058",
+      "target_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581"
+    },
+    {
+      "basis": "named-local",
+      "kind": "form",
+      "number": [
+        "10"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[9]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[3]/Sentence[1]",
+      "quote": "別記第十号様式",
+      "revision": "423M60000010043_20201228_502M60000010058",
+      "source_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581",
+      "source_text": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律の施行に伴う法務省関係省令の整備及び経過措置に関する省令（平成二十三年法務省令第四十三号）別記第十号様式",
+      "span": [
+        109,
+        116
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "423M60000010043_20201228_502M60000010058",
+      "target_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581"
+    },
+    {
+      "basis": "named-local",
+      "kind": "form",
+      "number": [
+        "11"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[9]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[3]/Sentence[1]",
+      "quote": "別記第十一号様式",
+      "revision": "423M60000010043_20201228_502M60000010058",
+      "source_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581",
+      "source_text": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律の施行に伴う法務省関係省令の整備及び経過措置に関する省令（平成二十三年法務省令第四十三号）別記第十一号様式",
+      "span": [
+        109,
+        117
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "423M60000010043_20201228_502M60000010058",
+      "target_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581"
+    },
+    {
+      "basis": "named-local",
+      "kind": "form",
+      "number": [
+        "12"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[9]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[3]/Sentence[1]",
+      "quote": "別記第十二号様式",
+      "revision": "423M60000010043_20201228_502M60000010058",
+      "source_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581",
+      "source_text": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律の施行に伴う法務省関係省令の整備及び経過措置に関する省令（平成二十三年法務省令第四十三号）別記第十二号様式",
+      "span": [
+        109,
+        117
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "423M60000010043_20201228_502M60000010058",
+      "target_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581"
+    },
+    {
+      "basis": "named-local",
+      "kind": "form",
+      "number": [
+        "13"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[9]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[3]/Sentence[1]",
+      "quote": "別記第十三号様式",
+      "revision": "423M60000010043_20201228_502M60000010058",
+      "source_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581",
+      "source_text": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律の施行に伴う法務省関係省令の整備及び経過措置に関する省令（平成二十三年法務省令第四十三号）別記第十三号様式",
+      "span": [
+        109,
+        117
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "423M60000010043_20201228_502M60000010058",
+      "target_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581"
+    },
+    {
+      "basis": "named-local",
+      "kind": "form",
+      "number": [
+        "14"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[9]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "quote": "別記第十四号様式",
+      "revision": "423M60000010043_20201228_502M60000010058",
+      "source_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581",
+      "source_text": "出入国管理及び難民認定法及び日本国との平和条約に基づき日本の国籍を離脱した者等の出入国管理に関する特例法の一部を改正する等の法律の施行に伴う法務省関係省令の整備及び経過措置に関する省令（平成二十三年法務省令第四十三号）別記第十四号様式",
+      "span": [
+        109,
+        117
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "423M60000010043_20201228_502M60000010058",
+      "target_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "form",
+      "number": [
+        "37",
+        "19"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[22]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "別記第三十七号の十九様式",
+      "revision": "423M60000010044_20260614_508M60000010020",
+      "source_sha256": "549160af9a18e192fcdfc4d6ea2a1a294dba266422f0093bf468cd834513343c",
+      "source_text": "法第二十三条第二項において準用する入管法第二十六条の二第一項に規定する再び入国する意図の表明は、入国審査官に再び入国する意図を有する旨の記載をした出入国管理及び難民認定法施行規則（昭和五十六年法務省令第五十四号）別記第三十七号の十九様式による書面の提出及び特別永住者証明書の提示によって行うものとする。",
+      "span": [
+        106,
+        118
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "356M50000010054_20261116_508M60000010052",
+      "target_sha256": "9cb766e7590723df673f598e5ceb98cd073645cb8c1ab9f8b82a5385c397dbab"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "別表第三",
+      "revision": "424M60000040006_20260901_506M60000040028",
+      "source_sha256": "5dc34eecf778f2f1322fa02f60f4b159748a5502b7c34d458eafb6253021677a",
+      "source_text": "法第二十八条第八項において準用する所得税法第二百二十条に規定する財務省令で定める計算書は、所得税法施行規則別表第三（一）から別表第三（六）までに定める計算書とする。",
+      "span": [
+        53,
+        57
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "340M50000040011_20261201_508M60000040017",
+      "target_sha256": "036c354dbebc1d13a7e30bca048bae057d7ac96061fdaaaa38d956a746754640"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[3]/Article[2]/Paragraph[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[2]/Sentence[1]",
+      "quote": "別表第二",
+      "revision": "507M60000008016_20260630_508M60000008085",
+      "source_sha256": "07cd51252213ae02267b4faa4c7be4091c60fb770c62e1552716b4765350023c",
+      "source_text": "電気通信事業会計規則別表第二様式第一に記載された",
+      "span": [
+        10,
+        14
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "360M50001000026_20260810_508M60000008107",
+      "target_sha256": "b81a4fbe64eb864cc70cfc181707b5f8fcfaafafd0efc45018194827e99d41c6"
+    },
+    {
+      "basis": "named-law-as-of-inventory",
+      "kind": "table",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Subsection[3]/Article[2]/Paragraph[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "quote": "別表第二",
+      "revision": "507M60000008016_20260630_508M60000008085",
+      "source_sha256": "07cd51252213ae02267b4faa4c7be4091c60fb770c62e1552716b4765350023c",
+      "source_text": "電気通信事業会計規則別表第二様式第一に記載された固定資産に係る項目に従って整理した",
+      "span": [
+        10,
+        14
+      ],
+      "status": "displayed-appendix-name-absent",
+      "target_paths": [],
+      "target_revision": "360M50001000026_20260810_508M60000008107",
+      "target_sha256": "b81a4fbe64eb864cc70cfc181707b5f8fcfaafafd0efc45018194827e99d41c6"
+    }
+  ],
+  "numbered_candidate_sentences": 98451,
+  "prefilter_sentences": 120410,
+  "receipt_sha256": "03e62d5c00966a2e5427e6c02a58fe9c80854d1b684d6b9c3edf2721794bff80",
+  "reference_count": 172137,
+  "status_counts": {
+    "antecedent-or-range-unresolved": 9379,
+    "appendix-law-ambiguous": 6,
+    "appendix-law-unidentified": 7,
+    "cross-law-edition-unverified": 1260,
+    "cross-law-temporal-review": 9,
+    "displayed-appendix-name-absent": 303,
+    "displayed-appendix-present": 7654,
+    "displayed-nested-table-present": 91,
+    "historical-or-substitution-appendix-context": 1460,
+    "implicit-appendix-owner-unverified": 29808,
+    "nested-table-label-requires-review": 21,
+    "nonoperative-appendix-reference": 5202,
+    "normalized-appendix-label-collision": 267,
+    "numbered-appendix-address-requires-review": 1694,
+    "quoted-or-inactive-appendix-reference": 9497,
+    "supplementary-appendix-owner-unverified": 102515,
+    "table-row-or-tariff-address-unverified": 2824,
+    "unparsed-target-labels": 140
+  },
+  "top_level_active_targets": {
+    "form": {
+      "eligible-label": 20875,
+      "unsupported-label": 7699
+    },
+    "table": {
+      "eligible-label": 4357,
+      "unsupported-label": 1186
+    }
+  }
+}

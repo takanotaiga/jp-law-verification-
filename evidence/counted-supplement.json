@@ -1,0 +1,280 @@
+{
+  "asof": "2026-12-08",
+  "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "examples": {
+    "address-range-resolved": [
+      {
+        "assumptions": [],
+        "legal_applicability": "unverified",
+        "owner": "/Law[1]/LawBody[1]/SupplProvision[4]/Article[26]/Paragraph[3]",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[4]/Article[26]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二項",
+        "relative": "前二項",
+        "revision": "129AC0000000089_20260624_508AC0000000045",
+        "source_hint": {
+          "candidates": [],
+          "host_law": "129AC0000000089",
+          "law_number_key": "昭和22年法律第222号",
+          "status": "amendment-number-unmatched"
+        },
+        "source_sentence": "前二項の規定は、第一項の戸主であつた者が応急措置法施行後に婚姻の取消若しくは離婚又は縁組の取消若しくは離縁によつて氏を改めた場合には、これを適用しない。",
+        "source_sha256": "4bbaa55efa592c2529a30e2a1aa6b653d11da3b61341ccc235d7d99571e650b7",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-supplement-context",
+        "supplement": {
+          "amend_law_num": "昭和二二年一二月二二日法律第二二二号",
+          "extract": null,
+          "label": "附　則"
+        },
+        "target_paths": [],
+        "target_revision": "129AC0000000089_20260624_508AC0000000045",
+        "target_scope": "/Law[1]/LawBody[1]/SupplProvision[4]",
+        "xml_observation": {
+          "evidence_class": "visible-xml-siblings-only",
+          "paths": [
+            "/Law[1]/LawBody[1]/SupplProvision[4]/Article[26]/Paragraph[1]",
+            "/Law[1]/LawBody[1]/SupplProvision[4]/Article[26]/Paragraph[2]"
+          ],
+          "status": "address-range-resolved"
+        }
+      },
+      {
+        "assumptions": [],
+        "legal_applicability": "unverified",
+        "owner": "/Law[1]/LawBody[1]/SupplProvision[4]/Article[26]/Paragraph[3]",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[4]/Article[26]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二項",
+        "relative": "前二項",
+        "revision": "129AC0000000089_20270623_508AC0000000045",
+        "source_hint": {
+          "candidates": [],
+          "host_law": "129AC0000000089",
+          "law_number_key": "昭和22年法律第222号",
+          "status": "amendment-number-unmatched"
+        },
+        "source_sentence": "前二項の規定は、第一項の戸主であつた者が応急措置法施行後に婚姻の取消若しくは離婚又は縁組の取消若しくは離縁によつて氏を改めた場合には、これを適用しない。",
+        "source_sha256": "07cbf5a04a8629552a6fc9f70951e514e8e76e0e089ff1cc7748820d5b127ba7",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-supplement-context",
+        "supplement": {
+          "amend_law_num": "昭和二二年一二月二二日法律第二二二号",
+          "extract": null,
+          "label": "附　則"
+        },
+        "target_paths": [],
+        "target_revision": "129AC0000000089_20270623_508AC0000000045",
+        "target_scope": "/Law[1]/LawBody[1]/SupplProvision[4]",
+        "xml_observation": {
+          "evidence_class": "visible-xml-siblings-only",
+          "paths": [
+            "/Law[1]/LawBody[1]/SupplProvision[4]/Article[26]/Paragraph[1]",
+            "/Law[1]/LawBody[1]/SupplProvision[4]/Article[26]/Paragraph[2]"
+          ],
+          "status": "address-range-resolved"
+        }
+      }
+    ],
+    "counted-relative-insufficient-siblings": [
+      {
+        "assumptions": [],
+        "legal_applicability": "unverified",
+        "owner": "/Law[1]/LawBody[1]/SupplProvision[6]/Paragraph[7]",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[6]/Paragraph[7]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前八項",
+        "relative": "前八項",
+        "revision": "130AC0000000029_20250601_504AC0000000068",
+        "source_hint": {
+          "candidates": [],
+          "host_law": "130AC0000000029",
+          "law_number_key": "昭和37年法律第161号",
+          "status": "amendment-number-unmatched"
+        },
+        "source_sentence": "前八項に定めるもののほか、この法律の施行に関して必要な経過措置は、政令で定める。",
+        "source_sha256": "adbc3b0f45e4d2481ebac0ac38ef373d2f4cbda4fde62a1bca58913b331974f5",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-supplement-context",
+        "supplement": {
+          "amend_law_num": "昭和三七年九月一五日法律第一六一号",
+          "extract": "true",
+          "label": "附　則"
+        },
+        "target_paths": [],
+        "target_revision": "130AC0000000029_20250601_504AC0000000068",
+        "target_scope": "/Law[1]/LawBody[1]/SupplProvision[6]",
+        "xml_observation": {
+          "evidence_class": "visible-xml-siblings-only",
+          "paths": [],
+          "status": "counted-relative-insufficient-siblings"
+        }
+      },
+      {
+        "assumptions": [],
+        "legal_applicability": "unverified",
+        "owner": "/Law[1]/LawBody[1]/SupplProvision[18]/Paragraph[7]",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[18]/Paragraph[7]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前八項",
+        "relative": "前八項",
+        "revision": "131AC0000000014_20230401_503AC0000000061",
+        "source_hint": {
+          "candidates": [],
+          "host_law": "131AC0000000014",
+          "law_number_key": "昭和37年法律第161号",
+          "status": "amendment-number-unmatched"
+        },
+        "source_sentence": "前八項に定めるもののほか、この法律の施行に関して必要な経過措置は、政令で定める。",
+        "source_sha256": "1eebfde052d802c39c21b93b01f1cdfd97473f08fbb834c4398bff98fb8ba242",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-supplement-context",
+        "supplement": {
+          "amend_law_num": "昭和三七年九月一五日法律第一六一号",
+          "extract": "true",
+          "label": "附　則"
+        },
+        "target_paths": [],
+        "target_revision": "131AC0000000014_20230401_503AC0000000061",
+        "target_scope": "/Law[1]/LawBody[1]/SupplProvision[18]",
+        "xml_observation": {
+          "evidence_class": "visible-xml-siblings-only",
+          "paths": [],
+          "status": "counted-relative-insufficient-siblings"
+        }
+      }
+    ],
+    "counted-relative-source-unresolved": [
+      {
+        "assumptions": [],
+        "legal_applicability": "unverified",
+        "owner": "/Law[1]/LawBody[1]/SupplProvision[42]/Article[7]/Paragraph[30]",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[42]/Article[7]/Paragraph[30]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[2]/Sentence[1]",
+        "quote": "前二号",
+        "relative": "前二号",
+        "revision": "322AC0000000100_20260513_507AC0000000032",
+        "source_hint": {
+          "candidates": [],
+          "host_law": "322AC0000000100",
+          "law_number_key": "平成24年法律第87号",
+          "status": "amendment-number-unmatched"
+        },
+        "source_sentence": "前二号",
+        "source_sha256": "f003293e75fc359614777dd8f938735ff2141cbfe6b438fad4672a142ba9c475",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-supplement-context",
+        "supplement": {
+          "amend_law_num": "平成二四年九月一二日法律第八七号",
+          "extract": "true",
+          "label": "附　則"
+        },
+        "target_paths": [],
+        "target_revision": "322AC0000000100_20260513_507AC0000000032",
+        "target_scope": "/Law[1]/LawBody[1]/SupplProvision[42]",
+        "xml_observation": {
+          "evidence_class": "visible-xml-siblings-only",
+          "paths": [],
+          "status": "counted-relative-source-unresolved"
+        }
+      },
+      {
+        "assumptions": [],
+        "legal_applicability": "unverified",
+        "owner": "/Law[1]/LawBody[1]/SupplProvision[42]/Article[7]/Paragraph[30]",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[42]/Article[7]/Paragraph[30]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[3]/Sentence[1]",
+        "quote": "前二号",
+        "relative": "前二号",
+        "revision": "322AC0000000100_20260513_507AC0000000032",
+        "source_hint": {
+          "candidates": [],
+          "host_law": "322AC0000000100",
+          "law_number_key": "平成24年法律第87号",
+          "status": "amendment-number-unmatched"
+        },
+        "source_sentence": "前二号又は一部改正法附則第七条第二十六項第一号若しくは第二号",
+        "source_sha256": "f003293e75fc359614777dd8f938735ff2141cbfe6b438fad4672a142ba9c475",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-supplement-context",
+        "supplement": {
+          "amend_law_num": "平成二四年九月一二日法律第八七号",
+          "extract": "true",
+          "label": "附　則"
+        },
+        "target_paths": [],
+        "target_revision": "322AC0000000100_20260513_507AC0000000032",
+        "target_scope": "/Law[1]/LawBody[1]/SupplProvision[42]",
+        "xml_observation": {
+          "evidence_class": "visible-xml-siblings-only",
+          "paths": [],
+          "status": "counted-relative-source-unresolved"
+        }
+      }
+    ]
+  },
+  "extract_attribute_counts": {
+    "false": 3,
+    "true": 9571,
+    "unmarked": 1644
+  },
+  "host_laws": 978,
+  "index_report_sha256": "3341c296acf0d5a07bf5100049342d4e0ef2940d3093d21047618a625ab624ec",
+  "input_receipt_sha256": "3020093e9c66796ebf0803481fe99efaf3e49156adb043b065855fbb67226a7f",
+  "legal_applicability": "unverified",
+  "level_counts": {
+    "号": 1473,
+    "条": 2813,
+    "項": 6932
+  },
+  "limitations": [
+    "A matching amendment law number identifies a publication candidate, not the correct edition.",
+    "Absent Extract does not establish completeness of the original supplementary provisions.",
+    "The visible sibling groups omit intervening text absent from the XML and do not resolve historical applicability.",
+    "Insufficient visible siblings are review candidates and do not establish defective legal text."
+  ],
+  "output_receipt_sha256": "f5bf2071acd3a101fec0d98e7603967a3f5df94b8836197ceca82ff24fb100a4",
+  "printed_amendment_number_keys": 781,
+  "references": 11218,
+  "revisions": 1800,
+  "source_hint_counts": {
+    "amendment-number-unmatched": 7607,
+    "unique-number-in-index": 45,
+    "unnumbered-supplement": 3566
+  },
+  "supplement_blocks": 5993,
+  "xml_observation_counts": {
+    "address-range-resolved": 9024,
+    "counted-relative-insufficient-siblings": 1708,
+    "counted-relative-source-unresolved": 486
+  },
+  "xml_observations_by_source_hint": {
+    "amendment-number-unmatched": {
+      "address-range-resolved": 5667,
+      "counted-relative-insufficient-siblings": 1704,
+      "counted-relative-source-unresolved": 236
+    },
+    "unique-number-in-index": {
+      "address-range-resolved": 40,
+      "counted-relative-insufficient-siblings": 1,
+      "counted-relative-source-unresolved": 4
+    },
+    "unnumbered-supplement": {
+      "address-range-resolved": 3317,
+      "counted-relative-insufficient-siblings": 3,
+      "counted-relative-source-unresolved": 246
+    }
+  }
+}

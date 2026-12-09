@@ -1,0 +1,212 @@
+{
+  "exact_matched_spans": 0,
+  "inference_cache_sha256": "a61889c4a4f8b205bcf8bd2607e16cddd1175446fd3418f7dde178bbca91563a",
+  "inputs": {
+    "annotations": "25c4b9721bbddcef126d37e66f649f568aade922f0b183342b43813c5a4c65cb",
+    "baseline": "341631ddfad1a651e84752249c4b67409c9ac4676d04bef4f7f363b904141414",
+    "sample": "5f6d7b2c14a472029412ede893b424300cea66a9e31e1c3b84543e17b97989ba"
+  },
+  "model_suggestions": {
+    "extra": 6,
+    "matched": 6,
+    "missed_by_baseline_found_by_model": 1,
+    "missing": 4
+  },
+  "outcomes": {
+    "absolute:04": {
+      "matched": [
+        2
+      ],
+      "path": "/Law[1]/LawBody[1]/SupplProvision[551]/Article[4]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "predicted": [
+        [
+          43,
+          55,
+          "旧地方税法附則第九条の七"
+        ]
+      ],
+      "recovered_gold_indices": [],
+      "rejected": [],
+      "revision": "325CO0000000245_20261124_508CO0000000083"
+    },
+    "absolute:13": {
+      "matched": [
+        0
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[25]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+      "predicted": [
+        [
+          0,
+          51,
+          "法第二条第一項において準用する信託業法第二十九条第三項の内閣府令に定める事項は、次に掲げる事項とする。"
+        ]
+      ],
+      "recovered_gold_indices": [],
+      "rejected": [],
+      "revision": "357M50000040016_20260601_508M60000002051"
+    },
+    "absolute:22": {
+      "matched": [
+        0
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Section[3]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "predicted": [
+        [
+          11,
+          34,
+          "第百七十七条及び第百七十九条の規定を準用する。"
+        ]
+      ],
+      "recovered_gold_indices": [],
+      "rejected": [],
+      "revision": "416M60000200107_20260810_508M60000200064"
+    },
+    "legal-name-cue:09": {
+      "matched": [],
+      "path": "/Law[1]/LawBody[1]/SupplProvision[9]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "predicted": [],
+      "recovered_gold_indices": [],
+      "rejected": [
+        {
+          "reason": "incomplete-generation"
+        }
+      ],
+      "revision": "337AC0000000145_20250601_504AC0000000068"
+    },
+    "legal-name-cue:14": {
+      "matched": [],
+      "path": "/Law[1]/LawBody[1]/SupplProvision[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "predicted": [
+        [
+          0,
+          23,
+          "この政令は、昭和六十年七月十八日から施行する。"
+        ]
+      ],
+      "recovered_gold_indices": [],
+      "rejected": [],
+      "revision": "353CO0000000379_20210715_503CO0000000205"
+    },
+    "legal-name-cue:15": {
+      "matched": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[14]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+      "predicted": [
+        [
+          0,
+          55,
+          "この法律若しくはこの法律に基づく命令若しくはこれらに基づく処分又は許可若しくは認可に付した条件に違反したとき。"
+        ]
+      ],
+      "recovered_gold_indices": [],
+      "rejected": [],
+      "revision": "401AC0000000082_20250601_504AC0000000068"
+    },
+    "other:01": {
+      "matched": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[4]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "predicted": [
+        [
+          0,
+          83,
+          "遠洋区域又は近海区域を航行区域とする船舶（国際航海に従事するものに限る。）であつて船員定員が一五人以上のものには、独立した適当な診療室、病室等を設けなければならない。"
+        ]
+      ],
+      "recovered_gold_indices": [],
+      "rejected": [],
+      "revision": "309M10001000006_20261001_508M60000800037"
+    },
+    "other:02": {
+      "matched": [],
+      "path": "/Law[1]/LawBody[1]/SupplProvision[68]/SupplProvisionAppdxTable[1]/TableStruct[3]/Table[1]/TableRow[8]/TableColumn[3]/Sentence[1]",
+      "predicted": [],
+      "recovered_gold_indices": [],
+      "rejected": [],
+      "revision": "340AC0000000033_20261201_508AC0000000012"
+    },
+    "other:16": {
+      "matched": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[2]",
+      "predicted": [],
+      "recovered_gold_indices": [],
+      "rejected": [],
+      "revision": "422AC0000000041_20250601_504AC0000000068"
+    },
+    "relative:12": {
+      "matched": [
+        0
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[58]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "predicted": [
+        [
+          0,
+          126,
+          "前項の規定により始動票札の交付を受けようとする者は、当該印紙保険料納付計器により表示することができる印紙保険料の額に相当する金額の総額を、あらかじめ当該印紙保険料納付計器を設置した事業場の所在地を管轄する都道府県労働局収入官吏に納付しなければならない。"
+        ]
+      ],
+      "recovered_gold_indices": [],
+      "rejected": [],
+      "revision": "347M50002000008_20260521_508M60000100088"
+    },
+    "relative:16": {
+      "matched": [
+        0
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[186]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "predicted": [
+        [
+          0,
+          17,
+          "特定信用事業電子決済等代行業者は、"
+        ],
+        [
+          28,
+          78,
+          "前項に規定する期間内に特定信用事業電子決済等代行業に関する報告書の提出をすることができない場合には、"
+        ],
+        [
+          78,
+          105,
+          "あらかじめ農林水産大臣及び金融庁長官等の承認を受けて、"
+        ],
+        [
+          105,
+          121,
+          "当該提出を延期することができる。"
+        ]
+      ],
+      "recovered_gold_indices": [],
+      "rejected": [],
+      "revision": "405M50000240001_20260615_508M60000202006"
+    },
+    "relative:20": {
+      "matched": [
+        0
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[6]/Article[2]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+      "predicted": [
+        [
+          0,
+          77,
+          "前三項の規定にかかわらず、信託行為に受託者の職務の分掌に関する定めがある場合には、各受託者は、その定めに従い、信託事務の処理について決し、これを執行する。"
+        ]
+      ],
+      "recovered_gold_indices": [
+        0
+      ],
+      "rejected": [],
+      "revision": "418AC0000000108_20260624_508AC0000000046"
+    }
+  },
+  "rejections": {
+    "incomplete-generation": 1
+  },
+  "sampled_rows_by_stratum": {
+    "absolute": 3,
+    "legal-name-cue": 3,
+    "other": 3,
+    "relative": 3
+  },
+  "status": "unverified-citation-suggestions",
+  "weighted_precision": 0.5914276343133649,
+  "weighted_recall": 0.4609386076846732
+}

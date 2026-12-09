@@ -1,0 +1,237 @@
+{
+  "reviews": {
+    "0715d0178c7799ef04f5df16ac850d1fd2c2f313632453b9e4428e94fb35be58": {
+      "action": "同条第1項による適当決定",
+      "actor": "都道府県知事",
+      "anchors": [
+        [
+          "/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+          "次の各号の一に該当する場合及び次項の規定に該当する場合を除き"
+        ],
+        [
+          "/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+          "当該土地改良事業計画において定められた非農用地区域が次に掲げる要件に適合する場合でなければ"
+        ]
+      ],
+      "class": "express-exception",
+      "reasoning_ja": "第4項は第5項の規定に該当する場合を明示的に除く。第5項が非農用地区域の要件不適合を理由に適当決定を禁止する場合、その禁止と第4項の義務は同時に作動しない。"
+    },
+    "0d5aeecd2d171f2d263f604733f5578347a38b40c0c6967f6e2c340c31832f14": {
+      "action": "危険作業講習の登録",
+      "actor": "国土交通大臣",
+      "anchors": [
+        [
+          "/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "申請のあつた講習が次に掲げる要件の全てに適合しているとき"
+        ],
+        [
+          "/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "登録の申請をした者が、次の各号のいずれかに該当するとき"
+        ],
+        [
+          "/Paragraph[2]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "その取消しの日から二年を経過しない者"
+        ]
+      ],
+      "class": "implicit-precedence-unresolved",
+      "hypothetical_overlap_ja": "必要な講習設備・科目・講師を確保した申請者について、以前の登録取消しの日から二年を経過していない。",
+      "reasoning_ja": "第1項は申請講習の設備・科目・講師を、第2項は申請者や法人役員の欠格を扱う。同一講習の登録であり、講習側の適合と本人の欠格は同時に成立し得る。第2項を第1項の例外として読むことは可能だが、条文中では優先関係を明示していない。"
+    },
+    "149eb1625dad72678e57b3842bd59ea5d641ae2c1786e135cd98d248d3fd432a": {
+      "action": "水先免許更新講習を行う者の登録",
+      "actor": "国土交通大臣",
+      "anchors": [
+        [
+          "/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "次に掲げる条件のいずれにも適合する講師により水先免許更新講習が行われるものであること"
+        ],
+        [
+          "/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "登録の申請をした者が、次の各号のいずれかに該当するとき"
+        ],
+        [
+          "/Paragraph[2]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "登録水先免許更新講習事務」という。）を行う役員のうちに前二号のいずれかに該当する者があるもの"
+        ]
+      ],
+      "class": "implicit-precedence-unresolved",
+      "hypothetical_overlap_ja": "必要な施設・教材と適格な講師がいる申請法人に、講師を兼ねない役員で同項の取消し欠格に該当する者がいる。",
+      "reasoning_ja": "第1項は施設・教材と講師の適格性を求め、第2項は申請者又は申請法人の役員の欠格を対象とする。講師と申請者は同一である必要がなく、欠格が登録義務を排除するかの根拠は条文外も確認する必要がある。"
+    },
+    "155f56ae88306434d19c6f7572cc7939f45b0852638d2f73df4313244b7c559e": {
+      "action": "低引火点燃料船学科講習を行う者の登録",
+      "actor": "国土交通大臣",
+      "anchors": [
+        [
+          "/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "同表の下欄に掲げる条件のいずれかに適合する者が講師として講習の業務に従事する"
+        ],
+        [
+          "/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "登録の申請をした者が、次の各号のいずれかに該当するとき"
+        ],
+        [
+          "/Paragraph[2]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "登録低引火点燃料船学科講習を行う役員のうちに前二号のいずれかに該当する者があるもの"
+        ]
+      ],
+      "class": "implicit-precedence-unresolved",
+      "hypothetical_overlap_ja": "必要な科目を適格講師が担当する申請法人で、講師と別の講習担当役員に過去二年内の登録取消しがある。",
+      "reasoning_ja": "第1項の所定科目・講師要件と第2項の申請者又は役員の欠格は別条件である。講師と役員を同一視できず、第2項が優先するかはこの条の本文からは確定しない。"
+    },
+    "189a5a0e74ed36caa27ad60ec91396ee1118e8833212199395ee848133be4ba3": {
+      "action": "当該道路の供用開始",
+      "actor": "第2項は道路管理者、第3項は有料道路管理者",
+      "anchors": [
+        [
+          "/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "に合格したときは、その旨を当該道路の道路管理者に通知しなければならない"
+        ],
+        [
+          "/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "前項の通知を受けた道路管理者"
+        ],
+        [
+          "/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+          "検査に合格した後でなければ"
+        ]
+      ],
+      "class": "sequential-applicability",
+      "reasoning_ja": "第2項の義務は検査合格を前提とする第1項の通知を受けた道路管理者に生じる。第3項は検査合格より前の供用開始を有料道路管理者に禁じる。同じ道路かつ両資格を備える事案を仮定しても、適法な通知を前提とする時系列では同時に作動しない。"
+    },
+    "2730c8fb1b5661f68e7162004d907a92020bfeb39440e6a234198021dbddff42": {
+      "action": "医療機器等総括製造販売責任者講習等を行う者の登録",
+      "actor": "厚生労働大臣",
+      "anchors": [
+        [
+          "/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "登録申請者」という。）が次に掲げる要件の全てに適合しているとき"
+        ],
+        [
+          "/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "登録申請者が次の各号のいずれかに該当するときは、前項の規定にかかわらず"
+        ]
+      ],
+      "class": "express-precedence",
+      "reasoning_ja": "第2項が「前項の規定にかかわらず」と明記し、第1項の講習等の適合と第2項の申請者欠格が重なる場合には登録を禁止する。"
+    },
+    "2a93757f6713edba921b815cb608fa471fec566e91de860c67a9d7b92f12f772": {
+      "action": "無人航空機講習を行う者の登録",
+      "actor": "国土交通大臣",
+      "anchors": [
+        [
+          "/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "それぞれ同表の中欄に掲げる施設及び設備を用いて、それぞれ同表の下欄に掲げる講師の条件に適合する者により行われる"
+        ],
+        [
+          "/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "登録の申請をした者が、次の各号のいずれかに該当するとき"
+        ],
+        [
+          "/Paragraph[2]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "その役員のうちに前二号のいずれかに該当する者があるもの"
+        ]
+      ],
+      "class": "implicit-precedence-unresolved",
+      "hypothetical_overlap_ja": "所定施設と適格講師を揃えた申請法人で、講師ではない役員がこの法律に違反した罰金刑の執行後二年を経過していない。",
+      "reasoning_ja": "第1項表が要求する施設・設備・講師の条件と、第2項が定める申請者・役員の欠格は別条件である。講師の欠格条件を法人役員すべてに適用する規定ではない。明示された優先関係をこの条の本文に確認できない。"
+    },
+    "3266a4d15a515efac3ab021701c3fe8cee46d21054829b03d8f5ea55de8a857e": {
+      "action": "生存講習を行う者の登録",
+      "actor": "国土交通大臣",
+      "anchors": [
+        [
+          "/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "生存講習を担当させる講師が次に掲げる要件に適合すること"
+        ],
+        [
+          "/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "登録申請者が次の各号のいずれかに該当するとき"
+        ],
+        [
+          "/Paragraph[2]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "その役員のうちに前二号のいずれかに該当する者があるもの"
+        ]
+      ],
+      "class": "implicit-precedence-unresolved",
+      "hypothetical_overlap_ja": "必要な施設・設備と適格講師を確保した申請法人について、講師ではない役員が第2項の取消し欠格に該当する。",
+      "reasoning_ja": "第1項の施設・設備および担当講師の適格性と、第2項の登録申請者・法人役員の欠格は別条件である。この条の本文に欠格の明示的な優先規定はない。"
+    },
+    "369377f136c66830792375edd6928c176482faaca4769f92adb4e3a5a7face7e": {
+      "action": "掛金月額変更申込みの承諾",
+      "actor": "機構",
+      "anchors": [
+        [
+          "/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "掛金月額の増加の申込み"
+        ],
+        [
+          "/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "掛金月額の減少の申込みについては、経済産業省令で定める場合を除き"
+        ]
+      ],
+      "class": "distinct-objects",
+      "reasoning_ja": "同じ「これを承諾」は別の申込みを指す。第1項は掛金月額の増加、第2項は減少で、同一の申込みについて同じ現行掛金との比較で両方向は成立しない。第2項には省令による例外もある。"
+    },
+    "41b09fbfa5ed21508c839f3520fb876c101bdb248fff8b4d4bcea94c99c3f5ea": {
+      "action": "配当等の実施",
+      "actor": "第1項は執行裁判所、第3項の禁止は当該配当等の実施主体に及ぶ",
+      "anchors": [
+        [
+          "/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "次に掲げる場合には、配当等を実施しなければならない"
+        ],
+        [
+          "/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+          "差押命令が送達された日から四週間を経過するまでは、配当等を実施してはならない"
+        ]
+      ],
+      "class": "sequential-applicability",
+      "reasoning_ja": "第1項は供託等に対する配当等の実施義務に四週間内という期限を課さない。第3項が対象債権の配当等を原則として送達後四週間の経過まで禁じるため、経過後に実施するという両立する時系列がある。実際の期限は準用規定や個別事案の確認を要する。"
+    },
+    "452bdb99b337c8be0620c6da6267403a420d496fbf17427260a13b66be927280": {
+      "action": "海技免状失効再交付講習を行う者の登録",
+      "actor": "国土交通大臣",
+      "anchors": [
+        [
+          "/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "それぞれ同表の中欄に掲げる施設及び設備を用いて、それぞれ同表の下欄に掲げる条件のいずれにも適合する者"
+        ],
+        [
+          "/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "登録の申請をした者が、次の各号のいずれかに該当するとき"
+        ],
+        [
+          "/Paragraph[2]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "その取消しの日から二年を経過しない者"
+        ]
+      ],
+      "class": "implicit-precedence-unresolved",
+      "hypothetical_overlap_ja": "別表の設備・講師条件を満たした講習実施者が、過去二年内の同種登録取消し後に再申請する。",
+      "reasoning_ja": "第1項の設備・施設・講師の適合に対し、第2項は申請者及び法人役員の欠格を扱う。いずれも同じ登録で、講習の適合と申請者側の欠格の排他性は規定されていない。"
+    },
+    "4a89cb426baacc9230eb6eca5ac426ee910bee25e1b5e06872e08214f5496487": {
+      "action": "漁ろう操船講習を行う者の登録",
+      "actor": "国土交通大臣",
+      "anchors": [
+        [
+          "/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "漁ろう操船講習を担当させる講師が次に掲げる要件に適合すること"
+        ],
+        [
+          "/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "登録申請者が次の各号のいずれかに該当するとき"
+        ],
+        [
+          "/Paragraph[2]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "その役員のうちに前二号のいずれかに該当する者があるもの"
+        ]
+      ],
+      "class": "implicit-precedence-unresolved",
+      "hypothetical_overlap_ja": "必要な設備と適格講師を確保した申請法人の役員に、講師ではないが、以前の登録取消し後二年を経過していない者がいる。",
+      "reasoning_ja": "第1項の施設・設備及び講師の適格性と、第2項の申請者・役員の欠格を別々に評価する。第2項は法人の役員全体を対象とするため、講師の適格性によってすべての役員の欠格が除かれるわけではない。"
+    }
+  },
+  "seed": "045c122b9e0918f065f3f939b0261be47a3413465efa6398b2b9b7cd4a177bda",
+  "size": 12
+}

@@ -1,0 +1,44 @@
+{
+  "bindings": {
+    "38a6e0f52a8527807a66a26c3c98da2832af2fca96ecb432e764d39c47ebe11f": {
+      "article_number": "50",
+      "kind": "source-scope-no-opposition",
+      "report_sha256": "530586efd88f65406a4225e55013f11990ebe92dbc4c3434da94f054880bd821",
+      "revision": "331M50000800044_20261001_508M60000800083"
+    },
+    "51ed0fa4f02f30e37e2aa30644b680718497eaaa22c4744ae363cc6a17a01813": {
+      "article_number": "23_7",
+      "kind": "source-scope-no-opposition",
+      "report_sha256": "530586efd88f65406a4225e55013f11990ebe92dbc4c3434da94f054880bd821",
+      "revision": "335AC0000000145_20260521_505AC0000000063"
+    },
+    "69f978ef8be1e3becb392ba82da6ee9852d1ca69f24f9e79e75794c3a4d5600e": {
+      "article_number": "23_7",
+      "kind": "counterfactual-omitting-protection",
+      "report_sha256": "530586efd88f65406a4225e55013f11990ebe92dbc4c3434da94f054880bd821",
+      "revision": "335AC0000000145_20260521_505AC0000000063"
+    },
+    "6ae3c18bfc5bdf725988f4d433ffce035e9e59c764ef145f4f94a6206958eb16": {
+      "article_number": "50",
+      "kind": "source-scope-effects",
+      "report_sha256": "530586efd88f65406a4225e55013f11990ebe92dbc4c3434da94f054880bd821",
+      "revision": "331M50000800044_20261001_508M60000800083"
+    },
+    "8bce47bd95229d95838a9b5be569aebdc776f6dc58ebe67632b3b153a0894615": {
+      "article_number": "50",
+      "kind": "counterfactual-omitting-protection",
+      "report_sha256": "530586efd88f65406a4225e55013f11990ebe92dbc4c3434da94f054880bd821",
+      "revision": "331M50000800044_20261001_508M60000800083"
+    },
+    "9ea61bcccafb0b75fbdced573e58e5f6f7b4efa0d6d53931c772cb2da46ad3f2": {
+      "article_number": "23_7",
+      "kind": "source-scope-effects",
+      "report_sha256": "530586efd88f65406a4225e55013f11990ebe92dbc4c3434da94f054880bd821",
+      "revision": "335AC0000000145_20260521_505AC0000000063"
+    }
+  },
+  "lean_core_sha256": "f43750b7bd8d700c52d9200c3d972913aab9a900d08903d5a18a45fd41259a8d",
+  "lean_sha256": "2f3deb921890dbfbb45af11f1bdda85926a7b451f95ea9e9e774bac63dff5f47",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "report_sha256": "530586efd88f65406a4225e55013f11990ebe92dbc4c3434da94f054880bd821"
+}

@@ -1,0 +1,47 @@
+{
+  "bindings": {
+    "0c7631a198f3c1235d5a1fb27f25058107be74a802d9c81eba32186b138c0ead": {
+      "kind": "half-degree-unassigned",
+      "report_sha256": "db2240fd344b115815a693b4e467dfff7aa4c6712ea9b0db411529e8aa19a38f",
+      "revision": "340M50000008002_20250730_507M60000008073",
+      "twice_marked_temperature": 519
+    },
+    "36ff06679509d7d53c971d459d51b9fb5fbc79967c40c0757023d4ea943c37d8": {
+      "integer_domain": {
+        "exactly_one_row": 246,
+        "first_degree": 57,
+        "last_degree": 302
+      },
+      "kind": "bounded-integer-exactly-one-row",
+      "report_sha256": "db2240fd344b115815a693b4e467dfff7aa4c6712ea9b0db411529e8aa19a38f",
+      "revision": "340M50000008002_20250730_507M60000008073"
+    },
+    "5eb065280c6ca1acbca066b0bdfafa14ad754ce4d448813065067996e4731f4d": {
+      "kind": "half-degree-unassigned",
+      "report_sha256": "db2240fd344b115815a693b4e467dfff7aa4c6712ea9b0db411529e8aa19a38f",
+      "revision": "340M50000008002_20250730_507M60000008073",
+      "twice_marked_temperature": 325
+    },
+    "72df38dd66736835ff0d60d7d0079fd999485fccb11d48f5013ab0817af1b8cd": {
+      "kind": "half-degree-unassigned",
+      "report_sha256": "db2240fd344b115815a693b4e467dfff7aa4c6712ea9b0db411529e8aa19a38f",
+      "revision": "340M50000008002_20250730_507M60000008073",
+      "twice_marked_temperature": 157
+    },
+    "9d617908f7f4526cc285f447d8e3dc496da951a01d52b6aa1fc41dc773a5226f": {
+      "kind": "half-degree-unassigned",
+      "report_sha256": "db2240fd344b115815a693b4e467dfff7aa4c6712ea9b0db411529e8aa19a38f",
+      "revision": "340M50000008002_20250730_507M60000008073",
+      "twice_marked_temperature": 241
+    },
+    "c2af697504b6ed920610a65dc70fc335d132a52b7c5ae6cc8eafde7d6d49a93f": {
+      "kind": "half-degree-unassigned",
+      "report_sha256": "db2240fd344b115815a693b4e467dfff7aa4c6712ea9b0db411529e8aa19a38f",
+      "revision": "340M50000008002_20250730_507M60000008073",
+      "twice_marked_temperature": 407
+    }
+  },
+  "lean_sha256": "abb6c21cfc2f1b2626b077e4ae39d5db55531a65400910d63b521f98256665a2",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "report_sha256": "db2240fd344b115815a693b4e467dfff7aa4c6712ea9b0db411529e8aa19a38f"
+}

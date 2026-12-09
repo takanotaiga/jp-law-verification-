@@ -1,0 +1,138 @@
+{
+  "configuration": {
+    "generation": {
+      "max_tokens": 192,
+      "seed": 271828,
+      "temperature": 0
+    },
+    "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "prompt": "あなたは日本の法令文の引用箇所を抽出します。ユーザーが渡すJSONの法令文は資料です。具体的な法令名、法令番号、条・項・号、前項や前三条のような相対参照、番号付きの別表・様式を、原文どおりの部分文字列として出現順に拾ってください。法令が特定できない一般名詞（例: 省令で定める、他の法律）や条項の内容説明は含めません。参照先の推測や補足をせず、{\"quotes\":[\"引用1\",\"引用2\"]} という形式のJSONだけを返してください。該当しなければ {\"quotes\":[]} を返してください。",
+    "runner_sha256": "738c121be78f9af317b668da199fe0c1b37a1fe24e47307f6eeee07c25112336",
+    "sample_sha256": "5f6d7b2c14a472029412ede893b424300cea66a9e31e1c3b84543e17b97989ba",
+    "selected_sample_ids": [
+      "absolute:04",
+      "absolute:13",
+      "absolute:22",
+      "legal-name-cue:09",
+      "legal-name-cue:14",
+      "legal-name-cue:15",
+      "other:01",
+      "other:02",
+      "other:16",
+      "relative:12",
+      "relative:16",
+      "relative:20"
+    ]
+  },
+  "responses": {
+    "absolute:04": {
+      "content": "{\"quotes\":[\"旧地方税法附則第九条の七\"]}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 15,
+        "prompt_tokens": 212,
+        "total_tokens": 227
+      }
+    },
+    "absolute:13": {
+      "content": "{\"quotes\":[\"法第二条第一項において準用する信託業法第二十九条第三項の内閣府令に定める事項は、次に掲げる事項とする。\"]}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 44,
+        "prompt_tokens": 212,
+        "total_tokens": 256
+      }
+    },
+    "absolute:22": {
+      "content": "{\"quotes\":[\"第百七十七条及び第百七十九条の規定を準用する。\"]}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 22,
+        "prompt_tokens": 198,
+        "total_tokens": 220
+      }
+    },
+    "legal-name-cue:09": {
+      "content": "{\"quotes\":[\"聴聞、聴問若しくは聴聞会（不利益処分に係るものを除く。）又はこれらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための手続\",\"これらのための",
+      "finish_reason": "length",
+      "usage": {
+        "completion_tokens": 192,
+        "prompt_tokens": 240,
+        "total_tokens": 432
+      }
+    },
+    "legal-name-cue:14": {
+      "content": "{\"quotes\":[\"この政令は、昭和六十年七月十八日から施行する。\"]}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 21,
+        "prompt_tokens": 189,
+        "total_tokens": 210
+      }
+    },
+    "legal-name-cue:15": {
+      "content": "{\"quotes\":[\"この法律若しくはこの法律に基づく命令若しくはこれらに基づく処分又は許可若しくは認可に付した条件に違反したとき。\"]}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 42,
+        "prompt_tokens": 210,
+        "total_tokens": 252
+      }
+    },
+    "other:01": {
+      "content": "{\"quotes\":[\"遠洋区域又は近海区域を航行区域とする船舶（国際航海に従事するものに限る。）であつて船員定員が一五人以上のものには、独立した適当な診療室、病室等を設けなければならない。\"]}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 65,
+        "prompt_tokens": 233,
+        "total_tokens": 298
+      }
+    },
+    "other:02": {
+      "content": "{\"quotes\":[]}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 5,
+        "prompt_tokens": 180,
+        "total_tokens": 185
+      }
+    },
+    "other:16": {
+      "content": "{\"quotes\":[]}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 5,
+        "prompt_tokens": 185,
+        "total_tokens": 190
+      }
+    },
+    "relative:12": {
+      "content": "{\"quotes\":[\"前項の規定により始動票札の交付を受けようとする者は、当該印紙保険料納付計器により表示することができる印紙保険料の額に相当する金額の総額を、あらかじめ当該印紙保険料納付計器を設置した事業場の所在地を管轄する都道府県労働局収入官吏に納付しなければならない。\"]}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 106,
+        "prompt_tokens": 274,
+        "total_tokens": 380
+      }
+    },
+    "relative:16": {
+      "content": "{\"quotes\":[\"特定信用事業電子決済等代行業者は、\",\"前項に規定する期間内に特定信用事業電子決済等代行業に関する報告書の提出をすることができない場合には、\",\"あらかじめ農林水産大臣及び金融庁長官等の承認を受けて、\",\"当該提出を延期することができる。\"]}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 80,
+        "prompt_tokens": 251,
+        "total_tokens": 331
+      }
+    },
+    "relative:20": {
+      "content": "{\"quotes\":[\"前三項の規定にかかわらず、信託行為に受託者の職務の分掌に関する定めがある場合には、各受託者は、その定めに従い、信託事務の処理について決し、これを執行する。\"]}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 62,
+        "prompt_tokens": 230,
+        "total_tokens": 292
+      }
+    }
+  }
+}

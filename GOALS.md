@@ -1090,3 +1090,51 @@ Leanは整数商と剰余を照合してから金額を返す。切捨て後の�
 経済産業省組織規則第314条では、2015年6月の旧e-Gov保存版で第6号にあった「前五号」が、2016年12月の保存版では第5号に残る。旧第3号の訟務に関する事務は、後の保存版では総務課の第307条第15号に同文で現れる。第314条で繰り上がった3号の本文も前後で一致する。2017年4月版と2026年8月版の公式XMLでも先行する号は4つで、2026年版の第307条第15号にも同じ文がある。どの改正省令が変更を指示したかと、個別事案の効力は未確認。 [保存版、公式XMLと検査結果](evidence/counted-reference-source-review.json) · [原文比較の証明書](evidence/counted-reference-source-review-certificates.json)
 
 `make counted-reference-index-audit counted-source-review-audit counted-reference-witness-audit` で全件走査と証明再検査を再現できる。固定した索引を読取専用で使い、全参照行をJSON Lines、生成したLeanソースをモジュール単位で `data/` に保存する。走査と原XML照合は213.85秒、最大RSS646,684 KiB。試行と確定の2回で全参照行のSHA-256が一致した。位置の証明再検査は4並列で92.91秒、子プロセス最大RSS282,388 KiBだった。 [再現コマンド](Makefile)
+
+## 附則の相対参照と公布時の条項
+
+全件検査で保留された附則の数詞付き相対参照11,218件を、978法令・1,800版・5,993附則ブロックの原XMLで再照合した。合成本で必要数の節点が見える参照は9,024件、足りない参照は1,708件、出現形が未対応の参照は486件だった。不足のうち1,707件は抄録フラグが真だった。11,218件のうち、9,571件は抄録フラグが真、3件は偽、1,644件はフラグなし。改正法令番号がある7,652件のうち、固定索引だけで番号を一意に照合できたのは45件。各参照に見えている節点、原XMLのハッシュと公布資料の候補を保存し、法的適用は全件を保留した。 [全件集計](evidence/counted-supplement.json)
+
+衆議院掲載の平成29年法律第36号附則第4条第4項の「前三項」は、公布文の第1項から第3項に対応する。この改正法の同じ箇所を引用する索引内の27版すべてを照合した。住民基本台帳法の19版では第2項、番号利用法の7版では第3項、地方公共団体情報システム機構法の1版では第2項・第3項が抄録から省かれていた。27版すべてで第4項の文言が公布文と一致し、抄録フラグが真だった。経過措置が適用される個別事案と表の内容は未検証。 [衆議院掲載の公布文](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19320170524036.htm#DA00091) · [附則XMLの照合結果](evidence/counted-supplement-publication.json)
+
+`make counted-supplement-audit` は先行する全件参照行を検証し、補助監査の14,921,496バイトのJSON Linesと公布文との照合を再現する。全件実行は並行実行下で390.19秒、最大RSS315,772 KiBだった。 [実行コマンド](Makefile)
+
+## 経済産業省組織規則の改正省令の範囲
+
+第314条の繰上げを挟む旧e-Gov保存版の日付間に、国立国会図書館の沿革が記録する改正省令は7件。保存された官報第6564号の2頁で、このうち平成27年経済産業省令第52号の改め文と附則を照合した。2015年6月30日公布、同年7月1日施行で、改め文は第16条第2項の追記と、第30条の次への第30条の2の新設を指示する。第307条・第314条との直接の条番号の交差がないことを公理依存ゼロのLean証明で確認した。変更を指示した省令の特定には残る6件の公布本文が必要。 [国立印刷局の官報保存版](https://web.archive.org/web/20150630132627id_/http://kanpou.npb.go.jp/20150630/20150630h06564/pdf/20150630h065640002.pdf) · [公布・沿革の照合](evidence/counted-meti-ordinances.json)
+
+## 番号付き別表・様式への参照
+
+固定索引の10,955版・7,687,724文を走査し、98,451文から番号付きの別表・様式の参照候補172,137件を得た。4,282版の原XMLで候補文を照合し、直下の表題7,654件、入れ子の表題91件に構造上の対応を確認した。残る164,392件には保留または対象外の理由を付けた。所要247.62秒、最大RSS451,540 KiB。 [集計と保留理由](evidence/numbered-appendix-references.json)
+
+入管法の「別表第一の五」は別表第一に含まれる「五」、国家公務員等の旅費支給規程の「別表第二の一」は別表第二に含まれる「一　本邦」に対応する。関税定率法の別表には「第二五類」が入れ子の表見出しとしてあり、類番号から個別の別表番号は決められない。水道法施行規則が参照する旅券法施行規則の「別表第一」は、原XMLの `AppdxStyle` に格納されている。表題とXML型の組で照合できなかった303件には、このような格納上の差が含まれる。法的適用と添付画像の本文は未検証。 [四つの原文と構造照合](evidence/numbered-appendix-source-review.json)
+
+## 同一条の義務・禁止と数値境界
+
+現行本則・附則の2,184,745文を走査し、同一条において同じ行為の文字列に「しなければならない」と「してはならない」が続く46組を、30版の原XMLで再照合した。5組に「前項の規定にかかわらず」、1組に「前項の場合以外の場合には」と続く文言があった。走査と照合は26.72秒、最大RSS172,352 KiB。語形の一致は同じ主体・適用範囲を立証しないため、別途検証した2組を除く44組は保留した。 [全候補と根拠箇所](evidence/same-article-opposition.json)
+
+旅客自動車運送事業運輸規則第50条第6・7項の回送板掲出は、掲出を求める場合の補集合を禁止の範囲としている。薬機法第23条の7第1・2項の登録は、申請者に欠格事由があれば第1項の登録義務に優先して禁止する。この二つの条件を公式XMLに結び付け、符号化した範囲で義務と禁止が同時に適用されないこと、優先や例外を外すとその性質が崩れることをLeanで確認した。 [条件と証明書](evidence/same-article-opposition-certificates.json)
+
+別担当が46組から無作為に12組を抽出して原文を再照合した。5組は明示の例外・優先、手続の前後、または行為の対象の違いを確認した。残る7組は登録義務の要件と登録禁止の欠格事由が別々に規定され、当該条に優先を明記する文言がないため、解釈を保留した。この類型の件数の95%区間は46組中15〜37組。区間は語形で抽出した候補群に限り、法的な矛盾の件数や全法令での頻度は未推定。 [独立評価と抽出方法](evidence/opposition-probability-review.json)
+
+閉鎖型スプリンクラーヘッドの技術上の規格を定める省令第7条第1号の試験温度表は、第3号からも参照される。原XMLとAPIの両方から表を再構成し、標示温度が78.5、120.5、162.5、203.5、259.5℃であれば、この表から試験温度を選べないことを確認した。57℃から302℃までの整数246点には、いずれも該当行が一つある。Lean trust 0で公理依存ゼロの6証明を再検査した。型式承認などで小数の標示温度が許されるかは未検証。 [公式XMLと評価入力](evidence/sprinkler-temperature.json) · [数値境界の証明書](evidence/sprinkler-temperature-certificates.json)
+
+## ローカルLLMによる参照候補の予備評価
+
+既存の引用確率標本88文から、固定したハッシュ順で4層各3文、計12文を抽出した。Qwen2.5-1.5B-InstructのQ4_K_M版をCPU上のllama.cpp b6980で実行し、注釈回答を入力に含めず原文の引用候補を生成した。注釈10件のうち、候補が範囲を含んだのは6件、見落とし4件、余分な候補6件だった。境界まで完全に合った候補は0件で、1文は出力上限で打ち切られた。旧解析が見落とした信託法第80条第4項の「前三項」を1件拾ったが、現行の数詞付き相対参照の解析ですでに解決している。小標本の処理時間は201.03秒。法的な参照先や解釈の妥当性は評価していない。 [モデル応答とハッシュ](evidence/local-citation-pilot-attempts.json) · [引用範囲の評価](evidence/local-citation-pilot-evaluation.json)
+
+`make local-citation-pilot-audit` で、保存済みモデル応答を原文と照合して採点し直せる。推論の再実行は、llama.cpp b6980とQwenのGGUFを取得し、保存済み応答の設定欄のSHA-256と照合してから次を使う。モデル応答は候補台帳だけに書き込み、検証済みの参照・意味判断には取り込まない。 [llama.cpp b6980](https://github.com/ggml-org/llama.cpp/releases/tag/b6980) · [Qwenのモデル](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF/tree/91cad51170dc346986eccefdc2dd33a9da36ead9)
+
+```bash
+"$JPLAW_LLAMA_SERVER" --model "$JPLAW_CITATION_MODEL" --alias "$(basename "$JPLAW_CITATION_MODEL")" \
+  --host 127.0.0.1 --port 18092 --threads 2 --threads-batch 2 --ctx-size 2048 --parallel 1 --n-gpu-layers 0
+```
+
+```bash
+python -m jplaw.local_citation_triage --per-stratum 3 \
+  --sample evidence/citation-probability-sample.json \
+  --annotations evidence/citation-probability-annotations.json \
+  --baseline evidence/citation-probability-evaluation.json \
+  --model "$JPLAW_CITATION_MODEL" --runner "$JPLAW_LLAMA_SERVER" \
+  --cache data/local-citation-pilot-attempts.json --output data/local-citation-pilot-evaluation.json
+```

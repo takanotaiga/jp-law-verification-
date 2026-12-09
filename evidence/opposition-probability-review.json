@@ -1,0 +1,819 @@
+{
+  "annotations_sha256": "8ce3d0b060191262c001ac769e6fec84b1bc8224490e0486b07397029b130539",
+  "asof": "2026-12-08",
+  "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "candidate_population": 46,
+  "class_counts": {
+    "distinct-objects": 1,
+    "express-exception": 1,
+    "express-precedence": 1,
+    "implicit-precedence-unresolved": 7,
+    "sequential-applicability": 2
+  },
+  "implicit_precedence": {
+    "exact_95_interval_in_candidate_population_counts": [
+      15,
+      37
+    ],
+    "sample_count": 7,
+    "sample_share": 0.5833333333333334
+  },
+  "limitations": [
+    "One reviewer interpreted source wording after selection. The sample and annotations did not use automated cues or reviewed outcomes.",
+    "The sample targets the 46-case lexical screen; the interval does not estimate corpus-wide defects or classifier recall.",
+    "The annotation grades assess harmonization visible within the article. Unresolved priority cases are not confirmed conflicts.",
+    "No proof of legal semantics, controlling interpretation, or agency practice is claimed by these annotations."
+  ],
+  "review": [
+    {
+      "action": "同条第1項による適当決定",
+      "action_fragment": "第一項の規定により適当とする旨の決定を",
+      "actor": "都道府県知事",
+      "anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[4]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "次の各号の一に該当する場合及び次項の規定に該当する場合を除き",
+          "span": [
+            26,
+            56
+          ],
+          "text": "都道府県知事は、前条第一項の規定による申請について、次の各号の一に該当する場合及び次項の規定に該当する場合を除き、第一項の規定により適当とする旨の決定をしなければならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[4]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "当該土地改良事業計画において定められた非農用地区域が次に掲げる要件に適合する場合でなければ",
+          "span": [
+            46,
+            91
+          ],
+          "text": "都道府県知事は、前条第四項に規定する土地改良事業に係る同条第一項の規定による申請については、当該土地改良事業計画において定められた非農用地区域が次に掲げる要件に適合する場合でなければ、第一項の規定により適当とする旨の決定をしてはならない。"
+        }
+      ],
+      "article_number": "8",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[4]",
+      "candidates": [
+        {
+          "mode": "obligation",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[4]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "第一項の規定により適当とする旨の決定をしなければならない",
+          "span": [
+            57,
+            85
+          ],
+          "text": "都道府県知事は、前条第一項の規定による申請について、次の各号の一に該当する場合及び次項の規定に該当する場合を除き、第一項の規定により適当とする旨の決定をしなければならない。"
+        },
+        {
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[4]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "第一項の規定により適当とする旨の決定をしてはならない",
+          "span": [
+            92,
+            118
+          ],
+          "text": "都道府県知事は、前条第四項に規定する土地改良事業に係る同条第一項の規定による申請については、当該土地改良事業計画において定められた非農用地区域が次に掲げる要件に適合する場合でなければ、第一項の規定により適当とする旨の決定をしてはならない。"
+        }
+      ],
+      "class": "express-exception",
+      "law_title": "土地改良法",
+      "reasoning_ja": "第4項は第5項の規定に該当する場合を明示的に除く。第5項が非農用地区域の要件不適合を理由に適当決定を禁止する場合、その禁止と第4項の義務は同時に作動しない。",
+      "revision": "324AC0000000195_20250601_504AC0000000068",
+      "sample_rank": "0715d0178c7799ef04f5df16ac850d1fd2c2f313632453b9e4428e94fb35be58",
+      "source": {
+        "bulk_member": "324AC0000000195_20250601_504AC0000000068/324AC0000000195_20250601_504AC0000000068.xml",
+        "sha256": "6a3102b09c4b7363256cc7f8345bba830db15c32128ae29a5fbbc068926dcde1",
+        "url": "https://laws.e-gov.go.jp/law/324AC0000000195/20250601_504AC0000000068"
+      }
+    },
+    {
+      "action": "危険作業講習の登録",
+      "action_fragment": "その登録を",
+      "actor": "国土交通大臣",
+      "anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "申請のあつた講習が次に掲げる要件の全てに適合しているとき",
+          "span": [
+            16,
+            44
+          ],
+          "text": "国土交通大臣は、前条の規定により申請のあつた講習が次に掲げる要件の全てに適合しているときは、その登録をしなければならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "登録の申請をした者が、次の各号のいずれかに該当するとき",
+          "span": [
+            16,
+            43
+          ],
+          "text": "国土交通大臣は、前条の規定により登録の申請をした者が、次の各号のいずれかに該当するときは、その登録をしてはならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[2]/Paragraph[2]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "quote": "その取消しの日から二年を経過しない者",
+          "span": [
+            42,
+            60
+          ],
+          "text": "第九十四条において準用する第八十八条の規定により第二十八条第二項の登録を取り消され、その取消しの日から二年を経過しない者"
+        }
+      ],
+      "article_number": "93",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[2]",
+      "candidates": [
+        {
+          "mode": "obligation",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "その登録をしなければならない",
+          "span": [
+            46,
+            60
+          ],
+          "text": "国土交通大臣は、前条の規定により申請のあつた講習が次に掲げる要件の全てに適合しているときは、その登録をしなければならない。"
+        },
+        {
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "その登録をしてはならない",
+          "span": [
+            45,
+            57
+          ],
+          "text": "国土交通大臣は、前条の規定により登録の申請をした者が、次の各号のいずれかに該当するときは、その登録をしてはならない。"
+        }
+      ],
+      "class": "implicit-precedence-unresolved",
+      "hypothetical_overlap_ja": "必要な講習設備・科目・講師を確保した申請者について、以前の登録取消しの日から二年を経過していない。",
+      "law_title": "船員労働安全衛生規則",
+      "reasoning_ja": "第1項は申請講習の設備・科目・講師を、第2項は申請者や法人役員の欠格を扱う。同一講習の登録であり、講習側の適合と本人の欠格は同時に成立し得る。第2項を第1項の例外として読むことは可能だが、条文中では優先関係を明示していない。",
+      "revision": "339M50000800053_20260401_508M60000800014",
+      "sample_rank": "0d5aeecd2d171f2d263f604733f5578347a38b40c0c6967f6e2c340c31832f14",
+      "source": {
+        "bulk_member": "339M50000800053_20260401_508M60000800014/339M50000800053_20260401_508M60000800014.xml",
+        "sha256": "8abcb0d618c19451c6cf13b02539c1f2349a273248fa25fa61aa43186a361aef",
+        "url": "https://laws.e-gov.go.jp/law/339M50000800053/20260401_508M60000800014"
+      }
+    },
+    {
+      "action": "水先免許更新講習を行う者の登録",
+      "action_fragment": "その登録を",
+      "actor": "国土交通大臣",
+      "anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Article[17]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "quote": "次に掲げる条件のいずれにも適合する講師により水先免許更新講習が行われるものであること",
+          "span": [
+            0,
+            42
+          ],
+          "text": "次に掲げる条件のいずれにも適合する講師により水先免許更新講習が行われるものであること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Article[17]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "登録の申請をした者が、次の各号のいずれかに該当するとき",
+          "span": [
+            16,
+            43
+          ],
+          "text": "国土交通大臣は、前条の規定により登録の申請をした者が、次の各号のいずれかに該当するときは、その登録をしてはならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Article[17]/Paragraph[2]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "quote": "登録水先免許更新講習事務」という。）を行う役員のうちに前二号のいずれかに該当する者があるもの",
+          "span": [
+            30,
+            76
+          ],
+          "text": "法人であつて、登録水先免許更新講習の実施に関する事務（以下「登録水先免許更新講習事務」という。）を行う役員のうちに前二号のいずれかに該当する者があるもの"
+        }
+      ],
+      "article_number": "30",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Article[17]",
+      "candidates": [
+        {
+          "mode": "obligation",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Article[17]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "その登録をしなければならない",
+          "span": [
+            44,
+            58
+          ],
+          "text": "国土交通大臣は、前条の規定による登録の申請が、次に掲げる要件の全てに適合しているときは、その登録をしなければならない。"
+        },
+        {
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Article[17]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "その登録をしてはならない",
+          "span": [
+            45,
+            57
+          ],
+          "text": "国土交通大臣は、前条の規定により登録の申請をした者が、次の各号のいずれかに該当するときは、その登録をしてはならない。"
+        }
+      ],
+      "class": "implicit-precedence-unresolved",
+      "hypothetical_overlap_ja": "必要な施設・教材と適格な講師がいる申請法人に、講師を兼ねない役員で同項の取消し欠格に該当する者がいる。",
+      "law_title": "水先法",
+      "reasoning_ja": "第1項は施設・教材と講師の適格性を求め、第2項は申請者又は申請法人の役員の欠格を対象とする。講師と申請者は同一である必要がなく、欠格が登録義務を排除するかの根拠は条文外も確認する必要がある。",
+      "revision": "324AC0000000121_20250601_504AC0000000068",
+      "sample_rank": "149eb1625dad72678e57b3842bd59ea5d641ae2c1786e135cd98d248d3fd432a",
+      "source": {
+        "bulk_member": "324AC0000000121_20250601_504AC0000000068/324AC0000000121_20250601_504AC0000000068.xml",
+        "sha256": "0d4bb5bf39365ffd6984b4603e4bcc2c2ab65bad80c3daefc1e3048a2b8614e5",
+        "url": "https://laws.e-gov.go.jp/law/324AC0000000121/20250601_504AC0000000068"
+      }
+    },
+    {
+      "action": "低引火点燃料船学科講習を行う者の登録",
+      "action_fragment": "その登録を",
+      "actor": "国土交通大臣",
+      "anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[16]/Article[32]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "quote": "同表の下欄に掲げる条件のいずれかに適合する者が講師として講習の業務に従事する",
+          "span": [
+            41,
+            79
+          ],
+          "text": "前号に掲げる科目にあつては、第十四号表の上欄に掲げる講習科目の区分に応じ、それぞれ同表の下欄に掲げる条件のいずれかに適合する者が講師として講習の業務に従事するものであること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[16]/Article[32]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "登録の申請をした者が、次の各号のいずれかに該当するとき",
+          "span": [
+            16,
+            43
+          ],
+          "text": "国土交通大臣は、前条の規定により登録の申請をした者が、次の各号のいずれかに該当するときは、その登録をしてはならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[16]/Article[32]/Paragraph[2]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "quote": "登録低引火点燃料船学科講習を行う役員のうちに前二号のいずれかに該当する者があるもの",
+          "span": [
+            7,
+            48
+          ],
+          "text": "法人であつて、登録低引火点燃料船学科講習を行う役員のうちに前二号のいずれかに該当する者があるもの"
+        }
+      ],
+      "article_number": "77_6_23",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[16]/Article[32]",
+      "candidates": [
+        {
+          "mode": "obligation",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[16]/Article[32]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "その登録をしなければならない",
+          "span": [
+            43,
+            57
+          ],
+          "text": "国土交通大臣は、前条の規定による登録の申請が次に掲げる要件の全てに適合しているときは、その登録をしなければならない。"
+        },
+        {
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[16]/Article[32]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "その登録をしてはならない",
+          "span": [
+            45,
+            57
+          ],
+          "text": "国土交通大臣は、前条の規定により登録の申請をした者が、次の各号のいずれかに該当するときは、その登録をしてはならない。"
+        }
+      ],
+      "class": "implicit-precedence-unresolved",
+      "hypothetical_overlap_ja": "必要な科目を適格講師が担当する申請法人で、講師と別の講習担当役員に過去二年内の登録取消しがある。",
+      "law_title": "船員法施行規則",
+      "reasoning_ja": "第1項の所定科目・講師要件と第2項の申請者又は役員の欠格は別条件である。講師と役員を同一視できず、第2項が優先するかはこの条の本文からは確定しない。",
+      "revision": "322M40000800023_20261001_508M60000800082",
+      "sample_rank": "155f56ae88306434d19c6f7572cc7939f45b0852638d2f73df4313244b7c559e",
+      "source": {
+        "bulk_member": "322M40000800023_20261001_508M60000800082/322M40000800023_20261001_508M60000800082.xml",
+        "sha256": "42c8888a9524b4fca1ff4cb8670c1cd80b2694ec3f6dd044f5f011e5fa2ed959",
+        "url": "https://laws.e-gov.go.jp/law/322M40000800023/20261001_508M60000800082"
+      }
+    },
+    {
+      "action": "当該道路の供用開始",
+      "action_fragment": "当該道路の供用を開始",
+      "actor": "第2項は道路管理者、第3項は有料道路管理者",
+      "anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "に合格したときは、その旨を当該道路の道路管理者に通知しなければならない",
+          "span": [
+            51,
+            86
+          ],
+          "text": "会社等は、第二十七条第一項の規定による検査（高速自動車国道又は指定区間内の一般国道に係るものを除く。）に合格したときは、その旨を当該道路の道路管理者に通知しなければならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[9]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "前項の通知を受けた道路管理者",
+          "span": [
+            0,
+            14
+          ],
+          "text": "前項の通知を受けた道路管理者は、遅滞なく、当該道路の供用を開始しなければならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[9]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "検査に合格した後でなければ",
+          "span": [
+            23,
+            36
+          ],
+          "text": "有料道路管理者は、第二十七条第一項の規定による検査に合格した後でなければ、当該道路の供用を開始してはならない。"
+        }
+      ],
+      "article_number": "29",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[9]",
+      "candidates": [
+        {
+          "mode": "obligation",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[9]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "当該道路の供用を開始しなければならない",
+          "span": [
+            21,
+            40
+          ],
+          "text": "前項の通知を受けた道路管理者は、遅滞なく、当該道路の供用を開始しなければならない。"
+        },
+        {
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[9]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "当該道路の供用を開始してはならない",
+          "span": [
+            37,
+            54
+          ],
+          "text": "有料道路管理者は、第二十七条第一項の規定による検査に合格した後でなければ、当該道路の供用を開始してはならない。"
+        }
+      ],
+      "class": "sequential-applicability",
+      "law_title": "道路整備特別措置法",
+      "reasoning_ja": "第2項の義務は検査合格を前提とする第1項の通知を受けた道路管理者に生じる。第3項は検査合格より前の供用開始を有料道路管理者に禁じる。同じ道路かつ両資格を備える事案を仮定しても、適法な通知を前提とする時系列では同時に作動しない。",
+      "revision": "331AC0000000007_20260723_508AC0000000065",
+      "sample_rank": "189a5a0e74ed36caa27ad60ec91396ee1118e8833212199395ee848133be4ba3",
+      "source": {
+        "bulk_member": "331AC0000000007_20260723_508AC0000000065/331AC0000000007_20260723_508AC0000000065.xml",
+        "sha256": "b382a248783c26eaf82ba26795b238d944371886e90f3022383b6c19e989d46e",
+        "url": "https://laws.e-gov.go.jp/law/331AC0000000007/20260723_508AC0000000065"
+      }
+    },
+    {
+      "action": "医療機器等総括製造販売責任者講習等を行う者の登録",
+      "action_fragment": "講習を行う者の登録を",
+      "actor": "厚生労働大臣",
+      "anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "登録申請者」という。）が次に掲げる要件の全てに適合しているとき",
+          "span": [
+            45,
+            76
+          ],
+          "text": "厚生労働大臣は、前条第一項から第三項までの規定により登録を申請した者（以下この条において「登録申請者」という。）が次に掲げる要件の全てに適合しているときは、講習を行う者の登録をしなければならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "登録申請者が次の各号のいずれかに該当するときは、前項の規定にかかわらず",
+          "span": [
+            8,
+            43
+          ],
+          "text": "厚生労働大臣は、登録申請者が次の各号のいずれかに該当するときは、前項の規定にかかわらず、講習を行う者の登録をしてはならない。"
+        }
+      ],
+      "article_number": "2",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]",
+      "candidates": [
+        {
+          "mode": "obligation",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "講習を行う者の登録をしなければならない",
+          "span": [
+            78,
+            97
+          ],
+          "text": "厚生労働大臣は、前条第一項から第三項までの規定により登録を申請した者（以下この条において「登録申請者」という。）が次に掲げる要件の全てに適合しているときは、講習を行う者の登録をしなければならない。"
+        },
+        {
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "講習を行う者の登録をしてはならない",
+          "span": [
+            44,
+            61
+          ],
+          "text": "厚生労働大臣は、登録申請者が次の各号のいずれかに該当するときは、前項の規定にかかわらず、講習を行う者の登録をしてはならない。"
+        }
+      ],
+      "class": "express-precedence",
+      "law_title": "医薬品、医療機器等の品質、有効性及び安全性の確保等に関する法律施行規則第百十四条の四十九第一項第三号に規定する講習等を行う者の登録等に関する省令",
+      "reasoning_ja": "第2項が「前項の規定にかかわらず」と明記し、第1項の講習等の適合と第2項の申請者欠格が重なる場合には登録を禁止する。",
+      "revision": "416M60000100062_20200901_502M60000100155",
+      "sample_rank": "2730c8fb1b5661f68e7162004d907a92020bfeb39440e6a234198021dbddff42",
+      "source": {
+        "bulk_member": "416M60000100062_20200901_502M60000100155/416M60000100062_20200901_502M60000100155.xml",
+        "sha256": "305f16dcdfb49cf01f4d591fb8ee7be2185c40bfa790028707fe5535948b3626",
+        "url": "https://laws.e-gov.go.jp/law/416M60000100062/20200901_502M60000100155"
+      }
+    },
+    {
+      "action": "無人航空機講習を行う者の登録",
+      "action_fragment": "その登録を",
+      "actor": "国土交通大臣",
+      "anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[11]/Section[3]/Subsection[3]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "それぞれ同表の中欄に掲げる施設及び設備を用いて、それぞれ同表の下欄に掲げる講師の条件に適合する者により行われる",
+          "span": [
+            54,
+            109
+          ],
+          "text": "国土交通大臣は、前条の規定による登録の申請に係る無人航空機講習が、次の表の上欄に掲げる講習機関の種類に応じ、それぞれ同表の中欄に掲げる施設及び設備を用いて、それぞれ同表の下欄に掲げる講師の条件に適合する者により行われるものであるときは、その登録をしなければならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[11]/Section[3]/Subsection[3]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "登録の申請をした者が、次の各号のいずれかに該当するとき",
+          "span": [
+            16,
+            43
+          ],
+          "text": "国土交通大臣は、前条の規定により登録の申請をした者が、次の各号のいずれかに該当するときは、その登録をしてはならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[11]/Section[3]/Subsection[3]/Article[2]/Paragraph[2]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "quote": "その役員のうちに前二号のいずれかに該当する者があるもの",
+          "span": [
+            7,
+            34
+          ],
+          "text": "法人であつて、その役員のうちに前二号のいずれかに該当する者があるもの"
+        }
+      ],
+      "article_number": "132_70",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[11]/Section[3]/Subsection[3]/Article[2]",
+      "candidates": [
+        {
+          "mode": "obligation",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[11]/Section[3]/Subsection[3]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "その登録をしなければならない",
+          "span": [
+            118,
+            132
+          ],
+          "text": "国土交通大臣は、前条の規定による登録の申請に係る無人航空機講習が、次の表の上欄に掲げる講習機関の種類に応じ、それぞれ同表の中欄に掲げる施設及び設備を用いて、それぞれ同表の下欄に掲げる講師の条件に適合する者により行われるものであるときは、その登録をしなければならない。"
+        },
+        {
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[11]/Section[3]/Subsection[3]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "その登録をしてはならない",
+          "span": [
+            45,
+            57
+          ],
+          "text": "国土交通大臣は、前条の規定により登録の申請をした者が、次の各号のいずれかに該当するときは、その登録をしてはならない。"
+        }
+      ],
+      "class": "implicit-precedence-unresolved",
+      "hypothetical_overlap_ja": "所定施設と適格講師を揃えた申請法人で、講師ではない役員がこの法律に違反した罰金刑の執行後二年を経過していない。",
+      "law_title": "航空法",
+      "reasoning_ja": "第1項表が要求する施設・設備・講師の条件と、第2項が定める申請者・役員の欠格は別条件である。講師の欠格条件を法人役員すべてに適用する規定ではない。明示された優先関係をこの条の本文に確認できない。",
+      "revision": "327AC0000000231_20251201_507AC0000000055",
+      "sample_rank": "2a93757f6713edba921b815cb608fa471fec566e91de860c67a9d7b92f12f772",
+      "source": {
+        "bulk_member": "327AC0000000231_20251201_507AC0000000055/327AC0000000231_20251201_507AC0000000055.xml",
+        "sha256": "180243f2ce2d3be5a5ae4fe70d5f86abf392043f2509fa0ad27288119fbb574e",
+        "url": "https://laws.e-gov.go.jp/law/327AC0000000231/20251201_507AC0000000055"
+      }
+    },
+    {
+      "action": "生存講習を行う者の登録",
+      "action_fragment": "その登録を",
+      "actor": "国土交通大臣",
+      "anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Section[1]/Article[2]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "quote": "生存講習を担当させる講師が次に掲げる要件に適合すること",
+          "span": [
+            0,
+            27
+          ],
+          "text": "生存講習を担当させる講師が次に掲げる要件に適合すること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Section[1]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "登録申請者が次の各号のいずれかに該当するとき",
+          "span": [
+            8,
+            30
+          ],
+          "text": "国土交通大臣は、登録申請者が次の各号のいずれかに該当するときは、その登録をしてはならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Section[1]/Article[2]/Paragraph[2]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "quote": "その役員のうちに前二号のいずれかに該当する者があるもの",
+          "span": [
+            7,
+            34
+          ],
+          "text": "法人であつて、その役員のうちに前二号のいずれかに該当する者があるもの"
+        }
+      ],
+      "article_number": "83_3",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Section[1]/Article[2]",
+      "candidates": [
+        {
+          "mode": "obligation",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Section[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "その登録をしなければならない",
+          "span": [
+            63,
+            77
+          ],
+          "text": "国土交通大臣は、前条の規定により登録の申請をした者（次項において「登録申請者」という。）が次に掲げる要件に適合しているときは、その登録をしなければならない。"
+        },
+        {
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Section[1]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "その登録をしてはならない",
+          "span": [
+            32,
+            44
+          ],
+          "text": "国土交通大臣は、登録申請者が次の各号のいずれかに該当するときは、その登録をしてはならない。"
+        }
+      ],
+      "class": "implicit-precedence-unresolved",
+      "hypothetical_overlap_ja": "必要な施設・設備と適格講師を確保した申請法人について、講師ではない役員が第2項の取消し欠格に該当する。",
+      "law_title": "船員法",
+      "reasoning_ja": "第1項の施設・設備および担当講師の適格性と、第2項の登録申請者・法人役員の欠格は別条件である。この条の本文に欠格の明示的な優先規定はない。",
+      "revision": "322AC0000000100_20260513_507AC0000000032",
+      "sample_rank": "3266a4d15a515efac3ab021701c3fe8cee46d21054829b03d8f5ea55de8a857e",
+      "source": {
+        "bulk_member": "322AC0000000100_20260513_507AC0000000032/322AC0000000100_20260513_507AC0000000032.xml",
+        "sha256": "f003293e75fc359614777dd8f938735ff2141cbfe6b438fad4672a142ba9c475",
+        "url": "https://laws.e-gov.go.jp/law/322AC0000000100/20260513_507AC0000000032"
+      }
+    },
+    {
+      "action": "掛金月額変更申込みの承諾",
+      "action_fragment": "これを承諾",
+      "actor": "機構",
+      "anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "掛金月額の増加の申込み",
+          "span": [
+            11,
+            22
+          ],
+          "text": "機構は、共済契約者から掛金月額の増加の申込みがあつたときは、これを承諾しなければならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "掛金月額の減少の申込みについては、経済産業省令で定める場合を除き",
+          "span": [
+            12,
+            44
+          ],
+          "text": "機構は、共済契約者からの掛金月額の減少の申込みについては、経済産業省令で定める場合を除き、これを承諾してはならない。"
+        }
+      ],
+      "article_number": "8",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]",
+      "candidates": [
+        {
+          "mode": "obligation",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "これを承諾しなければならない",
+          "span": [
+            30,
+            44
+          ],
+          "text": "機構は、共済契約者から掛金月額の増加の申込みがあつたときは、これを承諾しなければならない。"
+        },
+        {
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "これを承諾してはならない",
+          "span": [
+            45,
+            57
+          ],
+          "text": "機構は、共済契約者からの掛金月額の減少の申込みについては、経済産業省令で定める場合を除き、これを承諾してはならない。"
+        }
+      ],
+      "class": "distinct-objects",
+      "law_title": "中小企業倒産防止共済法",
+      "reasoning_ja": "同じ「これを承諾」は別の申込みを指す。第1項は掛金月額の増加、第2項は減少で、同一の申込みについて同じ現行掛金との比較で両方向は成立しない。第2項には省令による例外もある。",
+      "revision": "352AC0000000084_20200401_429AC0000000045",
+      "sample_rank": "369377f136c66830792375edd6928c176482faaca4769f92adb4e3a5a7face7e",
+      "source": {
+        "bulk_member": "352AC0000000084_20200401_429AC0000000045/352AC0000000084_20200401_429AC0000000045.xml",
+        "sha256": "fb66e3cd950995ba806045b37cb930e1e879bccfa7022796d8900888264f3eee",
+        "url": "https://laws.e-gov.go.jp/law/352AC0000000084/20200401_429AC0000000045"
+      }
+    },
+    {
+      "action": "配当等の実施",
+      "action_fragment": "配当等を実施",
+      "actor": "第1項は執行裁判所、第3項の禁止は当該配当等の実施主体に及ぶ",
+      "anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[26]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "次に掲げる場合には、配当等を実施しなければならない",
+          "span": [
+            39,
+            64
+          ],
+          "text": "執行裁判所は、第百六十一条第七項において準用する第百九条に規定する場合のほか、次に掲げる場合には、配当等を実施しなければならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[26]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "差押命令が送達された日から四週間を経過するまでは、配当等を実施してはならない",
+          "span": [
+            130,
+            168
+          ],
+          "text": "差し押さえられた債権が第百五十二条第一項各号に掲げる債権又は同条第二項に規定する債権である場合（差押債権者（数人あるときは、そのうち少なくとも一人以上）の債権に第百五十一条の二第一項各号に掲げる義務に係る金銭債権が含まれているときを除く。）には、債務者に対して差押命令が送達された日から四週間を経過するまでは、配当等を実施してはならない。"
+        }
+      ],
+      "article_number": "166",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[26]",
+      "candidates": [
+        {
+          "mode": "obligation",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[26]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "配当等を実施しなければならない",
+          "span": [
+            49,
+            64
+          ],
+          "text": "執行裁判所は、第百六十一条第七項において準用する第百九条に規定する場合のほか、次に掲げる場合には、配当等を実施しなければならない。"
+        },
+        {
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[26]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "配当等を実施してはならない",
+          "span": [
+            155,
+            168
+          ],
+          "text": "差し押さえられた債権が第百五十二条第一項各号に掲げる債権又は同条第二項に規定する債権である場合（差押債権者（数人あるときは、そのうち少なくとも一人以上）の債権に第百五十一条の二第一項各号に掲げる義務に係る金銭債権が含まれているときを除く。）には、債務者に対して差押命令が送達された日から四週間を経過するまでは、配当等を実施してはならない。"
+        }
+      ],
+      "class": "sequential-applicability",
+      "law_title": "民事執行法",
+      "reasoning_ja": "第1項は供託等に対する配当等の実施義務に四週間内という期限を課さない。第3項が対象債権の配当等を原則として送達後四週間の経過まで禁じるため、経過後に実施するという両立する時系列がある。実際の期限は準用規定や個別事案の確認を要する。",
+      "revision": "354AC0000000004_20260521_505AC0000000053",
+      "sample_rank": "41b09fbfa5ed21508c839f3520fb876c101bdb248fff8b4d4bcea94c99c3f5ea",
+      "source": {
+        "bulk_member": "354AC0000000004_20260521_505AC0000000053/354AC0000000004_20260521_505AC0000000053.xml",
+        "sha256": "de9a39db92da13f6cb547798eb0e58083713e84c3038c6e2207177aef2ddd652",
+        "url": "https://laws.e-gov.go.jp/law/354AC0000000004/20260521_505AC0000000053"
+      }
+    },
+    {
+      "action": "海技免状失効再交付講習を行う者の登録",
+      "action_fragment": "その登録を",
+      "actor": "国土交通大臣",
+      "anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[51]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "それぞれ同表の中欄に掲げる施設及び設備を用いて、それぞれ同表の下欄に掲げる条件のいずれにも適合する者",
+          "span": [
+            52,
+            102
+          ],
+          "text": "国土交通大臣は、前条の規定による登録の申請が、別表第四の上欄に掲げる海技免状失効再交付講習の種類に応じ、それぞれ同表の中欄に掲げる施設及び設備を用いて、それぞれ同表の下欄に掲げる条件のいずれにも適合する者により海技免状失効再交付講習が行われるものであるときは、その登録をしなければならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[51]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "登録の申請をした者が、次の各号のいずれかに該当するとき",
+          "span": [
+            16,
+            43
+          ],
+          "text": "国土交通大臣は、前条の規定により登録の申請をした者が、次の各号のいずれかに該当するときは、その登録をしてはならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[51]/Paragraph[2]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "quote": "その取消しの日から二年を経過しない者",
+          "span": [
+            37,
+            55
+          ],
+          "text": "次条において準用する第四条の十七の規定により第九条の七の登録を取り消され、その取消しの日から二年を経過しない者"
+        }
+      ],
+      "article_number": "9_7_3",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[51]",
+      "candidates": [
+        {
+          "mode": "obligation",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[51]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "その登録をしなければならない",
+          "span": [
+            130,
+            144
+          ],
+          "text": "国土交通大臣は、前条の規定による登録の申請が、別表第四の上欄に掲げる海技免状失効再交付講習の種類に応じ、それぞれ同表の中欄に掲げる施設及び設備を用いて、それぞれ同表の下欄に掲げる条件のいずれにも適合する者により海技免状失効再交付講習が行われるものであるときは、その登録をしなければならない。"
+        },
+        {
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[51]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "その登録をしてはならない",
+          "span": [
+            45,
+            57
+          ],
+          "text": "国土交通大臣は、前条の規定により登録の申請をした者が、次の各号のいずれかに該当するときは、その登録をしてはならない。"
+        }
+      ],
+      "class": "implicit-precedence-unresolved",
+      "hypothetical_overlap_ja": "別表の設備・講師条件を満たした講習実施者が、過去二年内の同種登録取消し後に再申請する。",
+      "law_title": "船舶職員及び小型船舶操縦者法施行規則",
+      "reasoning_ja": "第1項の設備・施設・講師の適合に対し、第2項は申請者及び法人役員の欠格を扱う。いずれも同じ登録で、講習の適合と申請者側の欠格の排他性は規定されていない。",
+      "revision": "326M50000800091_20261001_508M60000800082",
+      "sample_rank": "452bdb99b337c8be0620c6da6267403a420d496fbf17427260a13b66be927280",
+      "source": {
+        "bulk_member": "326M50000800091_20261001_508M60000800082/326M50000800091_20261001_508M60000800082.xml",
+        "sha256": "de1860b1ef89976f7b3e60057ee1517d0979bbd8d45890bbf12541f35a765f5d",
+        "url": "https://laws.e-gov.go.jp/law/326M50000800091/20261001_508M60000800082"
+      }
+    },
+    {
+      "action": "漁ろう操船講習を行う者の登録",
+      "action_fragment": "その登録を",
+      "actor": "国土交通大臣",
+      "anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[2]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "quote": "漁ろう操船講習を担当させる講師が次に掲げる要件に適合すること",
+          "span": [
+            0,
+            30
+          ],
+          "text": "漁ろう操船講習を担当させる講師が次に掲げる要件に適合すること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "登録申請者が次の各号のいずれかに該当するとき",
+          "span": [
+            8,
+            30
+          ],
+          "text": "国土交通大臣は、登録申請者が次の各号のいずれかに該当するときは、その登録をしてはならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[2]/Paragraph[2]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "quote": "その役員のうちに前二号のいずれかに該当する者があるもの",
+          "span": [
+            7,
+            34
+          ],
+          "text": "法人であつて、その役員のうちに前二号のいずれかに該当する者があるもの"
+        }
+      ],
+      "article_number": "22_5",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[2]",
+      "candidates": [
+        {
+          "mode": "obligation",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "その登録をしなければならない",
+          "span": [
+            63,
+            77
+          ],
+          "text": "国土交通大臣は、前条の規定により登録の申請をした者（次項において「登録申請者」という。）が次に掲げる要件に適合しているときは、その登録をしなければならない。"
+        },
+        {
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "その登録をしてはならない",
+          "span": [
+            32,
+            44
+          ],
+          "text": "国土交通大臣は、登録申請者が次の各号のいずれかに該当するときは、その登録をしてはならない。"
+        }
+      ],
+      "class": "implicit-precedence-unresolved",
+      "hypothetical_overlap_ja": "必要な設備と適格講師を確保した申請法人の役員に、講師ではないが、以前の登録取消し後二年を経過していない者がいる。",
+      "law_title": "船舶職員及び小型船舶操縦者法",
+      "reasoning_ja": "第1項の施設・設備及び講師の適格性と、第2項の申請者・役員の欠格を別々に評価する。第2項は法人の役員全体を対象とするため、講師の適格性によってすべての役員の欠格が除かれるわけではない。",
+      "revision": "326AC0000000149_20260214_507AC0000000032",
+      "sample_rank": "4a89cb426baacc9230eb6eca5ac426ee910bee25e1b5e06872e08214f5496487",
+      "source": {
+        "bulk_member": "326AC0000000149_20260214_507AC0000000032/326AC0000000149_20260214_507AC0000000032.xml",
+        "sha256": "92bc911b702285f72bc87e6dc584247c0f3d4c2ba238d0d8c8b287087d66a5f7",
+        "url": "https://laws.e-gov.go.jp/law/326AC0000000149/20260214_507AC0000000032"
+      }
+    }
+  ],
+  "sample_size": 12,
+  "screen_sha256": "530586efd88f65406a4225e55013f11990ebe92dbc4c3434da94f054880bd821",
+  "seed": "045c122b9e0918f065f3f939b0261be47a3413465efa6398b2b9b7cd4a177bda"
+}

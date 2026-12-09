@@ -140,6 +140,16 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make counted-reference-index-audit counted-source-review-audit` replays the resolver for numbered relative ranges on the complete pinned index, including references that follow closed explanatory parentheses. It checks results against raw XML, verifies Lean certificates for same-parent positions, and reviews the shortage queue against promulgated or archived text. The command writes the full reference rows and generated proof modules under `data/`. [Results and reproduction](GOALS.md#数詞付き相対参照の実装と全件再検証)
 
+`make counted-supplement-audit` classifies every withheld numbered relative reference in supplementary provisions. Run the counted-reference index audit first to build its input receipt. The audit records visible XML siblings and amendment publication candidates, then compares all 27 indexed extracts of one provision with the promulgated text that supplies their missing paragraphs. [Supplement evidence](GOALS.md#附則の相対参照と公布時の条項)
+
+`make counted-meti-ordinances-audit` retrieves the archived official Gazette page and checks the printed scope and commencement of the reviewed METI amendment using Poppler. [Promulgation evidence](GOALS.md#経済産業省組織規則の改正省令の範囲)
+
+`make numbered-appendix-audit` screens the pinned corpus for numbered table and form citations. It checks original headings, including identifiable nested tables, and records cases that require edition, scope or title review. [Appendix results](GOALS.md#番号付き別表様式への参照)
+
+`make semantic-relation-audit` screens in-force provisions for same-article wording that suggests an obligation and a prohibition of the same act. It replays two source-bound scope decisions and separately checks fractional input gaps in the sprinkler testing schedule. [Scope and numerical checks](GOALS.md#同一条の義務禁止と数値境界)
+
+`make local-citation-pilot-audit` scores the recorded local model responses against the prior annotated citation sample. The offline replay checks each suggested span against its source sentence. [Pilot and local inference setup](GOALS.md#ローカルllmによる参照候補の予備評価)
+
 `make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 53 reconstructed and 8 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
