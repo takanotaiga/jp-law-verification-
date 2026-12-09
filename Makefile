@@ -43,7 +43,7 @@ ASOF ?= 2026-12-08
 .PHONY: history-source-expanded-ndl-context-audit history-jfc-trust-method-audit privacy-existence-notice-audit
 .PHONY: appendix-column-audit permission-prohibition-diagnostic-audit
 .PHONY: asof-archive-audit history-national-first-xml-audit
-.PHONY: history-national-first-crossref-audit history-national-spread-audit history-national-empty-main-audit
+.PHONY: history-national-first-crossref-audit history-national-first-proof-audit history-national-spread-audit history-national-empty-main-audit
 .PHONY: history-national-spread-absence-audit history-national-first-scope-audit history-insurance-collateral-rollout-audit
 .PHONY: history-national-second-spread-crossref-audit history-national-first-tax-empty-main-audit
 .PHONY: history-membership-definition-audit newborn-claims-timing-audit permission-prohibition-menu-pilot-audit
@@ -122,6 +122,12 @@ history-national-first-crossref-audit:
 		--target-manifest evidence/history-national-first-crossref-target-bodies.json --output data/history-national-first-crossrefs.json
 	$(PYTHON) -m jplaw.history_source_audit --verify $(HISTORY_NATIONAL_FIRST) --report data/history-national-first-crossrefs.json \
 		--target-manifest evidence/history-national-first-crossref-target-bodies.json --output evidence/history-national-first-crossref-audit.json
+
+history-national-first-proof-audit: history-national-first-crossref-audit
+	lake build
+	$(PYTHON) -m jplaw.history_scan_proof --verify $(HISTORY_NATIONAL_FIRST) --report data/history-national-first-crossrefs.json \
+		--source-audit evidence/history-national-first-crossref-audit.json --target-manifest evidence/history-national-first-crossref-target-bodies.json \
+		--shard-dir evidence/cases/HistoricalNationalFirstTargets --output evidence/history-national-first-target-certificates.json
 
 history-national-spread-audit:
 	$(PYTHON) -m jplaw.history_audit --verify --manifest evidence/history-national-first-spread-batch.json \
@@ -275,6 +281,8 @@ HISTORY_EXPANDED_TAIL_FAILURES = $(HISTORY_TAIL_FAILURES) \
 	--failure-manifest evidence/history-source-new-revisions-fifth-priority-retry.json
 
 history-retained-proof-check:
+	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-national-first-target-certificates.json \
+		--shard-dir evidence/cases/HistoricalNationalFirstTargets
 	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-national-first-spread-target-certificates.json \
 		--shard-dir evidence/cases/HistoricalNationalSpreadTargets
 	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-national-second-spread-target-certificates.json \

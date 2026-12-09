@@ -10,6 +10,8 @@ The breadth-first acquisition added 1,024 editions from 1,024 further laws. The 
 
 A third acquisition added 2,048 independently audited editions from another 2,048 laws. With the baseline index, saved text reached 21,868 out of 54,429 editions. All 9,656 additional source spans matched the XML. The two exact editions that remained unavailable in the first acquisition contained known amendments to provisions on enterprise value security interests. In the 22 observed date responses between May 25 and June 4, both provisions still had their previous text. Replaying the published 2024 amendments reproduced the affected article in each June 5 response. [Current national ledger](history-coverage-after-national-second-spread.json) · [Third scan](history-national-second-spread-crossref-audit.json) · [Publication, sources and replay](history-insurance-collateral-rollout.json)
 
+Across the three acquisition cohorts, 45,755 source spans matched the XML and 30,669 of the 43,013 citation and edition pairs received axiom-free Lean certificates for displayed address presence. The retained history collection now has 59,746 statements in 126 modules. [Chronological certificates](history-national-first-target-certificates.json) · [First spread certificates](history-national-first-spread-target-certificates.json) · [Second spread certificates](history-national-second-spread-target-certificates.json)
+
 ## Follow-up audits on the same snapshot
 
 | Audit | Observed result | Evidence |

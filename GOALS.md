@@ -136,6 +136,8 @@ e-Govの8版を選択し、1版をキャッシュした時点で取得プロセ�
 
 このバッチでも候補本文1,162版から4,641組の条項パスと状態を再構成し、表示上の条項がある4,486組を9モジュールの公理依存ゼロのLean証明で検査した。`make history-national-second-spread-crossref-audit` が保存対象版を固定して再生する。 [対象版台帳](evidence/history-national-second-spread-crossref-target-bodies.json) · [証明台帳](evidence/history-national-second-spread-target-certificates.json)
 
+版ID順のバッチでは、候補本文2,979版から23,947組の条項パスと状態を独立に再構成した。23,781組に対象条項があり、47モジュールの公理依存ゼロのLean証明で検査した。3バッチでは45,755の引用位置と43,013の引用・候補版の組を調べ、候補版で条項がある30,669組に証明を生成した。履歴参照の公開証明は以前の65モジュールと合わせて126モジュール、59,746件。法的な版選定と経過措置を含む個別事案への適用は証明の対象外。 [版ID順の証明台帳](evidence/history-national-first-target-certificates.json) · [原文照合と公開証明の再生](Makefile)
+
 ### 履歴参照の候補版を全件照合
 
 以前の履歴参照レポートで版候補を得た2,400引用を対象に、手元になかった本文をe-Govの版ID指定で取得した。新たに86法令809版を保存した。独立XML監査で11,569,383要素、2,611,266構造ノード、2,801,042文を照合し、差異は0件だった。新規本文の照合で940引用の原文範囲を再検査し、1,161の引用・候補版の組に対象条項があることを確認した。新規1,161組の証明は Lean の trust 0 で公理依存ゼロだった。独立解析で照合した対象節点と祖先の情報を証明生成に再利用し、224.88秒で保存済み証明書の再生成と検査を終えた。 [各版の構造監査](evidence/history-backlog-batch-audit.json) · [追加分の原文照合](evidence/history-backlog-target-changes.json) · [証明書台帳](evidence/history-backlog-certificates.json)
