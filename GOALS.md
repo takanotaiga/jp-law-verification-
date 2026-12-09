@@ -852,4 +852,6 @@ Lean 4で、指定と個別事務の移譲が必要であること、および�
 
 `make trademark-commencement-history-audit historical-recovery-status` で公式資料、各改正の再生、台帳と公理依存ゼロのLean 4証明6件を再検査した。改正範囲、施行日、移動後の項番号、条約への参照、保存版への反映を改変した入力はLeanが拒否する。保存版の目録、原文のハッシュ、政令の同定、協定の発効資料を改変した入力も取得・投影の検査で拒否した。 [監査コマンド](Makefile) · [証明と資料の対応](evidence/historical-trademark-commencement-certificates.json)
 
-次は2005年4月1日現在の民事執行法第156条第1項。2005年3月と4月の同一バイト列の保存版に、平成16年の改正5件が未施行と表示される。日本法令索引には、両保存版の期間内に公布された改正の記録がなく、未施行欄に出ていない前後の公布記録もある。公布原文と後年の比較XMLを照合して、条・項ごとの範囲と施行条件を検証する。 [既存の保存版比較](evidence/legacy-citation-comparison.json)
+空の保存先から公的資料31ファイルを再取得し、報告、Leanソース、証明台帳を29.25秒で再生成した。子プロセスの最大RSSは312,796 KiB。Leanビルド、3件のLeanテストファイル、31モジュールの全193テストが通過した。3並列のテスト実行は188.32秒。GitHub CIも通過した。 [再現手順](README.md) · [GitHub CI](https://github.com/takanotaiga/jp-law-verification-/actions/runs/48200284697)
+
+次は2005年4月1日現在の民事執行法第156条第1項。2005年3月と4月の同一バイト列の保存版は、平成16年法律第152号を含む5件を未施行と表示する。同法第3条が第1項に追加する括弧書きは、後年の比較XMLに存在する。引用元である供託規則の2005年4月1日版の附則は、同法の施行日を明記する。日本法令索引では施行期日政令を平成16年政令第418号と確認した。照会日の復元に先立ち、同時期の他の直接・間接改正の範囲と、平成16年法律第152号附則第3条が定める施行前の事項と既発生の効力について確認する。 [既存の保存版比較](evidence/legacy-citation-comparison.json) · [公布原文の改正指示](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041203152.htm#CA00239) · [施行期日政令の目録](https://hourei.ndl.go.jp/simple/detail?lawId=0000100002) · [引用元のXML](https://laws.e-gov.go.jp/api/2/law_data/126IO0000000261_20050401_416CO0000000419?response_format=xml)
