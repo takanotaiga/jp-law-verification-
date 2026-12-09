@@ -30,14 +30,24 @@ ASOF ?= 2026-12-08
 .PHONY: history-source-priority-audit history-pre-repeal-coverage-audit history-retained-proof-check
 .PHONY: history-edition-corrections-audit history-source-third-priority-audit
 .PHONY: history-source-fourth-priority-audit quantum-item-range-audit civil-distribution-timing-audit
-.PHONY: history-source-exact-tail-audit
+.PHONY: history-source-exact-tail-audit history-company-electronic-notice-audit retained-case-proof-check
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
 	lake env lean -t 0 tests/CivilTransition.lean
 	lake env lean -t 0 tests/CivilEstateRole.lean
 	$(MAKE) history-retained-proof-check
+	$(MAKE) retained-case-proof-check
 	$(PYTHON) -m unittest discover -s tests -v
+
+retained-case-proof-check:
+	$(PYTHON) -m jplaw.retained_case_proof evidence/quantum-item-range-certificates.json evidence/quantum-item-range.json \
+		evidence/cases/QuantumItemRanges.lean JPVerify.QuantumItemRanges
+	$(PYTHON) -m jplaw.retained_case_proof evidence/civil-distribution-timing-certificates.json evidence/civil-distribution-timing.json \
+		evidence/cases/CivilDistributionTimingCertificates.lean JPVerify.CivilDistributionTimingCertificates
+	$(PYTHON) -m jplaw.retained_case_proof evidence/history-company-electronic-notice-certificates.json \
+		evidence/history-company-electronic-notice.json evidence/cases/CompanyElectronicNoticeHistoryCertificates.lean \
+		JPVerify.CompanyElectronicNoticeHistory
 
 acquire:
 	$(PYTHON) -m jplaw.source --asof $(ASOF)
@@ -193,6 +203,7 @@ history-source-exact-tail-audit: history-source-fourth-priority-audit
 		--shard-dir evidence/cases/HistoricalSourceExactTailTargets --output evidence/history-source-exact-tail-target-certificates.json
 	$(PYTHON) -m jplaw.history_missing_targets --verify --offline --restore-asof $(HISTORY_TAIL_FAILURES) \
 		--report data/history-source-exact-tail-review/scan.json --output evidence/history-source-exact-tail-audit.json
+	$(PYTHON) -m jplaw.history_nonpresent_coverage --verify
 
 history-cessation-audit:
 	$(PYTHON) -m jplaw.history_cessation --verify --output evidence/history-cessation-boundaries.json
@@ -251,12 +262,15 @@ history-unqualified-item-audit:
 history-source-unqualified-census-audit: history-backlog-source-audit
 	lake build
 	$(PYTHON) -m jplaw.history_unqualified_items --baseline data/history-backlog-source-frozen.json \
-		--pre-api-manifest evidence/history-source-fifth-priority-batch.json --workers 1 \
+		--pre-api-manifest evidence/history-source-fifth-priority-batch.json --workers 3 \
 		--output data/history-source-unqualified-census-final.json --summary data/history-source-unqualified-census-summary.json
 	cmp data/history-source-unqualified-census-summary.json evidence/history-source-unqualified-census-summary.json
 	$(PYTHON) -m jplaw.history_unqualified_proof --verify --baseline data/history-backlog-source-frozen.json \
 		--pre-api-manifest evidence/history-source-fifth-priority-batch.json --report data/history-source-unqualified-census-final.json \
 		--shard-dir evidence/cases/HistoricalSourceUnqualifiedItems --output evidence/history-source-unqualified-certificates.json
+
+history-company-electronic-notice-audit:
+	$(PYTHON) -m jplaw.history_company_electronic_notice --verify
 
 history-gap-audit:
 	lake build

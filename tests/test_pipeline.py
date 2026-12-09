@@ -3,6 +3,7 @@ from datetime import date
 from hashlib import sha256
 from http.client import IncompleteRead
 from io import BytesIO
+from threading import current_thread, main_thread
 import json
 import os
 from pathlib import Path
@@ -30,7 +31,7 @@ from jplaw.history_lookup import date_candidates
 from jplaw.history_target_refresh import refresh, subset as select_target_citations, verify_source_spans
 from jplaw.history_text import (acquire, acquire_batch, acquisition_order, citation_priority, manifest_checksums, read_history_body,
                                 retrieve_entries, unresolved_coverage)
-from jplaw.history_unqualified_items import TABLE_NODES, inspect_address, numbered_table_rows
+from jplaw.history_unqualified_items import TABLE_NODES, inspect_address, numbered_table_rows, prefetch_dates
 from jplaw.history_unqualified_proof import NAMESPACE as ITEM_NAMESPACE, generate as generate_item_proofs
 from jplaw.index import parse
 from jplaw.model_binding import verify, verify_file
@@ -208,6 +209,27 @@ class AcquisitionTests(unittest.TestCase):
 
 
 class HistoricalEditionTests(unittest.TestCase):
+    def test_asof_prefetch_retries_validation_failures_in_series(self):
+        law = "129AC0000000089"
+        older, valid, recovered, invalid, failed = [(law, date(year, 4, 1)) for year in range(2016, 2021)]
+        attempts = {}
+
+        def retrieve(_root, *group):
+            serial = current_thread() is main_thread()
+            attempts.setdefault(group, []).append(serial)
+            if group == recovered and not serial:
+                raise ValueError("Unexpected law identity in API response")
+            if group == invalid:
+                raise ET.ParseError("invalid XML")
+            if group == failed:
+                raise OSError("terminal response")
+
+        with tempfile.TemporaryDirectory() as folder:
+            with patch("jplaw.history_unqualified_items.read_asof_body", side_effect=retrieve):
+                failures = prefetch_dates(Path(folder), [older, valid, recovered, invalid, failed], 3)
+        self.assertEqual(failures, {invalid: "invalid XML", failed: "terminal response"})
+        self.assertEqual(attempts, {valid: [False], recovered: [False, True], invalid: [False, True], failed: [False]})
+
     def test_acquisition_order_avoids_redundant_candidates(self):
         def target(revision, status="body-unavailable"):
             return {"revision": revision, "status": status}

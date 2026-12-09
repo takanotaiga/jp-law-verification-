@@ -5,11 +5,12 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from jplaw.history_crossrefs import source_witnesses, target_result
+from jplaw.history_crossrefs import iter_source_witnesses, source_witnesses, target_result
 from jplaw.history_candidate_proof import check_files, proof_files
 from jplaw.history_retained_proof import retained_files
-from jplaw.history_text import read_history_body
+from jplaw.history_text import manifest_checksums, read_history_body
 from jplaw.cite import Edition
+from jplaw.retained_case_proof import replay
 from jplaw.source import digest
 
 
@@ -55,6 +56,43 @@ class HistoricalCrossReferenceTests(unittest.TestCase):
             manifest.write_text(json.dumps(record), encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "declared bindings"):
                 retained_files(manifest, directory)
+
+    def test_retained_case_rejects_a_fingerprinted_proof_with_an_extra_axiom(self):
+        with TemporaryDirectory() as temporary:
+            directory = Path(temporary)
+            manifest, report, module = (directory / name for name in ("proof.json", "case.json", "Case.lean"))
+            report.write_text("{}", encoding="utf-8")
+            identifier = "d" * 64
+            prelude = "namespace Case\naxiom importedFact : True\n"
+            proof = f"theorem cert_{identifier} : True := {{term}}\n#print axioms cert_{identifier}\nend Case\n"
+
+            def publish(term):
+                module.write_text(prelude + proof.format(term=term), encoding="utf-8")
+                receipt = {"lean_sha256": digest(module), "report_sha256": digest(report), "bindings": {identifier: {}}}
+                manifest.write_text(json.dumps(receipt), encoding="utf-8")
+
+            publish("True.intro")
+            self.assertEqual(replay(manifest, report, module, "Case"), 1)
+            publish("importedFact")
+            with self.assertRaisesRegex(ValueError, "Lean replay failed"):
+                replay(manifest, report, module, "Case")
+            report.write_text("{ }", encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "case report has changed"):
+                replay(manifest, report, module, "Case")
+
+    @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "requires pinned historical XML")
+    def test_parallel_source_projection_preserves_real_revision_order_and_hash_checks(self):
+        receipt = Path("evidence/history-source-fourth-priority-batch.json")
+        acquired = sorted(manifest_checksums([receipt]).items())[:8]
+        expected = dict(reversed(acquired))
+        root = Path("data")
+        serial = list(iter_source_witnesses(root, expected, None, None, 1))
+        self.assertEqual([(revision, checksum) for revision, checksum, _, _ in serial], acquired)
+        self.assertEqual(list(iter_source_witnesses(root, expected, None, None, 2)), serial)
+        revision, _ = acquired[0]
+        expected[revision] = "0" * 64
+        with self.assertRaisesRegex(ValueError, "Acquisition hash mismatch"):
+            list(iter_source_witnesses(root, expected, None, None, 2))
 
     @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "requires pinned historical XML")
     def test_resume_checks_bytes_and_restores_a_damaged_receipt(self):

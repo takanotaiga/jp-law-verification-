@@ -1,12 +1,14 @@
 """Check explicitly numbered cross-law references against dated edition candidates."""
 import argparse
-from collections import Counter, defaultdict
+from collections import Counter, defaultdict, deque
+from concurrent.futures import ProcessPoolExecutor
 from dataclasses import asdict
 from datetime import date
 from functools import lru_cache
 from hashlib import sha256
 from inspect import getsource
 import json
+from multiprocessing import get_context
 from pathlib import Path
 import re
 import sqlite3
@@ -61,6 +63,25 @@ def source_witnesses(root, revision, checksum, cache, extractor):
     return witnesses, False
 
 
+def iter_source_witnesses(root, expected, cache, extractor, workers):
+    revisions = iter(sorted(expected.items()))
+    if workers == 1:
+        for revision, checksum in revisions:
+            yield revision, checksum, *source_witnesses(root, revision, checksum, cache, extractor)
+        return
+
+    # Keep only a bounded set of projections in memory and emit catalogue order.
+    with ProcessPoolExecutor(max_workers=workers, mp_context=get_context("spawn")) as pool:
+        pending = deque()
+        for revision, checksum in revisions:
+            pending.append((revision, checksum, pool.submit(source_witnesses, root, revision, checksum, cache, extractor)))
+            if len(pending) >= workers * 2:
+                earliest, expected_hash, future = pending.popleft()
+                yield earliest, expected_hash, *future.result()
+        for revision, checksum, future in pending:
+            yield revision, checksum, *future.result()
+
+
 def target_edition(db, root, indexed, revision):
     if revision in indexed:
         nodes = db.execute("SELECT path,parent,scope,kind,num,title,deleted,hidden,quoted,article,paragraph "
@@ -87,7 +108,7 @@ def target_result(revision, address, projected, checksum):
     return {"revision": revision, "source_sha256": checksum, "paths": paths, "status": state}
 
 
-def evaluate(db, root, manifests, *, source_cache=None, target_checksums=None, metrics=None, progress=None):
+def evaluate(db, root, manifests, *, source_cache=None, source_workers=1, target_checksums=None, metrics=None, progress=None):
     numbers = defaultdict(set)
     for law, number in db.execute("SELECT DISTINCT law,number FROM revision WHERE number<>''"):
         numbers[normalized_law_number(number)].add(law)
@@ -119,9 +140,9 @@ def evaluate(db, root, manifests, *, source_cache=None, target_checksums=None, m
                   for module in ("cite.py", "history_text.py", "index.py", "source.py"))]
         extractor = sha256(json_bytes(inputs)).hexdigest()
     rows, pending, reused = [], defaultdict(list), 0
-    for position, (revision, checksum) in enumerate(sorted(expected.items()), 1):
+    projections = iter_source_witnesses(root, expected, source_cache, extractor, source_workers)
+    for position, (revision, checksum, witnesses, reused_source) in enumerate(projections, 1):
         source_law = revision.split("_", 1)[0]
-        witnesses, reused_source = source_witnesses(root, revision, checksum, source_cache, extractor)
         reused += int(reused_source)
         metadata = history(source_law).get(revision, {})
         day = metadata.get("amendment_enforcement_date")
@@ -224,6 +245,8 @@ def main():
     parser.add_argument("--manifest", type=Path, action="append", required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--source-cache", type=Path, help="Resume completed source XML work from this directory")
+    parser.add_argument("--source-workers", type=int, choices=range(1, 5), default=1,
+                        help="Parse archived source XML with up to four processes")
     parser.add_argument("--target-manifest", type=Path, action="append",
                         help="Use only these archived candidate bodies, in addition to the baseline index")
     parser.add_argument("--baseline", type=Path, help="Compare with an earlier report of the same citation set")
@@ -231,7 +254,8 @@ def main():
     pinned = manifest_checksums(args.target_manifest) if args.target_manifest is not None else None
     with sqlite3.connect(args.db.resolve().as_uri() + "?mode=ro", uri=True) as db:
         db.execute("BEGIN")
-        report = evaluate(db, args.data, args.manifest, source_cache=args.source_cache, target_checksums=pinned,
+        report = evaluate(db, args.data, args.manifest, source_cache=args.source_cache, source_workers=args.source_workers,
+                          target_checksums=pinned,
                           progress=lambda message: print(message, flush=True))
     if args.baseline:
         report["comparison"] = compare_reports(json.loads(args.baseline.read_bytes()), report)

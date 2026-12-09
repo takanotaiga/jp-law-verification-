@@ -153,6 +153,12 @@ make history-backlog-audit
 
 項番号が省略された本則の明示的な法令横断引用2,097件を、589版の原XMLと独立照合した。法令と日付の842組のうち839組はe-Govの時点指定本文、1組は版ID指定で保存した2017年以前の本文を使った。取得した参照先は353版。2,079件をXMLの号、15件を番号のある表の行に照合し、2,094件のLean証明を5ファイルで公理依存ゼロとして検査した。汎用照合で保留した3件のうち1件は上記の第16条の範囲照合で確認した。残る2件はe-Govの時点指定と版一覧の範囲外。`make history-source-unqualified-census-audit` で固定走査、原文の照合、証明と台帳を再検査する。初回の時点指定でDTD検査に触れた12組は個別の再試行で全件取得した。 [全件の出典・状態・保留](evidence/history-source-unqualified-census-summary.json) · [証明台帳](evidence/history-source-unqualified-certificates.json) · [再試行の記録](evidence/history-source-unqualified-date-retry.json)
 
+2017年より前の2引用は、輸出入取引法第15条第3項第3号と消費生活協同組合法第26条第3項第3号にある。各時点の前後に保存された旧e-Gov本文4件、会社法の公布文と2017年の最初のXMLで、第2条第34号の本文が一致した。引用元2法の公布文と原XMLも一致し、「電子公告」の号が定義内で電磁的方法と法務省令への委任を扱うことを確認した。証明は原文から抽出した文字列、条号、保存日の前後関係を検査する。引用日そのもののAPI本文と個別事案での法的適用は未確認。 [原文と保存日の照合](evidence/history-company-electronic-notice.json) · [Lean証明](evidence/history-company-electronic-notice-certificates.json)
+
+固定調査の対象条項を通常の候補版で確認できなかった90組すべてを、重複なく資料に結び付けた。83組は時点指定の別版で対象条項を確認した。3組は時点指定の対象にも旧条項がなく、引用元を同時改正した公布文と時点指定本文を確認した。4組は時点指定を利用できず、公布文の施行日と対象条項のある同日版2件を確認した。再検査は `make history-source-exact-tail-audit`。 [90組の出典と検査区分](evidence/history-source-nonpresent-coverage.json)
+
+履歴の引用元XMLを最大4プロセスで読み込めるようにし、出力順序と本文ハッシュ検査を維持した。新規取得1,238版のソート順で5件に1件を選んだ248版では、1プロセスの2回が42.687秒と46.400秒、3プロセスの2回が31.112秒と28.613秒だった。自法引用を含む抽出候補7,673件の並びと内容は4回ともハッシュが一致した。この実測は参照先の照合を含まず、他の監査とローカル推論が並行した。 `--source-workers` がプロセス数を指定する。時点指定の並行取得でも、検証で拒否された応答は直列で再取得する。 [計測条件と4回の結果](evidence/history-source-parallel-projection.json) · [再計測コード](research/benchmark_history_source_projection.py)
+
 この取得で再試行後も404004だった番号利用法の1版について、2026年4月1日と5月21日の時点指定APIが返した別候補には、地方税法の5引用が指す第2条第5項が存在した。別候補を版ID指定で取得し、独立構造監査で差異はなかった。404だった版の本文は未確認。 [公式応答と5引用](evidence/history-source-individual-number-availability.json) · [別候補のXML監査](evidence/individual-number-date-selected-xml-audit.json)
 
 再試行後に残った住民基本台帳法の1版について、版IDを指定したXML・JSONはともに404004だった。同じ2026年4月1日と5月21日の時点指定APIが返した別の候補版には、地方税法の5引用が指す第33条が存在した。この候補版は版ID指定でも同じ原XMLを取得でき、独立構造監査で差異はなかった。404だった版の本文は未確認。 [公式応答と5引用](evidence/history-source-resident-register-availability.json) · [別候補版の取得記録](evidence/resident-register-date-selected-body.json) · [構造監査](evidence/resident-register-date-selected-xml-audit.json)

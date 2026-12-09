@@ -1,0 +1,471 @@
+{
+  "cases": [
+    {
+      "address": [
+        "15",
+        "3",
+        "3"
+      ],
+      "capture_bracket": [
+        {
+          "capture": {
+            "archive": "api/legacy-egov/60c23d7e2d919831b51df0141f19feffaeb0e57c2caeff23ce0c2cb74ef8b561.html",
+            "bytes": 1775213,
+            "captured_utc": "2016-03-29T19:07:10+00:00",
+            "cdx_archive": "api/legacy-egov/75e3fb01283061916da93f2747b1b4e71b270e115619d5e1bea6100eb7d8818e.json",
+            "cdx_record": {
+              "digest": "CX7PRCWS57RKQIORFVJBTIRIHJ6P6FXS",
+              "length": "232058",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/H17/H17HO086.html",
+              "statuscode": "200",
+              "timestamp": "20160329190710",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h17/h17ho086.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH17%2FH17HO086.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20160329&to=20160613",
+            "sha256": "60c23d7e2d919831b51df0141f19feffaeb0e57c2caeff23ce0c2cb74ef8b561",
+            "timestamp": "20160329190710",
+            "url": "https://web.archive.org/web/20160329190710id_/http://law.e-gov.go.jp:80/htmldata/H17/H17HO086.html"
+          },
+          "date_jst": "2016-03-30",
+          "item": {
+            "address": [
+              "1",
+              "34"
+            ],
+            "anchors": [
+              "1000000000000000000000000000000000000000000000000200000000001000000034000000000"
+            ],
+            "label": "三十四",
+            "original": "電子公告　公告方法のうち、電磁的方法（電子情報処理組織を使用する方法その他の情報通信の技術を利用する方法であって法務省令で定めるものをいう。以下同じ。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置であって法務省令で定めるものをとる方法をいう。",
+            "text": "電子公告　公告方法のうち、電磁的方法（電子情報処理組織を使用する方法その他の情報通信の技術を利用する方法であって法務省令で定めるものをいう。以下同じ。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置であって法務省令で定めるものをとる方法をいう。"
+          },
+          "printed_latest": "平成二七年九月四日法律第六三号"
+        },
+        {
+          "capture": {
+            "archive": "api/legacy-egov/60c23d7e2d919831b51df0141f19feffaeb0e57c2caeff23ce0c2cb74ef8b561.html",
+            "bytes": 1775213,
+            "captured_utc": "2016-04-20T08:41:19+00:00",
+            "cdx_archive": "api/legacy-egov/75e3fb01283061916da93f2747b1b4e71b270e115619d5e1bea6100eb7d8818e.json",
+            "cdx_record": {
+              "digest": "CX7PRCWS57RKQIORFVJBTIRIHJ6P6FXS",
+              "length": "232060",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/H17/H17HO086.html",
+              "statuscode": "200",
+              "timestamp": "20160420084119",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h17/h17ho086.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH17%2FH17HO086.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20160329&to=20160613",
+            "sha256": "60c23d7e2d919831b51df0141f19feffaeb0e57c2caeff23ce0c2cb74ef8b561",
+            "timestamp": "20160420084119",
+            "url": "https://web.archive.org/web/20160420084119id_/http://law.e-gov.go.jp:80/htmldata/H17/H17HO086.html"
+          },
+          "date_jst": "2016-04-20",
+          "item": {
+            "address": [
+              "1",
+              "34"
+            ],
+            "anchors": [
+              "1000000000000000000000000000000000000000000000000200000000001000000034000000000"
+            ],
+            "label": "三十四",
+            "original": "電子公告　公告方法のうち、電磁的方法（電子情報処理組織を使用する方法その他の情報通信の技術を利用する方法であって法務省令で定めるものをいう。以下同じ。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置であって法務省令で定めるものをとる方法をいう。",
+            "text": "電子公告　公告方法のうち、電磁的方法（電子情報処理組織を使用する方法その他の情報通信の技術を利用する方法であって法務省令で定めるものをいう。以下同じ。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置であって法務省令で定めるものをとる方法をいう。"
+          },
+          "printed_latest": "平成二七年九月四日法律第六三号"
+        }
+      ],
+      "date_api": {
+        "archive": "api/asof-text/417AC0000000086/2016-04-01.company-history-rejection.xml",
+        "date": "2016-04-01",
+        "raw": "<ErrorInfo><code>400044</code><message>法令の時点（asof）には2017-04-01以降を指定してください。</message></ErrorInfo>",
+        "sha256": "e5425e1395f3a362aebfff0390b1e8cb7b396b2b3090f6cbaf5b6ec6c46c377d",
+        "status": 400,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/417AC0000000086?asof=2016-04-01&response_format=xml"
+      },
+      "enactment": {
+        "directive": [
+          "CA18364",
+          "第十五条第二項中「前項の事項の外」を「前項各号に掲げる事項のほか」に、「存立時期」を「存続期間」に、「その時期」を「その期間」に、「目的たる」を「目的である」に、「記載しなければ」を「記載し、又は記録しなければ」に改め、同条に次の五項を加える。"
+        ],
+        "heading": [
+          "CA18360",
+          "第四百五条　輸出入取引法（昭和二十七年法律第二百九十九号）の一部を次のように改正する。"
+        ],
+        "item": [
+          "CA18368",
+          "三　電子公告（公告方法のうち、電磁的方法（会社法（平成十七年法律第八十六号）第二条第三十四号に規定する電磁的方法をいう。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置であつて同号に規定するものをとる方法をいう。以下同じ。）"
+        ],
+        "normalized_item": "電子公告（公告方法のうち、電磁的方法（会社法（平成十七年法律第八十六号）第二条第三十四号に規定する電磁的方法をいう。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置であつて同号に規定するものをとる方法をいう。以下同じ。）",
+        "paragraph": [
+          "CA18365",
+          "３　輸出組合は、公告方法として、当該輸出組合の事務所の店頭に掲示する方法のほか、次に掲げる方法のいずれかを定款で定めることができる。"
+        ],
+        "source": {
+          "archive": "ndl/house-enactments/336a33c2c738f3df8b4b07d820b250fa52843c8f34fc162371597ca690a696b3.html",
+          "bytes": 4433233,
+          "page_title": "会社法の施行に伴う関係法律の整備等に関する法律",
+          "sha256": "1418e20943c72fe9b1965319cb980cdd7097466b7e50c0e1c6334ef59289382b",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm"
+        }
+      },
+      "reference": {
+        "address": [
+          "2",
+          "",
+          "34"
+        ],
+        "asof": "2016-04-01",
+        "law_candidates": [
+          "417AC0000000086"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[9]/Paragraph[3]/Item[3]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成十七年法律第八十六号）第二条第三十四号",
+        "revision": "327AC0000000299_20160401_426AC0000000069",
+        "source_sha256": "bf8564b2b96eb5e306911faa84ac6d5359b06521ab221ad6dff08a66a0761a0a",
+        "span": [
+          23,
+          44
+        ],
+        "status": "paragraph-context-unresolved",
+        "targets": []
+      },
+      "relationship": {
+        "head": "電子公告",
+        "measure": {
+          "authority": "法務省令",
+          "operative_phrase": "不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置",
+          "source_backreference": "同号"
+        },
+        "method": {
+          "authority": "法務省令",
+          "definition": "電子情報処理組織を使用する方法その他の情報通信の技術を利用する方法であって法務省令で定めるものをいう。以下同じ。",
+          "term": "電磁的方法"
+        }
+      },
+      "text": "電子公告（公告方法のうち、電磁的方法（会社法（平成十七年法律第八十六号）第二条第三十四号に規定する電磁的方法をいう。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置であつて同号に規定するものをとる方法をいう。以下同じ。）",
+      "title": "輸出入取引法",
+      "xml": {
+        "amendment": "平成二十六年法律第六十九号",
+        "archive": "api/historical-text/327AC0000000299_20160401_426AC0000000069.xml",
+        "date": "2016-04-01",
+        "law_number": "昭和二十七年法律第二百九十九号",
+        "revision": "327AC0000000299_20160401_426AC0000000069",
+        "sha256": "bf8564b2b96eb5e306911faa84ac6d5359b06521ab221ad6dff08a66a0761a0a",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/327AC0000000299_20160401_426AC0000000069?response_format=xml"
+      }
+    },
+    {
+      "address": [
+        "26",
+        "3",
+        "3"
+      ],
+      "capture_bracket": [
+        {
+          "capture": {
+            "archive": "api/legacy-egov/60c23d7e2d919831b51df0141f19feffaeb0e57c2caeff23ce0c2cb74ef8b561.html",
+            "bytes": 1775213,
+            "captured_utc": "2016-05-23T21:11:20+00:00",
+            "cdx_archive": "api/legacy-egov/75e3fb01283061916da93f2747b1b4e71b270e115619d5e1bea6100eb7d8818e.json",
+            "cdx_record": {
+              "digest": "CX7PRCWS57RKQIORFVJBTIRIHJ6P6FXS",
+              "length": "232055",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/H17/H17HO086.html",
+              "statuscode": "200",
+              "timestamp": "20160523211120",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h17/h17ho086.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH17%2FH17HO086.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20160329&to=20160613",
+            "sha256": "60c23d7e2d919831b51df0141f19feffaeb0e57c2caeff23ce0c2cb74ef8b561",
+            "timestamp": "20160523211120",
+            "url": "https://web.archive.org/web/20160523211120id_/http://law.e-gov.go.jp:80/htmldata/H17/H17HO086.html"
+          },
+          "date_jst": "2016-05-24",
+          "item": {
+            "address": [
+              "1",
+              "34"
+            ],
+            "anchors": [
+              "1000000000000000000000000000000000000000000000000200000000001000000034000000000"
+            ],
+            "label": "三十四",
+            "original": "電子公告　公告方法のうち、電磁的方法（電子情報処理組織を使用する方法その他の情報通信の技術を利用する方法であって法務省令で定めるものをいう。以下同じ。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置であって法務省令で定めるものをとる方法をいう。",
+            "text": "電子公告　公告方法のうち、電磁的方法（電子情報処理組織を使用する方法その他の情報通信の技術を利用する方法であって法務省令で定めるものをいう。以下同じ。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置であって法務省令で定めるものをとる方法をいう。"
+          },
+          "printed_latest": "平成二七年九月四日法律第六三号"
+        },
+        {
+          "capture": {
+            "archive": "api/legacy-egov/22b4c19dab894c54cbeb11591c4f8a5c503dbc1efe80fa8401cff1d9ef4113c6.html",
+            "bytes": 1774398,
+            "captured_utc": "2016-06-13T00:58:54+00:00",
+            "cdx_archive": "api/legacy-egov/75e3fb01283061916da93f2747b1b4e71b270e115619d5e1bea6100eb7d8818e.json",
+            "cdx_record": {
+              "digest": "XACZIFDZ54DJU5B46EH35DJ2WHHSRKLU",
+              "length": "231704",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/H17/H17HO086.html",
+              "statuscode": "200",
+              "timestamp": "20160613005854",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h17/h17ho086.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH17%2FH17HO086.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20160329&to=20160613",
+            "sha256": "22b4c19dab894c54cbeb11591c4f8a5c503dbc1efe80fa8401cff1d9ef4113c6",
+            "timestamp": "20160613005854",
+            "url": "https://web.archive.org/web/20160613005854id_/http://law.e-gov.go.jp:80/htmldata/H17/H17HO086.html"
+          },
+          "date_jst": "2016-06-13",
+          "item": {
+            "address": [
+              "1",
+              "34"
+            ],
+            "anchors": [
+              "1000000000000000000000000000000000000000000000000200000000001000000034000000000"
+            ],
+            "label": "三十四",
+            "original": "電子公告　公告方法のうち、電磁的方法（電子情報処理組織を使用する方法その他の情報通信の技術を利用する方法であって法務省令で定めるものをいう。以下同じ。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置であって法務省令で定めるものをとる方法をいう。",
+            "text": "電子公告　公告方法のうち、電磁的方法（電子情報処理組織を使用する方法その他の情報通信の技術を利用する方法であって法務省令で定めるものをいう。以下同じ。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置であって法務省令で定めるものをとる方法をいう。"
+          },
+          "printed_latest": "平成二七年九月四日法律第六三号"
+        }
+      ],
+      "date_api": {
+        "archive": "api/asof-text/417AC0000000086/2016-05-29.company-history-rejection.xml",
+        "date": "2016-05-29",
+        "raw": "<ErrorInfo><code>400044</code><message>法令の時点（asof）には2017-04-01以降を指定してください。</message></ErrorInfo>",
+        "sha256": "e5425e1395f3a362aebfff0390b1e8cb7b396b2b3090f6cbaf5b6ec6c46c377d",
+        "status": 400,
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/417AC0000000086?asof=2016-05-29&response_format=xml"
+      },
+      "enactment": {
+        "directive": [
+          "CA00097",
+          "第二十六条第一項第十七号中「組合員\nの生活の共済を図る事業」を「共済事業」に改め、同条第二項中「当該行政庁」を「行政庁」に改め、同条第三項から第五項までを次のように改める。"
+        ],
+        "heading": [
+          "CA00003",
+          "第一条　消費生活協同組合法（昭和二十三\n年法律第二百号）の一部を次のように改正する。"
+        ],
+        "item": [
+          "CA00101",
+          "三　電子公告（公告方法のうち、電磁\n的方法（会社法（平成十七年法律第八十六号）第二条第三十四号に規定する電磁的方法をいう。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる\n状態に置く措置であつて同号に規定するものをとる方法をいう。以下同じ。）"
+        ],
+        "normalized_item": "電子公告（公告方法のうち、電磁的方法（会社法（平成十七年法律第八十六号）第二条第三十四号に規定する電磁的方法をいう。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置であつて同号に規定するものをとる方法をいう。以下同じ。）",
+        "paragraph": [
+          "CA00098",
+          "３　組合は、公告方法として、当該組合\nの事務所の店頭に掲示する方法のほか、次に掲げる方法のいずれかを定款で定めることができる。"
+        ],
+        "source": {
+          "archive": "ndl/house-enactments/90af47357e007b074dd0c2b01bf33c644c42bfe2b2e8b5dd51efd0892146c6c5.html",
+          "bytes": 206076,
+          "page_title": "消費生活協同組合法の一部を改正する等の法律",
+          "sha256": "a0ab1d9cac8db7a442c29857ff1b23c72c58b87bde8bf33c8ee14a323d97ab0d",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16620070516047.htm"
+        }
+      },
+      "reference": {
+        "address": [
+          "2",
+          "",
+          "34"
+        ],
+        "asof": "2016-05-29",
+        "law_candidates": [
+          "417AC0000000086"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[3]/Item[3]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成十七年法律第八十六号）第二条第三十四号",
+        "revision": "323AC0000000200_20160529_426AC0000000045",
+        "source_sha256": "2c81ba50a4d59dfb36fce192e53d1f279812b6f2bc9b9047e720ca92fcdf2118",
+        "span": [
+          23,
+          44
+        ],
+        "status": "paragraph-context-unresolved",
+        "targets": []
+      },
+      "relationship": {
+        "head": "電子公告",
+        "measure": {
+          "authority": "法務省令",
+          "operative_phrase": "不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置",
+          "source_backreference": "同号"
+        },
+        "method": {
+          "authority": "法務省令",
+          "definition": "電子情報処理組織を使用する方法その他の情報通信の技術を利用する方法であって法務省令で定めるものをいう。以下同じ。",
+          "term": "電磁的方法"
+        }
+      },
+      "text": "電子公告（公告方法のうち、電磁的方法（会社法（平成十七年法律第八十六号）第二条第三十四号に規定する電磁的方法をいう。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置であつて同号に規定するものをとる方法をいう。以下同じ。）",
+      "title": "消費生活協同組合法",
+      "xml": {
+        "amendment": "平成二十六年法律第四十五号",
+        "archive": "api/historical-text/323AC0000000200_20160529_426AC0000000045.xml",
+        "date": "2016-05-29",
+        "law_number": "昭和二十三年法律第二百号",
+        "revision": "323AC0000000200_20160529_426AC0000000045",
+        "sha256": "2c81ba50a4d59dfb36fce192e53d1f279812b6f2bc9b9047e720ca92fcdf2118",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/323AC0000000200_20160529_426AC0000000045?response_format=xml"
+      }
+    }
+  ],
+  "census": {
+    "full_report_sha256": "17f70b1757a378ee61da805226fdfaf8c62076934ba8d6b4f7016084f6d89a02",
+    "path": "evidence/history-source-unqualified-census-summary.json",
+    "sha256": "aed499210a3e7697ed7d85cb9a5faf3e72921c9aa63f91adac66faa3dc7b648a"
+  },
+  "context": {
+    "amendments": [
+      {
+        "date": "2015-09-04",
+        "house": {
+          "archive": "ndl/house-enactments/65a158fd2b3368eafd1f1975b184c05ef52b9a35bb0345489bf1ac55d8a04bf6.html",
+          "bytes": 291076,
+          "page_title": "農業協同組合法等の一部を改正する等の法律",
+          "sha256": "0229757ba1de6eaa44267b46909396ba05eab655128c6e187367ffb1a6e10976",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18920150904063.htm"
+        },
+        "ndl_record": {
+          "announcement_disp": "平成27年9月4日法律第63号",
+          "disp_uri": null,
+          "law_nm": null,
+          "law_nm_use_div_cd": null,
+          "recognize_aspect": "改正",
+          "recognize_sentence": "平成27年9月4日号外　法律第63号〔農業協同組合法等の一部を改正する等の法律附則九五条による改正〕",
+          "revice_law_id": "0000136778",
+          "target_revise_div_cd": "0",
+          "target_revise_div_nm": "改正無し"
+        },
+        "scope": [
+          [
+            "DA01213",
+            "第九十五条　会社法の一部を次のように改正する。"
+          ],
+          [
+            "DA01214",
+            "第九百四十三条第一号中「第九十二条第五項」を「第九十七条の四第五項」に改める。"
+          ]
+        ],
+        "target": [
+          "943",
+          "",
+          "1"
+        ]
+      },
+      {
+        "date": "2016-06-03",
+        "house": {
+          "archive": "ndl/house-enactments/59a0be3f86accca6e15cc4e85706fab6fc58e5ca3813187e178e249431a2f56f.html",
+          "bytes": 119655,
+          "page_title": "情報通信技術の進展等の環境変化に対応するための銀行法等の一部を改正する法律",
+          "sha256": "558cd64cfdab2d8b0ed518f7469a36b4a051f1cf8a9cb45e975425830c0c3ca5",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19020160603062.htm"
+        },
+        "ndl_record": {
+          "announcement_disp": "平成28年6月3日法律第62号",
+          "disp_uri": null,
+          "law_nm": null,
+          "law_nm_use_div_cd": null,
+          "recognize_aspect": "改正",
+          "recognize_sentence": "平成28年6月3日号外　法律第62号〔情報通信技術の進展等の環境変化に対応するための銀行法等の一部を改正する法律附則一二条による改正〕",
+          "revice_law_id": "0000139711",
+          "target_revise_div_cd": "0",
+          "target_revise_div_nm": "改正無し"
+        },
+        "scope": [
+          [
+            "DA00441",
+            "第十二条　会社法（平成十七年法律第八十六号）の一部を次のように改正する。"
+          ],
+          [
+            "DA00442",
+            "第九百四十三条第一号中「第五十七条第六項並びに」を「第五十七条第六項、」に、「（以下」を「並びに資金決済に関する法律（平成二十一年法律第五十九号）第二十条第四項、第六十一条第七項及び第六十三条の二十第七項（以下」に改める。"
+          ]
+        ],
+        "target": [
+          "943",
+          "",
+          "1"
+        ]
+      }
+    ],
+    "source": {
+      "archive": "api/ndl-index/06851c688d595ceef6cc75a5819755455055303c0c7ca8c6fb9619c128db0596.json",
+      "sha256": "f49215848815b5a883148f0525a03f45dccc1e541a249648af25ee65e8a805df",
+      "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000102828"
+    },
+    "window": [
+      "2015-01-01",
+      "2016-06-13"
+    ]
+  },
+  "history": {
+    "api_floor": "2017-04-01",
+    "sha256": "ce8650a54e8e57b8d61f197c7a7adbea3beddfa4297139455fdf54dce3918d63",
+    "url": "https://laws.e-gov.go.jp/api/2/law_revisions/417AC0000000086?response_format=json"
+  },
+  "law": "417AC0000000086",
+  "legal_applicability": "unverified",
+  "limits": [
+    "The dated archive observations and independent enactments establish the scoped item match.",
+    "The modern date-specific API has no selectable body on either date. No historical XML revision is inferred.",
+    "The source imports an electromagnetic-method definition and refers back to the technical measure in the same item.",
+    "Implementing ministerial orders, individual facts, and transitional application are outside this audit."
+  ],
+  "resolved_address": [
+    "2",
+    "1",
+    "34"
+  ],
+  "status": "same-numbered-item-on-archived-displays-bracketing-both-citation-dates",
+  "target": {
+    "enactment": {
+      "item": [
+        "CA00046",
+        "三十四　電子公告　公告方法のうち、電磁的方法（電子情報処理組織を使用する方法その他の情報通信の技術を利用する方法であって法務省令で定めるものをいう。以下同じ。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置であって法務省令で定めるものをとる方法をいう。"
+      ],
+      "normalized_item": "電子公告　公告方法のうち、電磁的方法（電子情報処理組織を使用する方法その他の情報通信の技術を利用する方法であって法務省令で定めるものをいう。以下同じ。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置であって法務省令で定めるものをとる方法をいう。",
+      "source": {
+        "archive": "ndl/house-enactments/d96003bfbd58c5369e014640682b1f8474e5cbdfec316f04d6822792624bf2a6.html",
+        "bytes": 1030861,
+        "page_title": "会社法",
+        "sha256": "5fba8e8c89efbd5d31dc3813566566d1a5fbb22fcd46be5b1c1b0c52f5254f94",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726086.htm"
+      }
+    },
+    "text": "電子公告　公告方法のうち、電磁的方法（電子情報処理組織を使用する方法その他の情報通信の技術を利用する方法であって法務省令で定めるものをいう。以下同じ。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置であって法務省令で定めるものをとる方法をいう。",
+    "xml": {
+      "item": {
+        "address": [
+          "1",
+          "34"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[37]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[37]/ItemSentence[1]/Column[1]/Sentence[1]",
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[37]/ItemSentence[1]/Column[2]/Sentence[1]"
+        ],
+        "text": "電子公告　公告方法のうち、電磁的方法（電子情報処理組織を使用する方法その他の情報通信の技術を利用する方法であって法務省令で定めるものをいう。以下同じ。）により不特定多数の者が公告すべき内容である情報の提供を受けることができる状態に置く措置であって法務省令で定めるものをとる方法をいう。"
+      },
+      "source": {
+        "amendment": "平成二十八年法律第六十二号",
+        "archive": "api/historical-text/417AC0000000086_20170401_428AC0000000062.xml",
+        "date": "2017-04-01",
+        "law_number": "平成十七年法律第八十六号",
+        "revision": "417AC0000000086_20170401_428AC0000000062",
+        "sha256": "1098fa7fe34d2f4eec5756c09a22566f66577c2a1b0341ca5821197eabc1e54e",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/417AC0000000086_20170401_428AC0000000062?response_format=xml"
+      }
+    }
+  }
+}

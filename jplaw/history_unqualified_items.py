@@ -146,12 +146,17 @@ def prefetch_dates(root, groups, workers):
         try:
             read_asof_body(root, *group)
         except (OSError, ValueError, ET.ParseError) as exc:
-            return str(exc)
+            return exc
         return None
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
-        return {group: error for group, error in zip(requested, pool.map(retrieve, requested), strict=True)
-                if error is not None}
+        errors = {group: error for group, error in zip(requested, pool.map(retrieve, requested), strict=True)
+                  if error is not None}
+    for group, error in errors.items():
+        # A serial re-request recovered official XML in the corpus run.
+        if isinstance(error, (ValueError, ET.ParseError)):
+            errors[group] = retrieve(group)
+    return {group: str(error) for group, error in errors.items() if error is not None}
 
 
 def evaluate(root, baseline, pre_api_hashes, *, offline=False, workers=1):

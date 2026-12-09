@@ -55,7 +55,8 @@ def restore_date_responses(root, observations):
         if "error" in group:
             continue
         law, day, revision = group["law"], group["date"], group["edition"]
-        if (not LAW_ID.fullmatch(law) or date.fromisoformat(day).isoformat() != day or not revision.startswith(law + "_")
+        identity = REVISION.fullmatch(revision)
+        if (not LAW_ID.fullmatch(law) or date.fromisoformat(day).isoformat() != day or identity is None or identity[1] != law
                 or group["url"] != f"{API}/law_data/{law}?asof={day}&response_format=xml"):
             raise ValueError("The retained date-response identity is invalid")
         path = root / "api/asof-text" / law / f"{day}.xml"

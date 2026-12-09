@@ -1,0 +1,50 @@
+{
+  "environment": "Cloud Linux, four CPU equivalents; corpus audits and local language model inference ran concurrently. Process RSS maxima are cumulative, with no aggregate peak measurement.",
+  "manifest_sha256": {
+    "evidence/history-source-fifth-priority-batch.json": "29cb99cfcddcc9edf5548f488a78c29d40b6412e62e9b1a3ff50feca2e6d1ba6",
+    "evidence/history-source-fifth-priority-retry.json": "ec4b7969e2e9ba708875a6b36b37fbbc3fd62957bd0069bbec7d3f88c1bbabcc",
+    "evidence/history-source-fourth-priority-batch.json": "e202786bcddc789526df2c12966c28b0493730cccefe09481eaf45d52565d7e2",
+    "evidence/history-source-fourth-priority-retry.json": "430adb87a3cf906446601980ea74200f6d7c163f176cf446a7bb84373327c8f4"
+  },
+  "position_offset": 0,
+  "scope": "Archived source projection and ordered hashing without witness cache. The witness count includes same-law matches. Resolution is outside this timed run.",
+  "systematic_stride": 5,
+  "trials": [
+    {
+      "elapsed_seconds": 42.687,
+      "largest_child_peak_rss_kib_to_date": 0,
+      "ordered_output_sha256": "2ca0941da8820f80c674ba7df5d5a17795bb66fa141a88135fcc9355130e68e3",
+      "parent_peak_rss_kib_to_date": 260832,
+      "source_revisions": 248,
+      "witnesses": 7673,
+      "workers": 1
+    },
+    {
+      "elapsed_seconds": 31.112,
+      "largest_child_peak_rss_kib_to_date": 260832,
+      "ordered_output_sha256": "2ca0941da8820f80c674ba7df5d5a17795bb66fa141a88135fcc9355130e68e3",
+      "parent_peak_rss_kib_to_date": 260832,
+      "source_revisions": 248,
+      "witnesses": 7673,
+      "workers": 3
+    },
+    {
+      "elapsed_seconds": 28.613,
+      "largest_child_peak_rss_kib_to_date": 260932,
+      "ordered_output_sha256": "2ca0941da8820f80c674ba7df5d5a17795bb66fa141a88135fcc9355130e68e3",
+      "parent_peak_rss_kib_to_date": 260832,
+      "source_revisions": 248,
+      "witnesses": 7673,
+      "workers": 3
+    },
+    {
+      "elapsed_seconds": 46.4,
+      "largest_child_peak_rss_kib_to_date": 260932,
+      "ordered_output_sha256": "2ca0941da8820f80c674ba7df5d5a17795bb66fa141a88135fcc9355130e68e3",
+      "parent_peak_rss_kib_to_date": 283576,
+      "source_revisions": 248,
+      "witnesses": 7673,
+      "workers": 1
+    }
+  ]
+}
