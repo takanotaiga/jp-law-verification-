@@ -13,7 +13,7 @@ ASOF ?= 2026-12-08
 .PHONY: local-government-facility-text-audit
 .PHONY: local-government-archived-text-audit
 .PHONY: legacy-citation-comparison-audit legacy-civil-preservation-audit
-.PHONY: shared-legacy-commencement-audit legacy-stable-article-audit penal-provision-history-audit penal-article-two-history-audit
+.PHONY: shared-legacy-commencement-audit legacy-stable-article-audit penal-provision-history-audit penal-article-two-history-audit trademark-commencement-history-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -394,6 +394,16 @@ penal-article-two-history-audit: legacy-citation-comparison-audit
 		--output evidence/historical-penal-article-two-stability.json \
 		--lean-output evidence/cases/PenalArticleTwoHistoryCertificates.lean \
 		--proof-manifest evidence/historical-penal-article-two-certificates.json
+
+trademark-commencement-history-audit: legacy-citation-comparison-audit
+	lake build
+	$(PYTHON) -m jplaw.trademark_commencement_history --verify \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--captures evidence/legacy-citation-comparison.json \
+		--review research/trademark-commencement-history.json \
+		--output evidence/historical-trademark-commencement-stability.json \
+		--lean-output evidence/cases/TrademarkCommencementHistoryCertificates.lean \
+		--proof-manifest evidence/historical-trademark-commencement-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes

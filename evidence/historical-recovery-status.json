@@ -14,6 +14,7 @@
     "historical-railway-replay.json": "c4741030f54ed2beef653751bfb259582b40d6ffdc0f31c3cce7edb9c14cd95b",
     "historical-real-property-replay.json": "c6bd66995a0c6f853aab4d33cba58dff7034df20864774868d22b5ea84d31e36",
     "historical-secured-bonds-comparison.json": "7e01c866db768ef872133c99d0b2739e1b76cfcc1fc47ed11e51fa9b8e2787aa",
+    "historical-trademark-commencement-stability.json": "9ff79b299d077f0fd5c4fca3bd5ef18b26adafdca7735fae1760ead5e8de49d9",
     "historical-trust-and-corporations-replay.json": "eb5e829d7685e48813222696d384dd9b7ce5fb74d0339118d53925fd56e151be",
     "legacy-citation-comparison.json": "37e8f5a849e13f85f2cbee9fe226d3c04d6f7b82db04f8277b8edb69e211c0e1",
     "local-government-archived-text.json": "7bf3cd40f80b7ea6622181f1a42b58bf13bca44e628a456758a6e206a31afe58",
@@ -23,7 +24,7 @@
     "local-government-transition.json": "082c494df1eb27c4aa24b2912bd74e2823ef93a60475446a56059f2a954ffa65",
     "shared-legacy-commencement.json": "eb7a609cb4b8af1c621d8d52d363d4baf44325cddd2f8ee8c70781a5ab52ee25"
   },
-  "reconstructed": 29,
+  "reconstructed": 30,
   "records": [
     {
       "citation": {
@@ -701,10 +702,11 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-trademark-commencement-stability.json",
       "law": "334AC0000000127",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "text_status": "whole-article-stable-under-reviewed-phased-commencement",
       "title": "商標法"
     },
     {
@@ -1815,7 +1817,7 @@
       "title": "株式会社商工組合中央金庫法"
     }
   ],
-  "unverified": 32,
+  "unverified": 31,
   "unverified_by_law": {
     "132AC0000000048": 1,
     "322AC0000000067": 3,
@@ -1829,7 +1831,6 @@
     "326AC1000000238": 1,
     "327AC0000000187": 1,
     "328AC0100000227": 1,
-    "334AC0000000127": 1,
     "338M50000800041": 2,
     "354AC0000000004": 2,
     "356AC0000000059": 2,

@@ -1,0 +1,79 @@
+{
+  "adaptation": {
+    "directive": "CA00017",
+    "house": {
+      "ndl_id": "0000145561",
+      "sha256": "f62bcfe0b2f377f5ab796b38b2c38804be3492b83a90a371fb50d7d5a3f2a610",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19620180706070.htm"
+    },
+    "region": {
+      "end": "DA00032",
+      "sha256": "ccc87b6e3bddfb27952426eef42bcb5897c20b905a31c02150d7c11ff57dc2bc",
+      "start": "CA00002"
+    },
+    "schedule": {
+      "end": "DB00037",
+      "sha256": "3dbaebef9634065a5fa29bbda7c4c00c77a09b897beb4b7756314a745948bea7",
+      "start": "DA00034"
+    }
+  },
+  "comparisons": {
+    "cptpp": {
+      "revision": "334AC0000000127_20181230_428AC0000000108",
+      "sha256": "bd71785752667c31dae34360b3c6ba50788ab10ea7694eb82698b9d6f2bc4bfa"
+    },
+    "early": {
+      "revision": "334AC0000000127_20161226_428AC0000000108",
+      "sha256": "9323af8a81cc16897d4fab278a441161e90db71df768c62453895aac7cd906d0"
+    },
+    "privacy": {
+      "revision": "334AC0000000127_20170530_428AC0000000051",
+      "sha256": "679a21533b15f8e196fa3344ff76ec6bf53ec556c4fbf854740be94726c20dae"
+    }
+  },
+  "privacy": {
+    "house": {
+      "ndl_id": "0000139617",
+      "sha256": "c07c8461e34f5087d4d01564b229187d083c01422f7a0e9c87e5c8a9ee87279b",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19020160527051.htm"
+    },
+    "order": {
+      "ndl_id": "0000141256",
+      "number": "平成29年政令第18号"
+    },
+    "region": {
+      "end": "DB00336",
+      "sha256": "804acf929115a23eeeea9b78fb66ac57a60f1445cf3857f0e438e036f8d649b6",
+      "start": "DA00310"
+    },
+    "schedule": {
+      "end": "DB00302",
+      "sha256": "2b187a446f1b672630d85033f592348a84eef7d19ec2a398ae372bb56f230bd0",
+      "start": "DA00301"
+    }
+  },
+  "tpp": {
+    "house": {
+      "ndl_id": "0000140879",
+      "sha256": "96e3b19ba93792712d81032351d43e59717c8dc969ebf744a53be94ccae16f88",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19220161216108.htm"
+    },
+    "order": {
+      "ndl_id": "0000140941",
+      "number": "平成28年政令第384号"
+    },
+    "region": {
+      "end": "CB00169",
+      "sha256": "6896fc2da1ea81c7b5a50c3d205f61fe8bb9ee0751e905fbc3e92781338645dc",
+      "start": "CA00163"
+    },
+    "schedule": {
+      "end": "DB00569",
+      "sha256": "cd213e10b00e45558cd867bf898daaa13e6fe99485e50fb0febc6adb1b69aed0",
+      "start": "DA00565"
+    }
+  },
+  "treaty": {
+    "customs_sha256": "1d0803898f1b9218c728a36345542d2f1766880d177b45c416281c84a3b19675"
+  }
+}

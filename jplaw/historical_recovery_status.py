@@ -24,6 +24,7 @@ RECOVERIES = {
     "administrative-organization-html-stability": "whole-article-stable-under-reviewed-legacy-bracket",
     "penal-provision-replay": "whole-article-reconstructed-from-treaty-linked-enactments",
     "penal-article-two-stability": "whole-article-stable-under-reviewed-numbered-amendments",
+    "trademark-commencement-stability": "whole-article-stable-under-reviewed-phased-commencement",
 }
 LOCAL_ARCHIVE = "local-government-history.json"
 LOCAL_TRANSITIONS = "local-government-transition.json"
@@ -128,7 +129,8 @@ def reconcile(directory):
     legacy_recoveries = {RECOVERIES[name] for name in ("civil-preservation-html-replay",
                                                      "administrative-organization-html-stability",
                                                      "penal-provision-replay",
-                                                     "penal-article-two-stability")}
+                                                     "penal-article-two-stability",
+                                                     "trademark-commencement-stability")}
     eligible = {key for key, row in references.items() if row["law"][3:5] == "AC" and row["law"] != LOCAL_GOVERNMENT
                 and row["text_status"] in {"unverified", *legacy_recoveries}}
     if targets.keys() != eligible:

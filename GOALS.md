@@ -841,3 +841,15 @@ Lean 4で、指定と個別事務の移譲が必要であること、および�
 最終版でLeanビルド、3件のLeanテストファイル、公式資料を含む30モジュールの全187テストが通過した。3並列のテスト実行は171.87秒。GitHub CIも通過した。 [GitHub CI](https://github.com/takanotaiga/jp-law-verification-/actions/runs/48198295914)
 
 商標法の調査では、2016年12月26日・2017年5月30日・2018年12月30日のe-Gov XMLで第29条が同じ文言であることを追加確認した。平成30年法律第70号の原文とXML附則の比較では、平成28年法律第108号が施行条件として参照する条約名が元のTPP協定からCPTPPに置換された。早期施行期日の平成28年政令第384号と平成28年法律第51号の施行期日政令第18号は日本法令索引で同定した。e-Gov APIの政令本文は両方ともHTTP 404で、条項別の施行条件と版の対応は次の監査対象。CPTPPの発効日2018年12月30日は税関とニュージーランド外務貿易省の資料で確認した。 [平成30年法律第70号の置換](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19620180706070.htm#CA00017) · [税関資料](https://www.customs.go.jp/kyotsu/kokusai/news/TPP_Siryou.pdf) · [ニュージーランド外務貿易省](https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/cptpp/cptpp-overview)
+
+## 商標法第29条の復元と条約に連動する段階施行
+
+2016年12月16日の商標法第29条を復元した。12月1日と翌年1月18日の旧e-Gov保存記録は同一の本文バイト列を持つ。CDX索引と本文ハッシュで両記録を確認し、第29条の全文を2016年12月26日、2017年5月30日、2018年12月30日の3版のe-Gov XMLと独立Expat解析で照合した。同日公布の平成28年法律第108号の第3条と、両方の保存版に未施行と表示された平成28年法律第51号の附則第5条が改める条を原文から特定した。両法の改正範囲は第29条を含まない。照会元のXMLと引用範囲も再検査した。台帳は61件中30件復元、31件未検証。 [復元と出典](evidence/historical-trademark-commencement-stability.json) · [受入台帳](evidence/historical-recovery-status.json)
+
+平成28年法律第108号附則第1条第2号は、第3条のうち商標法第26条第3項第1号の改正に早期施行を指定する。公布原文が指示する二つの文言変更を12月1日の旧文言に適用すると、2016年12月26日のe-Gov版に一致した。2017年1月18日の保存版では、施行済みの同号が旧文言で表示されていた。資料は対象条項、原文、施行日とともに記録した。同法のe-Gov附則は抄録のため、商標法に収録されない関税の例外を含め、例外の全体は衆議院の公布本文で確認した。 [早期施行の対象](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19220161216108.htm#DA00567) · [2016年12月26日版](https://laws.e-gov.go.jp/api/2/law_data/334AC0000000127_20161226_428AC0000000108?response_format=xml)
+
+平成30年法律第70号は、一般施行日に使う条約名をCPTPPへ置換した。置換を再生すると、2018年12月30日版の附則と一致する。CPTPPの同日発効は日本の税関資料と寄託国ニュージーランドの公表で照合した。一般施行日に変わる第38条の新第4項・旧第4項から第5項への移動、第50条第1項および第70条第1項について、公布原文を使った再生は2018年版XMLに一致した。別の平成28年法律第51号は2017年5月30日版の第72条第4項で参照先を「第二条第三項」から「第二条第五項」に変更している。早期施行とプライバシー法改正の施行期日政令は日本法令索引で同定し、日付はそれぞれの改正文が反映されたe-Gov版と照合した。政令本文のe-Gov API応答は両方ともHTTP 404。個別事件における権利抵触や損害賠償の判定は未検証。 [第3条の改正指示](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19220161216108.htm#CA00163) · [CPTPPへの切替え](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19620180706070.htm#CA00017) · [税関資料](https://www.customs.go.jp/kyotsu/kokusai/news/TPP_Siryou.pdf) · [寄託国資料](https://www.mfat.govt.nz/en/trade/free-trade-agreements/free-trade-agreements-in-force/cptpp/cptpp-overview) · [2018年12月30日版](https://laws.e-gov.go.jp/api/2/law_data/334AC0000000127_20181230_428AC0000000108?response_format=xml)
+
+`make trademark-commencement-history-audit historical-recovery-status` で公式資料、各改正の再生、台帳と公理依存ゼロのLean 4証明6件を再検査した。改正範囲、施行日、移動後の項番号、条約への参照、保存版への反映を改変した入力はLeanが拒否する。保存版の目録、原文のハッシュ、政令の同定、協定の発効資料を改変した入力も取得・投影の検査で拒否した。 [監査コマンド](Makefile) · [証明と資料の対応](evidence/historical-trademark-commencement-certificates.json)
+
+次は2005年4月1日現在の民事執行法第156条第1項。2005年3月と4月の同一バイト列の保存版に、平成16年の改正5件が未施行と表示される。日本法令索引には、両保存版の期間内に公布された改正の記録がなく、未施行欄に出ていない前後の公布記録もある。公布原文と後年の比較XMLを照合して、条・項ごとの範囲と施行条件を検証する。 [既存の保存版比較](evidence/legacy-citation-comparison.json)
