@@ -1,0 +1,1848 @@
+{
+  "adjacent_law_number_sensitivity": {
+    "additional_matches": 6,
+    "status": "exploratory secondary scoring defined after inspecting baseline mismatches",
+    "weighted_precision": 0.9582725371877265,
+    "weighted_recall": 0.9029432263090829
+  },
+  "approximate_stratified_sentence_bootstrap_95": {
+    "precision": {
+      "interval": [
+        0.8269191690644685,
+        0.96342148724087
+      ],
+      "valid_replicates": 10000
+    },
+    "recall": {
+      "interval": [
+        0.759121323155821,
+        0.9208994468424972
+      ],
+      "valid_replicates": 10000
+    }
+  },
+  "bootstrap_replicates": 10000,
+  "inputs": {
+    "annotations": "25c4b9721bbddcef126d37e66f649f568aade922f0b183342b43813c5a4c65cb",
+    "sample": "5f6d7b2c14a472029412ede893b424300cea66a9e31e1c3b84543e17b97989ba"
+  },
+  "limitations": [
+    "single reader annotated raw text without seeing the extractor's predictions",
+    "intervals quantify sample variation conditional on labels and observed strata",
+    "a stratum with no observed errors does not exclude unseen errors",
+    "the measured population is active, unquoted main and supplementary sentences of in-force revisions",
+    "scores concern citation anchor detection, without validating target selection or legal meaning"
+  ],
+  "rows": {
+    "absolute:01": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第九十七条第一項第一号",
+        "第五号"
+      ],
+      "matched": 2,
+      "missing": [],
+      "predictions": [
+        [
+          12,
+          23,
+          "第九十七条第一項第一号",
+          "address-resolved"
+        ],
+        [
+          25,
+          28,
+          "第五号",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "absolute:02": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第十八条の二第四項",
+        "第六条の三第四項",
+        "第六項",
+        "第十八条第八項",
+        "第十項",
+        "第十八条の三第三項",
+        "第七十七条の三十五の五第二項",
+        "第七十七条の三十五の六第一項",
+        "第七十七条の三十五の八第二項",
+        "第三項",
+        "第七十七条の三十五の九第一項",
+        "第三項",
+        "第七十七条の三十五の十一",
+        "第七十七条の三十五の十三",
+        "第七十七条の三十五の十五",
+        "前条第一項"
+      ],
+      "matched": 16,
+      "missing": [],
+      "predictions": [
+        [
+          0,
+          9,
+          "第十八条の二第四項",
+          "historical-or-substitution-context"
+        ],
+        [
+          25,
+          33,
+          "第六条の三第四項",
+          "historical-or-substitution-context"
+        ],
+        [
+          35,
+          38,
+          "第六項",
+          "historical-or-substitution-context"
+        ],
+        [
+          44,
+          51,
+          "第十八条第八項",
+          "historical-or-substitution-context"
+        ],
+        [
+          53,
+          56,
+          "第十項",
+          "historical-or-substitution-context"
+        ],
+        [
+          63,
+          72,
+          "第十八条の三第三項",
+          "historical-or-substitution-context"
+        ],
+        [
+          73,
+          87,
+          "第七十七条の三十五の五第二項",
+          "historical-or-substitution-context"
+        ],
+        [
+          88,
+          102,
+          "第七十七条の三十五の六第一項",
+          "historical-or-substitution-context"
+        ],
+        [
+          103,
+          117,
+          "第七十七条の三十五の八第二項",
+          "historical-or-substitution-context"
+        ],
+        [
+          121,
+          124,
+          "第三項",
+          "historical-or-substitution-context"
+        ],
+        [
+          125,
+          139,
+          "第七十七条の三十五の九第一項",
+          "historical-or-substitution-context"
+        ],
+        [
+          141,
+          144,
+          "第三項",
+          "historical-or-substitution-context"
+        ],
+        [
+          147,
+          159,
+          "第七十七条の三十五の十一",
+          "historical-or-substitution-context"
+        ],
+        [
+          160,
+          172,
+          "第七十七条の三十五の十三",
+          "historical-or-substitution-context"
+        ],
+        [
+          174,
+          186,
+          "第七十七条の三十五の十五",
+          "historical-or-substitution-context"
+        ],
+        [
+          192,
+          197,
+          "前条第一項",
+          "historical-or-substitution-context"
+        ]
+      ]
+    },
+    "absolute:03": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "附則第三条"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          0,
+          5,
+          "附則第三条",
+          "supplement-context-unresolved"
+        ]
+      ]
+    },
+    "absolute:04": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "附則第九条の七",
+        "附則第二条",
+        "附則第九条の七"
+      ],
+      "matched": 3,
+      "missing": [],
+      "predictions": [
+        [
+          0,
+          7,
+          "附則第九条の七",
+          "historical-or-substitution-context"
+        ],
+        [
+          17,
+          22,
+          "附則第二条",
+          "historical-or-substitution-context"
+        ],
+        [
+          44,
+          55,
+          "地方税法附則第九条の七",
+          "historical-or-substitution-context"
+        ]
+      ]
+    },
+    "absolute:05": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第百八十三条第一項",
+        "第百九十条",
+        "第百九十二条",
+        "第百九十九条",
+        "第二百四条第一項",
+        "第二百十二条第一項",
+        "第三項"
+      ],
+      "matched": 7,
+      "missing": [],
+      "predictions": [
+        [
+          8,
+          21,
+          "所得税法第百八十三条第一項",
+          "address-resolved"
+        ],
+        [
+          22,
+          27,
+          "第百九十条",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          28,
+          34,
+          "第百九十二条",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          35,
+          41,
+          "第百九十九条",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          42,
+          50,
+          "第二百四条第一項",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          52,
+          61,
+          "第二百十二条第一項",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          63,
+          66,
+          "第三項",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "absolute:06": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前条第三項",
+        "この条",
+        "次条第三項"
+      ],
+      "matched": 2,
+      "missing": [
+        "この条"
+      ],
+      "predictions": [
+        [
+          8,
+          13,
+          "前条第三項",
+          "address-resolved"
+        ],
+        [
+          63,
+          68,
+          "次条第三項",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "absolute:07": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第六十八条の四十五第十一項"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          0,
+          13,
+          "第六十八条の四十五第十一項",
+          "supplement-context-unresolved"
+        ]
+      ]
+    },
+    "absolute:08": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第十二条の六第二項"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          0,
+          9,
+          "第十二条の六第二項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "absolute:09": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第三十九条"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          1,
+          6,
+          "第三十九条",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "absolute:10": {
+      "additional_matches_allowing_adjacent_law_number": 1,
+      "extras": [
+        "平成三年法律第六十一号"
+      ],
+      "gold": [
+        "河川法の一部を改正する法律"
+      ],
+      "matched": 0,
+      "missing": [
+        "河川法の一部を改正する法律"
+      ],
+      "predictions": [
+        [
+          20,
+          31,
+          "平成三年法律第六十一号",
+          "law-unknown"
+        ]
+      ]
+    },
+    "absolute:11": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第百七十三条第一項"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          1,
+          10,
+          "第百七十三条第一項",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "absolute:12": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前条",
+        "次項",
+        "第十四条第二項",
+        "第二十七条第一項",
+        "第二項",
+        "前条",
+        "次項",
+        "第十四条第二項",
+        "第二十七条第一項",
+        "第二項"
+      ],
+      "matched": 10,
+      "missing": [],
+      "predictions": [
+        [
+          0,
+          2,
+          "前条",
+          "historical-or-substitution-context"
+        ],
+        [
+          42,
+          44,
+          "次項",
+          "historical-or-substitution-context"
+        ],
+        [
+          61,
+          68,
+          "第十四条第二項",
+          "historical-or-substitution-context"
+        ],
+        [
+          71,
+          79,
+          "第二十七条第一項",
+          "historical-or-substitution-context"
+        ],
+        [
+          81,
+          84,
+          "第二項",
+          "historical-or-substitution-context"
+        ],
+        [
+          125,
+          127,
+          "前条",
+          "historical-or-substitution-context"
+        ],
+        [
+          167,
+          169,
+          "次項",
+          "historical-or-substitution-context"
+        ],
+        [
+          186,
+          193,
+          "第十四条第二項",
+          "historical-or-substitution-context"
+        ],
+        [
+          196,
+          204,
+          "第二十七条第一項",
+          "historical-or-substitution-context"
+        ],
+        [
+          206,
+          209,
+          "第二項",
+          "historical-or-substitution-context"
+        ]
+      ]
+    },
+    "absolute:13": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第二条第一項",
+        "第二十九条第三項"
+      ],
+      "matched": 2,
+      "missing": [],
+      "predictions": [
+        [
+          1,
+          7,
+          "第二条第一項",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          15,
+          27,
+          "信託業法第二十九条第三項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "absolute:14": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第二十八条第一項",
+        "次条第一項",
+        "この条"
+      ],
+      "matched": 2,
+      "missing": [
+        "この条"
+      ],
+      "predictions": [
+        [
+          1,
+          9,
+          "第二十八条第一項",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          57,
+          62,
+          "次条第一項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "absolute:15": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第一条",
+        "同条第三十号"
+      ],
+      "matched": 2,
+      "missing": [],
+      "predictions": [
+        [
+          0,
+          3,
+          "第一条",
+          "historical-or-substitution-context"
+        ],
+        [
+          9,
+          15,
+          "同条第三十号",
+          "historical-or-substitution-context"
+        ]
+      ]
+    },
+    "absolute:16": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第一項"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          0,
+          3,
+          "第一項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "absolute:17": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [
+        "昭和二十三年法律第二十五号"
+      ],
+      "gold": [
+        "第二十二条第二項第二号",
+        "第一条",
+        "この条",
+        "第二条第十一項",
+        "第百十条第一項",
+        "第二十二条第二項第一号",
+        "同項",
+        "第六十七条",
+        "第七十五条"
+      ],
+      "matched": 8,
+      "missing": [
+        "この条"
+      ],
+      "predictions": [
+        [
+          1,
+          12,
+          "第二十二条第二項第二号",
+          "historical-or-substitution-context"
+        ],
+        [
+          56,
+          70,
+          "平成十年法律第百七号）第一条",
+          "historical-or-substitution-context"
+        ],
+        [
+          86,
+          99,
+          "昭和二十三年法律第二十五号",
+          "historical-or-substitution-context"
+        ],
+        [
+          122,
+          129,
+          "第二条第十一項",
+          "historical-or-substitution-context"
+        ],
+        [
+          146,
+          153,
+          "第百十条第一項",
+          "historical-or-substitution-context"
+        ],
+        [
+          196,
+          207,
+          "第二十二条第二項第一号",
+          "historical-or-substitution-context"
+        ],
+        [
+          211,
+          213,
+          "同項",
+          "historical-or-substitution-context"
+        ],
+        [
+          241,
+          246,
+          "第六十七条",
+          "historical-or-substitution-context"
+        ],
+        [
+          259,
+          264,
+          "第七十五条",
+          "historical-or-substitution-context"
+        ]
+      ]
+    },
+    "absolute:18": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前項第三号"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          0,
+          5,
+          "前項第三号",
+          "address-resolved"
+        ]
+      ]
+    },
+    "absolute:19": {
+      "additional_matches_allowing_adjacent_law_number": 1,
+      "extras": [
+        "平成十三年法律第七十五号"
+      ],
+      "gold": [
+        "社債、株式等の振替に関する法律",
+        "第四条第一項第六号",
+        "第二項第三号"
+      ],
+      "matched": 2,
+      "missing": [
+        "社債、株式等の振替に関する法律"
+      ],
+      "predictions": [
+        [
+          53,
+          65,
+          "平成十三年法律第七十五号",
+          "law-identified"
+        ],
+        [
+          66,
+          75,
+          "第四条第一項第六号",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          77,
+          83,
+          "第二項第三号",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "absolute:20": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [
+        "第一号"
+      ],
+      "gold": [
+        "前条第一項"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          0,
+          5,
+          "前条第一項",
+          "address-resolved"
+        ],
+        [
+          65,
+          68,
+          "第一号",
+          "address-resolved"
+        ]
+      ]
+    },
+    "absolute:21": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第六条第一項第二号"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          0,
+          27,
+          "交通安全活動推進センターに関する規則第六条第一項第二号",
+          "address-resolved"
+        ]
+      ]
+    },
+    "absolute:22": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第百七十七条",
+        "第百七十九条"
+      ],
+      "matched": 2,
+      "missing": [],
+      "predictions": [
+        [
+          11,
+          17,
+          "第百七十七条",
+          "address-resolved"
+        ],
+        [
+          19,
+          25,
+          "第百七十九条",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "absolute:23": {
+      "additional_matches_allowing_adjacent_law_number": 1,
+      "extras": [
+        "平成十六年法律第百五十四号"
+      ],
+      "gold": [
+        "信託業法"
+      ],
+      "matched": 0,
+      "missing": [
+        "信託業法"
+      ],
+      "predictions": [
+        [
+          5,
+          18,
+          "平成十六年法律第百五十四号",
+          "law-identified"
+        ]
+      ]
+    },
+    "absolute:24": {
+      "additional_matches_allowing_adjacent_law_number": 3,
+      "extras": [
+        "平成十五年法律第五十八号",
+        "平成十五年法律第五十九号",
+        "平成十五年法律第五十七号"
+      ],
+      "gold": [
+        "第十一条",
+        "第十九条",
+        "第二十七条",
+        "第三十五条",
+        "第四十一条",
+        "第四十二条",
+        "附則第二条",
+        "行政機関の保有する個人情報の保護に関する法律",
+        "独立行政法人等の保有する個人情報の保護に関する法律",
+        "附則第七十一条",
+        "第五十条",
+        "個人情報の保護に関する法律"
+      ],
+      "matched": 9,
+      "missing": [
+        "行政機関の保有する個人情報の保護に関する法律",
+        "独立行政法人等の保有する個人情報の保護に関する法律",
+        "個人情報の保護に関する法律"
+      ],
+      "predictions": [
+        [
+          11,
+          22,
+          "統計法施行規則第十一条",
+          "historical-or-substitution-context"
+        ],
+        [
+          23,
+          27,
+          "第十九条",
+          "historical-or-substitution-context"
+        ],
+        [
+          28,
+          33,
+          "第二十七条",
+          "historical-or-substitution-context"
+        ],
+        [
+          34,
+          39,
+          "第三十五条",
+          "historical-or-substitution-context"
+        ],
+        [
+          40,
+          45,
+          "第四十一条",
+          "historical-or-substitution-context"
+        ],
+        [
+          47,
+          52,
+          "第四十二条",
+          "historical-or-substitution-context"
+        ],
+        [
+          67,
+          72,
+          "附則第二条",
+          "historical-or-substitution-context"
+        ],
+        [
+          105,
+          117,
+          "平成十五年法律第五十八号",
+          "historical-or-substitution-context"
+        ],
+        [
+          148,
+          160,
+          "平成十五年法律第五十九号",
+          "historical-or-substitution-context"
+        ],
+        [
+          182,
+          189,
+          "附則第七十一条",
+          "historical-or-substitution-context"
+        ],
+        [
+          250,
+          254,
+          "第五十条",
+          "historical-or-substitution-context"
+        ],
+        [
+          278,
+          290,
+          "平成十五年法律第五十七号",
+          "historical-or-substitution-context"
+        ]
+      ]
+    },
+    "absolute:25": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第四十三条第三項"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          1,
+          9,
+          "第四十三条第三項",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "absolute:26": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第五条第一項",
+        "第三条第一項",
+        "第一条第一項",
+        "第五十二条第二項",
+        "第五十五条第二項"
+      ],
+      "matched": 5,
+      "missing": [],
+      "predictions": [
+        [
+          4,
+          10,
+          "第五条第一項",
+          "historical-or-substitution-context"
+        ],
+        [
+          23,
+          31,
+          "同令第三条第一項",
+          "historical-or-substitution-context"
+        ],
+        [
+          44,
+          52,
+          "同令第一条第一項",
+          "historical-or-substitution-context"
+        ],
+        [
+          65,
+          73,
+          "第五十二条第二項",
+          "historical-or-substitution-context"
+        ],
+        [
+          74,
+          82,
+          "第五十五条第二項",
+          "historical-or-substitution-context"
+        ]
+      ]
+    },
+    "absolute:27": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第八条",
+        "第十条",
+        "様式第一",
+        "様式第六"
+      ],
+      "matched": 2,
+      "missing": [
+        "様式第一",
+        "様式第六"
+      ],
+      "predictions": [
+        [
+          4,
+          7,
+          "第八条",
+          "historical-or-substitution-context"
+        ],
+        [
+          8,
+          11,
+          "第十条",
+          "historical-or-substitution-context"
+        ]
+      ]
+    },
+    "absolute:28": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [
+        "昭和二十六年農林省令第四十七号",
+        "第一号"
+      ],
+      "gold": [
+        "第十九条第二項",
+        "別記第一号様式",
+        "同項"
+      ],
+      "matched": 2,
+      "missing": [
+        "別記第一号様式"
+      ],
+      "predictions": [
+        [
+          1,
+          8,
+          "第十九条第二項",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          72,
+          87,
+          "昭和二十六年農林省令第四十七号",
+          "law-identified"
+        ],
+        [
+          90,
+          93,
+          "第一号",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          115,
+          117,
+          "同項",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "absolute:29": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第二条第一項第四号",
+        "同条第三項",
+        "第二条第八項第二号",
+        "第十二条第一項",
+        "同項",
+        "第二条第四項"
+      ],
+      "matched": 6,
+      "missing": [],
+      "predictions": [
+        [
+          5,
+          18,
+          "旅行業法第二条第一項第四号",
+          "address-resolved"
+        ],
+        [
+          27,
+          32,
+          "同条第三項",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          49,
+          58,
+          "第二条第八項第二号",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          75,
+          84,
+          "同法第十二条第一項",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          96,
+          98,
+          "同項",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          124,
+          144,
+          "平成二十九年法律第六十五号）第二条第四項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "absolute:30": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "第三十五条の二"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          1,
+          16,
+          "介護保険法施行令第三十五条の二",
+          "address-resolved"
+        ]
+      ]
+    },
+    "legal-name-cue:01": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "legal-name-cue:02": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "legal-name-cue:03": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "legal-name-cue:04": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [
+        "附則"
+      ],
+      "gold": [
+        "この附則"
+      ],
+      "matched": 0,
+      "missing": [
+        "この附則"
+      ],
+      "predictions": [
+        [
+          2,
+          4,
+          "附則",
+          "supplement-context-unresolved"
+        ]
+      ]
+    },
+    "legal-name-cue:05": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "legal-name-cue:06": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "legal-name-cue:07": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "legal-name-cue:08": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "環太平洋パートナーシップ協定の締結及び環太平洋パートナーシップに関する包括的及び先進的な協定の締結に伴う関係法律の整備に関する法律"
+      ],
+      "matched": 0,
+      "missing": [
+        "環太平洋パートナーシップ協定の締結及び環太平洋パートナーシップに関する包括的及び先進的な協定の締結に伴う関係法律の整備に関する法律"
+      ],
+      "predictions": []
+    },
+    "legal-name-cue:09": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "legal-name-cue:10": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "legal-name-cue:11": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "legal-name-cue:12": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "legal-name-cue:13": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "legal-name-cue:14": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "legal-name-cue:15": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "legal-name-cue:16": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "別表第一の一第二表"
+      ],
+      "matched": 0,
+      "missing": [
+        "別表第一の一第二表"
+      ],
+      "predictions": []
+    },
+    "legal-name-cue:17": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "legal-name-cue:18": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "other:01": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "other:02": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "other:03": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "other:04": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "other:05": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "other:06": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "other:07": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "other:08": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "other:09": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "other:10": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "other:11": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "other:12": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "other:13": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "other:14": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "other:15": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "河川法"
+      ],
+      "matched": 0,
+      "missing": [
+        "河川法"
+      ],
+      "predictions": []
+    },
+    "other:16": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "other:17": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "other:18": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [],
+      "matched": 0,
+      "missing": [],
+      "predictions": []
+    },
+    "relative:01": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前号"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          6,
+          8,
+          "前号",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "relative:02": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前項"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          0,
+          2,
+          "前項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "relative:03": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前項"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          8,
+          10,
+          "前項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "relative:04": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前二号"
+      ],
+      "matched": 0,
+      "missing": [
+        "前二号"
+      ],
+      "predictions": []
+    },
+    "relative:05": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前項",
+        "同項",
+        "同項",
+        "同項",
+        "同項"
+      ],
+      "matched": 5,
+      "missing": [],
+      "predictions": [
+        [
+          0,
+          2,
+          "前項",
+          "address-resolved"
+        ],
+        [
+          7,
+          9,
+          "同項",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          23,
+          25,
+          "同項",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          48,
+          50,
+          "同項",
+          "antecedent-or-range-unresolved"
+        ],
+        [
+          63,
+          65,
+          "同項",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "relative:06": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前項"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          14,
+          16,
+          "前項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "relative:07": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "同号"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          0,
+          2,
+          "同号",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "relative:08": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前二条"
+      ],
+      "matched": 0,
+      "missing": [
+        "前二条"
+      ],
+      "predictions": []
+    },
+    "relative:09": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前項"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          12,
+          14,
+          "前項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "relative:10": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "この号",
+        "次号"
+      ],
+      "matched": 1,
+      "missing": [
+        "この号"
+      ],
+      "predictions": [
+        [
+          111,
+          113,
+          "次号",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "relative:11": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前項"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          64,
+          66,
+          "前項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "relative:12": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前項"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          0,
+          2,
+          "前項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "relative:13": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前三項"
+      ],
+      "matched": 0,
+      "missing": [
+        "前三項"
+      ],
+      "predictions": []
+    },
+    "relative:14": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前項"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          28,
+          30,
+          "前項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "relative:15": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前項"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          14,
+          16,
+          "前項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "relative:16": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前項"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          28,
+          30,
+          "前項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "relative:17": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前項"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          8,
+          10,
+          "前項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "relative:18": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前号"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          0,
+          2,
+          "前号",
+          "antecedent-or-range-unresolved"
+        ]
+      ]
+    },
+    "relative:19": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前二項"
+      ],
+      "matched": 0,
+      "missing": [
+        "前二項"
+      ],
+      "predictions": []
+    },
+    "relative:20": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前三項"
+      ],
+      "matched": 0,
+      "missing": [
+        "前三項"
+      ],
+      "predictions": []
+    },
+    "relative:21": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前項"
+      ],
+      "matched": 1,
+      "missing": [],
+      "predictions": [
+        [
+          6,
+          8,
+          "前項",
+          "address-resolved"
+        ]
+      ]
+    },
+    "relative:22": {
+      "additional_matches_allowing_adjacent_law_number": 0,
+      "extras": [],
+      "gold": [
+        "前二項"
+      ],
+      "matched": 0,
+      "missing": [
+        "前二項"
+      ],
+      "predictions": []
+    }
+  },
+  "strata": {
+    "absolute": {
+      "counts": {
+        "fn": 12,
+        "fp": 10,
+        "tp": 93
+      },
+      "sampled": 30,
+      "sentence_with_error_wilson_95": [
+        0.19230498083676134,
+        0.5121994835545616
+      ],
+      "sentences_with_extraction_error": 10
+    },
+    "legal-name-cue": {
+      "counts": {
+        "fn": 3,
+        "fp": 1,
+        "tp": 0
+      },
+      "sampled": 18,
+      "sentence_with_error_wilson_95": [
+        0.05836576805861446,
+        0.39222038103915724
+      ],
+      "sentences_with_extraction_error": 3
+    },
+    "other": {
+      "counts": {
+        "fn": 1,
+        "fp": 0,
+        "tp": 0
+      },
+      "sampled": 18,
+      "sentence_with_error_wilson_95": [
+        0.009875190978303097,
+        0.25757300781872594
+      ],
+      "sentences_with_extraction_error": 1
+    },
+    "relative": {
+      "counts": {
+        "fn": 7,
+        "fp": 0,
+        "tp": 20
+      },
+      "sampled": 22,
+      "sentence_with_error_wilson_95": [
+        0.1636059318135624,
+        0.5268140225895723
+      ],
+      "sentences_with_extraction_error": 7
+    }
+  },
+  "weighted_precision": 0.9023536323652771,
+  "weighted_recall": 0.8502530005407098,
+  "weighted_token_totals": {
+    "fn": 444101.2585858586,
+    "fp": 272867.22222222225,
+    "tp": 2521575.9181818184
+  }
+}

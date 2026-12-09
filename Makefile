@@ -22,7 +22,7 @@ ASOF ?= 2026-12-08
 .PHONY: consumption-customs-history-audit
 .PHONY: bond-transfer-history-audit
 .PHONY: foreign-measurement-fee-audit foreign-measurement-tariff-audit april-2016-citation-audit currency-payment-basis-audit
-.PHONY: currency-rule-census
+.PHONY: currency-rule-census citation-probability-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -154,6 +154,13 @@ currency-payment-basis-audit:
 		--output evidence/historical-currency-payment-basis.json \
 		--lean-output evidence/cases/CurrencyPaymentBasisCertificates.lean \
 		--proof-manifest evidence/historical-currency-payment-basis-certificates.json
+
+citation-probability-audit:
+	$(PYTHON) -m jplaw.citation_probability --verify --sample evidence/citation-probability-sample.json
+	$(PYTHON) -m jplaw.citation_probability --verify \
+		--sample evidence/citation-probability-sample.json \
+		--annotations evidence/citation-probability-annotations.json \
+		--output evidence/citation-probability-evaluation.json
 
 real-property-audit:
 	lake build

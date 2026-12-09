@@ -19,6 +19,10 @@ SIZE = {"absolute": 30, "relative": 22, "legal-name-cue": 18, "other": 18}
 ABSOLUTE = re.compile(r"第[〇零一二三四五六七八九十百千万壱弐参0-9０-９]+[条項号]")
 RELATIVE = re.compile(r"(?:前|次|同)[〇零一二三四五六七八九十百0-9０-９]*[条項号]")
 LEGAL_NAME = re.compile(r"法律|政令|勅令|省令|内閣府令|規則|告示|条約|附則")
+TITLE_END = re.compile(r"(?:法|法律|令|規則|条約|告示)$")
+ADJACENT_ISSUANCE = re.compile(
+    r"[（(]((?:明治|大正|昭和|平成|令和)[^、。　（）()]{1,60}?年[^、。　（）()]{1,60}?第[〇零一二三四五六七八九十百千万0-9０-９]+号)"
+)
 BOOTSTRAP_REPLICATES = 10000
 SENTENCES = """
     SELECT s.revision, s.path, s.text FROM sentence AS s
@@ -99,14 +103,15 @@ def annotation_spans(text, quotes, identifier):
         yield start, offset
 
 
-def match_predictions(gold, predictions):
+def match_predictions(gold, predictions, alternatives=None):
     """Maximum one-to-one containment matching, counting disjoint anchors."""
     prediction_for = {}
+    extra_spans = alternatives or {}
 
     def place(index, visited):
-        a, b = gold[index]
+        spans = (gold[index], *extra_spans.get(index, ()))
         for i, (start, end, *_) in enumerate(predictions):
-            if i in visited or not start <= a <= b <= end:
+            if i in visited or not any(start <= a <= b <= end for a, b in spans):
                 continue
             visited.add(i)
             if i not in prediction_for or place(prediction_for[i], visited):
@@ -119,6 +124,17 @@ def match_predictions(gold, predictions):
     return prediction_for
 
 
+def title_number_alternatives(text, anchors):
+    alternatives = {}
+    for index, (start, end) in enumerate(anchors):
+        quote = text[start:end]
+        if TITLE_END.search(quote) and not ABSOLUTE.search(quote) and not RELATIVE.search(quote):
+            match = ADJACENT_ISSUANCE.match(text, end)
+            if match:
+                alternatives[index] = [match.span(1)]
+    return alternatives
+
+
 def rates(totals):
     tp, fp, fn = totals
     return (tp / (tp + fp) if tp + fp else None, tp / (tp + fn) if tp + fn else None)
@@ -126,14 +142,14 @@ def rates(totals):
 
 def weighted_totals(groups, population):
     return [sum(population[group] * sum(row[field] for row in observations) / len(observations)
-                for group, observations in groups.items()) for field in range(3)]
+                for group, observations in sorted(groups.items())) for field in range(3)]
 
 
 def bootstrap(groups, population):
     rng = Random(f"{SEED}:sentence-bootstrap")
     results = defaultdict(list)
     for _ in range(BOOTSTRAP_REPLICATES):
-        drawn = {group: rng.choices(observations, k=len(observations)) for group, observations in groups.items()}
+        drawn = {group: rng.choices(observations, k=len(observations)) for group, observations in sorted(groups.items())}
         for metric, value in zip(("precision", "recall"), rates(weighted_totals(drawn, population))):
             if value is not None:
                 results[metric].append(value)
@@ -162,7 +178,8 @@ def evaluate(database, sample, annotations):
         raise ValueError("The citation outputs differ from the sample snapshot")
     outcomes = {}
     groups = defaultdict(list)
-    for identifier, single in sample["rows"].items():
+    alternate_groups = defaultdict(list)
+    for identifier, single in sorted(sample["rows"].items()):
         text = single["text"]
         quotes = annotations[identifier]
         anchors = list(annotation_spans(text, quotes, identifier))
@@ -177,8 +194,13 @@ def evaluate(database, sample, annotations):
         misses = [quote for i, quote in enumerate(quotes) if i not in observed]
         counts = (len(matched), len(extras), len(misses))
         groups[single["stratum"]].append(counts)
+        alternatives = title_number_alternatives(text, anchors)
+        alternate_matches = match_predictions(anchors, predictions, alternatives)
+        additional = len(alternate_matches) - len(matched)
+        alternate_groups[single["stratum"]].append((counts[0] + additional, counts[1] - additional, counts[2] - additional))
         outcomes[identifier] = {"gold": quotes, "predictions": predictions, "missing": misses,
-                                "extras": extras, "matched": len(matched)}
+                                "extras": extras, "matched": len(matched),
+                                "additional_matches_allowing_adjacent_law_number": additional}
     weighted = weighted_totals(groups, sample["population"])
     precision, recall = rates(weighted)
     keys = ("tp", "fp", "fn")
@@ -188,11 +210,16 @@ def evaluate(database, sample, annotations):
         strata[group] = {"sampled": len(values), "counts": dict(zip(keys, map(sum, zip(*values)))),
                          "sentences_with_extraction_error": affected,
                          "sentence_with_error_wilson_95": wilson(affected, len(values))}
+    alternate_precision, alternate_recall = rates(weighted_totals(alternate_groups, sample["population"]))
+    sensitivity = {"weighted_precision": alternate_precision, "weighted_recall": alternate_recall,
+                   "additional_matches": sum(row["additional_matches_allowing_adjacent_law_number"] for row in outcomes.values()),
+                   "status": "exploratory secondary scoring defined after inspecting baseline mismatches"}
     return {"strata": strata,
             "weighted_token_totals": dict(zip(keys, weighted)),
             "weighted_precision": precision, "weighted_recall": recall,
             "approximate_stratified_sentence_bootstrap_95": bootstrap(groups, sample["population"]),
             "bootstrap_replicates": BOOTSTRAP_REPLICATES, "rows": outcomes,
+            "adjacent_law_number_sensitivity": sensitivity,
             "limitations": ["single reader annotated raw text without seeing the extractor's predictions",
                             "intervals quantify sample variation conditional on labels and observed strata",
                             "a stratum with no observed errors does not exclude unseen errors",
