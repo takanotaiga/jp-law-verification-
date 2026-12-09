@@ -1,0 +1,138 @@
+{
+  "configuration": {
+    "generation": {
+      "max_tokens": 100,
+      "seed": 322421,
+      "temperature": 0
+    },
+    "model": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+    "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+    "prompt": "同じ条の義務と禁止の候補を、提示された日本語原文だけで仮分類します。指定された候補に適用する優先又は例外が条文上明示される場合は express、対象物又は手続の時点が明確に異なる場合は distinct、先後・優先・例外を確定できない場合は unresolved とします。単に要件と欠格事由が別々に書かれているだけなら unresolved です。条文外の知識や推測を使いません。express と distinct では、根拠となる入力行番号と、その一行にある連続した原文4～40字をそのまま引用してください。回答は {\"decision\":\"express\",\"line\":1,\"quote\":\"原文の部分文字列\"} の形式のJSONのみです。根拠を確定できないときは {\"decision\":\"unresolved\",\"line\":0,\"quote\":\"\"} と回答してください。",
+    "runner_sha256": "738c121be78f9af317b668da199fe0c1b37a1fe24e47307f6eeee07c25112336",
+    "sample_sha256": "da018b56d7bc3c9da2e2171a79d9cffae677db95a482c674c10de3cd7a29ab38",
+    "source_inputs_sha256": "be0467b565bed72324c9ab8604576b039c598c29b8f582bdd405e2693e351821",
+    "total_context": 4096
+  },
+  "responses": {
+    "0715d0178c7799ef04f5df16ac850d1fd2c2f313632453b9e4428e94fb35be58": {
+      "content": "{\"decision\":\"distinct\",\"line\":1,\"quote\":\"都道府県知事は、前条第一項の規定による申請があつたときは、当該土地改良事業計画及び定款につき詳細な審査を行つてその適否を決定し、その旨を当該申請人に通知しなければならない。\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 73,
+        "prompt_tokens": 1246,
+        "total_tokens": 1319
+      },
+      "user_sha256": "4dc7aa4489b178fdd978bb588bdca0050829a0651d6a4aa032b33f9153cf68d5"
+    },
+    "0d5aeecd2d171f2d263f604733f5578347a38b40c0c6967f6e2c340c31832f14": {
+      "content": "{\"decision\":\"distinct\",\"line\":1,\"quote\":\"前条の規定により申請のあつた講習が次に掲げる要件の全てに適合しているときは、その登録をしなければならない。\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 49,
+        "prompt_tokens": 818,
+        "total_tokens": 867
+      },
+      "user_sha256": "174b768dea2e8202914d3f9838d82208c637e79b8c2b9dc063a21673e4860686"
+    },
+    "149eb1625dad72678e57b3842bd59ea5d641ae2c1786e135cd98d248d3fd432a": {
+      "content": "{\"decision\":\"distinct\",\"line\":1,\"quote\":\"この場合において、登録に関して必要な手続は、国土交通省令で定める。\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 34,
+        "prompt_tokens": 1143,
+        "total_tokens": 1177
+      },
+      "user_sha256": "4cf111d2c793f25f33efe2c32f193e296e09bfcba5f1d0f5ee216631aa6b139f"
+    },
+    "155f56ae88306434d19c6f7572cc7939f45b0852638d2f73df4313244b7c559e": {
+      "content": "{\"decision\":\"distinct\",\"line\":1,\"quote\":\"前条の規定による登録の申請が次に掲げる要件の全てに適合しているときは、その登録をしなければならない。\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 47,
+        "prompt_tokens": 884,
+        "total_tokens": 931
+      },
+      "user_sha256": "ff6977563a880c69097d6a994726eb4059e4317a156dd9a79610ebf54f726891"
+    },
+    "189a5a0e74ed36caa27ad60ec91396ee1118e8833212199395ee848133be4ba3": {
+      "content": "{\"decision\":\"unresolved\",\"line\":0,\"quote\":\"\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 14,
+        "prompt_tokens": 363,
+        "total_tokens": 377
+      },
+      "user_sha256": "c92c6323fad801d3af212609af8231c4aef289d74dcc4f0f9494da039e5120ac"
+    },
+    "2730c8fb1b5661f68e7162004d907a92020bfeb39440e6a234198021dbddff42": {
+      "content": "{\"decision\":\"distinct\",\"line\":1,\"quote\":\"厚生労働大臣は、前条第一項から第三項までの規定により登録を申請した者（以下この条において「登録申請者」という。）が次に掲げる要件の全てに適合しているときは、講習を行う者の登録をしなければならない。\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 80,
+        "prompt_tokens": 874,
+        "total_tokens": 954
+      },
+      "user_sha256": "8beaeb5a359c51f21cb3e9b0f17e258b0a7773aa855014dd2d1b3fd1a8f7ae4e"
+    },
+    "2a93757f6713edba921b815cb608fa471fec566e91de860c67a9d7b92f12f772": {
+      "content": "{\"decision\":\"distinct\",\"line\":2,\"quote\":\"この場合において、登録に関して必要な手続は、国土交通省令で定める。\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 34,
+        "prompt_tokens": 1283,
+        "total_tokens": 1317
+      },
+      "user_sha256": "bb3ef059d75221564bd2f7a03b7dd75718336c1ed1243b7179c8f17795c387c4"
+    },
+    "3266a4d15a515efac3ab021701c3fe8cee46d21054829b03d8f5ea55de8a857e": {
+      "content": "{\"decision\":\"distinct\",\"line\":1,\"quote\":\"この場合において、登録に関して必要な手続は、国土交通省令で定める。\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 34,
+        "prompt_tokens": 945,
+        "total_tokens": 979
+      },
+      "user_sha256": "d534e1610aa6c784b1142e88a27d2faa5c57dd0f5633d4bbb4f84c9914d2aba3"
+    },
+    "369377f136c66830792375edd6928c176482faaca4769f92adb4e3a5a7face7e": {
+      "content": "{\"decision\":\"unresolved\",\"line\":0,\"quote\":\"\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 14,
+        "prompt_tokens": 371,
+        "total_tokens": 385
+      },
+      "user_sha256": "86bcc804edbdaf07067725e566824ad6f58640e57726825c6e3e5ddba4761887"
+    },
+    "41b09fbfa5ed21508c839f3520fb876c101bdb248fff8b4d4bcea94c99c3f5ea": {
+      "content": "{\"decision\":\"distinct\",\"line\":1,\"quote\":\"第百六十一条第七項において準用する第百九条に規定する場合のほか\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 33,
+        "prompt_tokens": 522,
+        "total_tokens": 555
+      },
+      "user_sha256": "04ae6b8349367a700305b0ebfb1c43603eb701577d6b31035ca845285ddf4bd3"
+    },
+    "452bdb99b337c8be0620c6da6267403a420d496fbf17427260a13b66be927280": {
+      "content": "{\"decision\":\"unresolved\",\"line\":0,\"quote\":\"\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 14,
+        "prompt_tokens": 739,
+        "total_tokens": 753
+      },
+      "user_sha256": "36f88a17af76dab4bccfb811ae4abde64ac523a9df8874e8dbc7b28355777da7"
+    },
+    "4a89cb426baacc9230eb6eca5ac426ee910bee25e1b5e06872e08214f5496487": {
+      "content": "{\"decision\":\"distinct\",\"line\":1,\"quote\":\"この場合において、登録に関して必要な手続は、国土交通省令で定める。\"}",
+      "finish_reason": "stop",
+      "usage": {
+        "completion_tokens": 34,
+        "prompt_tokens": 1097,
+        "total_tokens": 1131
+      },
+      "user_sha256": "5dba9f0e5d8a993e89f1d593e4d76018fef9aaa7a35b49cdae820ee35c13fb19"
+    }
+  }
+}

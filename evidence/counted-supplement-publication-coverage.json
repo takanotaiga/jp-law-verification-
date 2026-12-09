@@ -24,7 +24,7 @@
   "pending_by_amendment_number": {
     "unnumbered": {
       "address-range-resolved": 3317,
-      "counted-relative-insufficient-siblings": 3,
+      "counted-relative-insufficient-siblings": 1,
       "counted-relative-source-unresolved": 246
     },
     "令和1年厚生労働省令第42号": {
@@ -2368,15 +2368,15 @@
   },
   "pending_by_visible_xml_status": {
     "address-range-resolved": 8826,
-    "counted-relative-insufficient-siblings": 233,
+    "counted-relative-insufficient-siblings": 231,
     "counted-relative-source-unresolved": 486
   },
-  "publication_compared": 1673,
-  "publication_pending": 9545,
+  "publication_compared": 1675,
+  "publication_pending": 9543,
   "publication_statuses": {
     "extract-omits-original-targets": 409,
     "extract-retains-all-original-target-numbers": 2,
-    "visible-shortage-omits-original-targets": 1066,
+    "visible-shortage-omits-original-targets": 1068,
     "visible-window-agrees-with-publication": 69,
     "visible-window-differs-from-publication": 127
   },
@@ -2453,14 +2453,26 @@
       "publication_receipt_sha256": "35e1d1aa6c30536a2a62c0ca84e5c3c3a6dab2a4f063aa114a4ef71a12fa9b69",
       "reviewed_references": 83,
       "sha256": "cdcfffcd3f61c7bb0b49e9c886837245b999fbb20ea2874e6ffbf5e1fbbdca39"
+    },
+    {
+      "artifact": "evidence/counted-supplement-unnumbered-nuclear.json",
+      "outcomes": [
+        {
+          "count": 2,
+          "publication": "visible-shortage-omits-original-targets",
+          "visible_xml": "counted-relative-insufficient-siblings"
+        }
+      ],
+      "reviewed_references": 2,
+      "sha256": "9f866da218a2b8da4252d9b373f3aa673e5ba2a20d2cfc183845e941e62d132a"
     }
   ],
   "supplement_receipt_sha256": "f5bf2071acd3a101fec0d98e7603967a3f5df94b8836197ceca82ff24fb100a4",
   "supplement_report_sha256": "afafcc8e748e619c62c85cd815cf88e7417c2acee14e3472f1aea171100051ee",
-  "without_publication_or_context_review": 9389,
+  "without_publication_or_context_review": 9387,
   "without_publication_or_context_review_by_visible_xml_status": {
     "address-range-resolved": 8826,
-    "counted-relative-insufficient-siblings": 233,
+    "counted-relative-insufficient-siblings": 231,
     "counted-relative-source-unresolved": 330
   }
 }

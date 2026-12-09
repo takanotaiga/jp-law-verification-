@@ -117,6 +117,18 @@ python -m jplaw.history_text \
 make history-backlog-audit
 ```
 
+`make history-backlog-source-scan` は、この809版を引用元として本則の明示的な法令番号付き参照を抽出する。引用元は取得記録で固定する。参照先の本文の保存状況は実行時のキャッシュに依存するため、比較の際は候補集合と本文ハッシュを確認する。基準となる旧方式の走査と、法令番号が文に現れない箇所を読み飛ばし廃止・失効境界を分ける更新方式の走査を開始した。完了後に引用範囲と参照候補を照合する。 [再実行コマンド](Makefile)
+
+先行取得192版を版ID順に読み、本則の有効な引用外の先頭10万文で抽出部分を比較した。事前の法令番号検索を加えると、詳細な文法を適用する文は1,686文になり、該当する1,432引用の本文・文字位置・番号は旧方式と一致した。この部分の処理時間は3.247秒から0.207秒に短縮した。本文の展開と解析、候補版の照合はこの計測に含まない。 [先行取得記録](evidence/history-192-priority-batch.json) · [抽出処理](jplaw/history_crossrefs.py)
+
+### 廃止・失効の境界と履歴一覧の施行ラベル
+
+全9,585法令の履歴一覧には廃止・失効等を表す `Repeal` 版が612件ある。基準日には廃止・失効版が選択される一方、履歴一覧に `CurrentEnforced` と表示された旧版を持つ4省令を抽出した。4省令とも、e-Govの時点指定APIは境界前日に直前の施行版を返し、当日と基準日には廃止・失効版を返した。12応答のメタデータは履歴一覧と一致し、廃止・失効版XMLにも3〜18条の本則条項が存在した。従来の履歴本文候補だけだと、境界当日以降の8照会でAPIが返した版を候補に含めなかった。 [時点指定の実測と原XMLパス](evidence/history-cessation-boundaries.json)
+
+明示番号による履歴参照では、本文候補と同日かそれより後の廃止日が照会日までに記録されている場合、`cessation-context-unresolved` を記録する。廃止日が不明な場合も、施行日の情報で後の事象と判別できないときは保留する。本文候補の構造上の対象位置、廃止等の種別、`remain_in_force` の値を保存する。個別事案への経過措置の適用は未検証。 [履歴参照の照合処理](jplaw/history_crossrefs.py)
+
+この4省令のうち本文が未保存だった3省令の7版を版ID指定で取得した。独立XML解析で全7版に差異はなかった。給与法の時点別再現で保存した1版と合わせ、未保存は42,111版になった。再現は `python -m jplaw.history_text --replay-manifest evidence/history-cessation-predecessors.json --output data/history-cessation-replay.json` と `make history-cessation-audit`。 [取得記録](evidence/history-cessation-predecessors.json) · [独立XML監査](evidence/history-cessation-predecessors-audit.json) · [残件台帳のハッシュ](evidence/history-coverage-after-cessation.json)
+
 ## 追加履歴版の構造監査
 
 取得記録にある172版すべてについて、展開したXMLのハッシュを検証し、本番パーサーと独立したExpatパーサーで照合した。XML要素1,659,368件、条項・構造ノード414,299件、文358,967件を確認し、要素数、パス、番号、削除・非表示・引用フラグおよび本文の差異は0件だった。取得ハッシュの改変を拒否するケースを含め、統合テスト16件が通過した。未取得の履歴版と、法的な参照先・適用範囲の検証はこの監査の範囲外。
@@ -1136,7 +1148,9 @@ Leanは整数商と剰余を照合してから金額を返す。切捨て後の�
 
 第4項の残差は、平成20年法律第95号附則第6条による第二条の三から第二条の四への改番と第三号から第六号への繰下げ、平成26年法律第107号附則第4条による第六号から第五号への繰上げで解消した。公布文からの改文を旧e-Gov保存版4件、公式APIの2版、一括XMLの1版と照合し、7件すべてで本文が一致した。本文の一致と置換を確認するLean証明7件の公理依存はゼロだった。2009年4月1日の施行日は衆議院議院運営委員会の記録に基づく。施行期日政令原本と経過措置の個別適用は未照合。 [時点別再現](evidence/supplement-salary-renumbering.json) · [証明マニフェスト](evidence/supplement-salary-renumbering-certificates.json) · [衆議院の記録](https://kokkai.ndl.go.jp/txt/117104024X02320090331/14)
 
-全11,218件のうち1,673件を公布文と照合した。内訳は先行条項を欠く1,475件、条項数が足りても公布時の対象が異なる127件、公布時の条項番号が全て見える71件。残る9,545件のうち、合成本で先行条項が不足する233件を改正法令番号別に記録した。7改正法の12件を別実装で原XMLと公布HTMLから再計算し、条・項の順序と分類が全件一致した。12件は各表示状態から選んだ照合標本で、母集団の誤り率は推定していない。 [照合済み範囲と保留台帳](evidence/counted-supplement-publication-coverage.json) · [独立照合](evidence/supplement-window-crosscheck.json)
+改正法令番号の属性がない3,566件はすべて合成本の先頭の附則にあり、2,589件に抄録の明示があった。昭和32年法律第166号の制定附則第7条「前五条」は第2〜6条を指す。該当するe-Govの2版を照合し、第7条の文言が公布文と一致し、第2・4・5条が表示から省略されていることを確認した。原XMLと公布文からの番号の比較をLeanで再検査した。 [原XMLとの照合](evidence/counted-supplement-unnumbered-nuclear.json) · [証明マニフェスト](evidence/counted-supplement-unnumbered-nuclear-certificates.json) · [衆議院掲載の制定本文](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02619570610166.htm#DA00393)
+
+全11,218件のうち1,675件を公布文と照合した。内訳は先行条項を欠く1,477件、条項数が足りても公布時の対象が異なる127件、公布時の条項番号が全て見える71件。残る9,543件のうち、合成本で先行条項が不足する231件を記録した。7改正法の12件を別実装で原XMLと公布HTMLから再計算し、条・項の順序と分類が全件一致した。12件は各表示状態から選んだ照合標本で、母集団の誤り率は推定していない。 [照合済み範囲と保留台帳](evidence/counted-supplement-publication-coverage.json) · [独立照合](evidence/supplement-window-crosscheck.json)
 
 `make counted-supplement-audit` は先行する全件参照行を検証し、附則監査のJSON Linesと公布文との照合を再現する。附則原XMLの走査は並行実行下で390.19秒、最大RSS315,772 KiBだった。既に附則監査のJSON Linesがある場合は `make counted-supplement-publication-audit` で公布文との比較から再実行できる。 [実行コマンド](Makefile)
 
@@ -1144,7 +1158,7 @@ Leanは整数商と剰余を照合してから金額を返す。切捨て後の�
 
 地方税法附則第9条の5と第17条の2にある読替表について、26版の156セルを上欄が指定する本則に結び付けた。104セルは上欄に対象条項が明記され、52セルは罫線の開いた連接から上欄を特定した。指定された延べ364項の全てで、各版の本則に中欄の字句が1箇所見つかった。異なる8種類の原文上の位置を、Leanで公理依存ゼロで再検査した。読替前の字句の所在を示す照合であり、個別事案での読替の適用は未検証。 [原XMLとの対応](evidence/local-tax-substitution-table.json) · [証明書](evidence/local-tax-substitution-table-certificates.json)
 
-この156件を公布文と照合した1,673件とは別に記録した。いずれの照合も未実施の9,389件には、表示上の先行条項が不足する233件と、引用元の条項範囲を特定していない330件が含まれる。 [引用元の照合状況](evidence/counted-supplement-publication-coverage.json)
+この156件を公布文と照合した1,675件とは別に記録した。いずれの照合も未実施の9,387件には、表示上の先行条項が不足する231件と、引用元の条項範囲を特定していない330件が含まれる。 [引用元の照合状況](evidence/counted-supplement-publication-coverage.json)
 
 ### 令和8年民法改正に連動する施行日
 
@@ -1208,4 +1222,16 @@ python -m jplaw.local_citation_triage --per-stratum 3 \
   --baseline evidence/citation-probability-evaluation.json \
   --model "$JPLAW_CITATION_MODEL" --runner "$JPLAW_LLAMA_SERVER" \
   --cache data/local-citation-pilot-attempts.json --output data/local-citation-pilot-evaluation.json
+```
+
+## ローカルLLMによる同一条の義務・禁止の予備評価
+
+独立に注釈した同一条の12組について、対象条の原XML全文と候補の行番号を同じローカルモデルに与えた。注釈を入力に含めず、明示の例外・優先、対象や手続時点の違い、保留の3分類を出力させた。原文引用は指定行の4〜40字と一意に一致する場合に採点した。保留は3件、根拠の位置または長さが不適格だったものは4件、指定行に引用がなかったものは3件。原文内の位置を確認できた非保留の仮説は2件で、そのうち独立注釈と分類が一致したのは1件だった。いずれの引用も独立注釈の根拠範囲との重なりはなかった。不適格を不一致として全体では2/12件、全件を保留とする比較基準では7/12件。CPU2スレッドで計371.45秒。引用が法的な関係を立証するかは未評価で、実運用の判断にはこの仮説を使っていない。 [応答とモデル設定](evidence/local-opposition-pilot-attempts.json) · [原文照合と採点](evidence/local-opposition-pilot-evaluation.json)
+
+`make local-opposition-pilot-audit` が保存済み応答を元の条文と照合する。推論を再実行する場合は参照候補の実験と同じモデル・実行ファイルを使い、サーバーのポートを18093、コンテキスト長を4096に設定する。
+
+```bash
+python -m jplaw.local_opposition_triage \
+  --model "$JPLAW_CITATION_MODEL" --runner "$JPLAW_LLAMA_SERVER" \
+  --cache data/local-opposition-pilot-attempts.json --output data/local-opposition-pilot-evaluation.json
 ```

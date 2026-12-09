@@ -8,7 +8,7 @@ from pathlib import Path
 import sqlite3
 
 from .cite import EDITION_CUE, LAW_ONLY, Edition, Titles, citations, normalized_law_number
-from .history_lookup import date_candidates
+from .history_lookup import cessation_at, date_candidates
 from .history_refs import CONTEXT_CUE
 from .history_text import manifest_checksums, read_history_body
 from .index import parse
@@ -32,8 +32,10 @@ def evaluate(db, root, manifests):
         return {entry["law_revision_id"]: entry for entry in data["revisions"]}
 
     @lru_cache(maxsize=2048)
-    def candidates(law, day):
-        return date_candidates(list(history(law).values()), day)["latest_dated_candidates"]
+    def dated_context(law, day):
+        catalog = tuple(history(law).values())
+        candidates = date_candidates(catalog, day)["latest_dated_candidates"]
+        return candidates, cessation_at(catalog, day, candidates)
 
     @lru_cache(maxsize=12)
     def edition(revision):
@@ -77,7 +79,10 @@ def evaluate(db, root, manifests):
         day = metadata.get("amendment_enforcement_date")
         dated = day and metadata.get("current_revision_status") in {"CurrentEnforced", "PreviousEnforced"}
         for _, source_path, _, scope, _, _, _, active, quoted, text in sentences:
-            if not active or quoted or scope != "/Law[1]/LawBody[1]/MainProvision[1]":
+            # The accepted law number must be a substring of the source. With no
+            # title aliases, the grammar can only obtain it from the explicit law group.
+            if (not active or quoted or scope != "/Law[1]/LawBody[1]/MainProvision[1]"
+                    or not LAW_ONLY.search(text)):
                 continue
             for citation in citations(text, titles):
                 if not LAW_ONLY.fullmatch(citation.law) or not citation.article or citation.relative or citation.supplement:
@@ -86,6 +91,7 @@ def evaluate(db, root, manifests):
                 if law_ids == [source_law]:
                     continue
                 address = [citation.article, citation.paragraph, citation.item]
+                events = []
                 if len(law_ids) != 1:
                     choices, state = [], "law-ambiguous" if law_ids else "law-unavailable"
                 elif citation.inherited or EDITION_CUE.search(text) or CONTEXT_CUE.search(text):
@@ -95,12 +101,16 @@ def evaluate(db, root, manifests):
                 elif not dated:
                     choices, state = [], "source-date-unverified"
                 else:
-                    choices = [target(r, address) for r in candidates(law_ids[0], date.fromisoformat(day))]
+                    candidates, events = dated_context(law_ids[0], date.fromisoformat(day))
+                    choices = [target(r, address) for r in candidates]
                     state = "edition-candidates" if choices else "edition-unavailable"
-                rows.append({"revision": revision, "source_sha256": checksum, "path": source_path,
-                             "asof": day, "quote": citation.quote, "span": list((citation.start, citation.end)),
-                             "law_candidates": law_ids, "address": address, "targets": choices,
-                             "status": state, "legal_applicability": "unverified"})
+                row = {"revision": revision, "source_sha256": checksum, "path": source_path,
+                       "asof": day, "quote": citation.quote, "span": list((citation.start, citation.end)),
+                       "law_candidates": law_ids, "address": address, "targets": choices,
+                       "status": state, "legal_applicability": "unverified"}
+                if events:
+                    row.update(status="cessation-context-unresolved", cessation_events=events)
+                rows.append(row)
     return {"revisions": len(expected), "statuses": dict(Counter(row["status"] for row in rows)),
             "edition_results": dict(Counter(target["status"] for row in rows for target in row["targets"])),
             "references": rows}
@@ -123,6 +133,8 @@ def compare_reports(before, after):
         for field in ("address", "asof", "law_candidates", "status", "legal_applicability"):
             if old[field] != new[field]:
                 raise ValueError(f"Citation context changed ({field}): {key}")
+        if old.get("cessation_events") != new.get("cessation_events"):
+            raise ValueError(f"Citation cessation context changed: {key}")
         old_states = {target["revision"]: target["status"] for target in old["targets"]}
         new_states = {target["revision"]: target["status"] for target in new["targets"]}
         if (old_states.keys() != new_states.keys() or len(old_states) != len(old["targets"])

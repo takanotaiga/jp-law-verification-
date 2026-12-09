@@ -25,7 +25,7 @@ ASOF ?= 2026-12-08
 .PHONY: currency-rule-census citation-probability-audit counted-reference-witness-audit counted-reference-index-audit counted-source-review-audit
 .PHONY: counted-supplement-audit counted-supplement-publication-audit counted-meti-ordinances-audit numbered-appendix-audit okinawa-hotel-appendix-audit semantic-relation-audit local-citation-pilot-audit water-meter-history-audit
 .PHONY: adult-guardianship-phased-audit
-.PHONY: history-backlog-audit
+.PHONY: history-backlog-audit history-backlog-source-scan history-cessation-audit local-opposition-pilot-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -82,6 +82,15 @@ history-backlog-audit:
 	$(PYTHON) -m jplaw.history_candidate_proof --verify $(HISTORY_BACKLOG_MANIFESTS) \
 		--baseline evidence/historical-cross-references.json --report evidence/history-backlog-target-changes.json \
 		--lean-output evidence/cases/HistoricalBacklogTargets.lean --output evidence/history-backlog-certificates.json
+
+history-backlog-source-scan:
+	$(PYTHON) -m jplaw.history_crossrefs $(HISTORY_BACKLOG_MANIFESTS) \
+		--output data/history-backlog-source-crossrefs.json
+
+history-cessation-audit:
+	$(PYTHON) -m jplaw.history_cessation --verify --output evidence/history-cessation-boundaries.json
+	$(PYTHON) -m jplaw.history_audit --verify --manifest evidence/history-cessation-predecessors.json \
+		--output evidence/history-cessation-predecessors-audit.json
 
 history-unqualified-item-audit:
 	lake build
@@ -233,11 +242,16 @@ counted-supplement-publication-audit:
 		--rows data/local-tax-substitution-table.jsonl \
 		--lean-output evidence/cases/LocalTaxSubstitutionTableCertificates.lean \
 		--proof-manifest evidence/local-tax-substitution-table-certificates.json
+	$(PYTHON) -m jplaw.counted_supplement_unnumbered_nuclear --verify \
+		--output evidence/counted-supplement-unnumbered-nuclear.json \
+		--lean-output evidence/cases/CountedSupplementUnnumberedNuclear.lean \
+		--proof-manifest evidence/counted-supplement-unnumbered-nuclear-certificates.json
 	$(PYTHON) -m jplaw.counted_supplement_coverage --verify \
 		--publication evidence/counted-supplement-publication.json \
 		--publication evidence/counted-supplement-1962.json \
 		--publication evidence/counted-supplement-article-publication.json \
 		--publication evidence/counted-supplement-paragraph-publication.json \
+		--publication evidence/counted-supplement-unnumbered-nuclear.json \
 		--context-review evidence/local-tax-substitution-table.json \
 		--publication-rows data/counted-supplement-article-publication.jsonl \
 		--publication-rows data/counted-supplement-paragraph-publication.jsonl \
@@ -296,6 +310,11 @@ local-citation-pilot-audit:
 		--baseline evidence/citation-probability-evaluation.json \
 		--cache evidence/local-citation-pilot-attempts.json \
 		--output evidence/local-citation-pilot-evaluation.json
+
+local-opposition-pilot-audit:
+	$(PYTHON) -m jplaw.local_opposition_triage --verify \
+		--cache evidence/local-opposition-pilot-attempts.json \
+		--output evidence/local-opposition-pilot-evaluation.json
 
 real-property-audit:
 	lake build

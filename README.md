@@ -46,6 +46,8 @@ For interrupted `history_text --all` runs, repeat the command with the same `--o
 
 `make history-backlog-audit` replays 809 independently checked acquisitions and the historical candidate analysis. The audit identifies the three candidate bodies still missing from the fixed set of 2,814 citation and edition pairs. `history_coverage --missing-revisions` can export a revision-by-revision JSONL ledger from the current cache. [Evidence and reproduction](GOALS.md#履歴参照の候補版を全件照合)
 
+`make history-cessation-audit` compares e-Gov history labels with the date-specific responses around four repeal and expiration boundaries. Historical references that meet a reported cessation boundary retain their structural candidates and are flagged for temporal review. [Evidence and reproduction](GOALS.md#廃止失効の境界と履歴一覧の施行ラベル)
+
 `make archival-citation-audit` restores missing Gazette images and e-Gov XML from official endpoints, validates their hashes, and replays seven certificates for terminology shared by the current citations and the transcribed provisions. It also checks three Gazette transition sentences against the archived e-Gov XML. The scan-to-text step depends on manual transcription. Each excerpt includes image coordinates for review. [Audit report](evidence/historical-gazette-citations.json) · [Reproduction and limitations](GOALS.md#現行省令から参照される明治期3省令の官報本文)
 
 `make postal-enactment-audit` replays scoped substitutions in Article 2 of the Postal Correspondence Act from the House enactment texts. It compares each reconstructed unit with a later archived e-Gov edition and checks the Lean certificates for four older citations and three changed units. The [enactment inventory](evidence/historical-enactment-inventory.json) records publication acquisition separately from reconstruction coverage. [Reproduction and limitations](GOALS.md#制定法律の所在調査と信書便法第2条の復元)
@@ -144,7 +146,7 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make counted-reference-index-audit counted-source-review-audit` replays the resolver for numbered relative ranges on the complete pinned index, including references that follow closed explanatory parentheses. It checks results against raw XML, verifies Lean certificates for same-parent positions, and reviews the shortage queue against promulgated or archived text. The command writes the full reference rows and generated proof modules under `data/`. [Results and reproduction](GOALS.md#数詞付き相対参照の実装と全件再検証)
 
-`make counted-supplement-audit` classifies every withheld numbered relative reference in supplementary provisions. Run the counted-reference index audit first to build its input receipt. The publication replays compare 1,673 occurrences with the original text, including 127 cases with enough visible siblings whose numbering differs from the original targets. With a saved supplement receipt, `make counted-supplement-publication-audit` starts from the source comparison. [Supplement evidence](GOALS.md#附則の相対参照と公布時の条項)
+`make counted-supplement-audit` classifies every withheld numbered relative reference in supplementary provisions. Run the counted-reference index audit first to build its input receipt. The publication replays compare 1,675 occurrences with the original text, including 127 cases with enough visible siblings whose numbering differs from the original targets. With a saved supplement receipt, `make counted-supplement-publication-audit` starts from the source comparison. [Supplement evidence](GOALS.md#附則の相対参照と公布時の条項)
 
 `make adult-guardianship-phased-audit` replays the publication-day delegation, linked commencement branches, and consumer-contract transition in the 2026 Civil Code package. The proofs use a designated general commencement day as an input. [Evidence and reproduction](GOALS.md#令和8年民法改正に連動する施行日)
 
@@ -159,6 +161,8 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 `make semantic-relation-audit` screens in-force provisions for same-article wording that suggests an obligation and a prohibition of the same act. It replays two source-bound scope decisions and checks fractional input gaps in the sprinkler testing schedule against the published amendment documents. Poppler extracts the aviation and fire-prevention publications. [Scope and numerical checks](GOALS.md#同一条の義務禁止と数値境界)
 
 `make local-citation-pilot-audit` scores the recorded local model responses against the prior annotated citation sample. The offline replay checks each suggested span against its source sentence. [Pilot and local inference setup](GOALS.md#ローカルllmによる参照候補の予備評価)
+
+`make local-opposition-pilot-audit` scores the local model against a separately annotated sample of 12 obligation and prohibition pairs. It checks quoted source spans and reports the all-abstain baseline. [Results and inference setup](GOALS.md#ローカルllmによる同一条の義務禁止の予備評価)
 
 `make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 53 reconstructed and 8 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 

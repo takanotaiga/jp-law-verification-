@@ -1,0 +1,170 @@
+{
+  "agreement_including_rejections_as_misses": {
+    "matched": 2,
+    "total": 12
+  },
+  "always_unresolved_agreement": {
+    "matched": 7,
+    "total": 12
+  },
+  "cases": 12,
+  "inference_cache_sha256": "4dff60686ab929d0d136ae6c5ab1802e0bdfa93fd4f9bed30c5d573eb8cc2860",
+  "limitations": [
+    "article-only wording and one independent annotator supply a narrow reference",
+    "exact substrings verify textual anchoring; semantic relevance of each quotation remains unreviewed",
+    "classification suggests review categories and does not establish a legal conflict or an interpretation",
+    "this small frozen sample does not support corpus-wide performance estimates"
+  ],
+  "nonabstained_grounded_hypotheses": {
+    "matched": 1,
+    "total": 2
+  },
+  "nonabstained_quotes_overlapping_reference_anchor": {
+    "overlaps": 0,
+    "total": 2
+  },
+  "outcomes": {
+    "0715d0178c7799ef04f5df16ac850d1fd2c2f313632453b9e4428e94fb35be58": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[4]",
+      "raw_decision": "distinct",
+      "reference_class": "express",
+      "revision": "324AC0000000195_20250601_504AC0000000068",
+      "source_sha256": "6a3102b09c4b7363256cc7f8345bba830db15c32128ae29a5fbbc068926dcde1",
+      "status": "invalid-evidence-bounds"
+    },
+    "0d5aeecd2d171f2d263f604733f5578347a38b40c0c6967f6e2c340c31832f14": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[2]",
+      "raw_decision": "distinct",
+      "reference_class": "unresolved",
+      "revision": "339M50000800053_20260401_508M60000800014",
+      "source_sha256": "8abcb0d618c19451c6cf13b02539c1f2349a273248fa25fa61aa43186a361aef",
+      "status": "invalid-evidence-bounds"
+    },
+    "149eb1625dad72678e57b3842bd59ea5d641ae2c1786e135cd98d248d3fd432a": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Article[17]",
+      "raw_decision": "distinct",
+      "reference_class": "unresolved",
+      "revision": "324AC0000000121_20250601_504AC0000000068",
+      "source_sha256": "0d4bb5bf39365ffd6984b4603e4bcc2c2ab65bad80c3daefc1e3048a2b8614e5",
+      "status": "quote-absent-from-cited-line"
+    },
+    "155f56ae88306434d19c6f7572cc7939f45b0852638d2f73df4313244b7c559e": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[16]/Article[32]",
+      "raw_decision": "distinct",
+      "reference_class": "unresolved",
+      "revision": "322M40000800023_20261001_508M60000800082",
+      "source_sha256": "42c8888a9524b4fca1ff4cb8670c1cd80b2694ec3f6dd044f5f011e5fa2ed959",
+      "status": "invalid-evidence-bounds"
+    },
+    "189a5a0e74ed36caa27ad60ec91396ee1118e8833212199395ee848133be4ba3": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[9]",
+      "decision": "unresolved",
+      "reference_class": "distinct",
+      "revision": "331AC0000000007_20260723_508AC0000000065",
+      "source_sha256": "b382a248783c26eaf82ba26795b238d944371886e90f3022383b6c19e989d46e",
+      "status": "abstained"
+    },
+    "2730c8fb1b5661f68e7162004d907a92020bfeb39440e6a234198021dbddff42": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]",
+      "raw_decision": "distinct",
+      "reference_class": "express",
+      "revision": "416M60000100062_20200901_502M60000100155",
+      "source_sha256": "305f16dcdfb49cf01f4d591fb8ee7be2185c40bfa790028707fe5535948b3626",
+      "status": "invalid-evidence-bounds"
+    },
+    "2a93757f6713edba921b815cb608fa471fec566e91de860c67a9d7b92f12f772": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[11]/Section[3]/Subsection[3]/Article[2]",
+      "decision": "distinct",
+      "evidence": {
+        "line": 2,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[11]/Section[3]/Subsection[3]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "quote": "この場合において、登録に関して必要な手続は、国土交通省令で定める。",
+        "span": [
+          0,
+          33
+        ]
+      },
+      "reference_anchor_overlap": false,
+      "reference_class": "unresolved",
+      "revision": "327AC0000000231_20251201_507AC0000000055",
+      "source_sha256": "180243f2ce2d3be5a5ae4fe70d5f86abf392043f2509fa0ad27288119fbb574e",
+      "status": "grounded-hypothesis"
+    },
+    "3266a4d15a515efac3ab021701c3fe8cee46d21054829b03d8f5ea55de8a857e": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Section[1]/Article[2]",
+      "raw_decision": "distinct",
+      "reference_class": "unresolved",
+      "revision": "322AC0000000100_20260513_507AC0000000032",
+      "source_sha256": "f003293e75fc359614777dd8f938735ff2141cbfe6b438fad4672a142ba9c475",
+      "status": "quote-absent-from-cited-line"
+    },
+    "369377f136c66830792375edd6928c176482faaca4769f92adb4e3a5a7face7e": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]",
+      "decision": "unresolved",
+      "reference_class": "distinct",
+      "revision": "352AC0000000084_20200401_429AC0000000045",
+      "source_sha256": "fb66e3cd950995ba806045b37cb930e1e879bccfa7022796d8900888264f3eee",
+      "status": "abstained"
+    },
+    "41b09fbfa5ed21508c839f3520fb876c101bdb248fff8b4d4bcea94c99c3f5ea": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[26]",
+      "decision": "distinct",
+      "evidence": {
+        "line": 1,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[26]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "第百六十一条第七項において準用する第百九条に規定する場合のほか",
+        "span": [
+          7,
+          38
+        ]
+      },
+      "reference_anchor_overlap": false,
+      "reference_class": "distinct",
+      "revision": "354AC0000000004_20260521_505AC0000000053",
+      "source_sha256": "de9a39db92da13f6cb547798eb0e58083713e84c3038c6e2207177aef2ddd652",
+      "status": "grounded-hypothesis"
+    },
+    "452bdb99b337c8be0620c6da6267403a420d496fbf17427260a13b66be927280": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[51]",
+      "decision": "unresolved",
+      "reference_class": "unresolved",
+      "revision": "326M50000800091_20261001_508M60000800082",
+      "source_sha256": "de1860b1ef89976f7b3e60057ee1517d0979bbd8d45890bbf12541f35a765f5d",
+      "status": "abstained"
+    },
+    "4a89cb426baacc9230eb6eca5ac426ee910bee25e1b5e06872e08214f5496487": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[2]",
+      "raw_decision": "distinct",
+      "reference_class": "unresolved",
+      "revision": "326AC0000000149_20260214_507AC0000000032",
+      "source_sha256": "92bc911b702285f72bc87e6dc584247c0f3d4c2ba238d0d8c8b287087d66a5f7",
+      "status": "quote-absent-from-cited-line"
+    }
+  },
+  "reference_by_model": {
+    "distinct": {
+      "distinct": 1,
+      "unresolved": 2
+    },
+    "express": {
+      "rejected": 2
+    },
+    "unresolved": {
+      "distinct": 1,
+      "rejected": 5,
+      "unresolved": 1
+    }
+  },
+  "sample_sha256": "da018b56d7bc3c9da2e2171a79d9cffae677db95a482c674c10de3cd7a29ab38",
+  "status": "unverified-local-model-triage",
+  "status_counts": {
+    "abstained": 3,
+    "grounded-hypothesis": 2,
+    "invalid-evidence-bounds": 4,
+    "quote-absent-from-cited-line": 3
+  },
+  "token_counts": {
+    "completion_tokens": 460,
+    "prompt_tokens": 10285
+  }
+}

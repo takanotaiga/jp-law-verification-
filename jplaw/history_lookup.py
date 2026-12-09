@@ -82,6 +82,29 @@ def date_candidates(rows, target_date):
     }
 
 
+def cessation_at(history, day, text_candidates):
+    """Retain reported end events that may affect the selected dated text."""
+    selected = set(text_candidates)
+    lower_bound = max((row["amendment_enforcement_date"] for row in history
+                       if row["law_revision_id"] in selected), default="")
+    upper_bound = day.isoformat()
+    results = []
+    for row in history:
+        if row["current_revision_status"] != "Repeal":
+            continue
+        boundary = row.get("repeal_date")
+        enforcement = row.get("amendment_enforcement_date")
+        # If the repeal date or both labels are unavailable, retain the uncertainty.
+        if boundary and not lower_bound <= boundary <= upper_bound:
+            continue
+        if not boundary and enforcement and enforcement > upper_bound:
+            continue
+        results.append({"revision": row["law_revision_id"], "repeal_date": boundary,
+                        "amendment_enforcement_date": enforcement, "repeal_status": row.get("repeal_status"),
+                        "remain_in_force": row.get("remain_in_force")})
+    return results
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, default=Path("data"))
@@ -108,9 +131,15 @@ def main():
         parser.error("Every revision must belong to the supplied law")
     with sqlite3.connect(args.db.resolve().as_uri() + "?mode=ro", uri=True) as db:
         rows = lookup(db, args.data, args.law, args.article, args.paragraph, args.item, editions)
+    dated = []
+    for day in args.asof:
+        details = date_candidates(rows, day)
+        events = cessation_at(rows, day, details["latest_dated_candidates"])
+        if events:
+            details["cessation_events"] = events
+        dated.append(details)
     report = {"law": args.law, "address": [args.article, args.paragraph, args.item],
-              "date_candidates": [date_candidates(rows, day) for day in args.asof],
-              "editions": rows}
+              "date_candidates": dated, "editions": rows}
     write_atomic(args.output, json_bytes(report))
 
 

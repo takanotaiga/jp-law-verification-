@@ -1,0 +1,538 @@
+{
+  "asof": "2026-12-08",
+  "history_catalog_sha256": "c21ba6d91809fc44029924d0b712d832221f8d74fd1942ed9b5981cd50df7439",
+  "history_repeal_rows": 612,
+  "inventory_and_current_enforced_label_counts": [
+    {
+      "catalog_has_dated_current_enforced": true,
+      "count": 8995,
+      "inventory_status": "CurrentEnforced"
+    },
+    {
+      "catalog_has_dated_current_enforced": false,
+      "count": 1,
+      "inventory_status": "PreviousEnforced"
+    },
+    {
+      "catalog_has_dated_current_enforced": true,
+      "count": 2,
+      "inventory_status": "PreviousEnforced"
+    },
+    {
+      "catalog_has_dated_current_enforced": false,
+      "count": 557,
+      "inventory_status": "Repeal"
+    },
+    {
+      "catalog_has_dated_current_enforced": true,
+      "count": 4,
+      "inventory_status": "Repeal"
+    },
+    {
+      "catalog_has_dated_current_enforced": false,
+      "count": 26,
+      "inventory_status": "UnEnforced"
+    }
+  ],
+  "laws": 9585,
+  "laws_with_repeal_selection_and_current_enforced_label": [
+    {
+      "catalog_current_enforced_revisions": [
+        "424M60000040014_20161001_428M60000040068"
+      ],
+      "history_sha256": "3677f0fec35ee82ffb0ee24f735eaee8a220337a7649ee1ac2f60fb8e9463242",
+      "inventory_repeal_revision": "424M60000040014_20260918_508M60000042005",
+      "law": "424M60000040014",
+      "observations": [
+        {
+          "catalog_labels_agree": true,
+          "cessation_events": [],
+          "date": "2026-09-17",
+          "dated_text_candidates": [
+            "424M60000040014_20231001_505M60000040052"
+          ],
+          "labels": {
+            "amendment_enforcement_date": "2023-10-01",
+            "current_revision_status": "PreviousEnforced",
+            "remain_in_force": false,
+            "repeal_date": null,
+            "repeal_status": "None"
+          },
+          "ordinary_article_paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[15]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[16]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[17]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[18]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[9]"
+          ],
+          "response_is_dated_text_candidate": true,
+          "response_sha256": "946310d488d8a56542595db2dc5ad274e927b68d5962b3bdbc001754051d5112",
+          "revision": "424M60000040014_20231001_505M60000040052",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/424M60000040014?asof=2026-09-17&response_format=xml",
+          "xml_sentences": 91
+        },
+        {
+          "catalog_labels_agree": true,
+          "cessation_events": [
+            {
+              "amendment_enforcement_date": "2026-09-18",
+              "remain_in_force": false,
+              "repeal_date": "2026-09-18",
+              "repeal_status": "Repeal",
+              "revision": "424M60000040014_20260918_508M60000042005"
+            }
+          ],
+          "date": "2026-09-18",
+          "dated_text_candidates": [
+            "424M60000040014_20231001_505M60000040052"
+          ],
+          "labels": {
+            "amendment_enforcement_date": "2026-09-18",
+            "current_revision_status": "Repeal",
+            "remain_in_force": false,
+            "repeal_date": "2026-09-18",
+            "repeal_status": "Repeal"
+          },
+          "ordinary_article_paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[15]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[16]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[17]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[18]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[9]"
+          ],
+          "response_is_dated_text_candidate": false,
+          "response_sha256": "13a7cc4c1d71a83ddf3c8c94f538ae2b7de9662416b7dd86fd032b2d4289076e",
+          "revision": "424M60000040014_20260918_508M60000042005",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/424M60000040014?asof=2026-09-18&response_format=xml",
+          "xml_sentences": 94
+        },
+        {
+          "catalog_labels_agree": true,
+          "cessation_events": [
+            {
+              "amendment_enforcement_date": "2026-09-18",
+              "remain_in_force": false,
+              "repeal_date": "2026-09-18",
+              "repeal_status": "Repeal",
+              "revision": "424M60000040014_20260918_508M60000042005"
+            }
+          ],
+          "date": "2026-12-08",
+          "dated_text_candidates": [
+            "424M60000040014_20231001_505M60000040052"
+          ],
+          "labels": {
+            "amendment_enforcement_date": "2026-09-18",
+            "current_revision_status": "Repeal",
+            "remain_in_force": false,
+            "repeal_date": "2026-09-18",
+            "repeal_status": "Repeal"
+          },
+          "ordinary_article_paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[15]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[16]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[17]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[18]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[9]"
+          ],
+          "response_is_dated_text_candidate": false,
+          "response_sha256": "13a7cc4c1d71a83ddf3c8c94f538ae2b7de9662416b7dd86fd032b2d4289076e",
+          "revision": "424M60000040014_20260918_508M60000042005",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/424M60000040014?asof=2026-12-08&response_format=xml",
+          "xml_sentences": 94
+        }
+      ],
+      "pre_cessation_candidates": [
+        "424M60000040014_20231001_505M60000040052"
+      ]
+    },
+    {
+      "catalog_current_enforced_revisions": [
+        "424M60000040015_20210331_503M60000040007"
+      ],
+      "history_sha256": "330d99305172e2a5cb6863c256194d6c88b7a72a22acf75fd76977450e709fb1",
+      "inventory_repeal_revision": "424M60000040015_20260918_508M60000042006",
+      "law": "424M60000040015",
+      "observations": [
+        {
+          "catalog_labels_agree": true,
+          "cessation_events": [],
+          "date": "2026-09-17",
+          "dated_text_candidates": [
+            "424M60000040015_20220331_502M60000040003"
+          ],
+          "labels": {
+            "amendment_enforcement_date": "2022-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "remain_in_force": false,
+            "repeal_date": null,
+            "repeal_status": "None"
+          },
+          "ordinary_article_paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[9]"
+          ],
+          "response_is_dated_text_candidate": true,
+          "response_sha256": "cc18136d979b175e5af90db0e9233b90467dc57f6a0f3f0053a70a76672ade5f",
+          "revision": "424M60000040015_20220331_502M60000040003",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/424M60000040015?asof=2026-09-17&response_format=xml",
+          "xml_sentences": 62
+        },
+        {
+          "catalog_labels_agree": true,
+          "cessation_events": [
+            {
+              "amendment_enforcement_date": "2026-09-18",
+              "remain_in_force": false,
+              "repeal_date": "2026-09-18",
+              "repeal_status": "Repeal",
+              "revision": "424M60000040015_20260918_508M60000042006"
+            }
+          ],
+          "date": "2026-09-18",
+          "dated_text_candidates": [
+            "424M60000040015_20220331_502M60000040003"
+          ],
+          "labels": {
+            "amendment_enforcement_date": "2026-09-18",
+            "current_revision_status": "Repeal",
+            "remain_in_force": false,
+            "repeal_date": "2026-09-18",
+            "repeal_status": "Repeal"
+          },
+          "ordinary_article_paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[9]"
+          ],
+          "response_is_dated_text_candidate": false,
+          "response_sha256": "6931fc28c996b543274d0236a91399df85e3d8551ee733548b94f73e21b410af",
+          "revision": "424M60000040015_20260918_508M60000042006",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/424M60000040015?asof=2026-09-18&response_format=xml",
+          "xml_sentences": 65
+        },
+        {
+          "catalog_labels_agree": true,
+          "cessation_events": [
+            {
+              "amendment_enforcement_date": "2026-09-18",
+              "remain_in_force": false,
+              "repeal_date": "2026-09-18",
+              "repeal_status": "Repeal",
+              "revision": "424M60000040015_20260918_508M60000042006"
+            }
+          ],
+          "date": "2026-12-08",
+          "dated_text_candidates": [
+            "424M60000040015_20220331_502M60000040003"
+          ],
+          "labels": {
+            "amendment_enforcement_date": "2026-09-18",
+            "current_revision_status": "Repeal",
+            "remain_in_force": false,
+            "repeal_date": "2026-09-18",
+            "repeal_status": "Repeal"
+          },
+          "ordinary_article_paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[9]"
+          ],
+          "response_is_dated_text_candidate": false,
+          "response_sha256": "6931fc28c996b543274d0236a91399df85e3d8551ee733548b94f73e21b410af",
+          "revision": "424M60000040015_20260918_508M60000042006",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/424M60000040015?asof=2026-12-08&response_format=xml",
+          "xml_sentences": 65
+        }
+      ],
+      "pre_cessation_candidates": [
+        "424M60000040015_20220331_502M60000040003"
+      ]
+    },
+    {
+      "catalog_current_enforced_revisions": [
+        "504M60000400074_20220922_000000000000000"
+      ],
+      "history_sha256": "70cb7ab761faccfe8329c7e254ccaa4a56f9844c33235496b0353d9384b8a5d1",
+      "inventory_repeal_revision": "504M60000400074_20260401_000000000000000",
+      "law": "504M60000400074",
+      "observations": [
+        {
+          "catalog_labels_agree": true,
+          "cessation_events": [],
+          "date": "2026-03-31",
+          "dated_text_candidates": [
+            "504M60000400074_20220922_000000000000000"
+          ],
+          "labels": {
+            "amendment_enforcement_date": "2022-09-22",
+            "current_revision_status": "CurrentEnforced",
+            "remain_in_force": false,
+            "repeal_date": null,
+            "repeal_status": "None"
+          },
+          "ordinary_article_paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]"
+          ],
+          "response_is_dated_text_candidate": true,
+          "response_sha256": "18b9d9928bf1b8d5bf2c76a3c8bf87d6ae217be321f019669c6a476dddafcc5d",
+          "revision": "504M60000400074_20220922_000000000000000",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/504M60000400074?asof=2026-03-31&response_format=xml",
+          "xml_sentences": 16
+        },
+        {
+          "catalog_labels_agree": true,
+          "cessation_events": [
+            {
+              "amendment_enforcement_date": "2026-04-01",
+              "remain_in_force": false,
+              "repeal_date": "2026-04-01",
+              "repeal_status": "Expire",
+              "revision": "504M60000400074_20260401_000000000000000"
+            }
+          ],
+          "date": "2026-04-01",
+          "dated_text_candidates": [
+            "504M60000400074_20220922_000000000000000"
+          ],
+          "labels": {
+            "amendment_enforcement_date": "2026-04-01",
+            "current_revision_status": "Repeal",
+            "remain_in_force": false,
+            "repeal_date": "2026-04-01",
+            "repeal_status": "Expire"
+          },
+          "ordinary_article_paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]"
+          ],
+          "response_is_dated_text_candidate": false,
+          "response_sha256": "8ea5f3e0fd7bdbf37ec1207d4b44b8948f31c7263250a561ba319f94c61636df",
+          "revision": "504M60000400074_20260401_000000000000000",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/504M60000400074?asof=2026-04-01&response_format=xml",
+          "xml_sentences": 16
+        },
+        {
+          "catalog_labels_agree": true,
+          "cessation_events": [
+            {
+              "amendment_enforcement_date": "2026-04-01",
+              "remain_in_force": false,
+              "repeal_date": "2026-04-01",
+              "repeal_status": "Expire",
+              "revision": "504M60000400074_20260401_000000000000000"
+            }
+          ],
+          "date": "2026-12-08",
+          "dated_text_candidates": [
+            "504M60000400074_20220922_000000000000000"
+          ],
+          "labels": {
+            "amendment_enforcement_date": "2026-04-01",
+            "current_revision_status": "Repeal",
+            "remain_in_force": false,
+            "repeal_date": "2026-04-01",
+            "repeal_status": "Expire"
+          },
+          "ordinary_article_paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]"
+          ],
+          "response_is_dated_text_candidate": false,
+          "response_sha256": "8ea5f3e0fd7bdbf37ec1207d4b44b8948f31c7263250a561ba319f94c61636df",
+          "revision": "504M60000400074_20260401_000000000000000",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/504M60000400074?asof=2026-12-08&response_format=xml",
+          "xml_sentences": 16
+        }
+      ],
+      "pre_cessation_candidates": [
+        "504M60000400074_20220922_000000000000000"
+      ]
+    },
+    {
+      "catalog_current_enforced_revisions": [
+        "507M60000200033_20250728_000000000000000"
+      ],
+      "history_sha256": "3baa1f83c33e4f3ce61f997a757bed1fbc01a3dc033131d736d972e745ac7619",
+      "inventory_repeal_revision": "507M60000200033_20260701_508M60000200047",
+      "law": "507M60000200033",
+      "observations": [
+        {
+          "catalog_labels_agree": true,
+          "cessation_events": [],
+          "date": "2026-06-30",
+          "dated_text_candidates": [
+            "507M60000200033_20260501_508M60000200020"
+          ],
+          "labels": {
+            "amendment_enforcement_date": "2026-05-01",
+            "current_revision_status": "PreviousEnforced",
+            "remain_in_force": false,
+            "repeal_date": null,
+            "repeal_status": "None"
+          },
+          "ordinary_article_paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]"
+          ],
+          "response_is_dated_text_candidate": true,
+          "response_sha256": "bb67e86502b32894e6031683a99b6e30ce169f8f062489d6289ad9b51883d262",
+          "revision": "507M60000200033_20260501_508M60000200020",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/507M60000200033?asof=2026-06-30&response_format=xml",
+          "xml_sentences": 104
+        },
+        {
+          "catalog_labels_agree": true,
+          "cessation_events": [
+            {
+              "amendment_enforcement_date": "2026-07-01",
+              "remain_in_force": false,
+              "repeal_date": "2026-07-01",
+              "repeal_status": "Repeal",
+              "revision": "507M60000200033_20260701_508M60000200047"
+            }
+          ],
+          "date": "2026-07-01",
+          "dated_text_candidates": [
+            "507M60000200033_20260501_508M60000200020"
+          ],
+          "labels": {
+            "amendment_enforcement_date": "2026-07-01",
+            "current_revision_status": "Repeal",
+            "remain_in_force": false,
+            "repeal_date": "2026-07-01",
+            "repeal_status": "Repeal"
+          },
+          "ordinary_article_paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]"
+          ],
+          "response_is_dated_text_candidate": false,
+          "response_sha256": "f5aebdd7f8219e1ec56c0be76193cbc27e3bf7b10a150ff2b69f5e13e972ee71",
+          "revision": "507M60000200033_20260701_508M60000200047",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/507M60000200033?asof=2026-07-01&response_format=xml",
+          "xml_sentences": 105
+        },
+        {
+          "catalog_labels_agree": true,
+          "cessation_events": [
+            {
+              "amendment_enforcement_date": "2026-07-01",
+              "remain_in_force": false,
+              "repeal_date": "2026-07-01",
+              "repeal_status": "Repeal",
+              "revision": "507M60000200033_20260701_508M60000200047"
+            }
+          ],
+          "date": "2026-12-08",
+          "dated_text_candidates": [
+            "507M60000200033_20260501_508M60000200020"
+          ],
+          "labels": {
+            "amendment_enforcement_date": "2026-07-01",
+            "current_revision_status": "Repeal",
+            "remain_in_force": false,
+            "repeal_date": "2026-07-01",
+            "repeal_status": "Repeal"
+          },
+          "ordinary_article_paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]"
+          ],
+          "response_is_dated_text_candidate": false,
+          "response_sha256": "f5aebdd7f8219e1ec56c0be76193cbc27e3bf7b10a150ff2b69f5e13e972ee71",
+          "revision": "507M60000200033_20260701_508M60000200047",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/507M60000200033?asof=2026-12-08&response_format=xml",
+          "xml_sentences": 105
+        }
+      ],
+      "pre_cessation_candidates": [
+        "507M60000200033_20260501_508M60000200020"
+      ]
+    }
+  ],
+  "legal_applicability": "unverified"
+}
