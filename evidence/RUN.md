@@ -12,6 +12,8 @@ A third acquisition added 2,048 independently audited editions from another 2,04
 
 Across the three acquisition cohorts, 45,755 source spans matched the XML and 30,669 of the 43,013 citation and edition pairs received axiom-free Lean certificates for displayed address presence. The retained history collection now has 59,746 statements in 126 modules. [Chronological certificates](history-national-first-target-certificates.json) · [First spread certificates](history-national-first-spread-target-certificates.json) · [Second spread certificates](history-national-second-spread-target-certificates.json)
 
+A follow-up acquisition saved 1,023 of 1,024 requested target editions. Including eight bodies retrieved in a separate case review, the ledger reached 22,899 saved editions. Independently, a check of 88 editions of the sailors' insurance regulations identified a mismatched ordinance number and traced the same table cell through its 2009 and 2017 Gazette publications. [Target acquisition](history-national-first-target-priority-batch.json) · [Latest national ledger](history-coverage-after-national-first-target-priority.json) · [Sailors' insurance primary sources](history-sailor-insurance-citation.json)
+
 ## Follow-up audits on the same snapshot
 
 | Audit | Observed result | Evidence |

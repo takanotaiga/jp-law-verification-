@@ -50,7 +50,7 @@ def refresh(root, prior, checksums=None, *, witness_nodes=None):
         if checksums is not None and sha256(raw).hexdigest() != checksums[revision]:
             raise ValueError(f"Acquisition hash mismatch: {revision}")
         header, nodes, _ = parse(raw, revision, "api", str(path), {})
-        _, audit_nodes, _ = independent(raw)
+        _, audit_nodes, _ = independent(raw, collect_sentences=False)
         edition = Edition(row[1:] for row in nodes)
         checked = {}
         for ref, position in citations:

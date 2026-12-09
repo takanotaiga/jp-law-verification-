@@ -1,0 +1,3203 @@
+{
+  "baseline_sha256": "a324db291f78c917925758388eb275a56cdaa03e0678495c0cab4b8e46ecee00",
+  "before_2017_amendment": 4,
+  "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "catalogues": {
+    "315M10000100005": {
+      "law_info": {
+        "law_id": "315M10000100005",
+        "law_num": "昭和十五年厚生省令第五号",
+        "law_num_era": "Showa",
+        "law_num_num": "005",
+        "law_num_type": "MinisterialOrdinance",
+        "law_num_year": 15,
+        "law_type": "MinisterialOrdinance",
+        "promulgation_date": "1940-02-27"
+      },
+      "sha256": "c9b1ebdb43e4e2de351dc451b61d394e12d5fcced11ad7cc18d89b9d02ba8612"
+    },
+    "419CO0000000038": {
+      "law_info": {
+        "law_id": "419CO0000000038",
+        "law_num": "平成十九年政令第三十八号",
+        "law_num_era": "Heisei",
+        "law_num_num": "038",
+        "law_num_type": "CabinetOrder",
+        "law_num_year": 19,
+        "law_type": "CabinetOrder",
+        "promulgation_date": "2007-03-02"
+      },
+      "sha256": "b617452c71de7e341ece867ffaa71e60e3eba8295306b14d2e22660e62a874b9"
+    },
+    "419CO0000000318": {
+      "law_info": {
+        "law_id": "419CO0000000318",
+        "law_num": "平成十九年政令第三百十八号",
+        "law_num_era": "Heisei",
+        "law_num_num": "318",
+        "law_num_type": "CabinetOrder",
+        "law_num_year": 19,
+        "law_type": "CabinetOrder",
+        "promulgation_date": "2007-10-19"
+      },
+      "sha256": "66b72ecd7146e38621f0eeabfb42f7d8fd96d1771df9a8ed75546a436bc4edf7"
+    }
+  },
+  "classification": "thematic-title-and-printed-number-disagree; consolidated-table-unreconciled-with-2017-publication",
+  "date_groups": 59,
+  "date_observations": [
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2017-04-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2017-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20170401_429CO0000000009",
+        "419CO0000000318_20170401_429CO0000000098"
+      ],
+      "date": "2017-04-01",
+      "item_text": [
+        "前年八月一日から七月三十一日までの期間（以下この条及び第十六条の四第一項において「計算期間」という。）の末日（以下「基準日」という。）において当該後期高齢者医療広域連合が行う後期高齢者医療の被保険者（以下この条において「後期高齢者医療広域連合の被保険者」という。）である者（以下この条において「基準日被保険者」という。）が基準日において属する世帯の当該後期高齢者医療広域連合の被保険者（以下この項において「基準日世帯被保険者」という。）が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで又は第七項の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[12]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20170401_429CO0000000098",
+      "sha256": "796454f001be55f5d6319f425b1eb4734fb99cafb6ae5f566eed99f037506fe0",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2017-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2017-07-01",
+      "law": "419CO0000000038",
+      "rejected_responses": [
+        {
+          "attempts": [
+            {
+              "attempt": 1,
+              "bytes": 34170,
+              "media_type": "text/html",
+              "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+              "shape": "html-doctype",
+              "status": 200,
+              "validation_error": "DTD in API XML"
+            },
+            {
+              "attempt": 2,
+              "bytes": 34170,
+              "media_type": "text/html",
+              "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+              "shape": "html-doctype",
+              "status": 200,
+              "validation_error": "DTD in API XML"
+            },
+            {
+              "attempt": 3,
+              "bytes": 34170,
+              "media_type": "text/html",
+              "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+              "shape": "html-doctype",
+              "status": 200,
+              "validation_error": "DTD in API XML"
+            },
+            {
+              "attempt": 4,
+              "bytes": 34170,
+              "media_type": "text/html",
+              "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+              "shape": "html-doctype",
+              "status": 200,
+              "validation_error": "DTD in API XML"
+            }
+          ],
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2017-07-01&response_format=xml"
+        },
+        {
+          "attempts": [
+            {
+              "attempt": 1,
+              "bytes": 34170,
+              "media_type": "text/html",
+              "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+              "shape": "html-doctype",
+              "status": 200,
+              "validation_error": "DTD in API XML"
+            },
+            {
+              "attempt": 2,
+              "bytes": 34170,
+              "media_type": "text/html",
+              "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+              "shape": "html-doctype",
+              "status": 200,
+              "validation_error": "DTD in API XML"
+            },
+            {
+              "attempt": 3,
+              "bytes": 34170,
+              "media_type": "text/html",
+              "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+              "shape": "html-doctype",
+              "status": 200,
+              "validation_error": "DTD in API XML"
+            },
+            {
+              "attempt": 4,
+              "bytes": 34170,
+              "media_type": "text/html",
+              "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+              "shape": "html-doctype",
+              "status": 200,
+              "validation_error": "DTD in API XML"
+            }
+          ],
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?response_format=xml&asof=2017-07-01"
+        }
+      ],
+      "status": "date-response-unavailable"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20170401_429CO0000000009",
+        "419CO0000000318_20170401_429CO0000000098"
+      ],
+      "date": "2017-07-01",
+      "item_text": [
+        "前年八月一日から七月三十一日までの期間（以下この条及び第十六条の四第一項において「計算期間」という。）の末日（以下「基準日」という。）において当該後期高齢者医療広域連合が行う後期高齢者医療の被保険者（以下この条において「後期高齢者医療広域連合の被保険者」という。）である者（以下この条において「基準日被保険者」という。）が基準日において属する世帯の当該後期高齢者医療広域連合の被保険者（以下この項において「基準日世帯被保険者」という。）が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで又は第七項の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[12]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20170401_429CO0000000098",
+      "sha256": "796454f001be55f5d6319f425b1eb4734fb99cafb6ae5f566eed99f037506fe0",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?response_format=xml&asof=2017-07-01"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2017-08-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2017-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20170801_429CO0000000213"
+      ],
+      "date": "2017-08-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20170801_429CO0000000213",
+      "sha256": "dc0c2084f8c5586356985f44e099f79f55723e43c8f80fd37ea19efa495bf425",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?response_format=xml&asof=2017-08-01"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2017-10-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?response_format=xml&asof=2017-10-01"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20170801_429CO0000000213"
+      ],
+      "date": "2017-10-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20170801_429CO0000000213",
+      "sha256": "dc0c2084f8c5586356985f44e099f79f55723e43c8f80fd37ea19efa495bf425",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?response_format=xml&asof=2017-10-01"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2018-01-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2018-01-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20170801_429CO0000000213"
+      ],
+      "date": "2018-01-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20170801_429CO0000000213",
+      "sha256": "dc0c2084f8c5586356985f44e099f79f55723e43c8f80fd37ea19efa495bf425",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2018-01-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2018-01-31",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2018-01-31&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20170801_429CO0000000213"
+      ],
+      "date": "2018-01-31",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20170801_429CO0000000213",
+      "sha256": "dc0c2084f8c5586356985f44e099f79f55723e43c8f80fd37ea19efa495bf425",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2018-01-31&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2018-03-05",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2018-03-05&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20170801_429CO0000000213"
+      ],
+      "date": "2018-03-05",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20170801_429CO0000000213",
+      "sha256": "dc0c2084f8c5586356985f44e099f79f55723e43c8f80fd37ea19efa495bf425",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2018-03-05&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2018-04-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2018-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20180401_429CO0000000258",
+        "419CO0000000318_20180401_430CO0000000025",
+        "419CO0000000318_20180401_430CO0000000063"
+      ],
+      "date": "2018-04-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20180401_430CO0000000063",
+      "sha256": "810f9f84deb0ce31b51f9450507d24a76ac6ab2e2c8e30183ee3c7cd27d82088",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2018-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2018-08-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2018-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20180801_430CO0000000210"
+      ],
+      "date": "2018-08-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20180801_430CO0000000210",
+      "sha256": "57a1ee4bf85474e99a876b43ea1485a6dea73f8ba876ae0375246871a25cd55b",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2018-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2018-10-11",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2018-10-11&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20180801_430CO0000000210"
+      ],
+      "date": "2018-10-11",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20180801_430CO0000000210",
+      "sha256": "57a1ee4bf85474e99a876b43ea1485a6dea73f8ba876ae0375246871a25cd55b",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2018-10-11&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2018-10-15",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2018-10-15&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20180801_430CO0000000210"
+      ],
+      "date": "2018-10-15",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20180801_430CO0000000210",
+      "sha256": "57a1ee4bf85474e99a876b43ea1485a6dea73f8ba876ae0375246871a25cd55b",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2018-10-15&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2019-04-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2019-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20190401_431CO0000000014"
+      ],
+      "date": "2019-04-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20190401_431CO0000000014",
+      "sha256": "33f080b2aaf71227884c39f27a8fca5922ab9b220bb8857cea3d09d553dfa9c0",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2019-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2019-04-10",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2019-04-10&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20190401_431CO0000000014"
+      ],
+      "date": "2019-04-10",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20190401_431CO0000000014",
+      "sha256": "33f080b2aaf71227884c39f27a8fca5922ab9b220bb8857cea3d09d553dfa9c0",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2019-04-10&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2019-05-07",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2019-05-07&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20190401_431CO0000000014"
+      ],
+      "date": "2019-05-07",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20190401_431CO0000000014",
+      "sha256": "33f080b2aaf71227884c39f27a8fca5922ab9b220bb8857cea3d09d553dfa9c0",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2019-05-07&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2019-06-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2019-06-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20190401_431CO0000000014"
+      ],
+      "date": "2019-06-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20190401_431CO0000000014",
+      "sha256": "33f080b2aaf71227884c39f27a8fca5922ab9b220bb8857cea3d09d553dfa9c0",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2019-06-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2019-08-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2019-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20190401_431CO0000000014"
+      ],
+      "date": "2019-08-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20190401_431CO0000000014",
+      "sha256": "33f080b2aaf71227884c39f27a8fca5922ab9b220bb8857cea3d09d553dfa9c0",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2019-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2019-08-30",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2019-08-30&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20190401_431CO0000000014"
+      ],
+      "date": "2019-08-30",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20190401_431CO0000000014",
+      "sha256": "33f080b2aaf71227884c39f27a8fca5922ab9b220bb8857cea3d09d553dfa9c0",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2019-08-30&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2020-04-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2020-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20200401_502CO0000000016"
+      ],
+      "date": "2020-04-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20200401_502CO0000000016",
+      "sha256": "36635ae12b2cccc043d7206ec2c0b05115f24ed6370dab042ee36cff716a8a67",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2020-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2020-08-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2020-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20200401_502CO0000000016"
+      ],
+      "date": "2020-08-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20200401_502CO0000000016",
+      "sha256": "36635ae12b2cccc043d7206ec2c0b05115f24ed6370dab042ee36cff716a8a67",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2020-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2020-10-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2020-10-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20201001_502CO0000000299"
+      ],
+      "date": "2020-10-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20201001_502CO0000000299",
+      "sha256": "1bf5eddb6c479a87578fedca9f8f6f9b74e8e041937d7b347f47ef3fadc507c5",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2020-10-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2020-10-26",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2020-10-26&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20201001_502CO0000000299"
+      ],
+      "date": "2020-10-26",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20201001_502CO0000000299",
+      "sha256": "1bf5eddb6c479a87578fedca9f8f6f9b74e8e041937d7b347f47ef3fadc507c5",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2020-10-26&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2020-12-09",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2020-12-09&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20201001_502CO0000000299"
+      ],
+      "date": "2020-12-09",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20201001_502CO0000000299",
+      "sha256": "1bf5eddb6c479a87578fedca9f8f6f9b74e8e041937d7b347f47ef3fadc507c5",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2020-12-09&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2020-12-25",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2020-12-25&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20201001_502CO0000000299"
+      ],
+      "date": "2020-12-25",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20201001_502CO0000000299",
+      "sha256": "1bf5eddb6c479a87578fedca9f8f6f9b74e8e041937d7b347f47ef3fadc507c5",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2020-12-25&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2021-01-29",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2021-01-29&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20210101_502CO0000000270",
+        "419CO0000000318_20210101_502CO0000000381"
+      ],
+      "date": "2021-01-29",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20210101_502CO0000000381",
+      "sha256": "a4d25f905ae5bf3a802cdfa2a0665c4549108e857b99b66d448dd5751b1c83c0",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2021-01-29&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2021-02-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2021-02-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20210101_502CO0000000270",
+        "419CO0000000318_20210101_502CO0000000381"
+      ],
+      "date": "2021-02-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20210101_502CO0000000381",
+      "sha256": "a4d25f905ae5bf3a802cdfa2a0665c4549108e857b99b66d448dd5751b1c83c0",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2021-02-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2021-02-15",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2021-02-15&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20210101_502CO0000000270",
+        "419CO0000000318_20210101_502CO0000000381"
+      ],
+      "date": "2021-02-15",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20210101_502CO0000000381",
+      "sha256": "a4d25f905ae5bf3a802cdfa2a0665c4549108e857b99b66d448dd5751b1c83c0",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2021-02-15&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2021-04-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2021-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20210101_502CO0000000270",
+        "419CO0000000318_20210101_502CO0000000381"
+      ],
+      "date": "2021-04-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20210101_502CO0000000381",
+      "sha256": "a4d25f905ae5bf3a802cdfa2a0665c4549108e857b99b66d448dd5751b1c83c0",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2021-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2021-08-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2021-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20210101_502CO0000000270",
+        "419CO0000000318_20210101_502CO0000000381"
+      ],
+      "date": "2021-08-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20210101_502CO0000000381",
+      "sha256": "a4d25f905ae5bf3a802cdfa2a0665c4549108e857b99b66d448dd5751b1c83c0",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2021-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2021-08-31",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2021-08-31&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20210101_502CO0000000270",
+        "419CO0000000318_20210101_502CO0000000381"
+      ],
+      "date": "2021-08-31",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20210101_502CO0000000381",
+      "sha256": "a4d25f905ae5bf3a802cdfa2a0665c4549108e857b99b66d448dd5751b1c83c0",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2021-08-31&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2021-10-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2021-10-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20210101_502CO0000000270",
+        "419CO0000000318_20210101_502CO0000000381"
+      ],
+      "date": "2021-10-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20210101_502CO0000000381",
+      "sha256": "a4d25f905ae5bf3a802cdfa2a0665c4549108e857b99b66d448dd5751b1c83c0",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2021-10-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2022-01-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2022-01-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20220101_503CO0000000303"
+      ],
+      "date": "2022-01-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20220101_503CO0000000303",
+      "sha256": "b80987f1b90ef46a72676b004cff308c801253c3e25ae04436a16dec74ea53ef",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2022-01-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2022-03-31",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2022-03-31&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20220104_504CO0000000014"
+      ],
+      "date": "2022-03-31",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20220104_504CO0000000014",
+      "sha256": "89ac550f3a059188cbf4ac7fc45fad985f259d6d0891d75142cb2d943ecde5b3",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2022-03-31&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2022-04-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2022-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20220401_503CO0000000271",
+        "419CO0000000318_20220401_504CO0000000029"
+      ],
+      "date": "2022-04-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20220401_504CO0000000029",
+      "sha256": "a2b4562fb8281c88e2ef2d15423032d1522fce64a3145d06df6aba54f8024845",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2022-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2022-08-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2022-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20220401_503CO0000000271",
+        "419CO0000000318_20220401_504CO0000000029"
+      ],
+      "date": "2022-08-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20220401_504CO0000000029",
+      "sha256": "a2b4562fb8281c88e2ef2d15423032d1522fce64a3145d06df6aba54f8024845",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2022-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2022-10-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2022-10-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20221001_504CO0000000014"
+      ],
+      "date": "2022-10-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20221001_504CO0000000014",
+      "sha256": "5bd08c8a7b220cecf72f98fad46d08c38ebbe6798d749e5f11d60fcb867c82e6",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2022-10-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2022-12-09",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2022-12-09&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20221001_504CO0000000014"
+      ],
+      "date": "2022-12-09",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20221001_504CO0000000014",
+      "sha256": "5bd08c8a7b220cecf72f98fad46d08c38ebbe6798d749e5f11d60fcb867c82e6",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2022-12-09&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2023-04-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2023-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20230401_505CO0000000010"
+      ],
+      "date": "2023-04-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20230401_505CO0000000010",
+      "sha256": "7947f278ff3b4bc7f762d0b068622f8465afe07f7824f67adf461edba77efae7",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2023-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2023-06-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2023-06-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20230401_505CO0000000010"
+      ],
+      "date": "2023-06-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20230401_505CO0000000010",
+      "sha256": "7947f278ff3b4bc7f762d0b068622f8465afe07f7824f67adf461edba77efae7",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2023-06-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2023-08-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2023-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20230401_505CO0000000010"
+      ],
+      "date": "2023-08-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20230401_505CO0000000010",
+      "sha256": "7947f278ff3b4bc7f762d0b068622f8465afe07f7824f67adf461edba77efae7",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2023-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2023-09-29",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2023-09-29&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20230401_505CO0000000010"
+      ],
+      "date": "2023-09-29",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20230401_505CO0000000010",
+      "sha256": "7947f278ff3b4bc7f762d0b068622f8465afe07f7824f67adf461edba77efae7",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2023-09-29&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2023-11-13",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2023-11-13&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20231101_505CO0000000307"
+      ],
+      "date": "2023-11-13",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20231101_505CO0000000307",
+      "sha256": "24752ce1bc3966a5b336a89065d2cff1be6e07c590609c784af18447a8f000f8",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2023-11-13&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2023-11-30",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2023-11-30&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20231101_505CO0000000307"
+      ],
+      "date": "2023-11-30",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20231101_505CO0000000307",
+      "sha256": "24752ce1bc3966a5b336a89065d2cff1be6e07c590609c784af18447a8f000f8",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2023-11-30&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2023-12-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2023-12-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20231101_505CO0000000307"
+      ],
+      "date": "2023-12-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20231101_505CO0000000307",
+      "sha256": "24752ce1bc3966a5b336a89065d2cff1be6e07c590609c784af18447a8f000f8",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2023-12-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2024-03-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2024-03-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20240101_504CO0000000133"
+      ],
+      "date": "2024-03-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20240101_504CO0000000133",
+      "sha256": "38dd0b4ac3562ff7d9b0be5359a8f54b5d83395b9ccda6b8598fef3a357af718",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2024-03-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2024-04-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2024-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20240401_506CO0000000008",
+        "419CO0000000318_20240401_506CO0000000009",
+        "419CO0000000318_20240401_506CO0000000010",
+        "419CO0000000318_20240401_506CO0000000012"
+      ],
+      "date": "2024-04-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20240401_506CO0000000012",
+      "sha256": "19ba26e6c5e283c25317c95a7d01fab579b77ff352c29b7f542ca109b0aece38",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2024-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2024-05-27",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2024-05-27&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20240401_506CO0000000008",
+        "419CO0000000318_20240401_506CO0000000009",
+        "419CO0000000318_20240401_506CO0000000010",
+        "419CO0000000318_20240401_506CO0000000012"
+      ],
+      "date": "2024-05-27",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20240401_506CO0000000012",
+      "sha256": "19ba26e6c5e283c25317c95a7d01fab579b77ff352c29b7f542ca109b0aece38",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2024-05-27&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2024-08-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2024-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20240601_506CO0000000151"
+      ],
+      "date": "2024-08-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20240601_506CO0000000151",
+      "sha256": "d2658325e6d2a56ab5a9d2e7c8c54a56c8b37fa9621c7e4ffba98cb2b86107bd",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2024-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2024-08-30",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2024-08-30&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20240601_506CO0000000151"
+      ],
+      "date": "2024-08-30",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20240601_506CO0000000151",
+      "sha256": "d2658325e6d2a56ab5a9d2e7c8c54a56c8b37fa9621c7e4ffba98cb2b86107bd",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2024-08-30&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2024-11-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2024-11-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20241101_506CO0000000319"
+      ],
+      "date": "2024-11-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[13]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20241101_506CO0000000319",
+      "sha256": "495ce1418ffd2f97e7cf7d8c2ed36d6f963b6b287be279a2800c16e57e03d16b",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2024-11-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2024-12-02",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2024-12-02&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20241202_506CO0000000260"
+      ],
+      "date": "2024-12-02",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[15]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20241202_506CO0000000260",
+      "sha256": "8fb9221b9bb5555fbac49f2731197c662bd3ec9dd9de6e41bb556042e6f48a29",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2024-12-02&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2025-01-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2025-01-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20241202_506CO0000000260"
+      ],
+      "date": "2025-01-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[15]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20241202_506CO0000000260",
+      "sha256": "8fb9221b9bb5555fbac49f2731197c662bd3ec9dd9de6e41bb556042e6f48a29",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2025-01-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2025-04-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2025-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20250401_507CO0000000004"
+      ],
+      "date": "2025-04-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[15]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20250401_507CO0000000004",
+      "sha256": "ac7d731d1027fb2a9325b3ed50868cc3a25a5f92c392ff075421c84b17a78ba4",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2025-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2025-06-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2025-06-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20250401_507CO0000000004"
+      ],
+      "date": "2025-06-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[15]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20250401_507CO0000000004",
+      "sha256": "ac7d731d1027fb2a9325b3ed50868cc3a25a5f92c392ff075421c84b17a78ba4",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2025-06-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2025-08-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2025-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20250801_507CO0000000203"
+      ],
+      "date": "2025-08-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[15]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20250801_507CO0000000203",
+      "sha256": "537d504945628c773138ae2289508c9d1fa8a4f8d59bf0f79eb80003685ef154",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2025-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2026-03-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2026-03-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20250801_507CO0000000203"
+      ],
+      "date": "2026-03-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[15]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20250801_507CO0000000203",
+      "sha256": "537d504945628c773138ae2289508c9d1fa8a4f8d59bf0f79eb80003685ef154",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2026-03-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2026-04-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2026-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20260401_508CO0000000004"
+      ],
+      "date": "2026-04-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[15]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20260401_508CO0000000004",
+      "sha256": "73360270934b33e629933ee79bc8eb27e89cae7e4f348aab240d875c892ae89b",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2026-04-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2026-06-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2026-06-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20260401_508CO0000000004"
+      ],
+      "date": "2026-06-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項又は第十四条の二の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[15]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20260401_508CO0000000004",
+      "sha256": "73360270934b33e629933ee79bc8eb27e89cae7e4f348aab240d875c892ae89b",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2026-06-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2026-08-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2026-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20260801_508CO0000000219",
+        "419CO0000000318_20260801_508CO0000000240"
+      ],
+      "date": "2026-08-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項、第十四条の二又は第十四条の三の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[16]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20260801_508CO0000000240",
+      "sha256": "05237f0e589076b7febcbd7a0d8a09926f04c248a29ae11071dcef3162e766a1",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2026-08-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000038_20081201_000000000000000"
+      ],
+      "date": "2026-10-01",
+      "item_text": [],
+      "law": "419CO0000000038",
+      "paths": [],
+      "revision": "419CO0000000038_20081201_000000000000000",
+      "sha256": "d83ec42d3333ea0eb995362f477d341c74a4b8fcfc1e0807589ef3e0faef5bb9",
+      "status": "address-absent",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000038?asof=2026-10-01&response_format=xml"
+    },
+    {
+      "candidate_editions": [
+        "419CO0000000318_20261001_508CO0000000274"
+      ],
+      "date": "2026-10-01",
+      "item_text": [
+        "基準日世帯被保険者が、計算期間において当該後期高齢者医療広域連合の被保険者として受けた療養に係る次に掲げる額の合算額（第十四条第一項から第三項まで若しくは第七項、第十四条の二又は第十四条の三の規定により高額療養費が支給される場合にあっては、当該支給額を控除した額とする。）"
+      ],
+      "law": "419CO0000000318",
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[16]/Paragraph[1]/Item[1]"
+      ],
+      "revision": "419CO0000000318_20261001_508CO0000000274",
+      "sha256": "f611fa60cc026aae772a0d355de661717586d417697a940c6fd57ec3180da973",
+      "status": "address-present",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/419CO0000000318?asof=2026-10-01&response_format=xml"
+    }
+  ],
+  "date_statuses": {
+    "419CO0000000038": {
+      "address-absent": 58,
+      "date-response-unavailable": 1
+    },
+    "419CO0000000318": {
+      "address-present": 59
+    }
+  },
+  "gazette": {
+    "2017_comparative_columns": {
+      "amended": {
+        "cell": "高齢者の医療の確保に関する法律施行令第十六条の二第一項第一号に規定する合算額",
+        "highlight_font": "MFHSLine-W3",
+        "underlined": "高齢者の医療の確保に関する法律施行令",
+        "underlined_glyph_coordinates_pt": [
+          [
+            75.25,
+            276.63
+          ],
+          [
+            75.25,
+            284.63
+          ],
+          [
+            75.25,
+            292.63
+          ],
+          [
+            75.25,
+            300.63
+          ],
+          [
+            75.25,
+            308.63
+          ],
+          [
+            75.25,
+            316.63
+          ],
+          [
+            75.25,
+            324.63
+          ],
+          [
+            75.25,
+            332.63
+          ],
+          [
+            75.25,
+            340.63
+          ],
+          [
+            75.25,
+            348.63
+          ],
+          [
+            75.25,
+            356.63
+          ],
+          [
+            75.25,
+            364.63
+          ],
+          [
+            75.25,
+            372.63
+          ],
+          [
+            75.25,
+            380.63
+          ],
+          [
+            75.25,
+            388.63
+          ],
+          [
+            75.25,
+            396.63
+          ],
+          [
+            75.25,
+            404.63
+          ],
+          [
+            75.25,
+            412.63
+          ]
+        ]
+      },
+      "previous": {
+        "cell": "高齢者の医療の確保に関する法施行令（平成十九年政令第三百十八号）第十六条の二第一項第一号に規定する合算額",
+        "highlight_font": "MFHSLine-W3",
+        "underlined": "高齢者の医療の確保に関する法施行令（平成十九年政令第三百十八号）",
+        "underlined_glyph_coordinates_pt": [
+          [
+            75.25,
+            632.14
+          ],
+          [
+            75.25,
+            640.64
+          ],
+          [
+            75.25,
+            649.14
+          ],
+          [
+            75.25,
+            657.64
+          ],
+          [
+            75.25,
+            666.14
+          ],
+          [
+            75.25,
+            674.64
+          ],
+          [
+            75.25,
+            683.14
+          ],
+          [
+            75.25,
+            691.64
+          ],
+          [
+            75.25,
+            700.14
+          ],
+          [
+            75.25,
+            708.64
+          ],
+          [
+            75.25,
+            717.14
+          ],
+          [
+            75.25,
+            725.64
+          ],
+          [
+            75.25,
+            734.14
+          ],
+          [
+            75.25,
+            742.64
+          ],
+          [
+            75.25,
+            751.14
+          ],
+          [
+            75.25,
+            759.64
+          ],
+          [
+            75.25,
+            768.14
+          ],
+          [
+            63.0,
+            632.14
+          ],
+          [
+            63.0,
+            640.14
+          ],
+          [
+            63.0,
+            648.14
+          ],
+          [
+            63.0,
+            656.14
+          ],
+          [
+            63.0,
+            664.14
+          ],
+          [
+            63.0,
+            672.14
+          ],
+          [
+            63.0,
+            680.14
+          ],
+          [
+            63.0,
+            688.14
+          ],
+          [
+            63.0,
+            696.14
+          ],
+          [
+            63.0,
+            704.14
+          ],
+          [
+            63.0,
+            712.14
+          ],
+          [
+            63.0,
+            720.14
+          ],
+          [
+            63.0,
+            728.14
+          ],
+          [
+            63.0,
+            736.14
+          ],
+          [
+            63.0,
+            744.14
+          ]
+        ]
+      }
+    },
+    "effective_date": "2017-08-01",
+    "pages": [
+      {
+        "archive": "evidence/archive/official-gazette/20091228g002760093.pdf",
+        "sha256": "7511cc624f9226ab60f47e41b1314f99c661dffaa6e1087c7aff1092e88744a5",
+        "url": "https://www.kanpo.go.jp/old/20091228/20091228g00276/pdf/20091228g002760093.pdf",
+        "witness": "第一条船員保険法施行規則（昭和十五年厚生省令第五号）の一部を次のように改正する。"
+      },
+      {
+        "archive": "evidence/archive/official-gazette/20091228g002760107.pdf",
+        "sha256": "e13bd4acbeb68d2697972c363e3623e63bc522752058505d91d6294ee6214a84",
+        "url": "https://www.kanpo.go.jp/old/20091228/20091228g00276/pdf/20091228g002760107.pdf",
+        "witness": "八高齢者医療確保法の規定による被保険者であった期間高齢者の医療の確保に関する法施行令（平成十九年政令第三十八号）第十六条の二第一項第一号に規定する合算額"
+      },
+      {
+        "archive": "evidence/archive/official-gazette/20100512g000980004.pdf",
+        "sha256": "252497bc49f6e5736b80f57b1dfe024b670360556bf2e72af49d310ec4563cd4",
+        "url": "https://www.kanpo.go.jp/old/20100512/20100512g00098/pdf/20100512g000980004.pdf",
+        "witness": "第百条の表七の項中「第二十九の四の二第一項第一号」を「第二十九条の四の二第一項第一号」に改める。"
+      },
+      {
+        "archive": "evidence/archive/official-gazette/20170731g001660083.pdf",
+        "sha256": "0a66b99eb089e2efab9a5b677d0bb1b8bef290cfd3fd77f923e4dddec9bf6479",
+        "url": "https://www.kanpo.go.jp/old/20170731/20170731g00166/pdf/20170731g001660083.pdf",
+        "witness": "第二条船員保険法施行規則（昭和十五年厚生省令第五号）の一部を次のように改正する。次の表により、改正前欄に掲げる規定の傍線を付した部分をこれに順次対応する改正後欄に掲げる規定の傍線を付した部分のように改め"
+      },
+      {
+        "archive": "evidence/archive/official-gazette/20170731g001660089.pdf",
+        "sha256": "b3b41fdb4727c276ff2d484ea2448f287df5e9b947c002c185fbd869e1a4977c",
+        "url": "https://www.kanpo.go.jp/old/20170731/20170731g00166/pdf/20170731g001660089.pdf",
+        "witness": "第百条令第十一条第一項第三号"
+      },
+      {
+        "archive": "evidence/archive/official-gazette/20170731g001660090.pdf",
+        "sha256": "71dc37d010273e52e883ad1f638315409edf6a024bfee2e84eaaa97909e2895d",
+        "url": "https://www.kanpo.go.jp/old/20170731/20170731g00166/pdf/20170731g001660090.pdf",
+        "witness": "高齢者の医療の確保に関する法律施行令第十六条の二第一項第一号に規定する合算額"
+      },
+      {
+        "archive": "evidence/archive/official-gazette/20170731g001660115.pdf",
+        "sha256": "35cb5cd3b3d5532b54e37a8ae5089533a6527bdfb0cf5b7f2fb40a2b7bd70c21",
+        "url": "https://www.kanpo.go.jp/old/20170731/20170731g00166/pdf/20170731g001660115.pdf",
+        "witness": "附則この省令は、平成二十九年八月一日から施行する。"
+      },
+      {
+        "archive": "evidence/archive/official-gazette/20260729g001690163.pdf",
+        "sha256": "51fbd977ae278e7b66135e2c138998b66db6c175f52bbeb1ff6d47c622f498a4",
+        "url": "https://www.kanpo.go.jp/old/20260729/20260729g00169/pdf/20260729g001690163.pdf",
+        "witness": "二日雇特例被保険者であった期間健康保険法施行令第四十四条第七項において準用"
+      }
+    ]
+  },
+  "legal_applicability": "unverified",
+  "literal_candidate": {
+    "bulk_member": "419CO0000000038_20081201_000000000000000/419CO0000000038_20081201_000000000000000.xml",
+    "law_title": "一般社団法人及び一般財団法人に関する法律施行令",
+    "paths": [],
+    "revision": "419CO0000000038_20081201_000000000000000",
+    "sha256": "cf3b8cd696393bad91bedc100deacb755044a3e6fb2ae14cfdbd094caec4b39c"
+  },
+  "mhlw_publication": [
+    {
+      "anchor_text": {
+        "e000004189": "高齢者の医療の確保に関する法律施行令(平成十九年政令第三百十八号)第十四条の二第一項第一号に規定する合算額",
+        "e000005381": "八",
+        "e000005383": "高齢者医療確保法の規定による被保険者であった期間",
+        "e000005386": "高齢者の医療の確保に関する法施行令(平成十九年政令第三十八号)第十六条の二第一項第一号に規定する合算額"
+      },
+      "archive": "evidence/archive/mhlw/a7b612ce2f099273a7eae915e2a0c04675384b56f29a93265f0253caf653b9b5.html.gz",
+      "sha256": "a7b612ce2f099273a7eae915e2a0c04675384b56f29a93265f0253caf653b9b5",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=85058000&dataType=0&pageNo=2"
+    },
+    {
+      "anchor_text": {
+        "l000000921": "(平二一厚労令一六八・追加、平二二厚労令七〇・平二九厚労令八六・令八厚労令一一七・一部改正)"
+      },
+      "archive": "evidence/archive/mhlw/d3adca3440568235a3614afee1444f8384ecf839c37652a63f7bfe70e62d0df5.html.gz",
+      "sha256": "d3adca3440568235a3614afee1444f8384ecf839c37652a63f7bfe70e62d0df5",
+      "url": "https://www.mhlw.go.jp/web/t_doc?dataId=85058000&dataType=0&pageNo=3"
+    }
+  ],
+  "on_or_after_2017_amendment": 84,
+  "open": [
+    "The 2009 published number is 38 and the 2017 comparison's previous side gives 318. An intervening Gazette corrigendum has not been identified.",
+    "The exact body and date responses concern the displayed text. Applicability to specific benefit calculations and transitional cases is unverified."
+  ],
+  "scope": "高齢者医療確保法の規定による被保険者であった期間",
+  "source_rows": [
+    {
+      "date": "2017-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[15]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20170401_429M60000100015",
+      "sha256": "146fba76e50510b967b138bcb13d64c23ea91e56121ec73419e8be66908a3f7e",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2017-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[15]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20170401_429M60000100034",
+      "sha256": "de6ea2b6d7862b7f45fba38eee9ce9158b7ec8679c04a7604ff53f93c2f836b4",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2017-07-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[15]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20170701_427M60000100150",
+      "sha256": "cd269c058dc9f9b14ebb02e9cc300a29343100f683a2c4f788e323a090bf2164",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2017-07-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[15]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20170701_429M60000100069",
+      "sha256": "f190107b48249b6c7aabcdf65af52c58a7bd88799b902e87a498e5dc49bb45c7",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2017-08-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[15]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20170801_429M60000100073",
+      "sha256": "9bd3df6e9f5b4990f75ff63f57663cde06bf9bed9c118af25b30e96c032e34f0",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2017-08-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20170801_429M60000100086",
+      "sha256": "0d2d49b1ed03c824884372deebdbd615afb9399e876edca71da1c195990f9d4f",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2017-10-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20171001_429M60000100069",
+      "sha256": "aaa48a28dc5936a3f216bd5d31d840a78cb44b724c920971d1d6b6f66551dbcd",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2018-01-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20180101_429M60000100041",
+      "sha256": "df6d2a1bed243515284834882fc82890e389fc28fd9a52bbe4bb5e3e65e18b26",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2018-01-31",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20180131_430M60000100010",
+      "sha256": "a1cc0fcadd5276277dc981044118f176f8a4486506b0fa2faa2bbebb188a42c9",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2018-03-05",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20180305_430M60000100010",
+      "sha256": "f00c6a0abc67294bd15589a74092965817eb6d1978bb2591fbd95476de0183df",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2018-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20180401_430M60000100030",
+      "sha256": "288ea1ff5484745340aa42ab26dda1ddde60937a1c9833652d6144809a32e26c",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2018-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20180401_430M60000100054",
+      "sha256": "3048ce46c531edaed3a3c3b67d989ba2dc34e779ddbea85fbc0dc75484e0ec25",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2018-08-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20180801_430M60000100097",
+      "sha256": "d73a1fe49f51a05fa4f4e538699b67055470ef41e2dad19b05d8792b03fd91fb",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2018-08-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20180801_430M60000100099",
+      "sha256": "266d132ebc66c6e442c46651b91a121e480f908903ed7c61963bf2c744736fb6",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2018-10-11",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20181011_430M60000100123",
+      "sha256": "f3caf6706376ffbe1d7893da648896d1a4f25a99affba3c7f77c4b9c2c22c631",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2018-10-15",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20181015_430M60000100125",
+      "sha256": "2ae7c4bb8067dc282b671b734749464f52529c854f552c2c9bc8dc7a9ed3098c",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2019-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20190401_431M60000100065",
+      "sha256": "8c22611b1a7ba0fe2a35c34b3b821ec73b4beb81bbe4b5797ecc48cf06dd530a",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2019-04-10",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20190410_431M60000100069",
+      "sha256": "c155f974567a64667b5001e6b42eaf553da1968877c2f9b8eca1288747bb2b7a",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2019-05-07",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20190507_501M60000100001",
+      "sha256": "ad30c55d58af801e4dce6d314a69289194c1153f94c62d1742f3d4339839d377",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2019-06-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20190601_430M60000100152",
+      "sha256": "7cffc642156f03d1e12bb71671433376f4b0b66ceb66e271bd5e1a35badc34f8",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2019-08-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20190801_430M60000100152",
+      "sha256": "10e8b08dc614a931fb57fa20b3c035211c634a27094300b5b045197fd01e660b",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2019-08-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20190801_501M60000100030",
+      "sha256": "913bca2b14cb165954d2eb4eee0c4524c078952ef1d9aeb28d400a47227d070e",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2019-08-30",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20190830_501M60000100036",
+      "sha256": "5ac16ab77893dc8fa3cb001aed9fe3e751f716101cd95be37c826754ba05b6ab",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2020-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20200401_501M60000100036",
+      "sha256": "695eab8f9835da819162c90b2ef13ea1f0a88322cfa1cf0b19c4400db78ad72c",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2020-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20200401_502M60000100043",
+      "sha256": "c6e1fb59c8877701edb828848836d70b978e3ccd435bfa42ab078f7a660eb5d4",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2020-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20200401_502M60000100070",
+      "sha256": "79c8be4d1b499ff5ba3cee4ff441f41f2e9e847f297e0908567c6bcd1c98d6fe",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2020-08-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20200801_502M60000100144",
+      "sha256": "3a80f26d4705e0e3cc91ba1970cbda829947913a226ecdb8eb484e39db3c0b66",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2020-10-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20201001_501M60000100065",
+      "sha256": "7bd856bb3c1a658fd54a4037dff6fe479b5d4377fac5656449edb3f249cafe44",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2020-10-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20201001_502M60000100161",
+      "sha256": "639f1c5da5319d304d787d5d9261efcca44a0c083c12a46490200ef6f83558b9",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2020-10-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20201001_502M60000100162",
+      "sha256": "8a065563c2bdbaf8636459120f320468f2fa74c84afbaaced7a1d4031aabbf9b",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2020-10-26",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20201026_502M60000100177",
+      "sha256": "b589d3572ea47ae8cb518b0dcae0c2d0424dd38f8a0dac5a839a8a84f888425e",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2020-12-09",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20201209_502M60000100199",
+      "sha256": "c5d7dbb3d3a48cb33dffe61d2fe29aa86d7f5d1afd83136d6006ac9ed0a1e1ba",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2020-12-25",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20201225_502M60000100208",
+      "sha256": "abf0cc61a16774ce7fe6b26af5b0d67a18a426e2adc96e2c391360ef81dbedc7",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2021-01-29",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20210129_503M60000100016",
+      "sha256": "9d9eb97c9360488c7aaff095ab21980f19ce7703e21987dcc8582ea74db614e4",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2021-02-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20210201_503M60000100013",
+      "sha256": "5a7809498bd8b0a8c4d3ccf792ad3c5bbdb935172049984bc7b826212b1a8f08",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2021-02-15",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20210215_503M60000100033",
+      "sha256": "abd28a5617c53b7cee1ed64f84395412b6af0041c38178fd63e60fe246be1f39",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2021-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20210401_503M60000100072",
+      "sha256": "09dc6c8bc228a542f7dd9862b6d74bca0e6d2dc31051f83682b358814ebe0186",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2021-08-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20210801_503M60000100134",
+      "sha256": "416e2e961408164f46ac0fd1a3cad5cd48a8485ef8cea32b5c0a5da6104a67e8",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2021-08-31",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20210831_503M60000100146",
+      "sha256": "1c7b5270a470a8d1cf739ffbd9086c9bec92da6568d2733190e5d8fc2820facb",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2021-10-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20211001_503M60000100140",
+      "sha256": "e1409c2d761d8f2da4b3773c9ee683e887c2bfbc35616d166a8124343ef8bb76",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2022-01-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20220101_503M60000100137",
+      "sha256": "1711f55d053f0093ac12af2cc73974060e0d6e609c9cda261eaf7ea38cc2ea7b",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2022-01-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20220101_503M60000100181",
+      "sha256": "7d96080d9823ea05e6548f298fd15da55521cca59d4880e33ee6695884b6e29c",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2022-03-31",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20220331_504M60000100056",
+      "sha256": "6e51b58c3ade51461ef96cfb52261cf61f14ed33e67aac941a6299369e84994c",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2022-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20220401_503M60000100115",
+      "sha256": "4d3f7a3686704b72420742c396b1b20964eb5ae3d4c034bd50a576650933c702",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2022-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20220401_504M60000100046",
+      "sha256": "cac69c755fe5eaf70ea6a728c493f021653e58ad77c7899933b9af457e8557e3",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2022-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20220401_504M60000100070",
+      "sha256": "5ffa374193702434026005441525cc93245f84187bdce685327749bc3979358d",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2022-08-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20220801_504M60000100108",
+      "sha256": "3e43ebbe5ad4c566badf769d21f72ae12f21cd18a44cb43ee8468854957b938c",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2022-10-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20221001_504M60000100060",
+      "sha256": "5e4762f176b141054f5cf41ae1e2796361a1e202f19eb0b642970ceec1ffd608",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2022-10-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20221001_504M60000100126",
+      "sha256": "b04fe5a6bed4be25b10ec9db056e04271ad1112d777c02ad99a0839b8901df03",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2022-10-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20221001_504M60000100129",
+      "sha256": "080b6d40a913a2225b63a5564bc1c1c901d86fcde7fac98629434ecd41e44cb1",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2022-10-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20221001_504M60000100136",
+      "sha256": "e5a31f337d148925842b400103022db558543b3a762e2c31ad08f98914542607",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2022-12-09",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20221209_504M60000100165",
+      "sha256": "1c381d93fd613cac92637e9f6ef53cc6e14d54b757bc8e157b3928e472188171",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2023-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20230401_505M60000100051",
+      "sha256": "4a7b5558785e31b985bc3e1df7730bbb7cf7669dcbf61926b2cc28d27e4219b4",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2023-06-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20230601_505M60000100081",
+      "sha256": "be82efad2e9c4fc7e7687d07de12226352a95027b1ffcbd67f0ef035166f1ad9",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2023-08-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20230801_505M60000100096",
+      "sha256": "e7e693afabc206fe8bf4c990d784cf31305be249abef7db4c562c1306488a099",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2023-09-29",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20230929_505M60000100125",
+      "sha256": "6b56a8a327a90387d27471fc161d73537dc702921b03c7be5533ce613bc8c6ed",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2023-11-13",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20231113_505M60000100139",
+      "sha256": "216701d7f93b54e6f37a1fdf29ab4525996d5e557635fcf34508b68b95e90461",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2023-11-30",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20231130_505M60000100148",
+      "sha256": "584648ceab836a7831392491f5f154e42c5d4a635c65bc969c78b70bf09e9391",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2023-12-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20231201_505M60000100148",
+      "sha256": "487c4e3d67a20bdc8bf10495ac3f756a5c1e1e3e8adb31600de443bbbf150f31",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2024-03-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20240301_506M60000100024",
+      "sha256": "ef372a35ae30c5bb87cfcaf01b31d32b5ad6bdd76ab2ceabcd2b64c6bbe2c495",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2024-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20240401_505M60000100068",
+      "sha256": "78f8b3c548835c740e70319eb99249a52d4450a65e54d77ab53e010de35ddb9f",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2024-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20240401_506M60000100004",
+      "sha256": "4a8da559bc7cee49aee491557932552d353296943d039c0420ab506210b597df",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2024-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20240401_506M60000100005",
+      "sha256": "ca24fda51b8d56f3762575d355b5f3f1139b434494fa133555fd8c5eb67f2e05",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2024-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20240401_506M60000100053",
+      "sha256": "b9f296ebafc87e0ede458539be3676658cd85b332679336d00e14854253bb038",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2024-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20240401_506M60000100056",
+      "sha256": "f029dca880c382342dcd4003d5189553cc7b6a90e49d92acec0b269d2088ea6f",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2024-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20240401_506M60000100058",
+      "sha256": "27ce7782333b0ae09282e8af92ff2987442e02d21c2ee1be5bda6f02bd8aa1da",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2024-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20240401_506M60000100060",
+      "sha256": "e338d8b3acbc21f80968b590ab75ec4eb56d0fe548fcd1dff89a09a099df8256",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2024-05-27",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20240527_506M60000100086",
+      "sha256": "2f547978c311c50113897fffe5d1011c127bbdb873671f4ff95ce0743886fc01",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2024-05-27",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20240527_506M60000100087",
+      "sha256": "e6e49085f269371d49f44b5af438f1b07bb2cbb029e6610b94d75688637a4e82",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2024-08-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20240801_506M60000100105",
+      "sha256": "ac1f2d632c0d34c24b321bb71b4d549e4de5d467480cbbbd96788adbed6864bb",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2024-08-30",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20240830_506M60000100119",
+      "sha256": "43f8c9ff10d25352a38e9c12819aadc1df1532fd98d7855b9d5fc8b87ce1647e",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2024-11-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20241101_506M60000100147",
+      "sha256": "de570a6a0f67a9dcb16f9b2080420e9e181b653bef586ddcd268b3972b327ad1",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2024-12-02",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20241202_506M60000100119",
+      "sha256": "e761fbec126966160368b5e8db11644c30b81a5d30231e63084e894f69ab97fa",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2025-01-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20250101_506M60000100162",
+      "sha256": "db6f73c15dff85730df7a0e3ace952e7409879a9eb9dac2d807db363826675bf",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2025-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20250401_506M60000100163",
+      "sha256": "03f7a0ac329d9d9e4070b1b9987785870ab5017729a97031ac44c4687f516780",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2025-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20250401_507M60000100036",
+      "sha256": "96d81a9c0868a0fd191e433948df7947a75c8d8acb6dee5945b652c91a36b76f",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2025-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20250401_507M60000100037",
+      "sha256": "7858e47261e6852d6ee89f62d71a57a70907fdd0352bbb8de1575f75c7f097a0",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2025-06-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20250601_507M60000100062",
+      "sha256": "44f3153e753ecebdb442f3bdd1172c5c6afe3a76c1fa3afcfab35abf5b268625",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2025-08-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20250801_507M60000100078",
+      "sha256": "da45ea96f04a917d4392c80ba1eaf11ffbecb1c856c4ef4d5420d5f77b0b8938",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2025-08-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20250801_507M60000100079",
+      "sha256": "fb27e368e44df8a0ef454e8df376fea138c704f0df8ab530278cbda3c2d5a2d6",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2026-03-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20260301_508M60000100007",
+      "sha256": "21ccd83e05d2ad9ec622c4267b0f47fbb91bb85afbaeccfe25074e508129904d",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2026-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20260401_507M60000100122",
+      "sha256": "0400966fc3d54ea3cb5e8894b3b7d6611525f744630358044d6f07be84408623",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2026-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20260401_508M60000100049",
+      "sha256": "30b06cd438c6031427c1f5faff6bb6556f897db138b45d883ed6377decb18b84",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2026-04-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20260401_508M60000100054",
+      "sha256": "755532538d587e443dd9ca4986b4b5c0036021b9ca279dcd061bf31254d35b2d",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2026-06-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20260601_508M60000100053",
+      "sha256": "0d3852927a44dc5eb162811be64cc0832c43c16cb4530c7882614554edd333d4",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2026-08-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[28]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20260801_508M60000100117",
+      "sha256": "58df406e5f108dd829858353fd87ca27bd1863a70f0dd5a2bb832b7b346bdf98",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2026-08-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[28]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20260801_508M60000100118",
+      "sha256": "b282949b3ec5f8b9d4ed04b32db231b5ad11eddddd94c8666c05ce145fd11918",
+      "span": [
+        18,
+        43
+      ]
+    },
+    {
+      "date": "2026-10-01",
+      "matches_amended_table": false,
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Subsection[5]/Article[28]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "315M10000100005_20261001_508M60000100018",
+      "sha256": "89fa465ab08334467909521b56dc354d44ab7627d7789b3628e45fd736930da9",
+      "span": [
+        18,
+        43
+      ]
+    }
+  ],
+  "source_text": "高齢者の医療の確保に関する法施行令（平成十九年政令第三十八号）第十六条の二第一項第一号に規定する合算額"
+}

@@ -46,6 +46,7 @@ ASOF ?= 2026-12-08
 .PHONY: history-national-first-crossref-audit history-national-first-proof-audit history-national-spread-audit history-national-empty-main-audit
 .PHONY: history-national-spread-absence-audit history-national-first-scope-audit history-insurance-collateral-rollout-audit
 .PHONY: history-national-second-spread-crossref-audit history-national-first-tax-empty-main-audit
+.PHONY: history-title-number-audit history-sailor-insurance-citation-audit history-national-second-spread-empty-main-audit
 .PHONY: history-membership-definition-audit newborn-claims-timing-audit permission-prohibition-menu-pilot-audit
 .PHONY: permission-prohibition-menu-reach-audit
 HISTORY_NATIONAL_FIRST := --manifest evidence/history-national-first-unprioritized-batch.json \
@@ -66,6 +67,7 @@ check:
 	$(PYTHON) -m unittest discover -s tests -v
 
 retained-case-proof-check:
+	$(PYTHON) -m jplaw.history_sailor_insurance_proof --verify
 	$(PYTHON) -m jplaw.retained_case_proof evidence/history-ship-citation-year-certificates.json \
 		evidence/history-ship-citation-year.json evidence/cases/ShipCitationYearCertificates.lean JPVerify.ShipCitationYear
 	$(PYTHON) -m jplaw.retained_case_proof evidence/history-jfc-trust-method-certificates.json \
@@ -159,6 +161,17 @@ history-national-first-tax-empty-main-audit:
 
 history-insurance-collateral-rollout-audit:
 	$(PYTHON) -m jplaw.history_insurance_collateral_rollout --verify
+
+history-title-number-audit:
+	$(PYTHON) -m jplaw.history_title_number_screen --verify
+	$(PYTHON) -m jplaw.history_title_number_review --verify
+
+history-sailor-insurance-citation-audit:
+	$(PYTHON) -m jplaw.history_sailor_insurance_citation --verify
+	$(PYTHON) -m jplaw.history_sailor_insurance_proof --verify
+
+history-national-second-spread-empty-main-audit:
+	$(PYTHON) -m jplaw.history_second_spread_empty_main --fetch --verify
 
 history-national-second-spread-crossref-audit:
 	$(PYTHON) -m jplaw.history_crossrefs $(HISTORY_NATIONAL_SECOND_SPREAD) --source-workers 3 \

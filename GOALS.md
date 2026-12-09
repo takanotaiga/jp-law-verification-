@@ -26,7 +26,7 @@ Acquire raw sources and reconcile inventories. Build the lossless source store a
 
 The 2026-12-08 bulk and as-of API acquisition, full structural scan, source audit, and replay of the certified subset passed. All acquired inputs and all proof modules are content-addressed. The final [run report](evidence/RUN.md) records 10,955 indexed revisions, 9,549,006 extracted citation tokens, 125 verified propositions and eight XML structure observations.
 
-The historical-text, population-wide reference accuracy, independent semantic review and legal-defect precision/recall gates remain open. Historical metadata enumerates 43,480 revision IDs without indexed text. Independent source and proof audits establish the covered XML properties. The small annotated sample and finite model tests cannot satisfy the missing legal review gates.
+The historical-text, population-wide reference accuracy, independent semantic review and legal-defect precision/recall gates remain open. The latest historical ledger records saved text for 22,899 of 54,429 catalogued revisions, with 31,530 missing. Independent source and proof audits establish the covered XML properties. The annotated samples and finite model tests do not establish population-wide semantic coverage. [Latest revision ledger](evidence/history-coverage-after-national-first-target-priority.json)
 
 ## 参照解決で残る再現可能な文脈の問題
 
@@ -137,6 +137,20 @@ e-Govの8版を選択し、1版をキャッシュした時点で取得プロセ�
 このバッチでも候補本文1,162版から4,641組の条項パスと状態を再構成し、表示上の条項がある4,486組を9モジュールの公理依存ゼロのLean証明で検査した。`make history-national-second-spread-crossref-audit` が保存対象版を固定して再生する。 [対象版台帳](evidence/history-national-second-spread-crossref-target-bodies.json) · [証明台帳](evidence/history-national-second-spread-target-certificates.json)
 
 版ID順のバッチでは、候補本文2,979版から23,947組の条項パスと状態を独立に再構成した。23,781組に対象条項があり、47モジュールの公理依存ゼロのLean証明で検査した。3バッチでは45,755の引用位置と43,013の引用・候補版の組を調べ、候補版で条項がある30,669組に証明を生成した。履歴参照の公開証明は以前の65モジュールと合わせて126モジュール、59,746件。法的な版選定と経過措置を含む個別事案への適用は証明の対象外。 [版ID順の証明台帳](evidence/history-national-first-target-certificates.json) · [原文照合と公開証明の再生](Makefile)
+
+3番目のバッチで本則が得られなかった118組を再検査した。28引用のうち21引用に対応する111組は、引用日の公式XML・JSONが選んだ版で対象条項を確認した。残り7引用は2017年4月1日のAPI対応開始日より前で、対象条項を含む同日施行候補まで確認した。以前は本文がなかった4候補版を追加取得し、うち3版で新たに7組の対象条項を確認し、1版は本則・附則とも空だった。照合した空の版は計13版。公式XML・JSONの10組は空白のみの文字列を除く要素、属性、順序、本文が一致した。 [原文と状態の台帳](evidence/history-national-second-spread-empty-main.json) · [公式応答の取得記録](evidence/history-national-second-spread-empty-main-responses.json)
+
+### 法令名・公布番号の不一致
+
+最初の2バッチの2,046版について、本則の1,614,754文から括弧内に公布番号を示す54,477箇所を見つけた。e-Govの履歴情報で、法令名が示す法令と番号が示す法令が異なる表記差の候補は88件で、すべて船員保険法施行規則第100条表の第8行だった。法令名が完全一致し、番号を収録履歴で確認できなかった11件は別扱いとした。日本法令索引では、同じ名称の廃止済み金管理法の正しい引用と、異なる法令を指す公共工事の前払金保証事業に関する法律の番号を確認した。語境界が確認できない箇所と「旧法」等の文脈は別に記録した。この観測から全文の検出精度は推定していない。 [照合結果と原文位置](evidence/history-title-number-screen.json) · [日本法令索引による再確認](evidence/history-title-number-review.json) · [評価の限定と再現](research/history-title-number-screen.md)
+
+船員保険法施行規則第100条表の「平成十九年政令第三十八号」は、一般社団法人及び一般財団法人に関する法律施行令の番号であり、表が示す高齢者の医療の確保に関する法律施行令は第三百十八号。第三百十八号の第16条の2第1項第1号には表が引用する「合算額」がある。調べた59日すべての時点指定XMLで確認した。2009年12月28日官報の初出にも第三十八号がある。2017年7月31日官報の改文は、表の同じ行で正式題名を掲げ、公布番号を含まない。2017年8月1日の施行当日以降の対象84版の統合本文では旧表記が残っていた。2017年官報の改正前欄が第三百十八号となった経緯と、個別の給付算定への影響は未検証。 [官報原本・傍線・88版の引用](evidence/history-sailor-insurance-citation.json)
+
+官報の傍線範囲、統合本文の不一致、対象条項の有無と日付別の件数を公理依存ゼロのLean証明5件で再検査した。原典は官報8頁と厚生労働省の2ページ。 `make history-sailor-insurance-citation-audit` の実行に必要なPDF処理系と原文の再取得手順を記録した。 [証明台帳](evidence/history-sailor-insurance-citation-certificates.json) · [再現手順](research/history-sailor-insurance-citation.md)
+
+### 版ID順バッチで不足した参照先の追加取得
+
+参照先を確認できていない引用を優先し、版ID指定で1,024候補版を要求した。XML応答の再試行を含めて1,023版を取得し、12,974,524要素、1,985,094構造節点、4,242,624文を独立に再解析して差異はなかった。住民基本台帳法の1版は再試行でもHTTP 404だった。別の個別調査で取得した8版を含め、保存済み本文は54,429版中22,899版（42.07%）。未保存31,530版は失敗記録あり15版、記録なし31,515版。 [取得台帳](evidence/history-national-first-target-priority-batch.json) · [再試行](evidence/history-national-first-target-priority-retry.json) · [独立XML監査](evidence/history-national-first-target-priority-xml-audit.json) · [再試行の独立XML監査](evidence/history-national-first-target-priority-retry-xml-audit.json) · [履歴本文台帳](evidence/history-coverage-after-national-first-target-priority.json)
 
 ### 履歴参照の候補版を全件照合
 

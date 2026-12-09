@@ -10,6 +10,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install official Gazette PDF replay dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+          python -m pip install PyMuPDF==1.26.6
       - name: Install pinned Lean via elan
         run: |
           curl -fsSL https://raw.githubusercontent.com/leanprover/elan/v4.2.1/elan-init.sh -o /tmp/elan-init.sh
