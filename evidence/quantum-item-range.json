@@ -1,0 +1,2810 @@
+{
+  "baseline_sha256": "4b7b886353dfb2627d680f36e8707463b25bf9f537a565360eb931032c190531",
+  "cohort_citations": 2097,
+  "cohort_distinct_quotes": 74,
+  "dated_responses": [
+    {
+      "archive": "api/quantum-item-range/2017-06-02.xml",
+      "date": "2017-06-02",
+      "revision": "411AC0000000176_20160401_427AC0000000051",
+      "sha256": "2cab275427cbbd3194d75c52a3ab6eaee56019a7258d88647c1faa9be0debb64",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000176?asof=2017-06-02&response_format=xml"
+    },
+    {
+      "archive": "api/quantum-item-range/2019-05-17.xml",
+      "date": "2019-05-17",
+      "revision": "411AC0000000176_20190117_430AC1000000094",
+      "sha256": "b094b3bfd65ec2e33203cd8c0426d6b0f575143d10890a9825562ff5bc99663b",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000176?asof=2019-05-17&response_format=xml"
+    },
+    {
+      "archive": "api/quantum-item-range/2019-10-01.xml",
+      "date": "2019-10-01",
+      "revision": "411AC0000000176_20190117_430AC1000000094",
+      "sha256": "b094b3bfd65ec2e33203cd8c0426d6b0f575143d10890a9825562ff5bc99663b",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000176?asof=2019-10-01&response_format=xml"
+    },
+    {
+      "archive": "api/quantum-item-range/2020-04-01.xml",
+      "date": "2020-04-01",
+      "revision": "411AC0000000176_20190117_430AC1000000094",
+      "sha256": "b094b3bfd65ec2e33203cd8c0426d6b0f575143d10890a9825562ff5bc99663b",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000176?asof=2020-04-01&response_format=xml"
+    },
+    {
+      "archive": "api/quantum-item-range/2020-10-01.xml",
+      "date": "2020-10-01",
+      "revision": "411AC0000000176_20190117_430AC1000000094",
+      "sha256": "b094b3bfd65ec2e33203cd8c0426d6b0f575143d10890a9825562ff5bc99663b",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000176?asof=2020-10-01&response_format=xml"
+    },
+    {
+      "archive": "api/quantum-item-range/2021-02-23.xml",
+      "date": "2021-02-23",
+      "revision": "411AC0000000176_20190117_430AC1000000094",
+      "sha256": "b094b3bfd65ec2e33203cd8c0426d6b0f575143d10890a9825562ff5bc99663b",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000176?asof=2021-02-23&response_format=xml"
+    },
+    {
+      "archive": "api/quantum-item-range/2021-04-01.xml",
+      "date": "2021-04-01",
+      "revision": "411AC0000000176_20190117_430AC1000000094",
+      "sha256": "b094b3bfd65ec2e33203cd8c0426d6b0f575143d10890a9825562ff5bc99663b",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000176?asof=2021-04-01&response_format=xml"
+    },
+    {
+      "archive": "api/quantum-item-range/2022-04-01.xml",
+      "date": "2022-04-01",
+      "revision": "411AC0000000176_20190117_430AC1000000094",
+      "sha256": "b094b3bfd65ec2e33203cd8c0426d6b0f575143d10890a9825562ff5bc99663b",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000176?asof=2022-04-01&response_format=xml"
+    },
+    {
+      "archive": "api/quantum-item-range/2022-06-17.xml",
+      "date": "2022-06-17",
+      "revision": "411AC0000000176_20220617_504AC0000000068",
+      "sha256": "05cd1b201a5ee0b07cfa482f1fd7774c7e1f911e75644763bfbfcd1331c019fe",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000176?asof=2022-06-17&response_format=xml"
+    },
+    {
+      "archive": "api/quantum-item-range/2023-04-01.xml",
+      "date": "2023-04-01",
+      "revision": "411AC0000000176_20220617_504AC0000000068",
+      "sha256": "05cd1b201a5ee0b07cfa482f1fd7774c7e1f911e75644763bfbfcd1331c019fe",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000176?asof=2023-04-01&response_format=xml"
+    },
+    {
+      "archive": "api/quantum-item-range/2023-06-09.xml",
+      "date": "2023-06-09",
+      "revision": "411AC0000000176_20220617_504AC0000000068",
+      "sha256": "05cd1b201a5ee0b07cfa482f1fd7774c7e1f911e75644763bfbfcd1331c019fe",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000176?asof=2023-06-09&response_format=xml"
+    },
+    {
+      "archive": "api/quantum-item-range/2024-03-01.xml",
+      "date": "2024-03-01",
+      "revision": "411AC0000000176_20220617_504AC0000000068",
+      "sha256": "05cd1b201a5ee0b07cfa482f1fd7774c7e1f911e75644763bfbfcd1331c019fe",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000176?asof=2024-03-01&response_format=xml"
+    },
+    {
+      "archive": "api/quantum-item-range/2024-04-01.xml",
+      "date": "2024-04-01",
+      "revision": "411AC0000000176_20240401_505AC0000000038",
+      "sha256": "8d77313cd7ed5a0d2da9bd0567185af054e87cfed3ffc79397487785480f58e9",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000176?asof=2024-04-01&response_format=xml"
+    }
+  ],
+  "leading_quote_examples": [
+    {
+      "citations_with_this_quote": 181,
+      "example": {
+        "continuation": "refers-to-listed-content",
+        "next_40_characters": "に掲げる方法によつてする信託に係る事務に関する事業",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Article[1]/Paragraph[7]/Item[4]/ItemSentence[1]/Sentence[1]",
+        "revision": "322AC0000000132_20170602_427AC0000000063",
+        "source_sha256": "4bd02f1eadb7db303e24bb8e52f5867baacb8cd4e89c60cd883cc962b8f5f815",
+        "span": [
+          4,
+          22
+        ]
+      },
+      "quote": "平成十八年法律第百八号）第三条第三号"
+    },
+    {
+      "citations_with_this_quote": 175,
+      "example": {
+        "continuation": "refers-to-stipulated-content",
+        "next_40_characters": "に規定する認証紛争解決手続をいう。第十一条の三十第二項第二号において同じ。）によ",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Article[10]/Paragraph[2]/Item[2]/ItemSentence[1]/Column[2]/Sentence[1]",
+        "revision": "322AC0000000132_20170602_427AC0000000063",
+        "source_sha256": "4bd02f1eadb7db303e24bb8e52f5867baacb8cd4e89c60cd883cc962b8f5f815",
+        "span": [
+          42,
+          62
+        ]
+      },
+      "quote": "平成十六年法律第百五十一号）第二条第三号"
+    },
+    {
+      "citations_with_this_quote": 128,
+      "example": {
+        "continuation": "refers-to-stipulated-content",
+        "next_40_characters": "に規定する短期社債",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[9]/Subsection[1]/Article[1]/Paragraph[2]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "revision": "322AC0000000067_20170602_429AC0000000045",
+        "source_sha256": "665a392097bf24b9e750a93016f1c0ac29192024c2c90a2b49acd2f0cc7a6076",
+        "span": [
+          16,
+          37
+        ]
+      },
+      "quote": "平成十三年法律第七十五号）第六十六条第一号"
+    },
+    {
+      "citations_with_this_quote": 72,
+      "example": {
+        "continuation": "refers-to-stipulated-content",
+        "next_40_characters": "に規定する製造たばこ（同法第三十八条第二項に規定する製造たばこ代用品を含む。）を",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[5]/Subsection[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+        "revision": "325AC0000000226_20170602_429AC0000000045",
+        "source_sha256": "e25b286d7c23a7a17ff64e8805a679f47e455397740c7b49f0f3aa385a12a11a",
+        "span": [
+          7,
+          27
+        ]
+      },
+      "quote": "昭和五十九年法律第六十八号）第二条第三号"
+    },
+    {
+      "citations_with_this_quote": 66,
+      "example": {
+        "continuation": "refers-to-stipulated-content",
+        "next_40_characters": "に規定する暴力団員（以下この号において「暴力団員」という。）又は暴力団員でなくな",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Section[1]/Article[4]/Paragraph[1]/Item[1]/Subitem1[4]/Subitem1Sentence[1]/Sentence[1]",
+        "revision": "323AC0000000205_20170602_429AC0000000052",
+        "source_sha256": "ceb936746a4d7eede766c01483102288fa0739fa3b37a78f3916ea6098b48a0f",
+        "span": [
+          23,
+          41
+        ]
+      },
+      "quote": "平成三年法律第七十七号）第二条第六号"
+    },
+    {
+      "citations_with_this_quote": 63,
+      "example": {
+        "continuation": "refers-to-stipulated-content",
+        "next_40_characters": "に規定する表題部所有者をいう。以下この項において同じ。）又は所有権の登記名義人の",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[14]/Article[49]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "revision": "322AC0000000067_20170602_429AC0000000045",
+        "source_sha256": "665a392097bf24b9e750a93016f1c0ac29192024c2c90a2b49acd2f0cc7a6076",
+        "span": [
+          32,
+          52
+        ]
+      },
+      "quote": "平成十六年法律第百二十三号）第二条第十号"
+    },
+    {
+      "citations_with_this_quote": 56,
+      "example": {
+        "continuation": "coordinated-items",
+        "next_40_characters": "又は第二号に規定する業務の用に供する不動産で政令で定めるもの",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[16]/ItemSentence[1]/Sentence[1]",
+        "revision": "325AC0000000226_20170602_429AC0000000045",
+        "source_sha256": "e25b286d7c23a7a17ff64e8805a679f47e455397740c7b49f0f3aa385a12a11a",
+        "span": [
+          51,
+          72
+        ]
+      },
+      "quote": "平成十四年法律第百六十七号）第十一条第一号"
+    },
+    {
+      "citations_with_this_quote": 55,
+      "example": {
+        "continuation": "refers-to-listed-content",
+        "next_40_characters": "に掲げる請求権に係る法人の道府県民税に係る地方団体の徴収金の交付要求を行う場合に",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[3]/Division[3]/Article[3]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+        "revision": "325AC0000000226_20170602_429AC0000000045",
+        "source_sha256": "e25b286d7c23a7a17ff64e8805a679f47e455397740c7b49f0f3aa385a12a11a",
+        "span": [
+          44,
+          65
+        ]
+      },
+      "quote": "平成十六年法律第七十五号）第百十四条第一号"
+    },
+    {
+      "citations_with_this_quote": 54,
+      "example": {
+        "continuation": "coordinated-items",
+        "next_40_characters": "又は第二号に規定する業務の用に供する償却資産で政令で定めるものに対して課する固定",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[8]/Paragraph[32]/ParagraphSentence[1]/Sentence[1]",
+        "revision": "325AC0000000226_20170602_429AC0000000045",
+        "source_sha256": "e25b286d7c23a7a17ff64e8805a679f47e455397740c7b49f0f3aa385a12a11a",
+        "span": [
+          48,
+          69
+        ]
+      },
+      "quote": "平成二十六年法律第四十九号）第十六条第一号"
+    },
+    {
+      "citations_with_this_quote": 54,
+      "example": {
+        "continuation": "coordinated-items",
+        "next_40_characters": "、第三号、第四号又は第六号に規定する業務の用に供する不動産で政令で定めるもの",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[37]/ItemSentence[1]/Sentence[1]",
+        "revision": "325AC0000000226_20170602_429AC0000000045",
+        "source_sha256": "e25b286d7c23a7a17ff64e8805a679f47e455397740c7b49f0f3aa385a12a11a",
+        "span": [
+          35,
+          55
+        ]
+      },
+      "quote": "平成十五年法律第九十五号）第十七条第一号"
+    }
+  ],
+  "legal_applicability": "unverified",
+  "negative_control": {
+    "article_number": "72_2",
+    "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]",
+    "matching_paragraphs": [
+      "8",
+      "10"
+    ],
+    "paragraphs": [
+      {
+        "direct_child_kinds": [
+          "Item",
+          "ParagraphNum",
+          "ParagraphSentence"
+        ],
+        "flags": [
+          0,
+          0,
+          0
+        ],
+        "items": [
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[1]/Item[1]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[1]/Item[2]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[1]/Item[3]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[1]/Item[4]"
+          }
+        ],
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[1]"
+      },
+      {
+        "direct_child_kinds": [
+          "ParagraphNum",
+          "ParagraphSentence"
+        ],
+        "flags": [
+          0,
+          0,
+          0
+        ],
+        "items": [],
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[2]"
+      },
+      {
+        "direct_child_kinds": [
+          "ParagraphNum",
+          "ParagraphSentence"
+        ],
+        "flags": [
+          0,
+          0,
+          0
+        ],
+        "items": [],
+        "number": "3",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[3]"
+      },
+      {
+        "direct_child_kinds": [
+          "ParagraphNum",
+          "ParagraphSentence"
+        ],
+        "flags": [
+          0,
+          0,
+          0
+        ],
+        "items": [],
+        "number": "4",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[4]"
+      },
+      {
+        "direct_child_kinds": [
+          "ParagraphNum",
+          "ParagraphSentence"
+        ],
+        "flags": [
+          0,
+          0,
+          0
+        ],
+        "items": [],
+        "number": "5",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[5]"
+      },
+      {
+        "direct_child_kinds": [
+          "ParagraphNum",
+          "ParagraphSentence"
+        ],
+        "flags": [
+          0,
+          0,
+          0
+        ],
+        "items": [],
+        "number": "6",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[6]"
+      },
+      {
+        "direct_child_kinds": [
+          "ParagraphNum",
+          "ParagraphSentence"
+        ],
+        "flags": [
+          0,
+          0,
+          0
+        ],
+        "items": [],
+        "number": "7",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[7]"
+      },
+      {
+        "direct_child_kinds": [
+          "Item",
+          "ParagraphNum",
+          "ParagraphSentence"
+        ],
+        "flags": [
+          0,
+          0,
+          0
+        ],
+        "items": [
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[1]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "1_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[2]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[3]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[4]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[5]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[6]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "6",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[7]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "7",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[8]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "8",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[9]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "9",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[10]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "10",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[11]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "11",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[12]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "12",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[13]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "13",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[14]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "14",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[15]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "15",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[16]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "16",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[17]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "17",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[18]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "18",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[19]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "19",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[20]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "20",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[21]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "21",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[22]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "22",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[23]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "23",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[24]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "24",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[25]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "25",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[26]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "26",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[27]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "27",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[28]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "28",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[29]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "29",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[30]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "30",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[31]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "31",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]/Item[32]"
+          }
+        ],
+        "number": "8",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[8]"
+      },
+      {
+        "direct_child_kinds": [
+          "Item",
+          "ParagraphNum",
+          "ParagraphSentence"
+        ],
+        "flags": [
+          0,
+          0,
+          0
+        ],
+        "items": [
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[9]/Item[1]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[9]/Item[2]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[9]/Item[3]"
+          }
+        ],
+        "number": "9",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[9]"
+      },
+      {
+        "direct_child_kinds": [
+          "Item",
+          "ParagraphNum",
+          "ParagraphSentence"
+        ],
+        "flags": [
+          0,
+          0,
+          0
+        ],
+        "items": [
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[1]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[2]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[3]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[4]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[5]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "6",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[6]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "7",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[7]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "8",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[8]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "9",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[9]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "10",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[10]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "11",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[11]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "12",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[12]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "13",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[13]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "14",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[14]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "15",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[15]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "15_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[16]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "15_3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[17]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "16",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[18]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "16_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[19]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "16_3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[20]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "17",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[21]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "18",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[22]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "18_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[23]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "19",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[24]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "20",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[25]"
+          },
+          {
+            "flags": [
+              0,
+              0,
+              0
+            ],
+            "number": "21",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]/Item[26]"
+          }
+        ],
+        "number": "10",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[10]"
+      },
+      {
+        "direct_child_kinds": [
+          "ParagraphNum",
+          "ParagraphSentence"
+        ],
+        "flags": [
+          0,
+          0,
+          0
+        ],
+        "items": [],
+        "number": "11",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[2]/Paragraph[11]"
+      }
+    ],
+    "purpose": "A genuine article where the same complete item range occurs in two active paragraphs",
+    "range": [
+      2,
+      7
+    ],
+    "revision": "325AC0000000226_20240401_504AC0000000001",
+    "source_sha256": "c73b8d608e4e9ea919c766f77d8ce7f67b249d14182cdb388c5f1587dd08fe1e",
+    "status": "multiple-paragraphs-contain-range"
+  },
+  "positive_legal_defects": 0,
+  "published_paragraph_addition": {
+    "issued_law": "令和五年法律第三十八号",
+    "observation": "The amendment adds Paragraph 2 and makes two internal Article 16 references explicit. The separately archived Local Tax Act citation still omits the paragraph.",
+    "paragraphs": {
+      "DA00023": "第一条　この法律は、令和六年四月一日から施行する。ただし、附則第三条の規定は、公布の日から施行する。",
+      "DA00031": "第五条　国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）の一部を次のように改正する。",
+      "DA00032": "第十六条に次の一項を加える。",
+      "DA00033": "２　機構は、前項の業務のほか、特定先端大型研究施設の共用の促進に関する法律（平成六年法律第七十八号）第五条第一項に規定する業務を行う。",
+      "DA00034": "第十八条第一項及び第十九条第一項第二号中「第十六条」を「第十六条第一項」に改める。"
+    },
+    "source": {
+      "archive": "ndl/house-enactments/978373939edd57924a4308955d1ef60b622e9ba8182ba668b5bb47b3d360977d.html",
+      "bytes": 13349,
+      "page_title": "特定先端大型研究施設の共用の促進に関する法律の一部を改正する法律",
+      "sha256": "4f9902ce34b6bef35c44055bd41c0960561da959879eb0eba7e3fc5bd96ff031",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21120230531038.htm"
+    },
+    "stated_effective_date": "2024-04-01"
+  },
+  "references": [
+    {
+      "asof": "2017-06-02",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20170602_429AC0000000045",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "e25b286d7c23a7a17ff64e8805a679f47e455397740c7b49f0f3aa385a12a11a",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20160401_427AC0000000051"
+    },
+    {
+      "asof": "2017-06-02",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20170602_429AC0000000046",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "6039c85805cfbb2bb7d298900ad92edec4cded0df17d7e2fd61487a17d871c31",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20160401_427AC0000000051"
+    },
+    {
+      "asof": "2019-05-17",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20190517_501AC0000000008",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "cbbce70a400811d3de2f5f629000fe3fea27fd3622870f25f5d6b715f416e659",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2019-10-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20191001_424AC0000000069",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "cbe1e76c0f9298a63d577f94c3192fc0ba007a44ee2023ca521b501c4a455a3a",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2019-10-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20191001_428AC0000000013",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "3b12b5fb56e522eeaa0a97fbbf4b3994d84b44da27c2265d9101ca55927e941c",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2019-10-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20191001_430AC0000000003",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "731d8623eb17468439a461724898ca4f95446d755a84f8c438522f3e7ca22a67",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2019-10-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20191001_431AC0000000002",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "bfee7e1a8306d511ff78642041783bc4a910c4261b450abe54427616bef12ccb",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2020-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20200401_429AC0000000045",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "a8f15fac96a53cddf6132ff9255a91554f6f7016bc7cbda28a2359108fe3b241",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2020-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20200401_430AC0000000003",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "fb37efd275ea13e878c841a30a6ee668c1861be7c96ae567c2df7867f94616cb",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2020-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20200401_431AC0000000002",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "0868f3cee466c265e7175de9b7c191b335c03256d6d4f5407e09a98eef404bbc",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2020-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20200401_501AC0000000008",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "ab7b9959733e75b6de33abb6b6976aa6dea7fab91cf57e2c12d3309d1a6d3199",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2020-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20200401_501AC0000000014",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "e1635b495237da64a8fa109249b497855bb90af7bc5125419559272c522cdd04",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2020-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20200401_501AC0000000016",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "579a92ec18b402f066211a740ddfbd7dd4665475ce6511d85d97d6fb6084a088",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2020-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20200401_502AC0000000005",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "18f8a2890f03939b78f88fea6883e90bc215fd82983b0f8583bed34fa1b5c213",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2020-10-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20201001_430AC0000000003",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "fb1c38bc42abd6dab8bdb8347102d99980d4e6ad8d7869be4f8ffb11431e623e",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2020-10-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20201001_501AC0000000018",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "2b77a0b2cb7ad83632358767efbd5d36bb5e5697dfdd0937145c17509c0e0582",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2020-10-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20201001_502AC0000000005",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "10e5ee2f1f940154babe44fdc1e6d3f74a99a45f83992772a518220edde74634",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2020-10-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20201001_502AC0000000058",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "b353fc83e92b81640c7d5d2b325f001cb182ebf336c9cf3f9fd06fa2cea70a31",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2021-02-23",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20210223_503AC0000000002",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "afba36bc0728962ace581cf1a41b36d5ad8fa0e9991b45aedb112dfe8772fac2",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2021-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20210401_431AC0000000002",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "2743b6daaa69a91a08961b6661a05a9bc9960fe51ac5ffc131ff806d91649ec8",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2021-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20210401_502AC0000000005",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "d110d4cea667e423ae43030aae7d5c0ecc77f4cc46c46cfa2ec200c7c0a288a0",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2021-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20210401_502AC0000000026",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "d47e9234f79a209e16c8a2b61986110f6f1d3d91991e9b7671c53acb078df9b9",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2021-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20210401_503AC0000000007",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "5631de0a4969b4b124f87c7c07eb984879e15ced4186b5cc637ff8f4485cd2d4",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2021-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20210401_503AC1000000019",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "98800e90d7158f5ede73e3f5dad82b1e495dada44b4ef6dfe6a87493faca173b",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2022-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20220401_431AC0000000002",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "a66d2c6514647d93dca5c0f7cab123b9811f9d2ca0dc7046373387201374ca03",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2022-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20220401_502AC0000000005",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "54195e74e4e7dac19d17cf0184238fcf43e17dd25790f89a6a805ee37a98e5f5",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2022-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20220401_503AC0000000007",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "b325035e278f65c308decd870bef89a22bdb45e4407f755c8eed99b2afede10f",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2022-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20220401_503AC0000000042",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "433da924a577d8175f8757d5724c04dbc7e64dc3c15187b280952e3fc09eeab9",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2022-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20220401_503AC0000000066",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "74a86f19a04534bb1e29a5eeb76d6812cd8910b35aa470dcde5eb09e55e02f8b",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2022-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20220401_504AC0000000001",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "a12af6e9db1385e72f1ef16fa0c8fec67e44207ad925de08c8d9aad6aa8c1a91",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20190117_430AC1000000094"
+    },
+    {
+      "asof": "2022-06-17",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20220617_504AC0000000068",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "e54e1b3f2114c677fb850045589f748af9842e5104723917cb41bb43eb8bf290",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20220617_504AC0000000068"
+    },
+    {
+      "asof": "2023-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20230401_503AC0000000007",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "15881b071cc448ff8e9ab3737ce5df3ed88c761d21f30b0093bdba11d7a55ac2",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20220617_504AC0000000068"
+    },
+    {
+      "asof": "2023-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20230401_504AC0000000001",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "947146bde613c8254000548770d3b4ba369de65944cd35b0d186d85dcf458172",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20220617_504AC0000000068"
+    },
+    {
+      "asof": "2023-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20230401_504AC0000000024",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "0eb6e6cb08b0559a556d6642d94e3637b4a20e3a724c75bebb3f1eea9102936e",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20220617_504AC0000000068"
+    },
+    {
+      "asof": "2023-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20230401_504AC0000000046",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "a3a4a205a9516af3f8fd759aa2f96a5f45f30346ff12b01da4a1413c39714f22",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20220617_504AC0000000068"
+    },
+    {
+      "asof": "2023-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20230401_505AC0000000001",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "086ccf0be883b4006d04e264ff7fab5b7c37b724705f9e0c5506b8aad3e52384",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20220617_504AC0000000068"
+    },
+    {
+      "asof": "2023-06-09",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20230609_505AC0000000049",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "2513a48638fe39481ff5572fb6671fb3b2a53332462c290814e68c1e37057a1a",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20220617_504AC0000000068"
+    },
+    {
+      "asof": "2024-03-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20240301_505AC0000000001",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "88213e200cfe3184bf4409e283b171b30bedeabef2c308250ec1aedae7af01c6",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-single-paragraph-item-range",
+      "target_revision": "411AC0000000176_20220617_504AC0000000068"
+    },
+    {
+      "asof": "2024-04-01",
+      "baseline_span": [
+        43,
+        64
+      ],
+      "inferred_address_range": [
+        "16",
+        "1",
+        "2",
+        "7"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[5]/Paragraph[2]/Item[66]/ItemSentence[1]/Sentence[1]",
+      "quote": "国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号まで",
+      "revision": "325AC0000000226_20240401_504AC0000000001",
+      "sentence": "国立研究開発法人量子科学技術研究開発機構が国立研究開発法人量子科学技術研究開発機構法（平成十一年法律第百七十六号）第十六条第二号から第七号までに規定する業務の用に供する固定資産で政令で定めるもの",
+      "source_sha256": "c73b8d608e4e9ea919c766f77d8ce7f67b249d14182cdb388c5f1587dd08fe1e",
+      "span": [
+        21,
+        71
+      ],
+      "status": "unique-multi-paragraph-item-range",
+      "target_revision": "411AC0000000176_20240401_505AC0000000038"
+    }
+  ],
+  "status_counts": {
+    "outside-exact-reviewed-range-cohort": 2058,
+    "unique-multi-paragraph-item-range": 1,
+    "unique-single-paragraph-item-range": 38
+  },
+  "target_catalogue": {
+    "sha256": "a7a83e9f7a3f8787658a60c948409ec55f3526ab847980a10b07830dad6f6fe1",
+    "url": "https://laws.e-gov.go.jp/api/2/law_revisions/411AC0000000176?response_format=json"
+  },
+  "targets": {
+    "411AC0000000176_20160401_427AC0000000051": {
+      "article_number": "16",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]",
+      "item_openings": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "text": "放射線の人体への影響、放射線による人体の障害の予防、診断及び治療並びに放射線の医学的利用に関する研究開発を行うこと。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "text": "前二号に掲げる業務に係る成果を普及し、及びその活用を促進すること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+          "text": "機構の施設及び設備を科学技術に関する研究開発を行う者の共用に供すること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+          "text": "量子科学技術に関する研究者（放射線の人体への影響、放射線による人体の障害の予防、診断及び治療並びに放射線の医学的利用に関する研究者を含む。）を養成し、及びその資質の向上を図ること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
+          "text": "量子科学技術に関する技術者（放射線による人体の障害の予防、診断及び治療並びに放射線の医学的利用に関する技術者を含む。）を養成し、及びその資質の向上を図ること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[7]/ItemSentence[1]/Sentence[1]",
+          "text": "第二号に掲げる業務として行うもののほか、関係行政機関又は地方公共団体の長が必要と認めて依頼した場合に、放射線による人体の障害の予防、診断及び治療を行うこと。"
+        }
+      ],
+      "matching_paragraphs": [
+        "1"
+      ],
+      "owner": "1",
+      "paragraphs": [
+        {
+          "direct_child_kinds": [
+            "Item",
+            "ParagraphNum",
+            "ParagraphSentence"
+          ],
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "items": [
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[1]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "3",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[3]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[4]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "5",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[5]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "6",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[6]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "7",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[7]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "8",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[8]"
+            }
+          ],
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]"
+        }
+      ],
+      "range": [
+        2,
+        7
+      ],
+      "selected": [
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[3]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "4",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[4]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "5",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[5]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "6",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[6]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "7",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[7]"
+        }
+      ],
+      "sha256": "2cab275427cbbd3194d75c52a3ab6eaee56019a7258d88647c1faa9be0debb64",
+      "status": "unique-single-paragraph-item-range"
+    },
+    "411AC0000000176_20190117_430AC1000000094": {
+      "article_number": "16",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]",
+      "item_openings": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "text": "放射線の人体への影響、放射線による人体の障害の予防、診断及び治療並びに放射線の医学的利用に関する研究開発を行うこと。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "text": "前二号に掲げる業務に係る成果を普及し、及びその活用を促進すること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+          "text": "機構の施設及び設備を科学技術に関する研究開発を行う者の共用に供すること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+          "text": "量子科学技術に関する研究者（放射線の人体への影響、放射線による人体の障害の予防、診断及び治療並びに放射線の医学的利用に関する研究者を含む。）を養成し、及びその資質の向上を図ること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
+          "text": "量子科学技術に関する技術者（放射線による人体の障害の予防、診断及び治療並びに放射線の医学的利用に関する技術者を含む。）を養成し、及びその資質の向上を図ること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[7]/ItemSentence[1]/Sentence[1]",
+          "text": "第二号に掲げる業務として行うもののほか、関係行政機関又は地方公共団体の長が必要と認めて依頼した場合に、放射線による人体の障害の予防、診断及び治療を行うこと。"
+        }
+      ],
+      "matching_paragraphs": [
+        "1"
+      ],
+      "owner": "1",
+      "paragraphs": [
+        {
+          "direct_child_kinds": [
+            "Item",
+            "ParagraphNum",
+            "ParagraphSentence"
+          ],
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "items": [
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[1]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "3",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[3]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[4]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "5",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[5]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "6",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[6]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "7",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[7]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "8",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[8]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[9]"
+            }
+          ],
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]"
+        }
+      ],
+      "range": [
+        2,
+        7
+      ],
+      "selected": [
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[3]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "4",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[4]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "5",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[5]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "6",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[6]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "7",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[7]"
+        }
+      ],
+      "sha256": "b094b3bfd65ec2e33203cd8c0426d6b0f575143d10890a9825562ff5bc99663b",
+      "status": "unique-single-paragraph-item-range"
+    },
+    "411AC0000000176_20220617_504AC0000000068": {
+      "article_number": "16",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]",
+      "item_openings": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "text": "放射線の人体への影響、放射線による人体の障害の予防、診断及び治療並びに放射線の医学的利用に関する研究開発を行うこと。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "text": "前二号に掲げる業務に係る成果を普及し、及びその活用を促進すること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+          "text": "機構の施設及び設備を科学技術に関する研究開発を行う者の共用に供すること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+          "text": "量子科学技術に関する研究者（放射線の人体への影響、放射線による人体の障害の予防、診断及び治療並びに放射線の医学的利用に関する研究者を含む。）を養成し、及びその資質の向上を図ること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
+          "text": "量子科学技術に関する技術者（放射線による人体の障害の予防、診断及び治療並びに放射線の医学的利用に関する技術者を含む。）を養成し、及びその資質の向上を図ること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[7]/ItemSentence[1]/Sentence[1]",
+          "text": "第二号に掲げる業務として行うもののほか、関係行政機関又は地方公共団体の長が必要と認めて依頼した場合に、放射線による人体の障害の予防、診断及び治療を行うこと。"
+        }
+      ],
+      "matching_paragraphs": [
+        "1"
+      ],
+      "owner": "1",
+      "paragraphs": [
+        {
+          "direct_child_kinds": [
+            "Item",
+            "ParagraphNum",
+            "ParagraphSentence"
+          ],
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "items": [
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[1]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "3",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[3]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[4]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "5",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[5]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "6",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[6]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "7",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[7]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "8",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[8]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[9]"
+            }
+          ],
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]"
+        }
+      ],
+      "range": [
+        2,
+        7
+      ],
+      "selected": [
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[3]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "4",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[4]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "5",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[5]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "6",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[6]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "7",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[7]"
+        }
+      ],
+      "sha256": "05cd1b201a5ee0b07cfa482f1fd7774c7e1f911e75644763bfbfcd1331c019fe",
+      "status": "unique-single-paragraph-item-range"
+    },
+    "411AC0000000176_20240401_505AC0000000038": {
+      "additional_paragraph_sentence": "機構は、前項の業務のほか、特定先端大型研究施設の共用の促進に関する法律（平成六年法律第七十八号）第五条第一項に規定する業務を行う。",
+      "article_number": "16",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]",
+      "item_openings": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "text": "放射線の人体への影響、放射線による人体の障害の予防、診断及び治療並びに放射線の医学的利用に関する研究開発を行うこと。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "text": "前二号に掲げる業務に係る成果を普及し、及びその活用を促進すること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+          "text": "機構の施設及び設備を科学技術に関する研究開発を行う者の共用に供すること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+          "text": "量子科学技術に関する研究者（放射線の人体への影響、放射線による人体の障害の予防、診断及び治療並びに放射線の医学的利用に関する研究者を含む。）を養成し、及びその資質の向上を図ること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
+          "text": "量子科学技術に関する技術者（放射線による人体の障害の予防、診断及び治療並びに放射線の医学的利用に関する技術者を含む。）を養成し、及びその資質の向上を図ること。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[7]/ItemSentence[1]/Sentence[1]",
+          "text": "第二号に掲げる業務として行うもののほか、関係行政機関又は地方公共団体の長が必要と認めて依頼した場合に、放射線による人体の障害の予防、診断及び治療を行うこと。"
+        }
+      ],
+      "matching_paragraphs": [
+        "1"
+      ],
+      "owner": "1",
+      "paragraphs": [
+        {
+          "direct_child_kinds": [
+            "Item",
+            "ParagraphNum",
+            "ParagraphSentence"
+          ],
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "items": [
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[1]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "3",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[3]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[4]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "5",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[5]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "6",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[6]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "7",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[7]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "8",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[8]"
+            },
+            {
+              "flags": [
+                0,
+                0,
+                0
+              ],
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[9]"
+            }
+          ],
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]"
+        },
+        {
+          "direct_child_kinds": [
+            "ParagraphNum",
+            "ParagraphSentence"
+          ],
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "items": [],
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[2]"
+        }
+      ],
+      "range": [
+        2,
+        7
+      ],
+      "selected": [
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[3]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "4",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[4]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "5",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[5]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "6",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[6]"
+        },
+        {
+          "flags": [
+            0,
+            0,
+            0
+          ],
+          "number": "7",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[7]"
+        }
+      ],
+      "sha256": "8d77313cd7ed5a0d2da9bd0567185af054e87cfed3ffc79397487785480f58e9",
+      "status": "unique-multi-paragraph-item-range"
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "acquisition_manifest_sha256": [
+    "8f4eb01f41f17243da6ddecc6f123602ddccb40e32791a38a207db53a1b34f1a"
+  ],
+  "baseline_sha256": "591cc925190f5732341c97109e565109ec1882e3ef4c3e0d99c883a6adf204a5",
+  "bindings": {
+    "5f2f06e2c5eacd543a468cbc35f4ba845695e0615000e373327549b50bf528f5": {
+      "source": [
+        "415AC0000000057_20220401_502AC0000000044",
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[5]/Item[3]/ItemSentence[1]/Sentence[1]",
+        [
+          34,
+          53
+        ]
+      ],
+      "source_sha256": "65d6b9e41ddab50d957845256b9cee49f6c93489011679b03d056b5c5ad189ba",
+      "target_address": [
+        "2",
+        "1"
+      ],
+      "target_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]",
+      "target_revision": "415AC0000000059_20210519_503AC0000000037",
+      "target_sha256": "ee182673fe4bf73a6b780a70c5fab2a77b65d9e831a1b8f11b27d393953ed8c5"
+    }
+  },
+  "certificate_shards": [
+    {
+      "certificates": 1,
+      "file": "CandidateTargets0001.lean",
+      "sha256": "7ba017dec59582dd40ee0eee25852aaf3f2f7571167aa999f95d4ed51ac50b6e"
+    }
+  ],
+  "certificates": 1,
+  "claim_scope": "Recorded historical candidate and address in its archived XML",
+  "legal_applicability": "unverified",
+  "namespace": "JPVerify.HistoricalCandidateCertificates",
+  "predicate_sha256": "810c5a96dc3a87a75df4071246eb33f423495ed832149576f8fb42e9df1ca34e",
+  "report_sha256": "1eb3f7121fd67de97acd227036f4c5fd476526afbc44626a9b2020e90f20bd3a"
+}

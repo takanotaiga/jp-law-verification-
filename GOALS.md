@@ -135,7 +135,7 @@ make history-backlog-audit
 
 追加取得分と別途取得した時点指定の候補を使い、当初未保存だった9,242組を再照合した。9,234組で参照先が存在し、8組では対象条項が見つからなかった。8,856引用で初めて少なくとも1版の参照先を確認した。合計の本文未保存は4,285組。最初の256版の5,345組をLeanで一括検査するとスタック上限に達した。この5,345組を11ファイルに分け、続く3,889組を8ファイルに分けた。全9,234組がtrust 0で公理依存ゼロだった。証明が確認するのは記録した候補版での条項の存在である。 [全体の再照合集計](evidence/history-source-priority-target-summary.json) · [対象条項が見つからなかった8組](evidence/history-source-priority-nonpresent.json) · [最初の証明台帳](evidence/history-source-256-target-certificates.json) · [後続の証明台帳](evidence/history-source-512-target-certificates.json)
 
-`make check` は公開済みの23証明ファイルをLeanで再検査する。履歴データベースなしでも証明ファイルのハッシュ、証明識別子の重複と欠落、述語のソースハッシュ、公理依存を検査できる。 `make history-source-priority-audit` と `make history-source-third-priority-audit` は原XMLを使って引用と対象条項を再照合し、証明ファイルを同じ内容に生成できることを検査する。 [公開証明の検査](jplaw/history_retained_proof.py) · [実行コマンド](Makefile)
+`make check` は履歴参照の公開証明35ファイルをLeanで再検査する。履歴データベースなしでも証明ファイルのハッシュ、各台帳内での証明識別子の重複と欠落、述語のソースハッシュ、公理依存を検査できる。 `make history-source-priority-audit` と `make history-source-third-priority-audit` は原XMLを使って引用と対象条項を再照合し、証明ファイルを同じ内容に生成できることを検査する。 [公開証明の検査](jplaw/history_retained_proof.py) · [実行コマンド](Makefile)
 
 対象条項が見つからなかった8組のうち5組は、社会保険労務士法から障害者雇用促進法第74条の7第1項を参照する。2016年4月1日付の対象3版のうち1版に条がなく、残り2版には同文がある。公布した平成25年法律第46号は、引用の追加と対象条項の新設をともに2016年4月1日施行と定める。e-Govは2016年の時点指定照会を受け付けず、2017年5月31日の照会では対象のある版を返した。Leanの構造命題11件を公理依存ゼロで検査した。 [版選定と公布資料](evidence/employment-mediation-history.json) · [証明](evidence/employment-mediation-history-certificates.json)
 
@@ -144,6 +144,14 @@ make history-backlog-audit
 さらに優先取得した512候補のうち、初回505版と再試行6版が成功し、全511版が独立XML監査を通過した。新たに1,631組で参照先を確認し、2組は取得できたXMLに利用可能な本則がなかった。1,631組を4ファイルに分け、全件がLean trust 0で公理依存ゼロだった。後続の時点指定で確認した2版を含めると未保存は2,645組。全履歴台帳の集計時点で54,429版中40,824版が未保存だった。 [追加版の監査](evidence/history-source-third-priority-xml-audit.json) · [照合結果](evidence/history-source-third-priority-target-summary.json) · [追加分の証明](evidence/history-source-third-priority-target-certificates.json) · [本則のない2組](evidence/history-source-third-priority-nonpresent.json) · [全履歴の残件台帳](evidence/history-coverage-after-third-source-priority.json)
 
 本則のなかった2組は、地方交付税法第14条第2項の同じ版を指す。2017年6月2日の時点指定APIが返した別の候補版に第14条第2項があり、版ID指定で取得した原XMLと独立解析の位置が一致した。 [日付指定の照合](evidence/history-source-third-priority-date-selection.json) · [別候補版の独立XML監査](evidence/history-source-third-priority-date-selected-xml-audit.json)
+
+第4・第5取得では未保存の候補本文を合計1,238版保存し、独立XML監査で差異はなかった。最初の取得でDTD検査に触れた第4の8版と第5の12版は、1件ずつの再取得で本文を得た。初回応答の種類は記録されていないため原因は未特定。新しい取得処理は拒否した応答のメディア型、判別した形式、バイト数、SHA-256を記録する。DTD検査は維持する。第4取得の684組と第5取得の1,919組に加え、別途取得済みの旧行政機関個人情報保護法の参照先1組をLeanで公理依存ゼロで検査した。1回のXML再照合で証明用の差分、集計、要確認の参照、次回の索引を保存でき、旧方式で生成した第4の差分とバイト単位で一致した。 [第4の再試行](evidence/history-source-fourth-retry-observations.json) · [第4の証明](evidence/history-source-fourth-priority-target-certificates.json) · [第5の集計](evidence/history-source-fifth-priority-target-summary.json) · [第5の証明](evidence/history-source-fifth-priority-target-certificates.json)
+
+809版の固定した参照調査の26,238組中、26,148組で対象条項が存在し、12組で対象なし、37組で利用可能な本則なし、41組で本文を取得できなかった。本文未取得の41組は、地方税法、住民基本台帳法、番号利用法の計7版への17引用だった。7版はすべて版ID指定の取得でHTTP 404が記録され、17引用は時点指定APIが選んだ別版に対象条項が存在した。`make history-source-exact-tail-audit` は原XMLに再結合し、時点指定本文のキャッシュがない場合は、記録済みの応答とSHA-256が一致した版ID指定の保存本文から再現する。取得できなかった7版の本文と具体的な法的適用は未検証。全履歴台帳の集計時点では54,429版中39,586版が未保存だった。 [41組の版IDと時点指定比較](evidence/history-source-exact-tail-audit.json) · [全履歴の残件](evidence/history-coverage-after-fifth-source-priority.json)
+
+項番号が省略された引用のうち、量子科学技術研究開発機構法第16条第2号から第7号までを参照する39件を、13時点・4版で照合した。全件で第1項が唯一の構造上の一致であり、法令が第2項を新設した2024年4月1日以降の1件も含む。対照の地方税法第72条の2では第8項と第10項の両方に同じ号範囲があり、一意に判定できなかった。`make quantum-item-range-audit` で全範囲のLean証明5件と原文を再検査できる。 [39件と曖昧例の原文](evidence/quantum-item-range.json) · [証明](evidence/quantum-item-range-certificates.json)
+
+項番号が省略された本則の明示的な法令横断引用2,097件を、589版の原XMLと独立照合した。法令と日付の842組のうち839組はe-Govの時点指定本文、1組は版ID指定で保存した2017年以前の本文を使った。取得した参照先は353版。2,079件をXMLの号、15件を番号のある表の行に照合し、2,094件のLean証明を5ファイルで公理依存ゼロとして検査した。汎用照合で保留した3件のうち1件は上記の第16条の範囲照合で確認した。残る2件はe-Govの時点指定と版一覧の範囲外。`make history-source-unqualified-census-audit` で固定走査、原文の照合、証明と台帳を再検査する。初回の時点指定でDTD検査に触れた12組は個別の再試行で全件取得した。 [全件の出典・状態・保留](evidence/history-source-unqualified-census-summary.json) · [証明台帳](evidence/history-source-unqualified-certificates.json) · [再試行の記録](evidence/history-source-unqualified-date-retry.json)
 
 この取得で再試行後も404004だった番号利用法の1版について、2026年4月1日と5月21日の時点指定APIが返した別候補には、地方税法の5引用が指す第2条第5項が存在した。別候補を版ID指定で取得し、独立構造監査で差異はなかった。404だった版の本文は未確認。 [公式応答と5引用](evidence/history-source-individual-number-availability.json) · [別候補のXML監査](evidence/individual-number-date-selected-xml-audit.json)
 
@@ -1231,6 +1239,8 @@ XML型の組に基づく初回走査で表示名を照合できなかった303�
 沖縄の復帰に伴う運輸省令の適用の特別措置等に関する省令第44条第2項は、現在のe-Gov XMLでも国際観光ホテル整備法の「別表第一第七号の二又は別表第三第四号の三」を引用する。関連政令第27条にも別表第一・第三への引用がある。1964年の改正法には前者と同じ参照と増改築までの経過措置がある。1992年公布の改正法には「別表第一から別表第三までを削る。」とあり、施行規則の附則が1993年4月1日の施行を明記する。現行の対象法律XMLにも本則直下の別表節点は存在しない。Lean証明は削除範囲、現行XMLと版の日付順を確認する。旧別表の内容が個別事案で経過措置により適用されるかは未検証。 [1964年の改正文](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04619640502079.htm) · [1992年の削除指示](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12319920529064.htm#CA00223) · [現行参照と証明書](evidence/okinawa-hotel-appendix.json)
 
 ## 同一条の義務・禁止と数値境界
+
+民事執行法の配当手続では、第161条第7項から準用する第107条第5項の届出が第109条の即時配当義務の前提となり、第166条第3項が4週間の配当を制限する。扶養等の債権を持つ差押債権者がいない対象事件では、同じ期間は第161条第5項の管理命令も効力を生じない。適法な管理命令に基づく届出という条件のもと、4週間の禁止中に即時配当義務が発生しないことをLeanの公理依存ゼロの5証明で検査した。附則第3条第3・4項は施行日前申立てについて両方に従前の例を残す。対象の3版を原XMLで照合した。施行政令は書誌を確認し、本文未取得のため具体的な施行日はe-Gov版表示で確認した。 [義務の発生条件と待機期間](evidence/civil-distribution-timing.json) · [証明](evidence/civil-distribution-timing-certificates.json)
 
 現行法令2,184,745文のうち、「次項の規定に該当する場合を除き」等の固定語形を含む125箇所を98版の原XMLで照合した。同一条の連番次項に結び付いた110箇所のうち、対象の義務と禁止が並ぶ語形は土地改良法第8条第4・5項の1件だった。次項の対象事業全体を除く読みと、次項が実際に禁止する場合を除く読みを個別に符号化し、いずれでも義務と禁止は同時に適用されなかった。要件に適合した特別事業に決定義務が生じるかは読み方で異なる。Lean証明3件を公理依存ゼロで検査した。 [原XMLと検査範囲](evidence/next-paragraph-exclusion.json) · [証明書](evidence/next-paragraph-exclusion-certificates.json)
 

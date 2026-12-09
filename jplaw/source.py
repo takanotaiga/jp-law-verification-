@@ -41,20 +41,42 @@ def write_atomic(path, data):
         tmp.unlink(missing_ok=True)
 
 
-def fetch(url, path, validate=lambda path: None):
+def invalid_body_shape(path):
+    with path.open("rb") as handle:
+        prefix = handle.read(4096).removeprefix(b"\xef\xbb\xbf").lstrip().lower()
+    doctype = re.match(rb"(?:<\?xml[^>]*>\s*)?<!doctype\s+([a-z][a-z0-9_:.\-]*)", prefix)
+    if doctype:
+        return "html-doctype" if doctype[1] == b"html" else "other-doctype"
+    if prefix.startswith(b"<html"):
+        return "html"
+    if prefix.startswith((b"{", b"[")):
+        return "json-like"
+    return "markup" if prefix.startswith(b"<") else "other"
+
+
+def fetch(url, path, validate=lambda path: None, *, on_invalid=None):
     for attempt in range(4):
         wait = 2 ** attempt
         tmp = None
         try:
             path.parent.mkdir(parents=True, exist_ok=True)
             with urlopen(Request(url, headers={"User-Agent": "jp-law-verify/0.1"}), timeout=90) as response:
+                status = getattr(response, "status", None)
+                media_type = response.headers.get("Content-Type", "").partition(";")[0].strip().lower()
                 with tempfile.NamedTemporaryFile(dir=path.parent, delete=False) as handle:
                     tmp = Path(handle.name)
                     shutil.copyfileobj(response, handle)
                     length = response.headers.get("Content-Length")
                     if length is not None and handle.tell() != int(length):
                         raise IOError("Incomplete response")
-            validate(tmp)
+            try:
+                validate(tmp)
+            except (ValueError, ET.ParseError, zipfile.BadZipFile) as exc:
+                if on_invalid is not None:
+                    on_invalid({"attempt": attempt + 1, "status": status, "media_type": media_type,
+                                "shape": invalid_body_shape(tmp), "sha256": digest(tmp),
+                                "bytes": tmp.stat().st_size, "validation_error": str(exc)})
+                raise
             os.replace(tmp, path)
             return
         except (OSError, ValueError, ET.ParseError, zipfile.BadZipFile, IncompleteRead) as exc:

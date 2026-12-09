@@ -1,0 +1,404 @@
+{
+  "asof": "2026-12-08",
+  "assumptions": [
+    "the Article 107(5) notice arises under valid management; operative order time is no later than the notice",
+    "the creditor tested in Article 161(5) is included among the creditors counted by Article 166(3)",
+    "the filing date selects the temporally matching gate and bar under the two transitional clauses",
+    "four-week end is a supplied chronological cut; the proof does not calculate service periods",
+    "the mixed-creditor witness reads the local Article 161(5) creditor as the Article 161(1) applicant"
+  ],
+  "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "covered_protected_claims": [
+    "債務者が国及び地方公共団体以外の者から生計を維持するために支給を受ける継続的給付に係る債権",
+    "給料、賃金、俸給、退職年金及び賞与並びにこれらの性質を有する給与に係る債権",
+    "退職手当及びその性質を有する給与に係る債権については、その給付の四分の三に相当する部分は、差し押さえてはならない。"
+  ],
+  "current_bulk_sha256": "de9a39db92da13f6cb547798eb0e58083713e84c3038c6e2207177aef2ddd652",
+  "current_phrase_census": {
+    "four_week_wording": [
+      {
+        "article_number": "27",
+        "has_exactly_stated_service_based_wait": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[6]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+        "text": "前項の執行文の付された債務名義の正本に基づく強制執行は、当該執行文の付与の日から四週間を経過する前であつて、当該強制執行において不動産の占有を解く際にその占有者を特定することができる場合に限り、することができる。"
+      },
+      {
+        "article_number": "39",
+        "has_exactly_stated_service_based_wait": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[18]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "text": "前項第八号に掲げる文書のうち弁済を受けた旨を記載した文書の提出による強制執行の停止は、四週間に限るものとする。"
+      },
+      {
+        "article_number": "155",
+        "has_exactly_stated_service_based_wait": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[14]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "text": "差し押さえられた金銭債権が第百五十二条第一項各号に掲げる債権又は同条第二項に規定する債権である場合（差押債権者の債権に第百五十一条の二第一項各号に掲げる義務に係る金銭債権が含まれているときを除く。）における前項の規定の適用については、同項中「一週間」とあるのは、「四週間」とする。"
+      },
+      {
+        "article_number": "155",
+        "has_exactly_stated_service_based_wait": false,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[14]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+        "text": "第一項の規定により金銭債権を取り立てることができることとなつた日から二年を経過した後四週間以内に差押債権者が前二項の規定による届出をしないときは、執行裁判所は、差押命令を取り消すことができる。"
+      },
+      {
+        "article_number": "159",
+        "has_exactly_stated_service_based_wait": true,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[18]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+        "text": "差し押さえられた金銭債権が第百五十二条第一項各号に掲げる債権又は同条第二項に規定する債権である場合（差押債権者の債権に第百五十一条の二第一項各号に掲げる義務に係る金銭債権が含まれているときを除く。）における前項の規定の適用については、同項中「確定しなければ」とあるのは、「確定し、かつ、債務者に対して差押命令が送達された日から四週間を経過するまでは、」とする。"
+      },
+      {
+        "article_number": "161",
+        "has_exactly_stated_service_based_wait": true,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[20]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+        "text": "差し押さえられた債権が第百五十二条第一項各号に掲げる債権又は同条第二項に規定する債権である場合（差押債権者の債権に第百五十一条の二第一項各号に掲げる義務に係る金銭債権が含まれているときを除く。）における前項の規定の適用については、同項中「確定しなければ」とあるのは、「確定し、かつ、債務者に対して差押命令が送達された日から四週間を経過するまでは、」とする。"
+      },
+      {
+        "article_number": "166",
+        "has_exactly_stated_service_based_wait": true,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[26]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "text": "差し押さえられた債権が第百五十二条第一項各号に掲げる債権又は同条第二項に規定する債権である場合（差押債権者（数人あるときは、そのうち少なくとも一人以上）の債権に第百五十一条の二第一項各号に掲げる義務に係る金銭債権が含まれているときを除く。）には、債務者に対して差押命令が送達された日から四週間を経過するまでは、配当等を実施してはならない。"
+      }
+    ],
+    "screened_current_main_sentences": 1100
+  },
+  "edition_dates": {
+    "cabinet_order_catalogue": {
+      "number": "令和元年政令第189号",
+      "promulgation": "令和元年12月18日",
+      "source": {
+        "archive": "api/ndl-index/df5ae8723011c86dad968d6a596b9eb4379a7e245fc7b51e944b5cb2058425e0.json",
+        "sha256": "56e75dde375b55c5ed05c5012192f83867ff4aaf614e80f25959330717c5bef0",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000149866"
+      },
+      "title": "民事執行法及び国際的な子の奪取の民事上の側面に関する条約の実施に関する法律の一部を改正する法律の施行期日を定める政令"
+    },
+    "date_authority_limit": "April 1 is confirmed by the official amended XML revision metadata; the indexed cabinet order's full promulgated text was not obtained",
+    "e_gov_edition_date": "2020-04-01"
+  },
+  "editions": {
+    "commencement": {
+      "articles": {
+        "107": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Division[3]/Article[18]",
+          "sentence_rows": {
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "管理人は、前条第一項に規定する費用を支払い、執行裁判所の定める期間ごとに、配当等に充てるべき金銭の額を計算して、配当等を実施しなければならない。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "債権者が一人である場合又は債権者が二人以上であつて配当等に充てるべき金銭で各債権者の債権及び執行費用の全部を弁済することができる場合には、管理人は、債権者に弁済金を交付し、剰余金を債務者に交付する。",
+            "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "前項に規定する場合を除き、配当等に充てるべき金銭の配当について債権者間に協議が調つたときは、管理人は、その協議に従い配当を実施する。",
+            "Paragraph[4]/Item[1]/ItemSentence[1]/Sentence[1]": "差押債権者のうち次のイからハまでのいずれかに該当するもの",
+            "Paragraph[4]/Item[1]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]": "第一項の期間の満了までに強制管理の申立てをしたもの",
+            "Paragraph[4]/Item[1]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]": "第一項の期間の満了までに一般の先取特権の実行として第百八十条第二号に規定する担保不動産収益執行の申立てをしたもの",
+            "Paragraph[4]/Item[1]/Subitem1[3]/Subitem1Sentence[1]/Sentence[1]": "第一項の期間の満了までに第百八十条第二号に規定する担保不動産収益執行の申立てをしたもの（ロに掲げるものを除く。）であつて、当該申立てが最初の強制管理の開始決定に係る差押えの登記前に登記（民事保全法第五十三条第二項に規定する保全仮登記を含む。）がされた担保権に基づくもの",
+            "Paragraph[4]/Item[2]/ItemSentence[1]/Sentence[1]": "仮差押債権者（第一項の期間の満了までに、強制管理の方法による仮差押えの執行の申立てをしたものに限る。）",
+            "Paragraph[4]/Item[3]/ItemSentence[1]/Sentence[1]": "第一項の期間の満了までに配当要求をした債権者",
+            "Paragraph[4]/ParagraphSentence[1]/Sentence[1]": "配当等を受けるべき債権者は、次に掲げる者とする。",
+            "Paragraph[5]/ParagraphSentence[1]/Sentence[1]": "第三項の協議が調わないときは、管理人は、その事情を執行裁判所に届け出なければならない。"
+          }
+        },
+        "109": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Division[3]/Article[20]",
+          "sentence_rows": {
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "執行裁判所は、第百七条第五項の規定による届出があつた場合には直ちに、第百四条第一項又は前条の規定による届出があつた場合には供託の事由が消滅したときに、配当等の手続を実施しなければならない。"
+          }
+        },
+        "151_2": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[10]",
+          "sentence_rows": {
+            "Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]": "民法第七百五十二条の規定による夫婦間の協力及び扶助の義務",
+            "Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]": "民法第七百六十条の規定による婚姻から生ずる費用の分担の義務",
+            "Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]": "民法第七百六十六条（同法第七百四十九条、第七百七十一条及び第七百八十八条において準用する場合を含む。）の規定による子の監護に関する義務",
+            "Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]": "民法第八百七十七条から第八百八十条までの規定による扶養の義務",
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "債権者が次に掲げる義務に係る確定期限の定めのある定期金債権を有する場合において、その一部に不履行があるときは、第三十条第一項の規定にかかわらず、当該定期金債権のうち確定期限が到来していないものについても、債権執行を開始することができる。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "前項の規定により開始する債権執行においては、各定期金債権について、その確定期限の到来後に弁済期が到来する給料その他継続的給付に係る債権のみを差し押さえることができる。"
+          }
+        },
+        "152": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[11]",
+          "sentence_rows": {
+            "Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]": "債務者が国及び地方公共団体以外の者から生計を維持するために支給を受ける継続的給付に係る債権",
+            "Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]": "給料、賃金、俸給、退職年金及び賞与並びにこれらの性質を有する給与に係る債権",
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "次に掲げる債権については、その支払期に受けるべき給付の四分の三に相当する部分（その額が標準的な世帯の必要生計費を勘案して政令で定める額を超えるときは、政令で定める額に相当する部分）は、差し押さえてはならない。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "退職手当及びその性質を有する給与に係る債権については、その給付の四分の三に相当する部分は、差し押さえてはならない。",
+            "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "債権者が前条第一項各号に掲げる義務に係る金銭債権（金銭の支払を目的とする債権をいう。以下同じ。）を請求する場合における前二項の規定の適用については、前二項中「四分の三」とあるのは、「二分の一」とする。"
+          }
+        },
+        "155": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[14]",
+          "sentence_rows": {
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "金銭債権を差し押さえた債権者は、債務者に対して差押命令が送達された日から一週間を経過したときは、その債権を取り立てることができる。",
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[2]": "ただし、差押債権者の債権及び執行費用の額を超えて支払を受けることができない。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "差し押さえられた金銭債権が第百五十二条第一項各号に掲げる債権又は同条第二項に規定する債権である場合（差押債権者の債権に第百五十一条の二第一項各号に掲げる義務に係る金銭債権が含まれているときを除く。）における前項の規定の適用については、同項中「一週間」とあるのは、「四週間」とする。",
+            "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "差押債権者が第三債務者から支払を受けたときは、その債権及び執行費用は、支払を受けた額の限度で、弁済されたものとみなす。",
+            "Paragraph[4]/ParagraphSentence[1]/Sentence[1]": "差押債権者は、前項の支払を受けたときは、直ちに、その旨を執行裁判所に届け出なければならない。",
+            "Paragraph[5]/ParagraphSentence[1]/Sentence[1]": "差押債権者は、第一項の規定により金銭債権を取り立てることができることとなつた日（前項又はこの項の規定による届出をした場合にあつては、最後に当該届出をした日。次項において同じ。）から第三項の支払を受けることなく二年を経過したときは、同項の支払を受けていない旨を執行裁判所に届け出なければならない。",
+            "Paragraph[6]/ParagraphSentence[1]/Sentence[1]": "第一項の規定により金銭債権を取り立てることができることとなつた日から二年を経過した後四週間以内に差押債権者が前二項の規定による届出をしないときは、執行裁判所は、差押命令を取り消すことができる。",
+            "Paragraph[7]/ParagraphSentence[1]/Sentence[1]": "差押債権者が前項の規定により差押命令を取り消す旨の決定の告知を受けてから一週間の不変期間内に第四項の規定による届出（差し押さえられた金銭債権の全部の支払を受けた旨の届出を除く。）又は第五項の規定による届出をしたときは、当該決定は、その効力を失う。",
+            "Paragraph[8]/ParagraphSentence[1]/Sentence[1]": "差押債権者が第五項に規定する期間を経過する前に執行裁判所に第三項の支払を受けていない旨の届出をしたときは、第五項及び第六項の規定の適用については、第五項の規定による届出があつたものとみなす。"
+          }
+        },
+        "161": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[20]",
+          "sentence_rows": {
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "差し押さえられた債権が、条件付若しくは期限付であるとき、又は反対給付に係ることその他の事由によりその取立てが困難であるときは、執行裁判所は、差押債権者の申立てにより、その債権を執行裁判所が定めた価額で支払に代えて差押債権者に譲渡する命令（以下「譲渡命令」という。）、取立てに代えて、執行裁判所の定める方法によりその債権の売却を執行官に命ずる命令（以下「売却命令」という。）又は管理人を選任してその債権の管理を命ずる命令（以下「管理命令」という。）その他相当な方法による換価を命ずる命令を発することができる。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "執行裁判所は、前項の規定による決定をする場合には、債務者を審尋しなければならない。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[2]": "ただし、債務者が外国にあるとき、又はその住所が知れないときは、この限りでない。",
+            "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "第一項の申立てについての決定に対しては、執行抗告をすることができる。",
+            "Paragraph[4]/ParagraphSentence[1]/Sentence[1]": "第一項の規定による決定は、確定しなければその効力を生じない。",
+            "Paragraph[5]/ParagraphSentence[1]/Sentence[1]": "差し押さえられた債権が第百五十二条第一項各号に掲げる債権又は同条第二項に規定する債権である場合（差押債権者の債権に第百五十一条の二第一項各号に掲げる義務に係る金銭債権が含まれているときを除く。）における前項の規定の適用については、同項中「確定しなければ」とあるのは、「確定し、かつ、債務者に対して差押命令が送達された日から四週間を経過するまでは、」とする。",
+            "Paragraph[6]/ParagraphSentence[1]/Sentence[1]": "執行官は、差し押さえられた債権を売却したときは、債務者に代わり、第三債務者に対し、確定日付のある証書によりその譲渡の通知をしなければならない。",
+            "Paragraph[7]/ParagraphSentence[1]/Sentence[1]": "第百五十九条第二項及び第三項並びに前条の規定は譲渡命令について、第百五十九条第七項の規定は譲渡命令に対する執行抗告について、第六十五条及び第六十八条の規定は売却命令に基づく執行官の売却について、第百五十九条第二項の規定は管理命令について、第八十四条第三項及び第四項、第八十八条、第九十四条第二項、第九十五条第一項、第三項及び第四項、第九十八条から第百四条まで並びに第百六条から第百十条までの規定は管理命令に基づく管理について、それぞれ準用する。",
+            "Paragraph[7]/ParagraphSentence[1]/Sentence[2]": "この場合において、第八十四条第三項及び第四項中「代金の納付後」とあるのは、「第百六十一条第七項において準用する第百七条第一項の期間の経過後」と読み替えるものとする。"
+          }
+        },
+        "166": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[25]",
+          "sentence_rows": {
+            "Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]": "第百五十六条第一項若しくは第二項又は第百五十七条第五項の規定による供託がされた場合",
+            "Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]": "売却命令による売却がされた場合",
+            "Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]": "第百六十三条第二項の規定により売得金が提出された場合",
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "執行裁判所は、第百六十一条第七項において準用する第百九条に規定する場合のほか、次に掲げる場合には、配当等を実施しなければならない。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "第八十四条、第八十五条及び第八十八条から第九十二条までの規定は、前項の規定により執行裁判所が実施する配当等の手続について準用する。",
+            "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "差し押さえられた債権が第百五十二条第一項各号に掲げる債権又は同条第二項に規定する債権である場合（差押債権者（数人あるときは、そのうち少なくとも一人以上）の債権に第百五十一条の二第一項各号に掲げる義務に係る金銭債権が含まれているときを除く。）には、債務者に対して差押命令が送達された日から四週間を経過するまでは、配当等を実施してはならない。"
+          }
+        }
+      },
+      "source": {
+        "amendment": "令和元年法律第二号",
+        "archive": "api/historical-text/354AC0000000004_20200401_501AC0000000002.xml",
+        "date": "2020-04-01",
+        "law_number": "昭和五十四年法律第四号",
+        "revision": "354AC0000000004_20200401_501AC0000000002",
+        "sha256": "0be8e125bb338a2370291893912da3796d08e0e44a6b69a92879179b05ad1ac5",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004_20200401_501AC0000000002?response_format=xml"
+      }
+    },
+    "current": {
+      "articles": {
+        "107": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Division[3]/Article[18]",
+          "sentence_rows": {
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "管理人は、前条第一項に規定する費用を支払い、執行裁判所の定める期間ごとに、配当等に充てるべき金銭の額を計算して、配当等を実施しなければならない。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "債権者が一人である場合又は債権者が二人以上であつて配当等に充てるべき金銭で各債権者の債権及び執行費用の全部を弁済することができる場合には、管理人は、債権者に弁済金を交付し、剰余金を債務者に交付する。",
+            "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "前項に規定する場合を除き、配当等に充てるべき金銭の配当について債権者間に協議が調つたときは、管理人は、その協議に従い配当を実施する。",
+            "Paragraph[4]/Item[1]/ItemSentence[1]/Sentence[1]": "差押債権者のうち次のイからハまでのいずれかに該当するもの",
+            "Paragraph[4]/Item[1]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]": "第一項の期間の満了までに強制管理の申立てをしたもの",
+            "Paragraph[4]/Item[1]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]": "第一項の期間の満了までに一般の先取特権の実行として第百八十条第二号に規定する担保不動産収益執行の申立てをしたもの",
+            "Paragraph[4]/Item[1]/Subitem1[3]/Subitem1Sentence[1]/Sentence[1]": "第一項の期間の満了までに第百八十条第二号に規定する担保不動産収益執行の申立てをしたもの（ロに掲げるものを除く。）であつて、当該申立てが最初の強制管理の開始決定に係る差押えの登記前に登記（民事保全法第五十三条第二項に規定する保全仮登記を含む。）がされた担保権に基づくもの",
+            "Paragraph[4]/Item[2]/ItemSentence[1]/Sentence[1]": "仮差押債権者（第一項の期間の満了までに、強制管理の方法による仮差押えの執行の申立てをしたものに限る。）",
+            "Paragraph[4]/Item[3]/ItemSentence[1]/Sentence[1]": "第一項の期間の満了までに配当要求をした債権者",
+            "Paragraph[4]/ParagraphSentence[1]/Sentence[1]": "配当等を受けるべき債権者は、次に掲げる者とする。",
+            "Paragraph[5]/ParagraphSentence[1]/Sentence[1]": "第三項の協議が調わないときは、管理人は、その事情を執行裁判所に届け出なければならない。"
+          }
+        },
+        "109": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Division[3]/Article[20]",
+          "sentence_rows": {
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "執行裁判所は、第百七条第五項の規定による届出があつた場合には直ちに、第百四条第一項又は前条の規定による届出があつた場合には供託の事由が消滅したときに、配当等の手続を実施しなければならない。"
+          }
+        },
+        "151_2": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[10]",
+          "sentence_rows": {
+            "Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]": "民法第七百五十二条の規定による夫婦間の協力及び扶助の義務",
+            "Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]": "民法第七百六十条の規定による婚姻から生ずる費用の分担の義務",
+            "Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]": "民法第七百六十六条及び第七百六十六条の三（これらの規定を同法第七百四十九条、第七百七十一条及び第七百八十八条において準用する場合を含む。）の規定による子の監護に関する義務",
+            "Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]": "民法第八百七十七条から第八百八十条までの規定による扶養の義務",
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "債権者が次に掲げる義務に係る確定期限の定めのある定期金債権を有する場合において、その一部に不履行があるときは、第三十条第一項の規定にかかわらず、当該定期金債権のうち確定期限が到来していないものについても、債権執行を開始することができる。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "前項の規定により開始する債権執行においては、各定期金債権について、その確定期限の到来後に弁済期が到来する給料その他継続的給付に係る債権のみを差し押さえることができる。"
+          }
+        },
+        "152": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[11]",
+          "sentence_rows": {
+            "Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]": "債務者が国及び地方公共団体以外の者から生計を維持するために支給を受ける継続的給付に係る債権",
+            "Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]": "給料、賃金、俸給、退職年金及び賞与並びにこれらの性質を有する給与に係る債権",
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "次に掲げる債権については、その支払期に受けるべき給付の四分の三に相当する部分（その額が標準的な世帯の必要生計費を勘案して政令で定める額を超えるときは、政令で定める額に相当する部分）は、差し押さえてはならない。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "退職手当及びその性質を有する給与に係る債権については、その給付の四分の三に相当する部分は、差し押さえてはならない。",
+            "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "債権者が前条第一項各号に掲げる義務に係る金銭債権（金銭の支払を目的とする債権をいう。以下同じ。）を請求する場合における前二項の規定の適用については、前二項中「四分の三」とあるのは、「二分の一」とする。"
+          }
+        },
+        "155": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[14]",
+          "sentence_rows": {
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "金銭債権を差し押さえた債権者は、債務者に対して差押命令が送達された日から一週間を経過したときは、その債権を取り立てることができる。",
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[2]": "ただし、差押債権者の債権及び執行費用の額を超えて支払を受けることができない。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "差し押さえられた金銭債権が第百五十二条第一項各号に掲げる債権又は同条第二項に規定する債権である場合（差押債権者の債権に第百五十一条の二第一項各号に掲げる義務に係る金銭債権が含まれているときを除く。）における前項の規定の適用については、同項中「一週間」とあるのは、「四週間」とする。",
+            "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "差押債権者が第三債務者から支払を受けたときは、その債権及び執行費用は、支払を受けた額の限度で、弁済されたものとみなす。",
+            "Paragraph[4]/ParagraphSentence[1]/Sentence[1]": "差押債権者は、前項の支払を受けたときは、直ちに、その旨を執行裁判所に届け出なければならない。",
+            "Paragraph[5]/ParagraphSentence[1]/Sentence[1]": "差押債権者は、第一項の規定により金銭債権を取り立てることができることとなつた日（前項又はこの項の規定による届出をした場合にあつては、最後に当該届出をした日。次項において同じ。）から第三項の支払を受けることなく二年を経過したときは、同項の支払を受けていない旨を執行裁判所に届け出なければならない。",
+            "Paragraph[6]/ParagraphSentence[1]/Sentence[1]": "第一項の規定により金銭債権を取り立てることができることとなつた日から二年を経過した後四週間以内に差押債権者が前二項の規定による届出をしないときは、執行裁判所は、差押命令を取り消すことができる。",
+            "Paragraph[7]/ParagraphSentence[1]/Sentence[1]": "差押債権者が前項の規定により差押命令を取り消す旨の決定の告知を受けてから一週間の不変期間内に第四項の規定による届出（差し押さえられた金銭債権の全部の支払を受けた旨の届出を除く。）又は第五項の規定による届出をしたときは、当該決定は、その効力を失う。",
+            "Paragraph[8]/ParagraphSentence[1]/Sentence[1]": "差押債権者が第五項に規定する期間を経過する前に執行裁判所に第三項の支払を受けていない旨の届出をしたときは、第五項及び第六項の規定の適用については、第五項の規定による届出があつたものとみなす。"
+          }
+        },
+        "161": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[20]",
+          "sentence_rows": {
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "差し押さえられた債権が、条件付若しくは期限付であるとき、又は反対給付に係ることその他の事由によりその取立てが困難であるときは、執行裁判所は、差押債権者の申立てにより、その債権を執行裁判所が定めた価額で支払に代えて差押債権者に譲渡する命令（以下「譲渡命令」という。）、取立てに代えて、執行裁判所の定める方法によりその債権の売却を執行官に命ずる命令（以下「売却命令」という。）又は管理人を選任してその債権の管理を命ずる命令（以下「管理命令」という。）その他相当な方法による換価を命ずる命令（第百六十七条の十第一項において「譲渡命令等」と総称する。）を発することができる。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "執行裁判所は、前項の規定による決定をする場合には、債務者を審尋しなければならない。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[2]": "ただし、債務者が外国にあるとき、又はその住所が知れないときは、この限りでない。",
+            "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "第一項の申立てについての決定に対しては、執行抗告をすることができる。",
+            "Paragraph[4]/ParagraphSentence[1]/Sentence[1]": "第一項の規定による決定は、確定しなければその効力を生じない。",
+            "Paragraph[5]/ParagraphSentence[1]/Sentence[1]": "差し押さえられた債権が第百五十二条第一項各号に掲げる債権又は同条第二項に規定する債権である場合（差押債権者の債権に第百五十一条の二第一項各号に掲げる義務に係る金銭債権が含まれているときを除く。）における前項の規定の適用については、同項中「確定しなければ」とあるのは、「確定し、かつ、債務者に対して差押命令が送達された日から四週間を経過するまでは、」とする。",
+            "Paragraph[6]/ParagraphSentence[1]/Sentence[1]": "執行官は、差し押さえられた債権を売却したときは、債務者に代わり、第三債務者に対し、確定日付のある証書によりその譲渡の通知をしなければならない。",
+            "Paragraph[7]/ParagraphSentence[1]/Sentence[1]": "第百五十九条第二項及び第三項並びに前条の規定は譲渡命令について、第百五十九条第七項の規定は譲渡命令に対する執行抗告について、第六十五条及び第六十八条の規定は売却命令に基づく執行官の売却について、第百五十九条第二項の規定は管理命令について、第八十四条第三項及び第四項、第八十八条、第九十四条第二項、第九十五条第一項、第三項及び第四項、第九十八条から第百四条まで並びに第百六条から第百十条までの規定は管理命令に基づく管理について、それぞれ準用する。",
+            "Paragraph[7]/ParagraphSentence[1]/Sentence[2]": "この場合において、第八十四条第三項及び第四項中「代金の納付後」とあるのは、「第百六十一条第七項において準用する第百七条第一項の期間の経過後」と読み替えるものとする。"
+          }
+        },
+        "166": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[26]",
+          "sentence_rows": {
+            "Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]": "第百五十六条第一項から第三項まで又は第百五十七条第五項の規定による供託がされた場合",
+            "Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]": "売却命令による売却がされた場合",
+            "Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]": "第百六十三条第二項の規定により売得金が提出された場合",
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "執行裁判所は、第百六十一条第七項において準用する第百九条に規定する場合のほか、次に掲げる場合には、配当等を実施しなければならない。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "第八十四条から第八十六条まで及び第八十八条から第九十二条までの規定は、前項の規定により執行裁判所が実施する配当等の手続について準用する。",
+            "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "差し押さえられた債権が第百五十二条第一項各号に掲げる債権又は同条第二項に規定する債権である場合（差押債権者（数人あるときは、そのうち少なくとも一人以上）の債権に第百五十一条の二第一項各号に掲げる義務に係る金銭債権が含まれているときを除く。）には、債務者に対して差押命令が送達された日から四週間を経過するまでは、配当等を実施してはならない。"
+          }
+        }
+      },
+      "source": {
+        "amendment": "令和五年法律第五十三号",
+        "archive": "api/historical-text/354AC0000000004_20260521_505AC0000000053.xml",
+        "date": "2026-05-21",
+        "law_number": "昭和五十四年法律第四号",
+        "revision": "354AC0000000004_20260521_505AC0000000053",
+        "sha256": "9084fcc52f7dcc805f44f17e5280d0055c65e9cb9926772948ae066c6656eaf0",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004_20260521_505AC0000000053?response_format=xml"
+      }
+    },
+    "former": {
+      "articles": {
+        "107": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Division[3]/Article[18]",
+          "sentence_rows": {
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "管理人は、前条第一項に規定する費用を支払い、執行裁判所の定める期間ごとに、配当等に充てるべき金銭の額を計算して、配当等を実施しなければならない。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "債権者が一人である場合又は債権者が二人以上であつて配当等に充てるべき金銭で各債権者の債権及び執行費用の全部を弁済することができる場合には、管理人は、債権者に弁済金を交付し、剰余金を債務者に交付する。",
+            "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "前項に規定する場合を除き、配当等に充てるべき金銭の配当について債権者間に協議が調つたときは、管理人は、その協議に従い配当を実施する。",
+            "Paragraph[4]/Item[1]/ItemSentence[1]/Sentence[1]": "差押債権者のうち次のイからハまでのいずれかに該当するもの",
+            "Paragraph[4]/Item[1]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]": "第一項の期間の満了までに強制管理の申立てをしたもの",
+            "Paragraph[4]/Item[1]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]": "第一項の期間の満了までに一般の先取特権の実行として第百八十条第二号に規定する担保不動産収益執行の申立てをしたもの",
+            "Paragraph[4]/Item[1]/Subitem1[3]/Subitem1Sentence[1]/Sentence[1]": "第一項の期間の満了までに第百八十条第二号に規定する担保不動産収益執行の申立てをしたもの（ロに掲げるものを除く。）であつて、当該申立てが最初の強制管理の開始決定に係る差押えの登記前に登記（民事保全法第五十三条第二項に規定する保全仮登記を含む。）がされた担保権に基づくもの",
+            "Paragraph[4]/Item[2]/ItemSentence[1]/Sentence[1]": "仮差押債権者（第一項の期間の満了までに、強制管理の方法による仮差押えの執行の申立てをしたものに限る。）",
+            "Paragraph[4]/Item[3]/ItemSentence[1]/Sentence[1]": "第一項の期間の満了までに配当要求をした債権者",
+            "Paragraph[4]/ParagraphSentence[1]/Sentence[1]": "配当等を受けるべき債権者は、次に掲げる者とする。",
+            "Paragraph[5]/ParagraphSentence[1]/Sentence[1]": "第三項の協議が調わないときは、管理人は、その事情を執行裁判所に届け出なければならない。"
+          }
+        },
+        "109": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Division[3]/Article[20]",
+          "sentence_rows": {
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "執行裁判所は、第百七条第五項の規定による届出があつた場合には直ちに、第百四条第一項又は前条の規定による届出があつた場合には供託の事由が消滅したときに、配当等の手続を実施しなければならない。"
+          }
+        },
+        "151_2": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[10]",
+          "sentence_rows": {
+            "Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]": "民法第七百五十二条の規定による夫婦間の協力及び扶助の義務",
+            "Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]": "民法第七百六十条の規定による婚姻から生ずる費用の分担の義務",
+            "Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]": "民法第七百六十六条（同法第七百四十九条、第七百七十一条及び第七百八十八条において準用する場合を含む。）の規定による子の監護に関する義務",
+            "Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]": "民法第八百七十七条から第八百八十条までの規定による扶養の義務",
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "債権者が次に掲げる義務に係る確定期限の定めのある定期金債権を有する場合において、その一部に不履行があるときは、第三十条第一項の規定にかかわらず、当該定期金債権のうち確定期限が到来していないものについても、債権執行を開始することができる。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "前項の規定により開始する債権執行においては、各定期金債権について、その確定期限の到来後に弁済期が到来する給料その他継続的給付に係る債権のみを差し押さえることができる。"
+          }
+        },
+        "152": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[11]",
+          "sentence_rows": {
+            "Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]": "債務者が国及び地方公共団体以外の者から生計を維持するために支給を受ける継続的給付に係る債権",
+            "Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]": "給料、賃金、俸給、退職年金及び賞与並びにこれらの性質を有する給与に係る債権",
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "次に掲げる債権については、その支払期に受けるべき給付の四分の三に相当する部分（その額が標準的な世帯の必要生計費を勘案して政令で定める額を超えるときは、政令で定める額に相当する部分）は、差し押さえてはならない。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "退職手当及びその性質を有する給与に係る債権については、その給付の四分の三に相当する部分は、差し押さえてはならない。",
+            "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "債権者が前条第一項各号に掲げる義務に係る金銭債権（金銭の支払を目的とする債権をいう。以下同じ。）を請求する場合における前二項の規定の適用については、前二項中「四分の三」とあるのは、「二分の一」とする。"
+          }
+        },
+        "155": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[14]",
+          "sentence_rows": {
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "金銭債権を差し押さえた債権者は、債務者に対して差押命令が送達された日から一週間を経過したときは、その債権を取り立てることができる。",
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[2]": "ただし、差押債権者の債権及び執行費用の額を超えて支払を受けることができない。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "差押債権者が第三債務者から支払を受けたときは、その債権及び執行費用は、支払を受けた額の限度で、弁済されたものとみなす。",
+            "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "差押債権者は、前項の支払を受けたときは、直ちに、その旨を執行裁判所に届け出なければならない。"
+          }
+        },
+        "161": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[20]",
+          "sentence_rows": {
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "差し押さえられた債権が、条件付若しくは期限付であるとき、又は反対給付に係ることその他の事由によりその取立てが困難であるときは、執行裁判所は、差押債権者の申立てにより、その債権を執行裁判所が定めた価額で支払に代えて差押債権者に譲渡する命令（以下「譲渡命令」という。）、取立てに代えて、執行裁判所の定める方法によりその債権の売却を執行官に命ずる命令（以下「売却命令」という。）又は管理人を選任してその債権の管理を命ずる命令（以下「管理命令」という。）その他相当な方法による換価を命ずる命令を発することができる。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "執行裁判所は、前項の規定による決定をする場合には、債務者を審尋しなければならない。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[2]": "ただし、債務者が外国にあるとき、又はその住所が知れないときは、この限りでない。",
+            "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "第一項の申立てについての決定に対しては、執行抗告をすることができる。",
+            "Paragraph[4]/ParagraphSentence[1]/Sentence[1]": "第一項の規定による決定は、確定しなければその効力を生じない。",
+            "Paragraph[5]/ParagraphSentence[1]/Sentence[1]": "執行官は、差し押さえられた債権を売却したときは、債務者に代わり、第三債務者に対し、確定日付のある証書によりその譲渡の通知をしなければならない。",
+            "Paragraph[6]/ParagraphSentence[1]/Sentence[1]": "第百五十九条第二項及び第三項並びに前条の規定は譲渡命令について、第百五十九条第六項の規定は譲渡命令に対する執行抗告について、第六十五条及び第六十八条の規定は売却命令に基づく執行官の売却について、第百五十九条第二項の規定は管理命令について、第八十四条第三項及び第四項、第八十八条、第九十四条第二項、第九十五条第一項、第三項及び第四項、第九十八条から第百四条まで並びに第百六条から第百十条までの規定は管理命令に基づく管理について準用する。",
+            "Paragraph[6]/ParagraphSentence[1]/Sentence[2]": "この場合において、第八十四条第三項及び第四項中「代金の納付後」とあるのは、「第百六十一条において準用する第百七条第一項の期間の経過後」と読み替えるものとする。"
+          }
+        },
+        "166": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[25]",
+          "sentence_rows": {
+            "Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]": "第百五十六条第一項若しくは第二項又は第百五十七条第五項の規定による供託がされた場合",
+            "Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]": "売却命令による売却がされた場合",
+            "Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]": "第百六十三条第二項の規定により売得金が提出された場合",
+            "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "執行裁判所は、第百六十一条第六項において準用する第百九条に規定する場合のほか、次に掲げる場合には、配当等を実施しなければならない。",
+            "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "第八十四条、第八十五条及び第八十八条から第九十二条までの規定は、前項の規定により執行裁判所が実施する配当等の手続について準用する。"
+          }
+        }
+      },
+      "source": {
+        "amendment": "令和元年法律第二号",
+        "archive": "api/historical-text/354AC0000000004_20190517_501AC0000000002.xml",
+        "date": "2019-05-17",
+        "law_number": "昭和五十四年法律第四号",
+        "revision": "354AC0000000004_20190517_501AC0000000002",
+        "sha256": "e4a3006379f0e2178276dc42ee570ee9540d222d0f1c15651a8b8a6d96cb8756",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004_20190517_501AC0000000002?response_format=xml"
+      }
+    }
+  },
+  "enacted_amendment": {
+    "anchors": {
+      "CA00028": "第百五十五条中第三項を第四項とし、第二項を第三項とし、第一項の次に次の一項を加える。",
+      "CA00029": "２　差し押さえられた金銭債権が第百五十二条第一項各号に掲げる債権又は同条第二項に規定する債権である場合（差押債権者の債権に第百五十一条の二第一項各号に掲げる義務に係る金銭債権が含まれているときを除く。）における前項の規定の適用については、同項中「一週間」とあるのは、「四週間」とする。",
+      "CA00038": "第百六十一条第六項中「第百五十九条第六項」を「第百五十九条第七項」に改め、「管理について」の下に「、それぞれ」を加え、「第百六十一条」を「第百六十一条第七項」に改め、同項を同条第七項とし、同条中第五項を第六項とし、第四項の次に次の一項を加える。",
+      "CA00039": "５　差し押さえられた債権が第百五十二条第一項各号に掲げる債権又は同条第二項に規定する債権である場合（差押債権者の債権に第百五十一条の二第一項各号に掲げる義務に係る金銭債権が含まれているときを除く。）における前項の規定の適用については、同項中「確定しなければ」とあるのは、「確定し、かつ、債務者に対して差押命令が送達された日から四週間を経過するまでは、」とする。",
+      "CA00041": "第百六十六条第一項中「第百六十一条第六項」を「第百六十一条第七項」に改め、同条に次の一項を加える。",
+      "CA00042": "３　差し押さえられた債権が第百五十二条第一項各号に掲げる債権又は同条第二項に規定する債権である場合（差押債権者（数人あるときは、そのうち少なくとも一人以上）の債権に第百五十一条の二第一項各号に掲げる義務に係る金銭債権が含まれているときを除く。）には、債務者に対して差押命令が送達された日から四週間を経過するまでは、配当等を実施してはならない。",
+      "DA00157": "第一条　この法律は、公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。",
+      "DA00165": "第三条　施行日前に申し立てられた民事執行の事件に係る金銭債権を差し押さえた債権者がその債権を取り立てることができるようになるための期間については、新民事執行法第百五十五条第二項（これを準用し、又はその例による場合を含む。）の規定にかかわらず、なお従前の例による。",
+      "DA00167": "３　施行日前に申し立てられた民事執行の事件に係る新民事執行法第百五十九条第一項又は第百六十一条第一項（これらを準用し、又はその例による場合を含む。）の規定による決定の効力については、新民事執行法第百五十九条第六項及び第百六十一条第五項（これらを準用し、又はその例による場合を含む。）の規定にかかわらず、なお従前の例による。",
+      "DA00168": "４　施行日前に申し立てられた民事執行の事件に係る配当又は弁済金の交付を実施すべき時期については、新民事執行法第百六十六条第三項（これを準用し、又はその例による場合を含む。）の規定にかかわらず、なお従前の例による。"
+    },
+    "source": {
+      "archive": "ndl/house-enactments/e1961a70f41eed6c3fad6eb60f32f4157f227ae129e70531771b2f8fa24ea492.html",
+      "bytes": 55873,
+      "page_title": "民事執行法及び国際的な子の奪取の民事上の側面に関する条約の実施に関する法律の一部を改正する法律",
+      "sha256": "249827121bdc7e79d0641681c37663b916ce6acaa11ab90676d29116ed55acb3",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19820190517002.htm"
+    }
+  },
+  "family_support_types": [
+    "民法第七百五十二条の規定による夫婦間の協力及び扶助の義務",
+    "民法第七百六十条の規定による婚姻から生ずる費用の分担の義務",
+    "民法第七百六十六条及び第七百六十六条の三（これらの規定を同法第七百四十九条、第七百七十一条及び第七百八十八条において準用する場合を含む。）の規定による子の監護に関する義務",
+    "民法第八百七十七条から第八百八十条までの規定による扶養の義務"
+  ],
+  "independent_annotation": "sequential-applicability",
+  "limitations": [
+    "specific management-notice route; other reasons for distributions and every real case remain unassessed",
+    "conclusions are about the newly enacted four-week gates and do not decide other causes of invalidity",
+    "the source-side article scope and time ordering are assumptions of the formal interpretation"
+  ],
+  "operative_text_chain": {
+    "distribution_period": "差し押さえられた債権が第百五十二条第一項各号に掲げる債権又は同条第二項に規定する債権である場合（差押債権者（数人あるときは、そのうち少なくとも一人以上）の債権に第百五十一条の二第一項各号に掲げる義務に係る金銭債権が含まれているときを除く。）には、債務者に対して差押命令が送達された日から四週間を経過するまでは、配当等を実施してはならない。",
+    "distribution_trigger": "執行裁判所は、第百六十一条第七項において準用する第百九条に規定する場合のほか、次に掲げる場合には、配当等を実施しなければならない。",
+    "immediate_execution_after_management_notice": "執行裁判所は、第百七条第五項の規定による届出があつた場合には直ちに、第百四条第一項又は前条の規定による届出があつた場合には供託の事由が消滅したときに、配当等の手続を実施しなければならない。",
+    "initial_demand": "差し押さえられた債権が、条件付若しくは期限付であるとき、又は反対給付に係ることその他の事由によりその取立てが困難であるときは、執行裁判所は、差押債権者の申立てにより、その債権を執行裁判所が定めた価額で支払に代えて差押債権者に譲渡する命令（以下「譲渡命令」という。）、取立てに代えて、執行裁判所の定める方法によりその債権の売却を執行官に命ずる命令（以下「売却命令」という。）又は管理人を選任してその債権の管理を命ずる命令（以下「管理命令」という。）その他相当な方法による換価を命ずる命令（第百六十七条の十第一項において「譲渡命令等」と総称する。）を発することができる。",
+    "management_incorporation": "第百五十九条第二項及び第三項並びに前条の規定は譲渡命令について、第百五十九条第七項の規定は譲渡命令に対する執行抗告について、第六十五条及び第六十八条の規定は売却命令に基づく執行官の売却について、第百五十九条第二項の規定は管理命令について、第八十四条第三項及び第四項、第八十八条、第九十四条第二項、第九十五条第一項、第三項及び第四項、第九十八条から第百四条まで並びに第百六条から第百十条までの規定は管理命令に基づく管理について、それぞれ準用する。",
+    "management_period": "差し押さえられた債権が第百五十二条第一項各号に掲げる債権又は同条第二項に規定する債権である場合（差押債権者の債権に第百五十一条の二第一項各号に掲げる義務に係る金銭債権が含まれているときを除く。）における前項の規定の適用については、同項中「確定しなければ」とあるのは、「確定し、かつ、債務者に対して差押命令が送達された日から四週間を経過するまでは、」とする。",
+    "notice_upon_no_agreement": "第三項の協議が調わないときは、管理人は、その事情を執行裁判所に届け出なければならない。",
+    "separate_collection_period": "金銭債権を差し押さえた債権者は、債務者に対して差押命令が送達された日から一週間を経過したときは、その債権を取り立てることができる。"
+  },
+  "opposition_sample_sha256": "da018b56d7bc3c9da2e2171a79d9cffae677db95a482c674c10de3cd7a29ab38",
+  "sample_rank": "41b09fbfa5ed21508c839f3520fb876c101bdb248fff8b4d4bcea94c99c3f5ea",
+  "status": "immediate-notice-route-cannot-trigger-distribution-during-matched-stay"
+}

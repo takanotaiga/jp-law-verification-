@@ -1,0 +1,586 @@
+{
+  "additional_locations_vs_previous_review": 0,
+  "candidate_pair_counts": {
+    "342AC0000000081_20260401_506AC0000000033": 5,
+    "342AC0000000081_20260401_506AC0000000047": 5
+  },
+  "dates": {
+    "2026-04-01": 3,
+    "2026-05-21": 2
+  },
+  "exact_failures": {
+    "342AC0000000081_20260401_506AC0000000033": {
+      "batch_attempt": {
+        "error": "HTTP Error 404: Not Found",
+        "history_sha256": "3e9acffb89f33887206a365dc746e971fc52f226e299c70c16ffdfb8cc7ed268",
+        "revision": "342AC0000000081_20260401_506AC0000000033",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20260401_506AC0000000033?response_format=xml"
+      },
+      "catalogue": {
+        "abbrev": "住基法,住基台帳法",
+        "amendment_enforcement_comment": null,
+        "amendment_enforcement_date": "2026-04-01",
+        "amendment_law_id": "506AC0000000033",
+        "amendment_law_num": "令和六年法律第三十三号",
+        "amendment_law_title": "民法等の一部を改正する法律",
+        "amendment_law_title_kana": null,
+        "amendment_promulgate_date": "2024-05-24",
+        "amendment_scheduled_enforcement_date": null,
+        "amendment_type": "3",
+        "category": "民事",
+        "current_revision_status": "PreviousEnforced",
+        "law_revision_id": "342AC0000000081_20260401_506AC0000000033",
+        "law_title": "住民基本台帳法",
+        "law_title_kana": "じゅうみんきほんだいちょうほう",
+        "law_type": "Act",
+        "mission": "New",
+        "remain_in_force": false,
+        "repeal_date": null,
+        "repeal_status": "None",
+        "updated": "2026-04-09T13:16:13+09:00"
+      },
+      "error": {
+        "code": "404004",
+        "message": "指定のパラメータで取得できる法令本文ファイルは存在しません。"
+      },
+      "official_response": {
+        "archive": "exact-adjacent-33.raw",
+        "bytes": 151,
+        "content_type": "application/xml",
+        "effective_url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20260401_506AC0000000033?response_format=xml",
+        "http_status": 404,
+        "response_sha256": "fefd684fee5333e34334eb16224948faf42e89e6a246164cf62aaaebf99c02c6",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20260401_506AC0000000033?response_format=xml"
+      }
+    },
+    "342AC0000000081_20260401_506AC0000000047": {
+      "batch_attempt": {
+        "error": "HTTP Error 404: Not Found",
+        "history_sha256": "3e9acffb89f33887206a365dc746e971fc52f226e299c70c16ffdfb8cc7ed268",
+        "revision": "342AC0000000081_20260401_506AC0000000047",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20260401_506AC0000000047?response_format=xml"
+      },
+      "catalogue": {
+        "abbrev": "住基法,住基台帳法",
+        "amendment_enforcement_comment": null,
+        "amendment_enforcement_date": "2026-04-01",
+        "amendment_law_id": "506AC0000000047",
+        "amendment_law_num": "令和六年法律第四十七号",
+        "amendment_law_title": "子ども・子育て支援法等の一部を改正する法律",
+        "amendment_law_title_kana": null,
+        "amendment_promulgate_date": "2024-06-12",
+        "amendment_scheduled_enforcement_date": null,
+        "amendment_type": "3",
+        "category": "民事",
+        "current_revision_status": "PreviousEnforced",
+        "law_revision_id": "342AC0000000081_20260401_506AC0000000047",
+        "law_title": "住民基本台帳法",
+        "law_title_kana": "じゅうみんきほんだいちょうほう",
+        "law_type": "Act",
+        "mission": "New",
+        "remain_in_force": false,
+        "repeal_date": null,
+        "repeal_status": "None",
+        "updated": "2026-04-09T13:19:16+09:00"
+      },
+      "error": {
+        "code": "404004",
+        "message": "指定のパラメータで取得できる法令本文ファイルは存在しません。"
+      },
+      "official_response": {
+        "archive": "exact-adjacent-47.raw",
+        "bytes": 151,
+        "content_type": "application/xml",
+        "effective_url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20260401_506AC0000000047?response_format=xml",
+        "http_status": 404,
+        "response_sha256": "fefd684fee5333e34334eb16224948faf42e89e6a246164cf62aaaebf99c02c6",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20260401_506AC0000000047?response_format=xml"
+      }
+    }
+  },
+  "fifth_batch_sha256": "29cb99cfcddcc9edf5548f488a78c29d40b6412e62e9b1a3ff50feca2e6d1ba6",
+  "legal_applicability": "unverified",
+  "limits": [
+    "The date-selected body covers all five known citation locators.",
+    "Its contents do not establish the wording of the unavailable exact revisions."
+  ],
+  "previous_resident_register_review_sha256": "3ef8cca77db96f059c0361db6fad46f6e6a77cb7c21de024fc6144e812c08057",
+  "references": [
+    {
+      "address": [
+        "33",
+        "",
+        ""
+      ],
+      "asof": "2026-04-01",
+      "law_candidates": [
+        "342AC0000000081"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "昭和四十二年法律第八十一号）第三十三条",
+      "revision": "325AC0000000226_20260401_507AC0000000007",
+      "source_ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+        },
+        {
+          "kind": "Section",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]"
+        },
+        {
+          "kind": "Article",
+          "number": "8",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]/Paragraph[1]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        }
+      ],
+      "source_archive": "api/historical-text/325AC0000000226_20260401_507AC0000000007.xml.gz",
+      "source_sha256": "89f88816ae638f193964f48a14d502a14f2ac34dee5edddd3c7b11d0c4e0b4ec",
+      "source_text": "地方団体の長は、課税権の帰属その他この法律の規定の適用について他の地方団体の長と意見を異にし、その協議がととのわない場合においては、住民基本台帳法（昭和四十二年法律第八十一号）第三十三条の規定の適用がある場合を除き、総務大臣（関係地方団体が一の道府県の区域内の市町村である場合においては、道府県知事）に対し、その決定を求める旨を申し出なければならない。",
+      "span": [
+        74,
+        93
+      ],
+      "status": "edition-candidates",
+      "targets": [
+        {
+          "paths": [],
+          "revision": "342AC0000000081_20260401_505AC0000000031",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [],
+          "revision": "342AC0000000081_20260401_506AC0000000033",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [],
+          "revision": "342AC0000000081_20260401_506AC0000000047",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[3]"
+          ],
+          "revision": "342AC0000000081_20260401_507AC0000000048",
+          "source_sha256": "703c527e9232080b90c364931fc5428b847447a5644aba70f9e1a5a6ddbc443e",
+          "status": "address-present",
+          "verification": "production and independent XML address paths agree"
+        }
+      ]
+    },
+    {
+      "address": [
+        "33",
+        "",
+        ""
+      ],
+      "asof": "2026-04-01",
+      "law_candidates": [
+        "342AC0000000081"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "昭和四十二年法律第八十一号）第三十三条",
+      "revision": "325AC0000000226_20260401_507AC0000000087",
+      "source_ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+        },
+        {
+          "kind": "Section",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]"
+        },
+        {
+          "kind": "Article",
+          "number": "8",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]/Paragraph[1]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        }
+      ],
+      "source_archive": "api/historical-text/325AC0000000226_20260401_507AC0000000087.xml.gz",
+      "source_sha256": "f7b502b9d1ba2a38579d2323f2b0f0f84012a06e8e4154f463e12350f329cf77",
+      "source_text": "地方団体の長は、課税権の帰属その他この法律の規定の適用について他の地方団体の長と意見を異にし、その協議がととのわない場合においては、住民基本台帳法（昭和四十二年法律第八十一号）第三十三条の規定の適用がある場合を除き、総務大臣（関係地方団体が一の道府県の区域内の市町村である場合においては、道府県知事）に対し、その決定を求める旨を申し出なければならない。",
+      "span": [
+        74,
+        93
+      ],
+      "status": "edition-candidates",
+      "targets": [
+        {
+          "paths": [],
+          "revision": "342AC0000000081_20260401_505AC0000000031",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [],
+          "revision": "342AC0000000081_20260401_506AC0000000033",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [],
+          "revision": "342AC0000000081_20260401_506AC0000000047",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[3]"
+          ],
+          "revision": "342AC0000000081_20260401_507AC0000000048",
+          "source_sha256": "703c527e9232080b90c364931fc5428b847447a5644aba70f9e1a5a6ddbc443e",
+          "status": "address-present",
+          "verification": "production and independent XML address paths agree"
+        }
+      ]
+    },
+    {
+      "address": [
+        "33",
+        "",
+        ""
+      ],
+      "asof": "2026-04-01",
+      "law_candidates": [
+        "342AC0000000081"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "昭和四十二年法律第八十一号）第三十三条",
+      "revision": "325AC0000000226_20260401_508AC0000000002",
+      "source_ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+        },
+        {
+          "kind": "Section",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]"
+        },
+        {
+          "kind": "Article",
+          "number": "8",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]/Paragraph[1]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        }
+      ],
+      "source_archive": "api/historical-text/325AC0000000226_20260401_508AC0000000002.xml.gz",
+      "source_sha256": "5ac756847de8de10ef6e6fc1db4e9ed55b04b248d3095ebc7b157d5264aa2265",
+      "source_text": "地方団体の長は、課税権の帰属その他この法律の規定の適用について他の地方団体の長と意見を異にし、その協議がととのわない場合においては、住民基本台帳法（昭和四十二年法律第八十一号）第三十三条の規定の適用がある場合を除き、総務大臣（関係地方団体が一の道府県の区域内の市町村である場合においては、道府県知事）に対し、その決定を求める旨を申し出なければならない。",
+      "span": [
+        74,
+        93
+      ],
+      "status": "edition-candidates",
+      "targets": [
+        {
+          "paths": [],
+          "revision": "342AC0000000081_20260401_505AC0000000031",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [],
+          "revision": "342AC0000000081_20260401_506AC0000000033",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [],
+          "revision": "342AC0000000081_20260401_506AC0000000047",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[3]"
+          ],
+          "revision": "342AC0000000081_20260401_507AC0000000048",
+          "source_sha256": "703c527e9232080b90c364931fc5428b847447a5644aba70f9e1a5a6ddbc443e",
+          "status": "address-present",
+          "verification": "production and independent XML address paths agree"
+        }
+      ]
+    },
+    {
+      "address": [
+        "33",
+        "",
+        ""
+      ],
+      "asof": "2026-05-21",
+      "law_candidates": [
+        "342AC0000000081"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "昭和四十二年法律第八十一号）第三十三条",
+      "revision": "325AC0000000226_20260521_505AC0000000001",
+      "source_ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+        },
+        {
+          "kind": "Section",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]"
+        },
+        {
+          "kind": "Article",
+          "number": "8",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]/Paragraph[1]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        }
+      ],
+      "source_archive": "api/historical-text/325AC0000000226_20260521_505AC0000000001.xml.gz",
+      "source_sha256": "3737ebea6c88195aa022a4554d30bbd76c1eedda1af5d456d21e810040fd9212",
+      "source_text": "地方団体の長は、課税権の帰属その他この法律の規定の適用について他の地方団体の長と意見を異にし、その協議がととのわない場合においては、住民基本台帳法（昭和四十二年法律第八十一号）第三十三条の規定の適用がある場合を除き、総務大臣（関係地方団体が一の道府県の区域内の市町村である場合においては、道府県知事）に対し、その決定を求める旨を申し出なければならない。",
+      "span": [
+        74,
+        93
+      ],
+      "status": "edition-candidates",
+      "targets": [
+        {
+          "paths": [],
+          "revision": "342AC0000000081_20260401_505AC0000000031",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [],
+          "revision": "342AC0000000081_20260401_506AC0000000033",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [],
+          "revision": "342AC0000000081_20260401_506AC0000000047",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[3]"
+          ],
+          "revision": "342AC0000000081_20260401_507AC0000000048",
+          "source_sha256": "703c527e9232080b90c364931fc5428b847447a5644aba70f9e1a5a6ddbc443e",
+          "status": "address-present",
+          "verification": "production and independent XML address paths agree"
+        }
+      ]
+    },
+    {
+      "address": [
+        "33",
+        "",
+        ""
+      ],
+      "asof": "2026-05-21",
+      "law_candidates": [
+        "342AC0000000081"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "昭和四十二年法律第八十一号）第三十三条",
+      "revision": "325AC0000000226_20260521_508AC0000000002",
+      "source_ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+        },
+        {
+          "kind": "Section",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]"
+        },
+        {
+          "kind": "Article",
+          "number": "8",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]/Paragraph[1]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        }
+      ],
+      "source_archive": "api/historical-text/325AC0000000226_20260521_508AC0000000002.xml.gz",
+      "source_sha256": "c8c44ec945a4db3773a017e8d3be1497c604e4ae92bdf0bdb896fc123c6ce5b3",
+      "source_text": "地方団体の長は、課税権の帰属その他この法律の規定の適用について他の地方団体の長と意見を異にし、その協議がととのわない場合においては、住民基本台帳法（昭和四十二年法律第八十一号）第三十三条の規定の適用がある場合を除き、総務大臣（関係地方団体が一の道府県の区域内の市町村である場合においては、道府県知事）に対し、その決定を求める旨を申し出なければならない。",
+      "span": [
+        74,
+        93
+      ],
+      "status": "edition-candidates",
+      "targets": [
+        {
+          "paths": [],
+          "revision": "342AC0000000081_20260401_505AC0000000031",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [],
+          "revision": "342AC0000000081_20260401_506AC0000000033",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [],
+          "revision": "342AC0000000081_20260401_506AC0000000047",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[3]"
+          ],
+          "revision": "342AC0000000081_20260401_507AC0000000048",
+          "source_sha256": "703c527e9232080b90c364931fc5428b847447a5644aba70f9e1a5a6ddbc443e",
+          "status": "address-present",
+          "verification": "production and independent XML address paths agree"
+        }
+      ]
+    }
+  ],
+  "retained_alternate": {
+    "archive": "api/historical-text/342AC0000000081_20260401_507AC0000000048.xml.gz",
+    "revision": "342AC0000000081_20260401_507AC0000000048",
+    "sha256": "703c527e9232080b90c364931fc5428b847447a5644aba70f9e1a5a6ddbc443e",
+    "witness": {
+      "address": [
+        "33",
+        "",
+        ""
+      ],
+      "all_article_sentences": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "text": "市町村長は、住民の住所の認定について他の市町村長と意見を異にし、その協議がととのわないときは、都道府県知事（関係市町村が二以上の都道府県の区域内の市町村である場合には、主務大臣）に対し、その決定を求める旨を申し出なければならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "text": "主務大臣又は都道府県知事は、前項の申出を受けた場合には、その申出を受けた日から六十日以内に決定をしなければならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+          "text": "前項の決定は、文書をもつてし、その理由を附して関係市町村長に通知しなければならない。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[3]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+          "text": "関係市町村長は、第二項の決定に不服があるときは、前項の通知を受けた日から三十日以内に裁判所に出訴することができる。"
+        }
+      ],
+      "ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "5",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]"
+        },
+        {
+          "kind": "Article",
+          "number": "33",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[3]"
+        }
+      ],
+      "direct_sentences": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "text": "市町村長は、住民の住所の認定について他の市町村長と意見を異にし、その協議がととのわないときは、都道府県知事（関係市町村が二以上の都道府県の区域内の市町村である場合には、主務大臣）に対し、その決定を求める旨を申し出なければならない。"
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[3]"
+    }
+  },
+  "source_report_sha256": "14972168178489ba6eeea77a84fa7c2fb1c46debf827ff61c59dac43e99d1316",
+  "unique_source_citations": 5
+}

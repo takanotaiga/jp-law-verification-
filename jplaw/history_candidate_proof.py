@@ -79,15 +79,18 @@ def generate(data, report, baseline, checksums):
     return certificate_module(statements, NAMESPACE), bindings
 
 
-def proof_files(statements, identifiers, lean_output, shard_dir, shard_size):
+def proof_files(statements, identifiers, lean_output, shard_dir, shard_size, *, render=None, prefix="CandidateTargets"):
+    if render is None:
+        def render(rows):
+            return certificate_module(rows, NAMESPACE).encode()
     if lean_output is not None:
-        return [(lean_output, certificate_module(statements, NAMESPACE).encode(), identifiers)]
-    return [(shard_dir / f"CandidateTargets{offset // shard_size + 1:04}.lean",
-             certificate_module(statements[offset:offset + shard_size], NAMESPACE).encode(),
+        return [(lean_output, render(statements), identifiers)]
+    return [(shard_dir / f"{prefix}{offset // shard_size + 1:04}.lean",
+             render(statements[offset:offset + shard_size]),
              identifiers[offset:offset + shard_size]) for offset in range(0, len(statements), shard_size)]
 
 
-def check_files(files, *, verify, workers):
+def check_files(files, *, verify, workers, namespace=NAMESPACE):
     if verify and any(path.read_bytes() != source for path, source, _ in files):
         raise ValueError("Existing certificate artifacts differ from rebound evidence")
     with TemporaryDirectory() as directory:
@@ -98,7 +101,7 @@ def check_files(files, *, verify, workers):
                 path.write_bytes(source)
             jobs.append((path, identifiers))
         with ThreadPoolExecutor(max_workers=workers) as pool:
-            futures = [pool.submit(check, path, identifiers, axiom_free=True, namespace=NAMESPACE)
+            futures = [pool.submit(check, path, identifiers, axiom_free=True, namespace=namespace)
                        for path, identifiers in jobs]
             for (path, identifiers), future in zip(jobs, futures, strict=True):
                 ok, log = future.result()

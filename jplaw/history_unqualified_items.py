@@ -1,6 +1,7 @@
 """Resolve article-and-item citations whose source omits the paragraph."""
 import argparse
 from collections import Counter, defaultdict
+from concurrent.futures import ThreadPoolExecutor
 from datetime import date
 from hashlib import sha256
 import json
@@ -137,7 +138,23 @@ def inspect_address(edition, law, audit_nodes, sentences, article, item):
             "lead_text": sentences[lead], "rows": rows, "row": row}
 
 
-def evaluate(root, baseline, pre_api_hashes, *, offline=False):
+def prefetch_dates(root, groups, workers):
+    requested = [(law, day) for law, day in sorted(groups) if day >= ASOF_MINIMUM
+                 and not (root / "api/asof-text" / law / f"{day}.xml").is_file()]
+
+    def retrieve(group):
+        try:
+            read_asof_body(root, *group)
+        except (OSError, ValueError, ET.ParseError) as exc:
+            return str(exc)
+        return None
+
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        return {group: error for group, error in zip(requested, pool.map(retrieve, requested), strict=True)
+                if error is not None}
+
+
+def evaluate(root, baseline, pre_api_hashes, *, offline=False, workers=1):
     refs = [row for row in baseline["references"] if row["status"] == "paragraph-context-unresolved"]
     checked_sources = verify_source_spans(root, refs, explicit_addresses=True)
     catalogs, hashes, groups = {}, {}, defaultdict(list)
@@ -168,13 +185,17 @@ def evaluate(root, baseline, pre_api_hashes, *, offline=False):
             hashes[law] = sha256(raw).hexdigest()
         return catalogs[law]
 
-    for (law, day), references in sorted(groups.items()):
+    for (_, day), references in groups.items():
         for ref in references:
             source_law = ref["revision"].split("_", 1)[0]
             metadata = catalog(source_law).get(ref["revision"], {})
             if (metadata.get("amendment_enforcement_date") != day.isoformat()
                     or metadata.get("current_revision_status") not in {"CurrentEnforced", "PreviousEnforced"}):
                 raise ValueError(f"Source date differs from history catalog: {ref['revision']}")
+    prefetch = workers > 1 and not offline
+    failures = prefetch_dates(root, groups, workers) if prefetch else {}
+    previous_body = None
+    for (law, day), references in sorted(groups.items()):
         candidates = date_candidates(catalog(law).values(), day)["latest_dated_candidates"]
         group = {"law": law, "date": day.isoformat(), "candidates": candidates, "citations": len(references)}
         targets.append(group)
@@ -185,7 +206,9 @@ def evaluate(root, baseline, pre_api_hashes, *, offline=False):
             continue
         try:
             if day >= ASOF_MINIMUM:
-                raw, revision, url = read_asof_body(root, law, day, offline=offline)
+                if (law, day) in failures:
+                    raise ValueError(failures[law, day])
+                raw, revision, url = read_asof_body(root, law, day, offline=offline or prefetch)
                 selection = "as-of-api"
             else:
                 revision, = candidates
@@ -199,18 +222,21 @@ def evaluate(root, baseline, pre_api_hashes, *, offline=False):
             group.update(status="target-retrieval-failed", error=str(exc))
             records.extend({"source": ref, "status": "target-retrieval-failed"} for ref in references)
             continue
-        group.update(status="body-available", selection=selection, revision=revision,
-                     sha256=sha256(raw).hexdigest(), url=url)
+        checksum = sha256(raw).hexdigest()
+        group.update(status="body-available", selection=selection, revision=revision, sha256=checksum, url=url)
         if revision not in candidates:
             records.extend({"source": ref, "status": "version-outside-history-candidates"} for ref in references)
             continue
-        if inspect_response(raw, law) != revision:
-            raise ValueError(f"Target revision differs from archived response: {revision}")
-        _, nodes, _ = parse(raw, revision, "api", url, {})
-        _, expat_nodes, sentences = independent(raw, extra_kinds=TABLE_NODES)
-        edition = Edition(row[1:] for row in nodes)
-        tree = api_law(raw, revision)
-        items = {}
+        body = (law, revision, checksum)
+        if body != previous_body:
+            if inspect_response(raw, law) != revision:
+                raise ValueError(f"Target revision differs from archived response: {revision}")
+            _, nodes, _ = parse(raw, revision, "api", url, {})
+            _, expat_nodes, sentences = independent(raw, extra_kinds=TABLE_NODES)
+            edition = Edition(row[1:] for row in nodes)
+            tree = api_law(raw, revision)
+            items = {}
+            previous_body = body
         for ref in references:
             article, _, item = ref["address"]
             if (article, item) not in items:
@@ -221,12 +247,26 @@ def evaluate(root, baseline, pre_api_hashes, *, offline=False):
             "legal_applicability": "unverified"}
 
 
-def evaluate_files(root, baseline, manifests, *, offline=False):
+def evaluate_files(root, baseline, manifests, *, offline=False, workers=1):
     raw = baseline.read_bytes()
-    result = evaluate(root, json.loads(raw), manifest_checksums(manifests), offline=offline)
+    result = evaluate(root, json.loads(raw), manifest_checksums(manifests), offline=offline, workers=workers)
     result["baseline_sha256"] = sha256(raw).hexdigest()
     result["pre_api_manifest_sha256"] = sorted(sha256(path.read_bytes()).hexdigest() for path in manifests)
     return result
+
+
+def summarize(result, report_sha256):
+    groups = result["target_groups"]
+    available = [group for group in groups if group["status"] == "body-available"]
+    return {"report_sha256": report_sha256, "baseline_sha256": result["baseline_sha256"],
+            "pre_api_manifest_sha256": result["pre_api_manifest_sha256"], "source_audit": result["source_audit"],
+            "statuses": result["statuses"], "law_date_groups": len(groups),
+            "date_selected_bodies": sum(group["selection"] == "as-of-api" for group in available),
+            "distinct_target_editions": len({group["revision"] for group in available}),
+            "history_catalog_sha256": result["history_catalog_sha256"],
+            "target_groups": groups, "unresolved": [row for row in result["references"]
+                        if row["status"] not in {"xml-item-present", "numbered-table-row"}],
+            "legal_applicability": result["legal_applicability"]}
 
 
 def main():
@@ -235,10 +275,25 @@ def main():
     parser.add_argument("--baseline", type=Path, required=True)
     parser.add_argument("--pre-api-manifest", type=Path, action="append", required=True)
     parser.add_argument("--offline", action="store_true")
+    parser.add_argument("--workers", type=int, choices=range(1, 4), default=1,
+                        help="Prefetch uncached official date responses using up to three workers")
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--summary", type=Path, help="Keep edition fingerprints and unresolved locations without all citation rows")
+    parser.add_argument("--verify", action="store_true", help="Compare the replay with the retained full report")
     args = parser.parse_args()
-    result = evaluate_files(args.data, args.baseline, args.pre_api_manifest, offline=args.offline)
-    write_atomic(args.output, json_bytes(result))
+    if args.summary and args.summary.resolve() == args.output.resolve():
+        parser.error("The full report and summary must have different paths")
+    result = evaluate_files(args.data, args.baseline, args.pre_api_manifest, offline=args.offline, workers=args.workers)
+    encoded = json_bytes(result)
+    artifacts = [(args.output, encoded)]
+    if args.summary:
+        artifacts.append((args.summary, json_bytes(summarize(result, sha256(encoded).hexdigest()))))
+    for path, raw in artifacts:
+        if args.verify:
+            if path.read_bytes() != raw:
+                raise ValueError(f"Unqualified item source and target evidence differs from replay: {path}")
+        else:
+            write_atomic(path, raw)
     print(result["source_audit"], result["statuses"])
     return bool(result["statuses"].get("target-retrieval-failed"))
 

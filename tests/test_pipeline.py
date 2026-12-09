@@ -29,7 +29,7 @@ from jplaw.history_gap_audit import NAMESPACE as GAP_NAMESPACE, generate as gene
 from jplaw.history_lookup import date_candidates
 from jplaw.history_target_refresh import refresh, subset as select_target_citations, verify_source_spans
 from jplaw.history_text import (acquire, acquire_batch, acquisition_order, citation_priority, manifest_checksums, read_history_body,
-                                unresolved_coverage)
+                                retrieve_entries, unresolved_coverage)
 from jplaw.history_unqualified_items import TABLE_NODES, inspect_address, numbered_table_rows
 from jplaw.history_unqualified_proof import NAMESPACE as ITEM_NAMESPACE, generate as generate_item_proofs
 from jplaw.index import parse
@@ -90,7 +90,7 @@ class AcquisitionTests(unittest.TestCase):
             ]}).encode())
             downloaded = []
 
-            def download(url, path, validate):
+            def download(url, path, validate, *, on_invalid):
                 revision = url.rsplit("/", 1)[-1].split("?", 1)[0]
                 downloaded.append(revision)
                 if downloaded == revisions[:2]:
@@ -180,6 +180,31 @@ class AcquisitionTests(unittest.TestCase):
                 replayed, = acquire(root, database, [law], 1, True, replay={revision: checksum})
             self.assertEqual(replayed["sha256"], checksum)
             self.assertEqual(read_history_body(root, revision)[1], raw)
+
+    def test_records_invalid_response_shape_and_preserves_the_valid_revision(self):
+        class HtmlResponse(BytesIO):
+            status = 200
+            headers = {"Content-Type": "text/html; charset=utf-8"}
+
+        class XmlResponse(BytesIO):
+            status = 200
+            headers = {"Content-Type": "application/xml"}
+
+        revision = "129AC0000000089_20221216_504AC0000000102"
+        error_page = b"<!doctype html><html><title>Service unavailable</title></html>"
+        raw = (f'<response><revision_info><law_revision_id>{revision}</law_revision_id></revision_info>'
+               '<law_full_text><Law><LawBody/></Law></law_full_text></response>').encode()
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            with patch("jplaw.source.urlopen", side_effect=[HtmlResponse(error_page), XmlResponse(raw)]):
+                with patch("jplaw.source.time.sleep"):
+                    receipt, = retrieve_entries(root, [(revision, "history-hash")], 1, True)
+            self.assertEqual(read_history_body(root, revision)[1], raw)
+            self.assertEqual(receipt["rejected_responses"], [{
+                "attempt": 1, "status": 200, "media_type": "text/html", "shape": "html-doctype",
+                "bytes": len(error_page), "sha256": sha256(error_page).hexdigest(), "validation_error": "DTD in API XML",
+            }])
+            self.assertEqual(len(list((root / "api/historical-text").iterdir())), 1)
 
 
 class HistoricalEditionTests(unittest.TestCase):

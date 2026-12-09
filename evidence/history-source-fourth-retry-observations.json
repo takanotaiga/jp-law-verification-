@@ -1,0 +1,167 @@
+{
+  "independent_verification_of_serial_retry": {
+    "manifest_sha256": "430adb87a3cf906446601980ea74200f6d7c163f176cf446a7bb84373327c8f4",
+    "records": [
+      {
+        "archive": "api/historical-text/325AC1000000100_20201212_502AC1000000045.xml.gz",
+        "bytes": 2193692,
+        "law_title": "公職選挙法",
+        "matching_independent_probe": true,
+        "revision": "325AC1000000100_20201212_502AC1000000045",
+        "sha256": "3d6878d71e747ffeb28342ac811a0e4427c402bdb73109455539b1aba9c15223"
+      },
+      {
+        "archive": "api/historical-text/325AC1000000100_20220401_430AC0000000059.xml.gz",
+        "bytes": 2193387,
+        "law_title": "公職選挙法",
+        "matching_independent_probe": false,
+        "revision": "325AC1000000100_20220401_430AC0000000059",
+        "sha256": "1f980643b486697d1a338dc2f104ff69e27cde179d7335e6c978c52e6d613d02"
+      },
+      {
+        "archive": "api/historical-text/325AC1000000100_20250601_504AC0000000068.xml.gz",
+        "bytes": 2101959,
+        "law_title": "公職選挙法",
+        "matching_independent_probe": false,
+        "revision": "325AC1000000100_20250601_504AC0000000068",
+        "sha256": "f5b9893b4333648938906a9b54d4865737119bace3394c1bae92229f58a8e8e7"
+      },
+      {
+        "archive": "api/historical-text/325AC1000000100_20260717_508AC1000000058.xml.gz",
+        "bytes": 2110799,
+        "law_title": "公職選挙法",
+        "matching_independent_probe": false,
+        "revision": "325AC1000000100_20260717_508AC1000000058",
+        "sha256": "2b1dea2ef3a2fbfe1a4bf6edc649842bd456c6488ef602cebaa8a289a2e6f178"
+      },
+      {
+        "archive": "api/historical-text/325AC1000000137_20230526_505AC0000000034.xml.gz",
+        "bytes": 242576,
+        "law_title": "漁港漁場整備法",
+        "matching_independent_probe": false,
+        "revision": "325AC1000000137_20230526_505AC0000000034",
+        "sha256": "4d173f80d62c9fbccdd7e0439f744f054503dd497f1690b063b56b1003bbe979"
+      },
+      {
+        "archive": "api/historical-text/325AC1000000197_20190614_501AC0000000037.xml.gz",
+        "bytes": 214463,
+        "law_title": "司法書士法",
+        "matching_independent_probe": false,
+        "revision": "325AC1000000197_20190614_501AC0000000037",
+        "sha256": "f03f31ab181ebf5d53ec660b43592a2fabb2b3b78c4b11ef711a4953dc871ece"
+      },
+      {
+        "archive": "api/historical-text/325AC1000000197_20190914_501AC0000000037.xml.gz",
+        "bytes": 215937,
+        "law_title": "司法書士法",
+        "matching_independent_probe": false,
+        "revision": "325AC1000000197_20190914_501AC0000000037",
+        "sha256": "5a436c159889b0aaf8a26e7b3e1678fabadbc52b887df9afe709b4e8dc404404"
+      },
+      {
+        "archive": "api/historical-text/325AC1000000197_20220401_504AC0000000004.xml.gz",
+        "bytes": 248350,
+        "law_title": "司法書士法",
+        "matching_independent_probe": true,
+        "revision": "325AC1000000197_20220401_504AC0000000004",
+        "sha256": "fcd26ab58dfeb4b8196e4ca811e368196808061015b61adbc401c7aab44e2b11"
+      }
+    ]
+  },
+  "limits": [
+    "The initial report records the DTD guard message but no raw body, content type, status, or digest for rejected bytes.",
+    "The guard also rejects any body whose bytes merely contain the marker.",
+    "Neither fresh response reproduced that marker. The cause of the original event is not established."
+  ],
+  "manifest_sha256": "e202786bcddc789526df2c12966c28b0493730cccefe09481eaf45d52565d7e2",
+  "new_exact_url_probes": {
+    "325AC1000000100_20201212_502AC1000000045": {
+      "archive": "325AC1000000100_20201212_502AC1000000045.raw",
+      "bytes": 2193692,
+      "content_encoding": null,
+      "content_type": "application/xml",
+      "doctype_excerpt": null,
+      "doctype_offset": null,
+      "effective_url": "https://laws.e-gov.go.jp/api/2/law_data/325AC1000000100_20201212_502AC1000000045?response_format=xml",
+      "http_status": 200,
+      "law_title": "公職選挙法",
+      "prefix": "<law_data_response><attached_files_info/><law_info><law_type>Act</law_type><law_id>325AC1000000100</law_id><law_num>\\xe6\\x98\\xad\\xe5\\x92\\x8c\\xe4\\xba\\x8c\\xe5\\x8d\\x81\\xe4\\xba\\x94\\xe5\\xb9\\xb4\\xe6\\xb3\\x95\\xe5\\xbe\\x8b\\xe7\\xac\\xac\\xe7\\x99\\xbe\\xe5\\x8f\\xb7</law_num><law_num_era>Showa</l",
+      "request_url": "https://laws.e-gov.go.jp/api/2/law_data/325AC1000000100_20201212_502AC1000000045?response_format=xml",
+      "server": "envoy",
+      "sha256": "3d6878d71e747ffeb28342ac811a0e4427c402bdb73109455539b1aba9c15223",
+      "validation": "official-law-XML-valid"
+    },
+    "325AC1000000197_20220401_504AC0000000004": {
+      "archive": "325AC1000000197_20220401_504AC0000000004.raw",
+      "bytes": 248350,
+      "content_encoding": null,
+      "content_type": "application/xml",
+      "doctype_excerpt": null,
+      "doctype_offset": null,
+      "effective_url": "https://laws.e-gov.go.jp/api/2/law_data/325AC1000000197_20220401_504AC0000000004?response_format=xml",
+      "http_status": 200,
+      "law_title": "司法書士法",
+      "prefix": "<law_data_response><attached_files_info/><law_info><law_type>Act</law_type><law_id>325AC1000000197</law_id><law_num>\\xe6\\x98\\xad\\xe5\\x92\\x8c\\xe4\\xba\\x8c\\xe5\\x8d\\x81\\xe4\\xba\\x94\\xe5\\xb9\\xb4\\xe6\\xb3\\x95\\xe5\\xbe\\x8b\\xe7\\xac\\xac\\xe7\\x99\\xbe\\xe4\\xb9\\x9d\\xe5\\x8d\\x81\\xe4\\xb8\\x83\\xe5\\x8f\\xb7</law_num><law_num_era",
+      "request_url": "https://laws.e-gov.go.jp/api/2/law_data/325AC1000000197_20220401_504AC0000000004?response_format=xml",
+      "server": "envoy",
+      "sha256": "fcd26ab58dfeb4b8196e4ca811e368196808061015b61adbc401c7aab44e2b11",
+      "validation": "official-law-XML-valid"
+    }
+  },
+  "previous_guard_rejections": [
+    {
+      "error": "DTD in API XML",
+      "history_sha256": "8b4577cbb8ffe1d9f826671fdbf689750e8206d5f6473ae5e81d1aebec6cded8",
+      "revision": "325AC1000000100_20201212_502AC1000000045",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC1000000100_20201212_502AC1000000045?response_format=xml"
+    },
+    {
+      "error": "DTD in API XML",
+      "history_sha256": "8b4577cbb8ffe1d9f826671fdbf689750e8206d5f6473ae5e81d1aebec6cded8",
+      "revision": "325AC1000000100_20220401_430AC0000000059",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC1000000100_20220401_430AC0000000059?response_format=xml"
+    },
+    {
+      "error": "DTD in API XML",
+      "history_sha256": "8b4577cbb8ffe1d9f826671fdbf689750e8206d5f6473ae5e81d1aebec6cded8",
+      "revision": "325AC1000000100_20250601_504AC0000000068",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC1000000100_20250601_504AC0000000068?response_format=xml"
+    },
+    {
+      "error": "DTD in API XML",
+      "history_sha256": "8b4577cbb8ffe1d9f826671fdbf689750e8206d5f6473ae5e81d1aebec6cded8",
+      "revision": "325AC1000000100_20260717_508AC1000000058",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC1000000100_20260717_508AC1000000058?response_format=xml"
+    },
+    {
+      "error": "DTD in API XML",
+      "history_sha256": "965d0b11cf2e8280f873f235d98566d4e1146e1126d3c944e99e396965cafd6d",
+      "revision": "325AC1000000137_20230526_505AC0000000034",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC1000000137_20230526_505AC0000000034?response_format=xml"
+    },
+    {
+      "error": "DTD in API XML",
+      "history_sha256": "c194194be0bc45a5ee413da18b89d725444de2462eff6073753d0d90f47b4b6a",
+      "revision": "325AC1000000197_20190614_501AC0000000037",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC1000000197_20190614_501AC0000000037?response_format=xml"
+    },
+    {
+      "error": "DTD in API XML",
+      "history_sha256": "c194194be0bc45a5ee413da18b89d725444de2462eff6073753d0d90f47b4b6a",
+      "revision": "325AC1000000197_20190914_501AC0000000037",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC1000000197_20190914_501AC0000000037?response_format=xml"
+    },
+    {
+      "error": "DTD in API XML",
+      "history_sha256": "c194194be0bc45a5ee413da18b89d725444de2462eff6073753d0d90f47b4b6a",
+      "revision": "325AC1000000197_20220401_504AC0000000004",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC1000000197_20220401_504AC0000000004?response_format=xml"
+    }
+  ],
+  "previous_rejections_by_law": {
+    "325AC1000000100": 4,
+    "325AC1000000137": 1,
+    "325AC1000000197": 3
+  },
+  "result": "sampled-retry-responses-valid-origin-of-prior-doctype-marker-unknown"
+}

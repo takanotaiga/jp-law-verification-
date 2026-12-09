@@ -1,0 +1,32 @@
+{
+  "bindings": {
+    "2f13c791a339d85cecd99e855493f4f83c6543b4cf81e55f78e2efb387de6c04": {
+      "kind": "valid-management-notice-cannot-trigger-during-distribution-stay",
+      "report_sha256": "de7656f37946aa60a8db6e51aa469090f4d5bf3e92d3d0ef4d3a1ea3aebda291",
+      "revision": "354AC0000000004_20260521_505AC0000000053"
+    },
+    "616609a1fa97bcc54413ec51cee68d214bc09e8994144886a647d40234556eb7": {
+      "kind": "one-qualifying-co-creditor-removes-distribution-gate-only-in-local-applicant-model",
+      "report_sha256": "de7656f37946aa60a8db6e51aa469090f4d5bf3e92d3d0ef4d3a1ea3aebda291",
+      "revision": "354AC0000000004_20260521_505AC0000000053"
+    },
+    "914963876a545e45b3a3ca2c2d543e2ca4b28dd49eb533834ed3b345fa9a9bc2": {
+      "kind": "commencement-day-petition-before-wait-end",
+      "report_sha256": "de7656f37946aa60a8db6e51aa469090f4d5bf3e92d3d0ef4d3a1ea3aebda291",
+      "revision": "354AC0000000004_20260521_505AC0000000053"
+    },
+    "92e814bef5fcfc764bed61338d82f97b54346ee9ff9bac8953ef7105ca362060": {
+      "kind": "same-filing-cutoff-grandfathers-both-new-gates",
+      "report_sha256": "de7656f37946aa60a8db6e51aa469090f4d5bf3e92d3d0ef4d3a1ea3aebda291",
+      "revision": "354AC0000000004_20260521_505AC0000000053"
+    },
+    "af1d9acc12ae6d5729ba70c156f990b6e4ab5affa5447f9bb893508990eb365e": {
+      "kind": "at-cutoff-legal-order-does-not-violate-wait",
+      "report_sha256": "de7656f37946aa60a8db6e51aa469090f4d5bf3e92d3d0ef4d3a1ea3aebda291",
+      "revision": "354AC0000000004_20260521_505AC0000000053"
+    }
+  },
+  "lean_sha256": "4bac2a06b686a251ea49be9759bc2b4f73949990d1ce5d5e6289d3a55e1f0e31",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "report_sha256": "de7656f37946aa60a8db6e51aa469090f4d5bf3e92d3d0ef4d3a1ea3aebda291"
+}

@@ -47,6 +47,18 @@ def manifest_checksums(manifests):
     return checksums
 
 
+def manifest_failures(manifests):
+    revisions = set()
+    for manifest in manifests:
+        for row in json.loads(manifest.read_bytes()):
+            if "error" in row:
+                revision = row["revision"]
+                if not REVISION.fullmatch(revision):
+                    raise ValueError(f"Invalid failed revision: {revision}")
+                revisions.add(revision)
+    return revisions
+
+
 def revision_catalog(root, database, laws, *, exclude=(), priority=None, replay=None):
     with sqlite3.connect(database.resolve().as_uri() + "?mode=ro", uri=True) as db:
         indexed = {row[0] for row in db.execute("SELECT id FROM revision")}
@@ -88,6 +100,7 @@ def retrieve_entries(root, selected, workers, compress, replay=None):
                 raise ValueError(f"Acquisition hash mismatch: {revision}")
 
         result = {"revision": revision, "url": url, "history_sha256": history_sha}
+        rejected = []
         try:
             prior = read_history_body(root, revision)
             if prior is not None:
@@ -96,18 +109,21 @@ def retrieve_entries(root, selected, workers, compress, replay=None):
             elif compress:
                 with TemporaryDirectory() as directory:
                     downloaded = Path(directory) / path.name
-                    fetch(url, downloaded, lambda response: validate(response.read_bytes()))
+                    fetch(url, downloaded, lambda response: validate(response.read_bytes()), on_invalid=rejected.append)
                     raw = downloaded.read_bytes()
             else:
-                fetch(url, path, lambda response: validate(response.read_bytes()))
+                fetch(url, path, lambda response: validate(response.read_bytes()), on_invalid=rejected.append)
                 raw = path.read_bytes()
             if compress and path.suffix != ".gz":
                 path = path.with_suffix(".xml.gz")
                 write_atomic(path, gzip.compress(raw, compresslevel=6, mtime=0))
-            return {**result, "sha256": sha256(raw).hexdigest(), "bytes": len(raw),
-                    "storage": str(path.relative_to(root)), "stored_bytes": path.stat().st_size}
+            result.update(sha256=sha256(raw).hexdigest(), bytes=len(raw),
+                          storage=str(path.relative_to(root)), stored_bytes=path.stat().st_size)
         except (OSError, ValueError, EOFError, ET.ParseError, zlib.error) as exc:
-            return {**result, "error": str(exc)}
+            result["error"] = str(exc)
+        if rejected:
+            result["rejected_responses"] = rejected
+        return result
 
     with ThreadPoolExecutor(max_workers=workers) as pool:
         return list(pool.map(retrieve, selected))
@@ -161,7 +177,8 @@ def acquisition_order(catalog, priority, coverage, limit):
     return selected
 
 
-def acquire_batch(root, database, workers, limit, retry_failures, priority=None, coverage=None, *, output):
+def acquire_batch(root, database, workers, limit, retry_failures, priority=None, coverage=None, *, output,
+                  required_revisions=()):
     cache = root / "api" / "historical-text"
     cache.mkdir(parents=True, exist_ok=True)
     ledger_path = cache / "batch-failures.json"
@@ -186,6 +203,9 @@ def acquire_batch(root, database, workers, limit, retry_failures, priority=None,
             complete = archived_revision_ids(cache)
             exclude = complete if retry_failures else complete | ledger.keys()
             catalog = revision_catalog(root, database, laws, exclude=exclude, priority=priority)
+            missing = set(required_revisions) - complete - catalog.keys()
+            if missing:
+                raise ValueError(f"Failed revisions no longer available in the local inventory: {sorted(missing)}")
             batch = {"output": destination, "entries": [
                 (revision, catalog[revision]) for revision in acquisition_order(catalog, priority, coverage, limit)
             ]}
@@ -215,7 +235,9 @@ def main():
     selection.add_argument("--all", action="store_true", help="Queue all laws in the baseline inventory")
     selection.add_argument("--replay-manifest", type=Path, action="append",
                            help="Retrieve the exact successful revision IDs and verify recorded body hashes")
-    parser.add_argument("--batch-size", type=int, default=64)
+    selection.add_argument("--retry-manifest", type=Path, action="append",
+                           help="Retry only still-missing IDs recorded as failed in these receipts")
+    parser.add_argument("--batch-size", type=int, default=64, help="Limit candidate selection with --all")
     parser.add_argument("--retry-failures", action="store_true")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--workers", type=int, choices=range(1, 5), default=3)
@@ -237,6 +259,12 @@ def main():
         coverage = unresolved_coverage(report) if args.prioritize_unconfirmed else None
         results = acquire_batch(args.data, args.db, args.workers, args.batch_size,
                                 args.retry_failures, priority, coverage, output=args.output)
+    elif args.retry_manifest:
+        failed = manifest_failures(args.retry_manifest)
+        if not failed:
+            parser.error("No failed revisions in the retry manifests")
+        results = acquire_batch(args.data, args.db, args.workers, None, True, Counter(failed), output=args.output,
+                                required_revisions=failed)
     elif args.replay_manifest:
         replay = manifest_checksums(args.replay_manifest)
         if not replay:
@@ -247,7 +275,7 @@ def main():
         if any(not LAW_ID.fullmatch(law) for law in args.law):
             parser.error("Invalid law ID")
         results = acquire(args.data, args.db, args.law, args.workers, args.compress)
-    if not args.all:
+    if not (args.all or args.retry_manifest):
         write_atomic(args.output, json_bytes(results))
     failures = sum("error" in row for row in results)
     print(f"Historical revision bodies: {len(results) - failures}/{len(results)} acquired")

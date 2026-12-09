@@ -29,6 +29,8 @@ ASOF ?= 2026-12-08
 .PHONY: history-backlog-source-audit history-pre-repeal-audit alias-exception-audit next-paragraph-exclusion-audit reconstruction-tax-substitution-audit
 .PHONY: history-source-priority-audit history-pre-repeal-coverage-audit history-retained-proof-check
 .PHONY: history-edition-corrections-audit history-source-third-priority-audit
+.PHONY: history-source-fourth-priority-audit quantum-item-range-audit civil-distribution-timing-audit
+.PHONY: history-source-exact-tail-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -106,6 +108,16 @@ HISTORY_SOURCE_SECOND_MANIFESTS = --manifest evidence/history-source-512-priorit
 	--manifest evidence/history-source-512-retry.json --manifest evidence/resident-register-date-selected-body.json
 HISTORY_SOURCE_THIRD_MANIFESTS = --manifest evidence/history-source-third-priority-batch.json \
 	--manifest evidence/history-source-third-priority-retry.json
+HISTORY_SOURCE_THIRD_DATE_MANIFESTS = --manifest evidence/history-source-third-priority-date-selected-body.json \
+	--manifest evidence/individual-number-date-selected-body.json
+HISTORY_SOURCE_FOURTH_MANIFESTS = --manifest evidence/history-source-fourth-priority-batch.json \
+	--manifest evidence/history-source-fourth-priority-retry.json
+HISTORY_SOURCE_FIFTH_MANIFESTS = --manifest evidence/history-source-fifth-priority-batch.json \
+	--manifest evidence/history-source-fifth-priority-retry.json
+HISTORY_TAIL_FAILURES = --failure-manifest evidence/history-priority-retry.json \
+	--failure-manifest evidence/history-source-512-retry.json \
+	--failure-manifest evidence/history-source-third-priority-retry.json \
+	--failure-manifest evidence/history-source-fifth-priority-retry.json
 
 history-retained-proof-check:
 	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-256-target-certificates.json \
@@ -114,6 +126,14 @@ history-retained-proof-check:
 		--shard-dir evidence/cases/HistoricalSourceSecondPriorityTargets
 	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-third-priority-target-certificates.json \
 		--shard-dir evidence/cases/HistoricalSourceThirdPriorityTargets
+	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-fourth-priority-target-certificates.json \
+		--shard-dir evidence/cases/HistoricalSourceFourthPriorityTargets
+	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-fifth-priority-target-certificates.json \
+		--shard-dir evidence/cases/HistoricalSourceFifthPriorityTargets
+	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-exact-tail-target-certificates.json \
+		--shard-dir evidence/cases/HistoricalSourceExactTailTargets
+	$(PYTHON) -m jplaw.history_retained_proof --items --manifest evidence/history-source-unqualified-certificates.json \
+		--shard-dir evidence/cases/HistoricalSourceUnqualifiedItems
 
 history-source-priority-audit: history-backlog-source-audit
 	lake build
@@ -147,6 +167,32 @@ history-source-third-priority-audit: history-backlog-source-audit
 	$(PYTHON) -m jplaw.history_candidate_proof --verify --baseline data/history-backlog-source-after-priority.json \
 		--report data/history-source-third-priority-target-changes.json $(HISTORY_SOURCE_THIRD_MANIFESTS) \
 		--shard-dir evidence/cases/HistoricalSourceThirdPriorityTargets --output evidence/history-source-third-priority-target-certificates.json
+
+history-source-fourth-priority-audit: history-source-third-priority-audit
+	$(PYTHON) -m jplaw.history_target_refresh --updated-scan --report data/history-backlog-source-after-priority.json \
+		$(HISTORY_SOURCE_THIRD_MANIFESTS) $(HISTORY_SOURCE_THIRD_DATE_MANIFESTS) \
+		--output data/history-backlog-source-after-third-priority.json
+	$(PYTHON) -m jplaw.history_target_refresh --report data/history-backlog-source-after-third-priority.json \
+		$(HISTORY_SOURCE_FOURTH_MANIFESTS) --bundle --verify-source-spans --output data/history-source-fourth-priority-review
+	cmp data/history-source-fourth-priority-review/summary.json evidence/history-source-fourth-priority-target-summary.json
+	$(PYTHON) -m jplaw.history_candidate_proof --verify --baseline data/history-backlog-source-after-third-priority.json \
+		--report data/history-source-fourth-priority-review/changes.json $(HISTORY_SOURCE_FOURTH_MANIFESTS) \
+		--shard-dir evidence/cases/HistoricalSourceFourthPriorityTargets --output evidence/history-source-fourth-priority-target-certificates.json
+
+history-source-exact-tail-audit: history-source-fourth-priority-audit
+	$(PYTHON) -m jplaw.history_target_refresh --report data/history-source-fourth-priority-review/scan.json \
+		$(HISTORY_SOURCE_FIFTH_MANIFESTS) --bundle --verify-source-spans --output data/history-source-fifth-priority-review
+	cmp data/history-source-fifth-priority-review/summary.json evidence/history-source-fifth-priority-target-summary.json
+	$(PYTHON) -m jplaw.history_candidate_proof --verify --baseline data/history-source-fourth-priority-review/scan.json \
+		--report data/history-source-fifth-priority-review/changes.json $(HISTORY_SOURCE_FIFTH_MANIFESTS) \
+		--shard-dir evidence/cases/HistoricalSourceFifthPriorityTargets --output evidence/history-source-fifth-priority-target-certificates.json
+	$(PYTHON) -m jplaw.history_target_refresh --report data/history-source-fifth-priority-review/scan.json \
+		--manifest evidence/history-source-cessation-bodies.json --bundle --verify-source-spans --output data/history-source-exact-tail-review
+	$(PYTHON) -m jplaw.history_candidate_proof --verify --baseline data/history-source-fifth-priority-review/scan.json \
+		--report data/history-source-exact-tail-review/changes.json --manifest evidence/history-source-cessation-bodies.json \
+		--shard-dir evidence/cases/HistoricalSourceExactTailTargets --output evidence/history-source-exact-tail-target-certificates.json
+	$(PYTHON) -m jplaw.history_missing_targets --verify --offline --restore-asof $(HISTORY_TAIL_FAILURES) \
+		--report data/history-source-exact-tail-review/scan.json --output evidence/history-source-exact-tail-audit.json
 
 history-cessation-audit:
 	$(PYTHON) -m jplaw.history_cessation --verify --output evidence/history-cessation-boundaries.json
@@ -183,6 +229,15 @@ next-paragraph-exclusion-audit:
 		--lean-output evidence/cases/NextParagraphExclusionCertificates.lean \
 		--manifest evidence/next-paragraph-exclusion-certificates.json
 
+quantum-item-range-audit:
+	$(PYTHON) -m jplaw.quantum_item_range --verify
+	$(PYTHON) -m jplaw.quantum_item_range_proof --verify
+
+civil-distribution-timing-audit:
+	$(PYTHON) -m jplaw.civil_distribution_timing --verify --report evidence/civil-distribution-timing.json \
+		--lean-output evidence/cases/CivilDistributionTimingCertificates.lean \
+		--manifest evidence/civil-distribution-timing-certificates.json
+
 history-unqualified-item-audit:
 	lake build
 	$(PYTHON) -m jplaw.history_unqualified_proof --verify \
@@ -191,6 +246,17 @@ history-unqualified-item-audit:
 		--report evidence/historical-unqualified-items.json \
 		--lean-output evidence/cases/HistoricalUnqualifiedItems.lean \
 		--output evidence/historical-unqualified-items-certificates.json
+
+.PHONY: history-source-unqualified-census-audit
+history-source-unqualified-census-audit: history-backlog-source-audit
+	lake build
+	$(PYTHON) -m jplaw.history_unqualified_items --baseline data/history-backlog-source-frozen.json \
+		--pre-api-manifest evidence/history-source-fifth-priority-batch.json --workers 1 \
+		--output data/history-source-unqualified-census-final.json --summary data/history-source-unqualified-census-summary.json
+	cmp data/history-source-unqualified-census-summary.json evidence/history-source-unqualified-census-summary.json
+	$(PYTHON) -m jplaw.history_unqualified_proof --verify --baseline data/history-backlog-source-frozen.json \
+		--pre-api-manifest evidence/history-source-fifth-priority-batch.json --report data/history-source-unqualified-census-final.json \
+		--shard-dir evidence/cases/HistoricalSourceUnqualifiedItems --output evidence/history-source-unqualified-certificates.json
 
 history-gap-audit:
 	lake build

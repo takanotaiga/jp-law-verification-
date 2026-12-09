@@ -110,6 +110,47 @@ def verify_source_spans(root, references, *, explicit_addresses=False):
     return {"revisions": len(by_revision), "spans": len(references)}
 
 
+def changed_references(prior, result):
+    return [new for old, new in zip(prior["references"], result["references"], strict=True)
+            if old["targets"] != new["targets"]]
+
+
+def nonpresent_references(prior, result):
+    cases = []
+    for old, new in zip(prior["references"], result["references"], strict=True):
+        nonpresent = [target for previous, target in zip(old["targets"], new["targets"], strict=True)
+                      if previous["status"] == "body-unavailable"
+                      and target["status"] not in {"body-unavailable", "address-present"}]
+        if nonpresent:
+            cases.append({**new, "new_nonpresent_targets": nonpresent})
+    return cases
+
+
+def write_report(path, value, verify):
+    encoded = json_bytes(value)
+    if verify:
+        if path.read_bytes() != encoded:
+            raise ValueError(f"Historical target refresh differs from replay: {path}")
+    else:
+        write_atomic(path, encoded)
+
+
+def write_bundle(path, data, baseline, prior, result, *, verify, verify_spans):
+    summary = {key: value for key, value in result.items() if key != "references"}
+    changes = changed_references(prior, result)
+    nonpresent = nonpresent_references(prior, result)
+    counts = {}
+    if verify_spans:
+        summary["source_span_audit"] = verify_source_spans(data, changes, explicit_addresses=True)
+        counts["source_span_audit"] = {"revisions": len({row["revision"] for row in nonpresent}),
+                                       "spans": len(nonpresent)}
+    write_report(path / "changes.json", {**summary, "references": changes, "partial_references": True}, verify)
+    write_report(path / "nonpresent.json", {**summary, **counts, "references": nonpresent,
+                                           "reference_selection": "newly-checked-nonpresent-targets"}, verify)
+    write_report(path / "scan.json", updated_scan(baseline, result), verify)
+    write_report(path / "summary.json", summary, verify)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=Path, default=Path("data"))
@@ -129,6 +170,8 @@ def main():
                       help="Retain newly checked citations whose candidate edition did not supply an active address")
     mode.add_argument("--updated-scan", action="store_true",
                       help="Preserve the full source scan with refreshed targets for a later acquisition batch")
+    mode.add_argument("--bundle", action="store_true",
+                      help="Write all refresh reports to the output directory in one pass")
     parser.add_argument("--manifest", type=Path, action="append",
                         help="Only read new targets listed in these acquisition manifests and verify their hashes")
     parser.add_argument("--verify-source-spans", action="store_true",
@@ -151,17 +194,15 @@ def main():
     result["date_before"] = args.before.isoformat() if args.before else None
     if args.manifest:
         result["manifests"] = {str(path): sha256(path.read_bytes()).hexdigest() for path in args.manifest}
+    if args.bundle:
+        write_bundle(args.output, args.data, baseline, prior, result,
+                     verify=args.verify, verify_spans=args.verify_source_spans)
+        print(comparison)
+        return
     if args.nonpresent_only:
-        changes = []
-        for old, new in zip(prior["references"], result["references"], strict=True):
-            nonpresent = [target for previous, target in zip(old["targets"], new["targets"], strict=True)
-                          if previous["status"] == "body-unavailable"
-                          and target["status"] not in {"body-unavailable", "address-present"}]
-            if nonpresent:
-                changes.append({**new, "new_nonpresent_targets": nonpresent})
+        changes = nonpresent_references(prior, result)
     elif args.changes_only or args.verify_source_spans:
-        changes = [new for old, new in zip(prior["references"], result["references"], strict=True)
-                   if old["targets"] != new["targets"]]
+        changes = changed_references(prior, result)
     if args.verify_source_spans:
         result["source_span_audit"] = verify_source_spans(args.data, changes, explicit_addresses=args.nonpresent_only)
     if args.changes_only:
@@ -184,12 +225,7 @@ def main():
         result["reference_selection"] = "newly-checked-nonpresent-targets"
     if args.updated_scan:
         result = updated_scan(baseline, result)
-    encoded = json_bytes(result)
-    if args.verify:
-        if args.output.read_bytes() != encoded:
-            raise ValueError("Historical target refresh differs from replay")
-    else:
-        write_atomic(args.output, encoded)
+    write_report(args.output, result, args.verify)
     print(comparison)
 
 

@@ -4,11 +4,11 @@ from collections import Counter
 from hashlib import sha256
 import json
 from pathlib import Path
-from tempfile import TemporaryDirectory
 
 from .crossref_proof import citation_key, membership_proof
+from .history_candidate_proof import check_files, proof_files
 from .history_unqualified_items import evaluate_files
-from .prove import check, lean_list, lean_string
+from .prove import lean_list, lean_string
 from .source import digest, json_bytes, write_atomic
 
 
@@ -58,7 +58,7 @@ def certificate_terms(row, group):
     return claim, f"⟨{membership}, ⟨rfl, rfl⟩, rfl, {row_membership}⟩", path
 
 
-def generate(report):
+def generate_statements(report):
     groups = {(row["law"], row["date"]): row for row in report["target_groups"]}
     statements, bindings = [], {}
     for row in report["references"]:
@@ -78,8 +78,17 @@ def generate(report):
                                 "target_sha256": group["sha256"], "target_url": group["url"]}
     if not bindings:
         raise ValueError("No structural item claims to certify")
+    return statements, bindings
+
+
+def item_module(statements):
     header = f"import JPVerify.HistoricalItem\nopen JPVerify.HistoricalItem\nnamespace {NAMESPACE}\n\n"
-    return (header + "\n\n".join(statements) + f"\n\nend {NAMESPACE}\n").encode(), bindings
+    return (header + "\n\n".join(statements) + f"\n\nend {NAMESPACE}\n").encode()
+
+
+def generate(report):
+    statements, bindings = generate_statements(report)
+    return item_module(statements), bindings
 
 
 def main():
@@ -88,33 +97,37 @@ def main():
     parser.add_argument("--baseline", type=Path, required=True)
     parser.add_argument("--pre-api-manifest", type=Path, action="append", required=True)
     parser.add_argument("--report", type=Path, required=True)
-    parser.add_argument("--lean-output", type=Path, required=True)
+    mode = parser.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--lean-output", type=Path)
+    mode.add_argument("--shard-dir", type=Path, help="Store independent Lean item modules in this directory")
+    parser.add_argument("--shard-size", type=int, default=512)
+    parser.add_argument("--workers", type=int, choices=range(1, 5), default=2)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
+    if args.shard_size < 1:
+        parser.error("The shard size must be positive")
     raw = args.report.read_bytes()
     replayed = evaluate_files(args.data, args.baseline, args.pre_api_manifest, offline=True)
     if json.loads(raw) != replayed or replayed["statuses"].get("target-retrieval-failed"):
         raise ValueError("Report differs from the archived XML replay or contains retrieval failures")
-    source, bindings = generate(replayed)
-    metadata = json_bytes({"report_sha256": sha256(raw).hexdigest(), "certificate_sha256": sha256(source).hexdigest(),
+    statements, bindings = generate_statements(replayed)
+    files = proof_files(statements, list(bindings), args.lean_output, args.shard_dir, args.shard_size,
+                        render=item_module, prefix="UnqualifiedItems")
+    file_hashes = ({"certificate_sha256": sha256(files[0][1]).hexdigest()} if args.lean_output else
+                   {"certificate_shards": [{"file": path.name, "sha256": sha256(source).hexdigest(),
+                                            "certificates": len(identifiers)} for path, source, identifiers in files]})
+    metadata = json_bytes({"report_sha256": sha256(raw).hexdigest(), **file_hashes,
                            "predicate_sha256": digest(Path("JPVerify/HistoricalItem.lean")),
                            "namespace": NAMESPACE, "certificates": len(bindings), "bindings": bindings,
                            "by_claim": dict(Counter(row["kind"] for row in bindings.values())),
                            "legal_applicability": "unverified"})
-    if args.verify:
-        if args.lean_output.read_bytes() != source or args.output.read_bytes() != metadata:
-            raise ValueError("Certificate artifacts differ from the rebound evidence")
-        ok, log = check(args.lean_output, bindings, axiom_free=True, namespace=NAMESPACE)
-    else:
-        with TemporaryDirectory() as folder:
-            path = Path(folder) / "UnqualifiedItems.lean"
-            path.write_bytes(source)
-            ok, log = check(path, bindings, axiom_free=True, namespace=NAMESPACE)
-    if not ok:
-        raise SystemExit(log)
+    if args.verify and args.output.read_bytes() != metadata:
+        raise ValueError("Certificate manifest differs from the rebound evidence")
+    check_files(files, verify=args.verify, workers=args.workers, namespace=NAMESPACE)
     if not args.verify:
-        write_atomic(args.lean_output, source)
+        for path, source, _ in files:
+            write_atomic(path, source)
         write_atomic(args.output, metadata)
     print(f"Lean checked {len(bindings)} item certificates at trust 0 without axioms")
 

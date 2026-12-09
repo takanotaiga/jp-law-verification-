@@ -29,7 +29,12 @@ def read_asof_body(root, law, day, *, offline=False):
     if not path.exists():
         if offline:
             raise ValueError(f"No archived response for {law} on {date_label}")
-        fetch(url, path, lambda downloaded: inspect_response(downloaded.read_bytes(), law))
+        rejected = []
+        try:
+            fetch(url, path, lambda downloaded: inspect_response(downloaded.read_bytes(), law), on_invalid=rejected.append)
+        finally:
+            if rejected:
+                write_atomic(path.with_suffix(".rejected.json"), json_bytes({"url": url, "attempts": rejected}))
     raw = path.read_bytes()
     return raw, inspect_response(raw, law), url
 

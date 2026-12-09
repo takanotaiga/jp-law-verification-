@@ -7,13 +7,16 @@ from pathlib import Path
 import re
 
 from .history_candidate_proof import NAMESPACE, check_files
+from .history_unqualified_proof import NAMESPACE as ITEM_NAMESPACE
 from .source import digest
 
 
-def retained_files(manifest, directory):
+PREDICATES = {NAMESPACE: Path("JPVerify/HistoricalCitation.lean"), ITEM_NAMESPACE: Path("JPVerify/HistoricalItem.lean")}
+
+
+def retained_files(manifest, directory, *, namespace=NAMESPACE):
     receipt = json.loads(manifest.read_bytes())
-    predicate = Path("JPVerify/HistoricalCitation.lean")
-    if receipt["predicate_sha256"] != digest(predicate) or receipt["namespace"] != NAMESPACE:
+    if receipt["predicate_sha256"] != digest(PREDICATES[namespace]) or receipt["namespace"] != namespace:
         raise ValueError(f"The certificate predicate or namespace changed: {manifest}")
     files, paths, claimed = [], set(), set()
     for entry in receipt["certificate_shards"]:
@@ -40,9 +43,11 @@ def main():
     parser.add_argument("--manifest", type=Path, required=True)
     parser.add_argument("--shard-dir", type=Path, required=True)
     parser.add_argument("--workers", type=int, choices=range(1, 5), default=2)
+    parser.add_argument("--items", action="store_true", help="Check historical unqualified item proof modules")
     args = parser.parse_args()
-    files = retained_files(args.manifest, args.shard_dir)
-    check_files(files, verify=True, workers=args.workers)
+    namespace = ITEM_NAMESPACE if args.items else NAMESPACE
+    files = retained_files(args.manifest, args.shard_dir, namespace=namespace)
+    check_files(files, verify=True, workers=args.workers, namespace=namespace)
     print(f"Replayed {sum(len(ids) for _, _, ids in files)} published axiom-free Lean certificates")
 
 
