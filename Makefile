@@ -219,6 +219,13 @@ history-national-third-spread-crossref-audit:
 		--report data/history-national-third-spread-crossrefs.json \
 		--target-manifest evidence/history-national-third-spread-crossref-target-bodies.json \
 		--output evidence/history-national-third-spread-crossref-audit.json
+	lake build
+	$(PYTHON) -m jplaw.history_scan_proof --verify $(HISTORY_NATIONAL_THIRD_SPREAD) \
+		--report data/history-national-third-spread-crossrefs.json \
+		--source-audit evidence/history-national-third-spread-crossref-audit.json \
+		--target-manifest evidence/history-national-third-spread-crossref-target-bodies.json \
+		--shard-dir evidence/cases/HistoricalNationalThirdSpreadTargets \
+		--output evidence/history-national-third-spread-target-certificates.json
 
 history-national-spread-audit:
 	$(PYTHON) -m jplaw.history_audit --verify --manifest evidence/history-national-first-spread-batch.json \
@@ -408,6 +415,8 @@ HISTORY_EXPANDED_TAIL_FAILURES = $(HISTORY_TAIL_FAILURES) \
 	--failure-manifest evidence/history-source-new-revisions-fifth-priority-retry.json
 
 history-retained-proof-check:
+	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-national-third-spread-target-certificates.json \
+		--shard-dir evidence/cases/HistoricalNationalThirdSpreadTargets
 	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-national-first-target-second-priority-certificates.json \
 		--shard-dir evidence/cases/HistoricalNationalSecondPriorityTargets
 	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-national-first-retained-target-certificates.json \

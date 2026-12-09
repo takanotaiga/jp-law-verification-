@@ -166,6 +166,8 @@ e-Govの8版を選択し、1版をキャッシュした時点で取得プロセ�
 
 次の分散取得でも2,048版を保存した。初回にHTMLを返した66版は再試行で全件取得した。独立XML監査は1,614,330要素、314,822構造節点、429,572文で差異ゼロ。保存本文は54,429版中25,862版（47.52%）になった。この取得群の7,162引用はすべて原文範囲と一致した。候補版との組の内訳は表示上存在する4,993組、条項が本則に見つからない22組、本則が得られない81組、本文未保存777組。 [取得台帳](evidence/history-national-third-spread-batch.json) · [再試行](evidence/history-national-third-spread-retry.json) · [独立XML監査](evidence/history-national-third-spread-xml-audit.json) · [再試行の独立XML監査](evidence/history-national-third-spread-retry-xml-audit.json) · [履歴本文台帳](evidence/history-coverage-after-national-third-spread.json) · [引用原文の照合](evidence/history-national-third-spread-crossref-audit.json)
 
+この取得群の対象本文2,222版を原文から独立に確認し、表示上存在する4,993組を10モジュールのLean証明で検査した。履歴参照の公開証明は累計75,121件、157モジュールで、公理依存ゼロ。 `make history-national-third-spread-crossref-audit` は同じ版と文法を固定して結果と証明を再検査する。 [対象本文台帳](evidence/history-national-third-spread-crossref-target-bodies.json) · [公開証明](evidence/history-national-third-spread-target-certificates.json)
+
 ### 建築士の等級と条番号の境界
 
 本則・附則の現行2,184,745文を対象に、条番号に連続する数詞と後続の文字を監査した。確認した25箇所のうち「級」が後続する2箇所は、建築士法第8条の2を参照する「の一級建築士」「の二級建築士」で、「一」「二」は条番号に含まれない。履歴本文では「建築士法…第十二条の一級建築士試験」の1箇所で同じ誤りを確認した。4件の原文対照では、本来の枝番号や項番号を保持した。残る23箇所の後続語は候補の集計にとどめた。 [現行と履歴の原文・取得元](evidence/architect-grade-citation-boundary.json)
