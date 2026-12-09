@@ -1,0 +1,244 @@
+{
+  "administrative_procedure": {
+    "api": {
+      "amendment": "令和八年法律第六十六号",
+      "archive": "api/historical-text/405AC0000000088_20260724_508AC0000000066.xml",
+      "date": "2026-07-24",
+      "law_number": "平成五年法律第八十八号",
+      "revision": "405AC0000000088_20260724_508AC0000000066",
+      "sha256": "58eec97f664bd296f3fa224a73eb8d401e4e5c70829132e0f50a486c5f5fc173",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/405AC0000000088_20260724_508AC0000000066?response_format=xml"
+    },
+    "articles": {
+      "8": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[4]",
+        "sentence_rows": {
+          "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "行政庁は、申請により求められた許認可等を拒否する処分をする場合は、申請者に対し、同時に、当該処分の理由を示さなければならない。",
+          "Paragraph[1]/ParagraphSentence[1]/Sentence[2]": "ただし、法令に定められた許認可等の要件又は公にされた審査基準が数量的指標その他の客観的指標により明確に定められている場合であって、当該申請がこれらに適合しないことが申請書の記載又は添付書類その他の申請の内容から明らかであるときは、申請者の求めがあったときにこれを示せば足りる。",
+          "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "前項本文に規定する処分を書面でするときは、同項の理由は、書面により示さなければならない。"
+        }
+      }
+    },
+    "indexed_source": {
+      "kind": "bulk",
+      "locator": "405AC0000000088_20260724_508AC0000000066/405AC0000000088_20260724_508AC0000000066.xml",
+      "sha256": "4f192d6e0e0dbb270f6032952de15a3567ba2a0a9aa0135f8a993ad3f7f4e94d"
+    }
+  },
+  "asof": "2026-12-08",
+  "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "case": {
+    "actor": "行政機関の長等",
+    "notice": "行政機関の長等は、開示請求に係る保有個人情報の全部を開示しないとき（前条の規定により開示請求を拒否するとき、及び開示請求に係る保有個人情報を保有していないときを含む。）は、開示をしない旨の決定をし、開示請求者に対し、その旨を書面により通知しなければならない。",
+    "notice_article": "82",
+    "object": "保有個人情報",
+    "refusal": "開示請求に対し、当該開示請求に係る保有個人情報が存在しているか否かを答えるだけで、不開示情報を開示することとなるときは、行政機関の長等は、当該保有個人情報の存否を明らかにしないで、当該開示請求を拒否することができる。",
+    "refusal_article": "81"
+  },
+  "corpus": {
+    "literal_cues": [
+      "存否を明らかにしないで",
+      "存在しているか否かを答えるだけで"
+    ],
+    "matching_sentence_count": 3,
+    "reviewed_pairs": [
+      {
+        "actor": "行政機関の長",
+        "notice": "行政機関の長は、開示請求に係る行政文書の全部を開示しないとき（前条の規定により開示請求を拒否するとき及び開示請求に係る行政文書を保有していないときを含む。）は、開示をしない旨の決定をし、開示請求者に対し、その旨を書面により通知しなければならない。",
+        "notice_article": "9",
+        "notice_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[7]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "object": "行政文書",
+        "refusal": "開示請求に対し、当該開示請求に係る行政文書が存在しているか否かを答えるだけで、不開示情報を開示することとなるときは、行政機関の長は、当該行政文書の存否を明らかにしないで、当該開示請求を拒否することができる。",
+        "refusal_article": "8",
+        "refusal_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "revision": "411AC0000000042_20261102_508AC0000000062",
+        "sha256": "707668d4d5aaa4935dce795d78a56a04ac33825d996727ad8297af70e97923b7",
+        "source_locator": "411AC0000000042_20261102_508AC0000000062/411AC0000000042_20261102_508AC0000000062.xml",
+        "url": "https://laws.e-gov.go.jp/law/411AC0000000042/20261102_508AC0000000062"
+      },
+      {
+        "actor": "独立行政法人等",
+        "notice": "独立行政法人等は、開示請求に係る法人文書の全部を開示しないとき（前条の規定により開示請求を拒否するとき及び開示請求に係る法人文書を保有していないときを含む。）は、開示をしない旨の決定をし、開示請求者に対し、その旨を書面により通知しなければならない。",
+        "notice_article": "9",
+        "notice_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[7]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "object": "法人文書",
+        "refusal": "開示請求に対し、当該開示請求に係る法人文書が存在しているか否かを答えるだけで、不開示情報を開示することとなるときは、独立行政法人等は、当該法人文書の存否を明らかにしないで、当該開示請求を拒否することができる。",
+        "refusal_article": "8",
+        "refusal_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "revision": "413AC0000000140_20261001_507AC0000000070",
+        "sha256": "852fa34e6de6d77d3b0cfb29207ad1271c2b21ac17162c4f0ee45bdb6ea07a32",
+        "source_locator": "413AC0000000140_20261001_507AC0000000070/413AC0000000140_20261001_507AC0000000070.xml",
+        "url": "https://laws.e-gov.go.jp/law/413AC0000000140/20261001_507AC0000000070"
+      },
+      {
+        "actor": "行政機関の長等",
+        "notice": "行政機関の長等は、開示請求に係る保有個人情報の全部を開示しないとき（前条の規定により開示請求を拒否するとき、及び開示請求に係る保有個人情報を保有していないときを含む。）は、開示をしない旨の決定をし、開示請求者に対し、その旨を書面により通知しなければならない。",
+        "notice_article": "82",
+        "notice_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[4]/Subsection[1]/Article[7]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "object": "保有個人情報",
+        "refusal": "開示請求に対し、当該開示請求に係る保有個人情報が存在しているか否かを答えるだけで、不開示情報を開示することとなるときは、行政機関の長等は、当該保有個人情報の存否を明らかにしないで、当該開示請求を拒否することができる。",
+        "refusal_article": "81",
+        "refusal_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[4]/Subsection[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "revision": "415AC0000000057_20261102_508AC0000000062",
+        "sha256": "f03f8a68bf5e438c5d19321a48c42903675e34bda7e9446f403ae66bbed79b4e",
+        "source_locator": "415AC0000000057_20261102_508AC0000000062/415AC0000000057_20261102_508AC0000000062.xml",
+        "url": "https://laws.e-gov.go.jp/law/415AC0000000057/20261102_508AC0000000062"
+      }
+    ],
+    "screened_sentences": 2184745
+  },
+  "limitations": [
+    "Article 79 partial disclosure, Article 80 discretion and statutory or local exceptions are not evaluated for any real request. No unconditional duty to refuse disclosure is inferred.",
+    "The property tests equality of the modeled message fields under two record states. Timing, payment, envelopes, channels, appeal instructions, document lengths, logistical details and outside correlations are unmodeled.",
+    "The certificates demonstrate compatible modeled conditions and deliberate counterexamples to faulty implementations. They do not establish a legal violation by an agency or approve any live notice."
+  ],
+  "official_guidance": {
+    "administrative_guidelines": {
+      "archive": "ppc/administrative-guidelines.html",
+      "general": "開示決定等は、行政手続法に規定する申請に対する処分に該当するものであるので、各行政機関の長等は、同法第8条の規定に基づき処分の理由を示す必要がある。",
+      "local_body_note": "なお、地方公共団体の機関及び地方独立行政法人が行う開示決定等も、法の規定に基づき行うものであることから、同法第 8 条の適用がある点に留意が必要である。",
+      "section_url": "https://www.ppc.go.jp/personalinfo/legal/guidelines_administrative/#a7-1-8",
+      "sha256": "064f6691a38e570b23269ca61563148b8bd936151d62205866d1eae343f95fd0",
+      "url": "https://www.ppc.go.jp/personalinfo/legal/guidelines_administrative/"
+    },
+    "handling_guide": {
+      "archive": "ppc/handling-guide.pdf",
+      "passages": {
+        "published_reason_example": {
+          "pdf_page": 440,
+          "printed_page": 439,
+          "section": "form-completion-directions",
+          "text": "開示請求のあった保有個人情報は、その存否を答えることにより、他国との交渉上不利益を被るおそれがあると認められることから、法第81条の規定により開示請求を拒否する。"
+        },
+        "reason_within_nondisclosure": {
+          "pdf_page": 232,
+          "printed_page": 231,
+          "section": "6-1-4-2",
+          "text": "存否応答拒否をする場合においても、不開示情報が明らかにならない範囲で、法第81条の条項を示す以外に、存否そのものを答えられない理由、存否を答えた場合に法第78条に規定するどの不開示情報を開示することになるかについて示す必要がある。"
+        },
+        "same_policy_for_similar_requests": {
+          "pdf_page": 232,
+          "printed_page": 231,
+          "section": "6-1-4-2",
+          "text": "なお、存否応答拒否をする場合には、以後の同様の開示請求に対しても、同じ対応を採る必要があることから、存否応答拒否に該当する類型として整理しておく必要がある。"
+        },
+        "uniform_even_if_absent": {
+          "pdf_page": 228,
+          "printed_page": 227,
+          "section": "6-1-3-4",
+          "text": "なお、このような性質の保有個人情報については、開示請求の対象となるものが存在しない場合であっても、その性質上常に存否を明らかにしないで不開示決定をしなければならない。"
+        }
+      },
+      "sha256": "19201b0f9721d02c9f118105714a3850659015d7bad35f751491341a0ac544b5",
+      "url": "https://www.ppc.go.jp/files/pdf/261201_koutekibumon_jimutaiou_guide.pdf"
+    }
+  },
+  "operative_context": {
+    "access_request": "何人も、この法律の定めるところにより、行政機関の長等に対し、当該行政機関の長等の属する行政機関等の保有する自己を本人とする保有個人情報の開示を請求することができる。",
+    "discretionary_disclosure": "行政機関の長等は、開示請求に係る保有個人情報に不開示情報が含まれている場合であっても、個人の権利利益を保護するため特に必要があると認めるときは、開示請求者に対し、当該保有個人情報を開示することができる。",
+    "general_disclosure": "行政機関の長等は、開示請求があったときは、開示請求に係る保有個人情報に次の各号に掲げる情報（以下この節において「不開示情報」という。）のいずれかが含まれている場合を除き、開示請求者に対し、当該保有個人情報を開示しなければならない。",
+    "give_the_reason": "行政庁は、申請により求められた許認可等を拒否する処分をする場合は、申請者に対し、同時に、当該処分の理由を示さなければならない。",
+    "give_the_reason_in_writing": "前項本文に規定する処分を書面でするときは、同項の理由は、書面により示さなければならない。",
+    "partial_disclosure": "行政機関の長等は、開示請求に係る保有個人情報に不開示情報が含まれている場合において、不開示情報に該当する部分を容易に区分して除くことができるときは、開示請求者に対し、当該部分を除いた部分につき開示しなければならない。",
+    "sensitive_negotiation_category": "行政機関の長が第八十二条各項の決定（以下この節において「開示決定等」という。）をする場合において、開示することにより、国の安全が害されるおそれ、他国若しくは国際機関との信頼関係が損なわれるおそれ又は他国若しくは国際機関との交渉上不利益を被るおそれがあると当該行政機関の長が認めることにつき相当の理由がある情報"
+  },
+  "privacy": {
+    "api": {
+      "amendment": "令和八年法律第六十二号",
+      "archive": "api/historical-text/415AC0000000057_20261102_508AC0000000062.xml",
+      "date": "2026-11-02",
+      "law_number": "平成十五年法律第五十七号",
+      "revision": "415AC0000000057_20261102_508AC0000000062",
+      "sha256": "4ed1d5f069b86b2e0a04f2eadb9995b0f3c18e766bf880cd22fa46175d3331a8",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/415AC0000000057_20261102_508AC0000000062?response_format=xml"
+    },
+    "articles": {
+      "76": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[4]/Subsection[1]/Article[1]",
+        "sentence_rows": {
+          "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "何人も、この法律の定めるところにより、行政機関の長等に対し、当該行政機関の長等の属する行政機関等の保有する自己を本人とする保有個人情報の開示を請求することができる。",
+          "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "未成年者若しくは成年被後見人の法定代理人又は本人の委任による代理人（以下この節において「代理人」と総称する。）は、本人に代わって前項の規定による開示の請求（以下この節及び第百二十七条において「開示請求」という。）をすることができる。"
+        }
+      },
+      "78": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[4]/Subsection[1]/Article[3]",
+        "sentence_rows": {
+          "Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]": "開示請求者（第七十六条第二項の規定により代理人が本人に代わって開示請求をする場合にあっては、当該本人をいう。次号及び第三号、次条第二項並びに第八十六条第一項において同じ。）の生命、健康、生活又は財産を害するおそれがある情報",
+          "Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]": "開示請求者以外の個人に関する情報（事業を営む個人の当該事業に関する情報を除く。）であって、当該情報に含まれる氏名、生年月日その他の記述等により開示請求者以外の特定の個人を識別することができるもの（他の情報と照合することにより、開示請求者以外の特定の個人を識別することができることとなるものを含む。）若しくは個人識別符号が含まれるもの又は開示請求者以外の特定の個人を識別することはできないが、開示することにより、なお開示請求者以外の個人の権利利益を害するおそれがあるもの。",
+          "Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[2]": "ただし、次に掲げる情報を除く。",
+          "Paragraph[1]/Item[2]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]": "法令の規定により又は慣行として開示請求者が知ることができ、又は知ることが予定されている情報",
+          "Paragraph[1]/Item[2]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]": "人の生命、健康、生活又は財産を保護するため、開示することが必要であると認められる情報",
+          "Paragraph[1]/Item[2]/Subitem1[3]/Subitem1Sentence[1]/Sentence[1]": "当該個人が公務員等（国家公務員法（昭和二十二年法律第百二十号）第二条第一項に規定する国家公務員（独立行政法人通則法第二条第四項に規定する行政執行法人の職員を除く。）、独立行政法人等の職員、地方公務員法（昭和二十五年法律第二百六十一号）第二条に規定する地方公務員及び地方独立行政法人の職員をいう。）である場合において、当該情報がその職務の遂行に係る情報であるときは、当該情報のうち、当該公務員等の職及び当該職務遂行の内容に係る部分",
+          "Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]": "法人その他の団体（国、独立行政法人等、地方公共団体及び地方独立行政法人を除く。以下この号において「法人等」という。）に関する情報又は開示請求者以外の事業を営む個人の当該事業に関する情報であって、次に掲げるもの。",
+          "Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[2]": "ただし、人の生命、健康、生活又は財産を保護するため、開示することが必要であると認められる情報を除く。",
+          "Paragraph[1]/Item[3]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]": "開示することにより、当該法人等又は当該個人の権利、競争上の地位その他正当な利益を害するおそれがあるもの",
+          "Paragraph[1]/Item[3]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]": "行政機関等の要請を受けて、開示しないとの条件で任意に提供されたものであって、法人等又は個人における通例として開示しないこととされているものその他の当該条件を付することが当該情報の性質、当時の状況等に照らして合理的であると認められるもの",
+          "Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]": "行政機関の長が第八十二条各項の決定（以下この節において「開示決定等」という。）をする場合において、開示することにより、国の安全が害されるおそれ、他国若しくは国際機関との信頼関係が損なわれるおそれ又は他国若しくは国際機関との交渉上不利益を被るおそれがあると当該行政機関の長が認めることにつき相当の理由がある情報",
+          "Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]": "行政機関の長又は地方公共団体の機関（都道府県の機関に限る。）が開示決定等をする場合において、開示することにより、犯罪の予防、鎮圧又は捜査、公訴の維持、刑の執行その他の公共の安全と秩序の維持に支障を及ぼすおそれがあると当該行政機関の長又は地方公共団体の機関が認めることにつき相当の理由がある情報",
+          "Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]": "国の機関、独立行政法人等、地方公共団体及び地方独立行政法人の内部又は相互間における審議、検討又は協議に関する情報であって、開示することにより、率直な意見の交換若しくは意思決定の中立性が不当に損なわれるおそれ、不当に国民の間に混乱を生じさせるおそれ又は特定の者に不当に利益を与え若しくは不利益を及ぼすおそれがあるもの",
+          "Paragraph[1]/Item[7]/ItemSentence[1]/Sentence[1]": "国の機関、独立行政法人等、地方公共団体又は地方独立行政法人が行う事務又は事業に関する情報であって、開示することにより、次に掲げるおそれその他当該事務又は事業の性質上、当該事務又は事業の適正な遂行に支障を及ぼすおそれがあるもの",
+          "Paragraph[1]/Item[7]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]": "独立行政法人等、地方公共団体の機関又は地方独立行政法人が開示決定等をする場合において、国の安全が害されるおそれ、他国若しくは国際機関との信頼関係が損なわれるおそれ又は他国若しくは国際機関との交渉上不利益を被るおそれ",
+          "Paragraph[1]/Item[7]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]": "独立行政法人等、地方公共団体の機関（都道府県の機関を除く。）又は地方独立行政法人が開示決定等をする場合において、犯罪の予防、鎮圧又は捜査その他の公共の安全と秩序の維持に支障を及ぼすおそれ",
+          "Paragraph[1]/Item[7]/Subitem1[3]/Subitem1Sentence[1]/Sentence[1]": "監査、検査、取締り、試験又は租税の賦課若しくは徴収に係る事務に関し、正確な事実の把握を困難にするおそれ又は違法若しくは不当な行為を容易にし、若しくはその発見を困難にするおそれ",
+          "Paragraph[1]/Item[7]/Subitem1[4]/Subitem1Sentence[1]/Sentence[1]": "契約、交渉又は争訟に係る事務に関し、国、独立行政法人等、地方公共団体又は地方独立行政法人の財産上の利益又は当事者としての地位を不当に害するおそれ",
+          "Paragraph[1]/Item[7]/Subitem1[5]/Subitem1Sentence[1]/Sentence[1]": "調査研究に係る事務に関し、その公正かつ能率的な遂行を不当に阻害するおそれ",
+          "Paragraph[1]/Item[7]/Subitem1[6]/Subitem1Sentence[1]/Sentence[1]": "人事管理に係る事務に関し、公正かつ円滑な人事の確保に支障を及ぼすおそれ",
+          "Paragraph[1]/Item[7]/Subitem1[7]/Subitem1Sentence[1]/Sentence[1]": "独立行政法人等、地方公共団体が経営する企業又は地方独立行政法人に係る事業に関し、その企業経営上の正当な利益を害するおそれ",
+          "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "行政機関の長等は、開示請求があったときは、開示請求に係る保有個人情報に次の各号に掲げる情報（以下この節において「不開示情報」という。）のいずれかが含まれている場合を除き、開示請求者に対し、当該保有個人情報を開示しなければならない。",
+          "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "地方公共団体の機関又は地方独立行政法人についての前項の規定の適用については、同項中「掲げる情報（」とあるのは、「掲げる情報（情報公開条例の規定により開示することとされている情報として条例で定めるものを除く。）又は行政機関情報公開法第五条に規定する不開示情報に準ずる情報であって情報公開条例において開示しないこととされているもののうち当該情報公開条例との整合性を確保するために不開示とする必要があるものとして条例で定めるもの（」とする。"
+        }
+      },
+      "79": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[4]/Subsection[1]/Article[4]",
+        "sentence_rows": {
+          "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "行政機関の長等は、開示請求に係る保有個人情報に不開示情報が含まれている場合において、不開示情報に該当する部分を容易に区分して除くことができるときは、開示請求者に対し、当該部分を除いた部分につき開示しなければならない。",
+          "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "開示請求に係る保有個人情報に前条第一項第二号の情報（開示請求者以外の特定の個人を識別することができるものに限る。）が含まれている場合において、当該情報のうち、氏名、生年月日その他の開示請求者以外の特定の個人を識別することができることとなる記述等及び個人識別符号の部分を除くことにより、開示しても、開示請求者以外の個人の権利利益が害されるおそれがないと認められるときは、当該部分を除いた部分は、同号の情報に含まれないものとみなして、前項の規定を適用する。"
+        }
+      },
+      "80": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[4]/Subsection[1]/Article[5]",
+        "sentence_rows": {
+          "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "行政機関の長等は、開示請求に係る保有個人情報に不開示情報が含まれている場合であっても、個人の権利利益を保護するため特に必要があると認めるときは、開示請求者に対し、当該保有個人情報を開示することができる。"
+        }
+      },
+      "81": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[4]/Subsection[1]/Article[6]",
+        "sentence_rows": {
+          "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "開示請求に対し、当該開示請求に係る保有個人情報が存在しているか否かを答えるだけで、不開示情報を開示することとなるときは、行政機関の長等は、当該保有個人情報の存否を明らかにしないで、当該開示請求を拒否することができる。"
+        }
+      },
+      "82": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[4]/Subsection[1]/Article[7]",
+        "sentence_rows": {
+          "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "行政機関の長等は、開示請求に係る保有個人情報の全部又は一部を開示するときは、その旨の決定をし、開示請求者に対し、その旨、開示する保有個人情報の利用目的及び開示の実施に関し政令で定める事項を書面により通知しなければならない。",
+          "Paragraph[1]/ParagraphSentence[1]/Sentence[2]": "ただし、第六十二条第二号又は第三号に該当する場合における当該利用目的については、この限りでない。",
+          "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "行政機関の長等は、開示請求に係る保有個人情報の全部を開示しないとき（前条の規定により開示請求を拒否するとき、及び開示請求に係る保有個人情報を保有していないときを含む。）は、開示をしない旨の決定をし、開示請求者に対し、その旨を書面により通知しなければならない。"
+        }
+      }
+    },
+    "indexed_source": {
+      "kind": "bulk",
+      "locator": "415AC0000000057_20261102_508AC0000000062/415AC0000000057_20261102_508AC0000000062.xml",
+      "sha256": "f03f8a68bf5e438c5d19321a48c42903675e34bda7e9446f403ae66bbed79b4e"
+    }
+  },
+  "recast_publication": {
+    "archive": "ndl/house-enactments/c2620ed87b6530ee598a47f758644436da40358abd99e94114524e7937ac07f9.html",
+    "bytes": 540049,
+    "page_title": "デジタル社会の形成を図るための関係法律の整備に関する法律",
+    "passages": {
+      "CA00972": "第七十九条　行政機関の長等は、開示請求に係る保有個人情報に不開示情報が含まれている場合において、不開示情報に該当する部分を容易に区分して除くことができるときは、開示請求者に対し、当該部分を除いた部分につき開示しなければならない。",
+      "CA00975": "第八十条　行政機関の長等は、開示請求に係る保有個人情報に不開示情報が含まれている場合であっても、個人の権利利益を保護するため特に必要があると認めるときは、開示請求者に対し、当該保有個人情報を開示することができる。",
+      "CA00977": "第八十一条　開示請求に対し、当該開示請求に係る保有個人情報が存在しているか否かを答えるだけで、不開示情報を開示することとなるときは、行政機関の長等は、当該保有個人情報の存否を明らかにしないで、当該開示請求を拒否することができる。",
+      "CA00980": "２　行政機関の長等は、開示請求に係る保有個人情報の全部を開示しないとき（前条の規定により開示請求を拒否するとき、及び開示請求に係る保有個人情報を保有していないときを含む。）は、開示をしない旨の決定をし、開示請求者に対し、その旨を書面により通知しなければならない。"
+    },
+    "sha256": "6f521f8dd87658e275f6e2232a03132821d12191c99d87101b65ac0a69aa5fa1",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210519037.htm"
+  },
+  "scope": [
+    "A single valid APPI Article 76 request and a public request class for which deciding existence would reveal protected information are fixed. The agency has selected the Article 81 refusal route. The two worlds differ only in whether the records are held.",
+    "Article 82(2) explicitly includes this refusal in its duty to send a written negative decision. The model tests the decision and the modeled reason as an externally observable transcript.",
+    "Administrative Procedure Act Article 8 and the PPC guidance establish the requirement to provide reasons. The represented protected category and explanatory label stand for supplied public-safe text and their existence does not prove reason adequacy.",
+    "The retained public-information and incorporated-agency statutes match the mechanical relation only. Their policy implementation and applicable administrative guidelines are outside the proofs."
+  ]
+}

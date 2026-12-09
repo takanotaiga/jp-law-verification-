@@ -1,0 +1,229 @@
+{
+  "edition_comparison": {
+    "changes": [
+      {
+        "logical_column": 3,
+        "new_sentences": 29,
+        "old_sentences": 21,
+        "projected_words_or_sentence_structure_changed": true
+      },
+      {
+        "logical_column": 4,
+        "new_sentences": 5,
+        "old_sentences": 5,
+        "projected_words_or_sentence_structure_changed": true
+      }
+    ],
+    "later_date": "2020-06-07",
+    "prior_date": "2020-06-06",
+    "unchanged_row_and_column_layout": true
+  },
+  "legal_applicability": "unverified",
+  "official_asof_responses": [
+    {
+      "archive": "api/appendix-column-case/source-2019-03-31.xml",
+      "date": "2019-03-31",
+      "projection_sha256": "e2eced3268aed544178b07f04c09daa86b50976fb05c7db8932dd369bb831e39",
+      "revision": "334M50400000002_20120406_424M60400000005",
+      "role": "source",
+      "sha256": "7cdeddd5a3caa6a7d520fcfedf92bbd4da1649639ca7d558f15b23d76c7d7b3a",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/334M50400000002?asof=2019-03-31&response_format=xml"
+    },
+    {
+      "archive": "api/appendix-column-case/source-2019-04-01.xml",
+      "date": "2019-04-01",
+      "projection_sha256": "e2eced3268aed544178b07f04c09daa86b50976fb05c7db8932dd369bb831e39",
+      "revision": "334M50400000002_20190401_431M60400000005",
+      "role": "source",
+      "sha256": "45b0dd3c9f18895c2cb9a1f736bdb1d3b4b3e214d4f204993ad0bed612f17d11",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/334M50400000002?asof=2019-04-01&response_format=xml"
+    },
+    {
+      "archive": "api/appendix-column-case/source-2026-12-08.xml",
+      "date": "2026-12-08",
+      "projection_sha256": "e2eced3268aed544178b07f04c09daa86b50976fb05c7db8932dd369bb831e39",
+      "revision": "334M50400000002_20190401_431M60400000005",
+      "role": "source",
+      "sha256": "45b0dd3c9f18895c2cb9a1f736bdb1d3b4b3e214d4f204993ad0bed612f17d11",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/334M50400000002?asof=2026-12-08&response_format=xml"
+    },
+    {
+      "archive": "api/appendix-column-case/target-2019-04-01.xml",
+      "date": "2019-04-01",
+      "projection_sha256": "a8a4d35e1b3b1f2444c563b4992d61941236310f5e75ff864acb2e0c88b03110",
+      "revision": "407CO0000000192_20000401_411CO0000000321",
+      "role": "target",
+      "sha256": "f73947f0e86ae52bc49b229724120d0aa052c8c588abad6f0a114c5efef28758",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/407CO0000000192?asof=2019-04-01&response_format=xml"
+    },
+    {
+      "archive": "api/appendix-column-case/target-2020-06-06.xml",
+      "date": "2020-06-06",
+      "projection_sha256": "a8a4d35e1b3b1f2444c563b4992d61941236310f5e75ff864acb2e0c88b03110",
+      "revision": "407CO0000000192_20000401_411CO0000000321",
+      "role": "target",
+      "sha256": "f73947f0e86ae52bc49b229724120d0aa052c8c588abad6f0a114c5efef28758",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/407CO0000000192?asof=2020-06-06&response_format=xml"
+    },
+    {
+      "archive": "api/appendix-column-case/target-2020-06-07.xml",
+      "date": "2020-06-07",
+      "projection_sha256": "3ed10ad9beae9506bc1a3b93361d37d5cb332e8135f22ef9d192a9e23de4ec7e",
+      "revision": "407CO0000000192_20200607_502CO0000000176",
+      "role": "target",
+      "sha256": "959d22d822096b07658f8d7c3ca0a53dfd94080e2b772a1327996682c3419977",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/407CO0000000192?asof=2020-06-07&response_format=xml"
+    },
+    {
+      "archive": "api/appendix-column-case/target-2026-12-08.xml",
+      "date": "2026-12-08",
+      "projection_sha256": "3ed10ad9beae9506bc1a3b93361d37d5cb332e8135f22ef9d192a9e23de4ec7e",
+      "revision": "407CO0000000192_20200607_502CO0000000176",
+      "role": "target",
+      "sha256": "959d22d822096b07658f8d7c3ca0a53dfd94080e2b772a1327996682c3419977",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/407CO0000000192?asof=2026-12-08&response_format=xml"
+    }
+  ],
+  "parent_row_report_sha256": "465f180881ac488e6e75d646602d0a27cc50d47f0bc15c5c5e0f784e366325ac",
+  "positive_legal_defects": 0,
+  "scope": "Two grammatically alternative named columns of one row in each official observed edition",
+  "source": {
+    "bulk_member_sha256": "bb5452e955af03340dea3f8541464e27be254795cbb33e42f0bb5e455f8fd64c",
+    "columns": [
+      3,
+      4
+    ],
+    "connector": "又は",
+    "exception": "（化学第三研究室の所掌に属するものを除く。）",
+    "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[19]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+    "printed_address": [
+      "18",
+      "1"
+    ],
+    "related_clause_text": "及び同表二の項又は三の項の第三欄又は第四欄に掲げる物質",
+    "revision": "334M50400000002_20190401_431M60400000005",
+    "row": "1",
+    "selector_span": [
+      39,
+      73
+    ],
+    "selector_text": "（平成七年政令第百九十二号）別表一の項の第三欄又は第四欄に掲げる物質",
+    "text": "化学第五研究室においては、化学兵器の禁止及び特定物質の規制等に関する法律施行令（平成七年政令第百九十二号）別表一の項の第三欄又は第四欄に掲げる物質及び同表二の項又は三の項の第三欄又は第四欄に掲げる物質の研究、実験、鑑定及び検査に関する事務（化学第三研究室の所掌に属するものを除く。）をつかさどる。"
+  },
+  "target_at_citing_revision_date": {
+    "alternative_columns": [
+      {
+        "header": "毒性物質",
+        "logical_column": 3,
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[3]",
+        "physical_column": 3,
+        "sentence_count": 21,
+        "sentences_sha256": "755f2735a55364aa910aa08cc4a526a822b2024ba817838447151ab2f3691d68"
+      },
+      {
+        "header": "原料物質",
+        "logical_column": 4,
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[4]",
+        "physical_column": 4,
+        "sentence_count": 5,
+        "sentences_sha256": "0e7e0f60fc01ae1c26dc3314fd62091f3f05b27e97159088cc9c74af8fc967b1"
+      }
+    ],
+    "appendix_title": "別表",
+    "cited_row": {
+      "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+      "physical_row": 2,
+      "printed_number": "一"
+    },
+    "date": "2019-04-01",
+    "headers": [
+      {
+        "label": "",
+        "logical_column": 1,
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]"
+      },
+      {
+        "label": "",
+        "logical_column": 2,
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[2]"
+      },
+      {
+        "label": "毒性物質",
+        "logical_column": 3,
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[3]"
+      },
+      {
+        "label": "原料物質",
+        "logical_column": 4,
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[4]"
+      }
+    ],
+    "physical_rows": 4,
+    "printed_row_labels": [
+      "一",
+      "二",
+      "三"
+    ],
+    "related_article_label": "（第一条、第三条関係）",
+    "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]"
+  },
+  "target_frozen": {
+    "alternative_columns": [
+      {
+        "header": "毒性物質",
+        "logical_column": 3,
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[3]",
+        "physical_column": 3,
+        "sentence_count": 29,
+        "sentences_sha256": "a411e870bb393f5febe212e1b6f933cc9e6aa04c4fad28dc20371d5e15be173e"
+      },
+      {
+        "header": "原料物質",
+        "logical_column": 4,
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[4]",
+        "physical_column": 4,
+        "sentence_count": 5,
+        "sentences_sha256": "b309c19f8160be54a175663b7a0caa8567b96890281ae80f028548f355608b85"
+      }
+    ],
+    "appendix_title": "別表",
+    "bulk_member_sha256": "255841997fbffd21810870caa6f661a1b9a05b6083f02fced4e54c4befd69986",
+    "cited_row": {
+      "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+      "physical_row": 2,
+      "printed_number": "一"
+    },
+    "headers": [
+      {
+        "label": "",
+        "logical_column": 1,
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]"
+      },
+      {
+        "label": "",
+        "logical_column": 2,
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[2]"
+      },
+      {
+        "label": "毒性物質",
+        "logical_column": 3,
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[3]"
+      },
+      {
+        "label": "原料物質",
+        "logical_column": 4,
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[4]"
+      }
+    ],
+    "physical_rows": 4,
+    "printed_row_labels": [
+      "一",
+      "二",
+      "三"
+    ],
+    "related_article_label": "（第一条、第三条関係）",
+    "revision": "407CO0000000192_20200607_502CO0000000176",
+    "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]"
+  },
+  "target_payload_recording": "Columns preserve paths, sentence counts and hashes of exact projected sentence arrays"
+}

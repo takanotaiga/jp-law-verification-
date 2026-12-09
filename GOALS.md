@@ -135,7 +135,7 @@ make history-backlog-audit
 
 追加取得分と別途取得した時点指定の候補を使い、当初未保存だった9,242組を再照合した。9,234組で参照先が存在し、8組では対象条項が見つからなかった。8,856引用で初めて少なくとも1版の参照先を確認した。合計の本文未保存は4,285組。最初の256版の5,345組をLeanで一括検査するとスタック上限に達した。この5,345組を11ファイルに分け、続く3,889組を8ファイルに分けた。全9,234組がtrust 0で公理依存ゼロだった。証明が確認するのは記録した候補版での条項の存在である。 [全体の再照合集計](evidence/history-source-priority-target-summary.json) · [対象条項が見つからなかった8組](evidence/history-source-priority-nonpresent.json) · [最初の証明台帳](evidence/history-source-256-target-certificates.json) · [後続の証明台帳](evidence/history-source-512-target-certificates.json)
 
-`make check` は履歴参照の公開証明55ファイルに収めた25,252件をLeanで再検査する。履歴データベースなしでも証明ファイルのハッシュ、各台帳内での証明識別子の重複と欠落、述語のソースハッシュ、公理依存を検査できる。 `make history-source-priority-audit` と `make history-source-third-priority-audit` は原XMLを使って引用と対象条項を再照合し、証明ファイルを同じ内容に生成できることを検査する。 [公開証明の検査](jplaw/history_retained_proof.py) · [実行コマンド](Makefile)
+`make check` は履歴参照の公開証明58ファイルに収めた26,375件をLeanで再検査する。履歴データベースなしでも証明ファイルのハッシュ、各台帳内での証明識別子の重複と欠落、述語のソースハッシュ、公理依存を検査できる。 `make history-source-priority-audit` と `make history-source-third-priority-audit` は原XMLを使って引用と対象条項を再照合し、証明ファイルを同じ内容に生成できることを検査する。 [公開証明の検査](jplaw/history_retained_proof.py) · [実行コマンド](Makefile)
 
 対象条項が見つからなかった8組のうち5組は、社会保険労務士法から障害者雇用促進法第74条の7第1項を参照する。2016年4月1日付の対象3版のうち1版に条がなく、残り2版には同文がある。公布した平成25年法律第46号は、引用の追加と対象条項の新設をともに2016年4月1日施行と定める。e-Govは2016年の時点指定照会を受け付けず、2017年5月31日の照会では対象のある版を返した。Leanの構造命題11件を公理依存ゼロで検査した。 [版選定と公布資料](evidence/employment-mediation-history.json) · [証明](evidence/employment-mediation-history-certificates.json)
 
@@ -177,9 +177,17 @@ make history-backlog-audit
 
 拡張調査で未取得の候補を再優先し、次の512版中511版を保存した。503版は初回、8版は再試行で取得し、独立XML監査で差異はなかった。新たに1,884組で参照先を確認し、公理依存ゼロのLean証明4ファイルを保存した。拡張調査の候補37,513組中、対象条項ありは33,554組、本文未保存は3,873組になった。健康保険法の同日候補にもう1件のHTTP 404が残った。全履歴台帳の未保存数は38,533版で、そのうち9版に取得失敗の記録がある。`make history-source-new-revisions-second-priority-audit` は原文と証明を再検査する。 [再照合結果](evidence/history-source-new-revisions-second-priority-target-summary.json) · [証明台帳](evidence/history-source-new-revisions-second-priority-target-certificates.json) · [全履歴台帳](evidence/history-coverage-after-second-expanded-priority.json)
 
+続く512候補は初回506版、再試行6版を取得し、全版の独立XML監査で差異はなかった。新たに1,123組の参照先を確認し、公理依存ゼロのLean証明3ファイルを保存した。候補37,513組のうち対象条項ありは34,677組、本文未保存は2,750組となった。取得時点の全履歴台帳では38,021版が未保存だった。 [再照合結果](evidence/history-source-new-revisions-third-priority-target-summary.json) · [証明台帳](evidence/history-source-new-revisions-third-priority-target-certificates.json) · [全履歴台帳](evidence/history-coverage-after-third-expanded-priority.json)
+
+日本法令索引で、拡張調査の法令を特定できなかった668件と該当日までの版がなかった265件を照合した。146の法令番号に対応する933件のうち931件で書誌を特定した。e-Govで法令を特定できなかった668件は119版の原XMLから再照合した。238件には引用直後に「の規定による改正前の」などの時点を指定する表現があり、241件には書誌の題名直前に「旧」「廃止前の」があった。残る189件では認識対象の表現がなかった。書誌と文言の照合後も、引用時点の条文本文と個別の法的適用には確認が必要となる。`make history-source-expanded-ndl-context-audit` で照合を再現できる。 [933件の集計と668件の原文照合](evidence/history-source-expanded-unavailable-context.json)
+
+書誌検索で法令番号が一致しなかった2件は、船舶構造規則第41条第1項の同一引用だった。同項は「限定近海船」を定義する船舶救命設備規則第1条の2第7項を引用し、公布番号の年を「昭和三十八年」と記載する。対象の原XML、日本法令索引、満載喫水線規則の同じ条項への引用はいずれも「昭和四十年」で一致した。取得可能な2014年から2025年の船舶構造規則4版で同じ不一致があり、第42条もこの定義を引き継ぐ。引用箇所の文字列と年の不一致をLeanで検査した。官報原文での初出と法的効果は未検証。 [4版・公布番号・定義](evidence/history-ship-citation-year.json) · [Lean証明](evidence/history-ship-citation-year-certificates.json)
+
 拡張調査の項番号省略2,453引用を、767版の原XMLで照合した。時点指定を使える1,430組すべての本文を取得し、時点指定の範囲外を含めて666版を調べた。2,422件はXMLの号、9件は表の行で確認し、対象日が既知の版一覧より前の22件を保留した。照合した2,431件すべてで原XMLから証明を生成し、Lean trust 0で公理依存ゼロを確認した。APIの時点指定範囲より前の44引用には、未保存だった候補10版の版ID指定取得が必要だった。全10版の独立XML監査で差異がなく、その時点で全履歴台帳の未保存数は39,044版だった。`make history-source-new-unqualified-audit` は原文の照合とLean証明を再生する。 [拡張2,453件の結果](evidence/history-source-new-unqualified-census-summary.json) · [証明台帳](evidence/history-source-new-unqualified-certificates.json) · [追加取得の独立XML監査](evidence/history-source-new-unqualified-pre-api-xml-audit.json) · [履歴台帳](evidence/history-coverage-after-new-unqualified-pre-api.json)
 
 その22件のうち2件は2016年6月19日付の漁業法第14条第9項の2版にあり、会社法第2条第5号の公開会社を同項の世帯数の算定から除外する。漁業法の両版で同じ文言を確認し、会社法の定義は引用日の前後に保存された旧e-Gov本文、公布文、後年のXMLで一致した。`make history-company-public-company-audit` で公理依存ゼロの1証明と原文を再検査する。個別事案への適用は未検証。 [原文と保存日の照合](evidence/history-company-public-company.json)
+
+2015年5月29日付の日本政策金融公庫法第54条第1項が引用する信託法第3条第1号を照合した。信託法の公布文、2015年2月の保存された旧e-Gov、同年10月のXMLで第3条の全4単位が一致し、書誌に載る改正5件の改正指示も確認した。日本政策金融公庫法の原文は、契約先を特定の信託会社等に限定し、対象の信託・譲渡に係る回収業務の受託を求める。原文との対応を公理依存ゼロのLean証明3件で検査した。既知の版一覧より前の22件のうち、保存資料で確認したのは累計3件になった。 [原文と改正の照合](evidence/history-jfc-trust-method.json)
 
 時点指定APIでHTMLしか返らなかった照会は、`asof` と `response_format` の順を入れ替えた公式URLでも取得できるようにした。拡張調査中の6照会で、元のURLが4回ずつHTMLを返した後に、順を入れ替えたURLから検査を通るXMLを取得した。保存本文のハッシュと実際に取得したURLを監査し、一致を失ったキャッシュから証拠を作れないことを変異テストで検査した。 [6照会とHTTP応答の記録](evidence/asof-alternate-transport-observations.json) · [取得と出典検査](jplaw/asof_probe.py) · [改変テスト](tests/test_pipeline.py)
 
@@ -1258,6 +1266,8 @@ Leanは整数商と剰余を照合してから金額を返す。切捨て後の�
 
 ## 番号付き別表・様式への参照
 
+科学警察研究所の内部組織規則第18条第1項の「別表一の項の第三欄又は第四欄」を2019年と2020年の日付指定XMLで照合した。両版で「一」は見出しを含む物理第2行で、引用する2列の論理位置と物理位置が一致した。2020年6月7日の版で両セルの内容に変更があり、同じ座標でも本文のハッシュが異なった。列結合、見出し交換、「又は」から「及び」への変異を検査した。 [原文と列の照合](evidence/appendix-column-references.json)
+
 「別表一の項」など、表番号として照合できなかった69引用を18の原XML版で再検査した。64件で番号のない別表の行を確認した。うち1件は先頭に無番号の行があるため、表示上の「一」がXMLの物理2行目にある。引用する第3・第4欄の詳細は未検証。さらに5件で結合セルのある表の見出しを確認し、列や下位の試験項目の参照は保留した。実XMLに別の「別表第一」を追加しても結果は変わらず、元の別表を除くか同じ行番号を重複させると保留した。 [69件の原文と分類](evidence/appendix-row-references.json) · [再検査と変異テスト](tests/test_appendix_row_references.py)
 
 保留の5件は特定複合観光施設区域整備法関係手数料規則第4条第1項にある。結合と罫線を再構成し、第1〜5区分の試験番号24・23・20・34・6を費用額の論理第3欄に結び付けた。5セルとも「当該試験に要する時間一時間までごとに一万七千二百円」と一致した。一括XMLと版指定APIの両方で表全体の論理構造を照合し、区分を変える、試験番号を重複させる、結合を切る変異を拒否した。 [費用額と根拠セル](evidence/ir-fee-cell-references.json) · [変異テスト](tests/test_ir_fee_cell_references.py)
@@ -1273,6 +1283,10 @@ XML型の組に基づく初回走査で表示名を照合できなかった303�
 沖縄の復帰に伴う運輸省令の適用の特別措置等に関する省令第44条第2項は、現在のe-Gov XMLでも国際観光ホテル整備法の「別表第一第七号の二又は別表第三第四号の三」を引用する。関連政令第27条にも別表第一・第三への引用がある。1964年の改正法には前者と同じ参照と増改築までの経過措置がある。1992年公布の改正法には「別表第一から別表第三までを削る。」とあり、施行規則の附則が1993年4月1日の施行を明記する。現行の対象法律XMLにも本則直下の別表節点は存在しない。Lean証明は削除範囲、現行XMLと版の日付順を確認する。旧別表の内容が個別事案で経過措置により適用されるかは未検証。 [1964年の改正文](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04619640502079.htm) · [1992年の削除指示](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12319920529064.htm#CA00223) · [現行参照と証明書](evidence/okinawa-hotel-appendix.json)
 
 ## 同一条の義務・禁止と数値境界
+
+個人情報保護法第81条の存否を伏せる拒否と、第82条第2項の書面通知を、応答の文面・理由・書式を観測するモデルで照合した。拒否を書面で通知する両立例と、実在時だけ拒否した場合や理由が異なる場合に存否が推測できる反例をLeanで検査した。個人情報保護委員会のガイド、行政手続法第8条、令和3年改正公布文を出典にした。指定の2語形を法令2,184,745文で検索し、同じ条文構造を3法で確認した。証明5件の対象は個人情報保護法のモデル化した応答項目で、個別通知の適法性と応答時間による推測は未検証。 [原文・ガイド・反例](evidence/privacy-existence-notice.json) · [Lean証明](evidence/privacy-existence-notice-certificates.json)
+
+許可と禁止の文末表現を用いた追加診断では、現行法令2,184,745文から8組を確認し、同一法令と定型文の依存を考慮すると代表は6組になった。独立注釈では明示的な優先4件、禁止側の明示例外1件、補助金の使途区分1件を確認し、原XML8版の54範囲を再検査した。事前の最小標本8件に届かなかったため、今回はモデルの評価値を算出していない。 [走査と標本](evidence/permission-prohibition-diagnostic.json) · [独立注釈](research/permission-prohibition-diagnostic-annotations.json)
 
 道路整備特別措置法第29条第2項の供用開始義務は、第1項による通知の受領を条件とする。その通知は同じ工事の第27条第1項の完成検査に合格した後に発せられる。道路管理者と有料道路管理者を兼ねる場合でも、この条件をともに満たす時点で第29条第3項の検査前禁止が並立しないことをLeanで検査した。途中検査や別工事の合格では条件を満たせず、通知の受領だけで義務が生じるとした場合の形式的反例も検査した。成立時の公布文、2004年改正、施行済み18版の関連5条を照合した。「遅滞なく」の具体的な期限、2004年改正の施行期日政令本文、個別工事への適用は未検証。`make toll-road-opening-timing-audit` で原文と公理依存ゼロの6証明を再検査する。 [法令・省令・公布資料](evidence/toll-road-opening-timing.json) · [Lean証明](evidence/cases/TollRoadOpeningTimingCertificates.lean)
 

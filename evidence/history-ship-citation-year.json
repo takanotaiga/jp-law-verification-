@@ -1,0 +1,499 @@
+{
+  "catalogues": {
+    "340M50000800036": {
+      "sha256": "e38f79d1cc7fa5fcc451bb5c11eb511f4769069b3986c1315cc4cd41f970c56e",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/340M50000800036?response_format=json"
+    },
+    "410M50000800016": {
+      "sha256": "29e504c0f880ca8878eab9b5112975bdda94dd3461879aa19a2f0ad7e1344c40",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/410M50000800016?response_format=json"
+    }
+  },
+  "finding": {
+    "address": [
+      "1_2",
+      "7",
+      ""
+    ],
+    "candidate_quote": "船舶救命設備規則（昭和四十年運輸省令第三十六号）第一条の二第七項の限定近海船をいう。",
+    "changed_component": "promulgation-year",
+    "classification": "printed-law-number-mismatch",
+    "official": "昭和四十年運輸省令第三十六号",
+    "printed": "昭和三十八年運輸省令第三十六号",
+    "same_title": "船舶救命設備規則",
+    "term": "限定近海船"
+  },
+  "finding_count": 1,
+  "independent_same_term_reference": {
+    "node": {
+      "address": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[29]/Paragraph[1]",
+      "sentences": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[29]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "text": "この省令において「限定近海船」とは、船舶救命設備規則（昭和四十年運輸省令第三十六号）第一条の二第七項の限定近海船をいう。"
+    },
+    "source": {
+      "amendment": "平成二十五年国土交通省令第百三号",
+      "archive": "api/historical-text/343M50000800033_20140101_425M60000800103.xml",
+      "date": "2014-01-01",
+      "law_number": "昭和四十三年運輸省令第三十三号",
+      "revision": "343M50000800033_20140101_425M60000800103",
+      "sha256": "1df8822c33bb168219ea7f5466fb1d3095cca6595c68301391f05d7812c36f59",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/343M50000800033_20140101_425M60000800103?response_format=xml"
+    }
+  },
+  "kind": "source-bound-law-number-conflict",
+  "legal_applicability": "unverified",
+  "limits": [
+    "The mismatch is in official consolidated source editions, including the most recent version in the pinned source catalogue.",
+    "The original Gazette and first occurrence are unverified. A failed number search establishes absence from those responses.",
+    "The 2014 source edition predates the official as-of floor and its target date is outside this audit.",
+    "The proposed target is supported by identity, Article 1-2 paragraph 7, the defined term and an independent ordinance citation. No source text or resolver is silently changed.",
+    "The audit does not determine notice requirements, legislative intent, application to particular ships or legal consequences."
+  ],
+  "literal_egov_query": {
+    "archive": "api/history/338M50000800036.ship-citation-rejected.json",
+    "id": "338M50000800036",
+    "response": {
+      "code": "404001",
+      "message": "取得結果が０件です。"
+    },
+    "sha256": "5c92c205750acdaf861540abaf2890ba31c7b4d9d552cdd3439f21c7841dda9e",
+    "status": 404,
+    "url": "https://laws.e-gov.go.jp/api/2/law_revisions/338M50000800036?response_format=json"
+  },
+  "local_dependency": {
+    "also_used_at": [
+      "42",
+      "1"
+    ],
+    "definition_at": [
+      "41",
+      "1"
+    ],
+    "paragraph_applying_42_1_by_reference": [
+      "42",
+      "2"
+    ],
+    "scope_marker": "次条において同じ。"
+  },
+  "ndl_identity": {
+    "exact_title_hit": {
+      "announcement": "（昭和40年5月19日運輸省令第36号）",
+      "bill_id": "",
+      "bill_sub_id": null,
+      "correct_flg": false,
+      "div": "府省令",
+      "law_id": "0000056592",
+      "order_date": "3400519",
+      "search_div": "1",
+      "sname": "",
+      "sts_cd": "4",
+      "subject": "船舶救命設備規則",
+      "subject_admin": "船舶救命設備規則",
+      "type": "現行法令"
+    },
+    "literal_number_queries": [
+      {
+        "count": 0,
+        "query": "昭和38年運輸省令第36号",
+        "response": {
+          "archive": "api/ndl-index/b7554fc9f27979d6b5c068a7eb29e62cd5b237a653e2b2656d0104393d76f7ef.json",
+          "sha256": "af1b386b93699b1f0d994a7fd8cf109b758552c5d3a54a73b93b784cc3288851",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/search/detail?fw=%E6%98%AD%E5%92%8C38%E5%B9%B4%E9%81%8B%E8%BC%B8%E7%9C%81%E4%BB%A4%E7%AC%AC36%E5%8F%B7&fwc=0"
+        }
+      },
+      {
+        "count": 0,
+        "query": "昭和三十八年運輸省令第三十六号",
+        "response": {
+          "archive": "api/ndl-index/6b6925ec8960c0655350edd37e85c233bab49726bfb69d5257587ceefb445e8b.json",
+          "sha256": "af1b386b93699b1f0d994a7fd8cf109b758552c5d3a54a73b93b784cc3288851",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/search/detail?fw=%E6%98%AD%E5%92%8C%E4%B8%89%E5%8D%81%E5%85%AB%E5%B9%B4%E9%81%8B%E8%BC%B8%E7%9C%81%E4%BB%A4%E7%AC%AC%E4%B8%89%E5%8D%81%E5%85%AD%E5%8F%B7&fwc=0"
+        }
+      }
+    ],
+    "number_match": {
+      "announcement": "昭和40年5月19日運輸省令第36号",
+      "links": [
+        {
+          "site": "e-Gov法令検索",
+          "url": "https://laws.e-gov.go.jp/law/340M50000800036"
+        }
+      ],
+      "ndl_id": "0000056592",
+      "promulgated": "1965-05-19",
+      "sources": {
+        "detail": {
+          "archive": "api/ndl-index/2f9bba3714bb2429f5fadf159299e63930547a7c546b4dc28b314e67aa4a4c42.json",
+          "sha256": "cf6288b85cc0a60d17aa99d42f1c11fffe94c31caebd2c77ab35ce8ff2938582",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000056592"
+        },
+        "history": {
+          "archive": "api/ndl-index/172c73d04ba27a1f9466a94203c7d0140e0818d0e0a09624282a187d35bd4e50.json",
+          "sha256": "b23bafd5de038937b843bd03ffa07c15ee8fd1e2bc29f7d11e415c487e6649b0",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000056592"
+        },
+        "links": {
+          "archive": "api/ndl-index/a055b444e2312973f7db2ee984f2bc97275ccdfe661253a13ed848e1e96bf9a9.json",
+          "sha256": "40e00103fce3154b1213e4ffb1c93da8efe0a50b350c92c1a18d5972041ab3e2",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000056592"
+        }
+      },
+      "title": "船舶救命設備規則"
+    },
+    "number_query": {
+      "archive": "api/ndl-index/3e50f3d5090d210d4858e0422475c7811e09e441be659b81bec325faaf194145.json",
+      "sha256": "f3e02eef9d5a6d1a01f236eb393484650d53acebd6a6f978f1b897854a2a9f1c",
+      "url": "https://hourei.ndl.go.jp/law/api/v1/search/detail?fw=%E6%98%AD%E5%92%8C40%E5%B9%B4%E9%81%8B%E8%BC%B8%E7%9C%81%E4%BB%A4%E7%AC%AC36%E5%8F%B7&fwc=0"
+    },
+    "other_hit": {
+      "announcement": "（平成20年6月30日国土交通省令第53号）",
+      "bill_id": "",
+      "bill_sub_id": null,
+      "correct_flg": false,
+      "div": "府省令",
+      "law_id": "0000114214",
+      "order_date": "4200630",
+      "search_div": "1",
+      "sname": "",
+      "sts_cd": "4",
+      "subject": "船舶救命設備規則及び船舶防火構造規則の一部を改正する省令",
+      "subject_admin": "船舶救命設備規則及び船舶防火構造規則の一部を改正する省令",
+      "type": "改正法令"
+    },
+    "title_query": {
+      "archive": "api/ndl-index/37b43727a9abce1957e27cb621299ad5b1bbcd62e619900b53e9aba33def4721.json",
+      "sha256": "763748e21f39d8b5581322db6d5063e8e239c048daefa09fe7eb096acaff468a",
+      "url": "https://hourei.ndl.go.jp/law/api/v1/search/detail?fw=%E8%88%B9%E8%88%B6%E6%95%91%E5%91%BD%E8%A8%AD%E5%82%99%E8%A6%8F%E5%89%87&fwc=0"
+    }
+  },
+  "source_editions": [
+    {
+      "cohort_citation": false,
+      "date_candidates": {
+        "date": "2014-07-01",
+        "excluded_or_unranked": [],
+        "latest_dated_candidates": [
+          "410M50000800016_20140701_426M60000800062"
+        ],
+        "legal_applicability": "unverified"
+      },
+      "next_article_using_definition": [
+        {
+          "address": [
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "上甲板等に設ける昇降口は、海水等の流入を防止するため、昇降口の位置の区分ごとに告示で定める要件に適合する昇降口室又は甲板室により閉囲することにより（限定近海船及び沿海区域又は平水区域を航行区域とする船舶にあっては、告示で定める措置を講ずることにより）、風雨密とすることができるものでなければならない。"
+        },
+        {
+          "address": [
+            "2"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[2]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "前項の規定は、上甲板等に設ける昇降口を閉囲する甲板室の上部の甲板に設ける昇降口について準用する。"
+        }
+      ],
+      "node": {
+        "address": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[4]/Paragraph[1]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "上甲板等に設ける機関室口は、海水等の流入を防止するため、機関室口の位置の区分ごとに告示で定める要件に適合する機関室口囲壁又は甲板室により閉囲することにより（限定近海船（船舶救命設備規則（昭和三十八年運輸省令第三十六号）第一条の二第七項の限定近海船をいう。次条において同じ。）及び沿海区域又は平水区域を航行区域とする船舶にあっては、告示で定める措置を講ずることにより）、風雨密とすることができるものでなければならない。"
+      },
+      "reference": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和三十八年運輸省令第三十六号）第一条の二第七項",
+        "span": [
+          93,
+          117
+        ]
+      },
+      "source": {
+        "amendment": "平成二十六年国土交通省令第六十二号",
+        "archive": "api/historical-text/410M50000800016_20140701_426M60000800062.xml",
+        "date": "2014-07-01",
+        "law_number": "平成十年運輸省令第十六号",
+        "revision": "410M50000800016_20140701_426M60000800062",
+        "sha256": "2a39ddd72d037a88b686f56f400133285366cf011a5bdd5d3d81e83d8fe7f4ee",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/410M50000800016_20140701_426M60000800062?response_format=xml"
+      }
+    },
+    {
+      "cohort_citation": true,
+      "date_candidates": {
+        "date": "2019-12-16",
+        "excluded_or_unranked": [],
+        "latest_dated_candidates": [
+          "410M50000800016_20191216_501M60000800047"
+        ],
+        "legal_applicability": "unverified"
+      },
+      "next_article_using_definition": [
+        {
+          "address": [
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "上甲板等に設ける昇降口は、海水等の流入を防止するため、昇降口の位置の区分ごとに告示で定める要件に適合する昇降口室又は甲板室により閉囲することにより（限定近海船及び沿海区域又は平水区域を航行区域とする船舶にあっては、告示で定める措置を講ずることにより）、風雨密とすることができるものでなければならない。"
+        },
+        {
+          "address": [
+            "2"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[2]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "前項の規定は、上甲板等に設ける昇降口を閉囲する甲板室の上部の甲板に設ける昇降口について準用する。"
+        }
+      ],
+      "node": {
+        "address": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[4]/Paragraph[1]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "上甲板等に設ける機関室口は、海水等の流入を防止するため、機関室口の位置の区分ごとに告示で定める要件に適合する機関室口囲壁又は甲板室により閉囲することにより（限定近海船（船舶救命設備規則（昭和三十八年運輸省令第三十六号）第一条の二第七項の限定近海船をいう。次条において同じ。）及び沿海区域又は平水区域を航行区域とする船舶にあっては、告示で定める措置を講ずることにより）、風雨密とすることができるものでなければならない。"
+      },
+      "reference": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和三十八年運輸省令第三十六号）第一条の二第七項",
+        "span": [
+          93,
+          117
+        ]
+      },
+      "source": {
+        "amendment": "令和元年国土交通省令第四十七号",
+        "archive": "api/historical-text/410M50000800016_20191216_501M60000800047.xml",
+        "date": "2019-12-16",
+        "law_number": "平成十年運輸省令第十六号",
+        "revision": "410M50000800016_20191216_501M60000800047",
+        "sha256": "29258ef1a2ad44d6ec65705be671641c4d3121e5d01f3999ec7c53d7109decd7",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/410M50000800016_20191216_501M60000800047?response_format=xml"
+      }
+    },
+    {
+      "cohort_citation": true,
+      "date_candidates": {
+        "date": "2023-01-01",
+        "excluded_or_unranked": [],
+        "latest_dated_candidates": [
+          "410M50000800016_20230101_504M60000800041"
+        ],
+        "legal_applicability": "unverified"
+      },
+      "next_article_using_definition": [
+        {
+          "address": [
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "上甲板等に設ける昇降口は、海水等の流入を防止するため、昇降口の位置の区分ごとに告示で定める要件に適合する昇降口室又は甲板室により閉囲することにより（限定近海船及び沿海区域又は平水区域を航行区域とする船舶にあっては、告示で定める措置を講ずることにより）、風雨密とすることができるものでなければならない。"
+        },
+        {
+          "address": [
+            "2"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[2]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "前項の規定は、上甲板等に設ける昇降口を閉囲する甲板室の上部の甲板に設ける昇降口について準用する。"
+        }
+      ],
+      "node": {
+        "address": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[4]/Paragraph[1]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "上甲板等に設ける機関室口は、海水等の流入を防止するため、機関室口の位置の区分ごとに告示で定める要件に適合する機関室口囲壁又は甲板室により閉囲することにより（限定近海船（船舶救命設備規則（昭和三十八年運輸省令第三十六号）第一条の二第七項の限定近海船をいう。次条において同じ。）及び沿海区域又は平水区域を航行区域とする船舶にあっては、告示で定める措置を講ずることにより）、風雨密とすることができるものでなければならない。"
+      },
+      "reference": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和三十八年運輸省令第三十六号）第一条の二第七項",
+        "span": [
+          93,
+          117
+        ]
+      },
+      "source": {
+        "amendment": "令和四年国土交通省令第四十一号",
+        "archive": "api/historical-text/410M50000800016_20230101_504M60000800041.xml",
+        "date": "2023-01-01",
+        "law_number": "平成十年運輸省令第十六号",
+        "revision": "410M50000800016_20230101_504M60000800041",
+        "sha256": "6ac8d0b794ebdc61e4b93b980fd30c9ac43857b6d8882f17a8554dacb63fca57",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/410M50000800016_20230101_504M60000800041?response_format=xml"
+      }
+    },
+    {
+      "cohort_citation": false,
+      "date_candidates": {
+        "date": "2025-12-24",
+        "excluded_or_unranked": [],
+        "latest_dated_candidates": [
+          "410M50000800016_20251224_507M60000800121"
+        ],
+        "legal_applicability": "unverified"
+      },
+      "next_article_using_definition": [
+        {
+          "address": [
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "上甲板等に設ける昇降口は、海水等の流入を防止するため、昇降口の位置の区分ごとに告示で定める要件に適合する昇降口室又は甲板室により閉囲することにより（限定近海船及び沿海区域又は平水区域を航行区域とする船舶にあっては、告示で定める措置を講ずることにより）、風雨密とすることができるものでなければならない。"
+        },
+        {
+          "address": [
+            "2"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[2]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "前項の規定は、上甲板等に設ける昇降口を閉囲する甲板室の上部の甲板に設ける昇降口について準用する。"
+        }
+      ],
+      "node": {
+        "address": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[4]/Paragraph[1]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "上甲板等に設ける機関室口は、海水等の流入を防止するため、機関室口の位置の区分ごとに告示で定める要件に適合する機関室口囲壁又は甲板室により閉囲することにより（限定近海船（船舶救命設備規則（昭和三十八年運輸省令第三十六号）第一条の二第七項の限定近海船をいう。次条において同じ。）及び沿海区域又は平水区域を航行区域とする船舶にあっては、告示で定める措置を講ずることにより）、風雨密とすることができるものでなければならない。"
+      },
+      "reference": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和三十八年運輸省令第三十六号）第一条の二第七項",
+        "span": [
+          93,
+          117
+        ]
+      },
+      "source": {
+        "amendment": "令和七年国土交通省令第百二十一号",
+        "archive": "api/historical-text/410M50000800016_20251224_507M60000800121.xml",
+        "date": "2025-12-24",
+        "law_number": "平成十年運輸省令第十六号",
+        "revision": "410M50000800016_20251224_507M60000800121",
+        "sha256": "a055363155c7102d480ab790140e7abe01a7ca40e900df878dc577f3ff6ce5fe",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/410M50000800016_20251224_507M60000800121?response_format=xml"
+      }
+    }
+  ],
+  "source_input": {
+    "gap_audit_sha256": "9b525d460e35e44ab8efd6797540ef2a1b2d0e0e192d413f4c7a81f3e503bf14",
+    "observations": 2
+  },
+  "source_law": "410M50000800016",
+  "target_dated_bodies": [
+    {
+      "date": "2019-12-16",
+      "date_candidates": {
+        "date": "2019-12-16",
+        "excluded_or_unranked": [],
+        "latest_dated_candidates": [
+          "340M50000800036_20170101_428M60000800084"
+        ],
+        "legal_applicability": "unverified"
+      },
+      "node": {
+        "address": [
+          "7"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[7]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[7]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "この省令において「限定近海船」とは、国際航海に従事しない船舶であつて近海区域を航行区域とするもののうち船舶設備規程（昭和九年逓信省令第六号）第二条第二項の告示で定める本邦の周辺の区域のみを航行するものをいう。"
+      },
+      "revision": "340M50000800036_20170101_428M60000800084",
+      "sha256": "196ea6010fe20af472aa1f7f5865e27a8d44dd3656cd113eb4a865cf8d9e149c",
+      "target_number": "昭和四十年運輸省令第三十六号",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000800036?asof=2019-12-16&response_format=xml"
+    },
+    {
+      "date": "2023-01-01",
+      "date_candidates": {
+        "date": "2023-01-01",
+        "excluded_or_unranked": [],
+        "latest_dated_candidates": [
+          "340M50000800036_20170101_428M60000800084"
+        ],
+        "legal_applicability": "unverified"
+      },
+      "node": {
+        "address": [
+          "7"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[7]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[7]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "この省令において「限定近海船」とは、国際航海に従事しない船舶であつて近海区域を航行区域とするもののうち船舶設備規程（昭和九年逓信省令第六号）第二条第二項の告示で定める本邦の周辺の区域のみを航行するものをいう。"
+      },
+      "revision": "340M50000800036_20170101_428M60000800084",
+      "sha256": "196ea6010fe20af472aa1f7f5865e27a8d44dd3656cd113eb4a865cf8d9e149c",
+      "target_number": "昭和四十年運輸省令第三十六号",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000800036?asof=2023-01-01&response_format=xml"
+    },
+    {
+      "date": "2025-12-24",
+      "date_candidates": {
+        "date": "2025-12-24",
+        "excluded_or_unranked": [],
+        "latest_dated_candidates": [
+          "340M50000800036_20241030_506M60000800094"
+        ],
+        "legal_applicability": "unverified"
+      },
+      "node": {
+        "address": [
+          "7"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[7]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[7]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "この省令において「限定近海船」とは、国際航海に従事しない船舶であつて近海区域を航行区域とするもののうち船舶設備規程（昭和九年逓信省令第六号）第二条第二項の告示で定める本邦の周辺の区域のみを航行するものをいう。"
+      },
+      "revision": "340M50000800036_20241030_506M60000800094",
+      "sha256": "262f023358112a40df386f3fcb3d49161453ed7262687497656efb9570dcd8db",
+      "target_number": "昭和四十年運輸省令第三十六号",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000800036?asof=2025-12-24&response_format=xml"
+    }
+  ],
+  "target_law": "340M50000800036"
+}

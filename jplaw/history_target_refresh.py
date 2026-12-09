@@ -80,7 +80,7 @@ def refresh(root, prior, checksums=None, *, witness_nodes=None):
             "edition_results": dict(Counter(t["status"] for ref in references for t in ref["targets"]))}
 
 
-def verify_source_spans(root, references, *, explicit_addresses=False):
+def verified_source_texts(root, references, *, explicit_addresses=False):
     by_revision = defaultdict(list)
     for ref in references:
         by_revision[ref["revision"]].append(ref)
@@ -107,7 +107,16 @@ def verify_source_spans(root, references, *, explicit_addresses=False):
                 for match in extract_citations(text, titles)
             ):
                 raise ValueError(f"Citation address differs from extraction: {revision} {ref['path']} {ref['span']}")
-    return {"revisions": len(by_revision), "spans": len(references)}
+            yield ref, text
+
+
+def verify_source_spans(root, references, *, explicit_addresses=False):
+    revisions = set()
+    spans = 0
+    for ref, _ in verified_source_texts(root, references, explicit_addresses=explicit_addresses):
+        revisions.add(ref["revision"])
+        spans += 1
+    return {"revisions": len(revisions), "spans": spans}
 
 
 def changed_references(prior, result):

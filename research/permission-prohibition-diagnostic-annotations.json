@@ -1,0 +1,747 @@
+{
+  "judgment_counts": {
+    "express-exception": 1,
+    "express-precedence": 4,
+    "purpose-scope-distinction": 1
+  },
+  "method_ja": [
+    "公開された固定サンプルと、それが指定するe-Gov法令XMLの原文で、許可・禁止の主体、作用、条件、時点を別々に注釈した。引用される関係条項の文言も記録した。",
+    "両規定を結ぶ例外・優先の明文と、使途の区分を区別した。立証できる文言の関係を記録し、具体的事案への適用と両立不能性の評価は保留した。",
+    "引用位置は独立XML解析による可視本文のUnicodeコードポイントの半開区間。各引用は版及び原XMLのSHA-256に結び付けた。",
+    "モデル出力、規則の予測、抽出画面の内部は参照せずに固定した。6件は診断標本であり、法令全体の割合や性能を推定するための標本ではない。"
+  ],
+  "reviewer_count": 1,
+  "reviews": {
+    "2f2637ff91e61e7af50fbbf264472d9f38d200b5a108b77a8deecbb9d6c25b0f": {
+      "article_number": "10",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]",
+      "judgment": "purpose-scope-distinction",
+      "law_title": "納税貯蓄組合法",
+      "open_ja": "使用人と役員又は組合員の兼務、一つの支出に複数の使途がある場合、補助金の交付時期は個別判断を保留する。規定の目的の区分から、兼務者への全ての支給について適用範囲が排他的かどうかは確定しない。",
+      "permission": {
+        "action_ja": "納税貯蓄組合に対する補助金の交付",
+        "actor_ja": "国又は地方公共団体",
+        "anchors": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "補助金を交付することができる",
+            "span": [
+              85,
+              99
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "組合の事務に必要な使用人の給料、帳簿書類の購入費、事務所の使用料その他欠くことができない事務費を補うため、予算の範囲内において",
+            "span": [
+              21,
+              84
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+            "quote": "国及び地方公共団体が交付する補助金の合計額は、組合が使用した当該費用の金額をこえてはならない",
+            "span": [
+              3,
+              49
+            ]
+          }
+        ],
+        "scope_ja": "組合の事務に必要な使用人の給料等、欠くことができない事務費を補う目的。予算の範囲内で、国と地方公共団体の補助金の合計額は組合が使用した当該費用の額を超えられない。",
+        "timing_ja": "許可は交付行為に係る。既に使用した当該費用は合計額上限の基準として記載されている。"
+      },
+      "prohibition": {
+        "action_ja": "納税貯蓄組合に対する補助金の交付",
+        "actor_ja": "国又は地方公共団体",
+        "anchors": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "補助金を交付してはならない",
+            "span": [
+              44,
+              57
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "組合の役員又は組合員の報酬の支払に充てるため",
+            "span": [
+              21,
+              43
+            ]
+          }
+        ],
+        "scope_ja": "組合の役員又は組合員の報酬支払に充てる目的の交付。",
+        "timing_ja": "報酬支払に充てるための交付の時点に係る。"
+      },
+      "related_context": [],
+      "relationship_anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "使用人の給料",
+          "span": [
+            30,
+            36
+          ]
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "役員又は組合員の報酬",
+          "span": [
+            24,
+            34
+          ]
+        }
+      ],
+      "relationship_ja": "交付主体と交付先は同じで、両規定は組合の必要事務費と役員・組合員の報酬という使途を区分する。第1項ただし書は国と地方公共団体の交付合計額の上限を定める。",
+      "revision": "326AC1000000145_20211122_503AC0000000046",
+      "source": {
+        "kind": "bulk",
+        "locator": "326AC1000000145_20211122_503AC0000000046/326AC1000000145_20211122_503AC0000000046.xml",
+        "sha256": "325b7f6fe29944dcac52852a79c8a723ea7c598333c67a6f5ee2d19533f2abe9",
+        "url": "https://laws.e-gov.go.jp/law/326AC1000000145/20211122_503AC0000000046"
+      }
+    },
+    "5631a85a375f4998207d68f0eb8b351f362318f387a3d0b42e936fb845fe56b0": {
+      "article_number": "10",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]",
+      "judgment": "express-exception",
+      "law_title": "重要経済安保情報の保護及び活用に関する法律",
+      "open_ja": "個別の契約、同意、必要な保護措置の充足、および他の提供規定との関係は保留する。",
+      "permission": {
+        "action_ja": "重要経済安保情報の提供",
+        "actor_ja": "第4項に規定する適合事業者",
+        "anchors": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "重要経済安保情報を提供することができる",
+            "span": [
+              147,
+              166
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "第四項に規定する適合事業者は、前条第一項第一号に掲げる場合",
+            "span": [
+              0,
+              29
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "同意を得た場合に限る。）又は同項第二号若しくは第三号に掲げる場合には",
+            "span": [
+              112,
+              146
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "第一項の規定により重要経済安保情報の提供を受け、又は第二項の規定により重要経済安保情報を保有する適合事業者",
+            "span": [
+              0,
+              53
+            ]
+          }
+        ],
+        "scope_ja": "第9条第1項第1号で指定行政機関の長の同意を得た場合、又は同項第2号・第3号の提示の場合に、第10条第6項により情報を提供できる。",
+        "timing_ja": "第1号の経路では、我が国の安全保障に著しい支障を及ぼすおそれがないと認めることについて、指定行政機関の長の同意を得た場合に限る。"
+      },
+      "prohibition": {
+        "action_ja": "重要経済安保情報の提供",
+        "actor_ja": "第4項に規定する適合事業者",
+        "anchors": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[7]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "重要経済安保情報を提供してはならない",
+            "span": [
+              34,
+              52
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[7]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "第四項に規定する適合事業者は、前二項の規定により提供する場合を除き",
+            "span": [
+              0,
+              33
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "同項の契約に基づき、当該適合事業者に対し、当該重要経済安保情報の提供を求めることができる",
+            "span": [
+              39,
+              83
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[3]/Item[5]/ItemSentence[1]/Sentence[1]",
+            "quote": "当該行政機関の長から求められた場合には当該重要経済安保情報を当該行政機関の長に提供しなければならない旨",
+            "span": [
+              32,
+              83
+            ]
+          }
+        ],
+        "scope_ja": "第5項・第6項による提供を除いた範囲。第5項は行政機関の長が第2項の契約に基づいて提供を求める経路で、当該要求への提供義務を契約に定める第3項第5号が対応する。",
+        "timing_ja": "提供行為に係り、契約上の要求の経路は行政機関の長から求められた場合を扱う。"
+      },
+      "related_context": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[4]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "quote": "我が国の安全保障に著しい支障を及ぼすおそれがないと認めたとき",
+          "relation_ja": "第10条第6項が引用する第9条第1項第1号の判断条件",
+          "revision": "506AC0000000027_20261102_508AC0000000062",
+          "source": {
+            "kind": "bulk",
+            "locator": "506AC0000000027_20261102_508AC0000000062/506AC0000000027_20261102_508AC0000000062.xml",
+            "sha256": "156cbb02884ad8f86e6410d5747339c0d7e99dc92bb0147406401b57ca8e2394",
+            "url": "https://laws.e-gov.go.jp/law/506AC0000000027/20261102_508AC0000000062"
+          },
+          "span": [
+            273,
+            303
+          ]
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[4]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "quote": "裁判所に提示する場合",
+          "relation_ja": "第9条第1項第2号の提示先",
+          "revision": "506AC0000000027_20261102_508AC0000000062",
+          "source": {
+            "kind": "bulk",
+            "locator": "506AC0000000027_20261102_508AC0000000062/506AC0000000027_20261102_508AC0000000062.xml",
+            "sha256": "156cbb02884ad8f86e6410d5747339c0d7e99dc92bb0147406401b57ca8e2394",
+            "url": "https://laws.e-gov.go.jp/law/506AC0000000027/20261102_508AC0000000062"
+          },
+          "span": [
+            63,
+            73
+          ]
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[4]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+          "quote": "情報公開・個人情報保護審査会に提示する場合",
+          "relation_ja": "第9条第1項第3号の提示先",
+          "revision": "506AC0000000027_20261102_508AC0000000062",
+          "source": {
+            "kind": "bulk",
+            "locator": "506AC0000000027_20261102_508AC0000000062/506AC0000000027_20261102_508AC0000000062.xml",
+            "sha256": "156cbb02884ad8f86e6410d5747339c0d7e99dc92bb0147406401b57ca8e2394",
+            "url": "https://laws.e-gov.go.jp/law/506AC0000000027/20261102_508AC0000000062"
+          },
+          "span": [
+            42,
+            63
+          ]
+        }
+      ],
+      "relationship_anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[7]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "前二項の規定により提供する場合を除き",
+          "span": [
+            15,
+            33
+          ]
+        }
+      ],
+      "relationship_ja": "第7項の『前二項の規定により提供する場合を除き』は第5項・第6項を指す。第6項の許可条件を満たす同じ提供行為を第7項の禁止から除く。",
+      "revision": "506AC0000000027_20261102_508AC0000000062",
+      "source": {
+        "kind": "bulk",
+        "locator": "506AC0000000027_20261102_508AC0000000062/506AC0000000027_20261102_508AC0000000062.xml",
+        "sha256": "156cbb02884ad8f86e6410d5747339c0d7e99dc92bb0147406401b57ca8e2394",
+        "url": "https://laws.e-gov.go.jp/law/506AC0000000027/20261102_508AC0000000062"
+      }
+    },
+    "75b0458490bfd016112b3cc408e33b60592a483bfad0052727b520536a0f03f8": {
+      "article_number": "5",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]",
+      "judgment": "express-precedence",
+      "law_title": "工業用水法",
+      "open_ja": "指定区域、保全への影響、必要性、代替可能性を個別に判断していない。技術基準を定める省令の具体的数値は今回の判定の対象外。",
+      "permission": {
+        "action_ja": "第3条第1項の井戸ごとの地下水採取許可",
+        "actor_ja": "都道府県知事。指定都市の区域内では第3条第1項の定義による指定都市の長。",
+        "anchors": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "同項の許可をすることができる",
+            "span": [
+              161,
+              175
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "地下水の水源の保全に著しい支障を及ぼすおそれがない場合",
+            "span": [
+              61,
+              88
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "その工業の遂行上必要かつ適当であつて、他の水源をもつて代えることが著しく困難なとき",
+            "span": [
+              118,
+              159
+            ]
+          }
+        ],
+        "scope_ja": "地下水源の保全に著しい支障を及ぼすおそれがなく、工業の遂行上必要かつ適当で、他の水源への代替が著しく困難な場合の裁量的許可。",
+        "timing_ja": "井戸による地下水採取を工業に用いるための申請に対する許可の時点。"
+      },
+      "prohibition": {
+        "action_ja": "第3条第1項の井戸ごとの地下水採取許可",
+        "actor_ja": "都道府県知事。指定都市の区域内では第3条第1項の定義による指定都市の長。",
+        "anchors": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "同項の許可をしてはならない",
+            "span": [
+              89,
+              102
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "井戸のストレーナーの位置及び揚水機の吐出口の断面積が経済産業省令、環境省令で定める技術上の基準に適合していると認めるときでなければ",
+            "span": [
+              23,
+              88
+            ]
+          }
+        ],
+        "scope_ja": "申請に係るストレーナーの位置および揚水機の吐出口断面積が技術上の基準に適合すると認める場合を除いた、原則の不許可。",
+        "timing_ja": "許可申請を判断する時点に係る。"
+      },
+      "related_context": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "指定都市の長。第三項を除き、以下同じ。",
+          "relation_ja": "第3条第1項の許可主体の定義",
+          "revision": "331AC0000000146_20250601_504AC0000000068",
+          "source": {
+            "kind": "bulk",
+            "locator": "331AC0000000146_20250601_504AC0000000068/331AC0000000146_20250601_504AC0000000068.xml",
+            "sha256": "0c0a7a4347e2dc4653df4de5730859f1fcc759c4b63aa350aeef606cef66bfb9",
+            "url": "https://laws.e-gov.go.jp/law/331AC0000000146/20250601_504AC0000000068"
+          },
+          "span": [
+            159,
+            178
+          ]
+        }
+      ],
+      "relationship_anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "前項の規定にかかわらず",
+          "span": [
+            8,
+            19
+          ]
+        }
+      ],
+      "relationship_ja": "第2項の『前項の規定にかかわらず』は、同じ第3条第1項の許可について、第2項に列挙した条件がそろう場合に第1項の技術基準による禁止を優先しないことを明示する。",
+      "revision": "331AC0000000146_20250601_504AC0000000068",
+      "source": {
+        "kind": "bulk",
+        "locator": "331AC0000000146_20250601_504AC0000000068/331AC0000000146_20250601_504AC0000000068.xml",
+        "sha256": "0c0a7a4347e2dc4653df4de5730859f1fcc759c4b63aa350aeef606cef66bfb9",
+        "url": "https://laws.e-gov.go.jp/law/331AC0000000146/20250601_504AC0000000068"
+      }
+    },
+    "b0fa07987f11858148db0409bc01e45b9013a9909543c37ce86bb1eb952c12d4": {
+      "article_number": "8",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]",
+      "judgment": "express-precedence",
+      "law_title": "道路交通法",
+      "open_ja": "政令で定める理由の充足、許可の条件、個々の標識等の効力の判断は保留する。",
+      "permission": {
+        "action_ja": "道路標識等で当該通行を禁止された道路又は道路の部分の通行",
+        "actor_ja": "車両。警察署長は例外の行政許可を発する主体。",
+        "anchors": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "道路標識等によりその通行を禁止されている道路又はその部分を通行することができる",
+            "span": [
+              51,
+              90
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "車両は、警察署長が政令で定めるやむを得ない理由があると認めて許可をしたとき",
+            "span": [
+              0,
+              37
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "当該許可に係る通行中、当該許可証を携帯していなければならない",
+            "span": [
+              26,
+              56
+            ]
+          }
+        ],
+        "scope_ja": "警察署長が政令で定めるやむを得ない理由があると認め、許可した車両の通行。",
+        "timing_ja": "警察署長が許可をした後の当該通行。許可証の交付を受けた車両の運転者は当該通行中に携帯の義務を負う。"
+      },
+      "prohibition": {
+        "action_ja": "道路標識等で当該通行を禁止された道路又は道路の部分の通行",
+        "actor_ja": "歩行者等又は車両等。車両等には車両と路面電車が含まれる。",
+        "anchors": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "道路標識等によりその通行を禁止されている道路又はその部分を通行してはならない",
+            "span": [
+              11,
+              49
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "歩行者等又は車両等は、道路標識等によりその通行を禁止されている道路又はその部分",
+            "span": [
+              0,
+              39
+            ]
+          }
+        ],
+        "scope_ja": "道路標識等により禁止された通行。第2項の例外では車両の許可された通行を切り出す。",
+        "timing_ja": "道路標識等による禁止が適用される通行の時点。"
+      },
+      "related_context": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[26]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "quote": "車両又は路面電車（以下「車両等」という。）",
+          "relation_ja": "第2条第1項の車両等の範囲",
+          "revision": "335AC0000000105_20260721_508AC0000000052",
+          "source": {
+            "kind": "bulk",
+            "locator": "335AC0000000105_20260721_508AC0000000052/335AC0000000105_20260721_508AC0000000052.xml",
+            "sha256": "8cc93a3f9de98ab50ac8a45f191b495082104c11b66d3ea8619ce736543c6fd4",
+            "url": "https://laws.e-gov.go.jp/law/335AC0000000105/20260721_508AC0000000052"
+          },
+          "span": [
+            7,
+            28
+          ]
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "次条から第十三条の二までにおいて「歩行者等」という。",
+          "relation_ja": "第4条第1項による略称の適用範囲",
+          "revision": "335AC0000000105_20260721_508AC0000000052",
+          "source": {
+            "kind": "bulk",
+            "locator": "335AC0000000105_20260721_508AC0000000052/335AC0000000105_20260721_508AC0000000052.xml",
+            "sha256": "8cc93a3f9de98ab50ac8a45f191b495082104c11b66d3ea8619ce736543c6fd4",
+            "url": "https://laws.e-gov.go.jp/law/335AC0000000105/20260721_508AC0000000052"
+          },
+          "span": [
+            176,
+            202
+          ]
+        }
+      ],
+      "relationship_anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "前項の規定にかかわらず",
+          "span": [
+            39,
+            50
+          ]
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "当該許可に条件を付することができる",
+          "span": [
+            36,
+            53
+          ]
+        }
+      ],
+      "relationship_ja": "第2項の『前項の規定にかかわらず』により、第1項の車両等に含まれる車両について、警察署長が許可した対象通行には第2項の許可が適用される。第5項は許可への条件付与を認める。",
+      "revision": "335AC0000000105_20260721_508AC0000000052",
+      "source": {
+        "kind": "bulk",
+        "locator": "335AC0000000105_20260721_508AC0000000052/335AC0000000105_20260721_508AC0000000052.xml",
+        "sha256": "8cc93a3f9de98ab50ac8a45f191b495082104c11b66d3ea8619ce736543c6fd4",
+        "url": "https://laws.e-gov.go.jp/law/335AC0000000105/20260721_508AC0000000052"
+      }
+    },
+    "cb55de854fbd720206310b449961b3fb4c6d889a216a6a95dc17b9421f7398fc": {
+      "article_number": "11",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]",
+      "judgment": "express-precedence",
+      "law_title": "公営住宅法施行規則",
+      "open_ja": "特別の事情、必要性、収入の算定、明渡事由の個別認定は保留する。別に適用される規定を含めた適法性は評価の範囲外。",
+      "permission": {
+        "action_ja": "公営住宅法第27条第5項の同居の承認",
+        "actor_ja": "事業主体",
+        "anchors": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "法第二十七条第五項の規定による承認をすることができる",
+            "span": [
+              87,
+              113
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "入居者が病気にかかつていることその他特別の事情により当該入居者が入居の際に同居した親族以外の者を同居させることが必要であると認めるとき",
+            "span": [
+              6,
+              73
+            ]
+          }
+        ],
+        "scope_ja": "入居者の病気その他特別の事情により、入居時に同居した親族以外の者との同居が必要であると事業主体が認める場合の裁量的承認。",
+        "timing_ja": "同居させようとする時点に先立つ承認判断。"
+      },
+      "prohibition": {
+        "action_ja": "公営住宅法第27条第5項の同居の承認",
+        "actor_ja": "事業主体",
+        "anchors": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "法第二十七条第五項の規定による承認をしてはならない",
+            "span": [
+              28,
+              53
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "quote": "同居の後における当該入居者に係る収入が令第六条第一項に規定する金額を超える場合",
+            "span": [
+              7,
+              46
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+            "quote": "法第三十二条第一項第一号から第五号までのいずれかに該当する場合",
+            "span": [
+              6,
+              37
+            ]
+          }
+        ],
+        "scope_ja": "承認を経た同居後の収入が施行令第6条第1項の額を超える場合、又は入居者が法第32条第1項第1号から第5号までのいずれかに該当する場合。",
+        "timing_ja": "承認の判断時に、承認による同居後の収入を参照する。"
+      },
+      "related_context": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[13]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "以外の者を同居させようとするときは、国土交通省令で定めるところにより、事業主体の承認を得なければならない",
+          "relation_ja": "法第27条第5項の承認と省令への委任",
+          "revision": "326AC1000000193_20220401_504AC0000000007",
+          "source": {
+            "kind": "bulk",
+            "locator": "326AC1000000193_20220401_504AC0000000007/326AC1000000193_20220401_504AC0000000007.xml",
+            "sha256": "3c01d2c98a3691378abbbd85ee871c33c7f89cb8098f59173d6f4f94ef18fe30",
+            "url": "https://laws.e-gov.go.jp/law/326AC1000000193/20220401_504AC0000000007"
+          },
+          "span": [
+            70,
+            122
+          ]
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[18]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "入居者に対して、公営住宅の明渡しを請求することができる",
+          "relation_ja": "法第32条第1項の見出しとなる文から明渡しへの接続を確認",
+          "revision": "326AC1000000193_20220401_504AC0000000007",
+          "source": {
+            "kind": "bulk",
+            "locator": "326AC1000000193_20220401_504AC0000000007/326AC1000000193_20220401_504AC0000000007.xml",
+            "sha256": "3c01d2c98a3691378abbbd85ee871c33c7f89cb8098f59173d6f4f94ef18fe30",
+            "url": "https://laws.e-gov.go.jp/law/326AC1000000193/20220401_504AC0000000007"
+          },
+          "span": [
+            28,
+            55
+          ]
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "政令で定める金額は、二十五万九千円とする",
+          "relation_ja": "令第6条第1項の固定時点の参照額",
+          "revision": "326CO0000000240_20240401_505CO0000000280",
+          "source": {
+            "kind": "bulk",
+            "locator": "326CO0000000240_20240401_505CO0000000280/326CO0000000240_20240401_505CO0000000280.xml",
+            "sha256": "e72baad5ca06dfb260222247e8b535962be29d44733854f9fca048e5fb1c0545",
+            "url": "https://laws.e-gov.go.jp/law/326CO0000000240/20240401_505CO0000000280"
+          },
+          "span": [
+            15,
+            35
+          ]
+        }
+      ],
+      "relationship_anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "前項の規定にかかわらず",
+          "span": [
+            75,
+            86
+          ]
+        }
+      ],
+      "relationship_ja": "第2項の『前項の規定にかかわらず』は、第1項のいずれかの禁止事由がある場合でも、同じ法第27条第5項の承認について特別の事情による必要性を認めれば承認できることを示す。",
+      "revision": "326M50004000019_20260331_508M60000800033",
+      "source": {
+        "kind": "bulk",
+        "locator": "326M50004000019_20260331_508M60000800033/326M50004000019_20260331_508M60000800033.xml",
+        "sha256": "12eca6b249670beb4ce204d9a66390aa1b7959c8ba9454f0710e48226a0e78da",
+        "url": "https://laws.e-gov.go.jp/law/326M50004000019/20260331_508M60000800033"
+      }
+    },
+    "def9ecc1a611a7cd40b73e34a5cd601859733a90c50a58b4020c9b1d561e3bb2": {
+      "article_number": "17",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]",
+      "judgment": "express-precedence",
+      "law_title": "航空法",
+      "open_ja": "対象滑空機や修理の省令上の範囲、実際の合格、別経路での許可、個別の飛行への適用は保留する。",
+      "permission": {
+        "action_ja": "修理又は改造をした対象滑空機を航空の用に供すること",
+        "actor_ja": "耐空証明を受けた第10条の2第1項の滑空機の使用者。検査を行う主体は耐空検査員。",
+        "anchors": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "これを航空の用に供することができる",
+            "span": [
+              95,
+              112
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "第十条の二第一項の滑空機であつて、耐空証明のあるものの使用者",
+            "span": [
+              0,
+              30
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前項の修理又は改造をする場合において、耐空検査員の検査を受け、これに合格したとき",
+            "span": [
+              41,
+              81
+            ]
+          }
+        ],
+        "scope_ja": "第1項所定の範囲の修理又は改造をした、耐空証明のある所定滑空機について耐空検査員の検査に合格した場合。",
+        "timing_ja": "耐空検査員による検査を受け、合格した後。"
+      },
+      "prohibition": {
+        "action_ja": "修理又は改造をした対象航空機を航空の用に供すること",
+        "actor_ja": "耐空証明のある航空機の使用者。原則の検査を行う主体は国土交通大臣。",
+        "anchors": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "これを航空の用に供してはならない",
+            "span": [
+              183,
+              199
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "当該航空機について国土交通省令で定める範囲の修理又は改造をする場合",
+            "span": [
+              16,
+              49
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "及び実施について国土交通大臣の検査を受け、これに合格しなければ",
+            "span": [
+              151,
+              182
+            ]
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "第十一条第一項ただし書の規定は、第一項の場合に準用する",
+            "span": [
+              0,
+              27
+            ]
+          }
+        ],
+        "scope_ja": "国土交通省令で定める範囲の修理・改造の場合。計画検査の一部に承認済み設計等の除外があり、第3項により第11条第1項ただし書も準用される。",
+        "timing_ja": "対象となる計画及び実施の検査を受け、合格する前の航空使用を原則として禁止する。"
+      },
+      "related_context": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "国土交通省令で定める滑空機について耐空証明を行うことができる",
+          "relation_ja": "第10条の2第1項の滑空機の範囲",
+          "revision": "327AC0000000231_20251201_507AC0000000055",
+          "source": {
+            "kind": "bulk",
+            "locator": "327AC0000000231_20251201_507AC0000000055/327AC0000000231_20251201_507AC0000000055.xml",
+            "sha256": "180243f2ce2d3be5a5ae4fe70d5f86abf392043f2509fa0ad27288119fbb574e",
+            "url": "https://laws.e-gov.go.jp/law/327AC0000000231/20251201_507AC0000000055"
+          },
+          "span": [
+            69,
+            99
+          ]
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+          "quote": "試験飛行等を行うため国土交通大臣の許可を受けた場合は、この限りでない",
+          "relation_ja": "第17条第3項が準用する第11条第1項ただし書の別経路",
+          "revision": "327AC0000000231_20251201_507AC0000000055",
+          "source": {
+            "kind": "bulk",
+            "locator": "327AC0000000231_20251201_507AC0000000055/327AC0000000231_20251201_507AC0000000055.xml",
+            "sha256": "180243f2ce2d3be5a5ae4fe70d5f86abf392043f2509fa0ad27288119fbb574e",
+            "url": "https://laws.e-gov.go.jp/law/327AC0000000231/20251201_507AC0000000055"
+          },
+          "span": [
+            3,
+            37
+          ]
+        }
+      ],
+      "relationship_anchors": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "前項の修理又は改造をする場合において、耐空検査員の検査を受け、これに合格したときは、同項の規定にかかわらず",
+          "span": [
+            41,
+            94
+          ]
+        }
+      ],
+      "relationship_ja": "第2項の『同項の規定にかかわらず』は直前の『前項』を経て第1項を指す。所定滑空機について耐空検査員の検査に合格した事案では、航空に供することについて第2項が第1項の通常の検査経路の例外を設ける。",
+      "revision": "327AC0000000231_20251201_507AC0000000055",
+      "source": {
+        "kind": "bulk",
+        "locator": "327AC0000000231_20251201_507AC0000000055/327AC0000000231_20251201_507AC0000000055.xml",
+        "sha256": "180243f2ce2d3be5a5ae4fe70d5f86abf392043f2509fa0ad27288119fbb574e",
+        "url": "https://laws.e-gov.go.jp/law/327AC0000000231/20251201_507AC0000000055"
+      }
+    }
+  },
+  "sample_sha256": "8dfbe5265e2f42bb567b912990721f24010d278aa785158bd01c9164ab55eabb",
+  "sample_size": 6
+}

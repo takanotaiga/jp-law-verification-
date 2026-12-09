@@ -1,0 +1,726 @@
+{
+  "active_sentence_population": 2184745,
+  "asof": "2026-12-08",
+  "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "cases": [
+    {
+      "action_fragment": "補助金を交付",
+      "article_number": "10",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]",
+      "case_id": "2f2637ff91e61e7af50fbbf264472d9f38d200b5a108b77a8deecbb9d6c25b0f",
+      "exclusion": null,
+      "printed_topics": {
+        "permission": [
+          "国又は地方公共団体"
+        ],
+        "prohibition": [
+          "国又は地方公共団体"
+        ]
+      },
+      "revision": "326AC1000000145_20211122_503AC0000000046",
+      "source": {
+        "kind": "bulk",
+        "locator": "326AC1000000145_20211122_503AC0000000046/326AC1000000145_20211122_503AC0000000046.xml",
+        "sha256": "325b7f6fe29944dcac52852a79c8a723ea7c598333c67a6f5ee2d19533f2abe9",
+        "url": "https://laws.e-gov.go.jp/law/326AC1000000145/20211122_503AC0000000046"
+      },
+      "title": "納税貯蓄組合法",
+      "witnesses": [
+        {
+          "marker_span": [
+            91,
+            99
+          ],
+          "mode": "permission",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": {
+            "quote": "国又は地方公共団体",
+            "span": [
+              0,
+              9
+            ]
+          },
+          "quote": "補助金を交付することができる",
+          "sentence_final": true,
+          "span": [
+            85,
+            99
+          ],
+          "text": "国又は地方公共団体は、納税貯蓄組合に対し、組合の事務に必要な使用人の給料、帳簿書類の購入費、事務所の使用料その他欠くことができない事務費を補うため、予算の範囲内において、補助金を交付することができる。"
+        },
+        {
+          "marker_span": [
+            50,
+            57
+          ],
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": {
+            "quote": "国又は地方公共団体",
+            "span": [
+              0,
+              9
+            ]
+          },
+          "quote": "補助金を交付してはならない",
+          "sentence_final": true,
+          "span": [
+            44,
+            57
+          ],
+          "text": "国又は地方公共団体は、納税貯蓄組合に対し、組合の役員又は組合員の報酬の支払に充てるため、補助金を交付してはならない。"
+        }
+      ]
+    },
+    {
+      "action_fragment": "法第二十七条第五項の規定による承認を",
+      "article_number": "11",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]",
+      "case_id": "cb55de854fbd720206310b449961b3fb4c6d889a216a6a95dc17b9421f7398fc",
+      "exclusion": null,
+      "printed_topics": {
+        "permission": [
+          "事業主体"
+        ],
+        "prohibition": [
+          "事業主体"
+        ]
+      },
+      "revision": "326M50004000019_20260331_508M60000800033",
+      "source": {
+        "kind": "bulk",
+        "locator": "326M50004000019_20260331_508M60000800033/326M50004000019_20260331_508M60000800033.xml",
+        "sha256": "12eca6b249670beb4ce204d9a66390aa1b7959c8ba9454f0710e48226a0e78da",
+        "url": "https://laws.e-gov.go.jp/law/326M50004000019/20260331_508M60000800033"
+      },
+      "title": "公営住宅法施行規則",
+      "witnesses": [
+        {
+          "marker_span": [
+            46,
+            53
+          ],
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": {
+            "quote": "事業主体",
+            "span": [
+              0,
+              4
+            ]
+          },
+          "quote": "法第二十七条第五項の規定による承認をしてはならない",
+          "sentence_final": true,
+          "span": [
+            28,
+            53
+          ],
+          "text": "事業主体は、次の各号のいずれかに該当する場合においては、法第二十七条第五項の規定による承認をしてはならない。"
+        },
+        {
+          "marker_span": [
+            105,
+            113
+          ],
+          "mode": "permission",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": {
+            "quote": "事業主体",
+            "span": [
+              0,
+              4
+            ]
+          },
+          "quote": "法第二十七条第五項の規定による承認をすることができる",
+          "sentence_final": true,
+          "span": [
+            87,
+            113
+          ],
+          "text": "事業主体は、入居者が病気にかかつていることその他特別の事情により当該入居者が入居の際に同居した親族以外の者を同居させることが必要であると認めるときは、前項の規定にかかわらず、法第二十七条第五項の規定による承認をすることができる。"
+        }
+      ]
+    },
+    {
+      "action_fragment": "これを航空の用に供",
+      "article_number": "17",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]",
+      "case_id": "def9ecc1a611a7cd40b73e34a5cd601859733a90c50a58b4020c9b1d561e3bb2",
+      "exclusion": null,
+      "printed_topics": {
+        "permission": [],
+        "prohibition": [
+          "耐空証明のある航空機の使用者"
+        ]
+      },
+      "revision": "327AC0000000231_20251201_507AC0000000055",
+      "source": {
+        "kind": "bulk",
+        "locator": "327AC0000000231_20251201_507AC0000000055/327AC0000000231_20251201_507AC0000000055.xml",
+        "sha256": "180243f2ce2d3be5a5ae4fe70d5f86abf392043f2509fa0ad27288119fbb574e",
+        "url": "https://laws.e-gov.go.jp/law/327AC0000000231/20251201_507AC0000000055"
+      },
+      "title": "航空法",
+      "witnesses": [
+        {
+          "marker_span": [
+            192,
+            199
+          ],
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": {
+            "quote": "耐空証明のある航空機の使用者",
+            "span": [
+              0,
+              14
+            ]
+          },
+          "quote": "これを航空の用に供してはならない",
+          "sentence_final": true,
+          "span": [
+            183,
+            199
+          ],
+          "text": "耐空証明のある航空機の使用者は、当該航空機について国土交通省令で定める範囲の修理又は改造をする場合には、その計画（次条第一項の承認を受けた設計（同条第三項の承認があつたときは、その変更後のもの。同条において同じ。）又は国土交通省令で定める輸入した航空機の修理若しくは改造のための設計に係るものを除く。）及び実施について国土交通大臣の検査を受け、これに合格しなければ、これを航空の用に供してはならない。"
+        },
+        {
+          "marker_span": [
+            104,
+            112
+          ],
+          "mode": "permission",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": null,
+          "quote": "これを航空の用に供することができる",
+          "sentence_final": true,
+          "span": [
+            95,
+            112
+          ],
+          "text": "第十条の二第一項の滑空機であつて、耐空証明のあるものの使用者は、当該滑空機について前項の修理又は改造をする場合において、耐空検査員の検査を受け、これに合格したときは、同項の規定にかかわらず、これを航空の用に供することができる。"
+        }
+      ]
+    },
+    {
+      "action_fragment": "交付金を交付",
+      "article_number": "92",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[1]",
+      "case_id": "3f9f515a82304f626c0992f9f73102706d64c5c315707bd45f9eaedfe8ebf62c",
+      "exclusion": null,
+      "printed_topics": {
+        "permission": [
+          "国"
+        ],
+        "prohibition": [
+          "国"
+        ]
+      },
+      "revision": "328AC0000000007_20250601_504AC0000000068",
+      "source": {
+        "kind": "bulk",
+        "locator": "328AC0000000007_20250601_504AC0000000068/328AC0000000007_20250601_504AC0000000068.xml",
+        "sha256": "2455fdb1b4ac66a8ea49ba3c6ea33c52e6a25965eb8d4b0ec6408ba2c5b9e6f3",
+        "url": "https://laws.e-gov.go.jp/law/328AC0000000007/20250601_504AC0000000068"
+      },
+      "title": "酒税の保全及び酒類業組合等に関する法律",
+      "witnesses": [
+        {
+          "marker_span": [
+            82,
+            90
+          ],
+          "mode": "permission",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": {
+            "quote": "国",
+            "span": [
+              0,
+              1
+            ]
+          },
+          "quote": "交付金を交付することができる",
+          "sentence_final": true,
+          "span": [
+            76,
+            90
+          ],
+          "text": "国は、酒類業組合等に対し、その事務に必要な使用人の給料、帳簿書類の購入費、事務所の使用料その他欠くことのできない事務費を補うため、予算の範囲内において、交付金を交付することができる。"
+        },
+        {
+          "marker_span": [
+            69,
+            76
+          ],
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[1]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": {
+            "quote": "国",
+            "span": [
+              0,
+              1
+            ]
+          },
+          "quote": "交付金を交付してはならない",
+          "sentence_final": true,
+          "span": [
+            63,
+            76
+          ],
+          "text": "国は、酒類業組合等に対し、その組合員若しくは会員（その直接又は間接の構成員を含む。）又はこれらの役員の報酬の支払に充てるため、交付金を交付してはならない。"
+        }
+      ]
+    },
+    {
+      "action_fragment": "同項の許可を",
+      "article_number": "5",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]",
+      "case_id": "75b0458490bfd016112b3cc408e33b60592a483bfad0052727b520536a0f03f8",
+      "exclusion": null,
+      "printed_topics": {
+        "permission": [
+          "都道府県知事"
+        ],
+        "prohibition": [
+          "都道府県知事"
+        ]
+      },
+      "revision": "331AC0000000146_20250601_504AC0000000068",
+      "source": {
+        "kind": "bulk",
+        "locator": "331AC0000000146_20250601_504AC0000000068/331AC0000000146_20250601_504AC0000000068.xml",
+        "sha256": "0c0a7a4347e2dc4653df4de5730859f1fcc759c4b63aa350aeef606cef66bfb9",
+        "url": "https://laws.e-gov.go.jp/law/331AC0000000146/20250601_504AC0000000068"
+      },
+      "title": "工業用水法",
+      "witnesses": [
+        {
+          "marker_span": [
+            95,
+            102
+          ],
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": {
+            "quote": "都道府県知事",
+            "span": [
+              0,
+              6
+            ]
+          },
+          "quote": "同項の許可をしてはならない",
+          "sentence_final": true,
+          "span": [
+            89,
+            102
+          ],
+          "text": "都道府県知事は、第三条第一項の許可の申請に係る井戸のストレーナーの位置及び揚水機の吐出口の断面積が経済産業省令、環境省令で定める技術上の基準に適合していると認めるときでなければ、同項の許可をしてはならない。"
+        },
+        {
+          "marker_span": [
+            167,
+            175
+          ],
+          "mode": "permission",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": {
+            "quote": "都道府県知事",
+            "span": [
+              0,
+              6
+            ]
+          },
+          "quote": "同項の許可をすることができる",
+          "sentence_final": true,
+          "span": [
+            161,
+            175
+          ],
+          "text": "都道府県知事は、前項の規定にかかわらず、第三条第一項の許可の申請に係る井戸により地下水を採取することがその指定地域における地下水の水源の保全に著しい支障を及ぼすおそれがない場合において、その井戸により採取する地下水をその用に供することがその工業の遂行上必要かつ適当であつて、他の水源をもつて代えることが著しく困難なときは、同項の許可をすることができる。"
+        }
+      ]
+    },
+    {
+      "action_fragment": "道路標識等によりその通行を禁止されている道路又はその部分を通行",
+      "article_number": "8",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]",
+      "case_id": "b0fa07987f11858148db0409bc01e45b9013a9909543c37ce86bb1eb952c12d4",
+      "exclusion": null,
+      "printed_topics": {
+        "permission": [
+          "車両"
+        ],
+        "prohibition": [
+          "歩行者等又は車両等"
+        ]
+      },
+      "revision": "335AC0000000105_20260721_508AC0000000052",
+      "source": {
+        "kind": "bulk",
+        "locator": "335AC0000000105_20260721_508AC0000000052/335AC0000000105_20260721_508AC0000000052.xml",
+        "sha256": "8cc93a3f9de98ab50ac8a45f191b495082104c11b66d3ea8619ce736543c6fd4",
+        "url": "https://laws.e-gov.go.jp/law/335AC0000000105/20260721_508AC0000000052"
+      },
+      "title": "道路交通法",
+      "witnesses": [
+        {
+          "marker_span": [
+            42,
+            49
+          ],
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": {
+            "quote": "歩行者等又は車両等",
+            "span": [
+              0,
+              9
+            ]
+          },
+          "quote": "道路標識等によりその通行を禁止されている道路又はその部分を通行してはならない",
+          "sentence_final": true,
+          "span": [
+            11,
+            49
+          ],
+          "text": "歩行者等又は車両等は、道路標識等によりその通行を禁止されている道路又はその部分を通行してはならない。"
+        },
+        {
+          "marker_span": [
+            82,
+            90
+          ],
+          "mode": "permission",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": {
+            "quote": "車両",
+            "span": [
+              0,
+              2
+            ]
+          },
+          "quote": "道路標識等によりその通行を禁止されている道路又はその部分を通行することができる",
+          "sentence_final": true,
+          "span": [
+            51,
+            90
+          ],
+          "text": "車両は、警察署長が政令で定めるやむを得ない理由があると認めて許可をしたときは、前項の規定にかかわらず、道路標識等によりその通行を禁止されている道路又はその部分を通行することができる。"
+        }
+      ]
+    },
+    {
+      "action_fragment": "軌道敷内を通行",
+      "article_number": "21",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[9]",
+      "case_id": "d622ad7ee144b18c0b74cf6d46ea813e5613037e3d07f81c81d64ca982606bf9",
+      "exclusion": null,
+      "printed_topics": {
+        "permission": [
+          "車両"
+        ],
+        "prohibition": []
+      },
+      "revision": "335AC0000000105_20260721_508AC0000000052",
+      "source": {
+        "kind": "bulk",
+        "locator": "335AC0000000105_20260721_508AC0000000052/335AC0000000105_20260721_508AC0000000052.xml",
+        "sha256": "8cc93a3f9de98ab50ac8a45f191b495082104c11b66d3ea8619ce736543c6fd4",
+        "url": "https://laws.e-gov.go.jp/law/335AC0000000105/20260721_508AC0000000052"
+      },
+      "title": "道路交通法",
+      "witnesses": [
+        {
+          "marker_span": [
+            94,
+            101
+          ],
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": null,
+          "quote": "軌道敷内を通行してはならない",
+          "sentence_final": true,
+          "span": [
+            87,
+            101
+          ],
+          "text": "車両（トロリーバスを除く。以下この条及び次条第一項において同じ。）は、左折し、右折し、横断し、若しくは転回するため軌道敷を横切る場合又は危険防止のためやむを得ない場合を除き、軌道敷内を通行してはならない。"
+        },
+        {
+          "marker_span": [
+            39,
+            47
+          ],
+          "mode": "permission",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[9]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": {
+            "quote": "車両",
+            "span": [
+              0,
+              2
+            ]
+          },
+          "quote": "軌道敷内を通行することができる",
+          "sentence_final": true,
+          "span": [
+            32,
+            47
+          ],
+          "text": "車両は、次の各号に掲げる場合においては、前項の規定にかかわらず、軌道敷内を通行することができる。"
+        }
+      ]
+    },
+    {
+      "action_fragment": "一時輸入書類を発給",
+      "article_number": "7",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]",
+      "case_id": "fea7c7261b7f5db114d72d887ad12008bc004b07d987a7e2941620a3747771cb",
+      "exclusion": "embedded-modal-phrase-without-sentence-final-pair",
+      "printed_topics": {
+        "permission": [],
+        "prohibition": [
+          "保証団体"
+        ]
+      },
+      "revision": "339AC0000000101_20010106_411AC0000000160",
+      "source": {
+        "kind": "bulk",
+        "locator": "339AC0000000101_20010106_411AC0000000160/339AC0000000101_20010106_411AC0000000160.xml",
+        "sha256": "c9991b6dc156ef7b9bb85ce97577338628c72bd59b77c8921c720b319f0ffc5d",
+        "url": "https://laws.e-gov.go.jp/law/339AC0000000101/20010106_411AC0000000160"
+      },
+      "title": "自家用自動車の一時輸入に関する通関条約の実施に伴う関税法等の特例に関する法律",
+      "witnesses": [
+        {
+          "marker_span": [
+            9,
+            17
+          ],
+          "mode": "permission",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": {
+            "quote": "一時輸入書類を発給することができる者となるに",
+            "span": [
+              0,
+              22
+            ]
+          },
+          "quote": "一時輸入書類を発給することができる",
+          "sentence_final": false,
+          "span": [
+            0,
+            17
+          ],
+          "text": "一時輸入書類を発給することができる者となるには、財務大臣の認可を受けなければならない。"
+        },
+        {
+          "marker_span": [
+            30,
+            37
+          ],
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": {
+            "quote": "保証団体",
+            "span": [
+              0,
+              4
+            ]
+          },
+          "quote": "一時輸入書類を発給してはならない",
+          "sentence_final": true,
+          "span": [
+            21,
+            37
+          ],
+          "text": "保証団体は、前項の届出をした後でなければ、一時輸入書類を発給してはならない。"
+        }
+      ]
+    },
+    {
+      "action_fragment": "重要経済安保情報を提供",
+      "article_number": "10",
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]",
+      "case_id": "5631a85a375f4998207d68f0eb8b351f362318f387a3d0b42e936fb845fe56b0",
+      "exclusion": null,
+      "printed_topics": {
+        "permission": [
+          "第四項に規定する適合事業者"
+        ],
+        "prohibition": [
+          "第四項に規定する適合事業者"
+        ]
+      },
+      "revision": "506AC0000000027_20261102_508AC0000000062",
+      "source": {
+        "kind": "bulk",
+        "locator": "506AC0000000027_20261102_508AC0000000062/506AC0000000027_20261102_508AC0000000062.xml",
+        "sha256": "156cbb02884ad8f86e6410d5747339c0d7e99dc92bb0147406401b57ca8e2394",
+        "url": "https://laws.e-gov.go.jp/law/506AC0000000027/20261102_508AC0000000062"
+      },
+      "title": "重要経済安保情報の保護及び活用に関する法律",
+      "witnesses": [
+        {
+          "marker_span": [
+            158,
+            166
+          ],
+          "mode": "permission",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": {
+            "quote": "第四項に規定する適合事業者",
+            "span": [
+              0,
+              13
+            ]
+          },
+          "quote": "重要経済安保情報を提供することができる",
+          "sentence_final": true,
+          "span": [
+            147,
+            166
+          ],
+          "text": "第四項に規定する適合事業者は、前条第一項第一号に掲げる場合（同号に規定する我が国の安全保障に著しい支障を及ぼすおそれがないと認めることについて、当該適合事業者が提供しようとする重要経済安保情報について指定をした行政機関の長の同意を得た場合に限る。）又は同項第二号若しくは第三号に掲げる場合には、重要経済安保情報を提供することができる。"
+        },
+        {
+          "marker_span": [
+            45,
+            52
+          ],
+          "mode": "prohibition",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[7]/ParagraphSentence[1]/Sentence[1]",
+          "printed_topic": {
+            "quote": "第四項に規定する適合事業者",
+            "span": [
+              0,
+              13
+            ]
+          },
+          "quote": "重要経済安保情報を提供してはならない",
+          "sentence_final": true,
+          "span": [
+            34,
+            52
+          ],
+          "text": "第四項に規定する適合事業者は、前二項の規定により提供する場合を除き、重要経済安保情報を提供してはならない。"
+        }
+      ]
+    }
+  ],
+  "eligible_laws": 7,
+  "excluded_prior_law_article_units": 26,
+  "families": [
+    {
+      "dependence_keys": [
+        [
+          "formula",
+          "grants-for-administrative-costs-excluding-remuneration"
+        ],
+        [
+          "law",
+          "326AC1000000145"
+        ],
+        [
+          "law",
+          "328AC0000000007"
+        ]
+      ],
+      "members": [
+        "2f2637ff91e61e7af50fbbf264472d9f38d200b5a108b77a8deecbb9d6c25b0f",
+        "3f9f515a82304f626c0992f9f73102706d64c5c315707bd45f9eaedfe8ebf62c"
+      ],
+      "representative": "2f2637ff91e61e7af50fbbf264472d9f38d200b5a108b77a8deecbb9d6c25b0f"
+    },
+    {
+      "dependence_keys": [
+        [
+          "law",
+          "506AC0000000027"
+        ]
+      ],
+      "members": [
+        "5631a85a375f4998207d68f0eb8b351f362318f387a3d0b42e936fb845fe56b0"
+      ],
+      "representative": "5631a85a375f4998207d68f0eb8b351f362318f387a3d0b42e936fb845fe56b0"
+    },
+    {
+      "dependence_keys": [
+        [
+          "law",
+          "331AC0000000146"
+        ]
+      ],
+      "members": [
+        "75b0458490bfd016112b3cc408e33b60592a483bfad0052727b520536a0f03f8"
+      ],
+      "representative": "75b0458490bfd016112b3cc408e33b60592a483bfad0052727b520536a0f03f8"
+    },
+    {
+      "dependence_keys": [
+        [
+          "law",
+          "335AC0000000105"
+        ]
+      ],
+      "members": [
+        "b0fa07987f11858148db0409bc01e45b9013a9909543c37ce86bb1eb952c12d4",
+        "d622ad7ee144b18c0b74cf6d46ea813e5613037e3d07f81c81d64ca982606bf9"
+      ],
+      "representative": "b0fa07987f11858148db0409bc01e45b9013a9909543c37ce86bb1eb952c12d4"
+    },
+    {
+      "dependence_keys": [
+        [
+          "law",
+          "326M50004000019"
+        ]
+      ],
+      "members": [
+        "cb55de854fbd720206310b449961b3fb4c6d889a216a6a95dc17b9421f7398fc"
+      ],
+      "representative": "cb55de854fbd720206310b449961b3fb4c6d889a216a6a95dc17b9421f7398fc"
+    },
+    {
+      "dependence_keys": [
+        [
+          "law",
+          "327AC0000000231"
+        ]
+      ],
+      "members": [
+        "def9ecc1a611a7cd40b73e34a5cd601859733a90c50a58b4020c9b1d561e3bb2"
+      ],
+      "representative": "def9ecc1a611a7cd40b73e34a5cd601859733a90c50a58b4020c9b1d561e3bb2"
+    }
+  ],
+  "limits": [
+    "The morphology does not cover other verb endings, cross-article relationships or actor identity.",
+    "Printed topic wording is a source observation. Different topic phrases can denote overlapping actors.",
+    "Shared law and the observed funding formula define conservative dependence clusters.",
+    "Neither a semantic label nor model output has been provided for this diagnostic."
+  ],
+  "requested_minimum_families": 8,
+  "review_protocol": [
+    "Give annotators the sampled revision, article and sentence spans without extracted topic or family labels.",
+    "Review each paired actor, action, object and time, and any explicit exceptions or priority in that article.",
+    "Anchor separately one text span for each norm and the language indicating relation or uncertainty.",
+    "Missing scope information remains unresolved. A quotation within a single norm cannot support separation by itself.",
+    "Score a later sealed prediction at the family level. Report class counts, no-proposal cases and supported versus unsupported distinct claims. Do not estimate corpus-wide performance from this diagnostic."
+  ],
+  "sample_size": 6,
+  "scan_counts": {
+    "eligible_sentence_final_pairs": 8,
+    "embedded-modal-phrase-without-sentence-final-pair": 1,
+    "lexical_occurrences": 58746,
+    "lexical_pairs": 9,
+    "marker_bearing_sentences": 66076
+  },
+  "scope": "Replace the original obligation marker by the exact permission marker することができる, while retaining the same article, unchanged action fragments and exact prohibition marker. Admit only sentence-final occurrences of both. Confirm all lexical candidates in an independent raw XML parse.",
+  "selection_limit": 12,
+  "shortfall": 2,
+  "source_frame_hashes": {
+    "addressed_pilot": "a91576a6deaa5fe6d9741e4b8e9b31dc7936cf17f9c320140e701717706c8b3a",
+    "old_review": "da018b56d7bc3c9da2e2171a79d9cffae677db95a482c674c10de3cd7a29ab38",
+    "original_screen": "530586efd88f65406a4225e55013f11990ebe92dbc4c3434da94f054880bd821"
+  }
+}

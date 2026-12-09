@@ -1,0 +1,19 @@
+{
+  "bindings": {
+    "570a2271ad975bd568d09c21e5ce33f2285ac7dd4fb0452f707709b5a6e6e5de": {
+      "kind": "three-source-target-and-bracket",
+      "report_sha256": "a70b63002fac87a754cd29f8bc3928b83473d10d5e2856ab669b228c01dac727"
+    },
+    "f4d821caa027fc36a23b31df4aee58b0d88d837f471315473d6d0ba984714f10": {
+      "kind": "amendment-number-scope",
+      "report_sha256": "a70b63002fac87a754cd29f8bc3928b83473d10d5e2856ab669b228c01dac727"
+    },
+    "f8493c6adcff955d827ae199d5ee1002eddd3351dce765542cc8c792be4745ac": {
+      "kind": "numbered-source-spans",
+      "report_sha256": "a70b63002fac87a754cd29f8bc3928b83473d10d5e2856ab669b228c01dac727"
+    }
+  },
+  "lean_sha256": "b2e348040854afa39a7ba5ee66322e2025a351fd3a247661aeb531033ad77d9e",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "report_sha256": "a70b63002fac87a754cd29f8bc3928b83473d10d5e2856ab669b228c01dac727"
+}

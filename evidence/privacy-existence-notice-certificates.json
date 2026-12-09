@@ -1,0 +1,37 @@
+{
+  "bindings": {
+    "382d8166e07579c1a69078da73d8769932b8f84946f23b3e79356e25a987751f": {
+      "administrative_procedure_revision": "405AC0000000088_20260724_508AC0000000066",
+      "kind": "written-reasoned-notice-compatible-with-withholding-existence",
+      "report_sha256": "aa45bcf19e6b4af5a81ce5d2df9a53a771d78d90192b2102ba3ad22b31cf797a",
+      "source_revision": "415AC0000000057_20261102_508AC0000000062"
+    },
+    "3a9a5322497b9e415daf529b4b732fcd7c01e9257b1b19d6711909fc62d5e001": {
+      "administrative_procedure_revision": "405AC0000000088_20260724_508AC0000000066",
+      "kind": "full-transcript-equality-forces-the-same-reason-and-notice-form",
+      "report_sha256": "aa45bcf19e6b4af5a81ce5d2df9a53a771d78d90192b2102ba3ad22b31cf797a",
+      "source_revision": "415AC0000000057_20261102_508AC0000000062"
+    },
+    "7697ce8b4a6b733690d6ad484096906b6356da3a446dd2d3bfec8c7161126ada": {
+      "administrative_procedure_revision": "405AC0000000088_20260724_508AC0000000066",
+      "kind": "silence-can-hide-existence-but-does-not-meet-written-notice",
+      "report_sha256": "aa45bcf19e6b4af5a81ce5d2df9a53a771d78d90192b2102ba3ad22b31cf797a",
+      "source_revision": "415AC0000000057_20261102_508AC0000000062"
+    },
+    "bff247073d6bacb27dad679ae9ed9fd03dfd03ce59b362dcde9205713cc265b4": {
+      "administrative_procedure_revision": "405AC0000000088_20260724_508AC0000000066",
+      "kind": "direct-absent-answer-distinguishes-record-states-even-with-written-reasons",
+      "report_sha256": "aa45bcf19e6b4af5a81ce5d2df9a53a771d78d90192b2102ba3ad22b31cf797a",
+      "source_revision": "415AC0000000057_20261102_508AC0000000062"
+    },
+    "e54506824febc4af9585171056ec7235bc597f8a72a0cb33981dc8983ca03762": {
+      "administrative_procedure_revision": "405AC0000000088_20260724_508AC0000000066",
+      "kind": "different-reason-can-leak-without-an-explicit-existence-claim",
+      "report_sha256": "aa45bcf19e6b4af5a81ce5d2df9a53a771d78d90192b2102ba3ad22b31cf797a",
+      "source_revision": "415AC0000000057_20261102_508AC0000000062"
+    }
+  },
+  "lean_sha256": "709bf521be14437f914213e2c3576529ee79914482d4a90da0f21e32ea1038a7",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "report_sha256": "aa45bcf19e6b4af5a81ce5d2df9a53a771d78d90192b2102ba3ad22b31cf797a"
+}

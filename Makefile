@@ -34,7 +34,10 @@ ASOF ?= 2026-12-08
 .PHONY: retained-case-proof-check toll-road-opening-timing-audit civil-jurisdiction-table-audit appendix-row-audit ir-fee-cell-audit
 .PHONY: history-source-new-revisions-audit history-source-new-nonpresent-audit history-source-new-revisions-priority-audit addressed-opposition-pilot-audit
 .PHONY: history-source-new-revisions-second-priority-audit
+.PHONY: history-source-new-revisions-third-priority-audit history-ship-citation-year-audit
 .PHONY: history-source-new-unqualified-scan history-source-new-unqualified-audit civil-jurisdiction-table-expansion-audit
+.PHONY: history-source-expanded-ndl-context-audit history-jfc-trust-method-audit privacy-existence-notice-audit
+.PHONY: appendix-column-audit permission-prohibition-diagnostic-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -45,6 +48,12 @@ check:
 	$(PYTHON) -m unittest discover -s tests -v
 
 retained-case-proof-check:
+	$(PYTHON) -m jplaw.retained_case_proof evidence/history-ship-citation-year-certificates.json \
+		evidence/history-ship-citation-year.json evidence/cases/ShipCitationYearCertificates.lean JPVerify.ShipCitationYear
+	$(PYTHON) -m jplaw.retained_case_proof evidence/history-jfc-trust-method-certificates.json \
+		evidence/history-jfc-trust-method.json evidence/cases/JFCTrustMethodHistoryCertificates.lean JPVerify.JFCTrustMethodHistory
+	$(PYTHON) -m jplaw.retained_case_proof evidence/privacy-existence-notice-certificates.json \
+		evidence/privacy-existence-notice.json evidence/cases/PrivacyExistenceNoticeCertificates.lean JPVerify.PrivacyExistenceNoticeCertificates
 	$(PYTHON) -m jplaw.retained_case_proof evidence/quantum-item-range-certificates.json evidence/quantum-item-range.json \
 		evidence/cases/QuantumItemRanges.lean JPVerify.QuantumItemRanges
 	$(PYTHON) -m jplaw.retained_case_proof evidence/civil-distribution-timing-certificates.json evidence/civil-distribution-timing.json \
@@ -145,6 +154,8 @@ HISTORY_NEW_PRIORITY_MANIFESTS = --manifest evidence/history-source-new-revision
 	--manifest evidence/history-source-new-revisions-priority-retry.json
 HISTORY_NEW_SECOND_PRIORITY_MANIFESTS = --manifest evidence/history-source-new-revisions-second-priority-batch.json \
 	--manifest evidence/history-source-new-revisions-second-priority-retry.json
+HISTORY_NEW_THIRD_PRIORITY_MANIFESTS = --manifest evidence/history-source-new-revisions-third-priority-batch.json \
+	--manifest evidence/history-source-new-revisions-third-priority-retry.json
 HISTORY_NEW_ITEM_MANIFESTS = --pre-api-manifest evidence/history-backlog-source-target-bodies.json \
 	--pre-api-manifest evidence/history-source-new-revisions-target-bodies.json \
 	--pre-api-manifest evidence/history-source-new-revisions-priority-batch.json \
@@ -178,6 +189,8 @@ history-retained-proof-check:
 		--shard-dir evidence/cases/HistoricalExpandedUnqualifiedItems
 	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-new-revisions-second-priority-target-certificates.json \
 		--shard-dir evidence/cases/HistoricalExpandedSecondPriorityTargets
+	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-new-revisions-third-priority-target-certificates.json \
+		--shard-dir evidence/cases/HistoricalExpandedThirdPriorityTargets
 
 history-source-priority-audit: history-backlog-source-audit
 	lake build
@@ -268,6 +281,30 @@ history-source-new-revisions-second-priority-audit: history-source-new-revisions
 	$(PYTHON) -m jplaw.history_candidate_proof --verify --baseline data/history-source-new-revisions-priority-review/scan.json \
 		--report data/history-source-new-revisions-second-priority-review/changes.json $(HISTORY_NEW_SECOND_PRIORITY_MANIFESTS) \
 		--shard-dir evidence/cases/HistoricalExpandedSecondPriorityTargets --output evidence/history-source-new-revisions-second-priority-target-certificates.json
+
+history-source-new-revisions-third-priority-audit: history-source-new-revisions-second-priority-audit
+	$(PYTHON) -m jplaw.history_target_refresh --report data/history-source-new-revisions-second-priority-review/scan.json \
+		$(HISTORY_NEW_THIRD_PRIORITY_MANIFESTS) --bundle --verify-source-spans --output data/history-source-new-revisions-third-priority-review
+	cmp data/history-source-new-revisions-third-priority-review/summary.json evidence/history-source-new-revisions-third-priority-target-summary.json
+	$(PYTHON) -m jplaw.history_candidate_proof --verify --baseline data/history-source-new-revisions-second-priority-review/scan.json \
+		--report data/history-source-new-revisions-third-priority-review/changes.json $(HISTORY_NEW_THIRD_PRIORITY_MANIFESTS) \
+		--shard-dir evidence/cases/HistoricalExpandedThirdPriorityTargets --output evidence/history-source-new-revisions-third-priority-target-certificates.json
+
+history-source-expanded-ndl-context-audit: history-source-new-revisions-second-priority-audit
+	$(PYTHON) -m jplaw.ndl_history --baseline data/history-source-new-revisions-second-priority-review/scan.json \
+		--output data/history-source-expanded-ndl-gap-audit.json
+	$(PYTHON) -m jplaw.history_unavailable_context --verify --baseline data/history-source-new-revisions-second-priority-review/scan.json \
+		--ndl-report data/history-source-expanded-ndl-gap-audit.json --output evidence/history-source-expanded-unavailable-context.json
+
+history-jfc-trust-method-audit:
+	$(PYTHON) -m jplaw.history_jfc_trust_method --verify
+
+history-ship-citation-year-audit:
+	$(PYTHON) -m jplaw.history_ship_citation_year --verify
+
+privacy-existence-notice-audit:
+	$(PYTHON) -m jplaw.privacy_existence_notice --verify --report evidence/privacy-existence-notice.json \
+		--lean-output evidence/cases/PrivacyExistenceNoticeCertificates.lean --manifest evidence/privacy-existence-notice-certificates.json
 
 history-source-new-unqualified-scan:
 	$(PYTHON) -m jplaw.history_unqualified_items --baseline data/history-source-new-revisions-crossrefs.json --workers 3 \
@@ -549,6 +586,13 @@ numbered-appendix-audit:
 
 appendix-row-audit: numbered-appendix-audit
 	$(PYTHON) -m jplaw.appendix_row_references --verify
+
+appendix-column-audit:
+	$(PYTHON) -m jplaw.appendix_column_references --verify
+
+permission-prohibition-diagnostic-audit:
+	$(PYTHON) -m jplaw.permission_prohibition_diagnostic --verify
+	$(PYTHON) -m jplaw.permission_prohibition_annotations
 
 ir-fee-cell-audit:
 	$(PYTHON) -m jplaw.ir_fee_cell_references --verify
