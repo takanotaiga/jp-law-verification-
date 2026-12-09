@@ -1,0 +1,84 @@
+[
+  {
+    "attempts": [
+      {
+        "attempt": 1,
+        "bytes": 34170,
+        "media_type": "text/html",
+        "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+        "shape": "html-doctype",
+        "status": 200,
+        "validation_error": "DTD in API XML"
+      },
+      {
+        "attempt": 2,
+        "bytes": 34170,
+        "media_type": "text/html",
+        "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+        "shape": "html-doctype",
+        "status": 200,
+        "validation_error": "DTD in API XML"
+      },
+      {
+        "attempt": 3,
+        "bytes": 34170,
+        "media_type": "text/html",
+        "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+        "shape": "html-doctype",
+        "status": 200,
+        "validation_error": "DTD in API XML"
+      },
+      {
+        "attempt": 4,
+        "bytes": 34170,
+        "media_type": "text/html",
+        "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+        "shape": "html-doctype",
+        "status": 200,
+        "validation_error": "DTD in API XML"
+      }
+    ],
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000116?asof=2017-04-01&response_format=xml"
+  },
+  {
+    "attempts": [
+      {
+        "attempt": 1,
+        "bytes": 34170,
+        "media_type": "text/html",
+        "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+        "shape": "html-doctype",
+        "status": 200,
+        "validation_error": "DTD in API XML"
+      },
+      {
+        "attempt": 2,
+        "bytes": 34170,
+        "media_type": "text/html",
+        "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+        "shape": "html-doctype",
+        "status": 200,
+        "validation_error": "DTD in API XML"
+      },
+      {
+        "attempt": 3,
+        "bytes": 34170,
+        "media_type": "text/html",
+        "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+        "shape": "html-doctype",
+        "status": 200,
+        "validation_error": "DTD in API XML"
+      },
+      {
+        "attempt": 4,
+        "bytes": 34170,
+        "media_type": "text/html",
+        "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+        "shape": "html-doctype",
+        "status": 200,
+        "validation_error": "DTD in API XML"
+      }
+    ],
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000116?response_format=xml&asof=2017-04-01"
+  }
+]

@@ -1,0 +1,1008 @@
+{
+  "baseline_sha256": "15d365a00c25522be9f80d90e99999e89543c03a6733f851c46a2f3af875ed54",
+  "cases": [
+    {
+      "asof": "2008-10-01",
+      "citation": {
+        "address": [
+          "4",
+          "",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+          },
+          {
+            "kind": "Article",
+            "number": "17",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[4]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十七年法律第五号）第四条",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2008-10-01",
+            "amendment_law_id": "419AC0000000058",
+            "amendment_law_num": "平成十九年法律第五十八号",
+            "amendment_promulgate_date": "2007-05-25",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十五年法律第百十号",
+            "law_revision_id": "325AC0000000110_20081001_419AC0000000058",
+            "law_title": "資産再評価法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 123,
+              "xml_article_elements": 156
+            }
+          },
+          "revision": "325AC0000000110_20081001_419AC0000000058",
+          "sha256": "8bbdf7fa8705cda4d7dab3418523c05e17d07c26ef33fc799d92598bc74ec0f9",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000110_20081001_419AC0000000058?response_format=xml"
+        },
+        "source_text": "企業合理化促進法（昭和二十七年法律第五号）第四条又は旧租税特別措置法（昭和二十一年法律第十五号）第五条の五から第五条の八まで若しくは第二十一条の規定の適用を受ける資産についてその取得の日以後再評価日の前日までの期間につき法人又は個人が行つた償却の額（法人税法又は所得税法の規定による所得の金額の計算上損金の額又は必要経費に算入された、又は算入されるべき償却額に限る。）の累計額がこれらの規定の適用がないものとして計算した場合における法人税法又は所得税法の規定による所得の金額の計算上損金の額又は必要経費に算入される償却額の限度額（以下「普通償却範囲額」という。）の累計額をこえる場合においては、当該資産の再評価額は、前三項の規定にかかわらず、これらの規定により算出した金額からそのこえる金額を控除した金額をこえることができない。",
+        "span": [
+          9,
+          24
+        ]
+      },
+      "disposition": "published-historical-deletion-with-traceable-source-lookback",
+      "limitation": "The 2008 effective-date query precedes the e-Gov as-of range. The source uses historical acquisition and depreciation facts. The precise historical version applicable to an asset and the intervening amendment chain remain unverified.",
+      "observed_absence": [
+        {
+          "main_provision_checked": true,
+          "revision": "327AC1000000005_20020401_414AC0000000014",
+          "status": "address-absent",
+          "target_sha256": "8a1053fd566862b10837b59ca5513e4a9c888b9bf6bc8ef4c2bbfc3eb90d4f3a",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/327AC1000000005_20020401_414AC0000000014?response_format=xml"
+        }
+      ],
+      "publications": [
+        {
+          "paragraphs": {
+            "CA00011": "第四条　主務大臣及び大蔵大臣は、政令の定めるところにより、試験研究者に対し、その行おうとする試験研究が企業の合理化を促進するため緊急を要するものであり、且つ、その取得し又は製作しようとする機械設備等が当該試験研究のために必要なものである旨の承認をすることができる。",
+            "CA00012": "２　試験研究者であつて所得税法（昭和二十二年法律第二十七号）第九条第一項第四号に規定する事業を営む個人が前項の規定による承認を受けた場合において、その承認を受けた日から一年以内に、その承認を受けた機械設備等を取得し又は製作してその承認を受けた試験研究（当該個人の営む当該事業と関連を有する試験研究に限る。）の用に供したときは、当該試験研究の用に供された日以後三年内の日を含む各年について、同号に規定する所得の計算上必要な経費に算入する当該機械設備等の減価償却費の額は、同法第十条第二項の規定にかかわらず、当該試験研究の用に供した日以後三年間で、且つ、当該試験研究の用に供している間に限り、当該機械設備等を取得し又は製作するために要した金額の百分の九十に相当する金額に当該各年のうちの当該期間の月数を乗じてこれを三十六で除して計算した金額とする。",
+            "CA00014": "４　試験研究者である法人が第一項の規定による承認を受けた場合において、その承認を受けた日から一年以内に、その承認を受けた機械設備等を取得し又は製作してその承認を受けた試験研究の用に供したときは、当該試験研究の用に供した日以後三年内の日を含む各事業年度について、当該事業年度の法人税法（昭和二十二年法律第二十八号）の規定による所得の計算上損金に算入する同法及び同法に基く命令の規定により計算される当該機械設備等の償却範囲額は、これらの規定にかかわらず、当該試験研究の用に供した日以後三年間で、且つ、当該試験研究の用に供している間に限り、当該機械設備等を取得し又は製作するために要した金額の百分の九十に相当する金額に当該事業年度の月数のうちの当該期間の月数を乗じてこれを三十六で除して計算した金額とする。"
+          },
+          "source": {
+            "archive": "ndl/house-enactments/3dd288f7a70ffff2e173bbc69a4cba2ab3603f3712cf617c7d7517422ac5acf8.html",
+            "bytes": 20746,
+            "page_title": "法律第五号（昭二七・三・一四）",
+            "sha256": "bc87327069db400e561a9d85caf0b7459a20135d9bac2c04098d7c4eded615f0",
+            "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520314005.htm"
+          }
+        },
+        {
+          "paragraphs": {
+            "DA00525": "３　新法第十二条の規定は、試験研究を行う個人が施行日以後に企業合理化促進法第四条の規定により承認を受けた機械設備等の減価償却額の計算について適用し、当該個人が同日前に当該承認を受けた機械設備等の減価償却額の計算については、なお従前の例による。",
+            "DA00555": "３　新法第四十四条の規定は、試験研究を行う法人が施行日以後に企業合理化促進法第四条の規定により承認を受けた機械設備等の償却範囲額の計算について適用し、当該法人が同日前に当該承認を受けた機械設備等の償却範囲額の計算については、なお従前の例による。",
+            "DA00605": "第二十四条　企業合理化促進法の一部を次のように改正する。",
+            "DA00606": "第四条第二項から第五項までを次のように改める。",
+            "DA00607": "２　前項の規定により承認を受けた者の当該承認を受けた機械設備等については、租税特別措置法（昭和三十二年法律第二十六号）の定めるところにより、特別償却を行うことができる。"
+          },
+          "source": {
+            "archive": "ndl/house-enactments/fb5a49394fbb446415006c461980100155118e124eeb2cef645ba8d2826c13b0.html",
+            "bytes": 168372,
+            "page_title": "法律第二十六号（昭三二・三・三一）",
+            "sha256": "497bf0163fe44fce66fec82c4881f0b5b4e2cf99443edd0796a2575f69c2622c",
+            "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02619570331026.htm"
+          }
+        },
+        {
+          "paragraphs": {
+            "DA00337": "第一条　この法律は、昭和三十九年四月一日から施行する。",
+            "DA00404": "第二十八条　企業合理化促進法（昭和二十七年法律第五号）の一部を次のように改正する。",
+            "DA00405": "第四条を次のように改める。",
+            "DA00406": "第四条　削除"
+          },
+          "source": {
+            "archive": "ndl/house-enactments/90c6cba54c013195e58eb3563a52665aebaf0e1624837715e6345bc82311e63b.html",
+            "bytes": 146663,
+            "page_title": "租税特別措置法の一部を改正する法律",
+            "sha256": "7025db70b37f44737d747c5762c13fe82840a7a8befecd56c867f02826914551",
+            "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04619640331024.htm"
+          }
+        },
+        {
+          "paragraphs": {
+            "DA00169": "第一条　この法律は、昭和五十一年四月一日から施行する。ただし、次の各号に掲げる規定は、当該各号に掲げる日から施行する。",
+            "DA00170": "一　第十三条の二第一項第三号及び第二項第一号、第四十五条の三第一項第三号及び第二項第一号、第六十六条第一項第五号並びに第六十六条の三第一項第四号の改正規定並びに同条第二項の改正規定中「中小漁業振興特別措置法第六条第三項」を改める部分並びに第八十一条の改正規定中中小漁業構造改善計画に係る部分　漁業再建整備特別措置法（昭和五十一年法律第　号）の施行の日",
+            "DA00171": "二　第十六条の二第一項の改正規定中「中小企業特恵対策臨時措置法（昭和四十六年法律第三十八号）第三条第一項」を改める部分及び同項第一号の改正規定、第五十一条の二第一項の改正規定中「当該認定等に係る中小企業特恵対策臨時措置法第三条第一項」を改める部分及び同項第一号の改正規定、第六十六条第一項及び第六十六条の三第一項の改正規定中一号を加える部分並びに同条第二項の改正規定中「、中小企業事業転換対策臨時措置法第七条第二項」を加える部分　中小企業事業転換対策臨時措置法（昭和五十一年法律第　号）の施行の日",
+            "DA00172": "三　第二章第三節に一条を加える改正規定　賃金の支払の確保等に関する法律（昭和五十一年法律第　号）附則第一条ただし書に規定する日",
+            "DA00173": "四　第九十条の四及び第九十条の五の改正規定　昭和五十一年五月一日",
+            "DA00297": "第二十四条　企業合理化促進法（昭和二十七年法律第五号）の一部を次のように改正する。",
+            "DA00298": "第四条及び第五条を次のように改める。",
+            "DA00299": "第四条及び第五条　削除"
+          },
+          "source": {
+            "archive": "ndl/house-enactments/401804fd30ddeee3b54fb0ca080cbc7b3907633c65030c43d1f20c6d0fbb4337.html",
+            "bytes": 114585,
+            "page_title": "法律第五号（昭五一・三・三一）",
+            "sha256": "0f6e4468d97349bba0de97c72fc3cee374de987049b86f8eff8cf187061e1e07",
+            "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/07719760331005.htm"
+          }
+        }
+      ],
+      "target_law": "327AC1000000005"
+    },
+    {
+      "adjacent_date_target": {
+        "asof": "2017-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2016-04-01",
+          "amendment_law_id": "426AC0000000042",
+          "amendment_law_num": "平成二十六年法律第四十二号",
+          "amendment_promulgate_date": "2014-05-30",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "明治三十二年法律第四十八号",
+          "law_revision_id": "132AC0000000048_20160401_426AC0000000042",
+          "law_title": "商法",
+          "main_provision": {
+            "direct_children": [
+              "Part",
+              "Part",
+              "Part"
+            ],
+            "present": true,
+            "structural_units": 317,
+            "xml_article_elements": 491
+          }
+        },
+        "revision": "132AC0000000048_20160401_426AC0000000042",
+        "sha256": "83d8da010462f1aa911763caf5ab8eabda1aedb5e856fa459176b344f3cfbddb",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/132AC0000000048?asof=2017-04-01&response_format=xml"
+      },
+      "asof": "2016-08-29",
+      "citation": {
+        "address": [
+          "53",
+          "",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "6",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "27",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Article[3]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Article[3]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Article[3]/Paragraph[1]/Item[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "quote": "明治三十二年法律第四十八号）第五十三条",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2016-08-29",
+            "amendment_law_id": "428M60000200053",
+            "amendment_law_num": "平成二十八年農林水産省令第五十三号",
+            "amendment_promulgate_date": "2016-08-29",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十五年農林省令第九十五号",
+            "law_revision_id": "325M50010000095_20160829_428M60000200053",
+            "law_title": "漁船法施行規則",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 49,
+              "xml_article_elements": 59
+            }
+          },
+          "revision": "325M50010000095_20160829_428M60000200053",
+          "sha256": "c4c6090eddc377e07ba0c98e2082e1bd7c6097edc4e096fa8aec40e480a204c4",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325M50010000095_20160829_428M60000200053?response_format=xml"
+        },
+        "source_text": "一般社団法人、商法（明治三十二年法律第四十八号）第五十三条の合名会社及び合資会社並びに有限会社法（昭和十三年法律第七十四号）第一条第一項の有限会社",
+        "span": [
+          10,
+          29
+        ]
+      },
+      "commencement_witness": {
+        "date": "2006-05-01",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2006-05-01",
+            "amendment_law_id": "418CO0000000181",
+            "amendment_law_num": "平成十八年政令第百八十一号",
+            "amendment_promulgate_date": "2006-04-26",
+            "current_revision_status": "CurrentEnforced",
+            "law_number": "平成十七年政令第二百一号",
+            "law_revision_id": "417CO0000000201_20060501_418CO0000000181",
+            "law_title": "高速道路株式会社法施行令",
+            "main_provision": {
+              "direct_children": [
+                "Article",
+                "Article",
+                "Article"
+              ],
+              "present": true,
+              "structural_units": 3,
+              "xml_article_elements": 4
+            }
+          },
+          "revision": "417CO0000000201_20060501_418CO0000000181",
+          "sha256": "1a4381acb2e215a6399c7a02de19c3829da0128ef73db750f11de646c1cbdbe5",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/417CO0000000201_20060501_418CO0000000181?response_format=xml"
+        },
+        "text": "この政令は、会社法の施行の日（平成十八年五月一日）から施行する。"
+      },
+      "disposition": "published-deletion-with-persisting-organizational-citation-candidate",
+      "later_source": {
+        "context": {
+          "first": "一般社団法人、商法（明治三十二年法律第四十八号）第五十三条の合名会社及び合資会社並びに有限会社法（昭和十三年法律第七十四号）第一条第一項の有限会社",
+          "first_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[1]/Sentence[1]",
+          "second": "社員",
+          "second_ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "6",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]"
+            },
+            {
+              "kind": "Section",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "27",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Article[3]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Article[3]/Paragraph[1]"
+            },
+            {
+              "kind": "Item",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Article[3]/Paragraph[1]/Item[1]"
+            },
+            {
+              "kind": "Sentence",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]"
+            }
+          ],
+          "second_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]"
+        },
+        "member": "325M50010000095_20201221_502M60000200083/325M50010000095_20201221_502M60000200083.xml",
+        "revision": "325M50010000095_20201221_502M60000200083",
+        "sha256": "47d569c6e0c9f0156af8998c87ac1cca1e9abfe4ef6ffe6ccbe4ca3fa4c20505"
+      },
+      "limitation": "The 2016 citation date precedes the e-Gov as-of range. The legacy entity transition in the reform and the current legal effect of the unchanged source provision require legal review.",
+      "observed_absence": [
+        {
+          "main_provision_checked": true,
+          "revision": "132AC0000000048_20160401_426AC0000000042",
+          "status": "address-absent",
+          "target_sha256": "83d8da010462f1aa911763caf5ab8eabda1aedb5e856fa459176b344f3cfbddb",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/132AC0000000048_20160401_426AC0000000042?response_format=xml"
+        }
+      ],
+      "original_source_context": {
+        "first": "一般社団法人、商法（明治三十二年法律第四十八号）第五十三条の合名会社及び合資会社並びに有限会社法（昭和十三年法律第七十四号）第一条第一項の有限会社",
+        "first_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "second": "社員",
+        "second_ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "6",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "27",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Article[3]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Article[3]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Article[3]/Paragraph[1]/Item[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]"
+          }
+        ],
+        "second_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]"
+      },
+      "publication": {
+        "paragraphs": {
+          "CA00005": "第一条　次に掲げる法律は、廃止する。",
+          "CA00008": "三　有限会社法（昭和十三年法律第七十四号）",
+          "CA00017": "第二条　前条第三号の規定による廃止前の有限会社法（以下「旧有限会社法」という。）の規定による有限会社であってこの法律の施行の際現に存するもの（以下「旧有限会社」という。）は、この法律の施行の日（以下「施行日」という。）以後は、この節の定めるところにより、会社法（平成十七年法律第八十六号）の規定による株式会社として存続するものとする。",
+          "CA00199": "第六十四条　商法の一部を次のように改正する。",
+          "CA00348": "第三十三条から第五百条まで　削除",
+          "DA19686": "この法律は、会社法の施行の日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+        },
+        "source": {
+          "archive": "ndl/house-enactments/336a33c2c738f3df8b4b07d820b250fa52843c8f34fc162371597ca690a696b3.html",
+          "bytes": 4433233,
+          "page_title": "会社法の施行に伴う関係法律の整備等に関する法律",
+          "sha256": "1418e20943c72fe9b1965319cb980cdd7097466b7e50c0e1c6334ef59289382b",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm"
+        }
+      },
+      "target_law": "132AC0000000048"
+    },
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "11",
+          "1",
+          "8"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "7",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]"
+          },
+          {
+            "kind": "Article",
+            "number": "17",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[3]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[3]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "6",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[3]/Paragraph[1]/Item[6]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[3]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[3]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和三十三年法律第百十六号）第十一条第一項第八号",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429AC0000000005",
+            "amendment_law_num": "平成二十九年法律第五号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十六年法律第百八十八号",
+            "law_revision_id": "336AC0000000188_20170401_429AC0000000005",
+            "law_title": "公立高等学校の適正配置及び教職員定数の標準等に関する法律",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 24,
+              "xml_article_elements": 44
+            }
+          },
+          "revision": "336AC0000000188_20170401_429AC0000000005",
+          "sha256": "fe8d9c3d814c93017f30a595dd9f6c7ccf2adf26fe3d540808fa14ea1940fcac",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/336AC0000000188_20170401_429AC0000000005?response_format=xml"
+        },
+        "source_text": "次の表の上欄に掲げる寄宿する特別支援学校の児童及び生徒の数の区分ごとの寄宿舎を置く特別支援学校の数に当該区分に応ずる同表の下欄に掲げる数を乗じて得た数の合計数から公立義務教育諸学校の学級編制及び教職員定数の標準に関する法律（昭和三十三年法律第百十六号）第十一条第一項第八号に定めるところにより算定した数を減じて得た数",
+        "span": [
+          112,
+          136
+        ]
+      },
+      "date_query_diagnostics": [
+        {
+          "attempts": [
+            {
+              "attempt": 1,
+              "bytes": 34170,
+              "media_type": "text/html",
+              "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+              "shape": "html-doctype",
+              "status": 200,
+              "validation_error": "DTD in API XML"
+            },
+            {
+              "attempt": 2,
+              "bytes": 34170,
+              "media_type": "text/html",
+              "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+              "shape": "html-doctype",
+              "status": 200,
+              "validation_error": "DTD in API XML"
+            },
+            {
+              "attempt": 3,
+              "bytes": 34170,
+              "media_type": "text/html",
+              "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+              "shape": "html-doctype",
+              "status": 200,
+              "validation_error": "DTD in API XML"
+            },
+            {
+              "attempt": 4,
+              "bytes": 34170,
+              "media_type": "text/html",
+              "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+              "shape": "html-doctype",
+              "status": 200,
+              "validation_error": "DTD in API XML"
+            }
+          ],
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000116?asof=2017-04-01&response_format=xml"
+        },
+        {
+          "attempts": [
+            {
+              "attempt": 1,
+              "bytes": 34170,
+              "media_type": "text/html",
+              "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+              "shape": "html-doctype",
+              "status": 200,
+              "validation_error": "DTD in API XML"
+            },
+            {
+              "attempt": 2,
+              "bytes": 34170,
+              "media_type": "text/html",
+              "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+              "shape": "html-doctype",
+              "status": 200,
+              "validation_error": "DTD in API XML"
+            },
+            {
+              "attempt": 3,
+              "bytes": 34170,
+              "media_type": "text/html",
+              "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+              "shape": "html-doctype",
+              "status": 200,
+              "validation_error": "DTD in API XML"
+            },
+            {
+              "attempt": 4,
+              "bytes": 34170,
+              "media_type": "text/html",
+              "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+              "shape": "html-doctype",
+              "status": 200,
+              "validation_error": "DTD in API XML"
+            }
+          ],
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000116?response_format=xml&asof=2017-04-01"
+        }
+      ],
+      "date_query_diagnostics_sha256": "b5669809bf6b1df4504dae95207c41d94b8a387aa431f6954bb6db69de74be3a",
+      "date_selected_target": {
+        "asof": "2017-04-01",
+        "ordered_tree_comparison": {
+          "json_whitespace_only_nodes": 2,
+          "tree_sha256": "3a4da7a6842765a5ef18adafe1e19edc41683bf5c303552afd726590826ea9fb"
+        },
+        "responses": {
+          "education-after": {
+            "archive": "api/national-first-spread-absence/education-after-raw",
+            "http_status": 200,
+            "representation": "json",
+            "revision": "333AC0000000116_20170401_429AC0000000005",
+            "sha256": "dafb6313b6f41aa47f4656d158cb27bbe8d5f2594aa5e2499b52132e1646446f",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000116?asof=2017-04-02&response_format=json"
+          },
+          "education-asof": {
+            "archive": "api/national-first-spread-absence/education-asof-raw",
+            "http_status": 200,
+            "representation": "json",
+            "revision": "333AC0000000116_20170401_429AC0000000005",
+            "sha256": "dafb6313b6f41aa47f4656d158cb27bbe8d5f2594aa5e2499b52132e1646446f",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000116?asof=2017-04-01&response_format=json"
+          },
+          "education-asof-xml": {
+            "archive": "api/national-first-spread-absence/education-asof-xml-raw",
+            "http_status": 200,
+            "representation": "xml",
+            "revision": "333AC0000000116_20170401_429AC0000000005",
+            "sha256": "24a65ccd8033c0a8f3a4877ac522426008db54e61a8913281de5999581ea3835",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000116?asof=2017-04-01&response_format=xml"
+          },
+          "education-asof-xml-alternate": {
+            "archive": "api/national-first-spread-absence/education-asof-xml-alternate-raw",
+            "http_status": 200,
+            "representation": "xml",
+            "revision": "333AC0000000116_20170401_429AC0000000005",
+            "sha256": "24a65ccd8033c0a8f3a4877ac522426008db54e61a8913281de5999581ea3835",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000116?response_format=xml&asof=2017-04-01"
+          },
+          "education-exact-json": {
+            "archive": "api/national-first-spread-absence/education-exact-json-raw",
+            "http_status": 200,
+            "representation": "json",
+            "revision": "333AC0000000116_20170401_429AC0000000005",
+            "sha256": "dafb6313b6f41aa47f4656d158cb27bbe8d5f2594aa5e2499b52132e1646446f",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000116_20170401_429AC0000000005?response_format=json"
+          },
+          "education-exact-xml": {
+            "archive": "api/national-first-spread-absence/education-exact-xml-raw",
+            "http_status": 200,
+            "representation": "xml",
+            "revision": "333AC0000000116_20170401_429AC0000000005",
+            "sha256": "24a65ccd8033c0a8f3a4877ac522426008db54e61a8913281de5999581ea3835",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000116_20170401_429AC0000000005?response_format=xml"
+          }
+        },
+        "revision": "333AC0000000116_20170401_429AC0000000005",
+        "target_witness": {
+          "address": [
+            "11",
+            "1",
+            "8"
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]/Paragraph[1]"
+            },
+            {
+              "kind": "Item",
+              "number": "8",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]/Paragraph[1]/Item[8]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]/Paragraph[1]/Item[8]/ItemSentence[1]/Sentence[1]",
+              "text": "次の表の上欄に掲げる寄宿する小学部及び中学部の児童及び生徒の数の区分ごとの寄宿舎を置く特別支援学校の数に当該区分に応ずる同表の下欄に掲げる数を乗じて得た数の合計数"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]/Paragraph[1]/Item[8]"
+        }
+      },
+      "disposition": "published-same-day-renumbering-confirmed-in-date-selected-xml-and-json",
+      "later_bulk_item": {
+        "member": "333AC0000000116_20260401_508AC0000000007/333AC0000000116_20260401_508AC0000000007.xml",
+        "revision": "333AC0000000116_20260401_508AC0000000007",
+        "sha256": "fe7d3846c83d9e8c56fa44460cb2c8910a2a2a1d5ed544436632e6641d7a1f98",
+        "witness": {
+          "address": [
+            "11",
+            "1",
+            "8"
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]/Paragraph[1]"
+            },
+            {
+              "kind": "Item",
+              "number": "8",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]/Paragraph[1]/Item[8]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]/Paragraph[1]/Item[8]/ItemSentence[1]/Sentence[1]",
+              "text": "次の表の上欄に掲げる寄宿する小学部及び中学部の児童及び生徒の数の区分ごとの寄宿舎を置く特別支援学校の数に当該区分に応ずる同表の下欄に掲げる数を乗じて得た数の合計数"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]/Paragraph[1]/Item[8]"
+        }
+      },
+      "limitation": "The prior XML requests returned HTML and are retained. Subsequent XML and JSON requests independently selected the same revision. Individual applicability remains unverified.",
+      "observed_absence": [
+        {
+          "main_provision_checked": true,
+          "revision": "333AC0000000116_20170401_426AC0000000051",
+          "status": "address-absent",
+          "target_sha256": "68b534bae2f60cd6d67096c97de73dfe5a0cb3b72eec56373f53755d57d0ddb7",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/333AC0000000116_20170401_426AC0000000051?response_format=xml"
+        }
+      ],
+      "pre_renumbering_item": {
+        "address": [
+          "11",
+          "1",
+          "6"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "11",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "6",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]/Paragraph[1]/Item[6]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
+            "text": "次の表の上欄に掲げる寄宿する小学部及び中学部の児童及び生徒の数の区分ごとの寄宿舎を置く特別支援学校の数に当該区分に応ずる同表の下欄に掲げる数を乗じて得た数の合計数"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]/Paragraph[1]/Item[6]"
+      },
+      "previously_unavailable_candidate": "333AC0000000116_20170401_429AC0000000005",
+      "publication": {
+        "paragraphs": {
+          "CA00004": "第三条第二項の表小学校（義務教育学校の前期課程を含む。）の項中「特別支援学級」の下に「（以下この表及び第七条第一項第五号において単に「特別支援学級」という。）」を加え、同表中学校（義務教育学校の後期課程及び中等教育学校の前期課程を含む。）の項中「学校教育法第八十一条第二項及び第三項に規定する」を削る。",
+          "CA00011": "第十一条第一項中第六号を第八号とし、第五号を第七号とし、第四号の次に次の二号を加える。",
+          "CA00012": "五　小学部及び中学部において日本語を理解し、使用する能力に応じた特別の指導であつて政令で定めるものが行われている児童及び生徒の数に十八分の一を乗じて得た数",
+          "CA00013": "六　小学部及び中学部の教諭、助教諭及び講師のうち初任者研修を受ける者の数に六分の一を乗じて得た数",
+          "DA00064": "第一条　この法律は、平成二十九年四月一日から施行する。",
+          "DA00074": "第六条　公立高等学校の適正配置及び教職員定数の標準等に関する法律（昭和三十六年法律第百八十八号）の一部を次のように改正する。",
+          "DA00075": "第十七条第六号中「第十一条第一項第六号」を「第十一条第一項第八号」に改める。"
+        },
+        "source": {
+          "archive": "ndl/house-enactments/be03a071973e51dee0a16c33e02bba5445770f58c74912eb491a96d44bc282d8.html",
+          "bytes": 23066,
+          "page_title": "義務教育諸学校等の体制の充実及び運営の改善を図るための公立義務教育諸学校の学級編制及び教職員定数の標準に関する法律等の一部を改正する法律",
+          "sha256": "0bdf380a68ec3019ccce0089459cb0d643995b3cb797ae6a005a9ba57b389a64",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19320170331005.htm"
+        }
+      },
+      "target_law": "333AC0000000116"
+    },
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "59",
+          "3",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "6_3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[2]"
+          },
+          {
+            "kind": "Item",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[2]/Item[2]"
+          },
+          {
+            "kind": "Subitem1",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[2]/Item[2]/Subitem1[3]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[2]/Item[2]/Subitem1[3]/Subitem1Sentence[1]/Column[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[2]/Item[2]/Subitem1[3]/Subitem1Sentence[1]/Column[1]/Sentence[1]",
+        "quote": "昭和二十二年法律第五十号）第五十九条第三項",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429CO0000000096",
+            "amendment_law_num": "平成二十九年政令第九十六号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十六年政令第四百五号",
+            "law_revision_id": "336CO0000000405_20170401_429CO0000000096",
+            "law_title": "児童扶養手当法施行令",
+            "main_provision": {
+              "direct_children": [
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article"
+              ],
+              "present": true,
+              "structural_units": 17,
+              "xml_article_elements": 56
+            }
+          },
+          "revision": "336CO0000000405_20170401_429CO0000000096",
+          "sha256": "9c280eb372233c3a97137589005431061f718d5554cc1a6c26b47c90fe5919e8",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/336CO0000000405_20170401_429CO0000000096?response_format=xml"
+        },
+        "source_text": "労働者災害補償保険法（昭和二十二年法律第五十号）第五十九条第三項",
+        "span": [
+          11,
+          32
+        ]
+      },
+      "date_selected": {
+        "asof": "2017-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2016-04-01",
+          "amendment_law_id": "427AC0000000017",
+          "amendment_law_num": "平成二十七年法律第十七号",
+          "amendment_promulgate_date": "2015-05-07",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第五十号",
+          "law_revision_id": "322AC0000000050_20160401_427AC0000000017",
+          "law_title": "労働者災害補償保険法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 89,
+            "xml_article_elements": 284
+          }
+        },
+        "revision": "322AC0000000050_20160401_427AC0000000017",
+        "sha256": "1dc5d179fbc7617532719f4346d7dfdb65ed58c3767f0886e3c0abde8ce4e445",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000050?asof=2017-04-01&response_format=xml"
+      },
+      "disposition": "main-only-absence-original-supplement-has-cited-benefit",
+      "limitation": "The original supplementary extract supports the structurally scoped reading. Individual applicability remains unverified.",
+      "observed_absence": [
+        {
+          "main_provision_checked": true,
+          "revision": "322AC0000000050_20160401_426AC0000000042",
+          "status": "address-absent",
+          "target_sha256": "ff66acd5096d6d49da4300a4abec1af161a7739ec317d749fe86ffe2a3043394",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000050_20160401_426AC0000000042?response_format=xml"
+        },
+        {
+          "main_provision_checked": true,
+          "revision": "322AC0000000050_20160401_426AC0000000069",
+          "status": "address-absent",
+          "target_sha256": "8241f0a10832eed53956905e304e806143c6a9a93e9c5940df8f73a09e49bf70",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000050_20160401_426AC0000000069?response_format=xml"
+        },
+        {
+          "main_provision_checked": true,
+          "revision": "322AC0000000050_20160401_427AC0000000017",
+          "status": "address-absent",
+          "target_sha256": "1dc5d179fbc7617532719f4346d7dfdb65ed58c3767f0886e3c0abde8ce4e445",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000050_20160401_427AC0000000017?response_format=xml"
+        }
+      ],
+      "source_columns": {
+        "first": "労働者災害補償保険法（昭和二十二年法律第五十号）第五十九条第三項",
+        "first_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[2]/Item[2]/Subitem1[3]/Subitem1Sentence[1]/Column[1]/Sentence[1]",
+        "second": "同項に規定する障害補償年金",
+        "second_ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "6_3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[2]"
+          },
+          {
+            "kind": "Item",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[2]/Item[2]"
+          },
+          {
+            "kind": "Subitem1",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[2]/Item[2]/Subitem1[3]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[2]/Item[2]/Subitem1[3]/Subitem1Sentence[1]/Column[2]/Sentence[1]"
+          }
+        ],
+        "second_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[2]/Item[2]/Subitem1[3]/Subitem1Sentence[1]/Column[2]/Sentence[1]"
+      },
+      "supplementary_witnesses": [
+        {
+          "amending_law_number": null,
+          "extract": true,
+          "original_label": "附　則",
+          "original_supplement": "/Law[1]/LawBody[1]/SupplProvision[1]",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[4]/Paragraph[3]",
+          "revision": "322AC0000000050_20160401_426AC0000000042",
+          "sentence_path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[4]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+          "text": "障害補償年金前払一時金が支給される場合には、当該労働者の障害に係る障害補償年金は、各月に支給されるべき額の合計額が厚生労働省令で定める算定方法に従い当該障害補償年金前払一時金の額に達するまでの間、その支給を停止する。"
+        },
+        {
+          "amending_law_number": null,
+          "extract": true,
+          "original_label": "附　則",
+          "original_supplement": "/Law[1]/LawBody[1]/SupplProvision[1]",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[4]/Paragraph[3]",
+          "revision": "322AC0000000050_20160401_426AC0000000069",
+          "sentence_path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[4]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+          "text": "障害補償年金前払一時金が支給される場合には、当該労働者の障害に係る障害補償年金は、各月に支給されるべき額の合計額が厚生労働省令で定める算定方法に従い当該障害補償年金前払一時金の額に達するまでの間、その支給を停止する。"
+        },
+        {
+          "amending_law_number": null,
+          "extract": true,
+          "original_label": "附　則",
+          "original_supplement": "/Law[1]/LawBody[1]/SupplProvision[1]",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[4]/Paragraph[3]",
+          "revision": "322AC0000000050_20160401_427AC0000000017",
+          "sentence_path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[4]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+          "text": "障害補償年金前払一時金が支給される場合には、当該労働者の障害に係る障害補償年金は、各月に支給されるべき額の合計額が厚生労働省令で定める算定方法に従い当該障害補償年金前払一時金の額に達するまでの間、その支給を停止する。"
+        }
+      ],
+      "target_law": "322AC0000000050"
+    }
+  ],
+  "legal_applicability": "unverified",
+  "positive_legal_defects": 0,
+  "reviewed_pairs": 6,
+  "reviewed_sites": 4
+}

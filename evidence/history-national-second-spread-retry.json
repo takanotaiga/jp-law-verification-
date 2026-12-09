@@ -1,0 +1,759 @@
+[
+  {
+    "error": "DTD in API XML",
+    "history_sha256": "84e5e94283aba949e447f350e0117b09a733dc87768034fc60ca3e7aa1e7cd0e",
+    "rejected_responses": [
+      {
+        "attempt": 1,
+        "bytes": 34170,
+        "media_type": "text/html",
+        "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+        "shape": "html-doctype",
+        "status": 200,
+        "validation_error": "DTD in API XML"
+      },
+      {
+        "attempt": 2,
+        "bytes": 34170,
+        "media_type": "text/html",
+        "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+        "shape": "html-doctype",
+        "status": 200,
+        "validation_error": "DTD in API XML"
+      },
+      {
+        "attempt": 3,
+        "bytes": 34170,
+        "media_type": "text/html",
+        "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+        "shape": "html-doctype",
+        "status": 200,
+        "validation_error": "DTD in API XML"
+      },
+      {
+        "attempt": 4,
+        "bytes": 34170,
+        "media_type": "text/html",
+        "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+        "shape": "html-doctype",
+        "status": 200,
+        "validation_error": "DTD in API XML"
+      }
+    ],
+    "revision": "354M50000002038_20130712_425M60000002047",
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/354M50000002038_20130712_425M60000002047?response_format=xml"
+  },
+  {
+    "bytes": 102695,
+    "history_sha256": "b4ff2c5531a1dbd590fdd4e7bfa321eca3e9973c5ac64ed8cab8e133c5f35a3d",
+    "rejected_responses": [
+      {
+        "attempt": 1,
+        "bytes": 34170,
+        "media_type": "text/html",
+        "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+        "shape": "html-doctype",
+        "status": 200,
+        "validation_error": "DTD in API XML"
+      },
+      {
+        "attempt": 2,
+        "bytes": 34170,
+        "media_type": "text/html",
+        "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+        "shape": "html-doctype",
+        "status": 200,
+        "validation_error": "DTD in API XML"
+      }
+    ],
+    "revision": "354M50000010053_20120709_424M60000010027",
+    "sha256": "8780097e756fa2a9a05a7cfa1d0aec8d37223bfb235f12ce97f677cf249416f1",
+    "storage": "api/historical-text/354M50000010053_20120709_424M60000010027.xml.gz",
+    "stored_bytes": 13628,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/354M50000010053_20120709_424M60000010027?response_format=xml"
+  },
+  {
+    "bytes": 7437,
+    "history_sha256": "89f578470483e53d8582f2ce28051e5aafab85de9fcbb15ff80527489c8e7911",
+    "revision": "354M50000100049_20170401_429M60000100013",
+    "sha256": "742bb1e375d6f23387f2a079949bdb099a523c5df46c9309fe9433eb5ecfae15",
+    "storage": "api/historical-text/354M50000100049_20170401_429M60000100013.xml.gz",
+    "stored_bytes": 1735,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/354M50000100049_20170401_429M60000100013?response_format=xml"
+  },
+  {
+    "bytes": 52634,
+    "history_sha256": "942f76b4183795e417c11674aefe19a9c7f935b7363c331e00804e7a5967f4e0",
+    "revision": "354M50000200009_20070930_419M60000200077",
+    "sha256": "12b1bb0f482903c58884849650dae980195a33333e745a22a629a6a2c3215bbd",
+    "storage": "api/historical-text/354M50000200009_20070930_419M60000200077.xml.gz",
+    "stored_bytes": 5866,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/354M50000200009_20070930_419M60000200077?response_format=xml"
+  },
+  {
+    "bytes": 21346,
+    "history_sha256": "b1bd42f8689b74cb698e8624f3e6520a8d14cb7864ced3ffc3db091449a3d629",
+    "revision": "354M50000200022_20090206_421M60000200004",
+    "sha256": "eba4ad07b1c8f2b981b61a91ea5cd29498b3988387be871048eb20f6d32a1072",
+    "storage": "api/historical-text/354M50000200022_20090206_421M60000200004.xml.gz",
+    "stored_bytes": 3384,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/354M50000200022_20090206_421M60000200004?response_format=xml"
+  },
+  {
+    "bytes": 8929,
+    "history_sha256": "ee04049ff9b55f2ad233bfe7e42a1b1406312b65abd7bb6167c34671a783e4c4",
+    "revision": "354M50000200054_20170401_428M60000200076",
+    "sha256": "c637ef781c7653c6350cd4c5a8ac41d41988d212b4ed87011b418f22110412f6",
+    "storage": "api/historical-text/354M50000200054_20170401_428M60000200076.xml.gz",
+    "stored_bytes": 1867,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/354M50000200054_20170401_428M60000200076?response_format=xml"
+  },
+  {
+    "bytes": 257657,
+    "history_sha256": "6337005b01c3af2236366da4604f032d1d079721a7f897655cea437c131f2944",
+    "revision": "354M50000400074_20170401_429M60000400029",
+    "sha256": "b83bb3c95d20324bd684e6a52e032d11ed8124154faed749aa3dbd4afb1bfeb3",
+    "storage": "api/historical-text/354M50000400074_20170401_429M60000400029.xml.gz",
+    "stored_bytes": 27449,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/354M50000400074_20170401_429M60000400029?response_format=xml"
+  },
+  {
+    "bytes": 128756,
+    "history_sha256": "b8de801fc12600f7f16686bc8d45524ca50e341eeb2a1dd33c77097e349eec7a",
+    "revision": "354M50000400077_20170401_429M60000400015",
+    "sha256": "fbcd0af6766fd6ad7d145e8eeba6022436a812c566613ddb046ff44abb7afcd6",
+    "storage": "api/historical-text/354M50000400077_20170401_429M60000400015.xml.gz",
+    "stored_bytes": 15068,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/354M50000400077_20170401_429M60000400015?response_format=xml"
+  },
+  {
+    "bytes": 25160,
+    "history_sha256": "91ce17d5d0b6a9a85539f64596fda5ba32b2cf794a10979b95bbe525ced2d6a7",
+    "revision": "354M50000C00003_20170401_429M60000C00001",
+    "sha256": "120d5b59103e52cf6a16a1fc8a38661fd5ce3da4423cbc8825a39a070ade70d7",
+    "storage": "api/historical-text/354M50000C00003_20170401_429M60000C00001.xml.gz",
+    "stored_bytes": 3641,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/354M50000C00003_20170401_429M60000C00001?response_format=xml"
+  },
+  {
+    "bytes": 24532,
+    "history_sha256": "3c20d9eb71a983b9c4ee52af7df59bf18fd1b264aa63f0b59ba8cd3afac756ac",
+    "revision": "354M50400000001_19940624_406M50400000019",
+    "sha256": "817d6d8d6c427352d144fee7c8836660d177a23f69898dc3f698678324a542e1",
+    "storage": "api/historical-text/354M50400000001_19940624_406M50400000019.xml.gz",
+    "stored_bytes": 4525,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/354M50400000001_19940624_406M50400000019?response_format=xml"
+  },
+  {
+    "bytes": 23815,
+    "history_sha256": "079f6096109bbf007944851b464408d2c80b81a4ed6d567fe161f3008dd77eee",
+    "revision": "354M50400000005_20130401_425M60400000005",
+    "sha256": "97dffe85b4062e29c4ec6291000d5539729911820d3579bc883c2c33dfbe5f3f",
+    "storage": "api/historical-text/354M50400000005_20130401_425M60400000005.xml.gz",
+    "stored_bytes": 2936,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/354M50400000005_20130401_425M60400000005?response_format=xml"
+  },
+  {
+    "bytes": 24169,
+    "history_sha256": "256862ea5cf17438d3155c8a2b96f56bbbe176aef03163da82e7c0608fe52440",
+    "revision": "354M50400000006_20040401_416M60400000007",
+    "sha256": "58b92ec66f6393dd386f2d1af388a1dca0537527046d0b3b2375f65567e6ad36",
+    "storage": "api/historical-text/354M50400000006_20040401_416M60400000007.xml.gz",
+    "stored_bytes": 3694,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/354M50400000006_20040401_416M60400000007?response_format=xml"
+  },
+  {
+    "bytes": 66177,
+    "history_sha256": "a9a15feb783a727a5408d19dd39b21e5aced438f8b4b1c5565ebd9dc0e2ddb2c",
+    "revision": "355AC0000000036_20160401_426AC0000000042",
+    "sha256": "15e52fc776c39e37e13aae1ed1f9bfe749031afb610506ae566e2fe644b3af71",
+    "storage": "api/historical-text/355AC0000000036_20160401_426AC0000000042.xml.gz",
+    "stored_bytes": 10524,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/355AC0000000036_20160401_426AC0000000042?response_format=xml"
+  },
+  {
+    "bytes": 97300,
+    "history_sha256": "742aaa032fd3953ee8b0f08c685abf0d74c08ed139584ac7a15ef222fde9fd73",
+    "revision": "355AC0000000071_20150401_426AC0000000067",
+    "sha256": "8003ad86254858990a8ac5cc17fc7c122e26cf13f2e138347dc0506b1e8816c6",
+    "storage": "api/historical-text/355AC0000000071_20150401_426AC0000000067.xml.gz",
+    "stored_bytes": 11865,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/355AC0000000071_20150401_426AC0000000067?response_format=xml"
+  },
+  {
+    "bytes": 21291,
+    "history_sha256": "be5fb48cb49eba7c58d09d7f8db50a75fb7e9c1c32747edbb7c899d2706292f6",
+    "revision": "355AC0000000091_20160401_428AC0000000021",
+    "sha256": "429104af4b5fa79e1e9c1ef19e0148d14a7507283fe5d16f49ef47ff50d01a67",
+    "storage": "api/historical-text/355AC0000000091_20160401_428AC0000000021.xml.gz",
+    "stored_bytes": 3902,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/355AC0000000091_20160401_428AC0000000021?response_format=xml"
+  },
+  {
+    "bytes": 82771,
+    "history_sha256": "72d514f4eac732c21f9da6f45340d0c6ebd91545a18cbef06f27be82a3bcb937",
+    "revision": "355CO0000000098_20150807_427CO0000000287",
+    "sha256": "8ca9df5f458cd876524693712acce6e9cfc5385f37f7e9914bdc01cdd267dfd4",
+    "storage": "api/historical-text/355CO0000000098_20150807_427CO0000000287.xml.gz",
+    "stored_bytes": 9790,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/355CO0000000098_20150807_427CO0000000287?response_format=xml"
+  },
+  {
+    "bytes": 71851,
+    "history_sha256": "25f9ad8a0c8bb87297fc76752a7110d76799b92886461ebd1c85b196f5a16a0d",
+    "revision": "355CO0000000156_20170401_429CO0000000089",
+    "sha256": "b4d1a4aa8deae606336411f74940361be26582cf8ca74db419b07d6bd4f5b5bb",
+    "storage": "api/historical-text/355CO0000000156_20170401_429CO0000000089.xml.gz",
+    "stored_bytes": 7725,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/355CO0000000156_20170401_429CO0000000089?response_format=xml"
+  },
+  {
+    "bytes": 10959,
+    "history_sha256": "c41cc694d20b42062a2c6c5718bc52fea99430d6c87f7d82e3804f0be9583849",
+    "revision": "355CO0000000174_20140625_426CO0000000225",
+    "sha256": "c1071ccb69556e60a39c2201c0b049dc76677fd97943e2702c18aaaa97a5ae2b",
+    "storage": "api/historical-text/355CO0000000174_20140625_426CO0000000225.xml.gz",
+    "stored_bytes": 2630,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/355CO0000000174_20140625_426CO0000000225?response_format=xml"
+  },
+  {
+    "bytes": 91510,
+    "history_sha256": "fa367255d41506d7a494294b3f3f714672678d9ef9da5bffda43bdf6efb2bd59",
+    "revision": "403M50400000008_20170401_429M60400000002",
+    "sha256": "07fcca63069f5ac07e5a5ba9be16091f5ae5575c1f0fde288c41c2c6f31d7a81",
+    "storage": "api/historical-text/403M50400000008_20170401_429M60400000002.xml.gz",
+    "stored_bytes": 10245,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/403M50400000008_20170401_429M60400000002?response_format=xml"
+  },
+  {
+    "bytes": 20984,
+    "history_sha256": "b7cfe13e10145e91eeb067aff3efe8b007a38781ad324537cc9e6b97309867a8",
+    "revision": "403RJNJ09093000_20170401_428RJNJ09093003",
+    "sha256": "5ab90f7516a106cb3bc25df1d20a285691cae32f72ad5d378ef0002debbb416c",
+    "storage": "api/historical-text/403RJNJ09093000_20170401_428RJNJ09093003.xml.gz",
+    "stored_bytes": 2923,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/403RJNJ09093000_20170401_428RJNJ09093003?response_format=xml"
+  },
+  {
+    "bytes": 148201,
+    "history_sha256": "6ed78cd6ba127e8f5239e017ea9be3d7d48cace999b16d54a100e95ab95ee4aa",
+    "revision": "404AC0000000070_20110830_423AC0000000105",
+    "sha256": "8e1dcca064970492e952aa96168dea7190c41e2760209363b32624111bc52457",
+    "storage": "api/historical-text/404AC0000000070_20110830_423AC0000000105.xml.gz",
+    "stored_bytes": 16440,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/404AC0000000070_20110830_423AC0000000105?response_format=xml"
+  },
+  {
+    "bytes": 18173,
+    "history_sha256": "777c9e16ac0656c4d1a331814ecbdbbfb18778692d7e4ce8b18a10327ffa9c1b",
+    "revision": "404AC0000000084_20150601_426AC0000000060",
+    "sha256": "abafe3984f32a297d358f567dfcf34c7d46a81a8c2c2199371086d03a5a1cd16",
+    "storage": "api/historical-text/404AC0000000084_20150601_426AC0000000060.xml.gz",
+    "stored_bytes": 3751,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/404AC0000000084_20150601_426AC0000000060?response_format=xml"
+  },
+  {
+    "bytes": 70405,
+    "history_sha256": "37284c5e8e785238cf06efe9250758ada8c3509181314b411e8da224335b6d36",
+    "revision": "404AC0000000090_20121001_424AC0000000027",
+    "sha256": "cd3c0432aadc34ab4a11b415104a345f85c2345caee34a2e219e09b7d44e328a",
+    "storage": "api/historical-text/404AC0000000090_20121001_424AC0000000027.xml.gz",
+    "stored_bytes": 9685,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/404AC0000000090_20121001_424AC0000000027?response_format=xml"
+  },
+  {
+    "bytes": 62525,
+    "history_sha256": "096d559744303474e0644a5db77ab87b84b01e183d4b004f1b2c227c39375335",
+    "revision": "404AC0000000108_20160401_426AC0000000069",
+    "sha256": "14d45432a3e62aee33407b70dc39d2c4c00cd6151eedf32b98b21fe1256e6cdd",
+    "storage": "api/historical-text/404AC0000000108_20160401_426AC0000000069.xml.gz",
+    "stored_bytes": 8002,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/404AC0000000108_20160401_426AC0000000069?response_format=xml"
+  },
+  {
+    "bytes": 67653,
+    "history_sha256": "4f723e6b494720b4f0585358f9859c9cbfb606f9f0d926513c5c876a8a3f6f24",
+    "revision": "404AC1000000053_20110714_423AC0000000074",
+    "sha256": "950de1554a864381da5650177c45293965379ee4f3e264be1bccf2964f6f672a",
+    "storage": "api/historical-text/404AC1000000053_20110714_423AC0000000074.xml.gz",
+    "stored_bytes": 9142,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/404AC1000000053_20110714_423AC0000000074?response_format=xml"
+  },
+  {
+    "bytes": 64305,
+    "history_sha256": "447b132dcf18a96ca1751fc3ccde783ca72db5bd552fcaa3875f8b58ddd21e83",
+    "revision": "404CO0000000045_20160401_428CO0000000043",
+    "sha256": "839cd27911d345750e6467843a71733cc41bc546cda7181faca5364241769bf0",
+    "storage": "api/historical-text/404CO0000000045_20160401_428CO0000000043.xml.gz",
+    "stored_bytes": 7988,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/404CO0000000045_20160401_428CO0000000043?response_format=xml"
+  },
+  {
+    "bytes": 10580,
+    "history_sha256": "b41ae90fd84e3dc6ce3fe939c85fc88ed368561cf7726230a2e3c3e5b1ac1d81",
+    "revision": "404CO0000000072_20100701_422CO0000000006",
+    "sha256": "355cdf4dac47261ff34ae80860a15c02e55d63435805c3222fef3fbd18bafabc",
+    "storage": "api/historical-text/404CO0000000072_20100701_422CO0000000006.xml.gz",
+    "stored_bytes": 2446,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/404CO0000000072_20100701_422CO0000000006?response_format=xml"
+  },
+  {
+    "bytes": 39997,
+    "history_sha256": "14db7682cac8199f1167d68434343d2a91002bb4ed59c9557b45183a8e350134",
+    "revision": "404CO0000000162_20160401_428CO0000000103",
+    "sha256": "d2bf0354bc2ca592cac28e1dac67ffb7cfb6abf3b50bee0f6102b26efe05db93",
+    "storage": "api/historical-text/404CO0000000162_20160401_428CO0000000103.xml.gz",
+    "stored_bytes": 5096,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/404CO0000000162_20160401_428CO0000000103?response_format=xml"
+  },
+  {
+    "bytes": 84572,
+    "history_sha256": "4c9c068fd9cb0c7492abfed8b4ff38e23938454512502ff508bad9ec24378d88",
+    "revision": "404CO0000000220_19920626_000000000000000",
+    "sha256": "b052a752ce84e06d6fed359d538f5eed120627842b30a88812c8a71ddd5d8115",
+    "storage": "api/historical-text/404CO0000000220_19920626_000000000000000.xml.gz",
+    "stored_bytes": 8024,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/404CO0000000220_19920626_000000000000000?response_format=xml"
+  },
+  {
+    "bytes": 36327,
+    "history_sha256": "855ab6753c66fa2f4d832b6c2a5999dcc428f1e534a70ce62a6ecea95105d1a7",
+    "revision": "404CO0000000268_20160329_428CO0000000084",
+    "sha256": "568e3bb16c081a920cf5be60c9fae75cc0462d382beb0f97b5c47f21a99ad39d",
+    "storage": "api/historical-text/404CO0000000268_20160329_428CO0000000084.xml.gz",
+    "stored_bytes": 5117,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/404CO0000000268_20160329_428CO0000000084?response_format=xml"
+  },
+  {
+    "bytes": 7719,
+    "history_sha256": "f7c629985a0995af74404332d707f5de380b47bdefda5b6b5f8052b5da81e782",
+    "revision": "404CO0000000273_20040329_416CO0000000037",
+    "sha256": "17685c4d437538b524ce92bcc061e43ebb625aa7ff062834489b31c3deb48ab4",
+    "storage": "api/historical-text/404CO0000000273_20040329_416CO0000000037.xml.gz",
+    "stored_bytes": 1840,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/404CO0000000273_20040329_416CO0000000037?response_format=xml"
+  },
+  {
+    "bytes": 40349,
+    "history_sha256": "e7ed3d44d455126de6ac00b89844e940209d8f3652765bbcd59a117c531bf17a",
+    "revision": "404CO0000000290_20160401_428CO0000000103",
+    "sha256": "b5f4d001f026a5b650bd6b635e73d29db8e2b2726219af836bbfc5bb36fd422c",
+    "storage": "api/historical-text/404CO0000000290_20160401_428CO0000000103.xml.gz",
+    "stored_bytes": 5087,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/404CO0000000290_20160401_428CO0000000103?response_format=xml"
+  },
+  {
+    "bytes": 44064,
+    "history_sha256": "dd5179f2fdb663afe03bf24e80ded092488927418e842e3ab344d6fd49bb7f4d",
+    "revision": "404CO0000000301_20150401_427CO0000000128",
+    "sha256": "bf0b96143cd065f3252622776cdf6a0d5d3036fb65e7fe25182798b9ad580215",
+    "storage": "api/historical-text/404CO0000000301_20150401_427CO0000000128.xml.gz",
+    "stored_bytes": 4794,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/404CO0000000301_20150401_427CO0000000128?response_format=xml"
+  },
+  {
+    "bytes": 51254,
+    "history_sha256": "d14531da7716436d94649546ac3d69c4ba0dca22bd122d75c1a592301ba053cd",
+    "revision": "411AC0000000203_20150401_426AC0000000067",
+    "sha256": "3aa82741232488f7764498e297adf9dfbe7ae90984e66831e24d78566d03d021",
+    "storage": "api/historical-text/411AC0000000203_20150401_426AC0000000067.xml.gz",
+    "stored_bytes": 7445,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000203_20150401_426AC0000000067?response_format=xml"
+  },
+  {
+    "bytes": 53357,
+    "history_sha256": "454cf69c41ba66e0f94201b78374da2a4dcb1bd2293ac147ff4fdc37ba1d417e",
+    "revision": "411AC0000000204_20170401_427AC0000000047",
+    "sha256": "20dfc27767c67d748dfc6e0e813be37c5da3029101f09b4a25cd6d7243390968",
+    "storage": "api/historical-text/411AC0000000204_20170401_427AC0000000047.xml.gz",
+    "stored_bytes": 7569,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000204_20170401_427AC0000000047?response_format=xml"
+  },
+  {
+    "bytes": 48846,
+    "history_sha256": "1ce04bdabe4afe64140417165e6993bd0eedbd979bc114f0ef3b8f74250333c0",
+    "revision": "411AC0000000206_20160401_427AC0000000044",
+    "sha256": "3cb68a820ca51915ab557a103464a1826d141b88bdf9d316870f4a2d3a98dcb0",
+    "storage": "api/historical-text/411AC0000000206_20160401_427AC0000000044.xml.gz",
+    "stored_bytes": 7747,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000206_20160401_427AC0000000044?response_format=xml"
+  },
+  {
+    "bytes": 48406,
+    "history_sha256": "ed66635affdeb62a3ef6a457e56005386e901923b358837dcb5c4b60edb5ebf9",
+    "revision": "411AC0000000208_20160401_427AC0000000044",
+    "sha256": "f2966002fbbf0804fa7e2ce4554d0931f4dd67684d844e32c7bc498ff39dc5cd",
+    "storage": "api/historical-text/411AC0000000208_20160401_427AC0000000044.xml.gz",
+    "stored_bytes": 7241,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000208_20160401_427AC0000000044?response_format=xml"
+  },
+  {
+    "bytes": 59798,
+    "history_sha256": "166bea51736b2922c147a16a0e1d5cbb15b4d6d11aec223671e2a1fbf7acda25",
+    "revision": "411AC0000000214_20160401_427AC0000000044",
+    "sha256": "f183c7793db34c02cb9fd8c4d88ed479b038bd4cf63f33334f7ce0ddc6c4ad8f",
+    "storage": "api/historical-text/411AC0000000214_20160401_427AC0000000044.xml.gz",
+    "stored_bytes": 8279,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000214_20160401_427AC0000000044?response_format=xml"
+  },
+  {
+    "bytes": 45453,
+    "history_sha256": "057b97c3860647b2c887ae99fd97db5281737954fca3585f1202dc9b44b21704",
+    "revision": "411AC0000000215_20160401_427AC0000000044",
+    "sha256": "6b7319c7dc9aec6cb392a3134bb932bcd75b20315e1ea20e20b757df0650f57c",
+    "storage": "api/historical-text/411AC0000000215_20160401_427AC0000000044.xml.gz",
+    "stored_bytes": 6928,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000215_20160401_427AC0000000044?response_format=xml"
+  },
+  {
+    "bytes": 47762,
+    "history_sha256": "a2a30b9031b2d1a5e7e01957973597b48ca51dcacd7d851a6ec0b213229a8c83",
+    "revision": "411AC0000000216_20150401_426AC0000000067",
+    "sha256": "5699db2e1703161dbd40258d6d07ba17dd54782b99f11a68b2d5017f0d768024",
+    "storage": "api/historical-text/411AC0000000216_20150401_426AC0000000067.xml.gz",
+    "stored_bytes": 7152,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000216_20150401_426AC0000000067?response_format=xml"
+  },
+  {
+    "bytes": 33591,
+    "history_sha256": "cc280421f3a7e0d88699199cb87f9ce83bf07152ca6b659aa949be4b5a4ff0c5",
+    "revision": "411AC0000000219_20160401_427AC0000000066",
+    "sha256": "cba987654c07fbe5a7a43e2a8ca4fcd01235ad8b70ea00bc9ac17b6314f34d3f",
+    "storage": "api/historical-text/411AC0000000219_20160401_427AC0000000066.xml.gz",
+    "stored_bytes": 5520,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000219_20160401_427AC0000000066?response_format=xml"
+  },
+  {
+    "bytes": 28376,
+    "history_sha256": "a18f8c784adac1ae6e9dc4e3054c87b164dbd9771c2a74ac82c9970258fea842",
+    "revision": "411AC0000000226_20110714_423AC0000000074",
+    "sha256": "1c11563bdeea3b8a75f8a04acaa3baa697e43ba6bba80a70d4500f0b79009f28",
+    "storage": "api/historical-text/411AC0000000226_20110714_423AC0000000074.xml.gz",
+    "stored_bytes": 4595,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000226_20110714_423AC0000000074?response_format=xml"
+  },
+  {
+    "bytes": 28482,
+    "history_sha256": "5d2a6a3f164cf670ab8f62b336ad08de9184fd70c70db3fdc375a663c18336c9",
+    "revision": "411AC0100000002_19990618_000000000000000",
+    "sha256": "3338ce4353d990124d1deea5eb64ef99338be2fa09c6cee25b681755749962b1",
+    "storage": "api/historical-text/411AC0100000002_19990618_000000000000000.xml.gz",
+    "stored_bytes": 4962,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0100000002_19990618_000000000000000?response_format=xml"
+  },
+  {
+    "bytes": 139041,
+    "history_sha256": "6d1b07a02c23f3d9e19e306ea6f341a24b05bebab2c4e00ec14e4b054d17b4c5",
+    "revision": "411AC1000000129_20160401_427AC0000000066",
+    "sha256": "5493c7f58fc5264b2dfe44889d3ec1a2e8fc19a021409d629dc660fee2108b91",
+    "storage": "api/historical-text/411AC1000000129_20160401_427AC0000000066.xml.gz",
+    "stored_bytes": 16555,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC1000000129_20160401_427AC0000000066?response_format=xml"
+  },
+  {
+    "bytes": 82093,
+    "history_sha256": "6b9a7d95847b15162159db59fcb80ec8992322c84b8e583581fd3f0d32504ffa",
+    "revision": "411AC1000000130_20160401_424AC0000000100",
+    "sha256": "5e45521488a404bc6641b73082280d1e55714cce26b6081a75c25a960e0bda81",
+    "storage": "api/historical-text/411AC1000000130_20160401_424AC0000000100.xml.gz",
+    "stored_bytes": 10117,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC1000000130_20160401_424AC0000000100?response_format=xml"
+  },
+  {
+    "bytes": 51414,
+    "history_sha256": "c25a16e89891d38d2ccea2897e440104553e12e50c8eadd67abe2f835b1e28dc",
+    "revision": "413CO0000000381_20160401_428CO0000000057",
+    "sha256": "2a729939b3f7d1270edd5c7e2357a7946ddfcb56e893282ac001209849db5aad",
+    "storage": "api/historical-text/413CO0000000381_20160401_428CO0000000057.xml.gz",
+    "stored_bytes": 6916,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/413CO0000000381_20160401_428CO0000000057?response_format=xml"
+  },
+  {
+    "bytes": 7227,
+    "history_sha256": "4c75f61e1ac7d35ef7fbf45316cd93d1f73475354a79cdfe706664b19a3c461c",
+    "revision": "413CO0000000388_20051101_417CO0000000271",
+    "sha256": "b9e72e9b0603a2f7ac518ac8654c911a7aeca868abfcb1c569a30d985996eed0",
+    "storage": "api/historical-text/413CO0000000388_20051101_417CO0000000271.xml.gz",
+    "stored_bytes": 2093,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/413CO0000000388_20051101_417CO0000000271?response_format=xml"
+  },
+  {
+    "bytes": 35802,
+    "history_sha256": "c8581041b5b3d2ba428674cf7f05f49496cb288cbfeb540e4276cc6ad013b88b",
+    "revision": "413CO0000000396_20150401_427CO0000000114",
+    "sha256": "ea9143778555e8d14dd458f3fe27821e4c4961a4d7e06b67efcd3cf6486d3ba2",
+    "storage": "api/historical-text/413CO0000000396_20150401_427CO0000000114.xml.gz",
+    "stored_bytes": 5078,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/413CO0000000396_20150401_427CO0000000114?response_format=xml"
+  },
+  {
+    "bytes": 245026,
+    "history_sha256": "0a0e3893f3d07c19b7eee01fd6fb1457370e34a7f2e374fdd67e35270467a187",
+    "revision": "413CO0000000424_20170101_428CO0000000375",
+    "sha256": "8e128a9d57840162912fdf863ed00027411b64d90ccf7eb9da7dddd9469bf3fb",
+    "storage": "api/historical-text/413CO0000000424_20170101_428CO0000000375.xml.gz",
+    "stored_bytes": 27419,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/413CO0000000424_20170101_428CO0000000375?response_format=xml"
+  },
+  {
+    "bytes": 63747,
+    "history_sha256": "da615f77a8b7646f0cc0bbb34af4ded683d628749df7acd995208048e606577a",
+    "revision": "413CO0000000426_20170401_429CO0000000118",
+    "sha256": "e8532f483ac8cc70e2a74cbbe597ac3d7e919bd74db69c6fd6bc1d53fbc75255",
+    "storage": "api/historical-text/413CO0000000426_20170401_429CO0000000118.xml.gz",
+    "stored_bytes": 7773,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/413CO0000000426_20170401_429CO0000000118?response_format=xml"
+  },
+  {
+    "bytes": 106966,
+    "history_sha256": "53919e6daa16fb8960ee14006924e404c2f4f29b251a1ffa51cdb131b5563c7b",
+    "revision": "413M60000002001_20170401_429M60000002011",
+    "sha256": "20e9986e407fe6d261d046de21ab020a6c1bf0e215d8b85615de6e3ae4b98bbc",
+    "storage": "api/historical-text/413M60000002001_20170401_429M60000002011.xml.gz",
+    "stored_bytes": 8909,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000002001_20170401_429M60000002011?response_format=xml"
+  },
+  {
+    "bytes": 399451,
+    "history_sha256": "1476f879673ed2965f56212307e2730f5506e40a41e77460263018bda7821a36",
+    "revision": "413M60000002004_20170401_429M60000002026",
+    "sha256": "5b1df55596030252a5800219060c8a6991084ceb9128a1bb4e1d0fdb62799ffd",
+    "storage": "api/historical-text/413M60000002004_20170401_429M60000002026.xml.gz",
+    "stored_bytes": 41713,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000002004_20170401_429M60000002026?response_format=xml"
+  },
+  {
+    "bytes": 44030,
+    "history_sha256": "1b7ad0c323afe4fed71de94bf974247459c6966f0d8d4b3df21dbbf65eee40c5",
+    "revision": "413M60000002014_20150401_427M60000002019",
+    "sha256": "c216619744fdf25b716b67268f5bde98c5de808ebdf70303de9e78f9e8d2a5f3",
+    "storage": "api/historical-text/413M60000002014_20150401_427M60000002019.xml.gz",
+    "stored_bytes": 6701,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000002014_20150401_427M60000002019?response_format=xml"
+  },
+  {
+    "bytes": 47051,
+    "history_sha256": "0e00dac7e761c990ed173852503d640714b2aaf622d0aea6177c0569e81c5c5b",
+    "revision": "413M60000002093_20150401_427M60002000003",
+    "sha256": "0861a6b3cc23e340609e76d007d27404f8409ece0f21d7c83ddaf6480620776e",
+    "storage": "api/historical-text/413M60000002093_20150401_427M60002000003.xml.gz",
+    "stored_bytes": 6825,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000002093_20150401_427M60002000003?response_format=xml"
+  },
+  {
+    "bytes": 485124,
+    "history_sha256": "f120784a3fd2d499fa85dcb4e93d20b0fb1f881cac2dc7808af1b023632758da",
+    "revision": "413M60000008001_20170401_429M60000008023",
+    "sha256": "a17c5776feab36ce4878d2c22073088dfd3d2d664c0627731ade0b8baf66b6d9",
+    "storage": "api/historical-text/413M60000008001_20170401_429M60000008023.xml.gz",
+    "stored_bytes": 38721,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000008001_20170401_429M60000008023?response_format=xml"
+  },
+  {
+    "bytes": 50536,
+    "history_sha256": "ee721f6847a60d85eb5e986eec44dd40441b215ab34e409438d6c58834c6f823",
+    "revision": "413M60000008004_20170401_429M60000008024",
+    "sha256": "9a507906045fbdca12494b1a4fed8af1d8609d24be6afd914668750b23552bbe",
+    "storage": "api/historical-text/413M60000008004_20170401_429M60000008024.xml.gz",
+    "stored_bytes": 3444,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000008004_20170401_429M60000008024?response_format=xml"
+  },
+  {
+    "bytes": 22733,
+    "history_sha256": "c75654399b7debd3382e8a077597a25a27ba9dde90d6c6885cd85a785efe96cb",
+    "revision": "413M60000008054_20170401_429M60000008028",
+    "sha256": "bb11ba46344c6c05256e7baf5040bbe30fb854a0807b06e0e7a8352aa6d67cfe",
+    "storage": "api/historical-text/413M60000008054_20170401_429M60000008028.xml.gz",
+    "stored_bytes": 4112,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000008054_20170401_429M60000008028?response_format=xml"
+  },
+  {
+    "bytes": 111913,
+    "history_sha256": "3b197fc867bd4c2539a356adca9c001017635fcdbf925a142a2ef9dea923392f",
+    "revision": "413M60000008104_20160521_427M60000008105",
+    "sha256": "e145801aa887d968a671f6663e8b1b7981f3b30bc5c14a26264dca14a3248286",
+    "storage": "api/historical-text/413M60000008104_20160521_427M60000008105.xml.gz",
+    "stored_bytes": 12538,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000008104_20160521_427M60000008105?response_format=xml"
+  },
+  {
+    "bytes": 69001,
+    "history_sha256": "f10b51bbee8741e68856c201ebb15ba9e010695b213b57faf0b172c25f848369",
+    "revision": "413M60000008109_20160726_428M60000008076",
+    "sha256": "1604c7dc494574b4951b06f15cffb5fd8e28bdef5fda41b6f93ffbf9b5f4200b",
+    "storage": "api/historical-text/413M60000008109_20160726_428M60000008076.xml.gz",
+    "stored_bytes": 5573,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000008109_20160726_428M60000008076?response_format=xml"
+  },
+  {
+    "bytes": 5747,
+    "history_sha256": "bf6e7e45380109e2835faf079d01af228c7db4507cbc034b8907d7603a516a14",
+    "revision": "413M60000008154_20110630_423M60000008078",
+    "sha256": "42e4e64181d0ce8bbacfbcf118768b69f7bf35a261f940d2ca6ed31635cee128",
+    "storage": "api/historical-text/413M60000008154_20110630_423M60000008078.xml.gz",
+    "stored_bytes": 1686,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000008154_20110630_423M60000008078?response_format=xml"
+  },
+  {
+    "bytes": 5014,
+    "history_sha256": "6059a80961fd96888ffcb72a9875414b4697d2b9fc29a689b1c5ede9176e1c05",
+    "revision": "415M60001200001_20110426_423M60001200001",
+    "sha256": "42dcc44d89ef7c52f6159c804738ba3be6b6a453e9142a21e5ace2031409963c",
+    "storage": "api/historical-text/415M60001200001_20110426_423M60001200001.xml.gz",
+    "stored_bytes": 1581,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/415M60001200001_20110426_423M60001200001?response_format=xml"
+  },
+  {
+    "bytes": 3690,
+    "history_sha256": "5dfdea4b7c0cba9d06c5a0ca3633d17c901ab244ba3c33caa19fb861d12da170",
+    "revision": "415M60001200002_20030310_000000000000000",
+    "sha256": "c6fe7faddbb9bf5319da05f4f4242f335ec29919db480e4e97385c18e4c33c3b",
+    "storage": "api/historical-text/415M60001200002_20030310_000000000000000.xml.gz",
+    "stored_bytes": 1308,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/415M60001200002_20030310_000000000000000?response_format=xml"
+  },
+  {
+    "bytes": 45732,
+    "history_sha256": "7b6dc95a3f98045b79c8e465551402960d11de10af7313a2d3651b4649f9ab53",
+    "revision": "415M60001200005_20050621_417M60001200001",
+    "sha256": "c4afbcc9b4841853171c0d99a8c50b279a0a654a96a4e389c2b92f7aeb003f41",
+    "storage": "api/historical-text/415M60001200005_20050621_417M60001200001.xml.gz",
+    "stored_bytes": 7091,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/415M60001200005_20050621_417M60001200001?response_format=xml"
+  },
+  {
+    "bytes": 87771,
+    "history_sha256": "99e25cb282afca9e3496bf6b615cd959b6223f66af96b828c1cd6992b820829b",
+    "revision": "415M600017C0001_20070420_419M600017C0001",
+    "sha256": "7c46f851cffe34bbbbd5fae83234b253f58fee8f1730c1fb3a2680cb0ca48875",
+    "storage": "api/historical-text/415M600017C0001_20070420_419M600017C0001.xml.gz",
+    "stored_bytes": 10158,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/415M600017C0001_20070420_419M600017C0001?response_format=xml"
+  },
+  {
+    "bytes": 23853,
+    "history_sha256": "9bf0f8840d4087e7655ebb59d047c38a200d8164fab8b913906ca7526c3eed0e",
+    "revision": "415M60200000001_20160101_427M60200000008",
+    "sha256": "f5d6acefd3faa048028ed974e69a27e44cf5eddc337fe857fedcf04f61bb276c",
+    "storage": "api/historical-text/415M60200000001_20160101_427M60200000008.xml.gz",
+    "stored_bytes": 4283,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/415M60200000001_20160101_427M60200000008?response_format=xml"
+  },
+  {
+    "bytes": 17215,
+    "history_sha256": "ad1032cc1a301d50d7d00b7bb20dec4e3fd5cf84290fd8f68abe8bed83399b88",
+    "revision": "415M60200000007_20090619_421M60200000003",
+    "sha256": "28bfbbd7d46dadc7a6e1e7aecfb88b57193c069e6acbbb9434afe29c47271da0",
+    "storage": "api/historical-text/415M60200000007_20090619_421M60200000003.xml.gz",
+    "stored_bytes": 3621,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/415M60200000007_20090619_421M60200000003?response_format=xml"
+  },
+  {
+    "bytes": 17035,
+    "history_sha256": "915a6a3842b0024327b622f4db4284beed0288d0e206d5ab81dc6f96a69c1a4d",
+    "revision": "415M60200000008_20090619_421M60200000004",
+    "sha256": "307c672c027423e0b1d8e1a51f3352e0381fe83ef1563ade634e7ea591671244",
+    "storage": "api/historical-text/415M60200000008_20090619_421M60200000004.xml.gz",
+    "stored_bytes": 3578,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/415M60200000008_20090619_421M60200000004?response_format=xml"
+  },
+  {
+    "bytes": 54048,
+    "history_sha256": "28d208c6db56c635064ae85d1e5e3236d295e13beab343a0afe72f8eb140b3b5",
+    "revision": "415M60400000006_20160623_427M60400000020",
+    "sha256": "ce667801f5945e2adcc20855fc3351e97b62410cd35e9860cc45b39610179d85",
+    "storage": "api/historical-text/415M60400000006_20160623_427M60400000020.xml.gz",
+    "stored_bytes": 6092,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/415M60400000006_20160623_427M60400000020?response_format=xml"
+  },
+  {
+    "bytes": 4001,
+    "history_sha256": "6094e228c187bec645e652f90fcaa9c01597d00734042e03629f3b0d033527cb",
+    "revision": "415M60400000007_20030331_000000000000000",
+    "sha256": "eb998eac306b6671153453c9e5c451b42dd0b7db9e39314febc65f3ac671fe34",
+    "storage": "api/historical-text/415M60400000007_20030331_000000000000000.xml.gz",
+    "stored_bytes": 1490,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/415M60400000007_20030331_000000000000000?response_format=xml"
+  },
+  {
+    "bytes": 13861,
+    "history_sha256": "43548bfe9c49df521c5fd5dc6efb0e9e3d306bd50d0052fc28f5576254f7cc26",
+    "revision": "415M60400000012_20120709_424M60400000007",
+    "sha256": "ae82ea83b0c3a4dbc70f2bc1eaba90fff4d5666948ce625c2a2d0b1b2d8b5281",
+    "storage": "api/historical-text/415M60400000012_20120709_424M60400000007.xml.gz",
+    "stored_bytes": 3195,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/415M60400000012_20120709_424M60400000007?response_format=xml"
+  },
+  {
+    "bytes": 62532,
+    "history_sha256": "e5c4ade4590fd9a89bbdbacf146739eeb253cb5c05da890496ec027fe18a8e39",
+    "revision": "415M60400000015_20160401_428M60400000006",
+    "sha256": "01bbc2757a9795d12df8305e60de546843d0727bea5e566e95829a5d80a3e3fe",
+    "storage": "api/historical-text/415M60400000015_20160401_428M60400000006.xml.gz",
+    "stored_bytes": 8583,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/415M60400000015_20160401_428M60400000006?response_format=xml"
+  },
+  {
+    "bytes": 27817,
+    "history_sha256": "987c6487762b3bee505718eda51a4e6e8ae954fd8c9a5d7981569f2d41193277",
+    "revision": "415RJNJ01038000_20160401_428RJNJ01038002",
+    "sha256": "5ebd02fb0e2ad99406fe8d0a7f1720846789f2f97bf7dd0b4d105413e85061bc",
+    "storage": "api/historical-text/415RJNJ01038000_20160401_428RJNJ01038002.xml.gz",
+    "stored_bytes": 4842,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/415RJNJ01038000_20160401_428RJNJ01038002?response_format=xml"
+  },
+  {
+    "bytes": 16734,
+    "history_sha256": "6f4cf90cb3e91b19ac9bedcfc8a89730df47d30e34235e517e80290e5e3621c4",
+    "revision": "415RJNJ01039000_20120919_424RJNJ01039004",
+    "sha256": "5302eb0218f4fe1571462d78d9dcb8efed8624296eff4c6e4bf8f5c0929abd27",
+    "storage": "api/historical-text/415RJNJ01039000_20120919_424RJNJ01039004.xml.gz",
+    "stored_bytes": 2821,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/415RJNJ01039000_20120919_424RJNJ01039004?response_format=xml"
+  },
+  {
+    "bytes": 43074,
+    "history_sha256": "49ac0d440cfa845eb0bc6bc4ab623a122b92cf9ff760b461002a2ed95958886a",
+    "revision": "415RJNJ24000000_20150625_427RJNJ01066000",
+    "sha256": "6a82eafb19b929237298e4f881fd46a67d32905da30ed8ed4eb13dbe626b1321",
+    "storage": "api/historical-text/415RJNJ24000000_20150625_427RJNJ01066000.xml.gz",
+    "stored_bytes": 6329,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/415RJNJ24000000_20150625_427RJNJ01066000?response_format=xml"
+  },
+  {
+    "bytes": 188572,
+    "history_sha256": "b9d6801f9b737c7e5040f8ae1c9e943b1b72dac7303dbd924f9a45932c624bcf",
+    "revision": "416AC0000000031_20160401_426AC0000000069",
+    "sha256": "a0b389484b9f6f698f2986bd18d00c201e14367650d645618801d9808bdba3ab",
+    "storage": "api/historical-text/416AC0000000031_20160401_426AC0000000069.xml.gz",
+    "stored_bytes": 21573,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000031_20160401_426AC0000000069?response_format=xml"
+  },
+  {
+    "bytes": 81287,
+    "history_sha256": "7e83356001e7fc233bebde61e6446bbb8a5401ad21596055dffc46d17b607d9d",
+    "revision": "416AC0000000078_20160401_426AC0000000069",
+    "sha256": "39b62cb06e47bf8e1f00247c330cf667ca4ff59869e61adde794ba0cf15b9d51",
+    "storage": "api/historical-text/416AC0000000078_20160401_426AC0000000069.xml.gz",
+    "stored_bytes": 9975,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000078_20160401_426AC0000000069?response_format=xml"
+  },
+  {
+    "bytes": 71754,
+    "history_sha256": "40eaa48bf56f0d63cf68fe3a1d44d54795aeb264702ce47e34653083d1297f57",
+    "revision": "416AC0000000100_20150401_426AC0000000067",
+    "sha256": "ca90aefb6c5502fa2f708f8881e8a85c89a4d48445449d14c21366fe14fe329c",
+    "storage": "api/historical-text/416AC0000000100_20150401_426AC0000000067.xml.gz",
+    "stored_bytes": 10226,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000100_20150401_426AC0000000067?response_format=xml"
+  },
+  {
+    "bytes": 105832,
+    "history_sha256": "ba1491726d5324ae6f33111cc643c86a3fea3b66ba5a090ff037917ffcdbafb4",
+    "revision": "416AC0000000105_20170301_428AC0000000114",
+    "sha256": "743320b5263fc6681322afd20c0337ae429e8a28717fea2c6ef446e661fcf575",
+    "storage": "api/historical-text/416AC0000000105_20170301_428AC0000000114.xml.gz",
+    "stored_bytes": 13737,
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000105_20170301_428AC0000000114?response_format=xml"
+  }
+]

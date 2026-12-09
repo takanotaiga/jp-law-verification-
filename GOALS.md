@@ -122,6 +122,20 @@ e-Govの8版を選択し、1版をキャッシュした時点で取得プロセ�
 
 分散取得分の対象本文744版をe-Govの応答または公式配布XMLから読み直し、2,448組の条項パスと状態を独立に確認した。条項がある2,402組を、5モジュールのLean証明で公理依存ゼロとして再検査した。この証明は候補版での表示上の条項の存在を確認する。原文から再検査するには各取得台帳と対象版台帳を `history_text --replay-manifest` に指定し、`make history-national-spread-audit` を実行する。取得済みの本文と解析キャッシュを使用した全再検査は84.093秒、子プロセス単体の最大RSSは328,776 KiB。版ID順の引用範囲の再検査は `make history-national-first-crossref-audit`。 [版ID順の対象版台帳](evidence/history-national-first-crossref-target-bodies.json) · [分散取得の対象版台帳](evidence/history-national-first-spread-crossref-target-bodies.json) · [分散取得の証明台帳](evidence/history-national-first-spread-target-certificates.json)
 
+分散取得で本則が空だった40組は、10引用と9つの本則・附則とも空の候補版に対応した。36組では時点指定XML、3組では時点指定JSONが参照先のある候補版を選んだ。地方交付税法の時点指定JSONでは、タグ・属性・子要素の順序と空白のみを除く本文が版ID指定XMLと一致した。残る2016年4月20日の1組は時点指定APIの対応期間より前で、特定農山村地域活性化法第8条第4項・第5項の挿入指示と同日施行版を照合した。第6項を第7項へ移す際の4つの置換も公布原文から再生した。空のキャッシュからの取得と変異試験4件を含め、原文および公理依存ゼロのLean証明を再検査した。個別事案に適用する経過措置は未検証。 [全40組の原文・日付・根拠](evidence/history-national-first-spread-empty-main.json) · [証明台帳](evidence/history-national-first-spread-empty-main-certificates.json)
+
+分散取得で対象条項が本則に現れなかった6組も原文で確認した。労災保険法第59条第3項の3組では、各候補版と時点指定版の附則に対象があり、引用元の隣接欄にある給付名も一致した。教育標準法第11条第1項第8号の1組は、2017年4月1日の改番と引用元の同時改正を公布文で確認した。時点指定XML・JSONと版ID指定の本文でも第8号を確認した。残りは企業合理化促進法第4条を引用する従前の減価償却の扱いと、削除済みの商法第53条の番号が2020年版にも残る漁船法施行規則の引用。個別事案への適用と旧会社の経過措置は未判定。 [6組の根拠](evidence/history-national-first-spread-absence-adjudication.json) · [時点指定XML取得失敗の記録](evidence/history-national-first-spread-education-attempts.json)
+
+版ID順のバッチでは、会計検査院法が引用する個人情報保護法第105条第1項の1組と、労働基準法施行規則が引用する労働安全衛生法第66条の8の4第1項の3組が、いずれも公式の時点指定版に存在した。労働基準法施行規則が旧売春防止法第17条を指す4組は、2024年4月1日の時点指定版で引用元の婦人補導院への収容という選択肢も削除され、同日の参照先の削除に対応した。施行前の個別の処分と補償への適用は未判定。 [8組の原文と公布時の改正](evidence/history-national-first-scope-adjudications.json)
+
+同バッチで本則が空だった70組は、地方税法の同じ7候補版への10引用に対応した。引用元は地方自治法施行令第142条第1項第1号、地方自治法第231条の3第6項、支出官事務規程第6条第2項。2017年4月1日・4月10日・6月1日の時点指定XMLは、引用された第20条の5、第19条の4、第41条第1項を含む同一の本文だった。地方自治法施行令では、第20条の5を適用しないとした場合を計算に使うという引用元の条件も保持した。 [全70組と日付選択](evidence/history-national-first-tax-empty-main.json)
+
+最初の取得で版ID指定が404だった健康保険法・船員保険法について、令和6年法律第52号による改正を調べた。金融庁が公表する施行日は2026年5月25日。同日から6月4日まで2法令の全22時点指定応答には、健康保険法第172条と船員保険法第131条第1項の企業価値担保権に関する文言がなかった。公布文の改正指示を直前の本文に適用すると、6月5日版の両条の全構造単位と一致した。同日公布の令和8年法律第31号の関連改正指示は両条に及ばない。2つの版ID指定全文は未取得で、再生は当該条に限る。公理依存ゼロのLean証明2件と原本再検査を `make history-insurance-collateral-rollout-audit` で再現できる。 [全原文と22時点の取得記録](evidence/history-insurance-collateral-rollout.json) · [証明台帳](evidence/history-insurance-collateral-rollout-certificates.json) · [金融庁の施行案内](https://www.fsa.go.jp/news/r7/sonota/20260518/20260518.html)
+
+次の分散取得で、前2バッチと重ならない2,048法令から1版ずつ保存した。最初の78版はHTTP 200のHTMLを返し、再試行で77版、もう一度の再試行で最後の大規模地震対策特別措置法施行規則1版のXMLを取得した。独立XML監査は2,162,378要素、411,868構造節点、585,147文の全件で差異ゼロ。基準索引を含めると保存本文21,868版（54,429版の40.18%）、未保存32,561版。追加バッチから抽出した9,656引用の原文範囲は全件一致し、候補版との組のうち表示上の条項があったのは4,486、本則に対象がなかったのは37、本則が得られなかったのは118、本文未保存は913だった。 [取得記録](evidence/history-national-second-spread-batch.json) · [再試行](evidence/history-national-second-spread-retry.json) · [最後の再試行](evidence/history-national-second-spread-final-retry.json) · [本文台帳](evidence/history-coverage-after-national-second-spread.json) · [引用範囲の照合](evidence/history-national-second-spread-crossref-audit.json)
+
+このバッチでも候補本文1,162版から4,641組の条項パスと状態を再構成し、表示上の条項がある4,486組を9モジュールの公理依存ゼロのLean証明で検査した。`make history-national-second-spread-crossref-audit` が保存対象版を固定して再生する。 [対象版台帳](evidence/history-national-second-spread-crossref-target-bodies.json) · [証明台帳](evidence/history-national-second-spread-target-certificates.json)
+
 ### 履歴参照の候補版を全件照合
 
 以前の履歴参照レポートで版候補を得た2,400引用を対象に、手元になかった本文をe-Govの版ID指定で取得した。新たに86法令809版を保存した。独立XML監査で11,569,383要素、2,611,266構造ノード、2,801,042文を照合し、差異は0件だった。新規本文の照合で940引用の原文範囲を再検査し、1,161の引用・候補版の組に対象条項があることを確認した。新規1,161組の証明は Lean の trust 0 で公理依存ゼロだった。独立解析で照合した対象節点と祖先の情報を証明生成に再利用し、224.88秒で保存済み証明書の再生成と検査を終えた。 [各版の構造監査](evidence/history-backlog-batch-audit.json) · [追加分の原文照合](evidence/history-backlog-target-changes.json) · [証明書台帳](evidence/history-backlog-certificates.json)

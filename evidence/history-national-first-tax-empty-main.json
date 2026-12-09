@@ -1,0 +1,1904 @@
+{
+  "candidate_pairs": 70,
+  "catalogue": {
+    "sha256": "f041557c27e6bcfe35827ee29725573e4ae908f792f9109c7b185aca12e12726",
+    "url": "https://laws.e-gov.go.jp/api/2/law_revisions/325AC0000000226?response_format=json"
+  },
+  "distinct_empty_exact_bodies": 7,
+  "distinct_source_scopes": 3,
+  "exact_xmls": [
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "427AC0000000047",
+        "amendment_law_num": "平成二十七年法律第四十七号",
+        "amendment_promulgate_date": "2015-06-24",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二十六号",
+        "law_revision_id": "325AC0000000226_20170401_427AC0000000047",
+        "law_title": "地方税法",
+        "main_provision": {
+          "direct_children": [],
+          "present": true,
+          "structural_units": 0,
+          "xml_article_elements": 0
+        }
+      },
+      "physical_shape": {
+        "bytes": 1720,
+        "law_body_children": [
+          "LawTitle",
+          "MainProvision",
+          "SupplProvision"
+        ],
+        "main_children": 0,
+        "status": "empty-main-and-supplement-xml",
+        "supplement_children": 0,
+        "xml_sentences": 0
+      },
+      "revision": "325AC0000000226_20170401_427AC0000000047",
+      "sha256": "2f6c53595689382e772ad47b87b65fd3221a4538564f8d22c4049abbb989285b",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_427AC0000000047?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "427AC0000000059",
+        "amendment_law_num": "平成二十七年法律第五十九号",
+        "amendment_promulgate_date": "2015-07-17",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二十六号",
+        "law_revision_id": "325AC0000000226_20170401_427AC0000000059",
+        "law_title": "地方税法",
+        "main_provision": {
+          "direct_children": [],
+          "present": true,
+          "structural_units": 0,
+          "xml_article_elements": 0
+        }
+      },
+      "physical_shape": {
+        "bytes": 1645,
+        "law_body_children": [
+          "LawTitle",
+          "MainProvision",
+          "SupplProvision"
+        ],
+        "main_children": 0,
+        "status": "empty-main-and-supplement-xml",
+        "supplement_children": 0,
+        "xml_sentences": 0
+      },
+      "revision": "325AC0000000226_20170401_427AC0000000059",
+      "sha256": "9515730c5ff0e3eaac4a134e4ac48ed96ea04927f94fe8c98bb0ac6759c638ec",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_427AC0000000059?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "428AC0000000013",
+        "amendment_law_num": "平成二十八年法律第十三号",
+        "amendment_promulgate_date": "2016-03-31",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二十六号",
+        "law_revision_id": "325AC0000000226_20170401_428AC0000000013",
+        "law_title": "地方税法",
+        "main_provision": {
+          "direct_children": [],
+          "present": true,
+          "structural_units": 0,
+          "xml_article_elements": 0
+        }
+      },
+      "physical_shape": {
+        "bytes": 1714,
+        "law_body_children": [
+          "LawTitle",
+          "MainProvision",
+          "SupplProvision"
+        ],
+        "main_children": 0,
+        "status": "empty-main-and-supplement-xml",
+        "supplement_children": 0,
+        "xml_sentences": 0
+      },
+      "revision": "325AC0000000226_20170401_428AC0000000013",
+      "sha256": "f745f4f8080b15754630780ac3c3b0390c195e6fd2f23f33248830589853f9ba",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000013?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "428AC0000000039",
+        "amendment_law_num": "平成二十八年法律第三十九号",
+        "amendment_promulgate_date": "2016-05-18",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二十六号",
+        "law_revision_id": "325AC0000000226_20170401_428AC0000000039",
+        "law_title": "地方税法",
+        "main_provision": {
+          "direct_children": [],
+          "present": true,
+          "structural_units": 0,
+          "xml_article_elements": 0
+        }
+      },
+      "physical_shape": {
+        "bytes": 1810,
+        "law_body_children": [
+          "LawTitle",
+          "MainProvision",
+          "SupplProvision"
+        ],
+        "main_children": 0,
+        "status": "empty-main-and-supplement-xml",
+        "supplement_children": 0,
+        "xml_sentences": 0
+      },
+      "revision": "325AC0000000226_20170401_428AC0000000039",
+      "sha256": "5b7b93038faa66705409a76177eb3eafc826101dbeb63add20d56d8187ab3e64",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000039?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "428AC0000000047",
+        "amendment_law_num": "平成二十八年法律第四十七号",
+        "amendment_promulgate_date": "2016-05-20",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二十六号",
+        "law_revision_id": "325AC0000000226_20170401_428AC0000000047",
+        "law_title": "地方税法",
+        "main_provision": {
+          "direct_children": [],
+          "present": true,
+          "structural_units": 0,
+          "xml_article_elements": 0
+        }
+      },
+      "physical_shape": {
+        "bytes": 1792,
+        "law_body_children": [
+          "LawTitle",
+          "MainProvision",
+          "SupplProvision"
+        ],
+        "main_children": 0,
+        "status": "empty-main-and-supplement-xml",
+        "supplement_children": 0,
+        "xml_sentences": 0
+      },
+      "revision": "325AC0000000226_20170401_428AC0000000047",
+      "sha256": "05f1cc5b0bfa09689d49c7a4edb53612bad648af37e1b59e22bf5fbadc73ef2e",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000047?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "428AC0000000063",
+        "amendment_law_num": "平成二十八年法律第六十三号",
+        "amendment_promulgate_date": "2016-06-03",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二十六号",
+        "law_revision_id": "325AC0000000226_20170401_428AC0000000063",
+        "law_title": "地方税法",
+        "main_provision": {
+          "direct_children": [],
+          "present": true,
+          "structural_units": 0,
+          "xml_article_elements": 0
+        }
+      },
+      "physical_shape": {
+        "bytes": 1714,
+        "law_body_children": [
+          "LawTitle",
+          "MainProvision",
+          "SupplProvision"
+        ],
+        "main_children": 0,
+        "status": "empty-main-and-supplement-xml",
+        "supplement_children": 0,
+        "xml_sentences": 0
+      },
+      "revision": "325AC0000000226_20170401_428AC0000000063",
+      "sha256": "4edad4aef5cce00ca6d4ad9e672d1549eee3e73be118ec36c8ce04197b905dac",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000063?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "428AC1000000070",
+        "amendment_law_num": "平成二十八年法律第七十号",
+        "amendment_promulgate_date": "2016-06-07",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二十六号",
+        "law_revision_id": "325AC0000000226_20170401_428AC1000000070",
+        "law_title": "地方税法",
+        "main_provision": {
+          "direct_children": [],
+          "present": true,
+          "structural_units": 0,
+          "xml_article_elements": 0
+        }
+      },
+      "physical_shape": {
+        "bytes": 1723,
+        "law_body_children": [
+          "LawTitle",
+          "MainProvision",
+          "SupplProvision"
+        ],
+        "main_children": 0,
+        "status": "empty-main-and-supplement-xml",
+        "supplement_children": 0,
+        "xml_sentences": 0
+      },
+      "revision": "325AC0000000226_20170401_428AC1000000070",
+      "sha256": "f7052d3c31f5cc09d59b5f67e1a939db3dbdc99f9e38236434b4dc32e9c2aa32",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC1000000070?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "429AC0000000002",
+        "amendment_law_num": "平成二十九年法律第二号",
+        "amendment_promulgate_date": "2017-03-31",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二十六号",
+        "law_revision_id": "325AC0000000226_20170401_429AC0000000002",
+        "law_title": "地方税法",
+        "main_provision": {
+          "direct_children": [
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter"
+          ],
+          "present": true,
+          "structural_units": 1339,
+          "xml_article_elements": 3568
+        }
+      },
+      "physical_shape": {
+        "status": "populated-exact-revision-xml"
+      },
+      "revision": "325AC0000000226_20170401_429AC0000000002",
+      "sha256": "07a0546f1e48a2f292fc0e03d9a12d7dbc7c8e8f760d4438320e46c802e5fcc0",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_429AC0000000002?response_format=xml"
+    }
+  ],
+  "legal_applicability": "unverified",
+  "limits": [
+    "The seven exact empty bodies are reused across source observations. Counts represent source revision–candidate pairs.",
+    "The six sampled April 1 order editions preserve the same cited sentence. The date selector chooses one consolidated edition.",
+    "The witnesses establish active legal addresses in the selected XML with the source language preserved.",
+    "No legal defect, fiscal-year classification, administrative appeal outcome or individual applicability is inferred from this check."
+  ],
+  "official_same_date_source_selections": [
+    {
+      "asof": "2017-06-01",
+      "law": "322AC0000000067",
+      "revision": "322AC0000000067_20170601_428AC0000000094",
+      "sampled_exact_editions": [
+        "322AC0000000067_20170601_428AC0000000094"
+      ],
+      "sha256": "9f1499b5697edb4feb65a1155e1bcf157685c792ec42d7a8f5d96e306802a378",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067?asof=2017-06-01&response_format=xml"
+    },
+    {
+      "asof": "2017-04-01",
+      "law": "322CO0000000016",
+      "revision": "322CO0000000016_20170401_429CO0000000119",
+      "sampled_exact_editions": [
+        "322CO0000000016_20170401_429CO0000000040",
+        "322CO0000000016_20170401_429CO0000000063",
+        "322CO0000000016_20170401_429CO0000000082",
+        "322CO0000000016_20170401_429CO0000000098",
+        "322CO0000000016_20170401_429CO0000000114",
+        "322CO0000000016_20170401_429CO0000000119"
+      ],
+      "sha256": "2455a289934ab990f77c0df56bc52c7c5892f5ffbe0c19a05cae1d5affe15219",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016?asof=2017-04-01&response_format=xml"
+    },
+    {
+      "asof": "2017-04-10",
+      "law": "322CO0000000016",
+      "revision": "322CO0000000016_20170410_429CO0000000131",
+      "sampled_exact_editions": [
+        "322CO0000000016_20170410_429CO0000000131"
+      ],
+      "sha256": "b9653eee0e9919da8798eb2a5e7c4ee90c8d32ffd9d5e9af650d703d801d270c",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016?asof=2017-04-10&response_format=xml"
+    },
+    {
+      "asof": "2017-06-01",
+      "law": "322CO0000000016",
+      "revision": "322CO0000000016_20170601_429CO0000000153",
+      "sampled_exact_editions": [
+        "322CO0000000016_20170601_429CO0000000153"
+      ],
+      "sha256": "ce055fd03d5da082e3d81b5ad27731ed85e30b1a5e5cac8943463efd26c6516a",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016?asof=2017-06-01&response_format=xml"
+    },
+    {
+      "asof": "2017-04-01",
+      "law": "322M40000040094",
+      "revision": "322M40000040094_20170401_429M60000040014",
+      "sampled_exact_editions": [
+        "322M40000040094_20170401_429M60000040014"
+      ],
+      "sha256": "a298646faa8a680d93a292ab4fb504efbaf1f17b35d640b49bd5b2081c8acaa8",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/322M40000040094?asof=2017-04-01&response_format=xml"
+    }
+  ],
+  "official_same_date_target_selections": [
+    {
+      "asof": "2017-04-01",
+      "latest_dated_candidates": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070",
+        "325AC0000000226_20170401_429AC0000000002"
+      ],
+      "law": "325AC0000000226",
+      "revision": "325AC0000000226_20170401_429AC0000000002",
+      "sha256": "07a0546f1e48a2f292fc0e03d9a12d7dbc7c8e8f760d4438320e46c802e5fcc0",
+      "status": "official-asof-populated-candidate",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2017-04-01&response_format=xml"
+    },
+    {
+      "asof": "2017-04-10",
+      "latest_dated_candidates": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070",
+        "325AC0000000226_20170401_429AC0000000002"
+      ],
+      "law": "325AC0000000226",
+      "revision": "325AC0000000226_20170401_429AC0000000002",
+      "sha256": "07a0546f1e48a2f292fc0e03d9a12d7dbc7c8e8f760d4438320e46c802e5fcc0",
+      "status": "official-asof-populated-candidate",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2017-04-10&response_format=xml"
+    },
+    {
+      "asof": "2017-06-01",
+      "latest_dated_candidates": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070",
+        "325AC0000000226_20170401_429AC0000000002"
+      ],
+      "law": "325AC0000000226",
+      "revision": "325AC0000000226_20170401_429AC0000000002",
+      "sha256": "07a0546f1e48a2f292fc0e03d9a12d7dbc7c8e8f760d4438320e46c802e5fcc0",
+      "status": "official-asof-populated-candidate",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2017-06-01&response_format=xml"
+    }
+  ],
+  "pairs_by_source_law": {
+    "322AC0000000067": 7,
+    "322CO0000000016": 56,
+    "322M40000040094": 7
+  },
+  "prior_source_audit_overlap": {
+    "path": "evidence/history-source-empty-main-audit.json",
+    "reused_empty_exact_bodies": 7,
+    "sha256": "fa719def433e56bafc55c110f199ad13bdf88461f76b31bd3c3c15e7e9c38be8",
+    "shared_source_occurrences": 0
+  },
+  "references": [
+    {
+      "asof": "2017-06-01",
+      "citation": {
+        "address": [
+          "19_4",
+          "",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Part",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "9",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]"
+          },
+          {
+            "kind": "Section",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[3]"
+          },
+          {
+            "kind": "Article",
+            "number": "231_3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[3]/Article[11]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "6",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[3]/Article[11]/Paragraph[6]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[3]/Article[11]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[3]/Article[11]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百二十六号）第十九条の四",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-06-01",
+            "amendment_law_id": "428AC0000000094",
+            "amendment_law_num": "平成二十八年法律第九十四号",
+            "amendment_promulgate_date": "2016-12-02",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年法律第六十七号",
+            "law_revision_id": "322AC0000000067_20170601_428AC0000000094",
+            "law_title": "地方自治法",
+            "main_provision": {
+              "direct_children": [
+                "Part",
+                "Part",
+                "Part",
+                "Part"
+              ],
+              "present": true,
+              "structural_units": 481,
+              "xml_article_elements": 1064
+            }
+          },
+          "revision": "322AC0000000067_20170601_428AC0000000094",
+          "sha256": "9f1499b5697edb4feb65a1155e1bcf157685c792ec42d7a8f5d96e306802a378",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20170601_428AC0000000094?response_format=xml"
+        },
+        "span": [
+          57,
+          79
+        ]
+      },
+      "empty_exact_revisions": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070"
+      ],
+      "populated_exact_candidate": {
+        "revision": "325AC0000000226_20170401_429AC0000000002",
+        "witness": {
+          "address": [
+            "19_4",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Section",
+              "number": "13",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]"
+            },
+            {
+              "kind": "Subsection",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "19_4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]/Article[4]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "滞納処分について、次の各号に掲げる処分に関し欠陥があること（第一号に掲げる処分については、これに関する通知が到達しないことを含む。）を理由としてする審査請求は、当該各号に規定する日又は期限後は、することができない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]/Article[4]"
+        }
+      },
+      "source_law": "322AC0000000067"
+    },
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "20_5",
+          "",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Part",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "142",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429CO0000000040",
+            "amendment_law_num": "平成二十九年政令第四十号",
+            "amendment_promulgate_date": "2017-03-23",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年政令第十六号",
+            "law_revision_id": "322CO0000000016_20170401_429CO0000000040",
+            "law_title": "地方自治法施行令",
+            "main_provision": {
+              "direct_children": [
+                "Part",
+                "Part",
+                "Part",
+                "Part"
+              ],
+              "present": true,
+              "structural_units": 355,
+              "xml_article_elements": 727
+            }
+          },
+          "revision": "322CO0000000016_20170401_429CO0000000040",
+          "sha256": "34f096a63c6b98c5c2ca0e15ae4ca463420f68db50d1ed992e62bd39afeaf419",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016_20170401_429CO0000000040?response_format=xml"
+        },
+        "span": [
+          64,
+          86
+        ]
+      },
+      "empty_exact_revisions": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070"
+      ],
+      "populated_exact_candidate": {
+        "revision": "325AC0000000226_20170401_429AC0000000002",
+        "witness": {
+          "address": [
+            "20_5",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Section",
+              "number": "14",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]"
+            },
+            {
+              "kind": "Article",
+              "number": "20_5",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "この法律又はこれに基づく条例に定める期間の計算については、民法第百三十九条から第百四十一条まで及び第百四十三条に定めるところによる。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+        }
+      },
+      "source_law": "322CO0000000016"
+    },
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "20_5",
+          "",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Part",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "142",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429CO0000000063",
+            "amendment_law_num": "平成二十九年政令第六十三号",
+            "amendment_promulgate_date": "2017-03-29",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年政令第十六号",
+            "law_revision_id": "322CO0000000016_20170401_429CO0000000063",
+            "law_title": "地方自治法施行令",
+            "main_provision": {
+              "direct_children": [
+                "Part",
+                "Part",
+                "Part",
+                "Part"
+              ],
+              "present": true,
+              "structural_units": 355,
+              "xml_article_elements": 728
+            }
+          },
+          "revision": "322CO0000000016_20170401_429CO0000000063",
+          "sha256": "e5b58b4934af3e33d037de4f9d85cf08aaecaf88e424030eb2e406181f6154c6",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016_20170401_429CO0000000063?response_format=xml"
+        },
+        "span": [
+          64,
+          86
+        ]
+      },
+      "empty_exact_revisions": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070"
+      ],
+      "populated_exact_candidate": {
+        "revision": "325AC0000000226_20170401_429AC0000000002",
+        "witness": {
+          "address": [
+            "20_5",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Section",
+              "number": "14",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]"
+            },
+            {
+              "kind": "Article",
+              "number": "20_5",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "この法律又はこれに基づく条例に定める期間の計算については、民法第百三十九条から第百四十一条まで及び第百四十三条に定めるところによる。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+        }
+      },
+      "source_law": "322CO0000000016"
+    },
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "20_5",
+          "",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Part",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "142",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429CO0000000082",
+            "amendment_law_num": "平成二十九年政令第八十二号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年政令第十六号",
+            "law_revision_id": "322CO0000000016_20170401_429CO0000000082",
+            "law_title": "地方自治法施行令",
+            "main_provision": {
+              "direct_children": [
+                "Part",
+                "Part",
+                "Part",
+                "Part"
+              ],
+              "present": true,
+              "structural_units": 355,
+              "xml_article_elements": 730
+            }
+          },
+          "revision": "322CO0000000016_20170401_429CO0000000082",
+          "sha256": "2e9721b26f0df128e53c574a3880f9c6ff139e0d520021b7ad64b08f394e79c7",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016_20170401_429CO0000000082?response_format=xml"
+        },
+        "span": [
+          64,
+          86
+        ]
+      },
+      "empty_exact_revisions": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070"
+      ],
+      "populated_exact_candidate": {
+        "revision": "325AC0000000226_20170401_429AC0000000002",
+        "witness": {
+          "address": [
+            "20_5",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Section",
+              "number": "14",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]"
+            },
+            {
+              "kind": "Article",
+              "number": "20_5",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "この法律又はこれに基づく条例に定める期間の計算については、民法第百三十九条から第百四十一条まで及び第百四十三条に定めるところによる。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+        }
+      },
+      "source_law": "322CO0000000016"
+    },
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "20_5",
+          "",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Part",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "142",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429CO0000000098",
+            "amendment_law_num": "平成二十九年政令第九十八号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年政令第十六号",
+            "law_revision_id": "322CO0000000016_20170401_429CO0000000098",
+            "law_title": "地方自治法施行令",
+            "main_provision": {
+              "direct_children": [
+                "Part",
+                "Part",
+                "Part",
+                "Part"
+              ],
+              "present": true,
+              "structural_units": 355,
+              "xml_article_elements": 731
+            }
+          },
+          "revision": "322CO0000000016_20170401_429CO0000000098",
+          "sha256": "51b167ecaf0ebb46e5d1a61b674e9e17877ccde85abd11ab3865903c576e17e4",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016_20170401_429CO0000000098?response_format=xml"
+        },
+        "span": [
+          64,
+          86
+        ]
+      },
+      "empty_exact_revisions": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070"
+      ],
+      "populated_exact_candidate": {
+        "revision": "325AC0000000226_20170401_429AC0000000002",
+        "witness": {
+          "address": [
+            "20_5",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Section",
+              "number": "14",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]"
+            },
+            {
+              "kind": "Article",
+              "number": "20_5",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "この法律又はこれに基づく条例に定める期間の計算については、民法第百三十九条から第百四十一条まで及び第百四十三条に定めるところによる。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+        }
+      },
+      "source_law": "322CO0000000016"
+    },
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "20_5",
+          "",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Part",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "142",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429CO0000000114",
+            "amendment_law_num": "平成二十九年政令第百十四号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年政令第十六号",
+            "law_revision_id": "322CO0000000016_20170401_429CO0000000114",
+            "law_title": "地方自治法施行令",
+            "main_provision": {
+              "direct_children": [
+                "Part",
+                "Part",
+                "Part",
+                "Part"
+              ],
+              "present": true,
+              "structural_units": 355,
+              "xml_article_elements": 732
+            }
+          },
+          "revision": "322CO0000000016_20170401_429CO0000000114",
+          "sha256": "a1a43cfeb15a230265acef5abe745bb950a3669d4ded59536ac5891c4b14e21c",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016_20170401_429CO0000000114?response_format=xml"
+        },
+        "span": [
+          64,
+          86
+        ]
+      },
+      "empty_exact_revisions": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070"
+      ],
+      "populated_exact_candidate": {
+        "revision": "325AC0000000226_20170401_429AC0000000002",
+        "witness": {
+          "address": [
+            "20_5",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Section",
+              "number": "14",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]"
+            },
+            {
+              "kind": "Article",
+              "number": "20_5",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "この法律又はこれに基づく条例に定める期間の計算については、民法第百三十九条から第百四十一条まで及び第百四十三条に定めるところによる。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+        }
+      },
+      "source_law": "322CO0000000016"
+    },
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "20_5",
+          "",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Part",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "142",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429CO0000000119",
+            "amendment_law_num": "平成二十九年政令第百十九号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年政令第十六号",
+            "law_revision_id": "322CO0000000016_20170401_429CO0000000119",
+            "law_title": "地方自治法施行令",
+            "main_provision": {
+              "direct_children": [
+                "Part",
+                "Part",
+                "Part",
+                "Part"
+              ],
+              "present": true,
+              "structural_units": 355,
+              "xml_article_elements": 732
+            }
+          },
+          "revision": "322CO0000000016_20170401_429CO0000000119",
+          "sha256": "2455a289934ab990f77c0df56bc52c7c5892f5ffbe0c19a05cae1d5affe15219",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016_20170401_429CO0000000119?response_format=xml"
+        },
+        "span": [
+          64,
+          86
+        ]
+      },
+      "empty_exact_revisions": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070"
+      ],
+      "populated_exact_candidate": {
+        "revision": "325AC0000000226_20170401_429AC0000000002",
+        "witness": {
+          "address": [
+            "20_5",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Section",
+              "number": "14",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]"
+            },
+            {
+              "kind": "Article",
+              "number": "20_5",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "この法律又はこれに基づく条例に定める期間の計算については、民法第百三十九条から第百四十一条まで及び第百四十三条に定めるところによる。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+        }
+      },
+      "source_law": "322CO0000000016"
+    },
+    {
+      "asof": "2017-04-10",
+      "citation": {
+        "address": [
+          "20_5",
+          "",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Part",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "142",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-10",
+            "amendment_law_id": "429CO0000000131",
+            "amendment_law_num": "平成二十九年政令第百三十一号",
+            "amendment_promulgate_date": "2017-04-07",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年政令第十六号",
+            "law_revision_id": "322CO0000000016_20170410_429CO0000000131",
+            "law_title": "地方自治法施行令",
+            "main_provision": {
+              "direct_children": [
+                "Part",
+                "Part",
+                "Part",
+                "Part"
+              ],
+              "present": true,
+              "structural_units": 355,
+              "xml_article_elements": 733
+            }
+          },
+          "revision": "322CO0000000016_20170410_429CO0000000131",
+          "sha256": "b9653eee0e9919da8798eb2a5e7c4ee90c8d32ffd9d5e9af650d703d801d270c",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016_20170410_429CO0000000131?response_format=xml"
+        },
+        "span": [
+          64,
+          86
+        ]
+      },
+      "empty_exact_revisions": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070"
+      ],
+      "populated_exact_candidate": {
+        "revision": "325AC0000000226_20170401_429AC0000000002",
+        "witness": {
+          "address": [
+            "20_5",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Section",
+              "number": "14",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]"
+            },
+            {
+              "kind": "Article",
+              "number": "20_5",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "この法律又はこれに基づく条例に定める期間の計算については、民法第百三十九条から第百四十一条まで及び第百四十三条に定めるところによる。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+        }
+      },
+      "source_law": "322CO0000000016"
+    },
+    {
+      "asof": "2017-06-01",
+      "citation": {
+        "address": [
+          "20_5",
+          "",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Part",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "142",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-06-01",
+            "amendment_law_id": "429CO0000000153",
+            "amendment_law_num": "平成二十九年政令第百五十三号",
+            "amendment_promulgate_date": "2017-05-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年政令第十六号",
+            "law_revision_id": "322CO0000000016_20170601_429CO0000000153",
+            "law_title": "地方自治法施行令",
+            "main_provision": {
+              "direct_children": [
+                "Part",
+                "Part",
+                "Part",
+                "Part"
+              ],
+              "present": true,
+              "structural_units": 355,
+              "xml_article_elements": 735
+            }
+          },
+          "revision": "322CO0000000016_20170601_429CO0000000153",
+          "sha256": "ce055fd03d5da082e3d81b5ad27731ed85e30b1a5e5cac8943463efd26c6516a",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322CO0000000016_20170601_429CO0000000153?response_format=xml"
+        },
+        "span": [
+          64,
+          86
+        ]
+      },
+      "empty_exact_revisions": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070"
+      ],
+      "populated_exact_candidate": {
+        "revision": "325AC0000000226_20170401_429AC0000000002",
+        "witness": {
+          "address": [
+            "20_5",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Section",
+              "number": "14",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]"
+            },
+            {
+              "kind": "Article",
+              "number": "20_5",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "この法律又はこれに基づく条例に定める期間の計算については、民法第百三十九条から第百四十一条まで及び第百四十三条に定めるところによる。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+        }
+      },
+      "source_law": "322CO0000000016"
+    },
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "41",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+          },
+          {
+            "kind": "Article",
+            "number": "6",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[2]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[2]/Paragraph[2]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百二十六号）第四十一条第一項",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429M60000040014",
+            "amendment_law_num": "平成二十九年財務省令第十四号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年大蔵省令第九十四号",
+            "law_revision_id": "322M40000040094_20170401_429M60000040014",
+            "law_title": "支出官事務規程",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 57,
+              "xml_article_elements": 79
+            }
+          },
+          "revision": "322M40000040094_20170401_429M60000040014",
+          "sha256": "a298646faa8a680d93a292ab4fb504efbaf1f17b35d640b49bd5b2081c8acaa8",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322M40000040094_20170401_429M60000040014?response_format=xml"
+        },
+        "span": [
+          12,
+          36
+        ]
+      },
+      "empty_exact_revisions": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070"
+      ],
+      "populated_exact_candidate": {
+        "revision": "325AC0000000226_20170401_429AC0000000002",
+        "witness": {
+          "address": [
+            "41",
+            "1",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+            },
+            {
+              "kind": "Section",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]"
+            },
+            {
+              "kind": "Subsection",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]"
+            },
+            {
+              "kind": "Division",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[2]"
+            },
+            {
+              "kind": "Article",
+              "number": "41",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[2]/Article[3]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[2]/Article[3]/Paragraph[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "個人の道府県民税の賦課徴収は、本款に特別の定めがある場合を除くほか、当該道府県の区域内の市町村が、当該市町村の個人の市町村民税の賦課徴収（均等割の税率の軽減を除く。）の例により、当該市町村の個人の市町村民税の賦課徴収と併せて行うものとする。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+              "text": "この場合において、第十七条の四の規定に基づく還付加算金、第三百二十一条第二項の規定に基づく納期前の納付に対する報奨金、第三百二十一条の二、第三百二十六条、第三百二十八条の十若しくは第三百二十八条の十三の規定に基づく延滞金、第三百二十八条の十一の規定に基づく過少申告加算金若しくは不申告加算金又は第三百二十八条の十二の規定に基づく重加算金の計算については、道府県民税及び市町村民税の額の合算額によつて当該各条の規定を適用するものとする。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[2]/Article[3]/Paragraph[1]"
+        }
+      },
+      "source_law": "322M40000040094"
+    }
+  ],
+  "source_revision_spans": 10,
+  "source_revision_spans_by_law": {
+    "322AC0000000067": 1,
+    "322CO0000000016": 8,
+    "322M40000040094": 1
+  },
+  "source_scan_sha256": "a324db291f78c917925758388eb275a56cdaa03e0678495c0cab4b8e46ecee00",
+  "source_scopes": {
+    "322AC0000000067": {
+      "citation_role": "applies-by-reference",
+      "legal_address": [
+        "231_3",
+        "6"
+      ],
+      "source_law": "322AC0000000067",
+      "source_text": "第三項の規定により普通地方公共団体の長が地方税の滞納処分の例により行う処分についての審査請求については、地方税法（昭和二十五年法律第二百二十六号）第十九条の四の規定を準用する。",
+      "title": "地方自治法"
+    },
+    "322CO0000000016": {
+      "citation_role": "counterfactual-disregard-of-deadline-rule",
+      "legal_address": [
+        "142",
+        "1",
+        "1"
+      ],
+      "source_law": "322CO0000000016",
+      "source_text": "納期の一定している収入は、その納期の末日（民法（明治二十九年法律第八十九号）第百四十二条、地方自治法第四条の二第四項、地方税法（昭和二十五年法律第二百二十六号）第二十条の五又は当該期日が土曜日に当たる場合にその翌日をもつて納期の末日とする旨の法令、条例若しくは規則の規定の適用がないものとしたときの納期の末日をいう。次項において同じ。）の属する年度。",
+      "title": "地方自治法施行令"
+    },
+    "322M40000040094": {
+      "citation_role": "condition-in-disbursement-scope",
+      "legal_address": [
+        "6",
+        "2"
+      ],
+      "source_law": "322M40000040094",
+      "source_text": "前項の規定は、地方税法（昭和二十五年法律第二百二十六号）第四十一条第一項、第三百二十一条の五第一項若しくは第二項、第三百二十一条の七の六（同法第三百二十一条の七の八第三項において準用する場合を含む。）若しくは第三百二十八条の五第二項の規定による道府県民税及び市町村民税若しくは同法第七百十八条の四（同法第七百十八条の六、第七百十八条の七第三項及び第七百十八条の八第三項並びに健康保険法等の一部を改正する法律（平成十八年法律第八十三号）附則第四十五条第三項において準用する場合を含む。）の規定による国民健康保険税の特別徴収に係る給与、退職手当等若しくは老齢等年金給付の経費又は所得税法（昭和四十年法律第三十三号）第百八十三条第一項、第百九十条、第百九十二条、第百九十九条、第二百三条の二、第二百四条第一項若しくは第二百十二条第一項から第三項までの規定による所得税の源泉徴収に係る給与等、退職手当等、報酬その他の経費について支出の決定をする場合について準用する。",
+      "title": "支出官事務規程"
+    }
+  },
+  "status": "all-empty-candidates-have-direct-same-date-populated-alternatives",
+  "target_law": "325AC0000000226",
+  "target_scope_projections": {
+    "322AC0000000067": {
+      "address": [
+        "19_4",
+        "",
+        ""
+      ],
+      "revision": "325AC0000000226_20170401_429AC0000000002",
+      "units": [
+        {
+          "address": [
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]/Article[4]/Paragraph[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "滞納処分について、次の各号に掲げる処分に関し欠陥があること（第一号に掲げる処分については、これに関する通知が到達しないことを含む。）を理由としてする審査請求は、当該各号に規定する日又は期限後は、することができない。"
+        },
+        {
+          "address": [
+            "1",
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]/Article[4]/Paragraph[1]/Item[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]/Article[4]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[1]/Sentence[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]/Article[4]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]"
+          ],
+          "text": "督促　差押えに係る通知を受けた日（その通知がないときは、その差押えがあつたことを知つた日）の翌日から起算して三月を経過した日"
+        },
+        {
+          "address": [
+            "1",
+            "2"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]/Article[4]/Paragraph[1]/Item[2]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]/Article[4]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]/Article[4]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[2]/Sentence[1]"
+          ],
+          "text": "不動産等（国税徴収法第百四条の二第一項に規定する不動産等をいう。次号において同じ。）についての差押え　その公売期日等（国税徴収法第百十一条に規定する公売期日等をいう。）"
+        },
+        {
+          "address": [
+            "1",
+            "3"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]/Article[4]/Paragraph[1]/Item[3]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]/Article[4]/Paragraph[1]/Item[3]/ItemSentence[1]/Column[1]/Sentence[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]/Article[4]/Paragraph[1]/Item[3]/ItemSentence[1]/Column[2]/Sentence[1]"
+          ],
+          "text": "不動産等についての公告（国税徴収法第百七十一条第一項第三号に掲げる公告をいう。）から売却決定までの処分　換価財産の買受代金の納付の期限"
+        },
+        {
+          "address": [
+            "1",
+            "4"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]/Article[4]/Paragraph[1]/Item[4]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]/Article[4]/Paragraph[1]/Item[4]/ItemSentence[1]/Column[1]/Sentence[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[13]/Subsection[1]/Article[4]/Paragraph[1]/Item[4]/ItemSentence[1]/Column[2]/Sentence[1]"
+          ],
+          "text": "換価代金等の配当　換価代金等の交付期日"
+        }
+      ]
+    },
+    "322CO0000000016": {
+      "address": [
+        "20_5",
+        "",
+        ""
+      ],
+      "revision": "325AC0000000226_20170401_429AC0000000002",
+      "units": [
+        {
+          "address": [
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]/Paragraph[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "この法律又はこれに基づく条例に定める期間の計算については、民法第百三十九条から第百四十一条まで及び第百四十三条に定めるところによる。"
+        },
+        {
+          "address": [
+            "2"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]/Paragraph[2]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "この法律又はこれに基づく条例の規定により定められている期限（政令で定める期限を除く。）が民法第百四十二条に規定する休日その他政令で定める日に該当するときは、この法律又は当該条例の規定にかかわらず、これらの日の翌日をその期限とみなす。"
+        }
+      ]
+    },
+    "322M40000040094": {
+      "address": [
+        "41",
+        "1",
+        ""
+      ],
+      "revision": "325AC0000000226_20170401_429AC0000000002",
+      "units": [
+        {
+          "address": [
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[2]/Article[3]/Paragraph[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]"
+          ],
+          "text": "個人の道府県民税の賦課徴収は、本款に特別の定めがある場合を除くほか、当該道府県の区域内の市町村が、当該市町村の個人の市町村民税の賦課徴収（均等割の税率の軽減を除く。）の例により、当該市町村の個人の市町村民税の賦課徴収と併せて行うものとする。この場合において、第十七条の四の規定に基づく還付加算金、第三百二十一条第二項の規定に基づく納期前の納付に対する報奨金、第三百二十一条の二、第三百二十六条、第三百二十八条の十若しくは第三百二十八条の十三の規定に基づく延滞金、第三百二十八条の十一の規定に基づく過少申告加算金若しくは不申告加算金又は第三百二十八条の十二の規定に基づく重加算金の計算については、道府県民税及び市町村民税の額の合算額によつて当該各条の規定を適用するものとする。"
+        }
+      ]
+    }
+  }
+}

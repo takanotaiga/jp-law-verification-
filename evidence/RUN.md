@@ -8,6 +8,8 @@ The next national batch added 1,022 of 1,024 requested editions from 124 laws. T
 
 The breadth-first acquisition added 1,024 editions from 1,024 further laws. The ledger reached 19,820 of 54,429 editions with saved text after retry and independent XML audit. Across both national batches, 36,099 citation source spans matched the XML. The spread batch also checked 2,448 target pairs directly from their original XML, including 2,402 displayed addresses with axiom-free Lean certificates. [Breadth acquisition and retry](history-national-first-spread-batch.json) · [Updated national ledger](history-coverage-after-national-spread.json) · [Chronological scan](history-national-first-crossref-audit.json) · [Spread scan](history-national-first-spread-crossref-audit.json) · [Target certificates](history-national-first-spread-target-certificates.json)
 
+A third acquisition added 2,048 independently audited editions from another 2,048 laws. With the baseline index, saved text reached 21,868 out of 54,429 editions. All 9,656 additional source spans matched the XML. The two exact editions that remained unavailable in the first acquisition contained known amendments to provisions on enterprise value security interests. In the 22 observed date responses between May 25 and June 4, both provisions still had their previous text. Replaying the published 2024 amendments reproduced the affected article in each June 5 response. [Current national ledger](history-coverage-after-national-second-spread.json) · [Third scan](history-national-second-spread-crossref-audit.json) · [Publication, sources and replay](history-insurance-collateral-rollout.json)
+
 ## Follow-up audits on the same snapshot
 
 | Audit | Observed result | Evidence |

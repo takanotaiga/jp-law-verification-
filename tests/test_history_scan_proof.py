@@ -33,3 +33,11 @@ class HistoricalScanProofTests(unittest.TestCase):
         self.assertEqual(independent_address(empty, bool(main_unit_paths(empty)), address), ("main-provision-unavailable", []))
         self.assertEqual(independent_address(repeated, bool(main_unit_paths(repeated)), address),
                          ("address-ambiguous", sorted(main_unit_paths(repeated))))
+
+    def test_target_only_projection_retains_the_same_nodes_and_tags(self):
+        xml = """<Law><LawBody><MainProvision><Article Num="2"><Paragraph Num="1">
+        <ParagraphSentence><Sentence>漢<Ruby>字<Rt>じ</Rt></Ruby>。</Sentence></ParagraphSentence>
+        </Paragraph></Article></MainProvision></LawBody></Law>""".encode()
+        tags, nodes, sentences = independent(xml)
+        self.assertEqual(list(sentences.values()), ["漢字。"])
+        self.assertEqual(independent(xml, collect_sentences=False), (tags, nodes, {}))

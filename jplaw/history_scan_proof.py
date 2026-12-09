@@ -59,7 +59,7 @@ def generate(root, db, report, expected, target_archive, *, progress=None):
                 checksum = sha256(raw).hexdigest()
             if checksum != checksums[revision]:
                 raise ValueError(f"The original target bytes differ from the scan: {revision}")
-            _, nodes, _ = independent(raw)
+            _, nodes, _ = independent(raw, collect_sentences=False)
             main_available = bool(main_unit_paths(nodes))
             observed = {}
             for ref, target in pairs:

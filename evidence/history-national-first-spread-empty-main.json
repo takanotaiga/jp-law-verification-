@@ -1,0 +1,2408 @@
+{
+  "candidate_pair_dispositions": {
+    "direct-date-json-address-present": 3,
+    "direct-date-xml-address-present": 36,
+    "pre-api-floor-enacted-address-present-in-populated-candidate": 1
+  },
+  "candidate_pairs": 40,
+  "catalogue_sha256": {
+    "325AC0000000211": "78131c15e3a11cfaaa78a966e007f91a931af4191e4496620edfd0eb0ea966cd",
+    "325AC0000000226": "f041557c27e6bcfe35827ee29725573e4ae908f792f9109c7b185aca12e12726",
+    "405AC0000000072": "91abb166444e6c6dd9188f70637f0cccd218791c655e9b44c8bcd2a2f1521ca9"
+  },
+  "citation_dispositions": {
+    "direct-date-json-address-present": 3,
+    "direct-date-xml-address-present": 6,
+    "pre-api-floor-enacted-address-present-in-populated-candidate": 1
+  },
+  "distinct_empty_exact_bodies": 9,
+  "distinct_populated_exact_bodies": 3,
+  "exact_xmls": [
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "427AC0000000047",
+        "amendment_law_num": "平成二十七年法律第四十七号",
+        "amendment_promulgate_date": "2015-06-24",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二十六号",
+        "law_revision_id": "325AC0000000226_20170401_427AC0000000047",
+        "law_title": "地方税法",
+        "main_provision": {
+          "direct_children": [],
+          "present": true,
+          "structural_units": 0,
+          "xml_article_elements": 0
+        }
+      },
+      "physical_shape": {
+        "bytes": 1720,
+        "law_body_children": [
+          "LawTitle",
+          "MainProvision",
+          "SupplProvision"
+        ],
+        "main_children": 0,
+        "status": "empty-main-and-supplement-xml",
+        "supplement_children": 0,
+        "xml_sentences": 0
+      },
+      "revision": "325AC0000000226_20170401_427AC0000000047",
+      "sha256": "2f6c53595689382e772ad47b87b65fd3221a4538564f8d22c4049abbb989285b",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_427AC0000000047?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "427AC0000000059",
+        "amendment_law_num": "平成二十七年法律第五十九号",
+        "amendment_promulgate_date": "2015-07-17",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二十六号",
+        "law_revision_id": "325AC0000000226_20170401_427AC0000000059",
+        "law_title": "地方税法",
+        "main_provision": {
+          "direct_children": [],
+          "present": true,
+          "structural_units": 0,
+          "xml_article_elements": 0
+        }
+      },
+      "physical_shape": {
+        "bytes": 1645,
+        "law_body_children": [
+          "LawTitle",
+          "MainProvision",
+          "SupplProvision"
+        ],
+        "main_children": 0,
+        "status": "empty-main-and-supplement-xml",
+        "supplement_children": 0,
+        "xml_sentences": 0
+      },
+      "revision": "325AC0000000226_20170401_427AC0000000059",
+      "sha256": "9515730c5ff0e3eaac4a134e4ac48ed96ea04927f94fe8c98bb0ac6759c638ec",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_427AC0000000059?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "428AC0000000013",
+        "amendment_law_num": "平成二十八年法律第十三号",
+        "amendment_promulgate_date": "2016-03-31",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二十六号",
+        "law_revision_id": "325AC0000000226_20170401_428AC0000000013",
+        "law_title": "地方税法",
+        "main_provision": {
+          "direct_children": [],
+          "present": true,
+          "structural_units": 0,
+          "xml_article_elements": 0
+        }
+      },
+      "physical_shape": {
+        "bytes": 1714,
+        "law_body_children": [
+          "LawTitle",
+          "MainProvision",
+          "SupplProvision"
+        ],
+        "main_children": 0,
+        "status": "empty-main-and-supplement-xml",
+        "supplement_children": 0,
+        "xml_sentences": 0
+      },
+      "revision": "325AC0000000226_20170401_428AC0000000013",
+      "sha256": "f745f4f8080b15754630780ac3c3b0390c195e6fd2f23f33248830589853f9ba",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000013?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "428AC0000000039",
+        "amendment_law_num": "平成二十八年法律第三十九号",
+        "amendment_promulgate_date": "2016-05-18",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二十六号",
+        "law_revision_id": "325AC0000000226_20170401_428AC0000000039",
+        "law_title": "地方税法",
+        "main_provision": {
+          "direct_children": [],
+          "present": true,
+          "structural_units": 0,
+          "xml_article_elements": 0
+        }
+      },
+      "physical_shape": {
+        "bytes": 1810,
+        "law_body_children": [
+          "LawTitle",
+          "MainProvision",
+          "SupplProvision"
+        ],
+        "main_children": 0,
+        "status": "empty-main-and-supplement-xml",
+        "supplement_children": 0,
+        "xml_sentences": 0
+      },
+      "revision": "325AC0000000226_20170401_428AC0000000039",
+      "sha256": "5b7b93038faa66705409a76177eb3eafc826101dbeb63add20d56d8187ab3e64",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000039?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "428AC0000000047",
+        "amendment_law_num": "平成二十八年法律第四十七号",
+        "amendment_promulgate_date": "2016-05-20",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二十六号",
+        "law_revision_id": "325AC0000000226_20170401_428AC0000000047",
+        "law_title": "地方税法",
+        "main_provision": {
+          "direct_children": [],
+          "present": true,
+          "structural_units": 0,
+          "xml_article_elements": 0
+        }
+      },
+      "physical_shape": {
+        "bytes": 1792,
+        "law_body_children": [
+          "LawTitle",
+          "MainProvision",
+          "SupplProvision"
+        ],
+        "main_children": 0,
+        "status": "empty-main-and-supplement-xml",
+        "supplement_children": 0,
+        "xml_sentences": 0
+      },
+      "revision": "325AC0000000226_20170401_428AC0000000047",
+      "sha256": "05f1cc5b0bfa09689d49c7a4edb53612bad648af37e1b59e22bf5fbadc73ef2e",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000047?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "428AC0000000063",
+        "amendment_law_num": "平成二十八年法律第六十三号",
+        "amendment_promulgate_date": "2016-06-03",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二十六号",
+        "law_revision_id": "325AC0000000226_20170401_428AC0000000063",
+        "law_title": "地方税法",
+        "main_provision": {
+          "direct_children": [],
+          "present": true,
+          "structural_units": 0,
+          "xml_article_elements": 0
+        }
+      },
+      "physical_shape": {
+        "bytes": 1714,
+        "law_body_children": [
+          "LawTitle",
+          "MainProvision",
+          "SupplProvision"
+        ],
+        "main_children": 0,
+        "status": "empty-main-and-supplement-xml",
+        "supplement_children": 0,
+        "xml_sentences": 0
+      },
+      "revision": "325AC0000000226_20170401_428AC0000000063",
+      "sha256": "4edad4aef5cce00ca6d4ad9e672d1549eee3e73be118ec36c8ce04197b905dac",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000063?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "428AC1000000070",
+        "amendment_law_num": "平成二十八年法律第七十号",
+        "amendment_promulgate_date": "2016-06-07",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二十六号",
+        "law_revision_id": "325AC0000000226_20170401_428AC1000000070",
+        "law_title": "地方税法",
+        "main_provision": {
+          "direct_children": [],
+          "present": true,
+          "structural_units": 0,
+          "xml_article_elements": 0
+        }
+      },
+      "physical_shape": {
+        "bytes": 1723,
+        "law_body_children": [
+          "LawTitle",
+          "MainProvision",
+          "SupplProvision"
+        ],
+        "main_children": 0,
+        "status": "empty-main-and-supplement-xml",
+        "supplement_children": 0,
+        "xml_sentences": 0
+      },
+      "revision": "325AC0000000226_20170401_428AC1000000070",
+      "sha256": "f7052d3c31f5cc09d59b5f67e1a939db3dbdc99f9e38236434b4dc32e9c2aa32",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC1000000070?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "429AC0000000002",
+        "amendment_law_num": "平成二十九年法律第二号",
+        "amendment_promulgate_date": "2017-03-31",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二十六号",
+        "law_revision_id": "325AC0000000226_20170401_429AC0000000002",
+        "law_title": "地方税法",
+        "main_provision": {
+          "direct_children": [
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter"
+          ],
+          "present": true,
+          "structural_units": 1339,
+          "xml_article_elements": 3568
+        }
+      },
+      "physical_shape": {
+        "status": "populated-exact-revision-xml"
+      },
+      "revision": "325AC0000000226_20170401_429AC0000000002",
+      "sha256": "07a0546f1e48a2f292fc0e03d9a12d7dbc7c8e8f760d4438320e46c802e5fcc0",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_429AC0000000002?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "428AC0000000044",
+        "amendment_law_num": "平成二十八年法律第四十四号",
+        "amendment_promulgate_date": "2016-05-20",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百十一号",
+        "law_revision_id": "325AC0000000211_20170401_428AC0000000044",
+        "law_title": "地方交付税法",
+        "main_provision": {
+          "direct_children": [],
+          "present": true,
+          "structural_units": 0,
+          "xml_article_elements": 0
+        }
+      },
+      "physical_shape": {
+        "bytes": 1714,
+        "law_body_children": [
+          "LawTitle",
+          "MainProvision",
+          "SupplProvision"
+        ],
+        "main_children": 0,
+        "status": "empty-main-and-supplement-xml",
+        "supplement_children": 0,
+        "xml_sentences": 0
+      },
+      "revision": "325AC0000000211_20170401_428AC0000000044",
+      "sha256": "1f0e7cf23322e8b54ca865b657af559f0b99fa48f5bd508991707d896a0ec2a1",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000211_20170401_428AC0000000044?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "429AC0000000003",
+        "amendment_law_num": "平成二十九年法律第三号",
+        "amendment_promulgate_date": "2017-03-31",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百十一号",
+        "law_revision_id": "325AC0000000211_20170401_429AC0000000003",
+        "law_title": "地方交付税法",
+        "main_provision": {
+          "direct_children": [
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article"
+          ],
+          "present": true,
+          "structural_units": 32,
+          "xml_article_elements": 245
+        }
+      },
+      "physical_shape": {
+        "status": "populated-exact-revision-xml"
+      },
+      "revision": "325AC0000000211_20170401_429AC0000000003",
+      "sha256": "4339b0d04f6abc762141a016a301a037f5e88d6e4e98229dcf5bc9c80dbe3957",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000211_20170401_429AC0000000003?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2016-04-01",
+        "amendment_law_id": "427AC0000000050",
+        "amendment_law_num": "平成二十七年法律第五十号",
+        "amendment_promulgate_date": "2015-06-26",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "平成五年法律第七十二号",
+        "law_revision_id": "405AC0000000072_20160401_427AC0000000050",
+        "law_title": "特定農山村地域における農林業等の活性化のための基盤整備の促進に関する法律",
+        "main_provision": {
+          "direct_children": [],
+          "present": true,
+          "structural_units": 0,
+          "xml_article_elements": 0
+        }
+      },
+      "physical_shape": {
+        "bytes": 2312,
+        "law_body_children": [
+          "LawTitle",
+          "MainProvision",
+          "SupplProvision"
+        ],
+        "main_children": 0,
+        "status": "empty-main-and-supplement-xml",
+        "supplement_children": 0,
+        "xml_sentences": 0
+      },
+      "revision": "405AC0000000072_20160401_427AC0000000050",
+      "sha256": "d21f6e88b16c5191b1be3cb799aaefd10c74c000a9cafa14b64bf058383a95c7",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/405AC0000000072_20160401_427AC0000000050?response_format=xml"
+    },
+    {
+      "metadata": {
+        "amendment_enforcement_date": "2016-04-01",
+        "amendment_law_id": "427AC0000000063",
+        "amendment_law_num": "平成二十七年法律第六十三号",
+        "amendment_promulgate_date": "2015-09-04",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "平成五年法律第七十二号",
+        "law_revision_id": "405AC0000000072_20160401_427AC0000000063",
+        "law_title": "特定農山村地域における農林業等の活性化のための基盤整備の促進に関する法律",
+        "main_provision": {
+          "direct_children": [
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article",
+            "Article"
+          ],
+          "present": true,
+          "structural_units": 24,
+          "xml_article_elements": 55
+        }
+      },
+      "physical_shape": {
+        "status": "populated-exact-revision-xml"
+      },
+      "revision": "405AC0000000072_20160401_427AC0000000063",
+      "sha256": "6c6d224c56ce0148cea8012553f26c11b6829fb6fff5299a644cf30b10cd9fd0",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/405AC0000000072_20160401_427AC0000000063?response_format=xml"
+    }
+  ],
+  "legal_applicability": "unverified",
+  "limits": [
+    "Empty exact responses have no legal text. The reviewed addresses have affirmative alternative evidence.",
+    "Local Allocation Tax was directly selected by the official date-specific JSON API. The legal trees were compared after excluding whitespace-only nodes; response envelopes and attachments were outside this comparison.",
+    "The 2016 citation has a matching populated exact XML body and promulgated paragraphs. The 2016 date selector rejects queries below its official floor.",
+    "The rules governing actual cases and transitional application remain unverified. No legal defect is inferred solely from an empty XML response."
+  ],
+  "official_same_date_selections": [
+    {
+      "asof": "2017-04-01",
+      "latest_dated_candidates": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070",
+        "325AC0000000226_20170401_429AC0000000002"
+      ],
+      "law": "325AC0000000226",
+      "revision": "325AC0000000226_20170401_429AC0000000002",
+      "sha256": "07a0546f1e48a2f292fc0e03d9a12d7dbc7c8e8f760d4438320e46c802e5fcc0",
+      "status": "official-asof-populated-candidate",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2017-04-01&response_format=xml"
+    },
+    {
+      "asof": "2017-04-01",
+      "latest_dated_candidates": [
+        "405AC0000000072_20160401_427AC0000000050",
+        "405AC0000000072_20160401_427AC0000000063"
+      ],
+      "law": "405AC0000000072",
+      "revision": "405AC0000000072_20160401_427AC0000000063",
+      "sha256": "6c6d224c56ce0148cea8012553f26c11b6829fb6fff5299a644cf30b10cd9fd0",
+      "status": "official-asof-populated-candidate",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/405AC0000000072?asof=2017-04-01&response_format=xml"
+    },
+    {
+      "archive": "api/asof-text/325AC0000000211/2017-04-01.date.json",
+      "asof": "2017-04-01",
+      "comparison": "ordered-tags-attributes-and-nonblank-text-match-exact-xml",
+      "exact_xml_sha256": "4339b0d04f6abc762141a016a301a037f5e88d6e4e98229dcf5bc9c80dbe3957",
+      "http_status": 200,
+      "latest_dated_candidates": [
+        "325AC0000000211_20170401_428AC0000000044",
+        "325AC0000000211_20170401_429AC0000000003"
+      ],
+      "law": "325AC0000000211",
+      "revision": "325AC0000000211_20170401_429AC0000000003",
+      "sha256": "68206a9916aefc180e4ed6b338c1ca893785623db3774bc959ad16998f2a5be8",
+      "status": "official-asof-json-matches-populated-exact-xml",
+      "tree_sha256": "43ea5de2bff5d55ea46892e550e8a35343e91005b2115f3602bd3e09fd2b8249",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000211?asof=2017-04-01&response_format=json"
+    }
+  ],
+  "pre_floor_rural": {
+    "primary_evidence": {
+      "commencement": "2016-04-01",
+      "earlier_enactment": {
+        "dates": [
+          [
+            "DA00199",
+            "第一条　この法律は、平成二十八年四月一日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+          ],
+          [
+            "DA00200",
+            "一　第六条、第八条（農業振興地域の整備に関する法律第三条の二及び第三条の三第二項の改正規定に限る。）、第九条（特定農山村地域における農林業等の活性化のための基盤整備の促進に関する法律第四条第八項の改正規定に限る。）、第十一条（採石法第三十三条の十七の次に一条を加える改正規定に限る。）及び第十七条（建築基準法第八十条を削る改正規定、同法第八十条の二を同法第八十条とする改正規定、同法第八十条の三を同法第八十条の二とする改正規定及び同法第八十三条の改正規定を除く。）の規定並びに附則第四条及び第六条から第八条までの規定　公布の日"
+          ],
+          [
+            "DA00201",
+            "二　第十一条（採石法第三十三条の十七の次に一条を加える改正規定を除く。）及び第十四条の規定　公布の日から起算して六月を経過した日"
+          ],
+          [
+            "DA00202",
+            "三　第十条及び第十九条の規定　平成二十九年四月一日"
+          ],
+          [
+            "DA00203",
+            "四　第十三条、第十五条及び第十六条の規定並びに附則第五条及び第九条（地方自治法（昭和二十二年法律第六十七号）別表第一租税特別措置法（昭和三十二年法律第二十六号）の項第一号の改正規定に限る。）の規定　公布の日から起算して二年を超えない範囲内において政令で定める日"
+          ],
+          [
+            "DA00204",
+            "五　第十二条の規定及び附則第十一条の規定　平成三十年四月一日"
+          ]
+        ],
+        "directive": [
+          [
+            "CA00075",
+            "第九条　特定農山村地域における農林業等の活性化のための基盤整備の促進に関する法律（平成五年法律第七十二号）の一部を次のように改正する。"
+          ],
+          [
+            "CA00076",
+            "第四条第八項中「協議し、その同意を得なければ」を「協議しなければ」に改め、同項に後段として次のように加える。"
+          ],
+          [
+            "CA00077",
+            "この場合において、同号に掲げる事項のうち農林地所有権移転等促進事業に係るものについては、都道府県知事の同意を得なければならない。"
+          ],
+          [
+            "CA00078",
+            "第八条に次の一項を加える。"
+          ],
+          [
+            "CA00079",
+            "６　計画作成市町村が農地法第四条第一項に規定する指定市町村である場合における前三項の規定の適用については、第三項中「要件に」とあるのは「要件及び次項第一号に掲げる要件に該当する場合にあっては周辺の農用地に係る営農条件に支障を生ずるおそれがないと認められることその他の農林水産省令で定める要件に」と、第四項中「次に掲げる要件のいずれか」とあるのは「第二号に掲げる要件」と、前項中「都道府県知事」とあるのは「計画作成市町村」と、「について同項の承認をしよう」とあるのは「を定めよう」とする。"
+          ]
+        ],
+        "source": {
+          "archive": "ndl/house-enactments/ad725a55a4feb179a10f939b33c18292012e481d5f888d4566b6ee1d1be0f9f1.html",
+          "bytes": 59997,
+          "page_title": "地域の自主性及び自立性を高めるための改革の推進を図るための関係法律の整備に関する法律",
+          "sha256": "79f9258359417d8ee4980427a7c59734ff17d3be79526d2f056d7b9d4d83d980",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18920150626050.htm"
+        }
+      },
+      "later_enactment": {
+        "dates": [
+          [
+            "DA00819",
+            "第一条　この法律は、平成二十八年四月一日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+          ],
+          [
+            "DA00820",
+            "一　附則第二十八条、第二十九条第一項及び第三項、第三十条から第四十条まで、第四十七条（都道府県農業会議及び全国農業会議所の役員に係る部分に限る。）、第五十条、第百九条並びに第百十五条の規定　公布の日（以下「公布日」という。）"
+          ],
+          [
+            "DA00821",
+            "二　附則第百十二条の規定　民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律（平成二十七年法律第▼▼▼号）の公布の日又は公布日のいずれか遅い日"
+          ],
+          [
+            "DA00822",
+            "三　附則第百十三条の規定　医療法の一部を改正する法律（平成二十七年法律第▼▼▼号）の公布の日又は公布日のいずれか遅い日"
+          ]
+        ],
+        "directive": [
+          [
+            "DA01177",
+            "第八十六条　特定農山村地域における農林業等の活性化のための基盤整備の促進に関する法律（平成五年法律第七十二号）の一部を次のように改正する。"
+          ],
+          [
+            "DA01178",
+            "第八条第一項中「農業委員会」の下に「（農業委員会等に関する法律（昭和二十六年法律第八十八号）第三条第一項ただし書又は第五項の規定により農業委員会を置かない市町村にあっては、市町村長。以下同じ。）」を加え、同条第六項中「前三項」を「第三項及び前項」に、「次項第一号」を「第六項第一号」に、「第四項」を「前項」に改め、「、前項中「都道府県知事」とあるのは「計画作成市町村」と、「について同項の承認をしよう」とあるのは「を定めよう」と」を削り、同項を同条第七項とし、同条中第五項を削り、第四項を第六項とし、第三項の次に次の二項を加える。"
+          ],
+          [
+            "DA01179",
+            "４　農業委員会は、第六項第一号に掲げる要件に該当する所有権移転等促進計画について第一項の決定をしようとするとき（当該所有権移転等促進計画に係る同号に規定する農用地の全部又は一部が三十アールを超える農地（耕作の目的に供される土地をいう。）であるときに限る。）は、あらかじめ、農業委員会等に関する法律第四十三条第一項に規定する都道府県機構（次項において「都道府県機構」という。）の意見を聴かなければならない。ただし、同法第四十二条第一項の規定による都道府県知事の指定がされていない場合については、この限りでない。"
+          ],
+          [
+            "DA01180",
+            "５　前項に規定するもののほか、農業委員会は、次項第一号に掲げる要件に該当する所有権移転等促進計画について第一項の決定をするため必要があると認めるときは、都道府県機構の意見を聴くことができる。"
+          ],
+          [
+            "DA01181",
+            "第九条第二項ただし書中「前条第四項」を「前条第六項」に改める。"
+          ],
+          [
+            "DA01182",
+            "第二十四条中「第八条第四項」を「第八条第六項」に改める。"
+          ]
+        ],
+        "source": {
+          "archive": "ndl/house-enactments/65a158fd2b3368eafd1f1975b184c05ef52b9a35bb0345489bf1ac55d8a04bf6.html",
+          "bytes": 291076,
+          "page_title": "農業協同組合法等の一部を改正する等の法律",
+          "sha256": "0229757ba1de6eaa44267b46909396ba05eab655128c6e187367ffb1a6e10976",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18920150904063.htm"
+        },
+        "transition": [
+          [
+            "DA01184",
+            "第八十七条　施行日前にされた前条の規定による改正前の特定農山村地域における農林業等の活性化のための基盤整備の促進に関する法律（次項において「旧特定農山村法」という。）第八条第一項の決定は、前条の規定による改正後の特定農山村地域における農林業等の活性化のための基盤整備の促進に関する法律（次項において「新特定農山村法」という。）第八条第一項の決定とみなす。"
+          ],
+          [
+            "DA01185",
+            "２　前項の場合において、旧特定農山村法第八条第五項の規定により都道府県農業会議が意見を述べていない場合であって、新特定農山村法第八条第六項第一号に掲げる要件に該当する所有権移転等促進計画に係る同号に規定する農用地の全部又は一部が三十アールを超える農地であるときは、都道府県知事は、都道府県機構の意見を聴かなければならない。ただし、新農業委員会法第四十二条第一項の規定による都道府県知事の指定がされていない場合は、この限りでない。"
+          ]
+        ]
+      },
+      "matched_rural_addresses": [
+        {
+          "address": [
+            "8",
+            "4",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "8",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[4]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+              "text": "農業委員会は、第六項第一号に掲げる要件に該当する所有権移転等促進計画について第一項の決定をしようとするとき（当該所有権移転等促進計画に係る同号に規定する農用地の全部又は一部が三十アールを超える農地（耕作の目的に供される土地をいう。）であるときに限る。）は、あらかじめ、農業委員会等に関する法律第四十三条第一項に規定する都道府県機構（次項において「都道府県機構」という。）の意見を聴かなければならない。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[4]/ParagraphSentence[1]/Sentence[2]",
+              "text": "ただし、同法第四十二条第一項の規定による都道府県知事の指定がされていない場合については、この限りでない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[4]"
+        },
+        {
+          "address": [
+            "8",
+            "5",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "8",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "5",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[5]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+              "text": "前項に規定するもののほか、農業委員会は、次項第一号に掲げる要件に該当する所有権移転等促進計画について第一項の決定をするため必要があると認めるときは、都道府県機構の意見を聴くことができる。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[5]"
+        },
+        {
+          "address": [
+            "8",
+            "7",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "8",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "7",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[7]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[7]/ParagraphSentence[1]/Sentence[1]",
+              "text": "計画作成市町村が農地法第四条第一項に規定する指定市町村である場合における第三項及び前項の規定の適用については、第三項中「要件に」とあるのは「要件及び第六項第一号に掲げる要件に該当する場合にあっては周辺の農用地に係る営農条件に支障を生ずるおそれがないと認められることその他の農林水産省令で定める要件に」と、前項中「次に掲げる要件のいずれか」とあるのは「第二号に掲げる要件」とする。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[7]"
+        }
+      ],
+      "renumbered_6_to_7_edits": [
+        [
+          "前三項",
+          "第三項及び前項"
+        ],
+        [
+          "次項第一号",
+          "第六項第一号"
+        ],
+        [
+          "第四項",
+          "前項"
+        ],
+        [
+          "、前項中「都道府県知事」とあるのは「計画作成市町村」と、「について同項の承認をしよう」とあるのは「を定めよう」と",
+          ""
+        ]
+      ]
+    },
+    "rejected_selector": {
+      "archive": "api/asof-text/405AC0000000072/2016-04-20.floor.json",
+      "asof": "2016-04-20",
+      "body": {
+        "code": "400044",
+        "message": "法令の時点（asof）には2017-04-01以降を指定してください。"
+      },
+      "http_status": 400,
+      "law": "405AC0000000072",
+      "sha256": "d472e4927daa662bf44847fdc1c6dae65847d0228b036a2002de57e2602312a4",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/405AC0000000072?asof=2016-04-20&response_format=json"
+    }
+  },
+  "prior_specialized_overlap": {
+    "exact_empty_bodies_reused": 8,
+    "path": "evidence/history-source-empty-main-audit.json",
+    "sha256": "fa719def433e56bafc55c110f199ad13bdf88461f76b31bd3c3c15e7e9c38be8",
+    "source_occurrences_repeated": 0
+  },
+  "references": [
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "10",
+          "",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "13",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]/Paragraph[1]/Item[1]"
+          },
+          {
+            "kind": "Subitem1",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]/Paragraph[1]/Item[1]/Subitem1[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]/Paragraph[1]/Item[1]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]/Paragraph[1]/Item[1]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百十一号）第十条",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429CO0000000119",
+            "amendment_law_num": "平成二十九年政令第百十九号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十三年政令第二百六十七号",
+            "law_revision_id": "323CO0000000267_20170401_429CO0000000119",
+            "law_title": "地方財政法施行令",
+            "main_provision": {
+              "direct_children": [
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article"
+              ],
+              "present": true,
+              "structural_units": 54,
+              "xml_article_elements": 116
+            }
+          },
+          "revision": "323CO0000000267_20170401_429CO0000000119",
+          "sha256": "ef9ea11bf1267d99062114d994cc3ce75b63f08673cf66ab367cf7e4442b0f8f",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/323CO0000000267_20170401_429CO0000000119?response_format=xml"
+        },
+        "source_text": "地方交付税法（昭和二十五年法律第二百十一号）第十条の規定により算定した普通交付税の額、都の全区域を道府県とみなして同法第十四条の規定により算定した基準財政収入額から同条の規定により算定した地方揮発油譲与税、石油ガス譲与税及び航空機燃料譲与税の収入見込額（以下イ及び次号において「特定収入見込額」という。）を控除した額の七十五分の百に相当する額並びに特定収入見込額の合算額",
+        "span": [
+          7,
+          25
+        ]
+      },
+      "disposition": "direct-date-json-address-present",
+      "empty_exact_revisions": [
+        "325AC0000000211_20170401_428AC0000000044"
+      ],
+      "law": "325AC0000000211",
+      "populated_exact_candidate": {
+        "revision": "325AC0000000211_20170401_429AC0000000003",
+        "witness": {
+          "address": [
+            "10",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "10",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "普通交付税は、毎年度、基準財政需要額が基準財政収入額をこえる地方団体に対して、次項に定めるところにより交付する。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]"
+        }
+      }
+    },
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "5",
+          "2",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "13",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]/Paragraph[1]/Item[1]"
+          },
+          {
+            "kind": "Subitem1",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]/Paragraph[1]/Item[1]/Subitem1[2]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]/Paragraph[1]/Item[1]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]/Paragraph[1]/Item[1]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百二十六号）第五条第二項",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429CO0000000119",
+            "amendment_law_num": "平成二十九年政令第百十九号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十三年政令第二百六十七号",
+            "law_revision_id": "323CO0000000267_20170401_429CO0000000119",
+            "law_title": "地方財政法施行令",
+            "main_provision": {
+              "direct_children": [
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article"
+              ],
+              "present": true,
+              "structural_units": 54,
+              "xml_article_elements": 116
+            }
+          },
+          "revision": "323CO0000000267_20170401_429CO0000000119",
+          "sha256": "ef9ea11bf1267d99062114d994cc3ce75b63f08673cf66ab367cf7e4442b0f8f",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/323CO0000000267_20170401_429CO0000000119?response_format=xml"
+        },
+        "source_text": "特別区の存する区域を市町村とみなして地方交付税法第十四条の規定により算定した地方税法（昭和二十五年法律第二百二十六号）第五条第二項各号に掲げる税のうち同法第七百三十四条第一項及び第二項第二号の規定により都が課する税（以下ロにおいて「調整税」という。）並びに同法第七百三十五条第一項の規定により都が課する同法第五条第五項の税の収入見込額から調整税に係る当該収入見込額に地方自治法第二百八十二条第二項に規定する条例で定める割合を乗じて得た額を控除した額の七十五分の百に相当する額、特別区の存する区域を市町村とみなして地方交付税法第十四条の規定により算定した特別とん譲与税の収入見込額並びに特別区の存する区域を市町村とみなして同条の規定により算定した国有資産等所在市町村交付金の収入見込額の七十五分の百に相当する額の合算額",
+        "span": [
+          43,
+          65
+        ]
+      },
+      "disposition": "direct-date-xml-address-present",
+      "empty_exact_revisions": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070"
+      ],
+      "law": "325AC0000000226",
+      "populated_exact_candidate": {
+        "revision": "325AC0000000226_20170401_429AC0000000002",
+        "witness": {
+          "address": [
+            "5",
+            "2",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Section",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "5",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[6]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[6]/Paragraph[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[6]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+              "text": "市町村は、普通税として、次に掲げるものを課するものとする。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[6]/Paragraph[2]/ParagraphSentence[1]/Sentence[2]",
+              "text": "ただし、徴収に要すべき経費が徴収すべき税額に比して多額であると認められるものその他特別の事情があるものについては、この限りでない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[6]/Paragraph[2]"
+        }
+      }
+    },
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "2",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "78",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[137]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[137]/Paragraph[5]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[137]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[137]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成五年法律第七十二号）第二条第一項",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429CO0000000089",
+            "amendment_law_num": "平成二十九年政令第八十九号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十四年政令第二百九十五号",
+            "law_revision_id": "324CO0000000295_20170401_429CO0000000089",
+            "law_title": "土地改良法施行令",
+            "main_provision": {
+              "direct_children": [
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article"
+              ],
+              "present": true,
+              "structural_units": 139,
+              "xml_article_elements": 224
+            }
+          },
+          "revision": "324CO0000000295_20170401_429CO0000000089",
+          "sha256": "17239c96466dc034bb3d6879c7b6899d3ec3c86d179670d2da92f907f5d5291f",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/324CO0000000295_20170401_429CO0000000089?response_format=xml"
+        },
+        "source_text": "第一項第二号の二から第二号の五まで、第二号の七及び第八号に規定する土地改良事業であつて、特別豪雪地帯、振興山村、半島振興対策実施地域、過疎地域、特定農山村地域（特定農山村地域における農林業等の活性化のための基盤整備の促進に関する法律（平成五年法律第七十二号）第二条第一項に規定する特定農山村地域をいう。以下同じ。）又は急傾斜地帯（沖縄県、奄美群島又は離島に属するものを除く。）において行うものについての第一項の規定の適用については、第二項の規定にかかわらず、第一項第二号の二から第二号の五まで、第二号の七及び第八号中「百分の五十」とあるのは、「百分の五十五」とする。",
+        "span": [
+          117,
+          135
+        ]
+      },
+      "disposition": "direct-date-xml-address-present",
+      "empty_exact_revisions": [
+        "405AC0000000072_20160401_427AC0000000050"
+      ],
+      "law": "405AC0000000072",
+      "populated_exact_candidate": {
+        "revision": "405AC0000000072_20160401_427AC0000000063",
+        "witness": {
+          "address": [
+            "2",
+            "1",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "この法律において「特定農山村地域」とは、地勢等の地理的条件が悪く、農業の生産条件が不利な地域であり、かつ、土地利用の状況、農林業従事者数等からみて農林業が重要な事業である地域として、政令で定める要件に該当するものをいう。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]"
+        }
+      }
+    },
+    {
+      "asof": "2016-04-20",
+      "citation": {
+        "address": [
+          "8",
+          "4",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "14",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]/Paragraph[1]/Item[1]"
+          },
+          {
+            "kind": "Subitem1",
+            "number": "6",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]/Paragraph[1]/Item[1]/Subitem1[6]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]/Paragraph[1]/Item[1]/Subitem1[6]/Subitem1Sentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[14]/Paragraph[1]/Item[1]/Subitem1[6]/Subitem1Sentence[1]/Sentence[1]",
+        "quote": "平成五年法律第七十二号）第八条第四項",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2016-04-20",
+            "amendment_law_id": "428CO0000000203",
+            "amendment_law_num": "平成二十八年政令第二百三号",
+            "amendment_promulgate_date": "2016-04-20",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十六年政令第七十八号",
+            "law_revision_id": "326CO0000000078_20160420_428CO0000000203",
+            "law_title": "農業委員会等に関する法律施行令",
+            "main_provision": {
+              "direct_children": [
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article"
+              ],
+              "present": true,
+              "structural_units": 14,
+              "xml_article_elements": 47
+            }
+          },
+          "revision": "326CO0000000078_20160420_428CO0000000203",
+          "sha256": "6300364c2f098cccb2f074e7d01b30d95af5047a7c152fb85f46dc80a99b4112",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/326CO0000000078_20160420_428CO0000000203?response_format=xml"
+        },
+        "source_text": "特定農山村地域における農林業等の活性化のための基盤整備の促進に関する法律（平成五年法律第七十二号）第八条第四項及び第五項",
+        "span": [
+          37,
+          55
+        ]
+      },
+      "disposition": "pre-api-floor-enacted-address-present-in-populated-candidate",
+      "empty_exact_revisions": [
+        "405AC0000000072_20160401_427AC0000000050"
+      ],
+      "law": "405AC0000000072",
+      "populated_exact_candidate": {
+        "revision": "405AC0000000072_20160401_427AC0000000063",
+        "witness": {
+          "address": [
+            "8",
+            "4",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "8",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[4]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+              "text": "農業委員会は、第六項第一号に掲げる要件に該当する所有権移転等促進計画について第一項の決定をしようとするとき（当該所有権移転等促進計画に係る同号に規定する農用地の全部又は一部が三十アールを超える農地（耕作の目的に供される土地をいう。）であるときに限る。）は、あらかじめ、農業委員会等に関する法律第四十三条第一項に規定する都道府県機構（次項において「都道府県機構」という。）の意見を聴かなければならない。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[4]/ParagraphSentence[1]/Sentence[2]",
+              "text": "ただし、同法第四十二条第一項の規定による都道府県知事の指定がされていない場合については、この限りでない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[4]"
+        }
+      }
+    },
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "446",
+          "3",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "1_5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[3]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[3]/ParagraphSentence[1]/Sentence[2]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[3]/ParagraphSentence[1]/Sentence[2]",
+        "quote": "昭和二十五年法律第二百二十六号）第四百四十六条第三項",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "428M60000800087",
+            "amendment_law_num": "平成二十八年国土交通省令第八十七号",
+            "amendment_promulgate_date": "2016-12-28",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十年運輸省令第六十六号",
+            "law_revision_id": "330M50000800066_20170401_428M60000800087",
+            "law_title": "自動車損害賠償保障法施行規則",
+            "main_provision": {
+              "direct_children": [
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article"
+              ],
+              "present": true,
+              "structural_units": 45,
+              "xml_article_elements": 58
+            }
+          },
+          "revision": "330M50000800066_20170401_428M60000800087",
+          "sha256": "9064d4291a6fe0c0807423612aca38a173d252cec8c22d6ae67fbc46aa9d8456",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/330M50000800066_20170401_428M60000800087?response_format=xml"
+        },
+        "source_text": "ただし、運転者室又は前面ガラスのない検査対象外軽自動車及び道路運送車両法施行規則（昭和二十六年運輸省令第七十四号）第六十三条の二第三項ただし書の規定により臨時運転番号標の貸与を受けて運行の用に供する検査対象外軽自動車にあつては、検査対象外軽自動車の後面に取りつけられた車両番号標の左上部に、運転者室又は前面ガラスのない原動機付自転車にあつては、標識（地方税法（昭和二十五年法律第二百二十六号）第四百四十六条第三項（同法第一条第二項において準用する場合を含む。）に規定する標識をいう。以下同じ。）（標識が存しない場合及び標識にはりつけることが困難な場合にあつては、原動機付自転車の前面）に、運転者室又は前面ガラスのない締約国登録自動車にあつては、締約国登録自動車の後面に、それぞれ見やすいようにはりつけることによつて表示するものとする。",
+        "span": [
+          180,
+          206
+        ]
+      },
+      "disposition": "direct-date-xml-address-present",
+      "empty_exact_revisions": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070"
+      ],
+      "law": "325AC0000000226",
+      "populated_exact_candidate": {
+        "revision": "325AC0000000226_20170401_429AC0000000002",
+        "witness": {
+          "address": [
+            "446",
+            "3",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "3",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+            },
+            {
+              "kind": "Section",
+              "number": "3",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]"
+            },
+            {
+              "kind": "Article",
+              "number": "446",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[6]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "3",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[6]/Paragraph[3]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[6]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+              "text": "市町村は、当該市町村の条例で、軽自動車等に当該市町村の交付する標識を附すべき旨を定めている場合においては、第一項の規定にかかわらず、当該市町村の条例の定めるところによつて、当該軽自動車等の所有者に標識を交付する際、証紙徴収の方法によつて、軽自動車税を徴収することができる。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[6]/Paragraph[3]"
+        }
+      }
+    },
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "4",
+          "2",
+          "1"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "6",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[21]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[21]/Paragraph[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[21]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[21]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百二十六号）第四条第二項第一号",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429CO0000000100",
+            "amendment_law_num": "平成二十九年政令第百号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十四年政令第百八十四号",
+            "law_revision_id": "334CO0000000184_20170401_429CO0000000100",
+            "law_title": "国民年金法施行令",
+            "main_provision": {
+              "direct_children": [
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article"
+              ],
+              "present": true,
+              "structural_units": 108,
+              "xml_article_elements": 169
+            }
+          },
+          "revision": "334CO0000000184_20170401_429CO0000000100",
+          "sha256": "8c68bc4a9a77798278c3dfd2e974f2dfbcb07521f01e074a189fe694436ce61c",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/334CO0000000184_20170401_429CO0000000100?response_format=xml"
+        },
+        "source_text": "法第三十六条の三第一項に規定する所得は、前年の所得のうち、地方税法（昭和二十五年法律第二百二十六号）第四条第二項第一号に掲げる道府県民税（都が同法第一条第二項の規定によつて課する同法第四条第二項第一号に掲げる税を含む。以下同じ。）についての同法その他の道府県民税に関する法令の規定による非課税所得以外の所得とする。",
+        "span": [
+          34,
+          59
+        ]
+      },
+      "disposition": "direct-date-xml-address-present",
+      "empty_exact_revisions": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070"
+      ],
+      "law": "325AC0000000226",
+      "populated_exact_candidate": {
+        "revision": "325AC0000000226_20170401_429AC0000000002",
+        "witness": {
+          "address": [
+            "4",
+            "2",
+            "1"
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Section",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[5]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[5]/Paragraph[2]"
+            },
+            {
+              "kind": "Item",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[5]/Paragraph[2]/Item[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[5]/Paragraph[2]/Item[1]/ItemSentence[1]/Sentence[1]",
+              "text": "道府県民税"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[5]/Paragraph[2]/Item[1]"
+        }
+      }
+    },
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "34",
+          "1",
+          "3"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[3]"
+          },
+          {
+            "kind": "Article",
+            "number": "41",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[3]/Article[3]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[3]/Article[3]/Paragraph[3]"
+          },
+          {
+            "kind": "Item",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[3]/Article[3]/Paragraph[3]/Item[1]"
+          },
+          {
+            "kind": "Subitem1",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[3]/Article[3]/Paragraph[3]/Item[1]/Subitem1[3]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[3]/Article[3]/Paragraph[3]/Item[1]/Subitem1[3]/Subitem1Sentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[3]/Article[3]/Paragraph[3]/Item[1]/Subitem1[3]/Subitem1Sentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百二十六号）第三十四条第一項第三号",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "423M60000100132",
+            "amendment_law_num": "平成二十三年厚生労働省令第百三十二号",
+            "amendment_promulgate_date": "2011-10-21",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十五年厚生省令第十二号",
+            "law_revision_id": "335M50000100012_20170401_423M60000100132",
+            "law_title": "国民年金法施行規則",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 269,
+              "xml_article_elements": 365
+            }
+          },
+          "revision": "335M50000100012_20170401_423M60000100132",
+          "sha256": "355c1df6c801cfb7ade475f8988009e6d855d331d6c1c410afe291f29d9f10dc",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/335M50000100012_20170401_423M60000100132?response_format=xml"
+        },
+        "source_text": "受給権者が令第六条の二第二項第一号から第三号までの規定に該当するとき（地方税法（昭和二十五年法律第二百二十六号）第三十四条第一項第三号に規定する控除を受けたことにより同項第一号に該当する場合を除く。次号において同じ。）は、当該事実を明らかにすることができる市町村長の証明書",
+        "span": [
+          40,
+          67
+        ]
+      },
+      "disposition": "direct-date-xml-address-present",
+      "empty_exact_revisions": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070"
+      ],
+      "law": "325AC0000000226",
+      "populated_exact_candidate": {
+        "revision": "325AC0000000226_20170401_429AC0000000002",
+        "witness": {
+          "address": [
+            "34",
+            "1",
+            "3"
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+            },
+            {
+              "kind": "Section",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]"
+            },
+            {
+              "kind": "Subsection",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]"
+            },
+            {
+              "kind": "Division",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "34",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[1]/Article[3]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[1]/Article[3]/Paragraph[1]"
+            },
+            {
+              "kind": "Item",
+              "number": "3",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[1]/Article[3]/Paragraph[1]/Item[3]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Column[1]/Sentence[1]",
+              "text": "前年中に自己又は自己と生計を一にする配偶者その他の親族の負担すべき社会保険料（所得税法第七十四条第二項に規定する社会保険料（租税特別措置法第四十一条の七第二項において社会保険料とみなされる金銭の額を含む。）をいう。）を支払つた、又は給与から控除される所得割の納税義務者"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[1]/Article[3]/Paragraph[1]/Item[3]/ItemSentence[1]/Column[2]/Sentence[1]",
+              "text": "その支払つた、又は給与から控除される金額"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[1]/Article[3]/Paragraph[1]/Item[3]"
+        }
+      }
+    },
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "10",
+          "3",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百十一号）第十条第三項",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429CO0000000084",
+            "amendment_law_num": "平成二十九年政令第八十四号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十六年政令第二百五十八号",
+            "law_revision_id": "336CO0000000258_20170401_429CO0000000084",
+            "law_title": "後進地域の開発に関する公共事業に係る国の負担割合の特例に関する法律施行令",
+            "main_provision": {
+              "direct_children": [
+                "Article",
+                "Article",
+                "Article",
+                "Article"
+              ],
+              "present": true,
+              "structural_units": 4,
+              "xml_article_elements": 20
+            }
+          },
+          "revision": "336CO0000000258_20170401_429CO0000000084",
+          "sha256": "649c299b5759e35440f425fd3dfddb032a92d493ed6ca169184a92b956799a4f",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/336CO0000000258_20170401_429CO0000000084?response_format=xml"
+        },
+        "source_text": "各年度の開発指定事業に係る引上率の法第三条第四項の規定による通知は、当該各年度の前年度の普通交付税の額の地方交付税法（昭和二十五年法律第二百十一号）第十条第三項の規定による決定又は変更のあつた日から三十日以内にするものとする。",
+        "span": [
+          59,
+          80
+        ]
+      },
+      "disposition": "direct-date-json-address-present",
+      "empty_exact_revisions": [
+        "325AC0000000211_20170401_428AC0000000044"
+      ],
+      "law": "325AC0000000211",
+      "populated_exact_candidate": {
+        "revision": "325AC0000000211_20170401_429AC0000000003",
+        "witness": {
+          "address": [
+            "10",
+            "3",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "10",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "3",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[3]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+              "text": "総務大臣は、前二項の規定により交付すべき普通交付税の額を、遅くとも毎年八月三十一日までに決定しなければならない。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[3]/ParagraphSentence[1]/Sentence[2]",
+              "text": "但し、交付税の総額の増加その他特別の事由がある場合においては、九月一日以後において、普通交付税の額を決定し、又は既に決定した普通交付税の額を変更することができる。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[3]"
+        }
+      }
+    },
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "4",
+          "2",
+          "1"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百二十六号）第四条第二項第一号",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429CO0000000096",
+            "amendment_law_num": "平成二十九年政令第九十六号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十六年政令第四百五号",
+            "law_revision_id": "336CO0000000405_20170401_429CO0000000096",
+            "law_title": "児童扶養手当法施行令",
+            "main_provision": {
+              "direct_children": [
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article",
+                "Article"
+              ],
+              "present": true,
+              "structural_units": 17,
+              "xml_article_elements": 56
+            }
+          },
+          "revision": "336CO0000000405_20170401_429CO0000000096",
+          "sha256": "9c280eb372233c3a97137589005431061f718d5554cc1a6c26b47c90fe5919e8",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/336CO0000000405_20170401_429CO0000000096?response_format=xml"
+        },
+        "source_text": "法第九条から第十一条までに規定する所得は、前年の所得のうち、地方税法（昭和二十五年法律第二百二十六号）第四条第二項第一号に掲げる道府県民税（都が同法第一条第二項の規定によつて課する同法第四条第二項第一号に掲げる税を含む。以下同じ。）についての同法その他の道府県民税に関する法令の規定による非課税所得以外の所得（母子及び父子並びに寡婦福祉法施行令（昭和三十九年政令第二百二十四号）第二十九条第一項に規定する母子家庭高等職業訓練修了支援給付金及び同令第三十一条の九第一項に規定する父子家庭高等職業訓練修了支援給付金（次条第一項において「母子家庭高等職業訓練修了支援給付金等」という。）に係るものを除く。）とする。",
+        "span": [
+          35,
+          60
+        ]
+      },
+      "disposition": "direct-date-xml-address-present",
+      "empty_exact_revisions": [
+        "325AC0000000226_20170401_427AC0000000047",
+        "325AC0000000226_20170401_427AC0000000059",
+        "325AC0000000226_20170401_428AC0000000013",
+        "325AC0000000226_20170401_428AC0000000039",
+        "325AC0000000226_20170401_428AC0000000047",
+        "325AC0000000226_20170401_428AC0000000063",
+        "325AC0000000226_20170401_428AC1000000070"
+      ],
+      "law": "325AC0000000226",
+      "populated_exact_candidate": {
+        "revision": "325AC0000000226_20170401_429AC0000000002",
+        "witness": {
+          "address": [
+            "4",
+            "2",
+            "1"
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Section",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[5]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[5]/Paragraph[2]"
+            },
+            {
+              "kind": "Item",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[5]/Paragraph[2]/Item[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[5]/Paragraph[2]/Item[1]/ItemSentence[1]/Sentence[1]",
+              "text": "道府県民税"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[5]/Paragraph[2]/Item[1]"
+        }
+      }
+    },
+    {
+      "asof": "2017-04-01",
+      "citation": {
+        "address": [
+          "10",
+          "3",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "8",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]"
+          },
+          {
+            "kind": "Article",
+            "number": "43",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Article[5]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Article[5]/Paragraph[2]"
+          },
+          {
+            "kind": "Sentence",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十五年法律第二百十一号）第十条第三項",
+        "source": {
+          "metadata": {
+            "amendment_enforcement_date": "2017-04-01",
+            "amendment_law_id": "429CO0000000057",
+            "amendment_law_num": "平成二十九年政令第五十七号",
+            "amendment_promulgate_date": "2017-03-29",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十七年政令第二百八十八号",
+            "law_revision_id": "337CO0000000288_20170401_429CO0000000057",
+            "law_title": "災害対策基本法施行令",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 62,
+              "xml_article_elements": 121
+            }
+          },
+          "revision": "337CO0000000288_20170401_429CO0000000057",
+          "sha256": "3ca6bef679849f628c344ce7440a7e99faa2df849c369c1aa46403161d16acfc",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337CO0000000288_20170401_429CO0000000057?response_format=xml"
+        },
+        "source_text": "前項の標準税収入額は、道府県にあつては、地方交付税法（昭和二十五年法律第二百十一号）第十条第三項本文の規定により総務大臣が決定した当該年度（災害の発生した日の属する会計年度をいう。）の普通交付税の額（同項ただし書の規定により総務大臣が当該額を変更した場合には、当該変更後の額とする。）の算定に用いられた基準財政収入額（同法附則第七条の二第一項及び第七条の三第一項の規定の適用がないものとした場合における同法第十四条の規定により算定した基準財政収入額から当該基準財政収入額の算定基礎となつた地方揮発油譲与税、石油ガス譲与税、航空機燃料譲与税及び交通安全対策特別交付金に係る額を控除した額とする。）の七十五分の百に相当する額並びに当該基準財政収入額の算定基礎となつた地方揮発油譲与税及び石油ガス譲与税に係る額の合算額とし、市町村にあつては、当該普通交付税の額の算定に用いられた基準財政収入額（同法附則第七条の二第二項及び第七条の三第二項の規定の適用がないものとした場合における同法第十四条の規定により算定した基準財政収入額から当該基準財政収入額の算定基礎となつた事業所税、軽油引取税交付金、地方揮発油譲与税、特別とん譲与税、石油ガス譲与税、自動車重量譲与税、航空機燃料譲与税及び交通安全対策特別交付金に係る額を控除した額とする。）の七十五分の百に相当する額並びに当該基準財政収入額の算定基礎となつた地方揮発油譲与税及び自動車重量譲与税に係る額の合算額とし、都及び特別区にあつては、これらに準ずるものとして総務省令で定める額とする。",
+        "span": [
+          27,
+          48
+        ]
+      },
+      "disposition": "direct-date-json-address-present",
+      "empty_exact_revisions": [
+        "325AC0000000211_20170401_428AC0000000044"
+      ],
+      "law": "325AC0000000211",
+      "populated_exact_candidate": {
+        "revision": "325AC0000000211_20170401_429AC0000000003",
+        "witness": {
+          "address": [
+            "10",
+            "3",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "10",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "3",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[3]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+              "text": "総務大臣は、前二項の規定により交付すべき普通交付税の額を、遅くとも毎年八月三十一日までに決定しなければならない。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[3]/ParagraphSentence[1]/Sentence[2]",
+              "text": "但し、交付税の総額の増加その他特別の事由がある場合においては、九月一日以後において、普通交付税の額を決定し、又は既に決定した普通交付税の額を変更することができる。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[3]"
+        }
+      }
+    }
+  ],
+  "source_occurrences": 10,
+  "source_scan_sha256": "15d365a00c25522be9f80d90e99999e89543c03a6733f851c46a2f3af875ed54"
+}

@@ -1,0 +1,1428 @@
+{
+  "authority": {
+    "act_31": {
+      "archive": "ndl/house-enactments/09cfa2df2ef20063670a416d4508986a6f6cbf2cf831c27cbf8c14ac63996562.html",
+      "bytes": 268764,
+      "page_title": "健康保険法等の一部を改正する法律",
+      "sha256": "631d995ad28b995196f3289d10968bc8c31c2812865f209aa4a870632a03c647",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260605031.htm"
+    },
+    "act_52": {
+      "archive": "ndl/house-enactments/ba8ca56e557296b59e904ac675fdc5d3cb589a62f3514d7a3f7fea6d9356508b.html",
+      "bytes": 325546,
+      "page_title": "事業性融資の推進等に関する法律",
+      "sha256": "bb48e140b6b2c3017b054e0f8755bd54e7b81a585d589261db23122127416c65",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240614052.htm"
+    },
+    "cabinet_order_index": {
+      "identity": {
+        "announcement": "令和7年7月2日政令第242号",
+        "effect_status": "有効",
+        "events": [],
+        "links": [],
+        "ndl_id": "0000168688",
+        "promulgated": "2025-07-02",
+        "sources": {
+          "detail": {
+            "archive": "api/ndl-index/925010443a8b8e9b4163b568e22a08cc3843fbafe88d0fee602c6c061c0e507c.json",
+            "sha256": "158b33c5e39dc160688366a21a1ca1e3925676cada4f602e9dbda90553c58c03",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000168688"
+          },
+          "history": {
+            "archive": "api/ndl-index/9dd0bb8bccb572bddd55dd38f26155a081a98b123a532481b9c1b9f5126e8522.json",
+            "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000168688"
+          },
+          "links": {
+            "archive": "api/ndl-index/f6bcf6ea54dca28043bebd2d152b7d88ea0b23d4e13af5dcf7bd499d9da31122.json",
+            "sha256": "373a557a06d4f3e58df5512baa8a8bc7820227d0514ed891b7e6c3fc6ded129a",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000168688"
+          }
+        },
+        "title": "事業性融資の推進等に関する法律の施行期日を定める政令"
+      },
+      "lookup": {
+        "archive": "api/ndl-index/696eb0af98cfe132f7f9599975f0b954950d77a3efa4a35e19aa4d57e030cf4a.json",
+        "sha256": "a50a6a5a5e52f202a79e052150d1431bedd8947f334954a71592c5e1fbbf717e",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/search/detail?fw=%E4%BB%A4%E5%92%8C7%E5%B9%B4%E6%94%BF%E4%BB%A4%E7%AC%AC242%E5%8F%B7&fwc=0"
+      }
+    },
+    "commencement_clause": [
+      [
+        "DA01288",
+        "第一条　この法律は、公布の日から起算して二年六月を超えない範囲内において政令で定める日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+      ],
+      [
+        "DA01289",
+        "一　附則第四十八条の規定　公布の日"
+      ],
+      [
+        "DA01290",
+        "二　附則第九条から第二十五条までの規定　民事関係手続等における情報通信技術の活用等の推進を図るための関係法律の整備に関する法律（令和五年法律第五十三号）の施行の日（以下「整備法施行日」という。）"
+      ]
+    ],
+    "fsa": {
+      "archive": "official/fsa/1f4f00296d708c982b866de14d7c659cdf7d8f91181b94ed63651453ba4303fb.html",
+      "reported_day": "2026-05-25",
+      "sha256": "56922ecc7db30dc742a06455cedcf41a9e0547148ffff78e8aae011e8bc28892",
+      "statement": "令和８年５月25日、「事業性融資の推進等に関する法律」が施行され、事業の将来性に基づく融資（事業性融資）を進めるにあたっての有用な選択肢である企業価値担保権が導入されます。",
+      "url": "https://www.fsa.go.jp/news/r7/sonota/20260518/20260518.html"
+    }
+  },
+  "inputs": {
+    "evidence/history-national-first-unprioritized-batch.json": "466c3011b16be260f0c3893cc0dba735de0784bd94dd5e22afc202d675a45d86",
+    "evidence/history-national-first-unprioritized-retry.json": "6b453fcdf45fca59cf6d27f3976d1b326ad03fe366b6598df64ee401bca38b78"
+  },
+  "legal_applicability": "unverified",
+  "limits": [
+    "The HTTP evidence concerns the exact named revisions and date-selected consolidated displays. The two missing full bodies remain unavailable.",
+    "The complete affected article can be replayed from the earlier law and the enacted instructions. The sources do not establish the edition or enforceability of every provision in the requested historical body.",
+    "The reviewed later Act amendment clauses for these laws exclude these article numbers. The published 2024 edits reproduce every unit of the June comparison articles.",
+    "The National Diet Library confirms the Cabinet Order identity. The documented date is drawn from the regulator's official commencement notice and the Act's own observed revision together with the promulgated general rule."
+  ],
+  "parent_schedule": {
+    "catalogue": {
+      "sha256": "7517f077ae4d2174905252ce6e59d0b50ee954b97b3c2e39621065af66d30e76",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/506AC0000000052?response_format=json"
+    },
+    "observations": [
+      {
+        "asof": "2024-06-14",
+        "catalogue_enforcement_date": "2024-06-14",
+        "first_supplement_article_numbers": [
+          1,
+          48
+        ],
+        "revision": "506AC0000000052_20240614_000000000000000",
+        "sha256": "b3ef7e4add503766208a50ca6c264d0b5c625576262238d3e4fdf6524175d120",
+        "status": "observed-at-queried-date",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/506AC0000000052?asof=2024-06-14&response_format=xml",
+        "xml_current_revision_status": "PreviousEnforced",
+        "xml_enforcement_date": "2024-06-14"
+      },
+      {
+        "asof": "2026-05-24",
+        "catalogue_enforcement_date": "2025-06-06",
+        "first_supplement_article_numbers": [
+          1,
+          48
+        ],
+        "revision": "506AC0000000052_20250606_507AC0000000057",
+        "sha256": "9db74a2ed180692bff23d99e04f0d59f26fb9b0ee27589468a744f4ab29ad7eb",
+        "status": "observed-at-queried-date",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/506AC0000000052?asof=2026-05-24&response_format=xml",
+        "xml_current_revision_status": "PreviousEnforced",
+        "xml_enforcement_date": "2025-06-06"
+      },
+      {
+        "asof": "2026-05-25",
+        "catalogue_enforcement_date": "2026-05-25",
+        "first_supplement_article_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          26,
+          48,
+          49
+        ],
+        "revision": "506AC0000000052_20260525_000000000000000",
+        "sha256": "7b67bfba74c6a777f16bb21a81c6ff8d8702fb8fc47d12c210190203de899d2e",
+        "status": "observed-at-queried-date",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/506AC0000000052?asof=2026-05-25&response_format=xml",
+        "xml_current_revision_status": "CurrentEnforced",
+        "xml_enforcement_date": "2026-05-25"
+      },
+      {
+        "asof": "2027-12-05",
+        "catalogue_enforcement_date": "2027-12-05",
+        "first_supplement_article_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          26,
+          48,
+          49
+        ],
+        "revision": "506AC0000000052_20271205_507AC0000000057",
+        "sha256": "2e44a8ce2503b6575fdd8155f618a635522680c46c71fb53edc210444663d556",
+        "status": "scheduled-date-projection",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/506AC0000000052?asof=2027-12-05&response_format=xml",
+        "xml_current_revision_status": "UnEnforced",
+        "xml_enforcement_date": ""
+      },
+      {
+        "asof": "2028-06-13",
+        "catalogue_enforcement_date": "2028-06-13",
+        "first_supplement_article_numbers": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26,
+          48,
+          49
+        ],
+        "revision": "506AC0000000052_20280613_000000000000000",
+        "sha256": "602de08b23e15e5a0c2c8f0c28027e56c9a20188948590a6e74eb335c3aef42b",
+        "status": "scheduled-date-projection",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/506AC0000000052?asof=2028-06-13&response_format=xml",
+        "xml_current_revision_status": "UnEnforced",
+        "xml_enforcement_date": ""
+      }
+    ]
+  },
+  "summary": {
+    "exact_unavailable": 2,
+    "first_observed_changed_display": "2026-06-05",
+    "lagging_date_responses": 22,
+    "reported_commencement": "2026-05-25"
+  },
+  "targets": [
+    {
+      "article": "172",
+      "batch_retry": {
+        "error": "HTTP Error 404: Not Found",
+        "history_sha256": "ba51db98f706ec7892150f4c0a2e30b46207c68a8f12490e105733bd7dd1d90b",
+        "revision": "211AC0000000070_20260525_506AC0000000052",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070_20260525_506AC0000000052?response_format=xml"
+      },
+      "catalogue": {
+        "row": {
+          "abbrev": "健保法",
+          "amendment_enforcement_comment": null,
+          "amendment_enforcement_date": "2026-05-25",
+          "amendment_law_id": "506AC0000000052",
+          "amendment_law_num": "令和六年法律第五十二号",
+          "amendment_law_title": "事業性融資の推進等に関する法律",
+          "amendment_law_title_kana": null,
+          "amendment_promulgate_date": "2024-06-14",
+          "amendment_scheduled_enforcement_date": null,
+          "amendment_type": "3",
+          "category": "社会保険",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "211AC0000000070_20260525_506AC0000000052",
+          "law_title": "健康保険法",
+          "law_title_kana": "けんこうほけんほう",
+          "law_type": "Act",
+          "mission": "New",
+          "remain_in_force": false,
+          "repeal_date": null,
+          "repeal_status": "None",
+          "updated": "2026-06-05T10:08:39+09:00"
+        },
+        "sha256": "ba51db98f706ec7892150f4c0a2e30b46207c68a8f12490e105733bd7dd1d90b",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/211AC0000000070?response_format=json"
+      },
+      "changed_control": {
+        "article": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "保険料は、次に掲げる場合においては、納期前であっても、全て徴収することができる。"
+          },
+          {
+            "address": [
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "納付義務者が、次のいずれかに該当する場合"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "国税、地方税その他の公課の滞納によって、滞納処分を受けるとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "強制執行を受けるとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[3]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "破産手続開始の決定を受けたとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "4"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[4]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[4]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "企業担保権の実行手続の開始があったとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "5"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[5]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[5]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "企業価値担保権の実行手続の開始があったとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "6"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[6]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[6]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "競売の開始があったとき。"
+          },
+          {
+            "address": [
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "法人である納付義務者が、解散をした場合"
+          },
+          {
+            "address": [
+              "1",
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "被保険者の使用される事業所が、廃止された場合"
+          }
+        ],
+        "asof": "2026-06-05",
+        "numbered_item_1_labels": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ",
+          "ホ",
+          "ヘ"
+        ],
+        "revision": "211AC0000000070_20260605_508AC0000000031",
+        "sha256": "4ab2f0e6ef1d3a7bd0862ed9429b4342eceb0900181ec5cecd627430f368907e",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?asof=2026-06-05&response_format=xml"
+      },
+      "exact_failures": [
+        {
+          "archive": "api/historical-gap/211AC0000000070_20260525_506AC0000000052/exact-xml.json",
+          "body": "<ErrorInfo><code>404004</code><message>指定のパラメータで取得できる法令本文ファイルは存在しません。</message></ErrorInfo>",
+          "final_url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070_20260525_506AC0000000052?response_format=xml",
+          "form": "structured-404004",
+          "response_format": "xml",
+          "sha256": "fefd684fee5333e34334eb16224948faf42e89e6a246164cf62aaaebf99c02c6",
+          "status": 404,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070_20260525_506AC0000000052?response_format=xml"
+        },
+        {
+          "archive": "api/historical-gap/211AC0000000070_20260525_506AC0000000052/exact-json.json",
+          "body": "{\"code\":\"404004\",\"message\":\"指定のパラメータで取得できる法令本文ファイルは存在しません。\"}",
+          "final_url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070_20260525_506AC0000000052?response_format=json",
+          "form": "structured-404004",
+          "response_format": "json",
+          "sha256": "5f8822968e4d74d1df85262fe2089a0391bcb525c5cf1def661028a21a172ead",
+          "status": 404,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070_20260525_506AC0000000052?response_format=json"
+        }
+      ],
+      "house_edit": [
+        [
+          "DA01356",
+          "第二十八条　健康保険法（大正十一年法律第七十号）の一部を次のように改正する。"
+        ],
+        [
+          "DA01357",
+          "第百七十二条中「すべて」を「全て」に改め、同条第一号中ホをヘとし、ニの次に次のように加える。"
+        ],
+        [
+          "DA01358",
+          "ホ　企業価値担保権の実行手続の開始があったとき。"
+        ]
+      ],
+      "house_supplement": 28,
+      "later_act_target_amendment_scopes": [
+        {
+          "candidate_articles": [
+            3,
+            4,
+            5,
+            6,
+            7,
+            58,
+            63,
+            65,
+            70,
+            72,
+            74,
+            75,
+            76,
+            80,
+            81,
+            82,
+            86,
+            87,
+            110,
+            115,
+            131,
+            149,
+            153,
+            154,
+            160,
+            179,
+            204,
+            205
+          ],
+          "candidate_ranges": [
+            [
+              5,
+              5
+            ]
+          ],
+          "heading": "第一条　健康保険法（大正十一年法律第七十号）の一部を次のように改正する。",
+          "paragraphs": 68,
+          "start": "CA00003",
+          "stop": "CA00071"
+        },
+        {
+          "candidate_articles": [
+            3,
+            4,
+            5,
+            7,
+            10,
+            51,
+            52,
+            54,
+            55,
+            56,
+            58,
+            60,
+            63,
+            65,
+            70,
+            72,
+            80,
+            81,
+            82,
+            85,
+            88,
+            89,
+            97,
+            98,
+            99,
+            100,
+            101,
+            104,
+            106,
+            109,
+            110,
+            111,
+            112,
+            114,
+            126,
+            127,
+            128,
+            134,
+            137,
+            138,
+            142,
+            144,
+            145,
+            146,
+            148,
+            149,
+            152,
+            160,
+            194,
+            199,
+            205,
+            215
+          ],
+          "candidate_ranges": [
+            [
+              98,
+              98
+            ]
+          ],
+          "heading": "第二条　健康保険法の一部を次のように改正する。",
+          "paragraphs": 224,
+          "start": "CA00071",
+          "stop": "CB00282"
+        },
+        {
+          "candidate_articles": [
+            4,
+            21,
+            63
+          ],
+          "candidate_ranges": [],
+          "heading": "第十六条の二　健康保険法（大正十一年法律第七十号）の一部を次のように改正する。",
+          "paragraphs": 3,
+          "start": "DA00907",
+          "stop": "DA00910"
+        }
+      ],
+      "law": "211AC0000000070",
+      "missing_revision": "211AC0000000070_20260525_506AC0000000052",
+      "old_control": {
+        "article": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "保険料は、次に掲げる場合においては、納期前であっても、すべて徴収することができる。"
+          },
+          {
+            "address": [
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "納付義務者が、次のいずれかに該当する場合"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "国税、地方税その他の公課の滞納によって、滞納処分を受けるとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "強制執行を受けるとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[3]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "破産手続開始の決定を受けたとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "4"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[4]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[4]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "企業担保権の実行手続の開始があったとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "5"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[5]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[1]/Subitem1[5]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "競売の開始があったとき。"
+          },
+          {
+            "address": [
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "法人である納付義務者が、解散をした場合"
+          },
+          {
+            "address": [
+              "1",
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[33]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "被保険者の使用される事業所が、廃止された場合"
+          }
+        ],
+        "asof": "2026-05-24",
+        "numbered_item_1_labels": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ",
+          "ホ"
+        ],
+        "revision": "211AC0000000070_20260401_507AC0000000087",
+        "sha256": "e618c5417a4c5defb1cc841b84efaeae043b4556af47557f59ec96b9486b9f53",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?asof=2026-05-24&response_format=xml"
+      },
+      "publication_date_edition": {
+        "article": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "保険料は、次に掲げる場合においては、納期前であっても、すべて徴収することができる。"
+          },
+          {
+            "address": [
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]/Item[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "納付義務者が、次のいずれかに該当する場合"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]/Item[1]/Subitem1[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]/Item[1]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "国税、地方税その他の公課の滞納によって、滞納処分を受けるとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]/Item[1]/Subitem1[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]/Item[1]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "強制執行を受けるとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]/Item[1]/Subitem1[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]/Item[1]/Subitem1[3]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "破産手続開始の決定を受けたとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "4"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]/Item[1]/Subitem1[4]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]/Item[1]/Subitem1[4]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "企業担保権の実行手続の開始があったとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "5"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]/Item[1]/Subitem1[5]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]/Item[1]/Subitem1[5]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "競売の開始があったとき。"
+          },
+          {
+            "address": [
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]/Item[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "法人である納付義務者が、解散をした場合"
+          },
+          {
+            "address": [
+              "1",
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]/Item[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[32]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "被保険者の使用される事業所が、廃止された場合"
+          }
+        ],
+        "source": {
+          "amendment": "令和六年法律第五十二号",
+          "archive": "api/historical-text/211AC0000000070_20240614_506AC0000000052.xml",
+          "date": "2024-06-14",
+          "law_number": "大正十一年法律第七十号",
+          "revision": "211AC0000000070_20240614_506AC0000000052",
+          "sha256": "2c9249718ed9f6d03e8a7ed4159d9ac8f226838e22a2a6f9fe5bfc22afbb6a9b",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070_20240614_506AC0000000052?response_format=xml"
+        }
+      },
+      "reported_window": [
+        {
+          "asof": "2026-05-25",
+          "revision": "211AC0000000070_20260401_507AC0000000087",
+          "sha256": "e618c5417a4c5defb1cc841b84efaeae043b4556af47557f59ec96b9486b9f53",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?asof=2026-05-25&response_format=xml"
+        },
+        {
+          "asof": "2026-05-26",
+          "revision": "211AC0000000070_20260401_507AC0000000087",
+          "sha256": "e618c5417a4c5defb1cc841b84efaeae043b4556af47557f59ec96b9486b9f53",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?asof=2026-05-26&response_format=xml"
+        },
+        {
+          "asof": "2026-05-27",
+          "revision": "211AC0000000070_20260401_507AC0000000087",
+          "sha256": "e618c5417a4c5defb1cc841b84efaeae043b4556af47557f59ec96b9486b9f53",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?response_format=xml&asof=2026-05-27"
+        },
+        {
+          "asof": "2026-05-28",
+          "revision": "211AC0000000070_20260401_507AC0000000087",
+          "sha256": "e618c5417a4c5defb1cc841b84efaeae043b4556af47557f59ec96b9486b9f53",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?response_format=xml&asof=2026-05-28"
+        },
+        {
+          "asof": "2026-05-29",
+          "revision": "211AC0000000070_20260401_507AC0000000087",
+          "sha256": "e618c5417a4c5defb1cc841b84efaeae043b4556af47557f59ec96b9486b9f53",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?response_format=xml&asof=2026-05-29"
+        },
+        {
+          "asof": "2026-05-30",
+          "revision": "211AC0000000070_20260401_507AC0000000087",
+          "sha256": "e618c5417a4c5defb1cc841b84efaeae043b4556af47557f59ec96b9486b9f53",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?response_format=xml&asof=2026-05-30"
+        },
+        {
+          "asof": "2026-05-31",
+          "revision": "211AC0000000070_20260401_507AC0000000087",
+          "sha256": "e618c5417a4c5defb1cc841b84efaeae043b4556af47557f59ec96b9486b9f53",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?response_format=xml&asof=2026-05-31"
+        },
+        {
+          "asof": "2026-06-01",
+          "revision": "211AC0000000070_20260401_507AC0000000087",
+          "sha256": "e618c5417a4c5defb1cc841b84efaeae043b4556af47557f59ec96b9486b9f53",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?response_format=xml&asof=2026-06-01"
+        },
+        {
+          "asof": "2026-06-02",
+          "revision": "211AC0000000070_20260401_507AC0000000087",
+          "sha256": "e618c5417a4c5defb1cc841b84efaeae043b4556af47557f59ec96b9486b9f53",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?asof=2026-06-02&response_format=xml"
+        },
+        {
+          "asof": "2026-06-03",
+          "revision": "211AC0000000070_20260401_507AC0000000087",
+          "sha256": "e618c5417a4c5defb1cc841b84efaeae043b4556af47557f59ec96b9486b9f53",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?asof=2026-06-03&response_format=xml"
+        },
+        {
+          "asof": "2026-06-04",
+          "revision": "211AC0000000070_20260401_507AC0000000087",
+          "sha256": "e618c5417a4c5defb1cc841b84efaeae043b4556af47557f59ec96b9486b9f53",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?asof=2026-06-04&response_format=xml"
+        }
+      ],
+      "status": "exact-body-unavailable-and-date-endpoint-retains-pre-amendment-article",
+      "transform": {
+        "inserted": "企業価値担保権の実行手続の開始があったとき。",
+        "lead_after_token": "徴収することができる。",
+        "lead_before_token": "保険料は、次に掲げる場合においては、納期前であっても、",
+        "moved": "競売の開始があったとき。"
+      }
+    },
+    {
+      "article": "131",
+      "batch_retry": {
+        "error": "HTTP Error 404: Not Found",
+        "history_sha256": "f90a6bf213c6c6b2f925a3fe3a4af51b91aa3131d5a25094b4ca33e2ec1f7077",
+        "revision": "314AC0000000073_20260525_506AC0000000052",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073_20260525_506AC0000000052?response_format=xml"
+      },
+      "catalogue": {
+        "row": {
+          "abbrev": null,
+          "amendment_enforcement_comment": null,
+          "amendment_enforcement_date": "2026-05-25",
+          "amendment_law_id": "506AC0000000052",
+          "amendment_law_num": "令和六年法律第五十二号",
+          "amendment_law_title": "事業性融資の推進等に関する法律",
+          "amendment_law_title_kana": null,
+          "amendment_promulgate_date": "2024-06-14",
+          "amendment_scheduled_enforcement_date": null,
+          "amendment_type": "3",
+          "category": "社会保険",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "314AC0000000073_20260525_506AC0000000052",
+          "law_title": "船員保険法",
+          "law_title_kana": "せんいんほけんほう",
+          "law_type": "Act",
+          "mission": "New",
+          "remain_in_force": false,
+          "repeal_date": null,
+          "repeal_status": "None",
+          "updated": "2026-06-05T10:12:06+09:00"
+        },
+        "sha256": "f90a6bf213c6c6b2f925a3fe3a4af51b91aa3131d5a25094b4ca33e2ec1f7077",
+        "url": "https://laws.e-gov.go.jp/api/2/law_revisions/314AC0000000073?response_format=json"
+      },
+      "changed_control": {
+        "article": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "保険料は、次に掲げる場合においては、納期前であっても、全て徴収することができる。"
+          },
+          {
+            "address": [
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "納付義務者が、次のいずれかに該当する場合"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "国税、地方税その他の公課の滞納によって、滞納処分を受けるとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "強制執行を受けるとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[3]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "破産手続開始の決定を受けたとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "4"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[4]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[4]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "企業担保権の実行手続の開始があったとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "5"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[5]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[5]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "企業価値担保権の実行手続の開始があったとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "6"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[6]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[6]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "競売の開始があったとき。"
+          },
+          {
+            "address": [
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "法人である納付義務者が、解散をした場合"
+          },
+          {
+            "address": [
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "前項の規定は、被保険者の乗り組み、又は乗り組むべき船舶について船舶所有者の変更があった場合及び被保険者の乗り組み、又は乗り組むべき船舶が滅失し、沈没し、又は全く運航に堪えなくなるに至った場合について準用する。"
+          }
+        ],
+        "asof": "2026-06-05",
+        "numbered_item_1_labels": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ",
+          "ホ",
+          "ヘ"
+        ],
+        "revision": "314AC0000000073_20260605_508AC0000000031",
+        "sha256": "d331c9b344c15f7d746cda5dad02b464d70ee95ddf3bfdb0e97858baf15865bc",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073?asof=2026-06-05&response_format=xml"
+      },
+      "exact_failures": [
+        {
+          "archive": "api/historical-gap/314AC0000000073_20260525_506AC0000000052/exact-xml.json",
+          "body": "<ErrorInfo><code>404004</code><message>指定のパラメータで取得できる法令本文ファイルは存在しません。</message></ErrorInfo>",
+          "final_url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073_20260525_506AC0000000052?response_format=xml",
+          "form": "structured-404004",
+          "response_format": "xml",
+          "sha256": "fefd684fee5333e34334eb16224948faf42e89e6a246164cf62aaaebf99c02c6",
+          "status": 404,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073_20260525_506AC0000000052?response_format=xml"
+        },
+        {
+          "archive": "api/historical-gap/314AC0000000073_20260525_506AC0000000052/exact-json.json",
+          "body": "{\"code\":\"404004\",\"message\":\"指定のパラメータで取得できる法令本文ファイルは存在しません。\"}",
+          "final_url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073_20260525_506AC0000000052?response_format=json",
+          "form": "structured-404004",
+          "response_format": "json",
+          "sha256": "5f8822968e4d74d1df85262fe2089a0391bcb525c5cf1def661028a21a172ead",
+          "status": 404,
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073_20260525_506AC0000000052?response_format=json"
+        }
+      ],
+      "house_edit": [
+        [
+          "DA01360",
+          "第二十九条　船員保険法（昭和十四年法律第七十三号）の一部を次のように改正する。"
+        ],
+        [
+          "DA01361",
+          "第百三十一条第一項中「すべて」を「全て」に改め、同項第一号中ホをヘとし、ニの次に次のように加える。"
+        ],
+        [
+          "DA01362",
+          "ホ　企業価値担保権の実行手続の開始があったとき。"
+        ]
+      ],
+      "house_supplement": 29,
+      "later_act_target_amendment_scopes": [
+        {
+          "candidate_articles": [
+            47,
+            53,
+            55,
+            57,
+            63,
+            64,
+            66,
+            76,
+            83,
+            86,
+            153
+          ],
+          "candidate_ranges": [],
+          "heading": "第三条　船員保険法（昭和十四年法律第七十三号）の一部を次のように改正する。",
+          "paragraphs": 14,
+          "start": "CA00283",
+          "stop": "CA00297"
+        },
+        {
+          "candidate_articles": [
+            2,
+            8,
+            28,
+            29,
+            33,
+            45,
+            47,
+            49,
+            53,
+            54,
+            58,
+            61,
+            65,
+            68,
+            69,
+            70,
+            72,
+            73,
+            74,
+            76,
+            78,
+            79,
+            81,
+            88,
+            98,
+            101,
+            106,
+            112,
+            121,
+            134,
+            142,
+            143,
+            149,
+            153,
+            161
+          ],
+          "candidate_ranges": [],
+          "heading": "第四条　船員保険法の一部を次のように改正する。",
+          "paragraphs": 66,
+          "start": "CA00297",
+          "stop": "CB00360"
+        }
+      ],
+      "law": "314AC0000000073",
+      "missing_revision": "314AC0000000073_20260525_506AC0000000052",
+      "old_control": {
+        "article": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "保険料は、次に掲げる場合においては、納期前であっても、すべて徴収することができる。"
+          },
+          {
+            "address": [
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "納付義務者が、次のいずれかに該当する場合"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "国税、地方税その他の公課の滞納によって、滞納処分を受けるとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "強制執行を受けるとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[3]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "破産手続開始の決定を受けたとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "4"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[4]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[4]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "企業担保権の実行手続の開始があったとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "5"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[5]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[1]/Subitem1[5]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "競売の開始があったとき。"
+          },
+          {
+            "address": [
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "法人である納付義務者が、解散をした場合"
+          },
+          {
+            "address": [
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[23]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "前項の規定は、被保険者の乗り組み、又は乗り組むべき船舶について船舶所有者の変更があった場合及び被保険者の乗り組み、又は乗り組むべき船舶が滅失し、沈没し、又は全く運航に堪えなくなるに至った場合について準用する。"
+          }
+        ],
+        "asof": "2026-05-24",
+        "numbered_item_1_labels": [
+          "イ",
+          "ロ",
+          "ハ",
+          "ニ",
+          "ホ"
+        ],
+        "revision": "314AC0000000073_20260401_507AC0000000080",
+        "sha256": "8148ccb2b794d1ade26f7c94120fcfe3f1682ab3bebfbeb490db195b36014f19",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073?asof=2026-05-24&response_format=xml"
+      },
+      "publication_date_edition": {
+        "article": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "保険料は、次に掲げる場合においては、納期前であっても、すべて徴収することができる。"
+          },
+          {
+            "address": [
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[1]/Item[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "納付義務者が、次のいずれかに該当する場合"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[1]/Item[1]/Subitem1[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[1]/Item[1]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "国税、地方税その他の公課の滞納によって、滞納処分を受けるとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[1]/Item[1]/Subitem1[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[1]/Item[1]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "強制執行を受けるとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[1]/Item[1]/Subitem1[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[1]/Item[1]/Subitem1[3]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "破産手続開始の決定を受けたとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "4"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[1]/Item[1]/Subitem1[4]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[1]/Item[1]/Subitem1[4]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "企業担保権の実行手続の開始があったとき。"
+          },
+          {
+            "address": [
+              "1",
+              "1",
+              "5"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[1]/Item[1]/Subitem1[5]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[1]/Item[1]/Subitem1[5]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "競売の開始があったとき。"
+          },
+          {
+            "address": [
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[1]/Item[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "法人である納付義務者が、解散をした場合"
+          },
+          {
+            "address": [
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[22]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "前項の規定は、被保険者の乗り組み、又は乗り組むべき船舶について船舶所有者の変更があった場合及び被保険者の乗り組み、又は乗り組むべき船舶が滅失し、沈没し、又は全く運航に堪えなくなるに至った場合について準用する。"
+          }
+        ],
+        "source": {
+          "amendment": "令和六年法律第五十二号",
+          "archive": "api/historical-text/314AC0000000073_20240614_506AC0000000052.xml",
+          "date": "2024-06-14",
+          "law_number": "昭和十四年法律第七十三号",
+          "revision": "314AC0000000073_20240614_506AC0000000052",
+          "sha256": "2cce165ab22166d8a575cfa69e0ba6524fb6ba6064c5f27ab60423ce7506670d",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073_20240614_506AC0000000052?response_format=xml"
+        }
+      },
+      "reported_window": [
+        {
+          "asof": "2026-05-25",
+          "revision": "314AC0000000073_20260401_507AC0000000080",
+          "sha256": "8148ccb2b794d1ade26f7c94120fcfe3f1682ab3bebfbeb490db195b36014f19",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073?asof=2026-05-25&response_format=xml"
+        },
+        {
+          "asof": "2026-05-26",
+          "revision": "314AC0000000073_20260401_507AC0000000080",
+          "sha256": "8148ccb2b794d1ade26f7c94120fcfe3f1682ab3bebfbeb490db195b36014f19",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073?asof=2026-05-26&response_format=xml"
+        },
+        {
+          "asof": "2026-05-27",
+          "revision": "314AC0000000073_20260401_507AC0000000080",
+          "sha256": "8148ccb2b794d1ade26f7c94120fcfe3f1682ab3bebfbeb490db195b36014f19",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073?asof=2026-05-27&response_format=xml"
+        },
+        {
+          "asof": "2026-05-28",
+          "revision": "314AC0000000073_20260401_507AC0000000080",
+          "sha256": "8148ccb2b794d1ade26f7c94120fcfe3f1682ab3bebfbeb490db195b36014f19",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073?asof=2026-05-28&response_format=xml"
+        },
+        {
+          "asof": "2026-05-29",
+          "revision": "314AC0000000073_20260401_507AC0000000080",
+          "sha256": "8148ccb2b794d1ade26f7c94120fcfe3f1682ab3bebfbeb490db195b36014f19",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073?asof=2026-05-29&response_format=xml"
+        },
+        {
+          "asof": "2026-05-30",
+          "revision": "314AC0000000073_20260401_507AC0000000080",
+          "sha256": "8148ccb2b794d1ade26f7c94120fcfe3f1682ab3bebfbeb490db195b36014f19",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073?asof=2026-05-30&response_format=xml"
+        },
+        {
+          "asof": "2026-05-31",
+          "revision": "314AC0000000073_20260401_507AC0000000080",
+          "sha256": "8148ccb2b794d1ade26f7c94120fcfe3f1682ab3bebfbeb490db195b36014f19",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073?asof=2026-05-31&response_format=xml"
+        },
+        {
+          "asof": "2026-06-01",
+          "revision": "314AC0000000073_20260401_507AC0000000080",
+          "sha256": "8148ccb2b794d1ade26f7c94120fcfe3f1682ab3bebfbeb490db195b36014f19",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073?asof=2026-06-01&response_format=xml"
+        },
+        {
+          "asof": "2026-06-02",
+          "revision": "314AC0000000073_20260401_507AC0000000080",
+          "sha256": "8148ccb2b794d1ade26f7c94120fcfe3f1682ab3bebfbeb490db195b36014f19",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073?asof=2026-06-02&response_format=xml"
+        },
+        {
+          "asof": "2026-06-03",
+          "revision": "314AC0000000073_20260401_507AC0000000080",
+          "sha256": "8148ccb2b794d1ade26f7c94120fcfe3f1682ab3bebfbeb490db195b36014f19",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073?asof=2026-06-03&response_format=xml"
+        },
+        {
+          "asof": "2026-06-04",
+          "revision": "314AC0000000073_20260401_507AC0000000080",
+          "sha256": "8148ccb2b794d1ade26f7c94120fcfe3f1682ab3bebfbeb490db195b36014f19",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073?asof=2026-06-04&response_format=xml"
+        }
+      ],
+      "status": "exact-body-unavailable-and-date-endpoint-retains-pre-amendment-article",
+      "transform": {
+        "inserted": "企業価値担保権の実行手続の開始があったとき。",
+        "lead_after_token": "徴収することができる。",
+        "lead_before_token": "保険料は、次に掲げる場合においては、納期前であっても、",
+        "moved": "競売の開始があったとき。"
+      }
+    }
+  ]
+}

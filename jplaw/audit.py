@@ -16,7 +16,7 @@ KINDS = {"MainProvision", "SupplProvision", "Preamble", "Part", "Chapter", "Sect
 SUBLEVELS = {f"Subitem{level}" for level in range(1, 11)}
 
 
-def independent(raw, *, extra_kinds=()):
+def independent(raw, *, extra_kinds=(), collect_sentences=True):
     parser = expat.ParserCreate()
     def reject_dtd(*_):
         raise ValueError("DTD")
@@ -45,7 +45,7 @@ def independent(raw, *, extra_kinds=()):
             hidden |= stack[-1][4]
             quoted |= stack[-1][5]
         stack.append((name, path, Counter(), deleted, hidden, quoted))
-        if name == "Sentence":
+        if collect_sentences and name == "Sentence":
             collectors.append((len(stack), path, []))
         if name in KINDS or name in extra_kinds or name in SUBLEVELS or name.startswith(("Appdx", "SupplProvisionAppdx")):
             nodes[path] = (name, attr.get("Num", ""), int(deleted), int(hidden), int(quoted))
@@ -64,7 +64,8 @@ def independent(raw, *, extra_kinds=()):
         stack.pop()
 
     parser.StartElementHandler, parser.EndElementHandler = start, end
-    parser.CharacterDataHandler = chars
+    if collect_sentences:
+        parser.CharacterDataHandler = chars
     parser.Parse(raw, True)
     if not discovered:
         raise ValueError("No Law element")

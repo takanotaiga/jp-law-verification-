@@ -43,13 +43,18 @@ ASOF ?= 2026-12-08
 .PHONY: history-source-expanded-ndl-context-audit history-jfc-trust-method-audit privacy-existence-notice-audit
 .PHONY: appendix-column-audit permission-prohibition-diagnostic-audit
 .PHONY: asof-archive-audit history-national-first-xml-audit
-.PHONY: history-national-first-crossref-audit history-national-spread-audit
+.PHONY: history-national-first-crossref-audit history-national-spread-audit history-national-empty-main-audit
+.PHONY: history-national-spread-absence-audit history-national-first-scope-audit history-insurance-collateral-rollout-audit
+.PHONY: history-national-second-spread-crossref-audit history-national-first-tax-empty-main-audit
 .PHONY: history-membership-definition-audit newborn-claims-timing-audit permission-prohibition-menu-pilot-audit
 .PHONY: permission-prohibition-menu-reach-audit
 HISTORY_NATIONAL_FIRST := --manifest evidence/history-national-first-unprioritized-batch.json \
 	--manifest evidence/history-national-first-unprioritized-retry.json
 HISTORY_NATIONAL_SPREAD := --manifest evidence/history-national-first-spread-batch.json \
 	--manifest evidence/history-national-first-spread-retry.json
+HISTORY_NATIONAL_SECOND_SPREAD := --manifest evidence/history-national-second-spread-batch.json \
+	--manifest evidence/history-national-second-spread-retry.json \
+	--manifest evidence/history-national-second-spread-final-retry.json
 
 check:
 	lake build
@@ -68,6 +73,12 @@ retained-case-proof-check:
 	$(PYTHON) -m jplaw.retained_case_proof evidence/history-membership-definition-certificates.json \
 		evidence/history-membership-definition.json evidence/cases/HistoricalMembershipDefinitionCertificates.lean \
 		JPVerify.HistoricalMembershipDefinition
+	$(PYTHON) -m jplaw.retained_case_proof evidence/history-national-first-spread-empty-main-certificates.json \
+		evidence/history-national-first-spread-empty-main.json evidence/cases/NationalEmptyMainCertificates.lean \
+		JPVerify.NationalEmptyMain
+	$(PYTHON) -m jplaw.retained_case_proof evidence/history-insurance-collateral-rollout-certificates.json \
+		evidence/history-insurance-collateral-rollout.json evidence/cases/InsuranceCollateralRolloutCertificates.lean \
+		JPVerify.InsuranceCollateralRollout
 	$(PYTHON) -m jplaw.retained_case_proof evidence/newborn-claims-timing-certificates.json \
 		evidence/newborn-claims-timing.json evidence/cases/NewbornClaimsTimingCertificates.lean \
 		JPVerify.NewbornClaimsTimingCertificates
@@ -126,6 +137,39 @@ history-national-spread-audit:
 	$(PYTHON) -m jplaw.history_scan_proof --verify $(HISTORY_NATIONAL_SPREAD) --report data/history-national-first-spread-crossrefs.json \
 		--source-audit evidence/history-national-first-spread-crossref-audit.json --target-manifest evidence/history-national-first-spread-crossref-target-bodies.json \
 		--shard-dir evidence/cases/HistoricalNationalSpreadTargets --output evidence/history-national-first-spread-target-certificates.json
+
+history-national-empty-main-audit:
+	$(PYTHON) -m jplaw.history_national_empty_main --verify
+
+history-national-spread-absence-audit:
+	$(PYTHON) -m jplaw.history_national_absence_adjudication --verify
+
+history-national-first-scope-audit:
+	$(PYTHON) -m jplaw.history_national_first_scope_adjudications --verify \
+		--report evidence/history-national-first-scope-adjudications.json
+
+history-national-first-tax-empty-main-audit:
+	$(PYTHON) -m jplaw.history_national_tax_empty_main --verify
+
+history-insurance-collateral-rollout-audit:
+	$(PYTHON) -m jplaw.history_insurance_collateral_rollout --verify
+
+history-national-second-spread-crossref-audit:
+	$(PYTHON) -m jplaw.history_crossrefs $(HISTORY_NATIONAL_SECOND_SPREAD) --source-workers 3 \
+		--source-cache data/history-crossref-source-cache --target-cache data/history-crossref-target-cache/national-second-spread \
+		--target-manifest evidence/history-national-second-spread-crossref-target-bodies.json \
+		--output data/history-national-second-spread-crossrefs.json
+	$(PYTHON) -m jplaw.history_source_audit --verify $(HISTORY_NATIONAL_SECOND_SPREAD) \
+		--report data/history-national-second-spread-crossrefs.json \
+		--target-manifest evidence/history-national-second-spread-crossref-target-bodies.json \
+		--output evidence/history-national-second-spread-crossref-audit.json
+	lake build
+	$(PYTHON) -m jplaw.history_scan_proof --verify $(HISTORY_NATIONAL_SECOND_SPREAD) \
+		--report data/history-national-second-spread-crossrefs.json \
+		--source-audit evidence/history-national-second-spread-crossref-audit.json \
+		--target-manifest evidence/history-national-second-spread-crossref-target-bodies.json \
+		--shard-dir evidence/cases/HistoricalNationalSecondSpreadTargets \
+		--output evidence/history-national-second-spread-target-certificates.json
 
 index:
 	$(PYTHON) -m jplaw.index --asof $(ASOF)
@@ -233,6 +277,8 @@ HISTORY_EXPANDED_TAIL_FAILURES = $(HISTORY_TAIL_FAILURES) \
 history-retained-proof-check:
 	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-national-first-spread-target-certificates.json \
 		--shard-dir evidence/cases/HistoricalNationalSpreadTargets
+	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-national-second-spread-target-certificates.json \
+		--shard-dir evidence/cases/HistoricalNationalSecondSpreadTargets
 	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-256-target-certificates.json \
 		--shard-dir evidence/cases/HistoricalSourcePriorityTargets
 	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-512-target-certificates.json \
