@@ -32,7 +32,8 @@ ASOF ?= 2026-12-08
 .PHONY: history-source-fourth-priority-audit quantum-item-range-audit civil-distribution-timing-audit
 .PHONY: history-source-exact-tail-audit history-company-electronic-notice-audit history-company-notice-delegation-audit
 .PHONY: retained-case-proof-check toll-road-opening-timing-audit civil-jurisdiction-table-audit appendix-row-audit ir-fee-cell-audit
-.PHONY: history-source-new-revisions-audit history-source-new-nonpresent-audit addressed-opposition-pilot-audit
+.PHONY: history-source-new-revisions-audit history-source-new-nonpresent-audit history-source-new-revisions-priority-audit addressed-opposition-pilot-audit
+.PHONY: history-source-new-unqualified-scan
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -136,6 +137,8 @@ HISTORY_SOURCE_FOURTH_MANIFESTS = --manifest evidence/history-source-fourth-prio
 HISTORY_SOURCE_FIFTH_MANIFESTS = --manifest evidence/history-source-fifth-priority-batch.json \
 	--manifest evidence/history-source-fifth-priority-retry.json
 HISTORY_NEW_SOURCE_MANIFESTS = $(HISTORY_SOURCE_FOURTH_MANIFESTS) $(HISTORY_SOURCE_FIFTH_MANIFESTS)
+HISTORY_NEW_PRIORITY_MANIFESTS = --manifest evidence/history-source-new-revisions-priority-batch.json \
+	--manifest evidence/history-source-new-revisions-priority-retry.json
 HISTORY_TAIL_FAILURES = --failure-manifest evidence/history-priority-retry.json \
 	--failure-manifest evidence/history-source-512-retry.json \
 	--failure-manifest evidence/history-source-third-priority-retry.json \
@@ -156,6 +159,8 @@ history-retained-proof-check:
 		--shard-dir evidence/cases/HistoricalSourceExactTailTargets
 	$(PYTHON) -m jplaw.history_retained_proof --items --manifest evidence/history-source-unqualified-certificates.json \
 		--shard-dir evidence/cases/HistoricalSourceUnqualifiedItems
+	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-new-revisions-priority-target-certificates.json \
+		--shard-dir evidence/cases/HistoricalExpandedPriorityTargets
 
 history-source-priority-audit: history-backlog-source-audit
 	lake build
@@ -228,6 +233,26 @@ history-source-new-revisions-audit:
 history-source-new-nonpresent-audit: history-source-new-revisions-audit
 	$(PYTHON) -m jplaw.history_source_new_address_audit --verify --report evidence/history-source-new-address-adjudication.json
 	$(PYTHON) -m jplaw.history_source_empty_main --verify --output evidence/history-source-empty-main-audit.json
+
+history-source-new-revisions-priority-audit: history-source-new-revisions-audit
+	lake build
+	$(PYTHON) -m jplaw.history_target_refresh --report data/history-source-new-revisions-crossrefs.json \
+		$(HISTORY_NEW_PRIORITY_MANIFESTS) --bundle --verify-source-spans --output data/history-source-new-revisions-priority-review
+	cmp data/history-source-new-revisions-priority-review/summary.json evidence/history-source-new-revisions-priority-target-summary.json
+	$(PYTHON) -m jplaw.history_candidate_proof --verify --baseline data/history-source-new-revisions-crossrefs.json \
+		--report data/history-source-new-revisions-priority-review/changes.json $(HISTORY_NEW_PRIORITY_MANIFESTS) \
+		--shard-dir evidence/cases/HistoricalExpandedPriorityTargets --output evidence/history-source-new-revisions-priority-target-certificates.json
+	$(PYTHON) -m jplaw.history_source_priority_exceptions --verify --report evidence/history-source-priority-exceptions.json
+
+history-source-new-unqualified-scan:
+	$(PYTHON) -m jplaw.history_unqualified_items --baseline data/history-source-new-revisions-crossrefs.json --workers 3 \
+		--pre-api-manifest evidence/history-backlog-source-target-bodies.json \
+		--pre-api-manifest evidence/history-source-new-revisions-target-bodies.json \
+		--pre-api-manifest evidence/history-source-new-revisions-priority-batch.json \
+		--pre-api-manifest evidence/history-source-new-revisions-priority-retry.json \
+		--pre-api-manifest evidence/history-source-fourth-priority-batch.json \
+		--pre-api-manifest evidence/history-source-fifth-priority-batch.json \
+		--output data/history-source-new-unqualified-census.json --summary data/history-source-new-unqualified-census-summary.json
 
 history-cessation-audit:
 	$(PYTHON) -m jplaw.history_cessation --verify --output evidence/history-cessation-boundaries.json

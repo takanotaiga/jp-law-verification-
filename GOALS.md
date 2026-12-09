@@ -135,7 +135,7 @@ make history-backlog-audit
 
 追加取得分と別途取得した時点指定の候補を使い、当初未保存だった9,242組を再照合した。9,234組で参照先が存在し、8組では対象条項が見つからなかった。8,856引用で初めて少なくとも1版の参照先を確認した。合計の本文未保存は4,285組。最初の256版の5,345組をLeanで一括検査するとスタック上限に達した。この5,345組を11ファイルに分け、続く3,889組を8ファイルに分けた。全9,234組がtrust 0で公理依存ゼロだった。証明が確認するのは記録した候補版での条項の存在である。 [全体の再照合集計](evidence/history-source-priority-target-summary.json) · [対象条項が見つからなかった8組](evidence/history-source-priority-nonpresent.json) · [最初の証明台帳](evidence/history-source-256-target-certificates.json) · [後続の証明台帳](evidence/history-source-512-target-certificates.json)
 
-`make check` は履歴参照の公開証明35ファイルをLeanで再検査する。履歴データベースなしでも証明ファイルのハッシュ、各台帳内での証明識別子の重複と欠落、述語のソースハッシュ、公理依存を検査できる。 `make history-source-priority-audit` と `make history-source-third-priority-audit` は原XMLを使って引用と対象条項を再照合し、証明ファイルを同じ内容に生成できることを検査する。 [公開証明の検査](jplaw/history_retained_proof.py) · [実行コマンド](Makefile)
+`make check` は履歴参照の公開証明46ファイルに収めた20,937件をLeanで再検査する。履歴データベースなしでも証明ファイルのハッシュ、各台帳内での証明識別子の重複と欠落、述語のソースハッシュ、公理依存を検査できる。 `make history-source-priority-audit` と `make history-source-third-priority-audit` は原XMLを使って引用と対象条項を再照合し、証明ファイルを同じ内容に生成できることを検査する。 [公開証明の検査](jplaw/history_retained_proof.py) · [実行コマンド](Makefile)
 
 対象条項が見つからなかった8組のうち5組は、社会保険労務士法から障害者雇用促進法第74条の7第1項を参照する。2016年4月1日付の対象3版のうち1版に条がなく、残り2版には同文がある。公布した平成25年法律第46号は、引用の追加と対象条項の新設をともに2016年4月1日施行と定める。e-Govは2016年の時点指定照会を受け付けず、2017年5月31日の照会では対象のある版を返した。Leanの構造命題11件を公理依存ゼロで検査した。 [版選定と公布資料](evidence/employment-mediation-history.json) · [証明](evidence/employment-mediation-history-certificates.json)
 
@@ -170,6 +170,10 @@ make history-backlog-audit
 18組の対象不在を調査し、11組は同日の時点指定版で対象条項を確認した。4組は農業保険と私立学校に関する同日施行の改文で引用元と引用先が置き換わった。残る3組は戦傷病者等への療養に係る旧一部負担金で、1960年改正が施行前の療養に係る徴収を経過措置で残した。現在の個別債権の存続、時効や免除の可否は未検証。利用できる本則のなかった57組は地方税法・地方交付税法の空の8版に対応し、時点指定が選んだ本文で9引用すべての条項を確認した。 [18組の公布文と原XML](evidence/history-source-new-address-adjudication.json) · [本則が空の57組](evidence/history-source-empty-main-audit.json)
 
 拡張調査を使って512候補を優先取得した。505版は初回、6版は再試行で得られ、511版すべての独立XML監査で差異はなかった。当初XML検査に失敗した6版のHTTP 200応答は、今回の診断ではHTMLだった。健康保険法の候補1版は再試行もHTTP 404。取得時点の全履歴台帳では54,429版中39,055版が未保存で、そのうち8版に取得失敗の記録がある。 [取得記録](evidence/history-source-new-revisions-priority-batch.json) · [再試行](evidence/history-source-new-revisions-priority-retry.json) · [全履歴の残件](evidence/history-coverage-after-new-revisions-priority.json)
+
+511版の再照合で5,374組に対象条項が見つかり、Lean trust 0で公理依存ゼロの11ファイルに検査結果を保存した。拡張調査の候補37,513組中31,670組で対象が存在し、18組で対象なし、68組で利用可能な本則なし、5,757組で本文未保存になった。新たに利用可能な本則がなかった11組は、特定農山村法第9条第1項への引用だった。8件は時点指定の別版、3件はAPI対象外の2016年の同日ラベルを持つ別の版に条項を確認した。健康保険法のHTTP 404候補への5引用も、すべて日付指定の別版で条項を確認した。2016年の別版を保存した後、全履歴台帳の未保存数は39,054版だった。 `make history-source-new-revisions-priority-audit` で独立XML照合とLeanを再生できる。 [再照合と未保存数](evidence/history-source-new-revisions-priority-target-summary.json) · [証明台帳](evidence/history-source-new-revisions-priority-target-certificates.json) · [新たな例外の原文](evidence/history-source-priority-exceptions.json) · [全履歴の残件](evidence/history-coverage-after-priority-exceptions.json)
+
+拡張調査の項番号省略2,453引用を対象に時点指定照合を開始した。`data/history-source-new-revisions-crossrefs.json` と取得台帳を入力とする `make history-source-new-unqualified-scan` で再開できる。取得済みの時点指定本文は再利用する。照合結果と証明件数は集計後に記録する。 [対象母集団](evidence/history-source-new-revisions-audit.json)
 
 時点指定APIでHTMLしか返らなかった照会は、`asof` と `response_format` の順を入れ替えた公式URLでも取得できるようにした。元の応答の拒否記録を保持し、代替経路のXMLにも同じ法令ID・版IDの検査を適用する。保存本文のハッシュと実際に取得したURLを監査し、一致を失ったキャッシュから証拠を作れないことを変異テストで検査した。 [取得と出典検査](jplaw/asof_probe.py) · [改変テスト](tests/test_pipeline.py)
 
