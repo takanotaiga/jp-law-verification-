@@ -144,9 +144,13 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make counted-meti-ordinances-audit` retrieves the archived official Gazette page and checks the printed scope and commencement of the reviewed METI amendment using Poppler. [Promulgation evidence](GOALS.md#経済産業省組織規則の改正省令の範囲)
 
+`make water-meter-history-audit` rechecks the relative citation in the water-meter transitional provision in all 23 revisions listed in the pinned e-Gov history. It compares the flow tables across the two printed header layouts and checks the predecessor-shortage certificate. [Revision evidence](GOALS.md#水道メーターの経過措置と23版の照合)
+
 `make numbered-appendix-audit` screens the pinned corpus for numbered table and form citations. It checks original headings, including identifiable nested tables, and records cases that require edition, scope or title review. [Appendix results](GOALS.md#番号付き別表様式への参照)
 
-`make semantic-relation-audit` screens in-force provisions for same-article wording that suggests an obligation and a prohibition of the same act. It replays two source-bound scope decisions and separately checks fractional input gaps in the sprinkler testing schedule. [Scope and numerical checks](GOALS.md#同一条の義務禁止と数値境界)
+`make okinawa-hotel-appendix-audit` compares a surviving Okinawa hotel reference with the published amendments that added and later removed the cited schedules. It checks the current XML absence and preserves the historical transition clauses for review. [Okinawa source and proof](GOALS.md#沖縄のホテル登録に残る削除済み別表への参照)
+
+`make semantic-relation-audit` screens in-force provisions for same-article wording that suggests an obligation and a prohibition of the same act. It replays two source-bound scope decisions and checks fractional input gaps in the sprinkler testing schedule against the published amendment documents. Poppler extracts the aviation and fire-prevention publications. [Scope and numerical checks](GOALS.md#同一条の義務禁止と数値境界)
 
 `make local-citation-pilot-audit` scores the recorded local model responses against the prior annotated citation sample. The offline replay checks each suggested span against its source sentence. [Pilot and local inference setup](GOALS.md#ローカルllmによる参照候補の予備評価)
 

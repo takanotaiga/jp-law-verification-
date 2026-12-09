@@ -2,6 +2,20 @@
 
 The archive/API structural pipeline completed for the acquired snapshot. The production-grade legal verification mission remains incomplete. In particular, this run did not validate interpretations of all normative provisions or resolve conflicts between legal instruments.
 
+## Follow-up audits on the same snapshot
+
+| Audit | Observed result | Evidence |
+| --- | --- | --- |
+| Numbered relative references | 77,817 extracted, 48,583 structural resolutions and 507 axiom-free positional certificates. | [Source and status counts](counted-reference-index.json) · [Proof manifest](counted-reference-index-certificates.json) |
+| Supplementary provisions | 11,218 withheld references checked in source XML. The published text identifies one original provision whose targets are partially omitted in 27 extracts. | [Supplement census](counted-supplement.json) · [Publication comparison](counted-supplement-publication.json) |
+| Numbered tables and forms | 172,137 candidates, 7,898 displayed structural matches. Recognizing titles stored under other XML types adds 153 matches after newly ambiguous cases are withheld. | [Appendix audit](numbered-appendix-references.json) · [Full-scan comparison](numbered-appendix-label-delta.json) |
+| Citations retained after an amendment | The Okinawa hotel-registration rule still names two schedules deleted by the 1992 amendment. The covered legacy cases require separate applicability review. | [Promulgation, current XML and proof](okinawa-hotel-appendix.json) |
+| Same-article obligation and prohibition | 46 lexical pairs in 2,184,745 current sentences. Two source-linked cases replay in Lean and a separate reader reviewed a random sample of 12. | [Corpus screening](same-article-opposition.json) · [Independent sample](opposition-probability-review.json) |
+| Numerical boundaries | Five half-degree values have no assignment in the sprinkler aging-test schedule. The authority to declare fractional marked temperatures remains unverified. | [Table and certificates](sprinkler-temperature.json) · [Promulgation comparison](sprinkler-publication.json) |
+| Local model citation pilot | 12 sentences yielded six containment matches, six extra candidates, and four missed annotations. The current rule-based resolver already handles the one citation found by the model and missed by the older baseline. | [Raw responses](local-citation-pilot-attempts.json) · [Score and source spans](local-citation-pilot-evaluation.json) |
+
+The tables below record the original structural and reference run. Success in these follow-up audits establishes the stated source or model property. Corpus-wide interpretation, historical acquisition and independent legal defect rates remain open. [Acceptance criteria and reproduction](../GOALS.md)
+
 ## Scope and input evidence
 
 The bulk package contained 10,327 XML revisions across 8,999 laws, including future revisions. The API listed 9,585 laws and selected 628 revisions absent from the package. All 628 responses were retrieved and indexed. The combined corpus contains 10,955 revisions for 9,585 laws. The 586 additional law IDs include instruments absent from the bulk inventory. A successful retry resolved initial response validation failures.

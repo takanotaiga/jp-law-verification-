@@ -3,6 +3,7 @@ import json
 import os
 from pathlib import Path
 import sqlite3
+from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 import unittest
 
@@ -10,7 +11,8 @@ from jplaw.cite import Titles
 from jplaw.numbered_appendix import (
     Address, Holdings, MAIN, ROOT, check_projection, evaluate, label_address, references, source_projection,
 )
-from jplaw.source import json_bytes
+from jplaw.numbered_appendix_delta import compare
+from jplaw.source import digest, json_bytes
 
 
 REVISION = "source"
@@ -40,6 +42,7 @@ class NumberedAppendixTest(unittest.TestCase):
             ("別記第九号の二様式", "form", ("9", "2")),
             ("別記様式第九号の二", "form", ("9", "2")),
             ("第９号様式の２", "form", ("9", "2")),
+            ("（別記第１号様式）", "form", ("1",)),
         )
         for label, kind, number in cases:
             with self.subTest(label=label):
@@ -62,6 +65,19 @@ class NumberedAppendixTest(unittest.TestCase):
         self.assertEqual(holdings.resolve(REVISION, Address("table", ("2",))),
                          ("appendix-inactive", [ROOT + "AppdxTable[3]"]))
         self.assertEqual(holdings.resolve(REVISION, Address("table", ("4",))), ("unparsed-target-labels", []))
+
+    def test_printed_label_controls_kind_and_keeps_cross_type_collisions(self):
+        notes = ROOT + "AppdxNote[1]"
+        typed_table = target(FORM, "AppdxStyle", "別表第一")
+        typed_form = target(notes, "AppdxNote", "（別記第三号様式）")
+        holdings = Holdings([typed_table, typed_form])
+        self.assertEqual(holdings.resolve(REVISION, Address("table", ("1",))),
+                         ("displayed-appendix-present", [FORM]))
+        self.assertEqual(holdings.resolve(REVISION, Address("form", ("3",))),
+                         ("displayed-appendix-present", [notes]))
+        with_collision = Holdings([typed_table, typed_form, target(PATH, "AppdxTable", "別表第１")])
+        self.assertEqual(with_collision.resolve(REVISION, Address("table", ("1",))),
+                         ("normalized-appendix-label-collision", [FORM, PATH]))
 
     def test_qualifies_explicit_owner_and_does_not_assume_an_antecedent(self):
         holdings = Holdings([
@@ -130,6 +146,28 @@ class NumberedAppendixTest(unittest.TestCase):
         populated = Holdings([source, target(top_level, "AppdxTable", "別表第一の一")])
         self.assertEqual(populated.resolve_subtable(REVISION, key, tables, *populated.resolve(REVISION, key)),
                          ("appendix-target-shape-ambiguous", [top_level, subtable]))
+
+    def test_delta_requires_identical_source_occurrences_even_if_hashes_are_recomputed(self):
+        absent, present = "displayed-appendix-name-absent", "displayed-appendix-present"
+        source = {"revision": REVISION, "path": "a", "span": [0, 4], "quote": "別表第一",
+                  "kind": "table", "number": ["1"], "source_sha256": "source"}
+        old = {**source, "status": absent, "target_paths": []}
+        new = {**source, "status": present, "target_paths": [FORM]}
+        metadata = {"asof": "date", "bulk_sha256": "source", "indexed_revisions": 1, "indexed_sentences": 1,
+                    "reference_count": 1}
+        with TemporaryDirectory() as scratch:
+            folder = Path(scratch)
+            before, after = folder / "before.jsonl", folder / "after.jsonl"
+            previous, current = folder / "previous.json", folder / "current.json"
+            before.write_text(json.dumps(old) + "\n")
+            previous.write_bytes(json_bytes({**metadata, "receipt_sha256": digest(before), "status_counts": {absent: 1}}))
+            after.write_text(json.dumps(new) + "\n")
+            current.write_bytes(json_bytes({**metadata, "receipt_sha256": digest(after), "status_counts": {present: 1}}))
+            self.assertEqual(compare(previous, before, current, after)["formerly_absent_now_with_structural_match"], 1)
+            after.write_text(json.dumps({**new, "path": "b"}) + "\n")
+            current.write_bytes(json_bytes({**metadata, "receipt_sha256": digest(after), "status_counts": {present: 1}}))
+            with self.assertRaisesRegex(ValueError, "occurrence identity changed"):
+                compare(previous, before, current, after)
 
     @unittest.skipUnless(os.environ.get("JPLAW_APPENDIX_INTEGRATION") == "1", "requires the pinned corpus")
     def test_full_corpus_receipt_replays(self):

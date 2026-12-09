@@ -1,0 +1,394 @@
+{
+  "baseline_receipt_sha256": "03e62d5c00966a2e5427e6c02a58fe9c80854d1b684d6b9c3edf2721794bff80",
+  "baseline_report_sha256": "ead61f69b96b78d61e132f1e073ee591bcb1f3f479c4b219121f4030b560ed0b",
+  "changed_status": 222,
+  "compared_references": 172137,
+  "current_receipt_sha256": "84c55d3d976323e07916e9b99869887544ceba8f94732b27ecc6f86a225af752",
+  "current_report_sha256": "658e3beb7a509f60c67a60e7fca0c82742b7ec3f868cbedaea073b8006ed0f42",
+  "formerly_absent": 303,
+  "formerly_absent_now_with_structural_match": 156,
+  "formerly_absent_outcomes": {
+    "displayed-appendix-name-absent": 84,
+    "displayed-appendix-present": 156,
+    "normalized-appendix-label-collision": 2,
+    "unparsed-target-labels": 61
+  },
+  "same_status_changed_paths": 0,
+  "transitions": [
+    {
+      "count": 156,
+      "examples": [
+        {
+          "after": {
+            "basis": "sentence-start-local-assumption",
+            "kind": "table",
+            "number": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+            "quote": "別表第一",
+            "revision": "324M50000400064_20251012_507M60000400066",
+            "source_sha256": "5e606c74df1298a145b7a49c5a9c46536dd41557f8339209c1d095f4301e5a76",
+            "span": [
+              0,
+              4
+            ],
+            "status": "displayed-appendix-present",
+            "target_paths": [
+              "/Law[1]/LawBody[1]/AppdxStyle[1]"
+            ],
+            "target_revision": "324M50000400064_20251012_507M60000400066",
+            "target_sha256": "5e606c74df1298a145b7a49c5a9c46536dd41557f8339209c1d095f4301e5a76"
+          },
+          "before": {
+            "basis": "sentence-start-local-assumption",
+            "kind": "table",
+            "number": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+            "quote": "別表第一",
+            "revision": "324M50000400064_20251012_507M60000400066",
+            "source_sha256": "5e606c74df1298a145b7a49c5a9c46536dd41557f8339209c1d095f4301e5a76",
+            "span": [
+              0,
+              4
+            ],
+            "status": "displayed-appendix-name-absent",
+            "target_paths": [],
+            "target_revision": "324M50000400064_20251012_507M60000400066",
+            "target_sha256": "5e606c74df1298a145b7a49c5a9c46536dd41557f8339209c1d095f4301e5a76"
+          }
+        },
+        {
+          "after": {
+            "basis": "sentence-start-local-assumption",
+            "kind": "table",
+            "number": [
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[2]/Sentence[1]",
+            "quote": "別表第一の二",
+            "revision": "324M50000400064_20251012_507M60000400066",
+            "source_sha256": "5e606c74df1298a145b7a49c5a9c46536dd41557f8339209c1d095f4301e5a76",
+            "span": [
+              0,
+              6
+            ],
+            "status": "displayed-appendix-present",
+            "target_paths": [
+              "/Law[1]/LawBody[1]/AppdxStyle[2]"
+            ],
+            "target_revision": "324M50000400064_20251012_507M60000400066",
+            "target_sha256": "5e606c74df1298a145b7a49c5a9c46536dd41557f8339209c1d095f4301e5a76"
+          },
+          "before": {
+            "basis": "sentence-start-local-assumption",
+            "kind": "table",
+            "number": [
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[2]/Sentence[1]",
+            "quote": "別表第一の二",
+            "revision": "324M50000400064_20251012_507M60000400066",
+            "source_sha256": "5e606c74df1298a145b7a49c5a9c46536dd41557f8339209c1d095f4301e5a76",
+            "span": [
+              0,
+              6
+            ],
+            "status": "displayed-appendix-name-absent",
+            "target_paths": [],
+            "target_revision": "324M50000400064_20251012_507M60000400066",
+            "target_sha256": "5e606c74df1298a145b7a49c5a9c46536dd41557f8339209c1d095f4301e5a76"
+          }
+        }
+      ],
+      "from": "displayed-appendix-name-absent",
+      "to": "displayed-appendix-present"
+    },
+    {
+      "count": 2,
+      "examples": [
+        {
+          "after": {
+            "basis": "named-local",
+            "kind": "form",
+            "number": [
+              "9"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[9]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[3]/Sentence[1]",
+            "quote": "別記第九号様式",
+            "revision": "423M60000010043_20201228_502M60000010058",
+            "source_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581",
+            "span": [
+              109,
+              116
+            ],
+            "status": "normalized-appendix-label-collision",
+            "target_paths": [
+              "/Law[1]/LawBody[1]/AppdxNote[10]",
+              "/Law[1]/LawBody[1]/AppdxNote[11]",
+              "/Law[1]/LawBody[1]/AppdxNote[9]"
+            ],
+            "target_revision": "423M60000010043_20201228_502M60000010058",
+            "target_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581"
+          },
+          "before": {
+            "basis": "named-local",
+            "kind": "form",
+            "number": [
+              "9"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[9]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[3]/Sentence[1]",
+            "quote": "別記第九号様式",
+            "revision": "423M60000010043_20201228_502M60000010058",
+            "source_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581",
+            "span": [
+              109,
+              116
+            ],
+            "status": "displayed-appendix-name-absent",
+            "target_paths": [],
+            "target_revision": "423M60000010043_20201228_502M60000010058",
+            "target_sha256": "aee191000bfe3a8d2c64f75a738fae9a95977e0842cf632485b29e14df074581"
+          }
+        },
+        {
+          "after": {
+            "basis": "named-law-as-of-inventory",
+            "kind": "table",
+            "number": [
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "別表第三",
+            "revision": "424M60000040006_20260901_506M60000040028",
+            "source_sha256": "5dc34eecf778f2f1322fa02f60f4b159748a5502b7c34d458eafb6253021677a",
+            "span": [
+              53,
+              57
+            ],
+            "status": "normalized-appendix-label-collision",
+            "target_paths": [
+              "/Law[1]/LawBody[1]/AppdxStyle[10]",
+              "/Law[1]/LawBody[1]/AppdxStyle[11]",
+              "/Law[1]/LawBody[1]/AppdxStyle[12]",
+              "/Law[1]/LawBody[1]/AppdxStyle[7]",
+              "/Law[1]/LawBody[1]/AppdxStyle[8]",
+              "/Law[1]/LawBody[1]/AppdxStyle[9]"
+            ],
+            "target_revision": "340M50000040011_20261201_508M60000040017",
+            "target_sha256": "036c354dbebc1d13a7e30bca048bae057d7ac96061fdaaaa38d956a746754640"
+          },
+          "before": {
+            "basis": "named-law-as-of-inventory",
+            "kind": "table",
+            "number": [
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "別表第三",
+            "revision": "424M60000040006_20260901_506M60000040028",
+            "source_sha256": "5dc34eecf778f2f1322fa02f60f4b159748a5502b7c34d458eafb6253021677a",
+            "span": [
+              53,
+              57
+            ],
+            "status": "displayed-appendix-name-absent",
+            "target_paths": [],
+            "target_revision": "340M50000040011_20261201_508M60000040017",
+            "target_sha256": "036c354dbebc1d13a7e30bca048bae057d7ac96061fdaaaa38d956a746754640"
+          }
+        }
+      ],
+      "from": "displayed-appendix-name-absent",
+      "to": "normalized-appendix-label-collision"
+    },
+    {
+      "count": 61,
+      "examples": [
+        {
+          "after": {
+            "basis": "sentence-start-local-assumption",
+            "kind": "form",
+            "number": [
+              "11"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[61]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[2]/Sentence[1]",
+            "quote": "別記第十一号様式",
+            "revision": "326M50000100004_20251101_507M60000100107",
+            "source_sha256": "e5cb774c74bf09d992f4345b89ab3cb3a3a74f48121999e9a23ff8a2cb30f4f0",
+            "span": [
+              0,
+              8
+            ],
+            "status": "unparsed-target-labels",
+            "target_paths": [],
+            "target_revision": "326M50000100004_20251101_507M60000100107",
+            "target_sha256": "e5cb774c74bf09d992f4345b89ab3cb3a3a74f48121999e9a23ff8a2cb30f4f0"
+          },
+          "before": {
+            "basis": "sentence-start-local-assumption",
+            "kind": "form",
+            "number": [
+              "11"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[61]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[2]/Sentence[1]",
+            "quote": "別記第十一号様式",
+            "revision": "326M50000100004_20251101_507M60000100107",
+            "source_sha256": "e5cb774c74bf09d992f4345b89ab3cb3a3a74f48121999e9a23ff8a2cb30f4f0",
+            "span": [
+              0,
+              8
+            ],
+            "status": "displayed-appendix-name-absent",
+            "target_paths": [],
+            "target_revision": "326M50000100004_20251101_507M60000100107",
+            "target_sha256": "e5cb774c74bf09d992f4345b89ab3cb3a3a74f48121999e9a23ff8a2cb30f4f0"
+          }
+        },
+        {
+          "after": {
+            "basis": "sentence-start-local-assumption",
+            "kind": "form",
+            "number": [
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[10]/Article[2]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+            "quote": "別記第二号様式",
+            "revision": "327M50000002073_20260924_507M60000008087",
+            "source_sha256": "f7fdfdc5ac672fb7581b7c03ce83fb4fe5f21a716f4109a5312b71ad51dffbad",
+            "span": [
+              0,
+              7
+            ],
+            "status": "unparsed-target-labels",
+            "target_paths": [],
+            "target_revision": "327M50000002073_20260924_507M60000008087",
+            "target_sha256": "f7fdfdc5ac672fb7581b7c03ce83fb4fe5f21a716f4109a5312b71ad51dffbad"
+          },
+          "before": {
+            "basis": "sentence-start-local-assumption",
+            "kind": "form",
+            "number": [
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[10]/Article[2]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+            "quote": "別記第二号様式",
+            "revision": "327M50000002073_20260924_507M60000008087",
+            "source_sha256": "f7fdfdc5ac672fb7581b7c03ce83fb4fe5f21a716f4109a5312b71ad51dffbad",
+            "span": [
+              0,
+              7
+            ],
+            "status": "displayed-appendix-name-absent",
+            "target_paths": [],
+            "target_revision": "327M50000002073_20260924_507M60000008087",
+            "target_sha256": "f7fdfdc5ac672fb7581b7c03ce83fb4fe5f21a716f4109a5312b71ad51dffbad"
+          }
+        }
+      ],
+      "from": "displayed-appendix-name-absent",
+      "to": "unparsed-target-labels"
+    },
+    {
+      "count": 3,
+      "examples": [
+        {
+          "after": {
+            "basis": "sentence-start-local-assumption",
+            "kind": "form",
+            "number": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+            "quote": "様式一",
+            "revision": "427M60000200058_20251003_507M60000200047",
+            "source_sha256": "851593ad3a8d5249ade005920636d57b2d2ed3326665b07b2139a2410dafe6f1",
+            "span": [
+              0,
+              3
+            ],
+            "status": "normalized-appendix-label-collision",
+            "target_paths": [
+              "/Law[1]/LawBody[1]/AppdxStyle[1]",
+              "/Law[1]/LawBody[1]/AppdxTable[1]"
+            ],
+            "target_revision": "427M60000200058_20251003_507M60000200047",
+            "target_sha256": "851593ad3a8d5249ade005920636d57b2d2ed3326665b07b2139a2410dafe6f1"
+          },
+          "before": {
+            "basis": "sentence-start-local-assumption",
+            "kind": "form",
+            "number": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+            "quote": "様式一",
+            "revision": "427M60000200058_20251003_507M60000200047",
+            "source_sha256": "851593ad3a8d5249ade005920636d57b2d2ed3326665b07b2139a2410dafe6f1",
+            "span": [
+              0,
+              3
+            ],
+            "status": "displayed-appendix-present",
+            "target_paths": [
+              "/Law[1]/LawBody[1]/AppdxStyle[1]"
+            ],
+            "target_revision": "427M60000200058_20251003_507M60000200047",
+            "target_sha256": "851593ad3a8d5249ade005920636d57b2d2ed3326665b07b2139a2410dafe6f1"
+          }
+        },
+        {
+          "after": {
+            "basis": "sentence-start-local-assumption",
+            "kind": "form",
+            "number": [
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[2]/Sentence[1]",
+            "quote": "様式三",
+            "revision": "427M60000200058_20251003_507M60000200047",
+            "source_sha256": "851593ad3a8d5249ade005920636d57b2d2ed3326665b07b2139a2410dafe6f1",
+            "span": [
+              0,
+              3
+            ],
+            "status": "normalized-appendix-label-collision",
+            "target_paths": [
+              "/Law[1]/LawBody[1]/AppdxStyle[4]",
+              "/Law[1]/LawBody[1]/AppdxTable[3]"
+            ],
+            "target_revision": "427M60000200058_20251003_507M60000200047",
+            "target_sha256": "851593ad3a8d5249ade005920636d57b2d2ed3326665b07b2139a2410dafe6f1"
+          },
+          "before": {
+            "basis": "sentence-start-local-assumption",
+            "kind": "form",
+            "number": [
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[2]/Sentence[1]",
+            "quote": "様式三",
+            "revision": "427M60000200058_20251003_507M60000200047",
+            "source_sha256": "851593ad3a8d5249ade005920636d57b2d2ed3326665b07b2139a2410dafe6f1",
+            "span": [
+              0,
+              3
+            ],
+            "status": "displayed-appendix-present",
+            "target_paths": [
+              "/Law[1]/LawBody[1]/AppdxStyle[4]"
+            ],
+            "target_revision": "427M60000200058_20251003_507M60000200047",
+            "target_sha256": "851593ad3a8d5249ade005920636d57b2d2ed3326665b07b2139a2410dafe6f1"
+          }
+        }
+      ],
+      "from": "displayed-appendix-present",
+      "to": "normalized-appendix-label-collision"
+    }
+  ]
+}

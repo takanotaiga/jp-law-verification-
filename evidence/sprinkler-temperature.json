@@ -4,8 +4,8 @@
     "the witness temperature is admissible and the item is a wax-coated sprinkler head",
     "apply the temperature selectors exactly as written without rounding",
     "no verified approval practice or other rule establishes that a fractional marking is permitted",
-    "Article 6 uses the lower of its selected table temperature and the marked temperature minus fifteen degrees",
-    "Article 18 has an exception for a marking that remains recognizable after operation"
+    "Article 5 uses the lower of its selected table temperature and the marked temperature minus fifteen degrees",
+    "Article 15 has an exception for a marking that remains recognizable after operation"
   ],
   "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
   "legal_applicability": "unverified",
@@ -22,13 +22,13 @@
     ],
     "fractional_witnesses": [
       {
-        "article_18_table_colours_before_exception": [
+        "article_15_table_colours_before_exception": [
           "白"
         ],
-        "article_6_table_temperatures_before_minimum": [
+        "article_5_2_test_temperatures": [],
+        "article_5_table_temperatures_before_minimum": [
           "八十度"
         ],
-        "article_7_test_temperatures": [],
         "between_degrees": [
           78,
           79
@@ -36,13 +36,13 @@
         "twice_marked_temperature": 157
       },
       {
-        "article_18_table_colours_before_exception": [
+        "article_15_table_colours_before_exception": [
           "白"
         ],
-        "article_6_table_temperatures_before_minimum": [
+        "article_5_2_test_temperatures": [],
+        "article_5_table_temperatures_before_minimum": [
           "八十度"
         ],
-        "article_7_test_temperatures": [],
         "between_degrees": [
           120,
           121
@@ -50,13 +50,13 @@
         "twice_marked_temperature": 241
       },
       {
-        "article_18_table_colours_before_exception": [
+        "article_15_table_colours_before_exception": [
           "赤"
         ],
-        "article_6_table_temperatures_before_minimum": [
+        "article_5_2_test_temperatures": [],
+        "article_5_table_temperatures_before_minimum": [
           "百五十度"
         ],
-        "article_7_test_temperatures": [],
         "between_degrees": [
           162,
           163
@@ -64,13 +64,13 @@
         "twice_marked_temperature": 325
       },
       {
-        "article_18_table_colours_before_exception": [
+        "article_15_table_colours_before_exception": [
           "緑"
         ],
-        "article_6_table_temperatures_before_minimum": [
+        "article_5_2_test_temperatures": [],
+        "article_5_table_temperatures_before_minimum": [
           "百九十度"
         ],
-        "article_7_test_temperatures": [],
         "between_degrees": [
           203,
           204
@@ -78,13 +78,13 @@
         "twice_marked_temperature": 407
       },
       {
-        "article_18_table_colours_before_exception": [
+        "article_15_table_colours_before_exception": [
           "緑"
         ],
-        "article_6_table_temperatures_before_minimum": [
+        "article_5_2_test_temperatures": [],
+        "article_5_table_temperatures_before_minimum": [
           "百九十度"
         ],
-        "article_7_test_temperatures": [],
         "between_degrees": [
           259,
           260
@@ -214,6 +214,24 @@
         }
       }
     ],
+    "printed_articles": {
+      "definition": {
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]"
+      },
+      "marking": {
+        "number": "15",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[18]"
+      },
+      "water": {
+        "number": "5",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]"
+      },
+      "wax": {
+        "number": "5_2",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]"
+      }
+    },
     "water_table": [
       {
         "range": [

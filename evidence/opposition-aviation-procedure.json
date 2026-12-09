@@ -1,0 +1,180 @@
+{
+  "act": {
+    "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[11]/Section[3]/Subsection[3]/Article[2]",
+    "revision": "327AC0000000231_20251201_507AC0000000055",
+    "source": {
+      "bulk_member": "327AC0000000231_20251201_507AC0000000055/327AC0000000231_20251201_507AC0000000055.xml",
+      "sha256": "180243f2ce2d3be5a5ae4fe70d5f86abf392043f2509fa0ad27288119fbb574e",
+      "url": "https://laws.e-gov.go.jp/law/327AC0000000231/20251201_507AC0000000055"
+    }
+  },
+  "asof": "2026-12-08",
+  "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "finding_ja": "国土交通省の公表手続は、講師の資格等の資料と別に、申請法人の役員が航空法第132条の70第2項に該当しないことを示す書類を求める。取扱要領は同条の登録要件と省令第3条の申請手続への適合を登録の条件とする。",
+  "limitations": [
+    "The ordinance and published ministry procedure establish stated documentation requirements, not the outcome of an actual application.",
+    "The materials support the agency's operational treatment; controlling legal interpretation under the statute and case law remains unverified.",
+    "The earlier 12-case article-only annotations are retained unchanged. No general inference about other registration regimes is made.",
+    "PDF offsets are Unicode code-point indices after removing whitespace from each pdftotext -layout page."
+  ],
+  "ministry_publications": [
+    {
+      "archive": "opposition-aviation/001977738.pdf",
+      "revision_date": "2026-01-20",
+      "sha256": "7554b184697f1ee5f9224e24574722257b4df7f04b1f62f02d54bf91bf40e070",
+      "spans": [
+        {
+          "normalized_page_sha256": "6635520471afe89a7fcb77d6d4d3385390b19ef0ec6e1319605d4e0e156e340d",
+          "normalized_span": [
+            167,
+            185
+          ],
+          "pdf_page": 1,
+          "quote": "登録講習機関の登録等に関する取扱要領",
+          "section": "表題"
+        },
+        {
+          "normalized_page_sha256": "6635520471afe89a7fcb77d6d4d3385390b19ef0ec6e1319605d4e0e156e340d",
+          "normalized_span": [
+            122,
+            147
+          ],
+          "pdf_page": 1,
+          "quote": "令和8年1月20日改正（国空無機第308240号）",
+          "section": "改正日"
+        },
+        {
+          "normalized_page_sha256": "6635520471afe89a7fcb77d6d4d3385390b19ef0ec6e1319605d4e0e156e340d",
+          "normalized_span": [
+            527,
+            604
+          ],
+          "pdf_page": 1,
+          "quote": "法第132条の70に規定する登録の要件等に適合する場合は、同条第３項各号に掲げる事項を登録講習機関登録簿に記載することにより登録講習機関として登録を行う。",
+          "section": "第2節(1)"
+        },
+        {
+          "normalized_page_sha256": "bcea2bd7fc7f3d7a0d8499582b68d5b6b4ffa3715e561ae2ecc78f082a9b787e",
+          "normalized_span": [
+            187,
+            230
+          ],
+          "pdf_page": 2,
+          "quote": "法第132条の70に規定する登録の要件及び省令第３条に規定する登録の手続に適合する場合",
+          "section": "第2節(2)"
+        },
+        {
+          "normalized_page_sha256": "8d13159275605a3edf978e107012390521c1edcb67ae03f23a05552109a54ca8",
+          "normalized_span": [
+            522,
+            540
+          ],
+          "pdf_page": 3,
+          "quote": "講師の条件への適合宣誓書（様式３）等",
+          "section": "第2節(4)④"
+        },
+        {
+          "normalized_page_sha256": "7bb391accc9660118c8069d193cab705cb7c76bb583545bd7ce0d05bd7e594a0",
+          "normalized_span": [
+            722,
+            766
+          ],
+          "pdf_page": 4,
+          "quote": "登録申請者の役員が法第132条の70第２項の規定に該当しないことを説明した書類（様式６）",
+          "section": "第2節(4)⑥"
+        }
+      ],
+      "title": "登録講習機関の登録等に関する取扱要領",
+      "url": "https://www.mlit.go.jp/koku/content/001977738.pdf"
+    },
+    {
+      "archive": "opposition-aviation/001859642.pdf",
+      "revision_date": "2026-05-29",
+      "sha256": "8eb109acf52a77e779c194d846b4dbaa98b0a01b7d01d104780c25f293c9c26c",
+      "spans": [
+        {
+          "normalized_page_sha256": "bae000d0d9d439040ce2e883ee9ce933e29e209a9f394581d1d6dc619603a3bc",
+          "normalized_span": [
+            42,
+            67
+          ],
+          "pdf_page": 1,
+          "quote": "登録講習機関の登録等の事務処理に関するガイドライン",
+          "section": "表題"
+        },
+        {
+          "normalized_page_sha256": "bae000d0d9d439040ce2e883ee9ce933e29e209a9f394581d1d6dc619603a3bc",
+          "normalized_span": [
+            10,
+            23
+          ],
+          "pdf_page": 1,
+          "quote": "令和８年５月２９日最終改定",
+          "section": "最終改定日"
+        },
+        {
+          "normalized_page_sha256": "75920dd15aa2d2a84b51e3f37609fdc1f4dee7c4c428373963c5fa245e8c2f0a",
+          "normalized_span": [
+            883,
+            910
+          ],
+          "pdf_page": 4,
+          "quote": "役員が法第132条の70第２項の規定に該当しないことを",
+          "section": "第5節(3)補足事項①"
+        },
+        {
+          "normalized_page_sha256": "478838cc5ecba6abb0a3c5433039dff18e2d1211a5487ea2d75c88a64472798b",
+          "normalized_span": [
+            0,
+            15
+          ],
+          "pdf_page": 5,
+          "quote": "説明した書類（取扱要領様式６）",
+          "section": "第5節(3)補足事項①の続き"
+        },
+        {
+          "normalized_page_sha256": "478838cc5ecba6abb0a3c5433039dff18e2d1211a5487ea2d75c88a64472798b",
+          "normalized_span": [
+            203,
+            216
+          ],
+          "pdf_page": 5,
+          "quote": "講師の条件への適合宣誓書等",
+          "section": "第5節(3)補足事項④"
+        }
+      ],
+      "title": "登録講習機関の登録等の事務処理に関するガイドライン",
+      "url": "https://www.mlit.go.jp/koku/content/001859642.pdf"
+    }
+  ],
+  "ordinance": {
+    "locator": "504M60000800059_20240313_506M60000800019/504M60000800059_20240313_506M60000800019.xml",
+    "revision": "504M60000800059_20240313_506M60000800019",
+    "sha256": "b6c7837d7d527bd120d3be73291d85df7b74308455c1eaf4faff04d5c8cfeab2",
+    "source": "bulk",
+    "spans": [
+      {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[1]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前項の申請書には、次に掲げる書類を添付しなければならない。",
+        "span": [
+          0,
+          29
+        ],
+        "text": "前項の申請書には、次に掲げる書類を添付しなければならない。"
+      },
+      {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[1]/Paragraph[2]/Item[6]/ItemSentence[1]/Sentence[1]",
+        "quote": "その役員が法第百三十二条の七十第二項各号のいずれにも該当しない者であることを信じさせるに足る書類",
+        "span": [
+          17,
+          65
+        ],
+        "text": "登録を受けようとする者にあっては、その役員が法第百三十二条の七十第二項各号のいずれにも該当しない者であることを信じさせるに足る書類"
+      }
+    ],
+    "url": "https://laws.e-gov.go.jp/law/504M60000800059/20240313_506M60000800019"
+  },
+  "sample_rank": "2a93757f6713edba921b815cb608fa471fec566e91de860c67a9d7b92f12f772",
+  "sample_report_sha256": "da018b56d7bc3c9da2e2171a79d9cffae677db95a482c674c10de3cd7a29ab38",
+  "status": "published-procedure-checks-absence-of-officer-disqualification"
+}

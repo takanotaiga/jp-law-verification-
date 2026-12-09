@@ -23,7 +23,7 @@ ASOF ?= 2026-12-08
 .PHONY: bond-transfer-history-audit
 .PHONY: foreign-measurement-fee-audit foreign-measurement-tariff-audit april-2016-citation-audit currency-payment-basis-audit
 .PHONY: currency-rule-census citation-probability-audit counted-reference-witness-audit counted-reference-index-audit counted-source-review-audit
-.PHONY: counted-supplement-audit counted-meti-ordinances-audit numbered-appendix-audit semantic-relation-audit local-citation-pilot-audit
+.PHONY: counted-supplement-audit counted-meti-ordinances-audit numbered-appendix-audit okinawa-hotel-appendix-audit semantic-relation-audit local-citation-pilot-audit water-meter-history-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -197,12 +197,22 @@ counted-supplement-audit:
 counted-meti-ordinances-audit:
 	$(PYTHON) -m jplaw.counted_meti_ordinances --verify
 
+water-meter-history-audit:
+	$(PYTHON) -m jplaw.water_meter_history --verify
+
 numbered-appendix-audit:
 	$(PYTHON) -m jplaw.numbered_appendix --verify \
 		--report evidence/numbered-appendix-references.json --rows data/numbered-appendix-references.jsonl
 	$(PYTHON) -m jplaw.numbered_appendix_review --verify \
 		--report evidence/numbered-appendix-references.json --rows data/numbered-appendix-references.jsonl \
 		--output evidence/numbered-appendix-source-review.json
+
+okinawa-hotel-appendix-audit:
+	$(PYTHON) -m jplaw.okinawa_hotel_appendix --verify \
+		--index-report evidence/numbered-appendix-references.json \
+		--output evidence/okinawa-hotel-appendix.json \
+		--lean-output evidence/cases/OkinawaHotelAppendixCertificates.lean \
+		--proof-manifest evidence/okinawa-hotel-appendix-certificates.json
 
 semantic-relation-audit:
 	lake build
@@ -211,10 +221,13 @@ semantic-relation-audit:
 		--lean-output evidence/cases/SameArticleOppositionCertificates.lean \
 		--manifest evidence/same-article-opposition-certificates.json
 	$(PYTHON) -m jplaw.opposition_sample --verify
+	$(PYTHON) -m jplaw.opposition_aviation_procedure --verify
 	$(PYTHON) -m jplaw.sprinkler_temperature --verify \
 		--report evidence/sprinkler-temperature.json \
 		--lean-output evidence/cases/SprinklerTemperatureCertificates.lean \
 		--manifest evidence/sprinkler-temperature-certificates.json
+	$(PYTHON) -m jplaw.sprinkler_publication --verify --report evidence/sprinkler-publication.json
+	$(PYTHON) -m jplaw.temperature_schedule_census --verify --report evidence/temperature-schedule-census.json
 
 local-citation-pilot-audit:
 	$(PYTHON) -m jplaw.local_citation_triage --verify --per-stratum 3 \

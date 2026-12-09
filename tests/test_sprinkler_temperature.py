@@ -21,6 +21,8 @@ class SprinklerTemperatureTests(unittest.TestCase):
 
     def test_fractional_and_integer_results_follow_distinct_temperature_domains(self):
         table = self.report["projection"]
+        self.assertEqual(table["printed_articles"]["wax"]["number"], "5_2")
+        self.assertTrue(table["printed_articles"]["wax"]["path"].endswith("/Article[7]"))
         self.assertEqual([w["twice_marked_temperature"] for w in table["fractional_witnesses"]],
                          [157, 241, 325, 407, 519])
         self.assertEqual(len(selected_rows(table["wax_table"], 156)), 1)

@@ -55,8 +55,10 @@
           23,
           27
         ],
-        "status": "displayed-appendix-name-absent",
-        "target_paths": [],
+        "status": "displayed-appendix-present",
+        "target_paths": [
+          "/Law[1]/LawBody[1]/AppdxStyle[1]"
+        ],
         "target_revision": "504M60000020010_20260701_508M60000020020",
         "target_sha256": "e1cead9a7d52e97bfb02ad8142dadeb51426cbf55c14b32358d8a68c67789020"
       },
@@ -151,7 +153,7 @@
       "target_table_title": "別表第二"
     }
   },
-  "index_report_sha256": "ead61f69b96b78d61e132f1e073ee591bcb1f3f479c4b219121f4030b560ed0b",
-  "receipt_sha256": "03e62d5c00966a2e5427e6c02a58fe9c80854d1b684d6b9c3edf2721794bff80",
+  "index_report_sha256": "658e3beb7a509f60c67a60e7fca0c82742b7ec3f868cbedaea073b8006ed0f42",
+  "receipt_sha256": "84c55d3d976323e07916e9b99869887544ceba8f94732b27ecc6f86a225af752",
   "scope": "Observed source spans, XML labels and structural relationships. Legal applicability is unverified."
 }

@@ -20,8 +20,10 @@ from .source import digest, json_bytes, write_atomic
 ROOT = "/Law[1]/LawBody[1]/"
 MAIN = ROOT + "MainProvision[1]"
 SUPPLEMENT = re.compile(rf"{re.escape(ROOT)}SupplProvision\[[1-9]\d*\]")
-TARGET = re.compile(rf"{re.escape(ROOT)}(AppdxTable|AppdxStyle)\[[1-9]\d*\]")
-KINDS = {"AppdxTable": "table", "AppdxStyle": "form"}
+APPENDIX_TAGS = {"AppdxTable": "table", "AppdxStyle": "form", "AppdxNote": "form"}
+KINDS = ("table", "form")
+TARGET = re.compile(rf"{re.escape(ROOT)}({'|'.join(APPENDIX_TAGS)})\[[1-9]\d*\]")
+LABEL_WRAPPER = re.compile(r"(?:（([^（）]*)）|\(([^()]*)\))")
 TAIL = rf"(?:[のノ]{NUM})*"
 ADDRESS = re.compile(
     rf"(?P<table>別表\s*第?(?P<t>{NUM})(?P<ts>{TAIL}))"
@@ -57,12 +59,14 @@ def address(match):
     return Address("form", tuple(number(piece) for piece in re.findall(NUM, base + tail)))
 
 
-def label_address(title, kind):
+def label_address(title, kind=None):
     stripped = title.strip()
+    if wrapped := LABEL_WRAPPER.fullmatch(stripped):
+        stripped = (wrapped[1] or wrapped[2] or "").strip()
     match = ADDRESS.match(stripped)
     if match and TITLE_REMAINDER.match(stripped[match.end():]):
         key = address(match)
-        if key.kind == kind:
+        if kind is None or key.kind == kind:
             return key
     return None
 
@@ -70,16 +74,22 @@ def label_address(title, kind):
 class Holdings:
     def __init__(self, nodes):
         self.labels, self.targets, self.unsupported = defaultdict(list), defaultdict(list), Counter()
+        self.label_counts, self.parsed_by_xml_kind = Counter(), Counter()
         for revision, path, tag, num, title, deleted, hidden, quoted in nodes:
             if not TARGET.fullmatch(path):
                 continue
-            kind = KINDS[tag]
-            key = label_address(title, kind)
+            key = label_address(title)
             live = not (deleted or hidden or quoted)
             self.labels[revision].append((path, tag, num, title, deleted, hidden, quoted))
             if key:
                 self.targets[revision, key].append((path, live))
+                if live:
+                    self.label_counts[key.kind, "eligible-label"] += 1
+                    self.parsed_by_xml_kind[tag, key.kind] += 1
             elif live:
+                stripped = title.lstrip(" （(　")
+                kind = "table" if stripped.startswith("別表") else APPENDIX_TAGS[tag]
+                self.label_counts[kind, "unsupported-label"] += 1
                 self.unsupported[revision, kind] += 1
 
     def resolve(self, revision, key):
@@ -215,7 +225,7 @@ def source_projection(raw):
         if TARGET.fullmatch(path):
             nodes[path] = [tag, attributes.get("Num", ""), "", *flags]
         parent = frames[-2][0] if len(frames) >= 2 else ""
-        if tag == "TableStruct" and parent in nodes and nodes[parent][0] == "AppdxTable":
+        if tag == "TableStruct" and parent in nodes:
             subtables[parent][path] = ["", *flags]
         if tag == "Sentence":
             collectors.append((len(frames), path, sentences, []))
@@ -267,10 +277,11 @@ def evaluate(root, db, receipt):
     if metadata.get("index_ready") != "1" or metadata["bulk_sha256"] != digest(root / "bulk.zip"):
         raise ValueError("A complete index of the pinned XML bundle is required")
     engine = Analyzer(db, metadata["asof"])
+    placeholders = ",".join("?" for _ in APPENDIX_TAGS)
     holdings = Holdings(db.execute(
         "SELECT revision,path,kind,num,title,deleted,hidden,quoted FROM node "
-        "WHERE kind IN ('AppdxStyle','AppdxTable') AND path GLOB '/Law[[]1]/LawBody[[]1]/Appdx*' "
-        "ORDER BY revision,path"))
+        f"WHERE kind IN ({placeholders}) AND path GLOB '/Law[[]1]/LawBody[[]1]/Appdx*' "
+        "ORDER BY revision,path", tuple(APPENDIX_TAGS)))
     counts, by_kind, by_basis, current, inputs = Counter(), Counter(), Counter(), Counter(), Counter()
     examples, named_exceptions, projected = defaultdict(list), [], defaultdict(dict)
     pending, subtables = [], {}
@@ -313,9 +324,6 @@ def evaluate(root, db, receipt):
         encoded = (json_text(ref) + "\n").encode("utf-8")
         receipt.write(encoded)
         out_digest.update(encoded)
-    target_counts = Counter((KINDS[tag], "eligible-label" if label_address(title, KINDS[tag]) else "unsupported-label")
-                            for labels in holdings.labels.values() for _, tag, _, title, d, h, q in labels
-                            if not (d or h or q))
     return {"asof": metadata["asof"], "bulk_sha256": metadata["bulk_sha256"],
             "indexed_revisions": len(engine.revisions),
             "indexed_sentences": db.execute("SELECT count(*) FROM sentence").fetchone()[0],
@@ -323,13 +331,16 @@ def evaluate(root, db, receipt):
             **inputs, "reference_count": sum(counts.values()), "status_counts": dict(counts),
             "current_status_counts": dict(current),
             "by_kind": {kind: {status: count for (key, status), count in by_kind.items() if key == kind}
-                        for kind in KINDS.values()},
+                        for kind in KINDS},
             "by_basis": {basis: {status: count for (key, status), count in by_basis.items() if key == basis}
                          for basis in sorted({basis for basis, _ in by_basis})},
-            "top_level_active_targets": {kind: {status: count for (key, status), count in target_counts.items()
-                                                     if key == kind} for kind in KINDS.values()},
+            "top_level_active_targets": {kind: {status: count for (key, status), count in holdings.label_counts.items()
+                                                     if key == kind} for kind in KINDS},
+            "parsed_targets_by_xml_element": {tag: {kind: count for (element, kind), count in holdings.parsed_by_xml_kind.items()
+                                                           if element == tag} for tag in APPENDIX_TAGS},
             "named_exceptions": named_exceptions, "examples": dict(examples), "receipt_sha256": out_digest.hexdigest(),
-            "limitations": ["numbered 別表 and 様式 references only, using top-level printed labels and explicit nested table titles",
+            "limitations": ["numbered 別表 and 様式 references only, using printed labels on AppdxTable, AppdxStyle or AppdxNote",
+                            "explicit nested table titles and unambiguous wrapped labels are eligible across the supported XML elements",
                             "supplements, unnumbered appendices, names inside images, and unresolved antecedents are not resolved",
                             "table rows, tariff codes and range endpoints without repeated appendix labels require separate resolution",
                             "bare sentence-initial names are local only under the recorded assumption",

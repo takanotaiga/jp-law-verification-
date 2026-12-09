@@ -1,0 +1,235 @@
+{
+  "current_printed_articles": {
+    "definition": {
+      "number": "2",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]"
+    },
+    "marking": {
+      "number": "15",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[18]"
+    },
+    "water": {
+      "number": "5",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]"
+    },
+    "wax": {
+      "number": "5_2",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]"
+    }
+  },
+  "current_xml": {
+    "amendment": "令和七年総務省令第七十三号",
+    "archive": "api/historical-text/340M50000008002_20250730_507M60000008073.xml",
+    "date": "2025-07-30",
+    "law_number": "昭和四十年自治省令第二号",
+    "revision": "340M50000008002_20250730_507M60000008073",
+    "sha256": "ff851ba877bb390f781d279e9c24e635e9cb4fadf343aa189742573d5458c1bc",
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000008002_20250730_507M60000008073?response_format=xml"
+  },
+  "earlier_xml": [
+    {
+      "main_article_numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "10_2",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "source": {
+        "amendment": "平成二十年総務省令第百五十七号",
+        "archive": "api/historical-text/340M50000008002_20081226_420M60000008157.xml",
+        "date": "2008-12-26",
+        "law_number": "昭和四十年自治省令第二号",
+        "revision": "340M50000008002_20081226_420M60000008157",
+        "sha256": "0e1e6061bc0b3366b5a9fa4231ba4bcc4c68616a7bdad91b8239d34ee7561d27",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000008002_20081226_420M60000008157?response_format=xml"
+      },
+      "wax_rule_present": false
+    },
+    {
+      "main_article_numbers": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "10_2",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "source": {
+        "amendment": "令和元年総務省令第十九号",
+        "archive": "api/historical-text/340M50000008002_20190701_501M60000008019.xml",
+        "date": "2019-07-01",
+        "law_number": "昭和四十年自治省令第二号",
+        "revision": "340M50000008002_20190701_501M60000008019",
+        "sha256": "089f9894a059163bf126b276736f39bfcfd258210a7bb33bf2ba1a74efdf1635",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/340M50000008002_20190701_501M60000008019?response_format=xml"
+      },
+      "wax_rule_present": false
+    }
+  ],
+  "installation_rule": {
+    "article": "14",
+    "item": "7",
+    "paragraph": "1",
+    "source": {
+      "amendment": "令和八年総務省令第八十一号",
+      "archive": "api/historical-text/336M50000008006_20260626_508M60000008081.xml",
+      "date": "2026-06-26",
+      "law_number": "昭和三十六年自治省令第六号",
+      "revision": "336M50000008006_20260626_508M60000008081",
+      "sha256": "6ff42f9d479fd62252a8f6e7e68774004cd8e6643c113c4a881766cc6ef3ab86",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/336M50000008006_20260626_508M60000008081?response_format=xml"
+    },
+    "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/ItemSentence[1]/Sentence[1]",
+    "source_text": "閉鎖型スプリンクラーヘッドは、その取り付ける場所の正常時における最高周囲温度に応じて次の表で定める標示温度を有するものを設けること。",
+    "table_cells": [
+      {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+        "text": "取り付ける場所の最高周囲温度"
+      },
+      {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[2]/Sentence[1]",
+        "text": "標示温度"
+      },
+      {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "text": "三十九度未満"
+      },
+      {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[2]/Sentence[1]",
+        "text": "七十九度未満"
+      },
+      {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+        "text": "三十九度以上六十四度未満"
+      },
+      {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[2]/Sentence[1]",
+        "text": "七十九度以上百二十一度未満"
+      },
+      {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+        "text": "六十四度以上百六度未満"
+      },
+      {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[2]/Sentence[1]",
+        "text": "百二十一度以上百六十二度未満"
+      },
+      {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[1]/Sentence[1]",
+        "text": "百六度以上"
+      },
+      {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[2]/Sentence[1]",
+        "text": "百六十二度以上"
+      }
+    ]
+  },
+  "limitations": [
+    "the installation conditions concern allowed placements and do not establish type approval",
+    "a numerical marking method does not establish permitted resolution or rounding",
+    "the drafting and promulgation PDFs show identical adjacent endpoints"
+  ],
+  "publications": {
+    "draft": {
+      "article_page": 14,
+      "marking_summary": "標示温度の表示を既定色に限らず、数字等で表示する方法も採用する。",
+      "marking_summary_page": 10,
+      "new_article": "5_2",
+      "rows": [
+        [
+          "五十七度以上七十八度以下",
+          "三十八度"
+        ],
+        [
+          "七十九度以上百二十度以下",
+          "六十六度"
+        ],
+        [
+          "百二十一度以上百六十二度以下",
+          "百七度"
+        ],
+        [
+          "百六十三度以上二百三度以下",
+          "百四十九度"
+        ],
+        [
+          "二百四度以上二百五十九度以下",
+          "百九十一度"
+        ],
+        [
+          "二百六十度以上三百二度以下",
+          "二百四十六度"
+        ]
+      ],
+      "source": {
+        "archive": "sprinkler-publication/250404_yobou_1.pdf",
+        "sha256": "2e1d88577134c58b96435a0a23eb5ece8faffec65dd2929424099fdd5b970849",
+        "url": "https://www.fdma.go.jp/pressrelease/houdou/items/250404_yobou_1.pdf"
+      },
+      "table_page": 15
+    },
+    "promulgation": {
+      "article_page": 11,
+      "marking_summary": "標示温度の表示を既定色に限らず、数字等で表示する方法も採用する。",
+      "marking_summary_page": 7,
+      "new_article": "5_2",
+      "rows": [
+        [
+          "五十七度以上七十八度以下",
+          "三十八度"
+        ],
+        [
+          "七十九度以上百二十度以下",
+          "六十六度"
+        ],
+        [
+          "百二十一度以上百六十二度以下",
+          "百七度"
+        ],
+        [
+          "百六十三度以上二百三度以下",
+          "百四十九度"
+        ],
+        [
+          "二百四度以上二百五十九度以下",
+          "百九十一度"
+        ],
+        [
+          "二百六十度以上三百二度以下",
+          "二百四十六度"
+        ]
+      ],
+      "source": {
+        "archive": "sprinkler-publication/250730_yobou_1.pdf",
+        "sha256": "cfbfd551016ac317eb091b903439c19634ef0f762b29c5ebd3793bb59c5b345c",
+        "url": "https://www.fdma.go.jp/pressrelease/houdou/items/250730_yobou_1.pdf"
+      },
+      "table_page": 12
+    }
+  },
+  "status": "wax-table-new-in-2025-fractional-mark-admissibility-unverified"
+}

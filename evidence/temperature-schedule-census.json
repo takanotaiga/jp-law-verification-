@@ -1,0 +1,720 @@
+{
+  "asof": "2026-12-08",
+  "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "column_statuses": {
+    "nonrectangular-or-multiple-sentences": 4,
+    "numeric-boundaries-checked": 11,
+    "other-column-scope-unreviewed": 5,
+    "unsupported-interval-wording": 1
+  },
+  "columns": [
+    {
+      "containing_article_number": "19_2",
+      "contains_nested_or_inactive_sentences": false,
+      "heading": "温度の範囲（度）",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[2]/Paragraph[1]/Item[1]/Subitem1[2]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[2]/Sentence[1]",
+      "merged_cells": false,
+      "revision": "325M50010000124_20201201_502M60000200049",
+      "role": "other-temperature-column",
+      "status": "other-column-scope-unreviewed"
+    },
+    {
+      "containing_article_number": "14",
+      "contains_nested_or_inactive_sentences": false,
+      "gap_candidates": [],
+      "heading": "取り付ける場所の最高周囲温度",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+      "merged_cells": false,
+      "overlap_candidates": [],
+      "ranges": [
+        {
+          "bounds": [
+            null,
+            39,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "text": "三十九度未満"
+        },
+        {
+          "bounds": [
+            39,
+            64,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "text": "三十九度以上六十四度未満"
+        },
+        {
+          "bounds": [
+            64,
+            106,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+          "text": "六十四度以上百六度未満"
+        },
+        {
+          "bounds": [
+            106,
+            null,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[1]/Sentence[1]",
+          "text": "百六度以上"
+        }
+      ],
+      "revision": "336M50000008006_20260626_508M60000008081",
+      "role": "first-column-temperature",
+      "status": "numeric-boundaries-checked"
+    },
+    {
+      "containing_article_number": "14",
+      "contains_nested_or_inactive_sentences": false,
+      "gap_candidates": [],
+      "heading": "標示温度",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[2]/Sentence[1]",
+      "merged_cells": false,
+      "overlap_candidates": [],
+      "ranges": [
+        {
+          "bounds": [
+            null,
+            79,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[2]/Sentence[1]",
+          "text": "七十九度未満"
+        },
+        {
+          "bounds": [
+            79,
+            121,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[2]/Sentence[1]",
+          "text": "七十九度以上百二十一度未満"
+        },
+        {
+          "bounds": [
+            121,
+            162,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[2]/Sentence[1]",
+          "text": "百二十一度以上百六十二度未満"
+        },
+        {
+          "bounds": [
+            162,
+            null,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[2]/Article[20]/Paragraph[1]/Item[13]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[2]/Sentence[1]",
+          "text": "百六十二度以上"
+        }
+      ],
+      "revision": "336M50000008006_20260626_508M60000008081",
+      "role": "marked-temperature-output-of-installation-table",
+      "status": "numeric-boundaries-checked"
+    },
+    {
+      "containing_article_number": "23",
+      "contains_nested_or_inactive_sentences": false,
+      "heading": "設定表示温度等の範囲",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[3]/Article[1]/Paragraph[7]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[2]/Sentence[1]",
+      "merged_cells": true,
+      "revision": "336M50000008006_20260626_508M60000008081",
+      "role": "other-temperature-column",
+      "status": "other-column-scope-unreviewed"
+    },
+    {
+      "containing_article_number": "24",
+      "contains_nested_or_inactive_sentences": false,
+      "heading": "安全弁の作動温度の範囲",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[27]/Paragraph[4]/Item[3]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[2]/Sentence[1]",
+      "merged_cells": true,
+      "revision": "339M50000008027_20190701_501M60000008019",
+      "role": "other-temperature-column",
+      "status": "other-column-scope-unreviewed"
+    },
+    {
+      "containing_article_number": "12",
+      "contains_nested_or_inactive_sentences": false,
+      "heading": "標示温度区分",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[15]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+      "merged_cells": true,
+      "revision": "340M50000008002_20250730_507M60000008073",
+      "role": "first-column-temperature",
+      "status": "nonrectangular-or-multiple-sentences"
+    },
+    {
+      "containing_article_number": "15",
+      "contains_nested_or_inactive_sentences": false,
+      "gap_candidates": [],
+      "heading": "標示温度の区分",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[18]/Paragraph[2]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+      "merged_cells": false,
+      "overlap_candidates": [],
+      "ranges": [
+        {
+          "bounds": [
+            null,
+            60,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[18]/Paragraph[2]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "text": "六十度未満"
+        },
+        {
+          "bounds": [
+            60,
+            75,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[18]/Paragraph[2]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "text": "六十度以上七十五度未満"
+        },
+        {
+          "bounds": [
+            75,
+            121,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[18]/Paragraph[2]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+          "text": "七十五度以上百二十一度未満"
+        },
+        {
+          "bounds": [
+            121,
+            162,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[18]/Paragraph[2]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[1]/Sentence[1]",
+          "text": "百二十一度以上百六十二度未満"
+        },
+        {
+          "bounds": [
+            162,
+            200,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[18]/Paragraph[2]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[1]/Sentence[1]",
+          "text": "百六十二度以上二百度未満"
+        },
+        {
+          "bounds": [
+            200,
+            260,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[18]/Paragraph[2]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[1]/Sentence[1]",
+          "text": "二百度以上二百六十度未満"
+        },
+        {
+          "bounds": [
+            260,
+            null,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[18]/Paragraph[2]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+          "text": "二百六十度以上"
+        }
+      ],
+      "revision": "340M50000008002_20250730_507M60000008073",
+      "role": "first-column-temperature",
+      "status": "numeric-boundaries-checked"
+    },
+    {
+      "containing_article_number": "5",
+      "contains_nested_or_inactive_sentences": false,
+      "gap_candidates": [],
+      "heading": "標示温度の区分",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+      "merged_cells": false,
+      "overlap_candidates": [],
+      "ranges": [
+        {
+          "bounds": [
+            null,
+            75,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "text": "七十五度未満"
+        },
+        {
+          "bounds": [
+            75,
+            121,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "text": "七十五度以上百二十一度未満"
+        },
+        {
+          "bounds": [
+            121,
+            162,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+          "text": "百二十一度以上百六十二度未満"
+        },
+        {
+          "bounds": [
+            162,
+            200,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[1]/Sentence[1]",
+          "text": "百六十二度以上二百度未満"
+        },
+        {
+          "bounds": [
+            200,
+            null,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[1]/Sentence[1]",
+          "text": "二百度以上"
+        }
+      ],
+      "revision": "340M50000008002_20250730_507M60000008073",
+      "role": "first-column-temperature",
+      "status": "numeric-boundaries-checked"
+    },
+    {
+      "containing_article_number": "5_2",
+      "contains_nested_or_inactive_sentences": false,
+      "gap_candidates": [
+        {
+          "has_unassigned_integer": false,
+          "left": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "right": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "twice_midpoint": 157
+        },
+        {
+          "has_unassigned_integer": false,
+          "left": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "right": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+          "twice_midpoint": 241
+        },
+        {
+          "has_unassigned_integer": false,
+          "left": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+          "right": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[1]/Sentence[1]",
+          "twice_midpoint": 325
+        },
+        {
+          "has_unassigned_integer": false,
+          "left": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[1]/Sentence[1]",
+          "right": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[1]/Sentence[1]",
+          "twice_midpoint": 407
+        },
+        {
+          "has_unassigned_integer": false,
+          "left": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[1]/Sentence[1]",
+          "right": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[1]/Sentence[1]",
+          "twice_midpoint": 519
+        }
+      ],
+      "heading": "標示温度の区分",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+      "merged_cells": false,
+      "overlap_candidates": [],
+      "ranges": [
+        {
+          "bounds": [
+            57,
+            78,
+            true
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "text": "五十七度以上七十八度以下"
+        },
+        {
+          "bounds": [
+            79,
+            120,
+            true
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "text": "七十九度以上百二十度以下"
+        },
+        {
+          "bounds": [
+            121,
+            162,
+            true
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+          "text": "百二十一度以上百六十二度以下"
+        },
+        {
+          "bounds": [
+            163,
+            203,
+            true
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[1]/Sentence[1]",
+          "text": "百六十三度以上二百三度以下"
+        },
+        {
+          "bounds": [
+            204,
+            259,
+            true
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[1]/Sentence[1]",
+          "text": "二百四度以上二百五十九度以下"
+        },
+        {
+          "bounds": [
+            260,
+            302,
+            true
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[1]/Sentence[1]",
+          "text": "二百六十度以上三百二度以下"
+        }
+      ],
+      "revision": "340M50000008002_20250730_507M60000008073",
+      "role": "first-column-temperature",
+      "status": "numeric-boundaries-checked"
+    },
+    {
+      "contains_nested_or_inactive_sentences": false,
+      "first_unsupported_cell": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/Item[5]/Subitem1[1]/Subitem2[12]/Subitem3[3]/Subitem4[6]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "text": "０℃"
+      },
+      "heading": "温度",
+      "heading_path": "/Law[1]/LawBody[1]/AppdxTable[1]/Item[5]/Subitem1[1]/Subitem2[12]/Subitem3[3]/Subitem4[6]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+      "merged_cells": false,
+      "revision": "341M50000100030_20190701_501M60000100020",
+      "role": "first-column-temperature",
+      "status": "unsupported-interval-wording"
+    },
+    {
+      "contains_nested_or_inactive_sentences": false,
+      "heading": "温度範囲（度）",
+      "heading_path": "/Law[1]/LawBody[1]/AppdxTable[3]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[2]/Sentence[1]",
+      "merged_cells": true,
+      "revision": "361M50000002074_20200401_502M60080000007",
+      "role": "other-temperature-column",
+      "status": "other-column-scope-unreviewed"
+    },
+    {
+      "contains_nested_or_inactive_sentences": false,
+      "heading": "常用の温度",
+      "heading_path": "/Law[1]/LawBody[1]/AppdxTable[2]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[3]/Sentence[1]",
+      "merged_cells": true,
+      "revision": "361M50000400088_20260612_508M60000400056",
+      "role": "other-temperature-column",
+      "status": "other-column-scope-unreviewed"
+    },
+    {
+      "containing_article_number": "6",
+      "contains_nested_or_inactive_sentences": false,
+      "heading": "温度",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[2]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+      "merged_cells": true,
+      "revision": "425M60000008026_20190701_501M60000008019",
+      "role": "first-column-temperature",
+      "status": "nonrectangular-or-multiple-sentences"
+    },
+    {
+      "containing_article_number": "10",
+      "contains_nested_or_inactive_sentences": false,
+      "heading": "温度",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+      "merged_cells": true,
+      "revision": "425M60080000007_20200401_502M60080000003",
+      "role": "first-column-temperature",
+      "status": "nonrectangular-or-multiple-sentences"
+    },
+    {
+      "containing_article_number": "8",
+      "contains_nested_or_inactive_sentences": false,
+      "heading": "温度",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+      "merged_cells": true,
+      "revision": "425M60080000011_20200401_502M60080000012",
+      "role": "first-column-temperature",
+      "status": "nonrectangular-or-multiple-sentences"
+    },
+    {
+      "containing_article_number": "4",
+      "contains_nested_or_inactive_sentences": false,
+      "gap_candidates": [],
+      "heading": "取り付ける場所の最高周囲温度",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+      "merged_cells": false,
+      "overlap_candidates": [],
+      "ranges": [
+        {
+          "bounds": [
+            null,
+            39,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "text": "三十九度未満"
+        },
+        {
+          "bounds": [
+            39,
+            64,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "text": "三十九度以上六十四度未満"
+        }
+      ],
+      "revision": "426M60000008023_20140327_000000000000000",
+      "role": "first-column-temperature",
+      "status": "numeric-boundaries-checked"
+    },
+    {
+      "containing_article_number": "4",
+      "contains_nested_or_inactive_sentences": false,
+      "gap_candidates": [],
+      "heading": "標示温度",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[2]/Sentence[1]",
+      "merged_cells": false,
+      "overlap_candidates": [],
+      "ranges": [
+        {
+          "bounds": [
+            null,
+            79,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[2]/Sentence[1]",
+          "text": "七十九度未満"
+        },
+        {
+          "bounds": [
+            79,
+            121,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[2]/Sentence[1]",
+          "text": "七十九度以上百二十一度未満"
+        }
+      ],
+      "revision": "426M60000008023_20140327_000000000000000",
+      "role": "marked-temperature-output-of-installation-table",
+      "status": "numeric-boundaries-checked"
+    },
+    {
+      "containing_article_number": "5",
+      "contains_nested_or_inactive_sentences": false,
+      "gap_candidates": [],
+      "heading": "取り付ける場所の最高周囲温度",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+      "merged_cells": false,
+      "overlap_candidates": [],
+      "ranges": [
+        {
+          "bounds": [
+            null,
+            39,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "text": "三十九度未満"
+        },
+        {
+          "bounds": [
+            39,
+            64,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "text": "三十九度以上六十四度未満"
+        }
+      ],
+      "revision": "426M60000008023_20140327_000000000000000",
+      "role": "first-column-temperature",
+      "status": "numeric-boundaries-checked"
+    },
+    {
+      "containing_article_number": "5",
+      "contains_nested_or_inactive_sentences": false,
+      "gap_candidates": [],
+      "heading": "標示温度",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[2]/Sentence[1]",
+      "merged_cells": false,
+      "overlap_candidates": [],
+      "ranges": [
+        {
+          "bounds": [
+            null,
+            79,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[2]/Sentence[1]",
+          "text": "七十九度未満"
+        },
+        {
+          "bounds": [
+            79,
+            121,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[2]/Sentence[1]",
+          "text": "七十九度以上百二十一度未満"
+        }
+      ],
+      "revision": "426M60000008023_20140327_000000000000000",
+      "role": "marked-temperature-output-of-installation-table",
+      "status": "numeric-boundaries-checked"
+    },
+    {
+      "containing_article_number": "7",
+      "contains_nested_or_inactive_sentences": false,
+      "gap_candidates": [],
+      "heading": "取り付ける場所の最高周囲温度",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+      "merged_cells": false,
+      "overlap_candidates": [],
+      "ranges": [
+        {
+          "bounds": [
+            null,
+            39,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "text": "三十九度未満"
+        },
+        {
+          "bounds": [
+            39,
+            64,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "text": "三十九度以上六十四度未満"
+        }
+      ],
+      "revision": "426M60000008023_20140327_000000000000000",
+      "role": "first-column-temperature",
+      "status": "numeric-boundaries-checked"
+    },
+    {
+      "containing_article_number": "7",
+      "contains_nested_or_inactive_sentences": false,
+      "gap_candidates": [],
+      "heading": "標示温度",
+      "heading_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[2]/Sentence[1]",
+      "merged_cells": false,
+      "overlap_candidates": [],
+      "ranges": [
+        {
+          "bounds": [
+            null,
+            79,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[2]/Sentence[1]",
+          "text": "七十九度未満"
+        },
+        {
+          "bounds": [
+            79,
+            121,
+            false
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/Item[1]/Subitem1[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[2]/Sentence[1]",
+          "text": "七十九度以上百二十一度未満"
+        }
+      ],
+      "revision": "426M60000008023_20140327_000000000000000",
+      "role": "marked-temperature-output-of-installation-table",
+      "status": "numeric-boundaries-checked"
+    }
+  ],
+  "columns_in_tables_with_merged_cells": 8,
+  "columns_in_tables_with_nested_or_inactive_sentences": 0,
+  "gap_candidates": 5,
+  "headings_screened": [
+    "標示温度",
+    "標示温度の区分",
+    "標示温度区分",
+    "取り付ける場所の最高周囲温度",
+    "温度",
+    "温度の範囲（度）",
+    "温度範囲（度）",
+    "常用の温度",
+    "設定表示温度等の範囲",
+    "安全弁の作動温度の範囲"
+  ],
+  "limitations": [
+    "exact observed headings in ordinary TableRow first-row cells and one same-column placement output",
+    "candidates describe adjacent range boundaries, not failures of legal applicability",
+    "complex grids, unrecognized headings and out-of-range coverage are unassessed"
+  ],
+  "overlap_candidates": 0,
+  "revisions_screened": 10955,
+  "sentences_in_index": 7687724,
+  "source_revisions": {
+    "325M50010000124_20201201_502M60000200049": {
+      "locator": "325M50010000124_20201201_502M60000200049/325M50010000124_20201201_502M60000200049.xml",
+      "sha256": "4bd809361cf4b4a11fa0c4f0c8c6c57a6cf9d46b52569ea19f1dad4b6c4a060d",
+      "source": "bulk"
+    },
+    "336M50000008006_20260626_508M60000008081": {
+      "locator": "336M50000008006_20260626_508M60000008081/336M50000008006_20260626_508M60000008081.xml",
+      "sha256": "7966869afa438725e96d4090461b474b60997efe3bb933b531953af33d2f41a4",
+      "source": "bulk"
+    },
+    "339M50000008027_20190701_501M60000008019": {
+      "locator": "339M50000008027_20190701_501M60000008019/339M50000008027_20190701_501M60000008019.xml",
+      "sha256": "a7e92d5e76499e3825bf76c2dff3ecf18c1a73e441bd7a5b6263f36fd077bd82",
+      "source": "bulk"
+    },
+    "340M50000008002_20250730_507M60000008073": {
+      "locator": "340M50000008002_20250730_507M60000008073/340M50000008002_20250730_507M60000008073.xml",
+      "sha256": "40e6bc4a48c741aaa2754404fc9d334f4cbfed60dee881cc41a3426ddc536aca",
+      "source": "bulk"
+    },
+    "341M50000100030_20190701_501M60000100020": {
+      "locator": "341M50000100030_20190701_501M60000100020/341M50000100030_20190701_501M60000100020.xml",
+      "sha256": "8ce6668751f9b19aa45dbe25e2e2024636bddcc0315f5d5820af7eb7b11dc9c1",
+      "source": "bulk"
+    },
+    "361M50000002074_20200401_502M60080000007": {
+      "locator": "/law_data/361M50000002074_20200401_502M60080000007?response_format=xml",
+      "sha256": "0dcbb67b1fbff9fe71b0919fe77d55aae754515088d4cc926002cac85b62606f",
+      "source": "api"
+    },
+    "361M50000400088_20260612_508M60000400056": {
+      "locator": "361M50000400088_20260612_508M60000400056/361M50000400088_20260612_508M60000400056.xml",
+      "sha256": "d98296cc19335944cd237746f8721b342022db5eb246517a4bd705a6ef28d2e2",
+      "source": "bulk"
+    },
+    "425M60000008026_20190701_501M60000008019": {
+      "locator": "425M60000008026_20190701_501M60000008019/425M60000008026_20190701_501M60000008019.xml",
+      "sha256": "ce81ae89ac77e17efc1334b517aafa0ebaf47dbc690a779ea9dc98ab3c5b7f5d",
+      "source": "bulk"
+    },
+    "425M60080000007_20200401_502M60080000003": {
+      "locator": "/law_data/425M60080000007_20200401_502M60080000003?response_format=xml",
+      "sha256": "f6b41932d758ae8cc911b19c6083c87345702565354e6c7b7dab8a2d46f94449",
+      "source": "api"
+    },
+    "425M60080000011_20200401_502M60080000012": {
+      "locator": "/law_data/425M60080000011_20200401_502M60080000012?response_format=xml",
+      "sha256": "449c8668526776f0a05d59ae47ada1683555eb663d1b09ac2b668c894777c593",
+      "source": "api"
+    },
+    "426M60000008023_20140327_000000000000000": {
+      "locator": "426M60000008023_20140327_000000000000000/426M60000008023_20140327_000000000000000.xml",
+      "sha256": "ca8a8ef2474d994cd1493b88993c4bf4171ba03cfcce770bf22c7174d3f3bc00",
+      "source": "bulk"
+    }
+  }
+}

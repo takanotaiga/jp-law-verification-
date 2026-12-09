@@ -21,6 +21,7 @@ SPEC = {"revision": "340M50000008002_20250730_507M60000008073",
 MAIN = "/Law[1]/LawBody[1]/MainProvision[1]"
 ROW = re.compile(r"/TableRow\[(\d+)\]/TableColumn\[(\d+)\]/Sentence\[1\]")
 RANGE = re.compile(rf"(?:({NUM})度以上)?(?:({NUM})度(以下|未満))?")
+DIRECT_ARTICLE = re.compile(re.escape(MAIN) + r"/Article\[[1-9]\d*\]")
 
 
 def interval(text):
@@ -70,10 +71,17 @@ def projection(raw):
         return [{"selector": part[1], "range": interval(part[1]["text"]), "value": part[2]}
                 for pos, part in sorted(rows.items()) if pos > 1]
 
-    definition = MAIN + "/Article[2]/Paragraph[1]/Item[8]/ItemSentence[1]"
-    water = MAIN + "/Article[6]/Paragraph[1]"
-    wax = MAIN + "/Article[7]/Paragraph[1]"
-    marking = MAIN + "/Article[18]/Paragraph[2]"
+    def printed_article(number):
+        path, = [p for p, node in nodes.items() if DIRECT_ARTICLE.fullmatch(p)
+                 and node == ("Article", number, 0, 0, 0)]
+        return {"number": number, "path": path}
+
+    articles = {name: printed_article(number) for name, number in
+                (("definition", "2"), ("water", "5"), ("wax", "5_2"), ("marking", "15"))}
+    definition = articles["definition"]["path"] + "/Paragraph[1]/Item[8]/ItemSentence[1]"
+    water = articles["water"]["path"] + "/Paragraph[1]"
+    wax = articles["wax"]["path"] + "/Paragraph[1]"
+    marking = articles["marking"]["path"] + "/Paragraph[2]"
     wax_table = schedule(wax + "/Item[1]", "試験温度")
     water_table = schedule(water, "試験温度")
     marking_table = schedule(marking, "色別")
@@ -90,9 +98,9 @@ def projection(raw):
         if wax_selected or len(water_selected) != 1 or len(marking_selected) != 1:
             raise ValueError("The half-degree witness is outside the reviewed boundaries")
         constraints.append({"between_degrees": [hi, lo], "twice_marked_temperature": twice,
-                            "article_7_test_temperatures": wax_selected,
-                            "article_6_table_temperatures_before_minimum": water_selected,
-                            "article_18_table_colours_before_exception": marking_selected})
+                            "article_5_2_test_temperatures": wax_selected,
+                            "article_5_table_temperatures_before_minimum": water_selected,
+                            "article_15_table_colours_before_exception": marking_selected})
     if not constraints:
         raise ValueError("The wax schedule has no adjacent boundaries")
     first_degree = wax_table[0]["range"][0]
@@ -102,6 +110,7 @@ def projection(raw):
     if any(len(selected_rows(wax_table, 2 * degree)) != 1 for degree in range(first_degree, last_degree + 1)):
         raise ValueError("The bounded integer temperature schedule differs from the reviewed coverage")
     return {
+        "printed_articles": articles,
         "definition": [read(definition + "/Column[1]/Sentence[1]", "標示温度"),
                        read(definition + "/Column[2]/Sentence[1]", "ヘッドが作動する温度又はカバーが離脱する温度としてあらかじめ当該ヘッド又はカバーに表示された温度をいう。")],
         "wax_scope": read(wax + "/ParagraphSentence[1]/Sentence[1]", "ワックスによるコーティングを施したヘッド（第一号において「ワックスヘッド」という。）は、次の各号に適合するものでなければならない。"),
@@ -139,8 +148,8 @@ def run(root, db, *, offline):
             "assumptions": ["the witness temperature is admissible and the item is a wax-coated sprinkler head",
                             "apply the temperature selectors exactly as written without rounding",
                             "no verified approval practice or other rule establishes that a fractional marking is permitted",
-                            "Article 6 uses the lower of its selected table temperature and the marked temperature minus fifteen degrees",
-                            "Article 18 has an exception for a marking that remains recognizable after operation"]}
+                            "Article 5 uses the lower of its selected table temperature and the marked temperature minus fifteen degrees",
+                            "Article 15 has an exception for a marking that remains recognizable after operation"]}
 
 
 def encode_row(row):
@@ -160,8 +169,8 @@ def generate(report):
                    "kind": "half-degree-unassigned"}
         key = sha256(json_bytes(binding)).hexdigest()
         bindings[key] = binding
-        water = lean_list(row["article_6_table_temperatures_before_minimum"], lean_string)
-        marking = lean_list(row["article_18_table_colours_before_exception"], lean_string)
+        water = lean_list(row["article_5_table_temperatures_before_minimum"], lean_string)
+        marking = lean_list(row["article_15_table_colours_before_exception"], lean_string)
         declarations.append(f"theorem cert_{key} :\n  pick wax {twice} = [] ∧ pick water {twice} = {water} ∧ pick marking {twice} = {marking} := ⟨rfl, rfl, rfl⟩\n#print axioms cert_{key}")
     domain = model["integer_domain"]
     start, count = domain["first_degree"], domain["exactly_one_row"]

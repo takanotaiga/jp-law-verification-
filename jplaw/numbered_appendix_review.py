@@ -86,8 +86,8 @@ def review(root, db, report, rows):
                 target, (titles, _, _) = record(db, archive, root, row["target_revision"])
                 (path, (kind, _, printed, *flags)), = [(path, values) for path, values in titles.items()
                                                        if values[2] == row["quote"] and not any(values[3:])]
-                if (row["status"] != "displayed-appendix-name-absent" or kind != "AppdxStyle" or any(flags)
-                        or target["sha256"] != row["target_sha256"]):
+                if (row["status"] != "displayed-appendix-present" or kind != "AppdxStyle" or any(flags)
+                        or row["target_paths"] != [path] or target["sha256"] != row["target_sha256"]):
                     raise ValueError("The reviewed table title no longer uses the AppdxStyle XML element")
                 output[name] = {"grade": "raw-xml-title-and-element-type-disagreement", "source": source,
                                 "reference": row, "source_text": text, "target": target, "target_table": path,
