@@ -99,8 +99,9 @@ def meti(root, ref, *, offline):
     for raw_html, capture in captures(root, "/htmldata/H13/H13F15001000001.html", METI_WINDOW, offline=offline):
         visible = legacy_project(raw_html, METI_AUTHORITY, ["314", "", ""], inline_subitems=True)
         units = archive_article(visible, "314")
+        general_affairs = legacy_project(raw_html, METI_AUTHORITY, ["307", "", ""], inline_subitems=True)
         captures_by_date.append({"source": capture, "printed_latest_amendment": visible["latest_amendment"],
-                                 "units": units})
+                                 "units": units, "other_article_307": archive_article(general_affairs, "307")})
 
     def article_shape(rows):
         return [(part["address"], part["text"]) for part in rows]
@@ -114,10 +115,18 @@ def meti(root, ref, *, offline):
             or article_shape(after) != article_shape(xml_article(earliest, "314"))
             or article_shape(after) != article_shape(xml_article(raw, "314"))):
         raise ValueError("The observed removal and retained wording do not replay across METI editions")
+    removed = before[3]
+    previous_general, later_general = (view["other_article_307"] for view in captures_by_date)
+    displayed_item, = [unit for unit in later_general if unit["address"] == ["1", "15"]]
+    latest_item, = [unit for unit in xml_article(raw, "307") if unit["address"] == ["1", "15"]]
+    if (any(unit["text"] == removed["text"] for unit in previous_general)
+            or displayed_item["text"] != removed["text"] or latest_item["text"] != removed["text"]):
+        raise ValueError("The removed Item 3 must be absent from the earlier Article 307 and appear in its later Item 15")
     return {"reference": ref, "historical_displays": captures_by_date, "earliest_xml_source": earliest_source,
-            "latest_xml_source": latest, "removed_item": before[3], "old_reference_item": before[-1],
+            "latest_xml_source": latest, "removed_item": removed, "old_reference_item": before[-1],
             "new_reference_item": after[-1], "old_predecessor_items": [1, 2, 3, 4, 5],
             "new_predecessor_items": [1, 2, 3, 4], "required_predecessors": 5,
+            "identical_text_in_article_307_item_15": {"later_display": displayed_item, "latest_xml": latest_item},
             "status": "displayed-item-removal-retains-previous-five-reference",
             "legal_applicability": "unverified"}
 
@@ -147,6 +156,8 @@ def generate(report):
     old_text = lean_string(meti["old_reference_item"]["text"])
     new_text = lean_string(meti["new_reference_item"]["text"])
     required = meti["required_predecessors"]
+    removed = lean_string(meti["removed_item"]["text"])
+    transferred = lean_string(meti["identical_text_in_article_307_item_15"]["latest_xml"]["text"])
     statements = {
         "original-1952-amending-articles-absent-in-xml":
             (f"{law_text} = {xml_text} ∧ "
@@ -156,6 +167,7 @@ def generate(report):
             (f"{old_text} = {new_text} ∧ "
              f"({old} : List Nat).length = {required} ∧ decide (({new} : List Nat).length < {required}) = true",
              "⟨rfl, rfl, rfl⟩"),
+        "meti-removed-item-text-occurs-in-article-307": (f"{removed} = {transferred}", "rfl"),
     }
     fingerprint = sha256(json_bytes(report)).hexdigest()
     bindings, declarations = {}, []

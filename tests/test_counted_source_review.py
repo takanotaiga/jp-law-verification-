@@ -32,6 +32,10 @@ class CountedSourceReviewTests(unittest.TestCase):
         self.assertEqual(meti["old_reference_item"]["text"], meti["new_reference_item"]["text"])
         self.assertEqual(meti["old_reference_item"]["address"], ["1", "6"])
         self.assertEqual(meti["new_reference_item"]["address"], ["1", "5"])
+        relocated = meti["identical_text_in_article_307_item_15"]
+        self.assertEqual(relocated["latest_xml"]["address"], ["1", "15"])
+        self.assertEqual(relocated["latest_xml"]["text"], meti["removed_item"]["text"])
+        self.assertEqual(relocated["later_display"]["text"], meti["removed_item"]["text"])
 
     def test_published_source_review_propositions_replay_without_axioms(self):
         lean, bindings = generate(self.result)
@@ -41,7 +45,7 @@ class CountedSourceReviewTests(unittest.TestCase):
         self.assertEqual(manifest["report_sha256"], sha256(REPORT.read_bytes()).hexdigest())
         self.assertEqual(manifest["lean_sha256"], sha256(lean).hexdigest())
         self.assertEqual(manifest["lean_toolchain_sha256"], sha256(Path("lean-toolchain").read_bytes()).hexdigest())
-        self.assertEqual(len(bindings), 2)
+        self.assertEqual(len(bindings), 3)
         valid, output = check(PROOF, bindings, axiom_free=True, namespace=NAMESPACE)
         self.assertTrue(valid, output)
 
