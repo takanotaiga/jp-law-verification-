@@ -21,7 +21,7 @@ ASOF ?= 2026-12-08
 .PHONY: factory-jurisdiction-history-audit
 .PHONY: consumption-customs-history-audit
 .PHONY: bond-transfer-history-audit
-.PHONY: foreign-measurement-fee-audit foreign-measurement-tariff-audit
+.PHONY: foreign-measurement-fee-audit foreign-measurement-tariff-audit april-2016-citation-audit
 .PHONY: currency-rule-census
 check:
 	lake build
@@ -137,6 +137,11 @@ foreign-measurement-tariff-audit:
 		--output evidence/historical-foreign-measurement-tariff.json \
 		--lean-output evidence/cases/ForeignMeasurementTariffCertificates.lean \
 		--proof-manifest evidence/historical-foreign-measurement-tariff-certificates.json
+
+april-2016-citation-audit:
+	$(PYTHON) -m jplaw.april_2016_citation_observations --verify \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--output evidence/historical-april-2016-citation-observations.json
 
 currency-rule-census:
 	$(PYTHON) -m jplaw.currency_rule_scan --verify --output evidence/currency-rule-census.json

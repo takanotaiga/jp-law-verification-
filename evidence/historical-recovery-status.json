@@ -2,6 +2,7 @@
   "cohort_count": 61,
   "inputs": {
     "historical-administrative-organization-html-stability.json": "da150e5596517aef2d15ffe20710e3f20af7fe09d81787d9e795c454f70709bb",
+    "historical-april-2016-citation-observations.json": "97e2e329a3451e6a528c1828d53ef5c522506e1044f7849311c439ac60a2f885",
     "historical-bond-transfer-replay.json": "62cce2021330a2418c99ea0ca6a3c8ed8bb13a7b165c921c90d36bc15adc64a3",
     "historical-civil-execution-deposit-replay.json": "19e53ee8131b9a8d6daf638a2401f474c080d35e3427db6e8d650fa2a285d572",
     "historical-civil-execution-registration-stability.json": "27c471c84221405470199ee3f93c952f7e59bb83e13a652a54b01ee95216702d",
@@ -395,6 +396,7 @@
       },
       "law": "322IO0000000165",
       "legal_applicability": "unverified",
+      "supporting_evidence": "historical-april-2016-citation-observations.json",
       "text_status": "unverified",
       "title": "予算決算及び会計令"
     },
@@ -423,6 +425,7 @@
       },
       "law": "322IO0000000165",
       "legal_applicability": "unverified",
+      "supporting_evidence": "historical-april-2016-citation-observations.json",
       "text_status": "unverified",
       "title": "予算決算及び会計令"
     },
@@ -760,6 +763,7 @@
       },
       "law": "338M50000800041",
       "legal_applicability": "unverified",
+      "supporting_evidence": "historical-april-2016-citation-observations.json",
       "text_status": "unverified",
       "title": "船舶安全法施行規則"
     },
@@ -788,6 +792,7 @@
       },
       "law": "338M50000800041",
       "legal_applicability": "unverified",
+      "supporting_evidence": "historical-april-2016-citation-observations.json",
       "text_status": "unverified",
       "title": "船舶安全法施行規則"
     },
@@ -1873,5 +1878,5 @@
     "325M50000040031": 1,
     "338M50000800041": 2
   },
-  "unverified_with_supporting_evidence": 3
+  "unverified_with_supporting_evidence": 7
 }

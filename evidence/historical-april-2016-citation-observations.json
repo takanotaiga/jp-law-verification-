@@ -1,0 +1,1171 @@
+{
+  "budget_amendment_excerpt": {
+    "amending_article_present_in_excerpt": false,
+    "catalogue_amending_article": "4",
+    "main_articles": [
+      {
+        "number": "35",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]"
+      },
+      {
+        "number": "36",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]"
+      },
+      {
+        "number": "37",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]"
+      },
+      {
+        "number": "38",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[4]"
+      },
+      {
+        "number": "39",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]"
+      }
+    ],
+    "source": {
+      "amendment": "",
+      "archive": "api/historical-text/428CO0000000043_20160401_000000000000000.xml",
+      "date": "2016-04-01",
+      "law_number": "平成二十八年政令第四十三号",
+      "revision": "428CO0000000043_20160401_000000000000000",
+      "sha256": "9361041282418ca506ed0ebfce8748c55b60f5aa87797fae3c8d375de2babb33",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/428CO0000000043_20160401_000000000000000?response_format=xml"
+    }
+  },
+  "citation_date_text": "unverified",
+  "citing_sources": [
+    {
+      "amendment": "平成二十八年国土交通省令第二十四号",
+      "archive": "api/historical-text/132M10001000024_20160401_428M60000800024.xml",
+      "date": "2016-04-01",
+      "law_number": "明治三十二年逓信省令第二十四号",
+      "revision": "132M10001000024_20160401_428M60000800024",
+      "sha256": "040f56a69d252e5861eedd2407b4a51a744c00281cfd13db97ef195042dd363b",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/132M10001000024_20160401_428M60000800024?response_format=xml"
+    },
+    {
+      "amendment": "平成二十八年国土交通省令第二十五号",
+      "archive": "api/historical-text/132M10001000024_20160401_428M60000800025.xml",
+      "date": "2016-04-01",
+      "law_number": "明治三十二年逓信省令第二十四号",
+      "revision": "132M10001000024_20160401_428M60000800025",
+      "sha256": "81d5de5c4ab37ad833887f9107fb540c4c1062ce31693037cafb2e76106efd9e",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/132M10001000024_20160401_428M60000800025?response_format=xml"
+    }
+  ],
+  "date": "2016-04-01",
+  "laws": [
+    {
+      "after": {
+        "day_jst": "2016-04-20",
+        "display": {
+          "article_anchor": "1000000000000000000000000000000000000000000000011400000000001000000000000000000",
+          "html_title": "予算決算及び会計令",
+          "latest_amendment": "平成二八年二月一七日政令第四三号",
+          "printed_number": "昭和二十二年四月三十日勅令第百六十五号",
+          "printed_title": "予算決算及び会計令",
+          "printed_uncommenced": [
+            {
+              "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%93%f1%92%ba%88%ea%98%5a%8c%dc&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%8b%e3%8c%8e%8e%4f%8f%5c%93%fa%90%ad%97%df%91%e6%8e%4f%95%53%8f%5c%98%5a%8d%86&H_PATH=/miseko/S22CO165/H26SE316.html",
+              "law_number": "平成26年政令第316号",
+              "printed": "平成二十六年九月三十日政令第三百十六号"
+            },
+            {
+              "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%93%f1%92%ba%88%ea%98%5a%8c%dc&H_NO=%95%bd%90%ac%93%f1%8f%5c%94%aa%94%4e%93%f1%8c%8e%8f%5c%8e%b5%93%fa%90%ad%97%df%91%e6%8e%6c%8f%5c%8e%4f%8d%86&H_PATH=/miseko/S22CO165/H28SE043.html",
+              "law_number": "平成28年政令第43号",
+              "printed": "平成二十八年二月十七日政令第四十三号"
+            }
+          ],
+          "status": "observed",
+          "units": [
+            {
+              "anchors": [
+                "1000000000000000000000000000000000000000000000011400000000001000000000000000000"
+              ],
+              "children": [],
+              "class": "item",
+              "label": "第百十四条",
+              "text": "出納官吏及び出納員は、この勅令に定めるものの外、財務大臣の定めるところにより、現金の出納保管をしなければならない。"
+            }
+          ]
+        },
+        "source": {
+          "archive": "api/legacy-egov/68a2b565f822075bccb3e60a63c49787606f0927ebc7cd1642f88ba1017669b8.html",
+          "bytes": 390967,
+          "captured_utc": "2016-04-20T08:27:19+00:00",
+          "cdx_archive": "api/legacy-egov/1bbe67b6de56da92c63ac61a38737dbf6d55c7542444be84e926ea47d67ac469.json",
+          "cdx_record": {
+            "digest": "XHHL4J4IFHADVKBH7EIRGGB3GAEGBETU",
+            "length": "51934",
+            "mimetype": "text/html",
+            "original": "http://law.e-gov.go.jp:80/htmldata/S22/S22CO165.html",
+            "statuscode": "200",
+            "timestamp": "20160420082719",
+            "urlkey": "jp,go,e-gov,law)/htmldata/s22/s22co165.html"
+          },
+          "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS22%2FS22CO165.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20160301&to=20160426",
+          "sha256": "68a2b565f822075bccb3e60a63c49787606f0927ebc7cd1642f88ba1017669b8",
+          "timestamp": "20160420082719",
+          "url": "https://web.archive.org/web/20160420082719id_/http://law.e-gov.go.jp:80/htmldata/S22/S22CO165.html"
+        }
+      },
+      "agreed_display_units": 1,
+      "authority": "予算決算及び会計令",
+      "before": {
+        "day_jst": "2016-03-11",
+        "display": {
+          "article_anchor": "1000000000000000000000000000000000000000000000011400000000001000000000000000000",
+          "html_title": "予算決算及び会計令",
+          "latest_amendment": "平成二七年七月一日政令第二六三号",
+          "printed_number": "昭和二十二年四月三十日勅令第百六十五号",
+          "printed_title": "予算決算及び会計令",
+          "printed_uncommenced": [
+            {
+              "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%93%f1%92%ba%88%ea%98%5a%8c%dc&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%8b%e3%8c%8e%8e%4f%8f%5c%93%fa%90%ad%97%df%91%e6%8e%4f%95%53%8f%5c%98%5a%8d%86&H_PATH=/miseko/S22CO165/H26SE316.html",
+              "law_number": "平成26年政令第316号",
+              "printed": "平成二十六年九月三十日政令第三百十六号"
+            }
+          ],
+          "status": "observed",
+          "units": [
+            {
+              "anchors": [
+                "1000000000000000000000000000000000000000000000011400000000001000000000000000000"
+              ],
+              "children": [],
+              "class": "item",
+              "label": "第百十四条",
+              "text": "出納官吏及び出納員は、この勅令に定めるものの外、財務大臣の定めるところにより、現金の出納保管をしなければならない。"
+            }
+          ]
+        },
+        "source": {
+          "archive": "api/legacy-egov/73c8d2549c6e2563167c546d90322eecc7a4aff12f34a03737bddd0252814729.html",
+          "bytes": 390312,
+          "captured_utc": "2016-03-11T00:57:23+00:00",
+          "cdx_archive": "api/legacy-egov/1bbe67b6de56da92c63ac61a38737dbf6d55c7542444be84e926ea47d67ac469.json",
+          "cdx_record": {
+            "digest": "KNSYTU6Y7R4E7H2MNMMFMK2R7QESCKTS",
+            "length": "51864",
+            "mimetype": "text/html",
+            "original": "http://law.e-gov.go.jp:80/htmldata/S22/S22CO165.html",
+            "statuscode": "200",
+            "timestamp": "20160311005723",
+            "urlkey": "jp,go,e-gov,law)/htmldata/s22/s22co165.html"
+          },
+          "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS22%2FS22CO165.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20160301&to=20160426",
+          "sha256": "73c8d2549c6e2563167c546d90322eecc7a4aff12f34a03737bddd0252814729",
+          "timestamp": "20160311005723",
+          "url": "https://web.archive.org/web/20160311005723id_/http://law.e-gov.go.jp:80/htmldata/S22/S22CO165.html"
+        }
+      },
+      "catalogue_events": [
+        {
+          "announcement": "平成26年9月30日政令第316号",
+          "note": "平成26年9月30日号外　政令第316号〔地方税法施行令の一部を改正する政令附則七条による改正・註この一部改正規定は、平成二七年三月三一日号外政令一六一号二条及び平成二八年一一月二八日号外政令三六〇号一条により一部改正された〕",
+          "promulgated": "2014-09-30",
+          "related_ndl_id": "0000133634",
+          "relation": "改正"
+        },
+        {
+          "announcement": "平成28年2月17日政令第43号",
+          "note": "平成28年2月17日号外　政令第43号〔電気事業法等の一部を改正する法律の施行に伴う関係政令の整備及び経過措置に関する政令四条による改正〕",
+          "promulgated": "2016-02-17",
+          "related_ndl_id": "0000137991",
+          "relation": "改正"
+        }
+      ],
+      "citations": [
+        {
+          "address": [
+            "114",
+            "",
+            ""
+          ],
+          "asof": "2016-04-01",
+          "law_candidates": [
+            "322IO0000000165"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和二十二年勅令第百六十五号）第百十四条",
+          "revision": "132M10001000024_20160401_428M60000800024",
+          "source_sha256": "040f56a69d252e5861eedd2407b4a51a744c00281cfd13db97ef195042dd363b",
+          "span": [
+            49,
+            69
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        },
+        {
+          "address": [
+            "114",
+            "",
+            ""
+          ],
+          "asof": "2016-04-01",
+          "law_candidates": [
+            "322IO0000000165"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和二十二年勅令第百六十五号）第百十四条",
+          "revision": "132M10001000024_20160401_428M60000800025",
+          "source_sha256": "81d5de5c4ab37ad833887f9107fb540c4c1062ce31693037cafb2e76106efd9e",
+          "span": [
+            49,
+            69
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "comparison": {
+        "differences": [],
+        "source": {
+          "amendment": "平成二十九年政令第四十号",
+          "archive": "api/historical-text/322IO0000000165_20170401_429CO0000000040.xml",
+          "date": "2017-04-01",
+          "law_number": "昭和二十二年勅令第百六十五号",
+          "revision": "322IO0000000165_20170401_429CO0000000040",
+          "sha256": "de80d6f6726939806aef7876cdbe01c04f401e593f490555ede8b69e0c33006b",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322IO0000000165_20170401_429CO0000000040?response_format=xml"
+        },
+        "units": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Section[1]/Article[4]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Section[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "出納官吏及び出納員は、この勅令に定めるものの外、財務大臣の定めるところにより、現金の出納保管をしなければならない。"
+          }
+        ]
+      },
+      "law": "322IO0000000165",
+      "unverified": [
+        "complete original amendments and their effect on the target article and date",
+        "meaning and completeness of uncommenced amendment notices in the surviving display"
+      ]
+    },
+    {
+      "after": {
+        "day_jst": "2016-04-04",
+        "display": {
+          "article_anchor": "1000000000000000000000000000000000000000000000000200000000001000000000000000000",
+          "html_title": "船舶安全法施行規則",
+          "latest_amendment": "平成二七年一二月二二日国土交通省令第八五号",
+          "printed_number": "昭和三十八年九月二十五日運輸省令第四十一号",
+          "printed_title": "船舶安全法施行規則",
+          "printed_uncommenced": [],
+          "status": "observed",
+          "units": [
+            {
+              "anchors": [
+                "1000000000000000000000000000000000000000000000000200000000002000000000000000000"
+              ],
+              "children": [
+                {
+                  "anchors": [
+                    "1000000000000000000000000000000000000000000000000200000000002000000001000000000"
+                  ],
+                  "children": [
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "イ",
+                      "text": "次に掲げる要件に適合するもの"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para2",
+                      "label": "（１）",
+                      "text": "三人を超える人の運送の用に供しないものであること。"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para2",
+                      "label": "（２）",
+                      "text": "推進機関として船外機を使用するものであり、かつ、当該船外機の連続最大出力が長さ五メートル未満の船舶にあつては三・七キロワット以下、長さ五メートル以上の船舶にあつては七・四キロワット以下であること。"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para2",
+                      "label": "（３）",
+                      "text": "湖若しくはダム、せき等により流水が貯留されている川の水域であつて、面積が五十平方キロメートル以下のもの又は次に掲げる要件に適合する川以外の水域で告示で定めるもののみを航行するものであること。"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para3",
+                      "label": "（一）",
+                      "text": "平水区域であること。"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para3",
+                      "label": "（二）",
+                      "text": "海域にあつては、陸地により囲まれており、外海への開口部の幅が五百メートル以下で、当該海域内の最大幅及び奥行きが開口部の幅よりも大きいものであり、かつ、外海の影響を受けにくいこと。"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para3",
+                      "label": "（三）",
+                      "text": "面積が百平方キロメートル以下であること。"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para3",
+                      "label": "（四）",
+                      "text": "当該水域における通常の水象条件のもとで、波浪が穏やかであり、水流又は潮流が微弱であること。"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "ロ",
+                      "text": "長さ三メートル未満の船舶であつて、推進機関の連続最大出力が一・五キロワット未満のもの"
+                    }
+                  ],
+                  "class": "number",
+                  "label": "一",
+                  "text": "推進機関を有する長さ十二メートル未満の船舶（危険物ばら積船及び特殊船を除く。）であつて次に掲げるもの"
+                },
+                {
+                  "anchors": [
+                    "1000000000000000000000000000000000000000000000000200000000002000000002000000000"
+                  ],
+                  "children": [],
+                  "class": "number",
+                  "label": "二",
+                  "text": "長さ十二メートル未満の帆船（国際航海に従事するもの、沿海区域を超えて航行するもの、推進機関を有するもの（前号に掲げるものを除く。）、危険物ばら積船、特殊船及び人の運送の用に供するものを除く。）"
+                },
+                {
+                  "anchors": [
+                    "1000000000000000000000000000000000000000000000000200000000002000000003000000000"
+                  ],
+                  "children": [
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "イ",
+                      "text": "国際航海に従事するもの"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "ロ",
+                      "text": "沿海区域を超えて航行するもの"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "ハ",
+                      "text": "平水区域を超えて航行するもののうち、推進機関を有する他の船舶に押されて航行の用に供するもの（沿海区域を航行区域とする推進機関を有する船舶と結合し一体となつて航行する船舶であつて平水区域及び平水区域から最強速力で四時間以内に往復できる区域のみを航行するもの並びに管海官庁が当該船舶の航海の態様等を考慮して差し支えないと認めるものを除く。）"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "ニ",
+                      "text": "危険物ばら積船（危険物船舶運送及び貯蔵規則第二百五十七条の二\nの液体油脂ばら積船であつて平水区域のみを航行するものを除く。）"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "ホ",
+                      "text": "推進機関を有する他の船舶に引かれ又は押されてばら積みの油（海洋汚染等及び海上災害の防止に関する法律\n（昭和四十五年法律第百三十六号）第三条第二号\nに規定する油をいう。以下同じ。）の運送の用に供するもの"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "ヘ",
+                      "text": "推進機関を有する他の船舶に引かれ又は押されて人の運送の用に供するもの（次に掲げる要件に適合する長さ十二メートル未満の船舶を除く。）"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para2",
+                      "label": "（１）",
+                      "text": "長さ五メートル未満の船舶にあつては、当該他の船舶の推進機関の連続最大出力が七・四キロワット以下、長さ五メートル以上の船舶にあつては、当該他の船舶の推進機関の連続最大出力が十五キロワット以下であること。"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para2",
+                      "label": "（２）",
+                      "text": "第一号イ（１）及び（３）に掲げる要件"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "ト",
+                      "text": "特殊船"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "チ",
+                      "text": "推進機関を有する他の船舶に押されるものであつて、当該推進機関を有する船舶と堅固に結合して一体となる構造を有するもの"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "リ",
+                      "text": "係留船（多数の旅客が利用することとなる用途として告示で定めるものに供する係留船であつて、二層以上の甲板を備えるもの又は当該用途に供する場所が閉囲されているものに限る。以下同じ。）"
+                    }
+                  ],
+                  "class": "number",
+                  "label": "三",
+                  "text": "推進機関及び帆装を有しない船舶（次に掲げるものを除く。）"
+                },
+                {
+                  "anchors": [
+                    "1000000000000000000000000000000000000000000000000200000000002000000004000000000"
+                  ],
+                  "children": [],
+                  "class": "number",
+                  "label": "四",
+                  "text": "災害発生時にのみ使用する救難用の船舶で国又は地方公共団体の所有するもの"
+                },
+                {
+                  "anchors": [
+                    "1000000000000000000000000000000000000000000000000200000000002000000005000000000"
+                  ],
+                  "children": [],
+                  "class": "number",
+                  "label": "五",
+                  "text": "係船中の船舶"
+                },
+                {
+                  "anchors": [
+                    "1000000000000000000000000000000000000000000000000200000000002000000006000000000"
+                  ],
+                  "children": [],
+                  "class": "number",
+                  "label": "六",
+                  "text": "告示で定める水域のみを航行する船舶"
+                }
+              ],
+              "class": "item",
+              "label": "２",
+              "text": "法第二条第二項\nの国土交通大臣において特に定める船舶は、次のとおりとする。"
+            }
+          ]
+        },
+        "source": {
+          "archive": "api/legacy-egov/b164a5ab4c64b9dbb95c953407fb46d86a4c220a6f8c2b1fb0cb16fb1edffc3d.html",
+          "bytes": 803069,
+          "captured_utc": "2016-04-03T15:09:03+00:00",
+          "cdx_archive": "api/legacy-egov/b73cf66db7305d322b0f3eaf87d7a520985784eafb1f233e446bcba9e2e89940.json",
+          "cdx_record": {
+            "digest": "OVLZEDPPFI7JXXARWX4IHZ37XG6NVCQU",
+            "length": "102460",
+            "mimetype": "text/html",
+            "original": "http://law.e-gov.go.jp/htmldata/S38/S38F03901000041.html",
+            "statuscode": "200",
+            "timestamp": "20160403150903",
+            "urlkey": "jp,go,e-gov,law)/htmldata/s38/s38f03901000041.html"
+          },
+          "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS38%2FS38F03901000041.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20160301&to=20160426",
+          "sha256": "b164a5ab4c64b9dbb95c953407fb46d86a4c220a6f8c2b1fb0cb16fb1edffc3d",
+          "timestamp": "20160403150903",
+          "url": "https://web.archive.org/web/20160403150903id_/http://law.e-gov.go.jp/htmldata/S38/S38F03901000041.html"
+        }
+      },
+      "agreed_display_units": 27,
+      "authority": "船舶安全法施行規則",
+      "before": {
+        "day_jst": "2016-03-11",
+        "display": {
+          "article_anchor": "1000000000000000000000000000000000000000000000000200000000001000000000000000000",
+          "html_title": "船舶安全法施行規則",
+          "latest_amendment": "平成二七年一二月二二日国土交通省令第八五号",
+          "printed_number": "昭和三十八年九月二十五日運輸省令第四十一号",
+          "printed_title": "船舶安全法施行規則",
+          "printed_uncommenced": [],
+          "status": "observed",
+          "units": [
+            {
+              "anchors": [
+                "1000000000000000000000000000000000000000000000000200000000002000000000000000000"
+              ],
+              "children": [
+                {
+                  "anchors": [
+                    "1000000000000000000000000000000000000000000000000200000000002000000001000000000"
+                  ],
+                  "children": [
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "イ",
+                      "text": "次に掲げる要件に適合するもの"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para2",
+                      "label": "（１）",
+                      "text": "三人を超える人の運送の用に供しないものであること。"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para2",
+                      "label": "（２）",
+                      "text": "推進機関として船外機を使用するものであり、かつ、当該船外機の連続最大出力が長さ五メートル未満の船舶にあつては三・七キロワット以下、長さ五メートル以上の船舶にあつては七・四キロワット以下であること。"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para2",
+                      "label": "（３）",
+                      "text": "湖若しくはダム、せき等により流水が貯留されている川の水域であつて、面積が五十平方キロメートル以下のもの又は次に掲げる要件に適合する川以外の水域で告示で定めるもののみを航行するものであること。"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para3",
+                      "label": "（一）",
+                      "text": "平水区域であること。"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para3",
+                      "label": "（二）",
+                      "text": "海域にあつては、陸地により囲まれており、外海への開口部の幅が五百メートル以下で、当該海域内の最大幅及び奥行きが開口部の幅よりも大きいものであり、かつ、外海の影響を受けにくいこと。"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para3",
+                      "label": "（三）",
+                      "text": "面積が百平方キロメートル以下であること。"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para3",
+                      "label": "（四）",
+                      "text": "当該水域における通常の水象条件のもとで、波浪が穏やかであり、水流又は潮流が微弱であること。"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "ロ",
+                      "text": "長さ三メートル未満の船舶であつて、推進機関の連続最大出力が一・五キロワット未満のもの"
+                    }
+                  ],
+                  "class": "number",
+                  "label": "一",
+                  "text": "推進機関を有する長さ十二メートル未満の船舶（危険物ばら積船及び特殊船を除く。）であつて次に掲げるもの"
+                },
+                {
+                  "anchors": [
+                    "1000000000000000000000000000000000000000000000000200000000002000000002000000000"
+                  ],
+                  "children": [],
+                  "class": "number",
+                  "label": "二",
+                  "text": "長さ十二メートル未満の帆船（国際航海に従事するもの、沿海区域を超えて航行するもの、推進機関を有するもの（前号に掲げるものを除く。）、危険物ばら積船、特殊船及び人の運送の用に供するものを除く。）"
+                },
+                {
+                  "anchors": [
+                    "1000000000000000000000000000000000000000000000000200000000002000000003000000000"
+                  ],
+                  "children": [
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "イ",
+                      "text": "国際航海に従事するもの"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "ロ",
+                      "text": "沿海区域を超えて航行するもの"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "ハ",
+                      "text": "平水区域を超えて航行するもののうち、推進機関を有する他の船舶に押されて航行の用に供するもの（沿海区域を航行区域とする推進機関を有する船舶と結合し一体となつて航行する船舶であつて平水区域及び平水区域から最強速力で四時間以内に往復できる区域のみを航行するもの並びに管海官庁が当該船舶の航海の態様等を考慮して差し支えないと認めるものを除く。）"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "ニ",
+                      "text": "危険物ばら積船（危険物船舶運送及び貯蔵規則第二百五十七条の二\nの液体油脂ばら積船であつて平水区域のみを航行するものを除く。）"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "ホ",
+                      "text": "推進機関を有する他の船舶に引かれ又は押されてばら積みの油（海洋汚染等及び海上災害の防止に関する法律\n（昭和四十五年法律第百三十六号）第三条第二号\nに規定する油をいう。以下同じ。）の運送の用に供するもの"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "ヘ",
+                      "text": "推進機関を有する他の船舶に引かれ又は押されて人の運送の用に供するもの（次に掲げる要件に適合する長さ十二メートル未満の船舶を除く。）"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para2",
+                      "label": "（１）",
+                      "text": "長さ五メートル未満の船舶にあつては、当該他の船舶の推進機関の連続最大出力が七・四キロワット以下、長さ五メートル以上の船舶にあつては、当該他の船舶の推進機関の連続最大出力が十五キロワット以下であること。"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para2",
+                      "label": "（２）",
+                      "text": "第一号イ（１）及び（３）に掲げる要件"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "ト",
+                      "text": "特殊船"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "チ",
+                      "text": "推進機関を有する他の船舶に押されるものであつて、当該推進機関を有する船舶と堅固に結合して一体となる構造を有するもの"
+                    },
+                    {
+                      "anchors": [],
+                      "children": [],
+                      "class": "para1",
+                      "label": "リ",
+                      "text": "係留船（多数の旅客が利用することとなる用途として告示で定めるものに供する係留船であつて、二層以上の甲板を備えるもの又は当該用途に供する場所が閉囲されているものに限る。以下同じ。）"
+                    }
+                  ],
+                  "class": "number",
+                  "label": "三",
+                  "text": "推進機関及び帆装を有しない船舶（次に掲げるものを除く。）"
+                },
+                {
+                  "anchors": [
+                    "1000000000000000000000000000000000000000000000000200000000002000000004000000000"
+                  ],
+                  "children": [],
+                  "class": "number",
+                  "label": "四",
+                  "text": "災害発生時にのみ使用する救難用の船舶で国又は地方公共団体の所有するもの"
+                },
+                {
+                  "anchors": [
+                    "1000000000000000000000000000000000000000000000000200000000002000000005000000000"
+                  ],
+                  "children": [],
+                  "class": "number",
+                  "label": "五",
+                  "text": "係船中の船舶"
+                },
+                {
+                  "anchors": [
+                    "1000000000000000000000000000000000000000000000000200000000002000000006000000000"
+                  ],
+                  "children": [],
+                  "class": "number",
+                  "label": "六",
+                  "text": "告示で定める水域のみを航行する船舶"
+                }
+              ],
+              "class": "item",
+              "label": "２",
+              "text": "法第二条第二項\nの国土交通大臣において特に定める船舶は、次のとおりとする。"
+            }
+          ]
+        },
+        "source": {
+          "archive": "api/legacy-egov/b164a5ab4c64b9dbb95c953407fb46d86a4c220a6f8c2b1fb0cb16fb1edffc3d.html",
+          "bytes": 803069,
+          "captured_utc": "2016-03-10T21:55:17+00:00",
+          "cdx_archive": "api/legacy-egov/b73cf66db7305d322b0f3eaf87d7a520985784eafb1f233e446bcba9e2e89940.json",
+          "cdx_record": {
+            "digest": "OVLZEDPPFI7JXXARWX4IHZ37XG6NVCQU",
+            "length": "102178",
+            "mimetype": "text/html",
+            "original": "http://law.e-gov.go.jp:80/htmldata/S38/S38F03901000041.html",
+            "statuscode": "200",
+            "timestamp": "20160310215517",
+            "urlkey": "jp,go,e-gov,law)/htmldata/s38/s38f03901000041.html"
+          },
+          "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS38%2FS38F03901000041.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20160301&to=20160426",
+          "sha256": "b164a5ab4c64b9dbb95c953407fb46d86a4c220a6f8c2b1fb0cb16fb1edffc3d",
+          "timestamp": "20160310215517",
+          "url": "https://web.archive.org/web/20160310215517id_/http://law.e-gov.go.jp:80/htmldata/S38/S38F03901000041.html"
+        }
+      },
+      "catalogue_events": [
+        {
+          "announcement": "平成27年12月22日国土交通省令第85号",
+          "note": "平成27年12月22日号外　国土交通省令第85号〔船舶設備規程等の一部を改正する省令三条による改正〕",
+          "promulgated": "2015-12-22",
+          "related_ndl_id": "0000137575",
+          "relation": "改正"
+        },
+        {
+          "announcement": "平成28年12月26日国土交通省令第84号",
+          "note": "平成28年12月26日号外　国土交通省令第84号〔船舶設備規程等の一部を改正する省令五条による改正〕",
+          "promulgated": "2016-12-26",
+          "related_ndl_id": "0000140979",
+          "relation": "改正"
+        }
+      ],
+      "citations": [
+        {
+          "address": [
+            "2",
+            "2",
+            ""
+          ],
+          "asof": "2016-04-01",
+          "law_candidates": [
+            "338M50000800041"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "quote": "昭和三十八年運輸省令第四十一号）第二条第二項",
+          "revision": "132M10001000024_20160401_428M60000800024",
+          "source_sha256": "040f56a69d252e5861eedd2407b4a51a744c00281cfd13db97ef195042dd363b",
+          "span": [
+            98,
+            120
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        },
+        {
+          "address": [
+            "2",
+            "2",
+            ""
+          ],
+          "asof": "2016-04-01",
+          "law_candidates": [
+            "338M50000800041"
+          ],
+          "legal_applicability": "unverified",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "quote": "昭和三十八年運輸省令第四十一号）第二条第二項",
+          "revision": "132M10001000024_20160401_428M60000800025",
+          "source_sha256": "81d5de5c4ab37ad833887f9107fb540c4c1062ce31693037cafb2e76106efd9e",
+          "span": [
+            98,
+            120
+          ],
+          "status": "edition-unavailable",
+          "targets": []
+        }
+      ],
+      "comparison": {
+        "differences": [
+          {
+            "address": [
+              "2",
+              "7"
+            ],
+            "left": null,
+            "right": "前各号に掲げるもののほか、船舶の堪航性及び人命の安全の保持に支障がないものとして告示で定める船舶"
+          }
+        ],
+        "source": {
+          "amendment": "平成二十八年国土交通省令第八十四号",
+          "archive": "api/historical-text/338M50000800041_20170101_428M60000800084.xml",
+          "date": "2017-01-01",
+          "law_number": "昭和三十八年運輸省令第四十一号",
+          "revision": "338M50000800041_20170101_428M60000800084",
+          "sha256": "5e99a2d9afff2b72ffc402d1d19f69c311f5293f2b83ced1cbd83a99232e9c58",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/338M50000800041_20170101_428M60000800084?response_format=xml"
+        },
+        "units": [
+          {
+            "address": [
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "法第二条第二項の国土交通大臣において特に定める船舶は、次のとおりとする。"
+          },
+          {
+            "address": [
+              "2",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "推進機関を有する長さ十二メートル未満の船舶（危険物ばら積船及び特殊船を除く。）であつて次に掲げるもの"
+          },
+          {
+            "address": [
+              "2",
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "次に掲げる要件に適合するもの"
+          },
+          {
+            "address": [
+              "2",
+              "1",
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[1]/Subitem2[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[1]/Subitem2[1]/Subitem2Sentence[1]/Sentence[1]"
+            ],
+            "text": "三人を超える人の運送の用に供しないものであること。"
+          },
+          {
+            "address": [
+              "2",
+              "1",
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[1]/Subitem2[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[1]/Subitem2[2]/Subitem2Sentence[1]/Sentence[1]"
+            ],
+            "text": "推進機関として船外機を使用するものであり、かつ、当該船外機の連続最大出力が長さ五メートル未満の船舶にあつては三・七キロワット以下、長さ五メートル以上の船舶にあつては七・四キロワット以下であること。"
+          },
+          {
+            "address": [
+              "2",
+              "1",
+              "1",
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[1]/Subitem2[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[1]/Subitem2[3]/Subitem2Sentence[1]/Sentence[1]"
+            ],
+            "text": "湖若しくはダム、せき等により流水が貯留されている川の水域であつて、面積が五十平方キロメートル以下のもの又は次に掲げる要件に適合する川以外の水域で告示で定めるもののみを航行するものであること。"
+          },
+          {
+            "address": [
+              "2",
+              "1",
+              "1",
+              "3",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[1]/Subitem2[3]/Subitem3[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[1]/Subitem2[3]/Subitem3[1]/Subitem3Sentence[1]/Sentence[1]"
+            ],
+            "text": "平水区域であること。"
+          },
+          {
+            "address": [
+              "2",
+              "1",
+              "1",
+              "3",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[1]/Subitem2[3]/Subitem3[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[1]/Subitem2[3]/Subitem3[2]/Subitem3Sentence[1]/Sentence[1]"
+            ],
+            "text": "海域にあつては、陸地により囲まれており、外海への開口部の幅が五百メートル以下で、当該海域内の最大幅及び奥行きが開口部の幅よりも大きいものであり、かつ、外海の影響を受けにくいこと。"
+          },
+          {
+            "address": [
+              "2",
+              "1",
+              "1",
+              "3",
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[1]/Subitem2[3]/Subitem3[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[1]/Subitem2[3]/Subitem3[3]/Subitem3Sentence[1]/Sentence[1]"
+            ],
+            "text": "面積が百平方キロメートル以下であること。"
+          },
+          {
+            "address": [
+              "2",
+              "1",
+              "1",
+              "3",
+              "4"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[1]/Subitem2[3]/Subitem3[4]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[1]/Subitem2[3]/Subitem3[4]/Subitem3Sentence[1]/Sentence[1]"
+            ],
+            "text": "当該水域における通常の水象条件のもとで、波浪が穏やかであり、水流又は潮流が微弱であること。"
+          },
+          {
+            "address": [
+              "2",
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[1]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "長さ三メートル未満の船舶であつて、推進機関の連続最大出力が一・五キロワット未満のもの"
+          },
+          {
+            "address": [
+              "2",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[2]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "長さ十二メートル未満の帆船（国際航海に従事するもの、沿海区域を超えて航行するもの、推進機関を有するもの（前号に掲げるものを除く。）、危険物ばら積船、特殊船及び人の運送の用に供するものを除く。）"
+          },
+          {
+            "address": [
+              "2",
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "推進機関及び帆装を有しない船舶（次に掲げるものを除く。）"
+          },
+          {
+            "address": [
+              "2",
+              "3",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "国際航海に従事するもの"
+          },
+          {
+            "address": [
+              "2",
+              "3",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "沿海区域を超えて航行するもの"
+          },
+          {
+            "address": [
+              "2",
+              "3",
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[3]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "平水区域を超えて航行するもののうち、推進機関を有する他の船舶に押されて航行の用に供するもの（沿海区域を航行区域とする推進機関を有する船舶と結合し一体となつて航行する船舶であつて平水区域及び平水区域から最強速力で四時間以内に往復できる区域のみを航行するもの並びに管海官庁が当該船舶の航海の態様等を考慮して差し支えないと認めるものを除く。）"
+          },
+          {
+            "address": [
+              "2",
+              "3",
+              "4"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[4]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[4]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "危険物ばら積船（危険物船舶運送及び貯蔵規則第二百五十七条の二の液体油脂ばら積船であつて平水区域のみを航行するものを除く。）"
+          },
+          {
+            "address": [
+              "2",
+              "3",
+              "5"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[5]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[5]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "推進機関を有する他の船舶に引かれ又は押されてばら積みの油（海洋汚染等及び海上災害の防止に関する法律（昭和四十五年法律第百三十六号）第三条第二号に規定する油をいう。以下同じ。）の運送の用に供するもの"
+          },
+          {
+            "address": [
+              "2",
+              "3",
+              "6"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[6]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[6]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "推進機関を有する他の船舶に引かれ又は押されて人の運送の用に供するもの（次に掲げる要件に適合する長さ十二メートル未満の船舶を除く。）"
+          },
+          {
+            "address": [
+              "2",
+              "3",
+              "6",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[6]/Subitem2[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[6]/Subitem2[1]/Subitem2Sentence[1]/Sentence[1]"
+            ],
+            "text": "長さ五メートル未満の船舶にあつては、当該他の船舶の推進機関の連続最大出力が七・四キロワット以下、長さ五メートル以上の船舶にあつては、当該他の船舶の推進機関の連続最大出力が十五キロワット以下であること。"
+          },
+          {
+            "address": [
+              "2",
+              "3",
+              "6",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[6]/Subitem2[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[6]/Subitem2[2]/Subitem2Sentence[1]/Sentence[1]"
+            ],
+            "text": "第一号イ（１）及び（３）に掲げる要件"
+          },
+          {
+            "address": [
+              "2",
+              "3",
+              "7"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[7]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[7]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "特殊船"
+          },
+          {
+            "address": [
+              "2",
+              "3",
+              "8"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[8]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[8]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "推進機関を有する他の船舶に押されるものであつて、当該推進機関を有する船舶と堅固に結合して一体となる構造を有するもの"
+          },
+          {
+            "address": [
+              "2",
+              "3",
+              "9"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[9]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[3]/Subitem1[9]/Subitem1Sentence[1]/Sentence[1]"
+            ],
+            "text": "係留船（多数の旅客が利用することとなる用途として告示で定めるものに供する係留船であつて、二層以上の甲板を備えるもの又は当該用途に供する場所が閉囲されているものに限る。以下同じ。）"
+          },
+          {
+            "address": [
+              "2",
+              "4"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[4]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[4]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "災害発生時にのみ使用する救難用の船舶で国又は地方公共団体の所有するもの"
+          },
+          {
+            "address": [
+              "2",
+              "5"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[5]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[5]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "係船中の船舶"
+          },
+          {
+            "address": [
+              "2",
+              "6"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[6]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[6]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "告示で定める水域のみを航行する船舶"
+          },
+          {
+            "address": [
+              "2",
+              "7"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[7]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[2]/Item[7]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "前各号に掲げるもののほか、船舶の堪航性及び人命の安全の保持に支障がないものとして告示で定める船舶"
+          }
+        ]
+      },
+      "law": "338M50000800041",
+      "unverified": [
+        "complete original amending ordinances and their provision-specific commencement",
+        "legal applicability of the citation's explicit item 5 exclusion to an individual vessel"
+      ]
+    }
+  ],
+  "legal_applicability": "unverified",
+  "ndl_report_sha256": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df"
+}

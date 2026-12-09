@@ -5,6 +5,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 
+from .april_2016_citation_observations import DAY as APRIL_2016, SPECS as APRIL_2016_DISPLAYS
 from .enactments import cohort
 from .local_government_history import LAW as LOCAL_GOVERNMENT
 from .source import json_bytes, write_atomic
@@ -41,6 +42,7 @@ LOCAL_DEFINITION = "local-government-definition.json"
 LOCAL_ARCHIVED_TEXT = "local-government-archived-text.json"
 LEGACY_COMPARISONS = "legacy-citation-comparison.json"
 SHARED_LEGACY_COMMENCEMENT = "shared-legacy-commencement.json"
+APRIL_DISPLAY_OBSERVATIONS = "historical-april-2016-citation-observations.json"
 
 
 def citation_key(law, citation):
@@ -220,6 +222,24 @@ def reconcile(directory):
                 or item["legal_applicability"] != "unverified"):
             raise ValueError("The October 2012 cohort status differs from the recovery evidence")
         record["october_2012_cohort_evidence"] = filename
+    april = read(APRIL_DISPLAY_OBSERVATIONS)
+    if (april["date"] != APRIL_2016 or april["ndl_report_sha256"] != inputs["historical-ndl-index-gaps.json"]
+            or april["citation_date_text"] != "unverified" or april["legal_applicability"] != "unverified"):
+        raise ValueError("Unexpected status or source for April 2016 observations")
+    observed_keys = set()
+    for law in april["laws"]:
+        for citation in law["citations"]:
+            key = citation_key(law["law"], citation)
+            record = references.get(key)
+            if (key in observed_keys or not record or record["citation"] != citation or
+                    record["text_status"] != "unverified" or "supporting_evidence" in record):
+                raise ValueError("Unmatched or duplicated April 2016 observation")
+            observed_keys.add(key)
+            record["supporting_evidence"] = APRIL_DISPLAY_OBSERVATIONS
+    expected = {key for key, row in references.items()
+                if row["law"] in APRIL_2016_DISPLAYS and row["citation"]["asof"] == APRIL_2016}
+    if observed_keys != expected:
+        raise ValueError("April 2016 observations do not account for the expected citations")
     records = [references[key] for key in sorted(references)]
     pending = [row for row in records if row["text_status"] == "unverified"]
     return {"inputs": inputs, "cohort_count": len(records), "reconstructed": len(records) - len(pending),

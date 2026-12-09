@@ -1,23 +1,22 @@
+import json
 import os
 from pathlib import Path
 import unittest
 
+from jplaw.april_2016_citation_observations import BUDGET_ORDER, SHIP_RULE, SPECS, observations
 from jplaw.dated_enactment import xml_record
 from jplaw.december_2014_historical_cohort import select_units
 from jplaw.legacy_egov import captures
 from jplaw.legacy_location import project
 from jplaw.may_2015_historical_cohort import compared
 from jplaw.numbered_article import archive_article, xml_article
+from jplaw.source import json_bytes
 
 
 AUTHORITY = {"title": "船舶安全法施行規則", "announcement": "昭和38年9月25日運輸省令第41号",
              "promulgated": "1963-09-25"}
 ADDRESS = ("2", "2", "")
-CAPTURE_HASH = "b164a5ab4c64b9dbb95c953407fb46d86a4c220a6f8c2b1fb0cb16fb1edffc3d"
-WINDOW = {"from": "20160301", "through": "20160426", "captures": [
-    {"timestamp": t, "sha256": CAPTURE_HASH} for t in ("20160310215517", "20160403150903")]}
-XML = {"revision": "338M50000800041_20170101_428M60000800084",
-       "sha256": "5e99a2d9afff2b72ffc402d1d19f69c311f5293f2b83ced1cbd83a99232e9c58"}
+REPORT = Path("evidence/historical-april-2016-citation-observations.json")
 
 
 def frame(article, paragraph, item=0):
@@ -59,15 +58,35 @@ class NumberedLegacySubitemsTests(unittest.TestCase):
     @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "requires pinned legislative source files")
     def test_2016_ship_rule_matches_later_xml_except_one_new_item(self):
         root = Path("data")
+        spec = SPECS[SHIP_RULE]
+        window = {"from": "20160301", "through": "20160426", "captures": spec["captures"]}
         views = [archive_article(project(raw, AUTHORITY, ADDRESS, inline_subitems=True), "2")
-                 for raw, _ in captures(root, "/htmldata/S38/S38F03901000041.html", WINDOW, offline=False)]
+                 for raw, _ in captures(root, spec["path"], window, offline=False)]
         self.assertEqual([len(view) for view in views], [27, 27])
         self.assertEqual(compared(*views), [])
-        raw, _ = xml_record(root, XML, offline=False)
+        raw, _ = xml_record(root, spec["comparison"], offline=False)
         later = select_units(xml_article(raw, "2"), {"address": ADDRESS})
         diffs = compared(views[0], later)
         self.assertEqual([(d["address"], d["left"]) for d in diffs], [(("2", "7"), None)])
         self.assertEqual(len(later), 28)
+
+    def test_dated_observations_keep_amendment_excerpt_and_display_distinct(self):
+        report = json.loads(REPORT.read_bytes())
+        law, = [row for row in report["laws"] if row["law"] == BUDGET_ORDER]
+        self.assertEqual(len(law["citations"]), 2)
+        self.assertEqual(law["comparison"]["differences"], [])
+        self.assertEqual([len(law[side]["display"]["printed_uncommenced"]) for side in ("before", "after")], [1, 2])
+        self.assertFalse(report["budget_amendment_excerpt"]["amending_article_present_in_excerpt"])
+        self.assertEqual(report["budget_amendment_excerpt"]["catalogue_amending_article"], "4")
+        self.assertEqual(report["citation_date_text"], "unverified")
+        self.assertEqual(report["legal_applicability"], "unverified")
+
+    @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "requires pinned legislative source files")
+    def test_four_april_observations_replay_from_originals(self):
+        index = json.loads(Path("evidence/historical-ndl-index-gaps.json").read_bytes())
+        checked = observations(Path("data"), index, offline=False)
+        original = json.loads(REPORT.read_bytes())
+        self.assertEqual(json_bytes(checked), json_bytes({k: v for k, v in original.items() if k != "ndl_report_sha256"}))
 
 
 if __name__ == "__main__":

@@ -78,7 +78,7 @@ class DigitalProceduresTests(unittest.TestCase):
         self.assertEqual(json_bytes(report), (evidence / "historical-recovery-status.json").read_bytes())
         self.assertEqual(report["reconstructed"] + report["unverified"], report["cohort_count"])
         self.assertTrue(all(r["legal_applicability"] == "unverified" for r in report["records"]))
-        self.assertEqual(report["unverified_with_supporting_evidence"], 3)
+        self.assertEqual(report["unverified_with_supporting_evidence"], 7)
         self.assertEqual(sum("supplementary_transition_evidence" in r for r in report["records"]), 2)
         self.assertEqual(sum("commencement_evidence" in r for r in report["records"]), 3)
         self.assertEqual(sum("archived_display_evidence" in r for r in report["records"]), 3)

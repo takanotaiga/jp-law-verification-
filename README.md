@@ -128,6 +128,8 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make foreign-measurement-tariff-audit` verifies the schedule selected for the application method and measurement, the deemed full remeasurement rule, and tariff selection for cases that end after work begins. [Evidence and reproduction](GOALS.md#測度手数料表の選択と着手後の取下げ)
 
+`make april-2016-citation-audit historical-recovery-status` replays the source spans and archived display comparisons for four unresolved ship regulation citations and records the missing amending text. [Display observations](evidence/historical-april-2016-citation-observations.json)
+
 `make currency-rule-census` rechecks the corpus-wide lexical screening of currency conversion and fractions. It preserves nearby sentences and independently verifies each result against the indexed source XML. [Census results](evidence/currency-rule-census.json)
 
 `make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 53 reconstructed and 8 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
