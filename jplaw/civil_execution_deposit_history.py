@@ -227,9 +227,9 @@ def implemented_day(root, source_xml, citation, spec, title, *, offline):
                               "catalogue": order["sources"], "search": orders["search"]}}
 
 
-def source_edition(root, spec, *, offline):
+def source_edition(root, spec, *, offline, extra_kinds=()):
     raw, revision = xml_record(root, spec, offline=offline)
-    _, nodes, sentences = independent(raw)
+    _, nodes, sentences = independent(raw, extra_kinds=extra_kinds)
     return revision, nodes, sentences, xml_supplements(raw)
 
 

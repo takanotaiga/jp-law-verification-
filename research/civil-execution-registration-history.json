@@ -1,0 +1,143 @@
+{
+  "bond_parent": {
+    "house": {
+      "ndl_id": "0000098353",
+      "sha256": "73bb3f637c23362b5f98d4fd8896d65c42d4928b726a639052904ef7341812fe",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040609088.htm"
+    },
+    "region": {
+      "end": "DB02193",
+      "sha256": "875a86f04f60dc368d02f975a16621f03b3a257f381b3c9d0f33893084890452",
+      "start": "DA02191"
+    }
+  },
+  "companies": {
+    "amendment": {
+      "end": "CB14151",
+      "sha256": "1f026228890be475e675706f6e935dee32ee59a6f5e5737646097f8340fdab00",
+      "start": "CA12888"
+    },
+    "house": {
+      "ndl_id": "0000102829",
+      "sha256": "1418e20943c72fe9b1965319cb980cdd7097466b7e50c0e1c6334ef59289382b",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm"
+    },
+    "schedule": {
+      "end": null,
+      "sha256": "d55dc28e03cdad10f77638b041935afafa8b4a231b4c59a493287e9c930d5b6c",
+      "start": "DA19686"
+    }
+  },
+  "comparison": {
+    "revision": "354AC0000000004_20161001_425AC0000000096",
+    "sha256": "eaf6d693915e04004cf7256c5a6e59a776dce2864c2a962a72c0a50cf4860cae"
+  },
+  "court_pdf": {
+    "ndl_id": "0000068304",
+    "pages": [
+      31,
+      32
+    ],
+    "sha256": "7bd34f1a7b4bf54ca02b6d4e5f00713f6ae1f908760cc5405a2340c8b835ca3e",
+    "url": "https://www.courts.go.jp/assets/minjisikkoukisoku.pdf"
+  },
+  "criminal_procedure": {
+    "direct": {
+      "end": "DB00285",
+      "sha256": "9bcdd5998f44745e314a5a772332c191bd68f9ca7550ec393c1996df974787b1",
+      "start": "DA00283"
+    },
+    "house": {
+      "ndl_id": "0000123257",
+      "sha256": "6692ff6a611fe98cf0ecea59c7cedb07687df083569bd5a7fa1d3a79376e318d",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110624074.htm"
+    },
+    "indirect": {
+      "end": "DB00380",
+      "sha256": "067d93a203fa383a7aa4af0364a4d48d757aab7f85cd7790ec2e8c538ff6a7af",
+      "start": "DA00376"
+    },
+    "schedule": {
+      "end": "DB00244",
+      "sha256": "0955a914f747b8032a404bc7c91f1a68851b2c1c60c84124534b96cb3c65a98d",
+      "start": "DA00238"
+    }
+  },
+  "digital_amendment": {
+    "alias": "CA00074",
+    "house": {
+      "ndl_id": "0000098432",
+      "sha256": "3d877bb3e035ab6dc8ecdb0240505ee35e897cf56b3cca544dac8b2b34af9705",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040618124.htm"
+    },
+    "region": {
+      "end": "CB00513",
+      "sha256": "57163dc761d9fb2c4eafaf47ab06808069be5935d8bf37079bff257a777c43e4",
+      "start": "CA00506"
+    },
+    "schedule": {
+      "end": "DB00626",
+      "sha256": "90081df56ce9569a70caf9cb44ac9768412ecb603a4b9178586ee5b9292213e6",
+      "start": "DA00625"
+    }
+  },
+  "non_contentious": {
+    "house": {
+      "ndl_id": "0000123044",
+      "sha256": "7903480bc6680a90fddc68f4b89194190e958d40f665a2ef8d74aa4d018cd06e",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110525053.htm"
+    },
+    "link": {
+      "end": "CB00074",
+      "sha256": "e5a8f4300f2ce7190006377dc53c557f28a9c8dbbb56bf871927ae17a8218e4a",
+      "start": "CA00073"
+    },
+    "region": {
+      "end": "CB00604",
+      "sha256": "1a2296d49bfbe67d54878c35bdf8fca9d01e9e699fe3edf055f32e4b66df5df2",
+      "start": "CA00600"
+    },
+    "schedule": {
+      "end": null,
+      "sha256": "18ea39da80f28fecd4ebeb0c8835fe682f155ea0781eb0b03678beb2577c3070",
+      "start": "DA00999"
+    }
+  },
+  "non_contentious_initial": {
+    "revision": "423AC0000000051_20130101_000000000000000",
+    "sha256": "9f7d6ed0e4de30fbed227b193c1183326004ff923dc152ff75e65efd1459745f"
+  },
+  "older_capture": {
+    "sha256": "c6f3ecfa1c644e7b84278891ab9f1663b62a85aee71bf1c03ae71d3a9c3aee95",
+    "timestamp": "20090218154906"
+  },
+  "registration": {
+    "commission": {
+      "end": "CB00084",
+      "sha256": "bce7c9c66f3efbc4418325d43cbc9fdd3ec8b5e691e843651efdc77f5da4cb55",
+      "start": "CA00082"
+    },
+    "house": {
+      "ndl_id": "0000098412",
+      "sha256": "4f0b9bc1a9935ed0fa7bd863cbda8853680083f6054bf0b646aaa3da9a2d5919",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040618123.htm"
+    },
+    "means": {
+      "end": "CB00094",
+      "sha256": "ca8ccf42f685d6217240b2811bc4d48e9b1801239b32d04c11febb2b0618ccef",
+      "start": "CA00091"
+    }
+  },
+  "registration_order_xml": {
+    "revision": "416CO0000000379_20260521_508CO0000000038",
+    "sha256": "f3d0f6101faa401435e42b580ce6642b2ca9004b4f075f5da9a2c47f77ded9bf"
+  },
+  "registration_xml": {
+    "revision": "416AC0000000123_20160401_426AC0000000069",
+    "sha256": "b66f41775ffcf0e95d4e3f826aaeb7a458c6f28e5304fd6eeca3ff3a7afaa060"
+  },
+  "source_edition": {
+    "revision": "138AC0000000054_20110630_422AC0000000065",
+    "sha256": "7c9aaf7484aca40ee112456b9754c4c714687aea26be0c4ecb3606fcc58d6645"
+  }
+}
