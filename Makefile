@@ -30,7 +30,8 @@ ASOF ?= 2026-12-08
 .PHONY: history-source-priority-audit history-pre-repeal-coverage-audit history-retained-proof-check
 .PHONY: history-edition-corrections-audit history-source-third-priority-audit
 .PHONY: history-source-fourth-priority-audit quantum-item-range-audit civil-distribution-timing-audit
-.PHONY: history-source-exact-tail-audit history-company-electronic-notice-audit retained-case-proof-check
+.PHONY: history-source-exact-tail-audit history-company-electronic-notice-audit history-company-notice-delegation-audit
+.PHONY: retained-case-proof-check toll-road-opening-timing-audit civil-jurisdiction-table-audit appendix-row-audit ir-fee-cell-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -48,6 +49,15 @@ retained-case-proof-check:
 	$(PYTHON) -m jplaw.retained_case_proof evidence/history-company-electronic-notice-certificates.json \
 		evidence/history-company-electronic-notice.json evidence/cases/CompanyElectronicNoticeHistoryCertificates.lean \
 		JPVerify.CompanyElectronicNoticeHistory
+	$(PYTHON) -m jplaw.retained_case_proof evidence/history-company-notice-delegation-certificates.json \
+		evidence/history-company-notice-delegation.json evidence/cases/CompanyElectronicNoticeDelegationCertificates.lean \
+		JPVerify.CompanyElectronicNoticeDelegation
+	$(PYTHON) -m jplaw.retained_case_proof evidence/toll-road-opening-timing.manifest.json \
+		evidence/toll-road-opening-timing.json evidence/cases/TollRoadOpeningTimingCertificates.lean \
+		JPVerify.TollRoadOpeningTimingCertificates
+	$(PYTHON) -m jplaw.retained_case_proof evidence/civil-jurisdiction-table-publication-certificates.json \
+		evidence/civil-jurisdiction-table-publication.json evidence/cases/CivilJurisdictionTableCertificates.lean \
+		JPVerify.CivilJurisdictionTable
 
 acquire:
 	$(PYTHON) -m jplaw.source --asof $(ASOF)
@@ -249,6 +259,11 @@ civil-distribution-timing-audit:
 		--lean-output evidence/cases/CivilDistributionTimingCertificates.lean \
 		--manifest evidence/civil-distribution-timing-certificates.json
 
+toll-road-opening-timing-audit:
+	$(PYTHON) -m jplaw.toll_road_opening_timing --verify --report evidence/toll-road-opening-timing.json \
+		--lean-output evidence/cases/TollRoadOpeningTimingCertificates.lean \
+		--manifest evidence/toll-road-opening-timing.manifest.json
+
 history-unqualified-item-audit:
 	lake build
 	$(PYTHON) -m jplaw.history_unqualified_proof --verify \
@@ -271,6 +286,14 @@ history-source-unqualified-census-audit: history-backlog-source-audit
 
 history-company-electronic-notice-audit:
 	$(PYTHON) -m jplaw.history_company_electronic_notice --verify
+
+history-company-notice-delegation-audit: history-company-electronic-notice-audit
+	$(PYTHON) -m jplaw.history_company_notice_delegation --verify
+
+civil-jurisdiction-table-audit: history-source-unqualified-census-audit
+	$(PYTHON) -m jplaw.civil_jurisdiction_table_publication --verify --output evidence/civil-jurisdiction-table-publication.json \
+		--lean-output evidence/cases/CivilJurisdictionTableCertificates.lean \
+		--proof-manifest evidence/civil-jurisdiction-table-publication-certificates.json
 
 history-gap-audit:
 	lake build
@@ -451,6 +474,12 @@ numbered-appendix-audit:
 	$(PYTHON) -m jplaw.numbered_appendix_review --verify \
 		--report evidence/numbered-appendix-references.json --rows data/numbered-appendix-references.jsonl \
 		--output evidence/numbered-appendix-source-review.json
+
+appendix-row-audit: numbered-appendix-audit
+	$(PYTHON) -m jplaw.appendix_row_references --verify
+
+ir-fee-cell-audit:
+	$(PYTHON) -m jplaw.ir_fee_cell_references --verify
 
 okinawa-hotel-appendix-audit:
 	$(PYTHON) -m jplaw.okinawa_hotel_appendix --verify \

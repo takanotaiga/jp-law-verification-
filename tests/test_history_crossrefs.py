@@ -5,7 +5,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
-from jplaw.history_crossrefs import iter_source_witnesses, source_witnesses, target_result
+from jplaw.history_crossrefs import iter_source_witnesses, source_witnesses, target_observations, target_result
 from jplaw.history_candidate_proof import check_files, proof_files
 from jplaw.history_retained_proof import retained_files
 from jplaw.history_text import manifest_checksums, read_history_body
@@ -93,6 +93,35 @@ class HistoricalCrossReferenceTests(unittest.TestCase):
         expected[revision] = "0" * 64
         with self.assertRaisesRegex(ValueError, "Acquisition hash mismatch"):
             list(iter_source_witnesses(root, expected, None, None, 2))
+
+    @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "requires pinned historical XML")
+    def test_target_receipt_requires_current_source_bytes_and_address_set(self):
+        study = json.loads(Path("evidence/history-source-context-audit.json").read_bytes())
+        source = study["changed_references"][0]["reference"]
+        revision, checksum = source["revision"], source["source_sha256"]
+        _, raw = read_history_body(Path("data"), revision)
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            archive = root / "api/historical-text" / f"{revision}.xml"
+            archive.parent.mkdir(parents=True)
+            archive.write_bytes(raw)
+            addresses = {("1", "", ""), ("2", "", "")}
+            cache = root / "target-cache"
+            clean, _, _ = target_observations(None, root, {}, revision, addresses, None, None)
+            self.assertEqual(target_observations(None, root, {}, revision, addresses, cache, "projection"), (clean, checksum, False))
+            self.assertEqual(target_observations(None, root, {}, revision, addresses, cache, "projection"), (clean, checksum, True))
+            receipt = cache / f"{revision}.json"
+            bad = json.loads(receipt.read_bytes())
+            bad["observations"][0]["status"] = "forged-status"
+            receipt.write_text(json.dumps(bad), encoding="utf-8")
+            self.assertEqual(target_observations(None, root, {}, revision, addresses, cache, "projection"), (clean, checksum, False))
+            reduced = {("1", "", "")}
+            self.assertFalse(target_observations(None, root, {}, revision, reduced, cache, "projection")[2])
+            archive.unlink()
+            missing, unavailable, hit = target_observations(None, root, {}, revision, reduced, cache, "projection")
+            self.assertEqual([item["status"] for item in missing.values()], ["body-unavailable"])
+            self.assertIsNone(unavailable)
+            self.assertFalse(hit)
 
     @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "requires pinned historical XML")
     def test_resume_checks_bytes_and_restores_a_damaged_receipt(self):

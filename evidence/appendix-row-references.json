@@ -1,0 +1,3312 @@
+{
+  "appendix_report_sha256": "658e3beb7a509f60c67a60e7fca0c82742b7ec3f868cbedaea073b8006ed0f42",
+  "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "legal_applicability": "unverified",
+  "positive_legal_defects": 0,
+  "receipt_sha256": "84c55d3d976323e07916e9b99869887544ceba8f94732b27ecc6f86a225af752",
+  "references": [
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "named-law-as-of-inventory",
+      "following_characters": "の第三欄又は第四欄に掲げる物",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[19]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "334M50400000002_20190401_431M60400000005",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "一"
+      },
+      "row_quote": "別表一の項",
+      "row_span": [
+        53,
+        58
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "bb5452e955af03340dea3f8541464e27be254795cbb33e42f0bb5e455f8fd64c",
+      "span": [
+        53,
+        56
+      ],
+      "status": "printed-row-match-cited-column-unverified",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]"
+      ],
+      "target_revision": "407CO0000000192_20200607_502CO0000000176",
+      "target_sha256": "255841997fbffd21810870caa6f661a1b9a05b6083f02fced4e54c4befd69986"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十三年度の一般",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "423M60000008155_20140317_426M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+        "physical_row": 1,
+        "printed_number": "一"
+      },
+      "row_quote": "別表一の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "07c416d01a52f999f73cdd56ec560278ec95b8bee0919c5bf90d3a673228e172",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]"
+      ],
+      "target_revision": "423M60000008155_20140317_426M60000008013",
+      "target_sha256": "07c416d01a52f999f73cdd56ec560278ec95b8bee0919c5bf90d3a673228e172"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十三年度の一般",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表二",
+      "revision": "423M60000008155_20140317_426M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "二"
+      },
+      "row_quote": "別表二の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "07c416d01a52f999f73cdd56ec560278ec95b8bee0919c5bf90d3a673228e172",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]"
+      ],
+      "target_revision": "423M60000008155_20140317_426M60000008013",
+      "target_sha256": "07c416d01a52f999f73cdd56ec560278ec95b8bee0919c5bf90d3a673228e172"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十三年度の一般",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表三",
+      "revision": "423M60000008155_20140317_426M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+        "number": "3",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+        "physical_row": 3,
+        "printed_number": "三"
+      },
+      "row_quote": "別表三の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "07c416d01a52f999f73cdd56ec560278ec95b8bee0919c5bf90d3a673228e172",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]"
+      ],
+      "target_revision": "423M60000008155_20140317_426M60000008013",
+      "target_sha256": "07c416d01a52f999f73cdd56ec560278ec95b8bee0919c5bf90d3a673228e172"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十三年度の一般",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "4"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表四",
+      "revision": "423M60000008155_20140317_426M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+        "number": "4",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]",
+        "physical_row": 4,
+        "printed_number": "四"
+      },
+      "row_quote": "別表四の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "07c416d01a52f999f73cdd56ec560278ec95b8bee0919c5bf90d3a673228e172",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]"
+      ],
+      "target_revision": "423M60000008155_20140317_426M60000008013",
+      "target_sha256": "07c416d01a52f999f73cdd56ec560278ec95b8bee0919c5bf90d3a673228e172"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十三年度の一般",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "5"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表五",
+      "revision": "423M60000008155_20140317_426M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[1]/Sentence[1]",
+        "number": "5",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[5]",
+        "physical_row": 5,
+        "printed_number": "五"
+      },
+      "row_quote": "別表五の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "07c416d01a52f999f73cdd56ec560278ec95b8bee0919c5bf90d3a673228e172",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[5]"
+      ],
+      "target_revision": "423M60000008155_20140317_426M60000008013",
+      "target_sha256": "07c416d01a52f999f73cdd56ec560278ec95b8bee0919c5bf90d3a673228e172"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十四年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[2]/Item[10]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表二",
+      "revision": "424M60000008036_20140317_426M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "二"
+      },
+      "row_quote": "別表二の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "277ad64605fc6186bdf0f85a6055c9424139d94165275eba4cb271a23efec0f0",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]"
+      ],
+      "target_revision": "424M60000008036_20140317_426M60000008013",
+      "target_sha256": "277ad64605fc6186bdf0f85a6055c9424139d94165275eba4cb271a23efec0f0"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十四年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[2]/Item[11]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表三",
+      "revision": "424M60000008036_20140317_426M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+        "number": "3",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+        "physical_row": 3,
+        "printed_number": "三"
+      },
+      "row_quote": "別表三の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "277ad64605fc6186bdf0f85a6055c9424139d94165275eba4cb271a23efec0f0",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]"
+      ],
+      "target_revision": "424M60000008036_20140317_426M60000008013",
+      "target_sha256": "277ad64605fc6186bdf0f85a6055c9424139d94165275eba4cb271a23efec0f0"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十四年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "4"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[2]/Item[12]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表四",
+      "revision": "424M60000008036_20140317_426M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+        "number": "4",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]",
+        "physical_row": 4,
+        "printed_number": "四"
+      },
+      "row_quote": "別表四の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "277ad64605fc6186bdf0f85a6055c9424139d94165275eba4cb271a23efec0f0",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]"
+      ],
+      "target_revision": "424M60000008036_20140317_426M60000008013",
+      "target_sha256": "277ad64605fc6186bdf0f85a6055c9424139d94165275eba4cb271a23efec0f0"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十四年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[2]/Item[9]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "424M60000008036_20140317_426M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+        "physical_row": 1,
+        "printed_number": "一"
+      },
+      "row_quote": "別表一の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "277ad64605fc6186bdf0f85a6055c9424139d94165275eba4cb271a23efec0f0",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]"
+      ],
+      "target_revision": "424M60000008036_20140317_426M60000008013",
+      "target_sha256": "277ad64605fc6186bdf0f85a6055c9424139d94165275eba4cb271a23efec0f0"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十五年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[16]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "425M60000008061_20140317_426M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+        "physical_row": 1,
+        "printed_number": "一"
+      },
+      "row_quote": "別表一の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "2258008fb2ff3d2189323371131588dbc99467988aef63a19bfc6fa886ba3b4c",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]"
+      ],
+      "target_revision": "425M60000008061_20140317_426M60000008013",
+      "target_sha256": "2258008fb2ff3d2189323371131588dbc99467988aef63a19bfc6fa886ba3b4c"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十五年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[17]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表二",
+      "revision": "425M60000008061_20140317_426M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "二"
+      },
+      "row_quote": "別表二の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "2258008fb2ff3d2189323371131588dbc99467988aef63a19bfc6fa886ba3b4c",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]"
+      ],
+      "target_revision": "425M60000008061_20140317_426M60000008013",
+      "target_sha256": "2258008fb2ff3d2189323371131588dbc99467988aef63a19bfc6fa886ba3b4c"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十五年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表三",
+      "revision": "425M60000008061_20140317_426M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+        "number": "3",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+        "physical_row": 3,
+        "printed_number": "三"
+      },
+      "row_quote": "別表三の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "2258008fb2ff3d2189323371131588dbc99467988aef63a19bfc6fa886ba3b4c",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]"
+      ],
+      "target_revision": "425M60000008061_20140317_426M60000008013",
+      "target_sha256": "2258008fb2ff3d2189323371131588dbc99467988aef63a19bfc6fa886ba3b4c"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十五年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "4"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表四",
+      "revision": "425M60000008061_20140317_426M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+        "number": "4",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]",
+        "physical_row": 4,
+        "printed_number": "四"
+      },
+      "row_quote": "別表四の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "2258008fb2ff3d2189323371131588dbc99467988aef63a19bfc6fa886ba3b4c",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]"
+      ],
+      "target_revision": "425M60000008061_20140317_426M60000008013",
+      "target_sha256": "2258008fb2ff3d2189323371131588dbc99467988aef63a19bfc6fa886ba3b4c"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十六年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[18]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "426M60000008045_20150319_427M60000008016",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+        "physical_row": 1,
+        "printed_number": "一"
+      },
+      "row_quote": "別表一の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "2e980f3047af3ca3b0aa345fd6e43182668104ed851c6a3d73b0d95cb87a3a1a",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]"
+      ],
+      "target_revision": "426M60000008045_20150319_427M60000008016",
+      "target_sha256": "2e980f3047af3ca3b0aa345fd6e43182668104ed851c6a3d73b0d95cb87a3a1a"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十六年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[19]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表二",
+      "revision": "426M60000008045_20150319_427M60000008016",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "二"
+      },
+      "row_quote": "別表二の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "2e980f3047af3ca3b0aa345fd6e43182668104ed851c6a3d73b0d95cb87a3a1a",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]"
+      ],
+      "target_revision": "426M60000008045_20150319_427M60000008016",
+      "target_sha256": "2e980f3047af3ca3b0aa345fd6e43182668104ed851c6a3d73b0d95cb87a3a1a"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十七年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[17]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "427M60000008045_20150907_427M60000008075",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+        "physical_row": 1,
+        "printed_number": "一"
+      },
+      "row_quote": "別表一の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "259a8497eeae7777b4e78d27e5ea100496a7bf64252725eecfd15bf920e7afbe",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]"
+      ],
+      "target_revision": "427M60000008045_20150907_427M60000008075",
+      "target_sha256": "259a8497eeae7777b4e78d27e5ea100496a7bf64252725eecfd15bf920e7afbe"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十七年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[18]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表二",
+      "revision": "427M60000008045_20150907_427M60000008075",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "二"
+      },
+      "row_quote": "別表二の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "259a8497eeae7777b4e78d27e5ea100496a7bf64252725eecfd15bf920e7afbe",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]"
+      ],
+      "target_revision": "427M60000008045_20150907_427M60000008075",
+      "target_sha256": "259a8497eeae7777b4e78d27e5ea100496a7bf64252725eecfd15bf920e7afbe"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十八年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[18]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "428M60000008055_20170316_429M60000008010",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+        "physical_row": 1,
+        "printed_number": "一"
+      },
+      "row_quote": "別表一の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "e2a2d995330953046c73dd6da368bae77151055ca5d5dc7d340b65720380bac7",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]"
+      ],
+      "target_revision": "428M60000008055_20170316_429M60000008010",
+      "target_sha256": "e2a2d995330953046c73dd6da368bae77151055ca5d5dc7d340b65720380bac7"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十八年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[19]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表二",
+      "revision": "428M60000008055_20170316_429M60000008010",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "二"
+      },
+      "row_quote": "別表二の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "e2a2d995330953046c73dd6da368bae77151055ca5d5dc7d340b65720380bac7",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]"
+      ],
+      "target_revision": "428M60000008055_20170316_429M60000008010",
+      "target_sha256": "e2a2d995330953046c73dd6da368bae77151055ca5d5dc7d340b65720380bac7"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十八年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[20]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表三",
+      "revision": "428M60000008055_20170316_429M60000008010",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+        "number": "3",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+        "physical_row": 3,
+        "printed_number": "三"
+      },
+      "row_quote": "別表三の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "e2a2d995330953046c73dd6da368bae77151055ca5d5dc7d340b65720380bac7",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]"
+      ],
+      "target_revision": "428M60000008055_20170316_429M60000008010",
+      "target_sha256": "e2a2d995330953046c73dd6da368bae77151055ca5d5dc7d340b65720380bac7"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十八年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "4"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[21]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表四",
+      "revision": "428M60000008055_20170316_429M60000008010",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+        "number": "4",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]",
+        "physical_row": 4,
+        "printed_number": "四"
+      },
+      "row_quote": "別表四の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "e2a2d995330953046c73dd6da368bae77151055ca5d5dc7d340b65720380bac7",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]"
+      ],
+      "target_revision": "428M60000008055_20170316_429M60000008010",
+      "target_sha256": "e2a2d995330953046c73dd6da368bae77151055ca5d5dc7d340b65720380bac7"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十八年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "5"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表五",
+      "revision": "428M60000008055_20170316_429M60000008010",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[1]/Sentence[1]",
+        "number": "5",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[5]",
+        "physical_row": 5,
+        "printed_number": "五"
+      },
+      "row_quote": "別表五の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "e2a2d995330953046c73dd6da368bae77151055ca5d5dc7d340b65720380bac7",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[5]"
+      ],
+      "target_revision": "428M60000008055_20170316_429M60000008010",
+      "target_sha256": "e2a2d995330953046c73dd6da368bae77151055ca5d5dc7d340b65720380bac7"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十八年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "6"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表六",
+      "revision": "428M60000008055_20170316_429M60000008010",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[1]/Sentence[1]",
+        "number": "6",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[6]",
+        "physical_row": 6,
+        "printed_number": "六"
+      },
+      "row_quote": "別表六の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "e2a2d995330953046c73dd6da368bae77151055ca5d5dc7d340b65720380bac7",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[6]"
+      ],
+      "target_revision": "428M60000008055_20170316_429M60000008010",
+      "target_sha256": "e2a2d995330953046c73dd6da368bae77151055ca5d5dc7d340b65720380bac7"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十八年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "7"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表七",
+      "revision": "428M60000008055_20170316_429M60000008010",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[1]/Sentence[1]",
+        "number": "7",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[7]",
+        "physical_row": 7,
+        "printed_number": "七"
+      },
+      "row_quote": "別表七の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "e2a2d995330953046c73dd6da368bae77151055ca5d5dc7d340b65720380bac7",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[7]"
+      ],
+      "target_revision": "428M60000008055_20170316_429M60000008010",
+      "target_sha256": "e2a2d995330953046c73dd6da368bae77151055ca5d5dc7d340b65720380bac7"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十八年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "8"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表八",
+      "revision": "428M60000008055_20170316_429M60000008010",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+        "number": "8",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[8]",
+        "physical_row": 8,
+        "printed_number": "八"
+      },
+      "row_quote": "別表八の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "e2a2d995330953046c73dd6da368bae77151055ca5d5dc7d340b65720380bac7",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[8]"
+      ],
+      "target_revision": "428M60000008055_20170316_429M60000008010",
+      "target_sha256": "e2a2d995330953046c73dd6da368bae77151055ca5d5dc7d340b65720380bac7"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十九年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[25]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "429M60000008038_20170519_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+        "physical_row": 1,
+        "printed_number": "一"
+      },
+      "row_quote": "別表一の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "6a165e63474378f40485609eb8fa3acfb54ff67b361e7b170aacdb92e7eeeb96",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]"
+      ],
+      "target_revision": "429M60000008038_20170519_000000000000000",
+      "target_sha256": "6a165e63474378f40485609eb8fa3acfb54ff67b361e7b170aacdb92e7eeeb96"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十九年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[26]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表二",
+      "revision": "429M60000008038_20170519_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "二"
+      },
+      "row_quote": "別表二の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "6a165e63474378f40485609eb8fa3acfb54ff67b361e7b170aacdb92e7eeeb96",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]"
+      ],
+      "target_revision": "429M60000008038_20170519_000000000000000",
+      "target_sha256": "6a165e63474378f40485609eb8fa3acfb54ff67b361e7b170aacdb92e7eeeb96"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十九年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[27]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表三",
+      "revision": "429M60000008038_20170519_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+        "number": "3",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+        "physical_row": 3,
+        "printed_number": "三"
+      },
+      "row_quote": "別表三の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "6a165e63474378f40485609eb8fa3acfb54ff67b361e7b170aacdb92e7eeeb96",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]"
+      ],
+      "target_revision": "429M60000008038_20170519_000000000000000",
+      "target_sha256": "6a165e63474378f40485609eb8fa3acfb54ff67b361e7b170aacdb92e7eeeb96"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成二十九年度の東日",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "4"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[28]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表四",
+      "revision": "429M60000008038_20170519_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+        "number": "4",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]",
+        "physical_row": 4,
+        "printed_number": "四"
+      },
+      "row_quote": "別表四の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "6a165e63474378f40485609eb8fa3acfb54ff67b361e7b170aacdb92e7eeeb96",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]"
+      ],
+      "target_revision": "429M60000008038_20170519_000000000000000",
+      "target_sha256": "6a165e63474378f40485609eb8fa3acfb54ff67b361e7b170aacdb92e7eeeb96"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成三十年度の東日本",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[29]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "430M60000008028_20180424_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+        "physical_row": 1,
+        "printed_number": "一"
+      },
+      "row_quote": "別表一の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "e7d5983259481930670599db0bce3ad8c1026bf166402ea26a16133a080c6b51",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]"
+      ],
+      "target_revision": "430M60000008028_20180424_000000000000000",
+      "target_sha256": "e7d5983259481930670599db0bce3ad8c1026bf166402ea26a16133a080c6b51"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成三十年度の東日本",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[30]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表二",
+      "revision": "430M60000008028_20180424_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "二"
+      },
+      "row_quote": "別表二の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "e7d5983259481930670599db0bce3ad8c1026bf166402ea26a16133a080c6b51",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]"
+      ],
+      "target_revision": "430M60000008028_20180424_000000000000000",
+      "target_sha256": "e7d5983259481930670599db0bce3ad8c1026bf166402ea26a16133a080c6b51"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成三十年度の東日本",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[31]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表三",
+      "revision": "430M60000008028_20180424_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+        "number": "3",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+        "physical_row": 3,
+        "printed_number": "三"
+      },
+      "row_quote": "別表三の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "e7d5983259481930670599db0bce3ad8c1026bf166402ea26a16133a080c6b51",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]"
+      ],
+      "target_revision": "430M60000008028_20180424_000000000000000",
+      "target_sha256": "e7d5983259481930670599db0bce3ad8c1026bf166402ea26a16133a080c6b51"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる平成三十年度の東日本",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "4"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[32]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表四",
+      "revision": "430M60000008028_20180424_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+        "number": "4",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]",
+        "physical_row": 4,
+        "printed_number": "四"
+      },
+      "row_quote": "別表四の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "e7d5983259481930670599db0bce3ad8c1026bf166402ea26a16133a080c6b51",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]"
+      ],
+      "target_revision": "430M60000008028_20180424_000000000000000",
+      "target_sha256": "e7d5983259481930670599db0bce3ad8c1026bf166402ea26a16133a080c6b51"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和元年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[28]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "431M60000008054_20200326_502M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+        "physical_row": 1,
+        "printed_number": "一"
+      },
+      "row_quote": "別表一の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "7eeac6414ce3e04b48a473c2b38eb3fecafb9eeaea74d8fea20c02baacee51c0",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]"
+      ],
+      "target_revision": "431M60000008054_20200326_502M60000008013",
+      "target_sha256": "7eeac6414ce3e04b48a473c2b38eb3fecafb9eeaea74d8fea20c02baacee51c0"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和元年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[29]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表二",
+      "revision": "431M60000008054_20200326_502M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "二"
+      },
+      "row_quote": "別表二の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "7eeac6414ce3e04b48a473c2b38eb3fecafb9eeaea74d8fea20c02baacee51c0",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]"
+      ],
+      "target_revision": "431M60000008054_20200326_502M60000008013",
+      "target_sha256": "7eeac6414ce3e04b48a473c2b38eb3fecafb9eeaea74d8fea20c02baacee51c0"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和元年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[30]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表三",
+      "revision": "431M60000008054_20200326_502M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+        "number": "3",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+        "physical_row": 3,
+        "printed_number": "三"
+      },
+      "row_quote": "別表三の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "7eeac6414ce3e04b48a473c2b38eb3fecafb9eeaea74d8fea20c02baacee51c0",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]"
+      ],
+      "target_revision": "431M60000008054_20200326_502M60000008013",
+      "target_sha256": "7eeac6414ce3e04b48a473c2b38eb3fecafb9eeaea74d8fea20c02baacee51c0"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和元年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "4"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[31]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表四",
+      "revision": "431M60000008054_20200326_502M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+        "number": "4",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]",
+        "physical_row": 4,
+        "printed_number": "四"
+      },
+      "row_quote": "別表四の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "7eeac6414ce3e04b48a473c2b38eb3fecafb9eeaea74d8fea20c02baacee51c0",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]"
+      ],
+      "target_revision": "431M60000008054_20200326_502M60000008013",
+      "target_sha256": "7eeac6414ce3e04b48a473c2b38eb3fecafb9eeaea74d8fea20c02baacee51c0"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和元年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "5"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表五",
+      "revision": "431M60000008054_20200326_502M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[1]/Sentence[1]",
+        "number": "5",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[5]",
+        "physical_row": 5,
+        "printed_number": "五"
+      },
+      "row_quote": "別表五の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "7eeac6414ce3e04b48a473c2b38eb3fecafb9eeaea74d8fea20c02baacee51c0",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[5]"
+      ],
+      "target_revision": "431M60000008054_20200326_502M60000008013",
+      "target_sha256": "7eeac6414ce3e04b48a473c2b38eb3fecafb9eeaea74d8fea20c02baacee51c0"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和元年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "6"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表六",
+      "revision": "431M60000008054_20200326_502M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[1]/Sentence[1]",
+        "number": "6",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[6]",
+        "physical_row": 6,
+        "printed_number": "六"
+      },
+      "row_quote": "別表六の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "7eeac6414ce3e04b48a473c2b38eb3fecafb9eeaea74d8fea20c02baacee51c0",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[6]"
+      ],
+      "target_revision": "431M60000008054_20200326_502M60000008013",
+      "target_sha256": "7eeac6414ce3e04b48a473c2b38eb3fecafb9eeaea74d8fea20c02baacee51c0"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和元年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "7"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表七",
+      "revision": "431M60000008054_20200326_502M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[1]/Sentence[1]",
+        "number": "7",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[7]",
+        "physical_row": 7,
+        "printed_number": "七"
+      },
+      "row_quote": "別表七の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "7eeac6414ce3e04b48a473c2b38eb3fecafb9eeaea74d8fea20c02baacee51c0",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[7]"
+      ],
+      "target_revision": "431M60000008054_20200326_502M60000008013",
+      "target_sha256": "7eeac6414ce3e04b48a473c2b38eb3fecafb9eeaea74d8fea20c02baacee51c0"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和元年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "8"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表八",
+      "revision": "431M60000008054_20200326_502M60000008013",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+        "number": "8",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[8]",
+        "physical_row": 8,
+        "printed_number": "八"
+      },
+      "row_quote": "別表八の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "7eeac6414ce3e04b48a473c2b38eb3fecafb9eeaea74d8fea20c02baacee51c0",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[8]"
+      ],
+      "target_revision": "431M60000008054_20200326_502M60000008013",
+      "target_sha256": "7eeac6414ce3e04b48a473c2b38eb3fecafb9eeaea74d8fea20c02baacee51c0"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和二年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[35]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "502M60000008055_20200529_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+        "physical_row": 1,
+        "printed_number": "一"
+      },
+      "row_quote": "別表一の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "6b3dae8a58035c6f7a07d728eefcec8dd6a58e27f5499d86e5f0beee2d764af5",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]"
+      ],
+      "target_revision": "502M60000008055_20200529_000000000000000",
+      "target_sha256": "6b3dae8a58035c6f7a07d728eefcec8dd6a58e27f5499d86e5f0beee2d764af5"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和二年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[36]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表二",
+      "revision": "502M60000008055_20200529_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "二"
+      },
+      "row_quote": "別表二の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "6b3dae8a58035c6f7a07d728eefcec8dd6a58e27f5499d86e5f0beee2d764af5",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]"
+      ],
+      "target_revision": "502M60000008055_20200529_000000000000000",
+      "target_sha256": "6b3dae8a58035c6f7a07d728eefcec8dd6a58e27f5499d86e5f0beee2d764af5"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和二年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[37]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表三",
+      "revision": "502M60000008055_20200529_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+        "number": "3",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+        "physical_row": 3,
+        "printed_number": "三"
+      },
+      "row_quote": "別表三の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "6b3dae8a58035c6f7a07d728eefcec8dd6a58e27f5499d86e5f0beee2d764af5",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]"
+      ],
+      "target_revision": "502M60000008055_20200529_000000000000000",
+      "target_sha256": "6b3dae8a58035c6f7a07d728eefcec8dd6a58e27f5499d86e5f0beee2d764af5"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和二年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "4"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[38]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表四",
+      "revision": "502M60000008055_20200529_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+        "number": "4",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]",
+        "physical_row": 4,
+        "printed_number": "四"
+      },
+      "row_quote": "別表四の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "6b3dae8a58035c6f7a07d728eefcec8dd6a58e27f5499d86e5f0beee2d764af5",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]"
+      ],
+      "target_revision": "502M60000008055_20200529_000000000000000",
+      "target_sha256": "6b3dae8a58035c6f7a07d728eefcec8dd6a58e27f5499d86e5f0beee2d764af5"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和三年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[40]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "503M60000008052_20210430_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+        "physical_row": 1,
+        "printed_number": "一"
+      },
+      "row_quote": "別表一の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "55d93eebca7fa74d21afe4dc6754c186904b1deb0ab575316cfd0970279d09af",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]"
+      ],
+      "target_revision": "503M60000008052_20210430_000000000000000",
+      "target_sha256": "55d93eebca7fa74d21afe4dc6754c186904b1deb0ab575316cfd0970279d09af"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和三年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[41]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表二",
+      "revision": "503M60000008052_20210430_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "二"
+      },
+      "row_quote": "別表二の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "55d93eebca7fa74d21afe4dc6754c186904b1deb0ab575316cfd0970279d09af",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]"
+      ],
+      "target_revision": "503M60000008052_20210430_000000000000000",
+      "target_sha256": "55d93eebca7fa74d21afe4dc6754c186904b1deb0ab575316cfd0970279d09af"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和三年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[42]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表三",
+      "revision": "503M60000008052_20210430_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+        "number": "3",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+        "physical_row": 3,
+        "printed_number": "三"
+      },
+      "row_quote": "別表三の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "55d93eebca7fa74d21afe4dc6754c186904b1deb0ab575316cfd0970279d09af",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]"
+      ],
+      "target_revision": "503M60000008052_20210430_000000000000000",
+      "target_sha256": "55d93eebca7fa74d21afe4dc6754c186904b1deb0ab575316cfd0970279d09af"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "試験項目の欄２４の同表試験項",
+      "group": {
+        "label_cell_rowspan": "2",
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "一"
+      },
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[2]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "503M62000000002_20250401_507M62000000001",
+      "row_quote": "別表一の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "14aa281bf3e1a307fc78bd090d5ea670a6a1c5baa8180eb19af6f04d817be4d4",
+      "span": [
+        0,
+        3
+      ],
+      "status": "row-group-label-present-cell-reference-unverified",
+      "target_paths": [],
+      "target_revision": "503M62000000002_20250401_507M62000000001",
+      "target_sha256": "14aa281bf3e1a307fc78bd090d5ea670a6a1c5baa8180eb19af6f04d817be4d4"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "試験項目の欄２３の同表試験項",
+      "group": {
+        "label_cell_rowspan": "2",
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[33]/TableColumn[1]/Sentence[1]",
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[33]",
+        "physical_row": 33,
+        "printed_number": "二"
+      },
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[2]/Sentence[1]",
+      "quote": "別表二",
+      "revision": "503M62000000002_20250401_507M62000000001",
+      "row_quote": "別表二の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "14aa281bf3e1a307fc78bd090d5ea670a6a1c5baa8180eb19af6f04d817be4d4",
+      "span": [
+        0,
+        3
+      ],
+      "status": "row-group-label-present-cell-reference-unverified",
+      "target_paths": [],
+      "target_revision": "503M62000000002_20250401_507M62000000001",
+      "target_sha256": "14aa281bf3e1a307fc78bd090d5ea670a6a1c5baa8180eb19af6f04d817be4d4"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "試験項目の欄２０の同表試験項",
+      "group": {
+        "label_cell_rowspan": "3",
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[63]/TableColumn[1]/Sentence[1]",
+        "number": "3",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[63]",
+        "physical_row": 63,
+        "printed_number": "三"
+      },
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[3]/ItemSentence[1]/Column[2]/Sentence[1]",
+      "quote": "別表三",
+      "revision": "503M62000000002_20250401_507M62000000001",
+      "row_quote": "別表三の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "14aa281bf3e1a307fc78bd090d5ea670a6a1c5baa8180eb19af6f04d817be4d4",
+      "span": [
+        0,
+        3
+      ],
+      "status": "row-group-label-present-cell-reference-unverified",
+      "target_paths": [],
+      "target_revision": "503M62000000002_20250401_507M62000000001",
+      "target_sha256": "14aa281bf3e1a307fc78bd090d5ea670a6a1c5baa8180eb19af6f04d817be4d4"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "試験項目の欄３４の同表試験項",
+      "group": {
+        "label_cell_rowspan": "3",
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[90]/TableColumn[1]/Sentence[1]",
+        "number": "4",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[90]",
+        "physical_row": 90,
+        "printed_number": "四"
+      },
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "4"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[4]/ItemSentence[1]/Column[2]/Sentence[1]",
+      "quote": "別表四",
+      "revision": "503M62000000002_20250401_507M62000000001",
+      "row_quote": "別表四の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "14aa281bf3e1a307fc78bd090d5ea670a6a1c5baa8180eb19af6f04d817be4d4",
+      "span": [
+        0,
+        3
+      ],
+      "status": "row-group-label-present-cell-reference-unverified",
+      "target_paths": [],
+      "target_revision": "503M62000000002_20250401_507M62000000001",
+      "target_sha256": "14aa281bf3e1a307fc78bd090d5ea670a6a1c5baa8180eb19af6f04d817be4d4"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "試験項目の欄６の同表試験項目",
+      "group": {
+        "label_cell_rowspan": "2",
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[127]/TableColumn[1]/Sentence[1]",
+        "number": "5",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[127]",
+        "physical_row": 127,
+        "printed_number": "五"
+      },
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "5"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/Item[5]/ItemSentence[1]/Column[2]/Sentence[1]",
+      "quote": "別表五",
+      "revision": "503M62000000002_20250401_507M62000000001",
+      "row_quote": "別表五の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "14aa281bf3e1a307fc78bd090d5ea670a6a1c5baa8180eb19af6f04d817be4d4",
+      "span": [
+        0,
+        3
+      ],
+      "status": "row-group-label-present-cell-reference-unverified",
+      "target_paths": [],
+      "target_revision": "503M62000000002_20250401_507M62000000001",
+      "target_sha256": "14aa281bf3e1a307fc78bd090d5ea670a6a1c5baa8180eb19af6f04d817be4d4"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和四年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[40]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "504M60000008035_20220428_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+        "physical_row": 1,
+        "printed_number": "一"
+      },
+      "row_quote": "別表一の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "e4e9765b9d460fe00ce4ba555a9be89f3cfcfae6bfacb44840559ac6bb60c1ec",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]"
+      ],
+      "target_revision": "504M60000008035_20220428_000000000000000",
+      "target_sha256": "e4e9765b9d460fe00ce4ba555a9be89f3cfcfae6bfacb44840559ac6bb60c1ec"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和四年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[41]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表二",
+      "revision": "504M60000008035_20220428_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "二"
+      },
+      "row_quote": "別表二の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "e4e9765b9d460fe00ce4ba555a9be89f3cfcfae6bfacb44840559ac6bb60c1ec",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]"
+      ],
+      "target_revision": "504M60000008035_20220428_000000000000000",
+      "target_sha256": "e4e9765b9d460fe00ce4ba555a9be89f3cfcfae6bfacb44840559ac6bb60c1ec"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和四年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[42]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表三",
+      "revision": "504M60000008035_20220428_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+        "number": "3",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+        "physical_row": 3,
+        "printed_number": "三"
+      },
+      "row_quote": "別表三の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "e4e9765b9d460fe00ce4ba555a9be89f3cfcfae6bfacb44840559ac6bb60c1ec",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]"
+      ],
+      "target_revision": "504M60000008035_20220428_000000000000000",
+      "target_sha256": "e4e9765b9d460fe00ce4ba555a9be89f3cfcfae6bfacb44840559ac6bb60c1ec"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和五年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[42]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "505M60000008043_20240426_506M60000008046",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+        "physical_row": 1,
+        "printed_number": "一"
+      },
+      "row_quote": "別表一の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "09825baafd9352c444e66da9652df0ebe2291250b93c73be9b5fff51190b39e0",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]"
+      ],
+      "target_revision": "505M60000008043_20240426_506M60000008046",
+      "target_sha256": "09825baafd9352c444e66da9652df0ebe2291250b93c73be9b5fff51190b39e0"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和五年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[43]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表二",
+      "revision": "505M60000008043_20240426_506M60000008046",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "二"
+      },
+      "row_quote": "別表二の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "09825baafd9352c444e66da9652df0ebe2291250b93c73be9b5fff51190b39e0",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]"
+      ],
+      "target_revision": "505M60000008043_20240426_506M60000008046",
+      "target_sha256": "09825baafd9352c444e66da9652df0ebe2291250b93c73be9b5fff51190b39e0"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和五年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[44]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表三",
+      "revision": "505M60000008043_20240426_506M60000008046",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+        "number": "3",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+        "physical_row": 3,
+        "printed_number": "三"
+      },
+      "row_quote": "別表三の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "09825baafd9352c444e66da9652df0ebe2291250b93c73be9b5fff51190b39e0",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]"
+      ],
+      "target_revision": "505M60000008043_20240426_506M60000008046",
+      "target_sha256": "09825baafd9352c444e66da9652df0ebe2291250b93c73be9b5fff51190b39e0"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和六年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[45]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "506M60000008046_20240426_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+        "physical_row": 1,
+        "printed_number": "一"
+      },
+      "row_quote": "別表一の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "daf10ee80484da60fd927f6ff7fce4b5f606f91be8d1d850c4c368339274a005",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]"
+      ],
+      "target_revision": "506M60000008046_20240426_000000000000000",
+      "target_sha256": "daf10ee80484da60fd927f6ff7fce4b5f606f91be8d1d850c4c368339274a005"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和六年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[46]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表二",
+      "revision": "506M60000008046_20240426_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "二"
+      },
+      "row_quote": "別表二の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "daf10ee80484da60fd927f6ff7fce4b5f606f91be8d1d850c4c368339274a005",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]"
+      ],
+      "target_revision": "506M60000008046_20240426_000000000000000",
+      "target_sha256": "daf10ee80484da60fd927f6ff7fce4b5f606f91be8d1d850c4c368339274a005"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和六年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[47]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表三",
+      "revision": "506M60000008046_20240426_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+        "number": "3",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+        "physical_row": 3,
+        "printed_number": "三"
+      },
+      "row_quote": "別表三の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "daf10ee80484da60fd927f6ff7fce4b5f606f91be8d1d850c4c368339274a005",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]"
+      ],
+      "target_revision": "506M60000008046_20240426_000000000000000",
+      "target_sha256": "daf10ee80484da60fd927f6ff7fce4b5f606f91be8d1d850c4c368339274a005"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和七年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[49]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "507M60000008043_20250425_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+        "physical_row": 1,
+        "printed_number": "一"
+      },
+      "row_quote": "別表一の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "c09a32d915ee7ccc673ce7d78b655f19411def380f2c773db519a62d0556fff8",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]"
+      ],
+      "target_revision": "507M60000008043_20250425_000000000000000",
+      "target_sha256": "c09a32d915ee7ccc673ce7d78b655f19411def380f2c773db519a62d0556fff8"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和七年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[50]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表二",
+      "revision": "507M60000008043_20250425_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "二"
+      },
+      "row_quote": "別表二の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "c09a32d915ee7ccc673ce7d78b655f19411def380f2c773db519a62d0556fff8",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]"
+      ],
+      "target_revision": "507M60000008043_20250425_000000000000000",
+      "target_sha256": "c09a32d915ee7ccc673ce7d78b655f19411def380f2c773db519a62d0556fff8"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和七年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[51]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表三",
+      "revision": "507M60000008043_20250425_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+        "number": "3",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+        "physical_row": 3,
+        "printed_number": "三"
+      },
+      "row_quote": "別表三の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "c09a32d915ee7ccc673ce7d78b655f19411def380f2c773db519a62d0556fff8",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]"
+      ],
+      "target_revision": "507M60000008043_20250425_000000000000000",
+      "target_sha256": "c09a32d915ee7ccc673ce7d78b655f19411def380f2c773db519a62d0556fff8"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和八年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[52]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表一",
+      "revision": "508M60000008066_20260427_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+        "number": "1",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+        "physical_row": 1,
+        "printed_number": "一"
+      },
+      "row_quote": "別表一の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "4a37dac23f0a3ab9bf3811b63cb791f988bc8b8f0428b221026a342a0903b40d",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]"
+      ],
+      "target_revision": "508M60000008066_20260427_000000000000000",
+      "target_sha256": "4a37dac23f0a3ab9bf3811b63cb791f988bc8b8f0428b221026a342a0903b40d"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和八年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[53]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表二",
+      "revision": "508M60000008066_20260427_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+        "number": "2",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+        "physical_row": 2,
+        "printed_number": "二"
+      },
+      "row_quote": "別表二の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "4a37dac23f0a3ab9bf3811b63cb791f988bc8b8f0428b221026a342a0903b40d",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]"
+      ],
+      "target_revision": "508M60000008066_20260427_000000000000000",
+      "target_sha256": "4a37dac23f0a3ab9bf3811b63cb791f988bc8b8f0428b221026a342a0903b40d"
+    },
+    {
+      "baseline_status": "unparsed-target-labels",
+      "basis": "sentence-start-local-assumption",
+      "following_characters": "に掲げる令和八年度の東日本大",
+      "kind": "table",
+      "legal_applicability": "unverified",
+      "number": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/Item[54]/ItemSentence[1]/Sentence[1]",
+      "quote": "別表三",
+      "revision": "508M60000008066_20260427_000000000000000",
+      "row": {
+        "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+        "number": "3",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+        "physical_row": 3,
+        "printed_number": "三"
+      },
+      "row_quote": "別表三の項",
+      "row_span": [
+        0,
+        5
+      ],
+      "scope": "table-row-only",
+      "source_sha256": "4a37dac23f0a3ab9bf3811b63cb791f988bc8b8f0428b221026a342a0903b40d",
+      "span": [
+        0,
+        3
+      ],
+      "status": "printed-row-match",
+      "target_paths": [
+        "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]"
+      ],
+      "target_revision": "508M60000008066_20260427_000000000000000",
+      "target_sha256": "4a37dac23f0a3ab9bf3811b63cb791f988bc8b8f0428b221026a342a0903b40d"
+    }
+  ],
+  "source_revisions": 18,
+  "status_counts": {
+    "printed-row-match": 63,
+    "printed-row-match-cited-column-unverified": 1,
+    "row-group-label-present-cell-reference-unverified": 5
+  },
+  "target_revisions": 18,
+  "target_tables": {
+    "407CO0000000192_20200607_502CO0000000176": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "leading_header_rows": 1,
+      "physical_rows": 4,
+      "rows": [
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "一"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+          "physical_row": 3,
+          "printed_number": "二"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]",
+          "physical_row": 4,
+          "printed_number": "三"
+        }
+      ],
+      "sha256": "255841997fbffd21810870caa6f661a1b9a05b6083f02fced4e54c4befd69986",
+      "status": "dense-printed-row-numbers",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表"
+    },
+    "423M60000008155_20140317_426M60000008013": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "leading_header_rows": 0,
+      "physical_rows": 5,
+      "rows": [
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+          "physical_row": 1,
+          "printed_number": "一"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "二"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+          "physical_row": 3,
+          "printed_number": "三"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+          "number": "4",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]",
+          "physical_row": 4,
+          "printed_number": "四"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[1]/Sentence[1]",
+          "number": "5",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[5]",
+          "physical_row": 5,
+          "printed_number": "五"
+        }
+      ],
+      "sha256": "07c416d01a52f999f73cdd56ec560278ec95b8bee0919c5bf90d3a673228e172",
+      "status": "dense-printed-row-numbers",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表"
+    },
+    "424M60000008036_20140317_426M60000008013": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "leading_header_rows": 0,
+      "physical_rows": 4,
+      "rows": [
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+          "physical_row": 1,
+          "printed_number": "一"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "二"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+          "physical_row": 3,
+          "printed_number": "三"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+          "number": "4",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]",
+          "physical_row": 4,
+          "printed_number": "四"
+        }
+      ],
+      "sha256": "277ad64605fc6186bdf0f85a6055c9424139d94165275eba4cb271a23efec0f0",
+      "status": "dense-printed-row-numbers",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表"
+    },
+    "425M60000008061_20140317_426M60000008013": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "leading_header_rows": 0,
+      "physical_rows": 4,
+      "rows": [
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+          "physical_row": 1,
+          "printed_number": "一"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "二"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+          "physical_row": 3,
+          "printed_number": "三"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+          "number": "4",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]",
+          "physical_row": 4,
+          "printed_number": "四"
+        }
+      ],
+      "sha256": "2258008fb2ff3d2189323371131588dbc99467988aef63a19bfc6fa886ba3b4c",
+      "status": "dense-printed-row-numbers",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表"
+    },
+    "426M60000008045_20150319_427M60000008016": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "leading_header_rows": 0,
+      "physical_rows": 3,
+      "rows": [
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+          "physical_row": 1,
+          "printed_number": "一"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "二"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+          "physical_row": 3,
+          "printed_number": "三"
+        }
+      ],
+      "sha256": "2e980f3047af3ca3b0aa345fd6e43182668104ed851c6a3d73b0d95cb87a3a1a",
+      "status": "dense-printed-row-numbers",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表（第二条）"
+    },
+    "427M60000008045_20150907_427M60000008075": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "leading_header_rows": 0,
+      "physical_rows": 2,
+      "rows": [
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+          "physical_row": 1,
+          "printed_number": "一"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "二"
+        }
+      ],
+      "sha256": "259a8497eeae7777b4e78d27e5ea100496a7bf64252725eecfd15bf920e7afbe",
+      "status": "dense-printed-row-numbers",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表"
+    },
+    "428M60000008055_20170316_429M60000008010": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "leading_header_rows": 0,
+      "physical_rows": 8,
+      "rows": [
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+          "physical_row": 1,
+          "printed_number": "一"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "二"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+          "physical_row": 3,
+          "printed_number": "三"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+          "number": "4",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]",
+          "physical_row": 4,
+          "printed_number": "四"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[1]/Sentence[1]",
+          "number": "5",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[5]",
+          "physical_row": 5,
+          "printed_number": "五"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[1]/Sentence[1]",
+          "number": "6",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[6]",
+          "physical_row": 6,
+          "printed_number": "六"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[1]/Sentence[1]",
+          "number": "7",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[7]",
+          "physical_row": 7,
+          "printed_number": "七"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+          "number": "8",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[8]",
+          "physical_row": 8,
+          "printed_number": "八"
+        }
+      ],
+      "sha256": "e2a2d995330953046c73dd6da368bae77151055ca5d5dc7d340b65720380bac7",
+      "status": "dense-printed-row-numbers",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表"
+    },
+    "429M60000008038_20170519_000000000000000": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "leading_header_rows": 0,
+      "physical_rows": 4,
+      "rows": [
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+          "physical_row": 1,
+          "printed_number": "一"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "二"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+          "physical_row": 3,
+          "printed_number": "三"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+          "number": "4",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]",
+          "physical_row": 4,
+          "printed_number": "四"
+        }
+      ],
+      "sha256": "6a165e63474378f40485609eb8fa3acfb54ff67b361e7b170aacdb92e7eeeb96",
+      "status": "dense-printed-row-numbers",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表"
+    },
+    "430M60000008028_20180424_000000000000000": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "leading_header_rows": 0,
+      "physical_rows": 4,
+      "rows": [
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+          "physical_row": 1,
+          "printed_number": "一"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "二"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+          "physical_row": 3,
+          "printed_number": "三"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+          "number": "4",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]",
+          "physical_row": 4,
+          "printed_number": "四"
+        }
+      ],
+      "sha256": "e7d5983259481930670599db0bce3ad8c1026bf166402ea26a16133a080c6b51",
+      "status": "dense-printed-row-numbers",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表"
+    },
+    "431M60000008054_20200326_502M60000008013": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "leading_header_rows": 0,
+      "physical_rows": 8,
+      "rows": [
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+          "physical_row": 1,
+          "printed_number": "一"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "二"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+          "physical_row": 3,
+          "printed_number": "三"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+          "number": "4",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]",
+          "physical_row": 4,
+          "printed_number": "四"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[1]/Sentence[1]",
+          "number": "5",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[5]",
+          "physical_row": 5,
+          "printed_number": "五"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[1]/Sentence[1]",
+          "number": "6",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[6]",
+          "physical_row": 6,
+          "printed_number": "六"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[1]/Sentence[1]",
+          "number": "7",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[7]",
+          "physical_row": 7,
+          "printed_number": "七"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+          "number": "8",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[8]",
+          "physical_row": 8,
+          "printed_number": "八"
+        }
+      ],
+      "sha256": "7eeac6414ce3e04b48a473c2b38eb3fecafb9eeaea74d8fea20c02baacee51c0",
+      "status": "dense-printed-row-numbers",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表"
+    },
+    "502M60000008055_20200529_000000000000000": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "leading_header_rows": 0,
+      "physical_rows": 4,
+      "rows": [
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+          "physical_row": 1,
+          "printed_number": "一"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "二"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+          "physical_row": 3,
+          "printed_number": "三"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+          "number": "4",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[4]",
+          "physical_row": 4,
+          "printed_number": "四"
+        }
+      ],
+      "sha256": "6b3dae8a58035c6f7a07d728eefcec8dd6a58e27f5499d86e5f0beee2d764af5",
+      "status": "dense-printed-row-numbers",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表"
+    },
+    "503M60000008052_20210430_000000000000000": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "leading_header_rows": 0,
+      "physical_rows": 3,
+      "rows": [
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+          "physical_row": 1,
+          "printed_number": "一"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "二"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+          "physical_row": 3,
+          "printed_number": "三"
+        }
+      ],
+      "sha256": "55d93eebca7fa74d21afe4dc6754c186904b1deb0ab575316cfd0970279d09af",
+      "status": "dense-printed-row-numbers",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表"
+    },
+    "503M62000000002_20250401_507M62000000001": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "physical_rows": 194,
+      "rows": [
+        {
+          "label_cell_rowspan": "2",
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "一"
+        },
+        {
+          "label_cell_rowspan": "2",
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[33]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[33]",
+          "physical_row": 33,
+          "printed_number": "二"
+        },
+        {
+          "label_cell_rowspan": "3",
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[63]/TableColumn[1]/Sentence[1]",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[63]",
+          "physical_row": 63,
+          "printed_number": "三"
+        },
+        {
+          "label_cell_rowspan": "3",
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[90]/TableColumn[1]/Sentence[1]",
+          "number": "4",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[90]",
+          "physical_row": 90,
+          "printed_number": "四"
+        },
+        {
+          "label_cell_rowspan": "2",
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[127]/TableColumn[1]/Sentence[1]",
+          "number": "5",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[127]",
+          "physical_row": 127,
+          "printed_number": "五"
+        },
+        {
+          "label_cell_rowspan": "2",
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[144]/TableColumn[1]/Sentence[1]",
+          "number": "6",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[144]",
+          "physical_row": 144,
+          "printed_number": "六"
+        },
+        {
+          "label_cell_rowspan": "2",
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[153]/TableColumn[1]/Sentence[1]",
+          "number": "7",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[153]",
+          "physical_row": 153,
+          "printed_number": "七"
+        },
+        {
+          "label_cell_rowspan": "1",
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[159]/TableColumn[1]/Sentence[1]",
+          "number": "8",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[159]",
+          "physical_row": 159,
+          "printed_number": "八"
+        },
+        {
+          "label_cell_rowspan": "2",
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[160]/TableColumn[1]/Sentence[1]",
+          "number": "9",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[160]",
+          "physical_row": 160,
+          "printed_number": "九"
+        },
+        {
+          "label_cell_rowspan": "1",
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[180]/TableColumn[1]/Sentence[1]",
+          "number": "10",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[180]",
+          "physical_row": 180,
+          "printed_number": "十"
+        }
+      ],
+      "sha256": "14aa281bf3e1a307fc78bd090d5ea670a6a1c5baa8180eb19af6f04d817be4d4",
+      "status": "merged-layout-printed-numbered-groups",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表"
+    },
+    "504M60000008035_20220428_000000000000000": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "leading_header_rows": 0,
+      "physical_rows": 3,
+      "rows": [
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+          "physical_row": 1,
+          "printed_number": "一"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "二"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+          "physical_row": 3,
+          "printed_number": "三"
+        }
+      ],
+      "sha256": "e4e9765b9d460fe00ce4ba555a9be89f3cfcfae6bfacb44840559ac6bb60c1ec",
+      "status": "dense-printed-row-numbers",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表"
+    },
+    "505M60000008043_20240426_506M60000008046": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "leading_header_rows": 0,
+      "physical_rows": 3,
+      "rows": [
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+          "physical_row": 1,
+          "printed_number": "一"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "二"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+          "physical_row": 3,
+          "printed_number": "三"
+        }
+      ],
+      "sha256": "09825baafd9352c444e66da9652df0ebe2291250b93c73be9b5fff51190b39e0",
+      "status": "dense-printed-row-numbers",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表"
+    },
+    "506M60000008046_20240426_000000000000000": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "leading_header_rows": 0,
+      "physical_rows": 3,
+      "rows": [
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+          "physical_row": 1,
+          "printed_number": "一"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "二"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+          "physical_row": 3,
+          "printed_number": "三"
+        }
+      ],
+      "sha256": "daf10ee80484da60fd927f6ff7fce4b5f606f91be8d1d850c4c368339274a005",
+      "status": "dense-printed-row-numbers",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表"
+    },
+    "507M60000008043_20250425_000000000000000": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "leading_header_rows": 0,
+      "physical_rows": 3,
+      "rows": [
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+          "physical_row": 1,
+          "printed_number": "一"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "二"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+          "physical_row": 3,
+          "printed_number": "三"
+        }
+      ],
+      "sha256": "c09a32d915ee7ccc673ce7d78b655f19411def380f2c773db519a62d0556fff8",
+      "status": "dense-printed-row-numbers",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表"
+    },
+    "508M60000008066_20260427_000000000000000": {
+      "appendix_path": "/Law[1]/LawBody[1]/AppdxTable[1]",
+      "leading_header_rows": 0,
+      "physical_rows": 3,
+      "rows": [
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[1]",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]",
+          "physical_row": 1,
+          "printed_number": "一"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[1]/Sentence[1]",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]",
+          "physical_row": 2,
+          "printed_number": "二"
+        },
+        {
+          "label_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+          "number": "3",
+          "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[3]",
+          "physical_row": 3,
+          "printed_number": "三"
+        }
+      ],
+      "sha256": "4a37dac23f0a3ab9bf3811b63cb791f988bc8b8f0428b221026a342a0903b40d",
+      "status": "dense-printed-row-numbers",
+      "table_path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]",
+      "title": "別表"
+    }
+  }
+}

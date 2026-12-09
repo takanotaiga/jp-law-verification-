@@ -1,0 +1,631 @@
+{
+  "asof": "2026-12-08",
+  "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "classification": "sequential-applicability-under-valid-matched-notice-and-event-precedence",
+  "commencement_order_index": {
+    "establishes": "order identity and promulgation only",
+    "number": "平成17年政令第200号",
+    "promulgated": "平成17年6月1日",
+    "source": {
+      "archive": "api/ndl-index/9cdfe82968dc3ab2882ffa69fdc29cbebf11a4f3736d5d9e4451168aa8765d81.json",
+      "sha256": "91f4a1e88469fc5f81d2bf6886639e951bc800541770d2d7630e8960501a42ab",
+      "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000102273"
+    },
+    "title": "日本道路公団等民営化関係法施行法の施行期日を定める政令"
+  },
+  "formal_scope": [
+    "A qualifying Article 29(1) notice comes from a company or local road corporation and is about a completed-work inspection pass for the same road and the same legally relevant work.",
+    "Passing the §27(2) interim inspection is a separate predicate and cannot stand in for passing the §27(1) completion inspection.",
+    "Historical and current proof use logical event order. The qualifying inspection pass precedes notice issuance, issuance is no later than receipt and an opening under §29(2) is no earlier than receipt. These are sequence ranks and do not impose a physical delay.",
+    "For the two Article 29 rules the recipient holds the road-administrator role and may also hold the §18(4) toll-road-administrator role; the proof requires no disjoint-role presumption.",
+    "Article 28 handles national motorways and designated segments of general national highways. The company-to-administrator Article 29(1) notice excludes those classes."
+  ],
+  "held_out_case": {
+    "action": "当該道路の供用開始",
+    "action_fragment": "当該道路の供用を開始",
+    "actor": "第2項は道路管理者、第3項は有料道路管理者",
+    "anchors": [
+      {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "に合格したときは、その旨を当該道路の道路管理者に通知しなければならない",
+        "span": [
+          51,
+          86
+        ],
+        "text": "会社等は、第二十七条第一項の規定による検査（高速自動車国道又は指定区間内の一般国道に係るものを除く。）に合格したときは、その旨を当該道路の道路管理者に通知しなければならない。"
+      },
+      {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[9]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前項の通知を受けた道路管理者",
+        "span": [
+          0,
+          14
+        ],
+        "text": "前項の通知を受けた道路管理者は、遅滞なく、当該道路の供用を開始しなければならない。"
+      },
+      {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[9]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "検査に合格した後でなければ",
+        "span": [
+          23,
+          36
+        ],
+        "text": "有料道路管理者は、第二十七条第一項の規定による検査に合格した後でなければ、当該道路の供用を開始してはならない。"
+      }
+    ],
+    "article_number": "29",
+    "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[9]",
+    "candidates": [
+      {
+        "mode": "obligation",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[9]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "当該道路の供用を開始しなければならない",
+        "span": [
+          21,
+          40
+        ],
+        "text": "前項の通知を受けた道路管理者は、遅滞なく、当該道路の供用を開始しなければならない。"
+      },
+      {
+        "mode": "prohibition",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[9]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "当該道路の供用を開始してはならない",
+        "span": [
+          37,
+          54
+        ],
+        "text": "有料道路管理者は、第二十七条第一項の規定による検査に合格した後でなければ、当該道路の供用を開始してはならない。"
+      }
+    ],
+    "class": "sequential-applicability",
+    "law_title": "道路整備特別措置法",
+    "reasoning_ja": "第2項の義務は検査合格を前提とする第1項の通知を受けた道路管理者に生じる。第3項は検査合格より前の供用開始を有料道路管理者に禁じる。同じ道路かつ両資格を備える事案を仮定しても、適法な通知を前提とする時系列では同時に作動しない。",
+    "revision": "331AC0000000007_20260723_508AC0000000065",
+    "sample_rank": "189a5a0e74ed36caa27ad60ec91396ee1118e8833212199395ee848133be4ba3",
+    "source": {
+      "bulk_member": "331AC0000000007_20260723_508AC0000000065/331AC0000000007_20260723_508AC0000000065.xml",
+      "sha256": "b382a248783c26eaf82ba26795b238d944371886e90f3022383b6c19e989d46e",
+      "url": "https://laws.e-gov.go.jp/law/331AC0000000007/20260723_508AC0000000065"
+    }
+  },
+  "held_out_sample_sha256": "da018b56d7bc3c9da2e2171a79d9cffae677db95a482c674c10de3cd7a29ab38",
+  "history": {
+    "catalogue": {
+      "sha256": "57c21e5cc5ca0c85bb4ef409239784d098e4149e1a4fea5f07ad4c08c96ffd88",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/331AC0000000007?response_format=json"
+    },
+    "editions": [
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2016-09-30",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "平成二十八年法律第十九号",
+          "archive": "api/historical-text/331AC0000000007_20160930_428AC0000000019.xml",
+          "date": "2016-09-30",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20160930_428AC0000000019",
+          "sha256": "2065877dcafe4b4039b261df3741d631625824d408e97044dd7683992d261ec3",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20160930_428AC0000000019?response_format=xml"
+        },
+        "status": "PreviousEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2017-06-02",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "平成二十九年法律第四十五号",
+          "archive": "api/historical-text/331AC0000000007_20170602_429AC0000000045.xml",
+          "date": "2017-06-02",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20170602_429AC0000000045",
+          "sha256": "6d1563f0cffa72e407c79b4711b9a6faf0e650d0fab4b6f9ebb7818e6de330ab",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20170602_429AC0000000045?response_format=xml"
+        },
+        "status": "PreviousEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2018-09-30",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "平成三十年法律第六号",
+          "archive": "api/historical-text/331AC0000000007_20180930_430AC0000000006.xml",
+          "date": "2018-09-30",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20180930_430AC0000000006",
+          "sha256": "b920bff830d7ae61ea5ced12fb55dcd12bcdc8000b56bb3d0b5a2c5136a584a4",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20180930_430AC0000000006?response_format=xml"
+        },
+        "status": "PreviousEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2020-04-01",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "平成二十九年法律第四十五号",
+          "archive": "api/historical-text/331AC0000000007_20200401_429AC0000000045.xml",
+          "date": "2020-04-01",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20200401_429AC0000000045",
+          "sha256": "bf8e480f68a5f46f296de97201f8c5017d64c7c2e6f9661c43ca3baeacc9c2e2",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20200401_429AC0000000045?response_format=xml"
+        },
+        "status": "PreviousEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2020-05-27",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "令和二年法律第三十一号",
+          "archive": "api/historical-text/331AC0000000007_20200527_502AC0000000031.xml",
+          "date": "2020-05-27",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20200527_502AC0000000031",
+          "sha256": "90c8cfaf7c81264ba86c7f3bde55fb5b6c8fe1cf08d7d2f10d6b8a7b9dc0acb8",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20200527_502AC0000000031?response_format=xml"
+        },
+        "status": "PreviousEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2020-11-25",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "令和二年法律第三十一号",
+          "archive": "api/historical-text/331AC0000000007_20201125_502AC0000000031.xml",
+          "date": "2020-11-25",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20201125_502AC0000000031",
+          "sha256": "4efbd492ce2e9492b8f836d9e6de8ac260847afb4c610b8c7bf6129ba7e27d9d",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20201125_502AC0000000031?response_format=xml"
+        },
+        "status": "PreviousEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2021-04-01",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "令和三年法律第九号",
+          "archive": "api/historical-text/331AC0000000007_20210401_503AC0000000009.xml",
+          "date": "2021-04-01",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20210401_503AC0000000009",
+          "sha256": "99be7a1cd919dc22d1417ad484636286551ba5349fdc92e9422f95bd9432e5eb",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20210401_503AC0000000009?response_format=xml"
+        },
+        "status": "PreviousEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2021-09-25",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "令和三年法律第九号",
+          "archive": "api/historical-text/331AC0000000007_20210925_503AC0000000009.xml",
+          "date": "2021-09-25",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20210925_503AC0000000009",
+          "sha256": "5f000e611b91d946d4894add145067971efc09b3ea768be388326a23f297abf5",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20210925_503AC0000000009?response_format=xml"
+        },
+        "status": "PreviousEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2022-04-01",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "令和二年法律第三十一号",
+          "archive": "api/historical-text/331AC0000000007_20220401_502AC0000000031.xml",
+          "date": "2022-04-01",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20220401_502AC0000000031",
+          "sha256": "ef9c2012889be3af889d29c753eeb8f7d1d73c0ac327796e37644a1662b77d8d",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20220401_502AC0000000031?response_format=xml"
+        },
+        "status": "PreviousEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2022-06-17",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "令和四年法律第六十八号",
+          "archive": "api/historical-text/331AC0000000007_20220617_504AC0000000068.xml",
+          "date": "2022-06-17",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20220617_504AC0000000068",
+          "sha256": "e83f238e7f3d925d92ce8f91fcda2df61ca13924c2dd7e29a5c04cf58d9a7f1f",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20220617_504AC0000000068?response_format=xml"
+        },
+        "status": "PreviousEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2023-06-07",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "令和五年法律第四十三号",
+          "archive": "api/historical-text/331AC0000000007_20230607_505AC0000000043.xml",
+          "date": "2023-06-07",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20230607_505AC0000000043",
+          "sha256": "44d08b8f6add6e3b8435550abc7b9d08c65af4d936cb732187c8551e9d60d78c",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20230607_505AC0000000043?response_format=xml"
+        },
+        "status": "PreviousEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2023-06-16",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "令和五年法律第六十三号",
+          "archive": "api/historical-text/331AC0000000007_20230616_505AC0000000063.xml",
+          "date": "2023-06-16",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20230616_505AC0000000063",
+          "sha256": "fbb1d1a1f1f16f62a1bc5aa9788f1fcb56ef54264826ed8bf5365112eeabaaa7",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20230616_505AC0000000063?response_format=xml"
+        },
+        "status": "PreviousEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2023-09-06",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "令和五年法律第四十三号",
+          "archive": "api/historical-text/331AC0000000007_20230906_505AC0000000043.xml",
+          "date": "2023-09-06",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20230906_505AC0000000043",
+          "sha256": "4cd9c52fa77362c8294c6d022b34be24f8e111448b91533bc891e782b64faea5",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20230906_505AC0000000043?response_format=xml"
+        },
+        "status": "PreviousEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2024-04-01",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "令和五年法律第六十三号",
+          "archive": "api/historical-text/331AC0000000007_20240401_505AC0000000063.xml",
+          "date": "2024-04-01",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20240401_505AC0000000063",
+          "sha256": "b04365683aab161a13dc70948ef825235b16386502482cec38102c506404198c",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20240401_505AC0000000063?response_format=xml"
+        },
+        "status": "PreviousEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2025-04-16",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "令和七年法律第二十二号",
+          "archive": "api/historical-text/331AC0000000007_20250416_507AC0000000022.xml",
+          "date": "2025-04-16",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20250416_507AC0000000022",
+          "sha256": "a888b05f741a443e2d1de77b534f86473e42ec4ac9f1ab4bc79b6322d7a37d13",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20250416_507AC0000000022?response_format=xml"
+        },
+        "status": "PreviousEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2025-06-01",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "令和四年法律第六十八号",
+          "archive": "api/historical-text/331AC0000000007_20250601_504AC0000000068.xml",
+          "date": "2025-06-01",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20250601_504AC0000000068",
+          "sha256": "61d766bee75d940c59e3c5ab70ec037c493709ef96848bc67418714943f39563",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20250601_504AC0000000068?response_format=xml"
+        },
+        "status": "PreviousEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2025-10-01",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "令和七年法律第二十二号",
+          "archive": "api/historical-text/331AC0000000007_20251001_507AC0000000022.xml",
+          "date": "2025-10-01",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20251001_507AC0000000022",
+          "sha256": "6470db7169a25585cd91cf17a462334095350ba47e859af221307c3295995858",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20251001_507AC0000000022?response_format=xml"
+        },
+        "status": "PreviousEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2026-07-23",
+        "catalogue_scheduled_date_label": null,
+        "release_channel": "law-api-v2",
+        "source": {
+          "amendment": "令和八年法律第六十五号",
+          "archive": "api/historical-text/331AC0000000007_20260723_508AC0000000065.xml",
+          "date": "2026-07-23",
+          "law_number": "昭和三十一年法律第七号",
+          "revision": "331AC0000000007_20260723_508AC0000000065",
+          "sha256": "b325a7ba8866aefe56df6dae8b1ff80f67e44f05bb665ac63cf7b58d23fcbd52",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20260723_508AC0000000065?response_format=xml"
+        },
+        "status": "CurrentEnforced"
+      },
+      {
+        "article_projection_sha256": "8bbd02ac7ab7731b4cd7d680a35e282e8ea7b0ecd52128e81953f6396fea5ed5",
+        "catalogue_date_label": "2027-01-22",
+        "catalogue_scheduled_date_label": "2027-01-22",
+        "release_channel": "official-bulk-projection",
+        "source": {
+          "bulk_member": "331AC0000000007_20270122_508AC0000000065/331AC0000000007_20270122_508AC0000000065.xml",
+          "revision": "331AC0000000007_20270122_508AC0000000065",
+          "sha256": "453234a6326b5f3f2e68ab03763913be1194d8d6a710ba82ca7b85327b02df80",
+          "url": "https://laws.e-gov.go.jp/law/331AC0000000007/20270122_508AC0000000065"
+        },
+        "status": "UnEnforced"
+      }
+    ],
+    "proof_eligibility": "The unenforced projection is a textual comparison only. Its date label is not a certification of commencement.",
+    "status_counts": {
+      "CurrentEnforced": 1,
+      "PreviousEnforced": 17,
+      "UnEnforced": 1
+    }
+  },
+  "host": {
+    "api": {
+      "amendment": "令和八年法律第六十五号",
+      "archive": "api/historical-text/331AC0000000007_20260723_508AC0000000065.xml",
+      "date": "2026-07-23",
+      "law_number": "昭和三十一年法律第七号",
+      "revision": "331AC0000000007_20260723_508AC0000000065",
+      "sha256": "b325a7ba8866aefe56df6dae8b1ff80f67e44f05bb665ac63cf7b58d23fcbd52",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/331AC0000000007_20260723_508AC0000000065?response_format=xml"
+    },
+    "articles": {
+      "18": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[9]",
+        "sentence_rows": {
+          "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "道路管理者（都道府県道又は市町村道の道路管理者に限る。以下この条において同じ。）は、道路の新設又は改築に要する費用の全部又は一部が償還を要するものであり、かつ、高速道路以外の道路にあつては当該道路の通行者又は利用者がその通行又は利用により著しく利益を受けるものである場合に限り、条例で定めるところにより、当該道路を新設し、又は改築して、料金を徴収することができる。",
+          "Paragraph[2]/Item[1]/ItemSentence[1]/Sentence[1]": "路線名及び工事の区間",
+          "Paragraph[2]/Item[2]/ItemSentence[1]/Sentence[1]": "工事方法及び工事予算",
+          "Paragraph[2]/Item[3]/ItemSentence[1]/Sentence[1]": "工事の着手及び完成の予定年月日",
+          "Paragraph[2]/Item[4]/ItemSentence[1]/Sentence[1]": "収支予算の明細",
+          "Paragraph[2]/Item[5]/ItemSentence[1]/Sentence[1]": "料金",
+          "Paragraph[2]/Item[6]/ItemSentence[1]/Sentence[1]": "料金の徴収期間",
+          "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "道路管理者は、前項の条例を制定したときは、遅滞なく、次に掲げる事項を記載した書類及び設計図その他国土交通省令で定める書面を添えて、その旨を国土交通大臣に届け出なければならない。",
+          "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "道路管理者は、前項の規定による届出に係る事項について変更があつたときは、遅滞なく、変更に係る事項を記載した書類及び必要な書面を添えて、その旨を国土交通大臣に届け出なければならない。",
+          "Paragraph[4]/ParagraphSentence[1]/Sentence[1]": "国土交通大臣は、市町村（指定市を除く。）である有料道路管理者（第一項の規定により道路を新設し、又は改築して、料金を徴収する道路管理者をいう。以下同じ。）から第二項の規定による届出を受けたときは、当該届出に係る道路の路線名及び工事の区間並びに工事方法を当該道路の存する区域を管轄する都道府県知事に通知しなければならない。",
+          "Paragraph[4]/ParagraphSentence[1]/Sentence[2]": "前項の規定による道路の路線名、工事の区間又は工事方法の変更に係る届出を受けたときも、同様とする。"
+        }
+      },
+      "2": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]",
+        "sentence_rows": {
+          "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "この法律において「道路」とは、道路法（昭和二十七年法律第百八十号）第二条第一項に規定する道路をいう。",
+          "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "この法律において「高速道路」とは、高速道路株式会社法（平成十六年法律第九十九号）第二条第二項に規定する高速道路をいう。",
+          "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "この法律において「道路管理者」とは、高速自動車国道にあつては国土交通大臣、その他の道路にあつては道路法第十八条第一項に規定する道路管理者をいう。",
+          "Paragraph[4]/ParagraphSentence[1]/Sentence[1]": "この法律において「会社」とは、東日本高速道路株式会社、首都高速道路株式会社、中日本高速道路株式会社、西日本高速道路株式会社、阪神高速道路株式会社又は本州四国連絡高速道路株式会社をいう。",
+          "Paragraph[5]/ParagraphSentence[1]/Sentence[1]": "この法律において「料金」とは、会社、地方道路公社又は道路管理者が道路の通行又は利用について徴収する料金をいう。",
+          "Paragraph[6]/ParagraphSentence[1]/Sentence[1]": "この法律において「会社等」とは、会社又は地方道路公社をいう。",
+          "Paragraph[7]/ParagraphSentence[1]/Sentence[1]": "この法律において「機構等」とは、独立行政法人日本高速道路保有・債務返済機構（以下「機構」という。）又は地方道路公社をいう。"
+        }
+      },
+      "27": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[7]",
+        "sentence_rows": {
+          "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "会社等又は有料道路管理者は、第三条第一項、第十条第一項若しくは第十二条第一項の規定による許可を受けた道路又は第十八条第二項の規定による届出に係る道路の新設又は改築に関する工事が完了した場合には、国土交通省令で定めるところにより、国土交通大臣（地方道路公社の行う工事のうち指定市の市道以外の市町村道（指定都市高速道路を除く。）に係るもの又は市町村（指定市を除く。）である有料道路管理者の行う工事にあつては、都道府県知事）の検査を受けなければならない。",
+          "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "前項に規定する工事の検査は、国土交通省令で定めるところにより、同項に規定する工事の途中においても、行うことができる。",
+          "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "国土交通大臣又は都道府県知事は、前二項の規定による検査の結果当該道路の構造が第三条第一項の許可、第十条第一項の許可又は第十二条第一項の許可を受けた工事方法に適合しないと認めるときは、それぞれ会社等に対し、当該道路の構造が当該許可を受けた工事方法に適合することとなるように工事方法の変更その他必要な措置をとるべきことを命ずることができる。",
+          "Paragraph[4]/ParagraphSentence[1]/Sentence[1]": "国土交通大臣又は都道府県知事は、第一項又は第二項の規定による検査の結果当該道路の構造が第十八条第二項の規定による届出に係る同項第二号の工事方法に適合しないと認めるときは、当該道路の有料道路管理者に対して、当該道路の構造が当該届出に係る工事方法に適合することとなるように工事方法の変更その他必要な措置をとるべき旨の要求（都道府県知事にあつては、勧告）をすることができる。",
+          "Paragraph[5]/ParagraphSentence[1]/Sentence[1]": "有料道路管理者は、国土交通大臣から前項の規定による要求を受けたときは、工事方法の変更その他必要な措置をとらなければならない。",
+          "Paragraph[6]/ParagraphSentence[1]/Sentence[1]": "都道府県知事は、第一項又は第二項の規定に基づき検査をしたときはその結果を、第三項又は第四項の規定に基づき必要な措置をとるべきことを命じ、又はその旨の勧告をしたときはその内容及びこれらに従つて地方道路公社又は有料道路管理者がとつた措置を国土交通大臣に報告しなければならない。"
+        }
+      },
+      "28": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[8]",
+        "sentence_rows": {
+          "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "国土交通大臣は、高速自動車国道又は指定区間内の一般国道について前条第一項の規定による検査をし、これを合格としたときは、遅滞なく、当該高速自動車国道又は指定区間内の一般国道の供用を開始しなければならない。"
+        }
+      },
+      "29": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[9]",
+        "sentence_rows": {
+          "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "会社等は、第二十七条第一項の規定による検査（高速自動車国道又は指定区間内の一般国道に係るものを除く。）に合格したときは、その旨を当該道路の道路管理者に通知しなければならない。",
+          "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "前項の通知を受けた道路管理者は、遅滞なく、当該道路の供用を開始しなければならない。",
+          "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "有料道路管理者は、第二十七条第一項の規定による検査に合格した後でなければ、当該道路の供用を開始してはならない。"
+        }
+      }
+    },
+    "indexed_source": {
+      "kind": "bulk",
+      "locator": "331AC0000000007_20260723_508AC0000000065/331AC0000000007_20260723_508AC0000000065.xml",
+      "sha256": "b382a248783c26eaf82ba26795b238d944371886e90f3022383b6c19e989d46e"
+    }
+  },
+  "ministry_rule": {
+    "api": {
+      "amendment": "令和七年国土交通省令第百三号",
+      "archive": "api/historical-text/331M50004000018_20251109_507M60000800103.xml",
+      "date": "2025-11-09",
+      "law_number": "昭和三十一年建設省令第十八号",
+      "revision": "331M50004000018_20251109_507M60000800103",
+      "sha256": "f7136839bcba1e23ba29827ad78a6067db5a0965459fd52c57a434ff03830914",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/331M50004000018_20251109_507M60000800103?response_format=xml"
+    },
+    "articles": {
+      "16": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[18]",
+        "sentence_rows": {
+          "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "法第二十七条第一項に規定する工事の検査は、当該道路の構造及び施工方法について受けなければならない。",
+          "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "会社等又は有料道路管理者は、工事が完了した場合においては、遅滞なく、法第二十七条第一項に規定する工事の検査を申請しなければならない。",
+          "Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]": "法第三条第一項の許可を受けた高速道路の新設若しくは改築に関する工事又は法第十二条第一項の許可を受けた指定都市高速道路の新設若しくは改築に関する工事",
+          "Paragraph[3]/Item[2]/ItemSentence[1]/Sentence[1]": "法第十条第一項の許可を受けた道路の新設若しくは改築に関する工事又は法第十八条第二項の規定による届出に係る道路の新設若しくは改築に関する工事のうち、その施工に高度の技術を要するものその他都道府県若しくは指定市である道路管理者の行う工事又は地方道路公社の行う工事のうち一般国道、都道府県道若しくは指定市の市道（指定都市高速道路を除く。）に係るものにあつては地方整備局長又は北海道開発局長が、その他の道路に係るものにあつては都道府県知事が特に必要があると認めるもの",
+          "Paragraph[3]/ParagraphSentence[1]/Sentence[1]": "法第二十七条第二項の規定による検査は、次に掲げる工事の施工方法及び当該道路の構造について行うことができる。"
+        }
+      }
+    },
+    "indexed_source": {
+      "kind": "bulk",
+      "locator": "331M50004000018_20251109_507M60000800103/331M50004000018_20251109_507M60000800103.xml",
+      "sha256": "55f65a5aa7f19f2aa4c636081f58db43f065b8e63819e438a09d87272ab36a60"
+    }
+  },
+  "operative_chain": {
+    "company_definition": "この法律において「会社」とは、東日本高速道路株式会社、首都高速道路株式会社、中日本高速道路株式会社、西日本高速道路株式会社、阪神高速道路株式会社又は本州四国連絡高速道路株式会社をいう。",
+    "company_inspection_result_notice": "会社等は、第二十七条第一項の規定による検査（高速自動車国道又は指定区間内の一般国道に係るものを除く。）に合格したときは、その旨を当該道路の道路管理者に通知しなければならない。",
+    "company_or_public_corporation": "この法律において「会社等」とは、会社又は地方道路公社をいう。",
+    "completed_work_inspection": "会社等又は有料道路管理者は、第三条第一項、第十条第一項若しくは第十二条第一項の規定による許可を受けた道路又は第十八条第二項の規定による届出に係る道路の新設又は改築に関する工事が完了した場合には、国土交通省令で定めるところにより、国土交通大臣（地方道路公社の行う工事のうち指定市の市道以外の市町村道（指定都市高速道路を除く。）に係るもの又は市町村（指定市を除く。）である有料道路管理者の行う工事にあつては、都道府県知事）の検査を受けなければならない。",
+    "interim_work_inspection": "前項に規定する工事の検査は、国土交通省令で定めるところにより、同項に規定する工事の途中においても、行うことができる。",
+    "ministry_inspection_application": "会社等又は有料道路管理者は、工事が完了した場合においては、遅滞なく、法第二十七条第一項に規定する工事の検査を申請しなければならない。",
+    "ministry_interim_inspection": "法第二十七条第二項の規定による検査は、次に掲げる工事の施工方法及び当該道路の構造について行うことができる。",
+    "municipal_or_prefectural_construction_notice": "道路管理者は、前項の条例を制定したときは、遅滞なく、次に掲げる事項を記載した書類及び設計図その他国土交通省令で定める書面を添えて、その旨を国土交通大臣に届け出なければならない。",
+    "municipal_or_prefectural_road": "道路管理者（都道府県道又は市町村道の道路管理者に限る。以下この条において同じ。）は、道路の新設又は改築に要する費用の全部又は一部が償還を要するものであり、かつ、高速道路以外の道路にあつては当該道路の通行者又は利用者がその通行又は利用により著しく利益を受けるものである場合に限り、条例で定めるところにより、当該道路を新設し、又は改築して、料金を徴収することができる。",
+    "national_road_opening": "国土交通大臣は、高速自動車国道又は指定区間内の一般国道について前条第一項の規定による検査をし、これを合格としたときは、遅滞なく、当該高速自動車国道又は指定区間内の一般国道の供用を開始しなければならない。",
+    "notice_receipt_opening_duty": "前項の通知を受けた道路管理者は、遅滞なく、当該道路の供用を開始しなければならない。",
+    "road_act_administrator": "第十二条、第十三条第一項若しくは第三項、第十五条、第十六条又は前条第一項から第三項までの規定によつて道路を管理する者（指定区間内の国道にあつては国土交通大臣、指定区間外の国道にあつては都道府県。以下「道路管理者」という。）は、路線が指定され、又は路線の認定若しくは変更が公示された場合においては、遅滞なく、道路の区域を決定して、国土交通省令で定めるところにより、これを公示し、かつ、これを表示した図面を関係地方整備局若しくは北海道開発局又は関係都道府県若しくは市町村の事務所（以下「道路管理者の事務所」という。）において一般の縦覧に供しなければならない。",
+    "road_act_public_opening_announcement": "道路管理者は、道路の供用を開始し、又は廃止しようとする場合においては、国土交通省令で定めるところにより、その旨を公示し、かつ、これを表示した図面を道路管理者の事務所において一般の縦覧に供しなければならない。",
+    "road_administrator_definition": "この法律において「道路管理者」とは、高速自動車国道にあつては国土交通大臣、その他の道路にあつては道路法第十八条第一項に規定する道路管理者をいう。",
+    "toll_opening_bar": "有料道路管理者は、第二十七条第一項の規定による検査に合格した後でなければ、当該道路の供用を開始してはならない。",
+    "toll_road_administrator": "国土交通大臣は、市町村（指定市を除く。）である有料道路管理者（第一項の規定により道路を新設し、又は改築して、料金を徴収する道路管理者をいう。以下同じ。）から第二項の規定による届出を受けたときは、当該届出に係る道路の路線名及び工事の区間並びに工事方法を当該道路の存する区域を管轄する都道府県知事に通知しなければならない。"
+  },
+  "published_law": {
+    "1956-original": {
+      "anchors": {
+        "CA00086": "第十五条　公団又は道路管理者は、第三条第一項又は第八条第一項の許可を受けた道路の新設又は改築に関する工事の途中において、建設省令で定めるところにより、公団又は都道府県若しくは指定市である道路管理者にあつては建設大臣、市町村（指定市を除く。）である道路管理者にあつては都道府県知事の検査を受けなければならない。工事が完了したときも、同様とする。",
+        "CA00089": "第十六条　公団は、前条第一項後段の規定による検査に合格したときは、その旨を当該道路の道路管理者に通知しなければならない。",
+        "CA00090": "２　前項の通知を受けた道路管理者は、遅滞なく、当該道路の供用を開始しなければならない。",
+        "CA00091": "３　第八条第一項の許可を受けた道路管理者は、前条第一項後段の規定による検査に合格した後でなければ、当該道路の供用を開始してはならない。"
+      },
+      "source": {
+        "archive": "ndl/house-enactments/6fc1b0042f29546e7e3f64490bf25d8cbfdcb233fd17f48d17f1b25acfbda3eb.html",
+        "bytes": 38920,
+        "page_title": "法律第七号（昭三一・三・一四）",
+        "sha256": "2ab15da1bb66dde3334161189a4065eeb2d3a04fe9cada572b3c3be48ae15c5a",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02419560314007.htm"
+      }
+    },
+    "2004-commencement-act": {
+      "anchors": {
+        "DA00334": "第一条　この法律は、平成十八年三月三十一日までの間において政令で定める日から施行する。ただし、第一章、第二章第一節から第三節まで、第二十四条及び第三十六条の規定は、公布の日から施行する。"
+      },
+      "source": {
+        "archive": "ndl/house-enactments/144de4822eca035c5af8693ade1bc602da6dcadc7967225c484ce4ea7fa4f5d6.html",
+        "bytes": 82709,
+        "page_title": "日本道路公団等民営化関係法施行法",
+        "sha256": "d688fc3947856bdd30abf9926dae5d6a751f5463e8102f44eb9019d1ef5755f2",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040609102.htm"
+      }
+    },
+    "2004-recast": {
+      "anchors": {
+        "CA00163": "第十六条の見出し中「有料」を「指定区間外」に改め、同条第一項中「公団等は、第十五条第一項」を「会社等は、第二十七条第一項」に改め、同条第三項中「道路管理者」を「有料道路管理者」に、「第十五条第一項」を「第二十七条第一項」に改め、同条第四項を削り、同条を第二十九条とする。",
+        "CA00164": "第十五条の二の見出し中「有料の高速自動車国道」を「高速自動車国道等」に改め、同条中「高速自動車国道」の下に「又は指定区間内の一般国道」を加え、同条を第二十八条とする。",
+        "CA00166": "会社等又は有料道路管理者は、この法律の規定による許可を受けた道路の新設又は改築に関する工事が完了した場合には、国土交通省令で定めるところにより、国土交通大臣（地方道路公社の行う工事のうち指定市の市道以外の市町村道（指定都市高速道路を除く。）に係るもの又は市町村（指定市を除く。）である有料道路管理者の行う工事にあつては、都道府県知事）の検査を受けなければならない。",
+        "CA00167": "２　前項に規定する工事の検査は、国土交通省令で定めるところにより、同項に規定する工事の途中においても、行うことができる。",
+        "CA00168": "第十五条第三項中「第二条の三の認可、第七条の三第一項の認可若しくは本州四国連絡橋公団法第三十一条第一項の認可又は」を削り、「第七条の十二第一項の許可若しくは第七条の十四第一項」を「第十条第一項の許可又は第十二条第一項」に、「公団等」を「会社等」に、「認可又は許可」を「許可」に改め、同条第四項中「第八条第一項」を「第十八条第一項」に、「道路管理者」を「有料道路管理者」に改め、同条第五項及び第六項中「道路管理者」を「有料道路管理者」に改め、同条を第二十七条とする。",
+        "DA00443": "この法律は、日本道路公団等民営化関係法施行法（平成十六年法律第百二号）の施行の日から施行する。"
+      },
+      "source": {
+        "archive": "ndl/house-enactments/e6d7284db2ba4b686d4664ae97d521673c0b3902b79747bba25fe7358cb7d07a.html",
+        "bytes": 102847,
+        "page_title": "日本道路公団等の民営化に伴う道路関係法律の整備等に関する法律",
+        "sha256": "6e030bc38f2254de5023025566e9f3a9e7d99a7c2afd9ad4c78dee8a3727af2a",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040609101.htm"
+      }
+    },
+    "2026-amending-act": {
+      "anchors": {
+        "CA00153": "第三条　道路整備特別措置法（昭和三十一年法律第七号）の一部を次のように改正する。",
+        "CA00154": "第八条第一項第十四号中「第三十二条第五項」を「第三十二条第六項」に改め、同条第五項中「第三十二条第四項」を「第三十二条第五項」に改める。",
+        "CA00155": "第九条第一項第五号の次に次の一号を加える。",
+        "CA00156": "五の二　道路法第二十条の三の規定により占用物件等維持修繕協定を締結すること。",
+        "CA00157": "第九条第一項第七号の二中「連絡調整」の下に「又は道路占用者との連携による道路の路面下の点検の実施に関する協議」を加え、同項に次の一号を加える。",
+        "CA00158": "十五　下水道法（昭和三十三年法律第七十九号）第四条第六項又は第二十五条の二十三第七項の規定により協議すること。",
+        "CA00159": "第九条第十一項中「同項第三号」の下に「、第五号の二」を加え、「又は第十三号」を「、第十三号又は第十五号」に改める。",
+        "CA00160": "第十七条第一項第二号の次に次の一号を加える。",
+        "CA00161": "二の二　道路法第二十条の三の規定により占用物件等維持修繕協定を締結すること。",
+        "CA00162": "第十七条第一項第七号の二中「連絡調整」の下に「又は道路占用者との連携による道路の路面下の点検の実施に関する協議」を加え、同項第九号中「第三十二条第五項」を「第三十二条第六項」に改め、同項に次の一号を加える。",
+        "CA00163": "四十　下水道法第四条第六項又は第二十五条の二十三第七項の規定により協議すること。",
+        "CA00164": "第三十条第一項第三号及び第三十一条第一項第一号中「連絡調整」の下に「又は道路占用者との連携による道路の路面下の点検の実施に関する協議」を加える。",
+        "DA00167": "第一条　この法律は、公布の日から起算して六月を超えない範囲内において政令で定める日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。",
+        "DA00168": "一　附則第四条の規定　公布の日",
+        "DA00169": "二　第一条中下水道法第十四条の次に一条を加える改正規定及び同法第十六条の改正規定並びに次条の規定　公布の日から起算して三月を超えない範囲内において政令で定める日"
+      },
+      "source": {
+        "archive": "ndl/house-enactments/95985fd5a8e169c1b33ccf18fe5a57ade0eb43bd6543f80917f2af7f21e5a9d3.html",
+        "bytes": 40569,
+        "page_title": "下水道法等の一部を改正する法律",
+        "sha256": "31ec36426ad160267623410862c15cfa023d5b6d3c6c6b9cdb98e3997c9156c4",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260723065.htm"
+      }
+    }
+  },
+  "road_act": {
+    "api": {
+      "amendment": "令和八年法律第六十五号",
+      "archive": "api/historical-text/327AC1000000180_20260723_508AC0000000065.xml",
+      "date": "2026-07-23",
+      "law_number": "昭和二十七年法律第百八十号",
+      "revision": "327AC1000000180_20260723_508AC0000000065",
+      "sha256": "24cf019f5adeec9c7bee868f35f4754d4640b89f165967e7c71f908e69d7305c",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/327AC1000000180_20260723_508AC0000000065?response_format=xml"
+    },
+    "articles": {
+      "18": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[7]",
+        "sentence_rows": {
+          "Paragraph[1]/ParagraphSentence[1]/Sentence[1]": "第十二条、第十三条第一項若しくは第三項、第十五条、第十六条又は前条第一項から第三項までの規定によつて道路を管理する者（指定区間内の国道にあつては国土交通大臣、指定区間外の国道にあつては都道府県。以下「道路管理者」という。）は、路線が指定され、又は路線の認定若しくは変更が公示された場合においては、遅滞なく、道路の区域を決定して、国土交通省令で定めるところにより、これを公示し、かつ、これを表示した図面を関係地方整備局若しくは北海道開発局又は関係都道府県若しくは市町村の事務所（以下「道路管理者の事務所」という。）において一般の縦覧に供しなければならない。",
+          "Paragraph[1]/ParagraphSentence[1]/Sentence[2]": "道路の区域を変更した場合においても、同様とする。",
+          "Paragraph[2]/ParagraphSentence[1]/Sentence[1]": "道路管理者は、道路の供用を開始し、又は廃止しようとする場合においては、国土交通省令で定めるところにより、その旨を公示し、かつ、これを表示した図面を道路管理者の事務所において一般の縦覧に供しなければならない。",
+          "Paragraph[2]/ParagraphSentence[1]/Sentence[2]": "ただし、既存の道路について、その路線と重複して路線が指定され、認定され、又は変更された場合においては、その重複する道路の部分については、既に供用の開始があつたものとみなし、供用開始の公示をすることを要しない。"
+        }
+      }
+    },
+    "indexed_source": {
+      "kind": "bulk",
+      "locator": "327AC1000000180_20260723_508AC0000000065/327AC1000000180_20260723_508AC0000000065.xml",
+      "sha256": "56ea1c64c4057c6d4f46ec4ae45978a23298a2b92c7aab0bfc022e5c02c2c1fc"
+    }
+  },
+  "source_manifest_sha256": "82b8171e092f88cbddf70712d6e92528377dedec9b5cd67a756a522730a866dc",
+  "unresolved": [
+    "The audit makes no finding that one real project qualifies simultaneously under the permit route and the Article 18(2) municipal/prefectural route.",
+    "Without delay is an unencoded timeliness condition. A lower event bound is only a necessary condition.",
+    "The §18(2) notification about the work and the Road Act §18(2) public opening announcement are distinct from the §29(1) notification about the completion inspection.",
+    "The NDL index identifies Order No. 200 of 2005. The exact effective day specified in its text is outside this replay. The 1956 and 2004 publications establish historical lineage, and full comparable e-Gov edition coverage starts September 2016.",
+    "A reported eligibility event at the same timestamp as inspection is not sufficient chronology data. Prior-inspection ordering and source scope must be established for a real project."
+  ]
+}

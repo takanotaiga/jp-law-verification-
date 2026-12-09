@@ -82,15 +82,14 @@ def iter_source_witnesses(root, expected, cache, extractor, workers):
             yield revision, checksum, *future.result()
 
 
-def target_edition(db, root, indexed, revision):
+def target_edition(db, indexed, revision, archive):
     if revision in indexed:
         nodes = db.execute("SELECT path,parent,scope,kind,num,title,deleted,hidden,quoted,article,paragraph "
                            "FROM node WHERE revision=?", (revision,))
         return Edition(nodes), indexed[revision]
-    body = read_history_body(root, revision)
-    if body is None:
+    if archive is None:
         return None, None
-    path, raw = body
+    path, raw = archive
     header, nodes, _ = parse(raw, revision, "api", str(path), {})
     return Edition(row[1:] for row in nodes), header[10]
 
@@ -108,7 +107,36 @@ def target_result(revision, address, projected, checksum):
     return {"revision": revision, "source_sha256": checksum, "paths": paths, "status": state}
 
 
-def evaluate(db, root, manifests, *, source_cache=None, source_workers=1, target_checksums=None, metrics=None, progress=None):
+def target_observations(db, root, indexed, revision, addresses, cache, projector):
+    archive = None if revision in indexed else read_history_body(root, revision)
+    if cache is None or (revision not in indexed and archive is None):
+        edition, checksum = target_edition(db, indexed, revision, archive)
+        return {address: target_result(revision, address, edition, checksum) for address in addresses}, checksum, False
+
+    checksum = indexed[revision] if revision in indexed else sha256(archive[1]).hexdigest()
+    context = {"projection": projector, "source_sha256": checksum, "addresses": sorted(map(list, addresses))}
+    receipt = cache / f"{revision}.json"
+    if receipt.is_file():
+        try:
+            saved = json.loads(receipt.read_bytes())
+            results = saved["observations"]
+            if (saved["context"] == context and len(results) == len(addresses)
+                    and sha256(json_bytes(results)).hexdigest() == saved["observations_sha256"]):
+                return dict(zip(sorted(addresses), results, strict=True)), checksum, True
+        except (OSError, ValueError, KeyError, TypeError):
+            pass
+
+    edition, projected_hash = target_edition(db, indexed, revision, archive)
+    if projected_hash != checksum:
+        raise ValueError(f"Target projection hash differs: {revision}")
+    results = [target_result(revision, address, edition, checksum) for address in sorted(addresses)]
+    write_atomic(receipt, json_bytes({"context": context, "observations": results,
+                                     "observations_sha256": sha256(json_bytes(results)).hexdigest()}))
+    return dict(zip(sorted(addresses), results, strict=True)), checksum, False
+
+
+def evaluate(db, root, manifests, *, source_cache=None, source_workers=1, target_cache=None,
+             target_checksums=None, metrics=None, progress=None):
     numbers = defaultdict(set)
     for law, number in db.execute("SELECT DISTINCT law,number FROM revision WHERE number<>''"):
         numbers[normalized_law_number(number)].add(law)
@@ -134,11 +162,13 @@ def evaluate(db, root, manifests, *, source_cache=None, source_workers=1, target
         candidates = date_candidates(catalog, day)["latest_dated_candidates"]
         return candidates, cessation_at(catalog, day, candidates)
 
-    extractor = None
-    if source_cache:
-        inputs = [MAIN_SCOPE, getsource(source_witnesses), *(digest(Path(__file__).with_name(module))
-                  for module in ("cite.py", "history_text.py", "index.py", "source.py"))]
-        extractor = sha256(json_bytes(inputs)).hexdigest()
+    dependencies = [digest(Path(__file__).with_name(module)) for module in ("cite.py", "history_text.py", "index.py", "source.py")]
+    extractor = sha256(json_bytes([MAIN_SCOPE, getsource(source_witnesses), *dependencies])).hexdigest() if source_cache else None
+    projector = None
+    if target_cache:
+        index_context = [list(row) for row in db.execute("SELECT key,value FROM run_metadata ORDER BY key")]
+        inputs = [getsource(target_edition), getsource(target_result), getsource(target_observations), index_context, *dependencies]
+        projector = sha256(json_bytes(inputs)).hexdigest()
     rows, pending, reused = [], defaultdict(list), 0
     projections = iter_source_witnesses(root, expected, source_cache, extractor, source_workers)
     for position, (revision, checksum, witnesses, reused_source) in enumerate(projections, 1):
@@ -181,20 +211,26 @@ def evaluate(db, root, manifests, *, source_cache=None, source_workers=1, target
                 pending[candidate].append((len(rows) - 1, column))
         if progress and (position % 64 == 0 or position == len(expected)):
             progress(f"Source revisions: {position}/{len(expected)}, {reused} resumed, {len(rows)} references")
-    projected_editions = 0
+    projected_editions, resumed_targets = 0, 0
     for position, (candidate, requests) in enumerate(sorted(pending.items()), 1):
-        edition, checksum = target_edition(db, root, indexed, candidate) if candidate in available else (None, None)
+        addresses = {tuple(rows[row_index]["address"]) for row_index, _ in requests}
+        if candidate in available:
+            observations, checksum, resumed = target_observations(db, root, indexed, candidate, addresses, target_cache, projector)
+            resumed_targets += int(resumed)
+        else:
+            observations = {address: target_result(candidate, address, None, None) for address in addresses}
+            checksum = None
         if target_checksums is not None and candidate in target_checksums and checksum != target_checksums[candidate]:
             raise ValueError(f"Missing or changed target listed in pinned manifest: {candidate}")
-        projected_editions += int(edition is not None)
+        projected_editions += int(checksum is not None)
         for row_index, column in requests:
             row = rows[row_index]
-            row["targets"][column] = target_result(candidate, row["address"], edition, checksum)
+            row["targets"][column] = observations[tuple(row["address"])]
         if progress and (position % 256 == 0 or position == len(pending)):
-            progress(f"Candidate editions: {position}/{len(pending)}, {projected_editions} projected")
+            progress(f"Candidate editions: {position}/{len(pending)}, {projected_editions} projected, {resumed_targets} resumed")
     if metrics is not None:
         metrics.update(source_revisions=len(expected), source_cache_hits=reused, candidate_editions=len(pending),
-                       candidate_editions_projected=projected_editions,
+                       candidate_editions_projected=projected_editions, candidate_cache_hits=resumed_targets,
                        citation_edition_pairs=sum(len(requests) for requests in pending.values()))
     return {"revisions": len(expected), "statuses": dict(Counter(row["status"] for row in rows)),
             "edition_results": dict(Counter(target["status"] for row in rows for target in row["targets"])),
@@ -247,14 +283,18 @@ def main():
     parser.add_argument("--source-cache", type=Path, help="Resume completed source XML work from this directory")
     parser.add_argument("--source-workers", type=int, choices=range(1, 5), default=1,
                         help="Parse archived source XML with up to four processes")
+    parser.add_argument("--target-cache", type=Path, help="Resume checked addresses from completed target editions")
     parser.add_argument("--target-manifest", type=Path, action="append",
                         help="Use only these archived candidate bodies, in addition to the baseline index")
     parser.add_argument("--baseline", type=Path, help="Compare with an earlier report of the same citation set")
     args = parser.parse_args()
+    if args.source_cache and args.target_cache and args.source_cache.resolve() == args.target_cache.resolve():
+        parser.error("Use distinct paths for source and target checkpoints")
     pinned = manifest_checksums(args.target_manifest) if args.target_manifest is not None else None
     with sqlite3.connect(args.db.resolve().as_uri() + "?mode=ro", uri=True) as db:
         db.execute("BEGIN")
         report = evaluate(db, args.data, args.manifest, source_cache=args.source_cache, source_workers=args.source_workers,
+                          target_cache=args.target_cache,
                           target_checksums=pinned,
                           progress=lambda message: print(message, flush=True))
     if args.baseline:

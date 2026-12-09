@@ -1,0 +1,22 @@
+{
+  "candidate_editions": 427,
+  "candidate_editions_with_bodies": 269,
+  "cold_cache_seconds": 51.536,
+  "live_availability_changes": {
+    "body-unavailable -> address-present": 45,
+    "body-unavailable -> main-provision-unavailable": 1
+  },
+  "live_warm_seconds": 4.479,
+  "references": 418,
+  "scope": "Selected historical citation workload on Cloud Linux during concurrent analysis and acquisition. Runs using the original set of bodies agree exactly. No isolated performance estimate.",
+  "selection": "Every 103rd sorted source revision in the 1,238 newly acquired bodies, starting at index zero.",
+  "source_manifest": "evidence/history-target-cache-sample-source-bodies.json",
+  "source_manifest_sha256": "34f26cf17225d3398a539c7d1a88c83014d20c62b017e42988e039f1644a6c3e",
+  "source_revisions": 13,
+  "stable_report_sha256": "26b2d2a9cb8738e8a5ae6f8d8387b21e210e092d01e57277f677667fbfbd425d",
+  "target_manifest": "evidence/history-target-cache-sample-target-bodies.json",
+  "target_manifest_sha256": "1541470c35c7958c6cafe27f5ccc59d792448fda34527f710e9debcc8ab3ec35",
+  "uncached_seconds": 54.468,
+  "warm_pinned_candidates_reused": 269,
+  "warm_pinned_seconds": 3.295
+}
