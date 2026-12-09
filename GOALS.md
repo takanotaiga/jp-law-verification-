@@ -799,3 +799,13 @@ Lean 4で、指定と個別事務の移譲が必要であること、および�
 `make shared-legacy-commencement-audit legacy-stable-article-audit historical-recovery-status` で資料のハッシュ、証拠台帳、追加した39件の公理依存ゼロのLean 4証明を再検査する。証明は日付の順序、例外対象との関係、抽出範囲、本文一致を検査する。公布原文の審査範囲と条項への対応付けは監査入力に残した。変異テストでは公布原文ハッシュ、間接施行日の順序、条項の範囲、保存版の未施行リンク、比較XML本文を個別に変更して拒否を確認した。既存の広域アーカイブ比較成果物を入力とし、新しい2監査用の公的資料は空の保存先から取得できる。 [証明と資料の対応](evidence/shared-legacy-commencement-certificates.json) · [国家行政組織法の証明](evidence/legacy-stable-article-certificates.json)
 
 次は間接改正2件の対象を、その原改正法の適用条項までたどる。平成26年法律第44号の附則第1条第2号について、金融庁の公表日を証拠として採用した。施行期日政令の原文との独立照合は残る。前後一致の照会のうち、共通改正法の監査が及ばず国家行政組織法第8条の個別復元にも含まれない6件と、片側しかない8件の検証は継続する。
+
+### 再取得と次の原文照合
+
+金融庁資料を含む最終版について、既存の広域アーカイブ比較成果物を入力とし、二つの追加監査を空の保存先から実行した。公的資料33ファイルで保存済み成果物と一致した。所要20.49秒、子プロセスの最大RSSは288,828 KiB。金融庁資料の施行日を法定上限の外に移す入力と、公表資料が引用する期限を変える入力は、資料のハッシュを再計算した場合も拒否した。 [監査コマンド](Makefile) · [日付と資料の対応](evidence/shared-legacy-commencement.json)
+
+次の刑法第4条の2の照会では、2007年8月27日と10月1日の保存版は同じ本文を持ち、両方で未施行欄が空だった。昭和62年法律第52号の施行例外が参照する条約は、日本法令索引の昭和62年条約第3号と第4号に対応する。国連条約集第1463巻の寄託通知は両条約について、日本が1987年6月8日に加入書または批准書を寄託し、7月8日に効力が発生したと記す。外交官等保護条約のオンライン詳細表は、日本の加入日と効力発生日の両方を6月8日と表示する。原寄託通知と詳細表の不一致を記録し、後続改正の検査が済むまでは刑法の照会を復元件数に加えない。国立公文書館からは両条約の御署名原本の目録を取得できた。画像の取得はHTTP 403で止まり、国内資料による本文照合は未了。 [改正法の施行例外](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10819870602052.htm#DA00036) · [外交官等保護条約の寄託通知](https://treaties.un.org/doc/Publication/UNTS/Volume%201463/volume-1463-A-15410-English_French.pdf) · [人質条約の寄託通知](https://treaties.un.org/doc/Publication/UNTS/Volume%201463/volume-1463-A-21931-English_French.pdf) · [国連の参加国詳細表](https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280036d1a&clang=_en) · [第3号の御署名原本目録](https://www.digital.archives.go.jp/api/iiif/4189773/manifest.json) · [第4号の御署名原本目録](https://www.digital.archives.go.jp/api/iiif/4189770/manifest.json)
+
+未解決の間接改正は、平成17年法律第87号では特例有限会社・旧商法特例法等の経過措置、平成17年法律第38号では特定保険業者への新保険業法の読替えや移行措置にある原文まで所在を確認した。次は平成26年法律第91号が指示する置換の前状態を照合し、間接改正の結果が対象条の本文と経過措置のどちらに作用するかを審査する。 [平成17年法律第87号](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm#CA00070) · [平成17年法律第38号](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050502038.htm#DA00537)
+
+最終版でLeanビルド、3件のLeanテストファイル、公式資料を含む28モジュールの全175テストが通過した。3並列のテスト実行は222.29秒。GitHub CIも通過した。 [再検査コマンド](Makefile) · [GitHub CI](https://github.com/takanotaiga/jp-law-verification-/actions/runs/48193608642)
