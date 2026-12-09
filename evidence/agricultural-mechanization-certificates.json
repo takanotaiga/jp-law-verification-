@@ -1,0 +1,32 @@
+{
+  "bindings": {
+    "33c9943274cee493cf218303225a829593fdf07bebf549ff7ff4cc8c24179323": {
+      "claim": "former-range",
+      "report_sha256": "71c19b7f0a988260c8d8e06919b614b7305324fa5b90e295ef245a5aec3518c8"
+    },
+    "6a2eadf5f38f00169c8963ba0d24a35db03009d18b4242e1a39e407e11d4d683": {
+      "claim": "same-body-at-repeal-boundary",
+      "report_sha256": "71c19b7f0a988260c8d8e06919b614b7305324fa5b90e295ef245a5aec3518c8"
+    },
+    "6e1027943033927d812d934baf3bda24077d77e9010d1e408352fe6aa86f4ae1": {
+      "claim": "delegated-reference-and-property-conditions",
+      "report_sha256": "71c19b7f0a988260c8d8e06919b614b7305324fa5b90e295ef245a5aec3518c8"
+    },
+    "868280b8c0ed1d934e28eeafc189137c534e68bbf5ae3d6ecd45aa01cdbe88eb": {
+      "claim": "tax-text-replay",
+      "report_sha256": "71c19b7f0a988260c8d8e06919b614b7305324fa5b90e295ef245a5aec3518c8"
+    },
+    "b55fde19d6fea33748912edc2dcdfffcb368276d3c71aaf2702575f2a2e8b163": {
+      "claim": "research-act-edition-replay",
+      "report_sha256": "71c19b7f0a988260c8d8e06919b614b7305324fa5b90e295ef245a5aec3518c8"
+    },
+    "e1393fad749786d31a4ecca48ae75d5d98374ce70a86add5a1b09e0627d8527c": {
+      "claim": "acquisition-boundary",
+      "report_sha256": "71c19b7f0a988260c8d8e06919b614b7305324fa5b90e295ef245a5aec3518c8"
+    }
+  },
+  "lean_sha256": "992584dc7fd1b2d3d3dd62a13e526db2ca7d6b5c14d21058c3c2506cf36c566a",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "namespace": "JPVerify.AgriculturalMechanizationRepeal",
+  "report_sha256": "71c19b7f0a988260c8d8e06919b614b7305324fa5b90e295ef245a5aec3518c8"
+}

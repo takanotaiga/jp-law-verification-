@@ -1,0 +1,35 @@
+{
+  "bindings": {
+    "28953e7f7bd6fa11a7f69460d20e275d12ce9365d5fe90af703d697b76f23eca": {
+      "kind": "host-1-scope",
+      "report_sha256": "71dfc8a99fd02075e37cf7fc0d79d2df737bdef70d1bae8cf15b54979c53ebe5"
+    },
+    "30ba233d112acc441b37af4da0ad27378e3c2cd292f5bc55a249cf1698a3cb2b": {
+      "kind": "host-0-spans",
+      "report_sha256": "71dfc8a99fd02075e37cf7fc0d79d2df737bdef70d1bae8cf15b54979c53ebe5"
+    },
+    "61cbc7ea411983c22abc2d4a3a7694ea0dd009cf87dd66b3ba853ee7d87f7375": {
+      "kind": "host-2-scope",
+      "report_sha256": "71dfc8a99fd02075e37cf7fc0d79d2df737bdef70d1bae8cf15b54979c53ebe5"
+    },
+    "9c718021d87d3f0ab2cab7c618b14ebb87896e1e02a125126afc2435693f86b3": {
+      "kind": "host-0-scope",
+      "report_sha256": "71dfc8a99fd02075e37cf7fc0d79d2df737bdef70d1bae8cf15b54979c53ebe5"
+    },
+    "a3cbe2a383a5e267dc1662cf0917286ebbe6137abcaac199b47987eea66f2662": {
+      "kind": "host-1-spans",
+      "report_sha256": "71dfc8a99fd02075e37cf7fc0d79d2df737bdef70d1bae8cf15b54979c53ebe5"
+    },
+    "c3b74bf74319925dcd3773a2b541d5218d2331fb2ecfb644896e832099a7fd33": {
+      "kind": "explicit-items-and-each-item-scope-agree-in-target-census",
+      "report_sha256": "71dfc8a99fd02075e37cf7fc0d79d2df737bdef70d1bae8cf15b54979c53ebe5"
+    },
+    "cb0aba7b3d42062d07cae305c31b1d23a7c9ee6e948ee03ff4fac891aa6067fe": {
+      "kind": "host-2-spans",
+      "report_sha256": "71dfc8a99fd02075e37cf7fc0d79d2df737bdef70d1bae8cf15b54979c53ebe5"
+    }
+  },
+  "lean_sha256": "410322c9c16dbc3a237df3dc3a5a5d64c0ccb044418800bb8d6a95b727881fab",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "report_sha256": "71dfc8a99fd02075e37cf7fc0d79d2df737bdef70d1bae8cf15b54979c53ebe5"
+}

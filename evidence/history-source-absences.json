@@ -1,0 +1,2319 @@
+{
+  "candidate_status_counts": {
+    "address-absent": 4,
+    "main-provision-unavailable": 35
+  },
+  "empty_main_revisions": {
+    "address_counts": [
+      {
+        "address": [
+          "1",
+          "1",
+          "14"
+        ],
+        "candidate_pairs": 7
+      },
+      {
+        "address": [
+          "10_4",
+          "2",
+          ""
+        ],
+        "candidate_pairs": 7
+      },
+      {
+        "address": [
+          "13_3",
+          "4",
+          ""
+        ],
+        "candidate_pairs": 7
+      },
+      {
+        "address": [
+          "9",
+          "",
+          ""
+        ],
+        "candidate_pairs": 14
+      }
+    ],
+    "date_selected_body": {
+      "asof": "2017-04-01",
+      "metadata": {
+        "amendment_enforcement_date": "2017-04-01",
+        "amendment_law_id": "429AC0000000002",
+        "amendment_law_num": "平成二十九年法律第二号",
+        "amendment_promulgate_date": "2017-03-31",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和二十五年法律第二百二十六号",
+        "law_revision_id": "325AC0000000226_20170401_429AC0000000002",
+        "law_title": "地方税法",
+        "main_provision": {
+          "direct_children": [
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter"
+          ],
+          "present": true,
+          "structural_units": 1339,
+          "xml_article_elements": 3568
+        }
+      },
+      "revision": "325AC0000000226_20170401_429AC0000000002",
+      "sha256": "07a0546f1e48a2f292fc0e03d9a12d7dbc7c8e8f760d4438320e46c802e5fcc0",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2017-04-01&response_format=xml"
+    },
+    "empty_main_candidates": [
+      {
+        "candidate_status": "main-provision-unavailable",
+        "metadata": {
+          "amendment_enforcement_date": "2017-04-01",
+          "amendment_law_id": "427AC0000000047",
+          "amendment_law_num": "平成二十七年法律第四十七号",
+          "amendment_promulgate_date": "2015-06-24",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20170401_427AC0000000047",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [],
+            "present": true,
+            "structural_units": 0,
+            "xml_article_elements": 0
+          }
+        },
+        "revision": "325AC0000000226_20170401_427AC0000000047",
+        "sha256": "2f6c53595689382e772ad47b87b65fd3221a4538564f8d22c4049abbb989285b",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_427AC0000000047?response_format=xml"
+      },
+      {
+        "candidate_status": "main-provision-unavailable",
+        "metadata": {
+          "amendment_enforcement_date": "2017-04-01",
+          "amendment_law_id": "427AC0000000059",
+          "amendment_law_num": "平成二十七年法律第五十九号",
+          "amendment_promulgate_date": "2015-07-17",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20170401_427AC0000000059",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [],
+            "present": true,
+            "structural_units": 0,
+            "xml_article_elements": 0
+          }
+        },
+        "revision": "325AC0000000226_20170401_427AC0000000059",
+        "sha256": "9515730c5ff0e3eaac4a134e4ac48ed96ea04927f94fe8c98bb0ac6759c638ec",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_427AC0000000059?response_format=xml"
+      },
+      {
+        "candidate_status": "main-provision-unavailable",
+        "metadata": {
+          "amendment_enforcement_date": "2017-04-01",
+          "amendment_law_id": "428AC0000000013",
+          "amendment_law_num": "平成二十八年法律第十三号",
+          "amendment_promulgate_date": "2016-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20170401_428AC0000000013",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [],
+            "present": true,
+            "structural_units": 0,
+            "xml_article_elements": 0
+          }
+        },
+        "revision": "325AC0000000226_20170401_428AC0000000013",
+        "sha256": "f745f4f8080b15754630780ac3c3b0390c195e6fd2f23f33248830589853f9ba",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000013?response_format=xml"
+      },
+      {
+        "candidate_status": "main-provision-unavailable",
+        "metadata": {
+          "amendment_enforcement_date": "2017-04-01",
+          "amendment_law_id": "428AC0000000039",
+          "amendment_law_num": "平成二十八年法律第三十九号",
+          "amendment_promulgate_date": "2016-05-18",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20170401_428AC0000000039",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [],
+            "present": true,
+            "structural_units": 0,
+            "xml_article_elements": 0
+          }
+        },
+        "revision": "325AC0000000226_20170401_428AC0000000039",
+        "sha256": "5b7b93038faa66705409a76177eb3eafc826101dbeb63add20d56d8187ab3e64",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000039?response_format=xml"
+      },
+      {
+        "candidate_status": "main-provision-unavailable",
+        "metadata": {
+          "amendment_enforcement_date": "2017-04-01",
+          "amendment_law_id": "428AC0000000047",
+          "amendment_law_num": "平成二十八年法律第四十七号",
+          "amendment_promulgate_date": "2016-05-20",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20170401_428AC0000000047",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [],
+            "present": true,
+            "structural_units": 0,
+            "xml_article_elements": 0
+          }
+        },
+        "revision": "325AC0000000226_20170401_428AC0000000047",
+        "sha256": "05f1cc5b0bfa09689d49c7a4edb53612bad648af37e1b59e22bf5fbadc73ef2e",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000047?response_format=xml"
+      },
+      {
+        "candidate_status": "main-provision-unavailable",
+        "metadata": {
+          "amendment_enforcement_date": "2017-04-01",
+          "amendment_law_id": "428AC0000000063",
+          "amendment_law_num": "平成二十八年法律第六十三号",
+          "amendment_promulgate_date": "2016-06-03",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20170401_428AC0000000063",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [],
+            "present": true,
+            "structural_units": 0,
+            "xml_article_elements": 0
+          }
+        },
+        "revision": "325AC0000000226_20170401_428AC0000000063",
+        "sha256": "4edad4aef5cce00ca6d4ad9e672d1549eee3e73be118ec36c8ce04197b905dac",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC0000000063?response_format=xml"
+      },
+      {
+        "candidate_status": "main-provision-unavailable",
+        "metadata": {
+          "amendment_enforcement_date": "2017-04-01",
+          "amendment_law_id": "428AC1000000070",
+          "amendment_law_num": "平成二十八年法律第七十号",
+          "amendment_promulgate_date": "2016-06-07",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20170401_428AC1000000070",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [],
+            "present": true,
+            "structural_units": 0,
+            "xml_article_elements": 0
+          }
+        },
+        "revision": "325AC0000000226_20170401_428AC1000000070",
+        "sha256": "f7052d3c31f5cc09d59b5f67e1a939db3dbdc99f9e38236434b4dc32e9c2aa32",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20170401_428AC1000000070?response_format=xml"
+      }
+    ],
+    "legal_applicability": "unverified",
+    "references": [
+      {
+        "all_empty_candidate_revisions": [
+          "325AC0000000226_20170401_427AC0000000047",
+          "325AC0000000226_20170401_427AC0000000059",
+          "325AC0000000226_20170401_428AC0000000013",
+          "325AC0000000226_20170401_428AC0000000039",
+          "325AC0000000226_20170401_428AC0000000047",
+          "325AC0000000226_20170401_428AC0000000063",
+          "325AC0000000226_20170401_428AC1000000070"
+        ],
+        "citation": {
+          "address": [
+            "13_3",
+            "4",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]"
+            },
+            {
+              "kind": "Sentence",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和二十五年法律第二百二十六号）第十三条の三第四項",
+          "source": {
+            "metadata": {
+              "amendment_enforcement_date": "2017-04-01",
+              "amendment_law_id": "426AC0000000010",
+              "amendment_law_num": "平成二十六年法律第十号",
+              "amendment_promulgate_date": "2014-03-31",
+              "current_revision_status": "PreviousEnforced",
+              "law_number": "昭和二十六年法律第二百三十七号",
+              "law_revision_id": "326AC1000000237_20170401_426AC0000000010",
+              "law_title": "税理士法",
+              "main_provision": {
+                "direct_children": [
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter"
+                ],
+                "present": true,
+                "structural_units": 124,
+                "xml_article_elements": 201
+              }
+            },
+            "revision": "326AC1000000237_20170401_426AC0000000010",
+            "sha256": "335b488e68879e5a182070618745f54089d8696e5b982c91b755a4f41702aeae",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/326AC1000000237_20170401_426AC0000000010?response_format=xml"
+          },
+          "source_text": "税理士は、他人の求めに応じ、租税（印紙税、登録免許税、関税、法定外普通税（地方税法（昭和二十五年法律第二百二十六号）第十三条の三第四項に規定する道府県法定外普通税及び市町村法定外普通税をいう。）、法定外目的税（同項に規定する法定外目的税をいう。）その他の政令で定めるものを除く。以下同じ。）に関し、次に掲げる事務を行うことを業とする。",
+          "span": [
+            42,
+            67
+          ]
+        },
+        "date_selected_witness": {
+          "address": [
+            "13_3",
+            "4",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Section",
+              "number": "6",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[6]"
+            },
+            {
+              "kind": "Article",
+              "number": "13_3",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[6]/Article[3]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[6]/Article[3]/Paragraph[4]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[6]/Article[3]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+              "text": "前三項の規定は、道府県法定外普通税若しくは市町村法定外普通税又は法定外目的税のうちその課税客体が売渡し又は引取りに係る物件等道府県たばこ税若しくは市町村たばこ税又は軽油引取税の課税客体に類するもので総務大臣が指定するものについて準用する。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[6]/Article[3]/Paragraph[4]"
+        }
+      },
+      {
+        "all_empty_candidate_revisions": [
+          "325AC0000000226_20170401_427AC0000000047",
+          "325AC0000000226_20170401_427AC0000000059",
+          "325AC0000000226_20170401_428AC0000000013",
+          "325AC0000000226_20170401_428AC0000000039",
+          "325AC0000000226_20170401_428AC0000000047",
+          "325AC0000000226_20170401_428AC0000000063",
+          "325AC0000000226_20170401_428AC1000000070"
+        ],
+        "citation": {
+          "address": [
+            "10_4",
+            "2",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]"
+            },
+            {
+              "kind": "Sentence",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和二十五年法律第二百二十六号）第十条の四第二項",
+          "source": {
+            "metadata": {
+              "amendment_enforcement_date": "2017-04-01",
+              "amendment_law_id": "429AC0000000004",
+              "amendment_law_num": "平成二十九年法律第四号",
+              "amendment_promulgate_date": "2017-03-31",
+              "current_revision_status": "PreviousEnforced",
+              "law_number": "昭和二十六年法律第二百三十七号",
+              "law_revision_id": "326AC1000000237_20170401_429AC0000000004",
+              "law_title": "税理士法",
+              "main_provision": {
+                "direct_children": [
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter"
+                ],
+                "present": true,
+                "structural_units": 125,
+                "xml_article_elements": 215
+              }
+            },
+            "revision": "326AC1000000237_20170401_429AC0000000004",
+            "sha256": "bf8393fc505225d361bca833211577c5d72e137bf3960fcdd07cbdcc8a10d9b9",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/326AC1000000237_20170401_429AC0000000004?response_format=xml"
+          },
+          "source_text": "税理士は、他人の求めに応じ、租税（印紙税、登録免許税、関税、法定外普通税（地方税法（昭和二十五年法律第二百二十六号）第十条の四第二項に規定する道府県法定外普通税及び市町村法定外普通税をいう。）、法定外目的税（同項に規定する法定外目的税をいう。）その他の政令で定めるものを除く。第四十九条の二第二項第十号を除き、以下同じ。）に関し、次に掲げる事務を行うことを業とする。",
+          "span": [
+            42,
+            66
+          ]
+        },
+        "date_selected_witness": {
+          "address": [
+            "10_4",
+            "2",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Section",
+              "number": "3",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[3]"
+            },
+            {
+              "kind": "Article",
+              "number": "10_4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[3]/Article[4]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[3]/Article[4]/Paragraph[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[3]/Article[4]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+              "text": "第四条第三項の規定により課する普通税（以下「道府県法定外普通税」という。）若しくは第五条第三項の規定により課する普通税（以下「市町村法定外普通税」という。）又は第四条第六項若しくは第五条第七項の規定により課する目的税（以下「法定外目的税」という。）のうち前項の規定により難いものとして当該地方団体の条例で定めるものに対する同項の規定の適用については、同項第一号中「分割の日前」とあるのは、「分割の日前の日で地方団体の条例で定める日まで」とする。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[3]/Article[4]/Paragraph[2]"
+        }
+      },
+      {
+        "all_empty_candidate_revisions": [
+          "325AC0000000226_20170401_427AC0000000047",
+          "325AC0000000226_20170401_427AC0000000059",
+          "325AC0000000226_20170401_428AC0000000013",
+          "325AC0000000226_20170401_428AC0000000039",
+          "325AC0000000226_20170401_428AC0000000047",
+          "325AC0000000226_20170401_428AC0000000063",
+          "325AC0000000226_20170401_428AC1000000070"
+        ],
+        "citation": {
+          "address": [
+            "1",
+            "1",
+            "14"
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]"
+            },
+            {
+              "kind": "Item",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[2]"
+            },
+            {
+              "kind": "Sentence",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[2]/Sentence[1]"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[2]/Sentence[1]",
+          "quote": "昭和二十五年法律第二百二十六号）第一条第一項第十四号",
+          "source": {
+            "metadata": {
+              "amendment_enforcement_date": "2017-04-01",
+              "amendment_law_id": "429AC0000000004",
+              "amendment_law_num": "平成二十九年法律第四号",
+              "amendment_promulgate_date": "2017-03-31",
+              "current_revision_status": "PreviousEnforced",
+              "law_number": "昭和三十四年法律第百四十七号",
+              "law_revision_id": "334AC0000000147_20170401_429AC0000000004",
+              "law_title": "国税徴収法",
+              "main_provision": {
+                "direct_children": [
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter"
+                ],
+                "present": true,
+                "structural_units": 195,
+                "xml_article_elements": 348
+              }
+            },
+            "revision": "334AC0000000147_20170401_429AC0000000004",
+            "sha256": "c01adf2f3e4031f3d565368b34fdc22139d811c451aaeacf42b0ea907883045c",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/334AC0000000147_20170401_429AC0000000004?response_format=xml"
+          },
+          "source_text": "地方税法（昭和二十五年法律第二百二十六号）第一条第一項第十四号（用語）に規定する地方団体の徴収金（都及び特別区のこれに相当する徴収金を含む。）をいう。",
+          "span": [
+            5,
+            31
+          ]
+        },
+        "date_selected_witness": {
+          "address": [
+            "1",
+            "1",
+            "14"
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Section",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]"
+            },
+            {
+              "kind": "Item",
+              "number": "14",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]/ItemSentence[1]/Column[1]/Sentence[1]",
+              "text": "地方団体の徴収金"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]/ItemSentence[1]/Column[2]/Sentence[1]",
+              "text": "地方税並びにその督促手数料、延滞金、過少申告加算金、不申告加算金、重加算金及び滞納処分費をいう。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[1]/Article[1]/Paragraph[1]/Item[14]"
+        }
+      },
+      {
+        "all_empty_candidate_revisions": [
+          "325AC0000000226_20170401_427AC0000000047",
+          "325AC0000000226_20170401_427AC0000000059",
+          "325AC0000000226_20170401_428AC0000000013",
+          "325AC0000000226_20170401_428AC0000000039",
+          "325AC0000000226_20170401_428AC0000000047",
+          "325AC0000000226_20170401_428AC0000000063",
+          "325AC0000000226_20170401_428AC1000000070"
+        ],
+        "citation": {
+          "address": [
+            "9",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+            },
+            {
+              "kind": "Section",
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[4]"
+            },
+            {
+              "kind": "Subsection",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[4]/Subsection[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "112",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[4]/Subsection[1]/Article[20]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[4]/Subsection[1]/Article[20]/Paragraph[1]"
+            },
+            {
+              "kind": "Sentence",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[4]/Subsection[1]/Article[20]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[4]/Subsection[1]/Article[20]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和二十五年法律第二百二十六号）第九条",
+          "source": {
+            "metadata": {
+              "amendment_enforcement_date": "2017-04-01",
+              "amendment_law_id": "427AC0000000031",
+              "amendment_law_num": "平成二十七年法律第三十一号",
+              "amendment_promulgate_date": "2015-05-29",
+              "current_revision_status": "PreviousEnforced",
+              "law_number": "昭和五十七年法律第八十号",
+              "law_revision_id": "357AC0000000080_20170401_427AC0000000031",
+              "law_title": "高齢者の医療の確保に関する法律",
+              "main_provision": {
+                "direct_children": [
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter"
+                ],
+                "present": true,
+                "structural_units": 174,
+                "xml_article_elements": 433
+              }
+            },
+            "revision": "357AC0000000080_20170401_427AC0000000031",
+            "sha256": "0b23d07dc84995567705e293f2a6e10805f7ad3e06f19363536ed39f9baa0071",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/357AC0000000080_20170401_427AC0000000031?response_format=xml"
+          },
+          "source_text": "保険料その他この章の規定による徴収金（市町村及び後期高齢者医療広域連合が徴収するものに限る。）については、地方税法（昭和二十五年法律第二百二十六号）第九条、第十三条の二、第二十条、第二十条の二及び第二十条の四の規定を準用する。",
+          "span": [
+            58,
+            77
+          ]
+        },
+        "date_selected_witness": {
+          "address": [
+            "9",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Section",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]"
+            },
+            {
+              "kind": "Article",
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "相続（包括遺贈を含む。以下本章において同じ。）があつた場合には、その相続人（包括受遺者を含む。以下本章において同じ。）又は民法（明治二十九年法律第八十九号）第九百五十一条の法人は、被相続人（包括遺贈者を含む。以下本章において同じ。）に課されるべき、又は被相続人が納付し、若しくは納入すべき地方団体の徴収金（以下本章において「被相続人の地方団体の徴収金」という。）を納付し、又は納入しなければならない。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+              "text": "ただし、限定承認をした相続人は、相続によつて得た財産を限度とする。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[1]"
+        }
+      },
+      {
+        "all_empty_candidate_revisions": [
+          "325AC0000000226_20170401_427AC0000000047",
+          "325AC0000000226_20170401_427AC0000000059",
+          "325AC0000000226_20170401_428AC0000000013",
+          "325AC0000000226_20170401_428AC0000000039",
+          "325AC0000000226_20170401_428AC0000000047",
+          "325AC0000000226_20170401_428AC0000000063",
+          "325AC0000000226_20170401_428AC1000000070"
+        ],
+        "citation": {
+          "address": [
+            "9",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+            },
+            {
+              "kind": "Section",
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[4]"
+            },
+            {
+              "kind": "Subsection",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[4]/Subsection[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "112",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[4]/Subsection[1]/Article[20]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[4]/Subsection[1]/Article[20]/Paragraph[1]"
+            },
+            {
+              "kind": "Sentence",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[4]/Subsection[1]/Article[20]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[4]/Subsection[1]/Article[20]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "昭和二十五年法律第二百二十六号）第九条",
+          "source": {
+            "metadata": {
+              "amendment_enforcement_date": "2017-04-01",
+              "amendment_law_id": "428AC0000000114",
+              "amendment_law_num": "平成二十八年法律第百十四号",
+              "amendment_promulgate_date": "2016-12-26",
+              "current_revision_status": "PreviousEnforced",
+              "law_number": "昭和五十七年法律第八十号",
+              "law_revision_id": "357AC0000000080_20170401_428AC0000000114",
+              "law_title": "高齢者の医療の確保に関する法律",
+              "main_provision": {
+                "direct_children": [
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter",
+                  "Chapter"
+                ],
+                "present": true,
+                "structural_units": 174,
+                "xml_article_elements": 427
+              }
+            },
+            "revision": "357AC0000000080_20170401_428AC0000000114",
+            "sha256": "ef90d9b44407a5cbdfeba8f01645b03930ba2c28d4ebcb3ef4932f7a033aeabb",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/357AC0000000080_20170401_428AC0000000114?response_format=xml"
+          },
+          "source_text": "保険料その他この章の規定による徴収金（市町村及び後期高齢者医療広域連合が徴収するものに限る。）については、地方税法（昭和二十五年法律第二百二十六号）第九条、第十三条の二、第二十条、第二十条の二及び第二十条の四の規定を準用する。",
+          "span": [
+            58,
+            77
+          ]
+        },
+        "date_selected_witness": {
+          "address": [
+            "9",
+            "",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+            },
+            {
+              "kind": "Section",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]"
+            },
+            {
+              "kind": "Article",
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "相続（包括遺贈を含む。以下本章において同じ。）があつた場合には、その相続人（包括受遺者を含む。以下本章において同じ。）又は民法（明治二十九年法律第八十九号）第九百五十一条の法人は、被相続人（包括遺贈者を含む。以下本章において同じ。）に課されるべき、又は被相続人が納付し、若しくは納入すべき地方団体の徴収金（以下本章において「被相続人の地方団体の徴収金」という。）を納付し、又は納入しなければならない。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+              "text": "ただし、限定承認をした相続人は、相続によつて得た財産を限度とする。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[1]"
+        }
+      }
+    ],
+    "status": "seven-revision-responses-have-empty-main-date-selected-body-has-referenced-addresses",
+    "target_catalogue": {
+      "law_info": {
+        "law_id": "325AC0000000226",
+        "law_num": "昭和二十五年法律第二百二十六号",
+        "law_num_era": "Showa",
+        "law_num_num": "226",
+        "law_num_type": "Act",
+        "law_num_year": 25,
+        "law_type": "Act",
+        "promulgation_date": "1950-07-31"
+      },
+      "revisions": [
+        {
+          "amendment_enforcement_date": "2017-04-01",
+          "amendment_law_id": "429AC0000000002",
+          "amendment_law_num": "平成二十九年法律第二号",
+          "amendment_promulgate_date": "2017-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "325AC0000000226_20170401_429AC0000000002",
+          "law_title": "地方税法"
+        },
+        {
+          "amendment_enforcement_date": "2017-04-01",
+          "amendment_law_id": "427AC0000000047",
+          "amendment_law_num": "平成二十七年法律第四十七号",
+          "amendment_promulgate_date": "2015-06-24",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "325AC0000000226_20170401_427AC0000000047",
+          "law_title": "地方税法"
+        },
+        {
+          "amendment_enforcement_date": "2017-04-01",
+          "amendment_law_id": "427AC0000000059",
+          "amendment_law_num": "平成二十七年法律第五十九号",
+          "amendment_promulgate_date": "2015-07-17",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "325AC0000000226_20170401_427AC0000000059",
+          "law_title": "地方税法"
+        },
+        {
+          "amendment_enforcement_date": "2017-04-01",
+          "amendment_law_id": "428AC0000000013",
+          "amendment_law_num": "平成二十八年法律第十三号",
+          "amendment_promulgate_date": "2016-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "325AC0000000226_20170401_428AC0000000013",
+          "law_title": "地方税法"
+        },
+        {
+          "amendment_enforcement_date": "2017-04-01",
+          "amendment_law_id": "428AC0000000039",
+          "amendment_law_num": "平成二十八年法律第三十九号",
+          "amendment_promulgate_date": "2016-05-18",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "325AC0000000226_20170401_428AC0000000039",
+          "law_title": "地方税法"
+        },
+        {
+          "amendment_enforcement_date": "2017-04-01",
+          "amendment_law_id": "428AC0000000047",
+          "amendment_law_num": "平成二十八年法律第四十七号",
+          "amendment_promulgate_date": "2016-05-20",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "325AC0000000226_20170401_428AC0000000047",
+          "law_title": "地方税法"
+        },
+        {
+          "amendment_enforcement_date": "2017-04-01",
+          "amendment_law_id": "428AC0000000063",
+          "amendment_law_num": "平成二十八年法律第六十三号",
+          "amendment_promulgate_date": "2016-06-03",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "325AC0000000226_20170401_428AC0000000063",
+          "law_title": "地方税法"
+        },
+        {
+          "amendment_enforcement_date": "2017-04-01",
+          "amendment_law_id": "428AC1000000070",
+          "amendment_law_num": "平成二十八年法律第七十号",
+          "amendment_promulgate_date": "2016-06-07",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "325AC0000000226_20170401_428AC1000000070",
+          "law_title": "地方税法"
+        }
+      ],
+      "sha256": "f041557c27e6bcfe35827ee29725573e4ae908f792f9109c7b185aca12e12726",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/325AC0000000226"
+    }
+  },
+  "historical_source_report_sha256": "4b7b886353dfb2627d680f36e8707463b25bf9f537a565360eb931032c190531",
+  "limitations": [
+    "An XML date response establishes the text returned by the service, not a ruling on applicability.",
+    "The published commencement and substitution are verified structurally. Other amendment effects and the application of transitional provisions are unverified.",
+    "An empty principal portion does not establish absence of an address from the operative legal text."
+  ],
+  "missing_address": {
+    "citation": {
+      "address": [
+        "243_2_7",
+        "2",
+        ""
+      ],
+      "ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+        },
+        {
+          "kind": "Article",
+          "number": "19_2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[12]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "5",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[12]/Paragraph[5]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[12]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]"
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[12]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "昭和二十二年法律第六十七号）第二百四十三条の二の七第二項",
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000019",
+          "amendment_law_num": "令和五年法律第十九号",
+          "amendment_promulgate_date": "2023-05-08",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成十五年法律第百十八号",
+          "law_revision_id": "415AC0000000118_20240401_505AC0000000019",
+          "law_title": "地方独立行政法人法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 188,
+            "xml_article_elements": 272
+          }
+        },
+        "revision": "415AC0000000118_20240401_505AC0000000019",
+        "sha256": "2c22aa3944ffdc65a9adf14e12b03306315550352cf60f10442f6d588e77cce2",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/415AC0000000118_20240401_505AC0000000019?response_format=xml"
+      },
+      "source_text": "地方自治法（昭和二十二年法律第六十七号）第二百四十三条の二の七第二項及び第三項の規定は、前項の条例の制定又は改廃について準用する。",
+      "span": [
+        6,
+        34
+      ]
+    },
+    "house_amendment": {
+      "anchored_passages": {
+        "CA00025": "第二百四十三条の二の二を第二百四十三条の二の八とし、第二百四十三条の二を第二百四十三条の二の七とし、第二百四十三条の次に次の六条を加える。",
+        "DA00068": "第一条　この法律は、令和六年四月一日から施行する。ただし、第八十九条及び第九十四条の改正規定並びに次条第二項及び第四項（同条第二項に係る部分に限る。）並びに附則第三条の規定は、公布の日から施行する。",
+        "DA00123": "第十六条　地方独立行政法人法（平成十五年法律第百十八号）の一部を次のように改正する。",
+        "DA00124": "第十九条の二第五項中「第二百四十三条の二第二項」を「第二百四十三条の二の七第二項」に改める。"
+      },
+      "archive": "ndl/house-enactments/df02053f0910af3e1742b49c51a26aa39dbf366ed5bfc090c0a34de06f4417f1.html",
+      "bytes": 29710,
+      "page_title": "地方自治法の一部を改正する法律",
+      "sha256": "ab5a24091d9e5ea9e4259756628834d47184627cdf72392460c4afe75ffc808a",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21120230508019.htm"
+    },
+    "legal_applicability": "unverified",
+    "same_day_candidates": [
+      {
+        "candidate_retains_pre_renumbering_address": true,
+        "candidate_status": "address-absent",
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "503AC0000000039",
+          "amendment_law_num": "令和三年法律第三十九号",
+          "amendment_promulgate_date": "2021-05-19",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第六十七号",
+          "law_revision_id": "322AC0000000067_20240401_503AC0000000039",
+          "law_title": "地方自治法",
+          "main_provision": {
+            "direct_children": [
+              "Part",
+              "Part",
+              "Part",
+              "Part"
+            ],
+            "present": true,
+            "structural_units": 501,
+            "xml_article_elements": 1215
+          }
+        },
+        "revision": "322AC0000000067_20240401_503AC0000000039",
+        "sha256": "ad8c94979b7b089c3f129db35149b1fa6c59f3868cef25e03f795bcba0d280dd",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20240401_503AC0000000039?response_format=xml",
+        "witness": {
+          "address": [
+            "243_2",
+            "2",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Part",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]"
+            },
+            {
+              "kind": "Section",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]"
+            },
+            {
+              "kind": "Article",
+              "number": "243_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]/Paragraph[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+              "text": "普通地方公共団体の議会は、前項の条例の制定又は改廃に関する議決をしようとするときは、あらかじめ監査委員の意見を聴かなければならない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]/Paragraph[2]"
+        }
+      },
+      {
+        "candidate_retains_pre_renumbering_address": true,
+        "candidate_status": "address-absent",
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "504AC0000000096",
+          "amendment_law_num": "令和四年法律第九十六号",
+          "amendment_promulgate_date": "2022-12-09",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第六十七号",
+          "law_revision_id": "322AC0000000067_20240401_504AC0000000096",
+          "law_title": "地方自治法",
+          "main_provision": {
+            "direct_children": [
+              "Part",
+              "Part",
+              "Part",
+              "Part"
+            ],
+            "present": true,
+            "structural_units": 501,
+            "xml_article_elements": 1215
+          }
+        },
+        "revision": "322AC0000000067_20240401_504AC0000000096",
+        "sha256": "eb0cf71c6d3fe21d84bc23560e42dd8b675a8b80b32a2f57865d1ccf306a5947",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20240401_504AC0000000096?response_format=xml",
+        "witness": {
+          "address": [
+            "243_2",
+            "2",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Part",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]"
+            },
+            {
+              "kind": "Section",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]"
+            },
+            {
+              "kind": "Article",
+              "number": "243_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]/Paragraph[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+              "text": "普通地方公共団体の議会は、前項の条例の制定又は改廃に関する議決をしようとするときは、あらかじめ監査委員の意見を聴かなければならない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]/Paragraph[2]"
+        }
+      },
+      {
+        "candidate_retains_pre_renumbering_address": true,
+        "candidate_status": "address-absent",
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "504AC0000000104",
+          "amendment_law_num": "令和四年法律第百四号",
+          "amendment_promulgate_date": "2022-12-16",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第六十七号",
+          "law_revision_id": "322AC0000000067_20240401_504AC0000000104",
+          "law_title": "地方自治法",
+          "main_provision": {
+            "direct_children": [
+              "Part",
+              "Part",
+              "Part",
+              "Part"
+            ],
+            "present": true,
+            "structural_units": 501,
+            "xml_article_elements": 1215
+          }
+        },
+        "revision": "322AC0000000067_20240401_504AC0000000104",
+        "sha256": "456cec6cb8e2f327bdf41d930edd0b2f216f1fb78f55b287ef39526158cf4a04",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20240401_504AC0000000104?response_format=xml",
+        "witness": {
+          "address": [
+            "243_2",
+            "2",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Part",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]"
+            },
+            {
+              "kind": "Section",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]"
+            },
+            {
+              "kind": "Article",
+              "number": "243_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]/Paragraph[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+              "text": "普通地方公共団体の議会は、前項の条例の制定又は改廃に関する議決をしようとするときは、あらかじめ監査委員の意見を聴かなければならない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]/Paragraph[2]"
+        }
+      },
+      {
+        "candidate_retains_pre_renumbering_address": true,
+        "candidate_status": "address-absent",
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "504AC0100000052",
+          "amendment_law_num": "令和四年法律第五十二号",
+          "amendment_promulgate_date": "2022-05-25",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第六十七号",
+          "law_revision_id": "322AC0000000067_20240401_504AC0100000052",
+          "law_title": "地方自治法",
+          "main_provision": {
+            "direct_children": [
+              "Part",
+              "Part",
+              "Part",
+              "Part"
+            ],
+            "present": true,
+            "structural_units": 501,
+            "xml_article_elements": 1215
+          }
+        },
+        "revision": "322AC0000000067_20240401_504AC0100000052",
+        "sha256": "7f97f00cce87069c27dae28ae0e41c9a75d883a2ecf4410b6f0400e18890ad70",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20240401_504AC0100000052?response_format=xml",
+        "witness": {
+          "address": [
+            "243_2",
+            "2",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Part",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]"
+            },
+            {
+              "kind": "Section",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]"
+            },
+            {
+              "kind": "Article",
+              "number": "243_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]/Paragraph[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+              "text": "普通地方公共団体の議会は、前項の条例の制定又は改廃に関する議決をしようとするときは、あらかじめ監査委員の意見を聴かなければならない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]/Paragraph[2]"
+        }
+      },
+      {
+        "candidate_retains_pre_renumbering_address": false,
+        "candidate_status": "address-present",
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000019",
+          "amendment_law_num": "令和五年法律第十九号",
+          "amendment_promulgate_date": "2023-05-08",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第六十七号",
+          "law_revision_id": "322AC0000000067_20240401_505AC0000000019",
+          "law_title": "地方自治法",
+          "main_provision": {
+            "direct_children": [
+              "Part",
+              "Part",
+              "Part",
+              "Part"
+            ],
+            "present": true,
+            "structural_units": 508,
+            "xml_article_elements": 1222
+          }
+        },
+        "revision": "322AC0000000067_20240401_505AC0000000019",
+        "sha256": "f23bcd72231e4ab567035b18435c5d2f4d47b18225ee8700b804aa476bbd2566",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20240401_505AC0000000019?response_format=xml",
+        "witness": {
+          "address": [
+            "243_2_7",
+            "2",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Part",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]"
+            },
+            {
+              "kind": "Section",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]"
+            },
+            {
+              "kind": "Article",
+              "number": "243_2_7",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+              "text": "普通地方公共団体の議会は、前項の条例の制定又は改廃に関する議決をしようとするときは、あらかじめ監査委員の意見を聴かなければならない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]"
+        }
+      },
+      {
+        "candidate_retains_pre_renumbering_address": false,
+        "candidate_status": "address-present",
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000031",
+          "amendment_law_num": "令和五年法律第三十一号",
+          "amendment_promulgate_date": "2023-05-19",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第六十七号",
+          "law_revision_id": "322AC0000000067_20240401_505AC0000000031",
+          "law_title": "地方自治法",
+          "main_provision": {
+            "direct_children": [
+              "Part",
+              "Part",
+              "Part",
+              "Part"
+            ],
+            "present": true,
+            "structural_units": 508,
+            "xml_article_elements": 1223
+          }
+        },
+        "revision": "322AC0000000067_20240401_505AC0000000031",
+        "sha256": "c6ac8204ff57db3c30cda32e0b05512d0ab748911b4744532710838f5987a888",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20240401_505AC0000000031?response_format=xml",
+        "witness": {
+          "address": [
+            "243_2_7",
+            "2",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Part",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]"
+            },
+            {
+              "kind": "Section",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]"
+            },
+            {
+              "kind": "Article",
+              "number": "243_2_7",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+              "text": "普通地方公共団体の議会は、前項の条例の制定又は改廃に関する議決をしようとするときは、あらかじめ監査委員の意見を聴かなければならない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]"
+        }
+      },
+      {
+        "candidate_retains_pre_renumbering_address": false,
+        "candidate_status": "address-present",
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000034",
+          "amendment_law_num": "令和五年法律第三十四号",
+          "amendment_promulgate_date": "2023-05-26",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第六十七号",
+          "law_revision_id": "322AC0000000067_20240401_505AC0000000034",
+          "law_title": "地方自治法",
+          "main_provision": {
+            "direct_children": [
+              "Part",
+              "Part",
+              "Part",
+              "Part"
+            ],
+            "present": true,
+            "structural_units": 508,
+            "xml_article_elements": 1224
+          }
+        },
+        "revision": "322AC0000000067_20240401_505AC0000000034",
+        "sha256": "308785ea9aabff24b57fefbe4795e97827d420cac36171a6f1bed8c6d46c44f9",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20240401_505AC0000000034?response_format=xml",
+        "witness": {
+          "address": [
+            "243_2_7",
+            "2",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Part",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]"
+            },
+            {
+              "kind": "Section",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]"
+            },
+            {
+              "kind": "Article",
+              "number": "243_2_7",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+              "text": "普通地方公共団体の議会は、前項の条例の制定又は改廃に関する議決をしようとするときは、あらかじめ監査委員の意見を聴かなければならない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]"
+        }
+      },
+      {
+        "candidate_retains_pre_renumbering_address": false,
+        "candidate_status": "address-present",
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000058",
+          "amendment_law_num": "令和五年法律第五十八号",
+          "amendment_promulgate_date": "2023-06-16",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第六十七号",
+          "law_revision_id": "322AC0000000067_20240401_505AC0000000058",
+          "law_title": "地方自治法",
+          "main_provision": {
+            "direct_children": [
+              "Part",
+              "Part",
+              "Part",
+              "Part"
+            ],
+            "present": true,
+            "structural_units": 508,
+            "xml_article_elements": 1225
+          }
+        },
+        "revision": "322AC0000000067_20240401_505AC0000000058",
+        "sha256": "7e40d45c1370fe4c60f96233a38359973ed5fd5c95a4d55a53d34cfc918e3065",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20240401_505AC0000000058?response_format=xml",
+        "witness": {
+          "address": [
+            "243_2_7",
+            "2",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Part",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]"
+            },
+            {
+              "kind": "Section",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]"
+            },
+            {
+              "kind": "Article",
+              "number": "243_2_7",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+              "text": "普通地方公共団体の議会は、前項の条例の制定又は改廃に関する議決をしようとするときは、あらかじめ監査委員の意見を聴かなければならない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]"
+        }
+      },
+      {
+        "candidate_retains_pre_renumbering_address": false,
+        "candidate_status": "address-present",
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000063",
+          "amendment_law_num": "令和五年法律第六十三号",
+          "amendment_promulgate_date": "2023-06-16",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第六十七号",
+          "law_revision_id": "322AC0000000067_20240401_505AC0000000063",
+          "law_title": "地方自治法",
+          "main_provision": {
+            "direct_children": [
+              "Part",
+              "Part",
+              "Part",
+              "Part"
+            ],
+            "present": true,
+            "structural_units": 508,
+            "xml_article_elements": 1226
+          }
+        },
+        "revision": "322AC0000000067_20240401_505AC0000000063",
+        "sha256": "ba22c3fdd0fe3b02426982a1e3e5a5a3db491982699d110b13fb28cda24cba76",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20240401_505AC0000000063?response_format=xml",
+        "witness": {
+          "address": [
+            "243_2_7",
+            "2",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Part",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]"
+            },
+            {
+              "kind": "Section",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]"
+            },
+            {
+              "kind": "Article",
+              "number": "243_2_7",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+              "text": "普通地方公共団体の議会は、前項の条例の制定又は改廃に関する議決をしようとするときは、あらかじめ監査委員の意見を聴かなければならない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]"
+        }
+      },
+      {
+        "candidate_retains_pre_renumbering_address": false,
+        "candidate_status": "address-present",
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000073",
+          "amendment_law_num": "令和五年法律第七十三号",
+          "amendment_promulgate_date": "2023-11-24",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第六十七号",
+          "law_revision_id": "322AC0000000067_20240401_505AC0000000073",
+          "law_title": "地方自治法",
+          "main_provision": {
+            "direct_children": [
+              "Part",
+              "Part",
+              "Part",
+              "Part"
+            ],
+            "present": true,
+            "structural_units": 508,
+            "xml_article_elements": 1227
+          }
+        },
+        "revision": "322AC0000000067_20240401_505AC0000000073",
+        "sha256": "72404017c9c7078a23ffe70c59b7bb16b11e0386476aa101bf6f868152104007",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067_20240401_505AC0000000073?response_format=xml",
+        "witness": {
+          "address": [
+            "243_2_7",
+            "2",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Part",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]"
+            },
+            {
+              "kind": "Section",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]"
+            },
+            {
+              "kind": "Article",
+              "number": "243_2_7",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+              "text": "普通地方公共団体の議会は、前項の条例の制定又は改廃に関する議決をしようとするときは、あらかじめ監査委員の意見を聴かなければならない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]"
+        }
+      }
+    ],
+    "source_asof": [
+      {
+        "asof": "2024-03-31",
+        "metadata": {
+          "amendment_enforcement_date": "2024-03-01",
+          "amendment_law_id": "501AC0000000017",
+          "amendment_law_num": "令和元年法律第十七号",
+          "amendment_promulgate_date": "2019-05-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成十五年法律第百十八号",
+          "law_revision_id": "415AC0000000118_20240301_501AC0000000017",
+          "law_title": "地方独立行政法人法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 188,
+            "xml_article_elements": 271
+          }
+        },
+        "revision": "415AC0000000118_20240301_501AC0000000017",
+        "sha256": "09a04b1367dff6c852d3b81f15fbe38139f2dca8e1ce7212d88962d748f73aed",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/415AC0000000118?asof=2024-03-31&response_format=xml",
+        "witness": {
+          "address": [
+            "19_2",
+            "5",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+            },
+            {
+              "kind": "Article",
+              "number": "19_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[12]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "5",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[12]/Paragraph[5]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[12]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+              "text": "地方自治法（昭和二十二年法律第六十七号）第二百四十三条の二第二項及び第三項の規定は、前項の条例の制定又は改廃について準用する。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[12]/Paragraph[5]"
+        }
+      },
+      {
+        "asof": "2024-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000019",
+          "amendment_law_num": "令和五年法律第十九号",
+          "amendment_promulgate_date": "2023-05-08",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成十五年法律第百十八号",
+          "law_revision_id": "415AC0000000118_20240401_505AC0000000019",
+          "law_title": "地方独立行政法人法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 188,
+            "xml_article_elements": 272
+          }
+        },
+        "revision": "415AC0000000118_20240401_505AC0000000019",
+        "sha256": "2c22aa3944ffdc65a9adf14e12b03306315550352cf60f10442f6d588e77cce2",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/415AC0000000118?asof=2024-04-01&response_format=xml",
+        "witness": {
+          "address": [
+            "19_2",
+            "5",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+            },
+            {
+              "kind": "Article",
+              "number": "19_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[12]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "5",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[12]/Paragraph[5]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[12]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+              "text": "地方自治法（昭和二十二年法律第六十七号）第二百四十三条の二の七第二項及び第三項の規定は、前項の条例の制定又は改廃について準用する。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[12]/Paragraph[5]"
+        }
+      }
+    ],
+    "source_catalogue": {
+      "law_info": {
+        "law_id": "415AC0000000118",
+        "law_num": "平成十五年法律第百十八号",
+        "law_num_era": "Heisei",
+        "law_num_num": "118",
+        "law_num_type": "Act",
+        "law_num_year": 15,
+        "law_type": "Act",
+        "promulgation_date": "2003-07-16"
+      },
+      "revisions": [
+        {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000019",
+          "amendment_law_num": "令和五年法律第十九号",
+          "amendment_promulgate_date": "2023-05-08",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "415AC0000000118_20240401_505AC0000000019",
+          "law_title": "地方独立行政法人法"
+        }
+      ],
+      "sha256": "5bf5989a85c0994b7074263adfcf95e5abf37cac1966f325b9a23d343f5aab73",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/415AC0000000118"
+    },
+    "status": "expressly-renumbered-target-missing-only-from-earlier-same-day-projections",
+    "target_asof": [
+      {
+        "asof": "2024-03-31",
+        "metadata": {
+          "amendment_enforcement_date": "2024-03-01",
+          "amendment_law_id": "504AC0000000004",
+          "amendment_law_num": "令和四年法律第四号",
+          "amendment_promulgate_date": "2022-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第六十七号",
+          "law_revision_id": "322AC0000000067_20240301_504AC0000000004",
+          "law_title": "地方自治法",
+          "main_provision": {
+            "direct_children": [
+              "Part",
+              "Part",
+              "Part",
+              "Part"
+            ],
+            "present": true,
+            "structural_units": 501,
+            "xml_article_elements": 1214
+          }
+        },
+        "revision": "322AC0000000067_20240301_504AC0000000004",
+        "sha256": "c90188e408f935992231cf48b4e26b87c835a58c9345446a702f8732c14e93a3",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067?asof=2024-03-31&response_format=xml",
+        "witness": {
+          "address": [
+            "243_2",
+            "2",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Part",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]"
+            },
+            {
+              "kind": "Section",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]"
+            },
+            {
+              "kind": "Article",
+              "number": "243_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]/Paragraph[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+              "text": "普通地方公共団体の議会は、前項の条例の制定又は改廃に関する議決をしようとするときは、あらかじめ監査委員の意見を聴かなければならない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[2]/Paragraph[2]"
+        }
+      },
+      {
+        "asof": "2024-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000073",
+          "amendment_law_num": "令和五年法律第七十三号",
+          "amendment_promulgate_date": "2023-11-24",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第六十七号",
+          "law_revision_id": "322AC0000000067_20240401_505AC0000000073",
+          "law_title": "地方自治法",
+          "main_provision": {
+            "direct_children": [
+              "Part",
+              "Part",
+              "Part",
+              "Part"
+            ],
+            "present": true,
+            "structural_units": 508,
+            "xml_article_elements": 1227
+          }
+        },
+        "revision": "322AC0000000067_20240401_505AC0000000073",
+        "sha256": "72404017c9c7078a23ffe70c59b7bb16b11e0386476aa101bf6f868152104007",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067?asof=2024-04-01&response_format=xml",
+        "witness": {
+          "address": [
+            "243_2_7",
+            "2",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Part",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]"
+            },
+            {
+              "kind": "Section",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]"
+            },
+            {
+              "kind": "Article",
+              "number": "243_2_7",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+              "text": "普通地方公共団体の議会は、前項の条例の制定又は改廃に関する議決をしようとするときは、あらかじめ監査委員の意見を聴かなければならない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]"
+        }
+      },
+      {
+        "asof": "2024-04-02",
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000073",
+          "amendment_law_num": "令和五年法律第七十三号",
+          "amendment_promulgate_date": "2023-11-24",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第六十七号",
+          "law_revision_id": "322AC0000000067_20240401_505AC0000000073",
+          "law_title": "地方自治法",
+          "main_provision": {
+            "direct_children": [
+              "Part",
+              "Part",
+              "Part",
+              "Part"
+            ],
+            "present": true,
+            "structural_units": 508,
+            "xml_article_elements": 1227
+          }
+        },
+        "revision": "322AC0000000067_20240401_505AC0000000073",
+        "sha256": "72404017c9c7078a23ffe70c59b7bb16b11e0386476aa101bf6f868152104007",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067?asof=2024-04-02&response_format=xml",
+        "witness": {
+          "address": [
+            "243_2_7",
+            "2",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Part",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "9",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]"
+            },
+            {
+              "kind": "Section",
+              "number": "11",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]"
+            },
+            {
+              "kind": "Article",
+              "number": "243_2_7",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+              "text": "普通地方公共団体の議会は、前項の条例の制定又は改廃に関する議決をしようとするときは、あらかじめ監査委員の意見を聴かなければならない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[11]/Article[8]/Paragraph[2]"
+        }
+      }
+    ],
+    "target_catalogue": {
+      "law_info": {
+        "law_id": "322AC0000000067",
+        "law_num": "昭和二十二年法律第六十七号",
+        "law_num_era": "Showa",
+        "law_num_num": "067",
+        "law_num_type": "Act",
+        "law_num_year": 22,
+        "law_type": "Act",
+        "promulgation_date": "1947-04-17"
+      },
+      "revisions": [
+        {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "503AC0000000039",
+          "amendment_law_num": "令和三年法律第三十九号",
+          "amendment_promulgate_date": "2021-05-19",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "322AC0000000067_20240401_503AC0000000039",
+          "law_title": "地方自治法"
+        },
+        {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "504AC0000000096",
+          "amendment_law_num": "令和四年法律第九十六号",
+          "amendment_promulgate_date": "2022-12-09",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "322AC0000000067_20240401_504AC0000000096",
+          "law_title": "地方自治法"
+        },
+        {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "504AC0000000104",
+          "amendment_law_num": "令和四年法律第百四号",
+          "amendment_promulgate_date": "2022-12-16",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "322AC0000000067_20240401_504AC0000000104",
+          "law_title": "地方自治法"
+        },
+        {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "504AC0100000052",
+          "amendment_law_num": "令和四年法律第五十二号",
+          "amendment_promulgate_date": "2022-05-25",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "322AC0000000067_20240401_504AC0100000052",
+          "law_title": "地方自治法"
+        },
+        {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000019",
+          "amendment_law_num": "令和五年法律第十九号",
+          "amendment_promulgate_date": "2023-05-08",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "322AC0000000067_20240401_505AC0000000019",
+          "law_title": "地方自治法"
+        },
+        {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000031",
+          "amendment_law_num": "令和五年法律第三十一号",
+          "amendment_promulgate_date": "2023-05-19",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "322AC0000000067_20240401_505AC0000000031",
+          "law_title": "地方自治法"
+        },
+        {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000034",
+          "amendment_law_num": "令和五年法律第三十四号",
+          "amendment_promulgate_date": "2023-05-26",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "322AC0000000067_20240401_505AC0000000034",
+          "law_title": "地方自治法"
+        },
+        {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000058",
+          "amendment_law_num": "令和五年法律第五十八号",
+          "amendment_promulgate_date": "2023-06-16",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "322AC0000000067_20240401_505AC0000000058",
+          "law_title": "地方自治法"
+        },
+        {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000063",
+          "amendment_law_num": "令和五年法律第六十三号",
+          "amendment_promulgate_date": "2023-06-16",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "322AC0000000067_20240401_505AC0000000063",
+          "law_title": "地方自治法"
+        },
+        {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000073",
+          "amendment_law_num": "令和五年法律第七十三号",
+          "amendment_promulgate_date": "2023-11-24",
+          "current_revision_status": "PreviousEnforced",
+          "law_revision_id": "322AC0000000067_20240401_505AC0000000073",
+          "law_title": "地方自治法"
+        }
+      ],
+      "sha256": "7bf0c8d7c2eb63044fe4cf4988655aef43931a83d9e2183ce9abd20ba4f670a2",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/322AC0000000067"
+    }
+  }
+}

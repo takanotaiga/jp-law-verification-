@@ -1,0 +1,475 @@
+{
+  "citation": {
+    "archived_file": "api/historical-text/325AC0000000226_20240412_506AC0000000004.xml.gz",
+    "legal_applicability": "unverified",
+    "printed_address": [
+      "34",
+      "7",
+      "1",
+      "2"
+    ],
+    "reference": {
+      "address": [
+        "3",
+        "",
+        ""
+      ],
+      "asof": "2024-04-12",
+      "law_candidates": [
+        "324AC0000000068"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[1]/Article[3]/Paragraph[7]/Item[1]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]",
+      "quote": "昭和二十四年法律第六十八号）第三条",
+      "revision": "325AC0000000226_20240412_506AC0000000004",
+      "source_sha256": "e10a4451d7b761ea9c17cd56d4a8b0f545e4ae9565fe05907178d1ebcfb5fb27",
+      "span": [
+        61,
+        78
+      ],
+      "status": "pre-cessation-context-unresolved",
+      "targets": [],
+      "temporal_qualifier": {
+        "law_title": "簡易生命保険法",
+        "quote": "廃止前の簡易生命保険法（",
+        "span": [
+          49,
+          61
+        ]
+      }
+    },
+    "source_sentence": "郵政民営化法等の施行に伴う関係法律の整備等に関する法律（平成十七年法律第百二号）第二条の規定による廃止前の簡易生命保険法（昭和二十四年法律第六十八号）第三条に規定する簡易生命保険契約（次号及び第三号において「旧簡易生命保険契約」という。）のうち生存又は死亡に基因して一定額の保険金等が支払われるもの",
+    "status": "explicit-pre-repeal-definitional-reference"
+  },
+  "legal_applicability": "unverified",
+  "limitations": [
+    "The five XML observations corroborate the source-derived text; later catalogue labels do not identify a new repeal.",
+    "The saving rule treats when a contract took effect as the date predicate.",
+    "The exclusion is scoped to Act 102 Supplementary Article 16(1). Tax treatment and individual applicability remain unverified."
+  ],
+  "ndl_index": {
+    "entry": {
+      "detail": {
+        "archive": "api/ndl-index/1a4c99bfddb5a19641302137da283029b0e72d935ab782f64b560d5cd8f360aa.json",
+        "sha256": "1e499f60ed46f10b76f4baa6aa055bb4bde60d6814cdfb451d5e3a8e131683b4",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000041303"
+      },
+      "history": {
+        "archive": "api/ndl-index/6922fe182199fde3a226480f89d031c598a60068b87cecd13690a3283648de4f.json",
+        "sha256": "ec4ae2638611a78a70b6dba705b155bc7d3d419f5c2c72337dfbab3184498cfa",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000041303"
+      },
+      "links": {
+        "archive": "api/ndl-index/81d1bf8b61c1b1a4164ea5f9918992c8894928139ea0516030a0a597009a746a.json",
+        "sha256": "e14c758a9cdbf8632f4ee1ff751b164bc3cc904441a242e6048f7166faf85507",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000041303"
+      }
+    },
+    "id": "0000041303",
+    "repeal_event": {
+      "announcement": "平成17年10月21日法律第102号",
+      "note": "平成17年10月21日号外　法律第102号〔施行平成一九年一〇月一日〕",
+      "promulgated": "2005-10-21",
+      "related_ndl_id": "0000103821",
+      "relation": "廃止"
+    }
+  },
+  "original_gazette": {
+    "archive": "ndl/gazette/2963240-manifest.json",
+    "canvas": "https://dl.ndl.go.jp/api/iiif/2963240/canvas/10",
+    "catalog_link": "http://dl.ndl.go.jp/info:ndljp/pid/2963240/10",
+    "image_archive": "ndl/gazette/2963240-10.jpg",
+    "image_sha256": "73878f27fb74a66a5aa4f9f7a00a1f792f83062260da5f8bcfb49ba3ac21eb1e",
+    "image_url": "https://dl.ndl.go.jp/api/iiif/2963240/R0000010/full/full/0/default.jpg",
+    "label": "官報. 1949年05月16日",
+    "review": "Original image manually corroborates the Article 3 代表機関 heading and its two paragraphs.",
+    "sha256": "e26e214309151fe156f7e5a86bd664c6c6701118406fab2a01f62627a0ad02d7",
+    "url": "https://dl.ndl.go.jp/api/iiif/2963240/manifest.json"
+  },
+  "publications": {
+    "bankruptcy": {
+      "archive": "ndl/house-enactments/563283d3e36cc6c7b16f95a9dc2e2d2b45a294ea1fe020dec3677cc7156b2e1e.html",
+      "bytes": 569358,
+      "page_title": "破産法の施行に伴う関係法律の整備等に関する法律",
+      "sha256": "c7b47f88aefb178c576f7a3ea21c804012e49fa6895fc0e030cedbc983f53fa5",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040602076.htm"
+    },
+    "corporation": {
+      "archive": "ndl/house-enactments/49fe02fc60192e5d3d42370744ef610d3e38b81bed3ea44a6e1b8213d3293458.html",
+      "bytes": 321290,
+      "page_title": "日本郵政公社法施行法",
+      "sha256": "897a583f1c888e280a78f1d361cfa6d356a81b0ccf9b5d8e6bd0de97eeb6c10e",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020731098.htm"
+    },
+    "corporation_date": {
+      "archive": "ndl/house-enactments/e4283aac72ddabbffc71359f9fcbfe335fa0ecf720040f6a6613b511f3fcd43f.html",
+      "bytes": 67554,
+      "page_title": "日本郵政公社法",
+      "sha256": "a6aa7a1536e49bf63886275befce44f1a773e97eaffd584adc7eb161893b9649",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020731097.htm"
+    },
+    "guarantee": {
+      "archive": "ndl/house-enactments/27cf44bb0e7895916959fc796e291099c1f91023094b890cabf553da9eb84379.html",
+      "bytes": 22613,
+      "page_title": "法律第百号（昭二六・三・三一）",
+      "sha256": "4084c355f7ab302f5bc8a2a728233b63164e89a634d009700c82def38465916f",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01019510331100.htm"
+    },
+    "original": {
+      "archive": "ndl/house-enactments/ccd60329677e6ba3c8f5fbb26c58559cf42d8da7f569f8f81974ff84dc8b664a.html",
+      "bytes": 39570,
+      "page_title": "法律第六十八号（昭二四・五・一六）",
+      "sha256": "117ca0fc14fafa30cf48b4064feca4f6998484df50bfb80c1650e204ddf0ba72",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/00519490516068.htm"
+    },
+    "renumbering": {
+      "archive": "ndl/house-enactments/a6a3a0581c503a0a3bfb8f0ae72d0d1f40fd355b1e9d618fe3f2ccb1b0fd7757.html",
+      "bytes": 91620,
+      "page_title": "法律第五十号（平二・六・二七）",
+      "sha256": "bad503352270937caf47d0c3db8145d73049d79ab2ae4523b97855016f016212",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/11819900627050.htm"
+    },
+    "repeal": {
+      "archive": "ndl/house-enactments/fc50ded12bd59889c3e8a9c6f2a863fc5991b5184feee976312578abcdecd3e4.html",
+      "bytes": 325194,
+      "page_title": "郵政民営化法等の施行に伴う関係法律の整備等に関する法律",
+      "sha256": "dc9c82aa04b3e0b43a4f548bf66e43f5d74a8f40c38e87bb5b706a2e3c0c67c2",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16320051021102.htm"
+    },
+    "repeal_date": {
+      "archive": "ndl/house-enactments/64132d1222a42c20bb96eecc945604499b0fde381e6931cab1c2ce1bc25f388b.html",
+      "bytes": 230732,
+      "page_title": "郵政民営化法",
+      "sha256": "07a5f2fda0ce37917195334684b66d1d8f03526081653a71daacd6ff25a72fc2",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16320051021097.htm"
+    },
+    "retained_amendment": {
+      "archive": "ndl/house-enactments/59039a569aca3de09cd3c228833247c0ec0965808a0075452005d3092fce10fc.html",
+      "bytes": 281850,
+      "page_title": "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+      "sha256": "4895cef8bb4280d64382ce552bc651870b54037ce63b94305afe71c1b6feb5f9",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19320170602045.htm"
+    },
+    "successor": {
+      "archive": "ndl/house-enactments/09ea26ee6f744c2699c5070733fda68940a7880dbd735c53b64cca1aa811b209.html",
+      "bytes": 41550,
+      "page_title": "独立行政法人郵便貯金・簡易生命保険管理機構法",
+      "sha256": "4f66618568cde5b7a5059dfa05360e2974332af6eca161d139e91f1ff1a07387",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16320051021101.htm"
+    },
+    "successor_rename": {
+      "archive": "ndl/house-enactments/d7e23e74b04ea9567e8be547ec1bce14b58d9f803582302ce8d175951d8b6d38.html",
+      "bytes": 32001,
+      "page_title": "独立行政法人郵便貯金・簡易生命保険管理機構法の一部を改正する法律",
+      "sha256": "d94c2ac08dc998082bdedbdc183673c9c6ae044c46ce56d92cf871d61939d224",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19620180608041.htm"
+    }
+  },
+  "reconstructed_article_3": {
+    "body": "政府は、法人に対する政府の財政援助の制限に関する法律（昭和二十一年法律第二十四号）第三条の規定にかかわらず、簡易生命保険契約（以下「保険契約」という。）に基づく保険金、年金等の支払に係る公社の債務を保証する。",
+    "caption": "（政府保証）",
+    "later_pre_repeal_amendment": [
+      [
+        "CA02041",
+        "第三十一条　簡易生命保険法（昭和二十四年法律第六十八号）の一部を次のように改正する。"
+      ],
+      [
+        "CA02042",
+        "第五十条の見出しを「（保険契約者が破産手続開始の決定を受けた場合における保険料の払込み）」に改め、同条中「破産の宣告」を「破産手続開始の決定」に改める。"
+      ],
+      [
+        "CB02043",
+        "（建設業法の一部改正）"
+      ]
+    ],
+    "original_article_3": [
+      [
+        "CB00008",
+        "（代表機関）"
+      ],
+      [
+        "CA00009",
+        "第三条　簡易生命保険の契約の締結及び契約上の権利義務に関する事項は、郵政省簡易保険局長が行う。"
+      ],
+      [
+        "CA00010",
+        "２　郵政省簡易保険局長は、前項に定める職権のうち細目の事項に関するものを地方簡易保険局長、地方郵政局長又は郵便局長に委任することができる。"
+      ]
+    ],
+    "stages": [
+      {
+        "article": "2_2",
+        "body": "国は、簡易生命保険契約（以下「保険契約」という。）に基く保険金等の支払を保証する。",
+        "caption": "（保険金等の支払の保証）",
+        "effective": "1951-04-01",
+        "publication": "guarantee",
+        "sources": [
+          [
+            "DA00095",
+            "18　簡易生命保険法の一部を次のように改正する。"
+          ],
+          [
+            "DA00097",
+            "第二条の次に次の一条を加える。"
+          ],
+          [
+            "DA00098",
+            "（保険金等の支払の保証）"
+          ],
+          [
+            "DA00099",
+            "第二条の二　国は、簡易生命保険契約（以下「保険契約」という。）に基く保険金等の支払を保証する。"
+          ],
+          [
+            "DA00070",
+            "１　この法律は、昭和二十六年四月一日から施行する。"
+          ]
+        ]
+      },
+      {
+        "article": "3",
+        "body": "国は、簡易生命保険契約（以下「保険契約」という。）に基づく保険金、年金等の支払を保証する。",
+        "caption": "（支払の保証）",
+        "effective": "1991-04-01",
+        "publication": "renumbering",
+        "sources": [
+          [
+            "CA00002",
+            "簡易生命保険法（昭和二十四年法律第六十八号）の一部を次のように改正する。"
+          ],
+          [
+            "CA00023",
+            "第三条を削る。"
+          ],
+          [
+            "CA00024",
+            "第二条の二の見出し中「保険金等の」を削り、同条中「基く保険金」を「基づく保険金、年金」に改め、同条を第三条とする。"
+          ],
+          [
+            "DA00234",
+            "第一条　この法律は、平成三年四月一日から施行する。"
+          ]
+        ]
+      },
+      {
+        "article": "3",
+        "body": "政府は、法人に対する政府の財政援助の制限に関する法律（昭和二十一年法律第二十四号）第三条の規定にかかわらず、簡易生命保険契約（以下「保険契約」という。）に基づく保険金、年金等の支払に係る公社の債務を保証する。",
+        "caption": "（政府保証）",
+        "commencement_link": [
+          "DA00379",
+          "第一条　この法律は、平成十五年四月一日から施行する。"
+        ],
+        "effective": "2003-04-01",
+        "publication": "corporation",
+        "sources": [
+          [
+            "CA00087",
+            "第二章　日本郵政公社法の施行に伴う関係法律の整備等"
+          ],
+          [
+            "CA00650",
+            "第四十八条　簡易生命保険法の一部を次のように改正する。"
+          ],
+          [
+            "CA00657",
+            "第三条の見出しを「（政府保証）」に改め、同条中「国は」を「政府は、法人に対する政府の財政援助の制限に関する法律（昭和二十一年法律第二十四号）第三条の規定にかかわらず」に改め、「の支払」の下に「に係る公社の債務」を加える。"
+          ],
+          [
+            "DA01639",
+            "第一条　この法律は、公社法の施行の日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+          ],
+          [
+            "DA01640",
+            "一　第一章第一節（別表第一から別表第四までを含む。）並びに附則第二十八条第二項、第三十三条第二項及び第三項並びに第三十九条の規定　公布の日"
+          ],
+          [
+            "DA01641",
+            "二　第五十六条中地方税法第七十二条の五第一項第六号の改正規定、第百二十二条中所得税法別表第一第一号の表郵便貯金振興会の項を削る改正規定、第百二十三条中法人税法別表第二第一号の表郵便貯金振興会の項を削る改正規定及び第百三十条中消費税法別表第三第一号の表郵便貯金振興会の項を削る改正規定　この法律の施行の日（以下附則において「施行日」という。）から平成十五年九月三十日までの間において政令で定める日"
+          ]
+        ]
+      }
+    ]
+  },
+  "source_context_sha256": "b58be1d3c82ab65be021903297024827688da20a218b92a4421775e9a59191fc",
+  "target_editions": [
+    {
+      "amendment": "平成十七年法律第百二号",
+      "archive": "api/historical-text/324AC0000000068_20071001_417AC0000000102.xml",
+      "article": "3",
+      "body": "政府は、法人に対する政府の財政援助の制限に関する法律（昭和二十一年法律第二十四号）第三条の規定にかかわらず、簡易生命保険契約（以下「保険契約」という。）に基づく保険金、年金等の支払に係る公社の債務を保証する。",
+      "caption": "（政府保証）",
+      "date": "2007-10-01",
+      "law_number": "昭和二十四年法律第六十八号",
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "remain_in_force": false,
+      "repeal_date": "2007-10-01",
+      "repeal_status": "Repeal",
+      "revision": "324AC0000000068_20071001_417AC0000000102",
+      "sha256": "980706406bfd0bb9fe6b4184fbd0531192212c6d168bb432910af9522043eeab",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/324AC0000000068_20071001_417AC0000000102?response_format=xml"
+    },
+    {
+      "amendment": "平成二十九年法律第四十五号",
+      "archive": "api/historical-text/324AC0000000068_20170602_429AC0000000045.xml",
+      "article": "3",
+      "body": "政府は、法人に対する政府の財政援助の制限に関する法律（昭和二十一年法律第二十四号）第三条の規定にかかわらず、簡易生命保険契約（以下「保険契約」という。）に基づく保険金、年金等の支払に係る公社の債務を保証する。",
+      "caption": "（政府保証）",
+      "date": "2017-06-02",
+      "law_number": "昭和二十四年法律第六十八号",
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "remain_in_force": true,
+      "repeal_date": "2017-06-02",
+      "repeal_status": "Repeal",
+      "revision": "324AC0000000068_20170602_429AC0000000045",
+      "sha256": "9d78ea9b14a6f0dc7f490c4d5b15ed7ee32677fcca6b93224b47cde9e562567e",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/324AC0000000068_20170602_429AC0000000045?response_format=xml"
+    },
+    {
+      "amendment": "平成三十年法律第四十一号",
+      "archive": "api/historical-text/324AC0000000068_20180820_430AC1000000041.xml",
+      "article": "3",
+      "body": "政府は、法人に対する政府の財政援助の制限に関する法律（昭和二十一年法律第二十四号）第三条の規定にかかわらず、簡易生命保険契約（以下「保険契約」という。）に基づく保険金、年金等の支払に係る公社の債務を保証する。",
+      "caption": "（政府保証）",
+      "date": "2018-08-20",
+      "law_number": "昭和二十四年法律第六十八号",
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "remain_in_force": true,
+      "repeal_date": "2018-08-20",
+      "repeal_status": "Repeal",
+      "revision": "324AC0000000068_20180820_430AC1000000041",
+      "sha256": "7d4f37c8d1c347fbde392eb6535583e7776f0c788adca54fb3266f169a9f820b",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/324AC0000000068_20180820_430AC1000000041?response_format=xml"
+    },
+    {
+      "amendment": "平成三十年法律第四十一号",
+      "archive": "api/historical-text/324AC0000000068_20190401_430AC1000000041.xml",
+      "article": "3",
+      "body": "政府は、法人に対する政府の財政援助の制限に関する法律（昭和二十一年法律第二十四号）第三条の規定にかかわらず、簡易生命保険契約（以下「保険契約」という。）に基づく保険金、年金等の支払に係る公社の債務を保証する。",
+      "caption": "（政府保証）",
+      "date": "2019-04-01",
+      "law_number": "昭和二十四年法律第六十八号",
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "remain_in_force": true,
+      "repeal_date": "2019-04-01",
+      "repeal_status": "Repeal",
+      "revision": "324AC0000000068_20190401_430AC1000000041",
+      "sha256": "bdd2fb82d27e79dbe466443edf1fcd7208566bf545147b727dd7fe05fe051020",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/324AC0000000068_20190401_430AC1000000041?response_format=xml"
+    },
+    {
+      "amendment": "平成二十九年法律第四十五号",
+      "archive": "api/historical-text/324AC0000000068_20200401_429AC0000000045.xml",
+      "article": "3",
+      "body": "政府は、法人に対する政府の財政援助の制限に関する法律（昭和二十一年法律第二十四号）第三条の規定にかかわらず、簡易生命保険契約（以下「保険契約」という。）に基づく保険金、年金等の支払に係る公社の債務を保証する。",
+      "caption": "（政府保証）",
+      "date": "2020-04-01",
+      "law_number": "昭和二十四年法律第六十八号",
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "remain_in_force": true,
+      "repeal_date": "2020-04-01",
+      "repeal_status": "Repeal",
+      "revision": "324AC0000000068_20200401_429AC0000000045",
+      "sha256": "a852a3897ef46ea93de489d118fb59f9d56b259e980e00a10c14689469cb33b1",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/324AC0000000068_20200401_429AC0000000045?response_format=xml"
+    }
+  ],
+  "target_history_sha256": "9c13b4a07939aecd8404448d4dd3ba18702000702e0d388f0a4e829b7b6694cc",
+  "transition": {
+    "excluded_articles": [
+      1,
+      3,
+      65,
+      88,
+      101,
+      104,
+      105,
+      107
+    ],
+    "later_institution_rename": [
+      [
+        "DA00109",
+        "第十一条　郵政民営化法等の施行に伴う関係法律の整備等に関する法律（平成十七年法律第百二号）の一部を次のように改正する。"
+      ],
+      [
+        "DA00114",
+        "附則第十六条第一項中「独立行政法人郵便貯金・簡易生命保険管理機構」を「独立行政法人郵便貯金簡易生命保険管理・郵便局ネットワーク支援機構」に改め、同条第二項の表第七十八条第一項の項中「独立行政法人郵便貯金・簡易生命保険管理機構法」を「独立行政法人郵便貯金簡易生命保険管理・郵便局ネットワーク支援機構法」に改める。"
+      ]
+    ],
+    "later_retained_amendment": [
+      [
+        "CA00607",
+        "第百九条　郵政民営化法等の施行に伴う関係法律の整備等に関する法律（平成十七年法律第百二号）附則第十六条第一項の規定によりなおその効力を有するものとされる同法第二条の規定による廃止前の簡易生命保険法（昭和二十四年法律第六十八号）の一部を次のように改正する。"
+      ],
+      [
+        "CA00608",
+        "第八十七条中「返還義務は」を「返還義務に係る請求権はこれらを行使することができる時から」に、「払込義務は」を「払込義務に係る請求権はこれを行使することができる時から」に改める。"
+      ]
+    ],
+    "printed_postal_privatization_commencement": [
+      [
+        "DA00965",
+        "第一条　この法律は、平成十九年十月一日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+      ],
+      [
+        "DA00966",
+        "一　第一章、第二章、第三十二条、第五章第一節から第三節まで、第六章第一節、第七章第一節、第八十四条、第九十一条、第八章第一節、第百二十三条、第九章第一節、第百五十一条、第十章第一節、第百五十六条、第十一章第一節、第百七十条から第百七十三条まで、第百七十七条、第百七十八条、第十三章（第百八十二条を除く。）、第百九十二条、第百九十五条（第二号に係る部分を除く。）、第百九十六条（第十二号に係る部分に限る。）及び第百九十七条並びに附則第二条から第七条まで、第十一条及び第十二条の規定　公布の日"
+      ],
+      [
+        "DA00967",
+        "二　第三章第一節及び第三節の規定　公布の日から起算して三月を超えない範囲内において政令で定める日"
+      ],
+      [
+        "DA00968",
+        "三　第三章第二節及び第四章（第三十二条を除く。）の規定　平成十八年四月一日"
+      ]
+    ],
+    "printed_repeal_and_saving": [
+      [
+        "CA00005",
+        "第二条　次に掲げる法律は、廃止する。"
+      ],
+      [
+        "CA00009",
+        "四　簡易生命保険法（昭和二十四年法律第六十八号）"
+      ],
+      [
+        "DA01050",
+        "第一条　この法律は、郵政民営化法の施行の日から施行する。ただし、第六十二条中租税特別措置法第八十四条の五の見出しの改正規定及び同条に一項を加える改正規定、第百二十四条中証券決済制度等の改革による証券市場の整備のための関係法律の整備等に関する法律附則第一条第二号の改正規定及び同法附則第八十五条を同法附則第八十六条とし、同法附則第八十二条から第八十四条までを一条ずつ繰り下げ、同法附則第八十一条の次に一条を加える改正規定並びに附則第三十条、第三十一条、第三十四条、第六十条第十二項、第六十六条第一項、第六十七条及び第九十三条第二項の規定は、郵政民営化法附則第一条第一号に掲げる規定の施行の日から施行する。"
+      ],
+      [
+        "DA01059",
+        "四　旧簡易生命保険法　第二条の規定による廃止前の簡易生命保険法をいう。"
+      ],
+      [
+        "DA01066",
+        "十一　旧簡易生命保険契約　旧簡易生命保険法第三条に規定する簡易生命保険契約をいう。"
+      ],
+      [
+        "DA01139",
+        "第十六条　この法律の施行前に効力が生じた旧簡易生命保険契約については、旧簡易生命保険法（第一条、第三条、第六十五条、第八十八条、第百一条、第百四条、第百五条及び第百七条を除く。）の規定は、なおその効力を有する。この場合において、次項に別段の定めがある場合を除き、旧簡易生命保険法の規定中「日本郵政公社（以下「公社」という。）」とあり、及び「公社」とあるのは、「独立行政法人郵便貯金・簡易生命保険管理機構」とする。"
+      ]
+    ],
+    "read_as_pre_commencement_contract_effective_date": true,
+    "renamed_saving": "第十六条　この法律の施行前に効力が生じた旧簡易生命保険契約については、旧簡易生命保険法（第一条、第三条、第六十五条、第八十八条、第百一条、第百四条、第百五条及び第百七条を除く。）の規定は、なおその効力を有する。この場合において、次項に別段の定めがある場合を除き、旧簡易生命保険法の規定中「日本郵政公社（以下「公社」という。）」とあり、及び「公社」とあるのは、「独立行政法人郵便貯金簡易生命保険管理・郵便局ネットワーク支援機構」とする。",
+    "repeal_day": "2007-10-01",
+    "separate_successor_guarantee": [
+      [
+        "CA00069",
+        "第十六条　機構は、生命保険会社（保険業法（平成七年法律第百五号）第二条第三項に規定する生命保険会社及び同条第八項に規定する外国生命保険会社等をいう。以下同じ。）を相手方として、旧簡易生命保険契約（旧簡易生命保険法第三条に規定する簡易生命保険契約をいう。以下同じ。）に基づき機構が負う保険責任について、機構と当該生命保険会社との間に再保険関係が成立する旨を定める契約を締結することができる。"
+      ],
+      [
+        "CA00090",
+        "第二十条　政府は、法人に対する政府の財政援助の制限に関する法律（昭和二十一年法律第二十四号）第三条の規定にかかわらず、次に掲げるものに係る機構の債務を保証する。"
+      ],
+      [
+        "CA00092",
+        "二　旧簡易生命保険契約に基づく保険金、年金等の支払"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,1438 @@
+{
+  "current_tax_item": {
+    "address": [
+      "73_4",
+      "1",
+      "32"
+    ],
+    "owner_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[42]",
+    "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[42]/ItemSentence[1]/Sentence[1]",
+    "source": {
+      "amendment": "令和六年法律第四号",
+      "date": "2024-04-12",
+      "law_number": "昭和二十五年法律第二百二十六号",
+      "revision": "325AC0000000226_20240412_506AC0000000004",
+      "sha256": "e10a4451d7b761ea9c17cd56d4a8b0f545e4ae9565fe05907178d1ebcfb5fb27",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20240412_506AC0000000004?response_format=xml"
+    },
+    "text": "国立研究開発法人農業・食品産業技術総合研究機構が国立研究開発法人農業・食品産業技術総合研究機構法（平成十一年法律第百九十二号。以下この号において「機構法」という。）第十四条第一項第一号に規定する業務（農業機械化促進法を廃止する等の法律（平成二十九年法律第十九号）第一条の規定による廃止前の農業機械化促進法（昭和二十八年法律第二百五十二号）第十六条第一項第一号及び第三号から第五号までに規定する業務に該当するものを除く。）又は機構法第十四条第一項第二号から第四号まで若しくは第二項から第四項までに規定する業務の用に供する不動産で政令で定めるもの"
+  },
+  "delegated_ordinance": {
+    "address": "37_9_5",
+    "amendment_catalogue": {
+      "announcement": "平成30年3月31日政令第125号",
+      "archive": "api/ndl-index/a3962d6acf2051ec4730cfc5851561602848064ad92f0df297c8410953d0c8e2.json",
+      "sha256": "a21e4b4a4610484148a885ce335e2a8f73c3d42d8a897c918b0fcf48f8c10cda",
+      "title": "地方税法施行令等の一部を改正する政令",
+      "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000144985"
+    },
+    "excluded_property": [
+      {
+        "address": [
+          "1",
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/Item[1]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+        ],
+        "text": "事務所の用に供する不動産"
+      },
+      {
+        "address": [
+          "1",
+          "2"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/Item[2]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]"
+        ],
+        "text": "宿舎の用に供する不動産"
+      }
+    ],
+    "heading_prefix": "法第七十三条の四第一項第三十二号に規定する",
+    "incorporated_former_range": {
+      "addresses": [
+        [
+          "16",
+          "1",
+          "1"
+        ],
+        [
+          "16",
+          "1",
+          "3"
+        ],
+        [
+          "16",
+          "1",
+          "4"
+        ],
+        [
+          "16",
+          "1",
+          "5"
+        ]
+      ],
+      "quote": "農業機械化促進法を廃止する等の法律（平成二十九年法律第十九号）第一条の規定による廃止前の農業機械化促進法（昭和二十八年法律第二百五十二号）第十六条第一項第一号及び第三号から第五号まで",
+      "range": [
+        3,
+        5
+      ],
+      "singleton": 1,
+      "span": [
+        121,
+        212
+      ]
+    },
+    "limits": [
+      "Consolidated official revisions establish the delegated change. Original amendment instructions are unverified.",
+      "The formal rule uses the printed disjunction of eligible business classes and the two property exclusions.",
+      "Business use and office or housing status remain facts to be established."
+    ],
+    "operative_suffix": "は、これらの業務の用に供する不動産のうち次に掲げるもの以外のものとする。",
+    "statutory_delegation": "不動産で政令で定めるもの",
+    "views": [
+      {
+        "article": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "法第七十三条の四第一項第三十二号に規定する国立研究開発法人農業・食品産業技術総合研究機構が国立研究開発法人農業・食品産業技術総合研究機構法（平成十一年法律第百九十二号）第十四条第一項第一号から第四号まで又は第三項から第五項までに規定する業務の用に供する不動産で政令で定めるものは、これらの業務の用に供する不動産のうち次に掲げるもの以外のものとする。"
+          },
+          {
+            "address": [
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/Item[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "事務所の用に供する不動産"
+          },
+          {
+            "address": [
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/Item[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "宿舎の用に供する不動産"
+          }
+        ],
+        "authority": "内閣は、地方税法（昭和二十五年法律第二百二十六号）の規定に基き、この政令を制定する。",
+        "host_phrase": "国立研究開発法人農業・食品産業技術総合研究機構が国立研究開発法人農業・食品産業技術総合研究機構法（平成十一年法律第百九十二号）第十四条第一項第一号から第四号まで又は第三項から第五項までに規定する業務の用に供する不動産で政令で定めるもの",
+        "source": {
+          "date": "2018-03-31",
+          "labels": {
+            "amendment_enforcement_date": "2018-01-26",
+            "amendment_law_id": "430CO0000000009",
+            "current_revision_status": "PreviousEnforced",
+            "repeal_date": null,
+            "repeal_status": "None"
+          },
+          "revision": "325CO0000000245_20180126_430CO0000000009",
+          "sha256": "8729e65cba3e0e3965c3ceecf01fcece5d696fc14781fde765db4597428e7520",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325CO0000000245?asof=2018-03-31&response_format=xml"
+        }
+      },
+      {
+        "article": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "法第七十三条の四第一項第三十二号に規定する国立研究開発法人農業・食品産業技術総合研究機構が国立研究開発法人農業・食品産業技術総合研究機構法（平成十一年法律第百九十二号。以下この条において「機構法」という。）第十四条第一項第一号に規定する業務（農業機械化促進法を廃止する等の法律（平成二十九年法律第十九号）第一条の規定による廃止前の農業機械化促進法（昭和二十八年法律第二百五十二号）第十六条第一項第一号及び第三号から第五号までに規定する業務に該当するものを除く。）又は機構法第十四条第一項第二号から第四号まで若しくは第二項から第四項までに規定する業務の用に供する不動産で政令で定めるものは、これらの業務の用に供する不動産のうち次に掲げるもの以外のものとする。"
+          },
+          {
+            "address": [
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/Item[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "事務所の用に供する不動産"
+          },
+          {
+            "address": [
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/Item[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "宿舎の用に供する不動産"
+          }
+        ],
+        "authority": "内閣は、地方税法（昭和二十五年法律第二百二十六号）の規定に基き、この政令を制定する。",
+        "host_phrase": "国立研究開発法人農業・食品産業技術総合研究機構が国立研究開発法人農業・食品産業技術総合研究機構法（平成十一年法律第百九十二号。以下この条において「機構法」という。）第十四条第一項第一号に規定する業務（農業機械化促進法を廃止する等の法律（平成二十九年法律第十九号）第一条の規定による廃止前の農業機械化促進法（昭和二十八年法律第二百五十二号）第十六条第一項第一号及び第三号から第五号までに規定する業務に該当するものを除く。）又は機構法第十四条第一項第二号から第四号まで若しくは第二項から第四項までに規定する業務の用に供する不動産で政令で定めるもの",
+        "source": {
+          "date": "2018-04-01",
+          "labels": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "430CO0000000125",
+            "current_revision_status": "PreviousEnforced",
+            "repeal_date": null,
+            "repeal_status": "None"
+          },
+          "revision": "325CO0000000245_20180401_430CO0000000125",
+          "sha256": "35ffe8c92f96f326b930b65b77c57226ce3b14f6e6f19ba112507cfee1c008ae",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325CO0000000245?asof=2018-04-01&response_format=xml"
+        }
+      },
+      {
+        "article": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "法第七十三条の四第一項第三十二号に規定する国立研究開発法人農業・食品産業技術総合研究機構が国立研究開発法人農業・食品産業技術総合研究機構法（平成十一年法律第百九十二号。以下この条において「機構法」という。）第十四条第一項第一号に規定する業務（農業機械化促進法を廃止する等の法律（平成二十九年法律第十九号）第一条の規定による廃止前の農業機械化促進法（昭和二十八年法律第二百五十二号）第十六条第一項第一号及び第三号から第五号までに規定する業務に該当するものを除く。）又は機構法第十四条第一項第二号から第四号まで若しくは第二項から第四項までに規定する業務の用に供する不動産で政令で定めるものは、これらの業務の用に供する不動産のうち次に掲げるもの以外のものとする。"
+          },
+          {
+            "address": [
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/Item[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "事務所の用に供する不動産"
+          },
+          {
+            "address": [
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/Item[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[35]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "宿舎の用に供する不動産"
+          }
+        ],
+        "authority": "内閣は、地方税法（昭和二十五年法律第二百二十六号）の規定に基き、この政令を制定する。",
+        "host_phrase": "国立研究開発法人農業・食品産業技術総合研究機構が国立研究開発法人農業・食品産業技術総合研究機構法（平成十一年法律第百九十二号。以下この条において「機構法」という。）第十四条第一項第一号に規定する業務（農業機械化促進法を廃止する等の法律（平成二十九年法律第十九号）第一条の規定による廃止前の農業機械化促進法（昭和二十八年法律第二百五十二号）第十六条第一項第一号及び第三号から第五号までに規定する業務に該当するものを除く。）又は機構法第十四条第一項第二号から第四号まで若しくは第二項から第四項までに規定する業務の用に供する不動産で政令で定めるもの",
+        "source": {
+          "date": "2024-04-12",
+          "labels": {
+            "amendment_enforcement_date": "2024-04-01",
+            "amendment_law_id": "506CO0000000136",
+            "current_revision_status": "PreviousEnforced",
+            "repeal_date": null,
+            "repeal_status": "None"
+          },
+          "revision": "325CO0000000245_20240401_506CO0000000136",
+          "sha256": "b0d4e023696a9b82b0f4070db9d52adf53b09b1876b031d25421f976dd8282e9",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325CO0000000245?asof=2024-04-12&response_format=xml"
+        }
+      }
+    ]
+  },
+  "former_targets": {
+    "article_16_item_2_in_savings": {
+      "address": [
+        "1",
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[2]",
+      "sentences": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]"
+      ],
+      "text": "認定計画に係る高性能農業機械実用化促進事業の実施に必要な資金の出資を行うこと。"
+    },
+    "asof_responses": [
+      {
+        "article": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "研究機構は、農業機械化の促進に資するため、農機具の改良等に関する試験研究及び調査等並びに農機具についての検査の業務を総合的かつ効率的に行い、その試験研究及び調査の成果の普及を図ることを目的として、次の業務を行う。"
+          },
+          {
+            "address": [
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "農業機械化の促進に資するためにする農機具の改良に関する試験研究及び調査を行うこと。"
+          },
+          {
+            "address": [
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "認定計画に係る高性能農業機械実用化促進事業の実施に必要な資金の出資を行うこと。"
+          },
+          {
+            "address": [
+              "1",
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "農業機械化適応農業資材の開発に関する試験研究及び調査を行うこと。"
+          },
+          {
+            "address": [
+              "1",
+              "4"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[4]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "型式検査の実施等第三章の規定によりその業務に属させられた事項を処理すること。"
+          },
+          {
+            "address": [
+              "1",
+              "5"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[5]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "農機具の鑑定を行うこと。"
+          },
+          {
+            "address": [
+              "1",
+              "6"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[6]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "第一号及び第三号に掲げる業務に係る成果を普及すること。"
+          },
+          {
+            "address": [
+              "1",
+              "7"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[7]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[7]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "前各号に掲げる業務に附帯する業務を行うこと。"
+          },
+          {
+            "address": [
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "前項第一号に掲げる業務（高性能農業機械の開発に関するものに限る。）及び同項第三号に掲げる業務は、基本方針に従つて行うものとする。"
+          }
+        ],
+        "date": "2018-03-31",
+        "labels": {
+          "amendment_enforcement_date": "2017-04-21",
+          "amendment_law_id": "429AC0000000019",
+          "current_revision_status": "PreviousEnforced",
+          "repeal_date": null,
+          "repeal_status": "None"
+        },
+        "revision": "328AC1000000252_20170421_429AC0000000019",
+        "sha256": "e8b5ad72e3e20bb6711b493544e4adf8b3edef78391f49bed794c3a64ee1bafc",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/328AC1000000252?asof=2018-03-31&response_format=xml"
+      },
+      {
+        "article": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "研究機構は、農業機械化の促進に資するため、農機具の改良等に関する試験研究及び調査等並びに農機具についての検査の業務を総合的かつ効率的に行い、その試験研究及び調査の成果の普及を図ることを目的として、次の業務を行う。"
+          },
+          {
+            "address": [
+              "1",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "農業機械化の促進に資するためにする農機具の改良に関する試験研究及び調査を行うこと。"
+          },
+          {
+            "address": [
+              "1",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "認定計画に係る高性能農業機械実用化促進事業の実施に必要な資金の出資を行うこと。"
+          },
+          {
+            "address": [
+              "1",
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "農業機械化適応農業資材の開発に関する試験研究及び調査を行うこと。"
+          },
+          {
+            "address": [
+              "1",
+              "4"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[4]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "型式検査の実施等第三章の規定によりその業務に属させられた事項を処理すること。"
+          },
+          {
+            "address": [
+              "1",
+              "5"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[5]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "農機具の鑑定を行うこと。"
+          },
+          {
+            "address": [
+              "1",
+              "6"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[6]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "第一号及び第三号に掲げる業務に係る成果を普及すること。"
+          },
+          {
+            "address": [
+              "1",
+              "7"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[7]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[7]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "前各号に掲げる業務に附帯する業務を行うこと。"
+          },
+          {
+            "address": [
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "前項第一号に掲げる業務（高性能農業機械の開発に関するものに限る。）及び同項第三号に掲げる業務は、基本方針に従つて行うものとする。"
+          }
+        ],
+        "date": "2018-04-01",
+        "labels": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429AC0000000019",
+          "current_revision_status": "Repeal",
+          "repeal_date": "2018-04-01",
+          "repeal_status": "Repeal"
+        },
+        "revision": "328AC1000000252_20180401_429AC0000000019",
+        "sha256": "95414c72acd39ce354129fafc7b5b16aad0035bedcdedec8a41c36f603ff4cd6",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/328AC1000000252?asof=2018-04-01&response_format=xml"
+      }
+    ],
+    "exact_edition": {
+      "amendment": "平成二十九年法律第十九号",
+      "date": "2017-04-21",
+      "law_number": "昭和二十八年法律第二百五十二号",
+      "revision": "328AC1000000252_20170421_429AC0000000019",
+      "sha256": "e8b5ad72e3e20bb6711b493544e4adf8b3edef78391f49bed794c3a64ee1bafc",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/328AC1000000252_20170421_429AC0000000019?response_format=xml"
+    },
+    "explicit_former_reference": "source-bound-addresses",
+    "history": {
+      "repeal": {
+        "abbrev": null,
+        "amendment_enforcement_comment": null,
+        "amendment_enforcement_date": "2018-04-01",
+        "amendment_law_id": "429AC0000000019",
+        "amendment_law_num": "平成二十九年法律第十九号",
+        "amendment_law_title": "農業機械化促進法を廃止する等の法律",
+        "amendment_law_title_kana": "",
+        "amendment_promulgate_date": "2017-04-21",
+        "amendment_scheduled_enforcement_date": null,
+        "amendment_type": "8",
+        "category": "農業",
+        "current_revision_status": "Repeal",
+        "law_revision_id": "328AC1000000252_20180401_429AC0000000019",
+        "law_title": "農業機械化促進法",
+        "law_title_kana": "のうぎょうきかいかそくしんほう",
+        "law_type": "Act",
+        "mission": "New",
+        "remain_in_force": false,
+        "repeal_date": "2018-04-01",
+        "repeal_status": "Repeal",
+        "updated": "2023-12-15T10:33:43+09:00"
+      },
+      "selection": {
+        "date": "2018-03-31",
+        "excluded_or_unranked": [
+          "328AC1000000252_20180401_429AC0000000019"
+        ],
+        "latest_dated_candidates": [
+          "328AC1000000252_20170421_429AC0000000019"
+        ],
+        "legal_applicability": "unverified"
+      },
+      "sha256": "554062f55dbc9ba59fb34dfcd93fcc06af9c98a8ec837fe1b9c6d8a5e0900f6b",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/328AC1000000252?response_format=json"
+    },
+    "ordinary_application_on_repeal_date": "repealed",
+    "selected_items": [
+      {
+        "address": [
+          "1",
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[1]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+        ],
+        "text": "農業機械化の促進に資するためにする農機具の改良に関する試験研究及び調査を行うこと。"
+      },
+      {
+        "address": [
+          "1",
+          "3"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[3]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]"
+        ],
+        "text": "農業機械化適応農業資材の開発に関する試験研究及び調査を行うこと。"
+      },
+      {
+        "address": [
+          "1",
+          "4"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[4]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]"
+        ],
+        "text": "型式検査の実施等第三章の規定によりその業務に属させられた事項を処理すること。"
+      },
+      {
+        "address": [
+          "1",
+          "5"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[5]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]"
+        ],
+        "text": "農機具の鑑定を行うこと。"
+      }
+    ]
+  },
+  "legal_applicability": "unverified",
+  "limits": [
+    "The tax carve-out refers to four former business categories and is not a statement of general continuing effect.",
+    "The acquisition-date rule is limited to the enacted real estate acquisition tax clause.",
+    "Eligibility depends on which asset and business are involved, delegated rules and applicable facts."
+  ],
+  "parent_audit_sha256": "b58be1d3c82ab65be021903297024827688da20a218b92a4421775e9a59191fc",
+  "publications": {
+    "repeal": {
+      "commencement": [
+        "DA00018",
+        "第一条　この法律は、平成三十年四月一日から施行する。ただし、附則第四条の規定は、公布の日から施行する。"
+      ],
+      "directive": [
+        "CA00003",
+        "第一条　農業機械化促進法（昭和二十八年法律第二百五十二号）は、廃止する。"
+      ],
+      "effective_date": "2018-04-01",
+      "research_act_directive": [
+        "CA00008",
+        "第十四条第一項第一号中「鑑定」の下に「、検査（農機具についての検査に限る。）」を加え、「（次項に規定する業務に該当するものを除く。）」を削り、同条第二項を削り、同条第三項中「第四条第三項」を「第四条第二項」に改め、同項を同条第二項とし、同条第四項中「前三項」を「前二項」に改め、同項を同条第三項とし、同条第五項中「前各項」を「前三項」に改め、同項を同条第四項とする。"
+      ],
+      "research_act_heading": [
+        "CA00005",
+        "第二条　国立研究開発法人農業・食品産業技術総合研究機構法（平成十一年法律第百九十二号）の一部を次のように改正する。"
+      ],
+      "savings": [
+        [
+          "DA00020",
+          "第二条　第一条の規定による廃止前の農業機械化促進法第十六条第一項第二号の規定により行われた出資に係る同法第五条の六第二項に規定する認定計画の変更の認定及び認定の取消し並びに当該認定計画に係る同条第一項に規定する認定事業者に対する同法第五条の八の規定による報告の徴収については、なお従前の例による。"
+        ],
+        [
+          "DA00022",
+          "第三条　この法律の施行前にした行為及び前条の規定によりなお従前の例によることとされる場合におけるこの法律の施行後にした行為に対する罰則の適用については、なお従前の例による。"
+        ],
+        [
+          "DA00024",
+          "第四条　前二条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。"
+        ]
+      ],
+      "source": {
+        "archive": "ndl/house-enactments/7a41d409339f3cf998420de050c1410e2b21f2c9494c69a9c014c4af889d4da6.html",
+        "bytes": 12405,
+        "page_title": "農業機械化促進法を廃止する等の法律",
+        "sha256": "c5e89c4766bbbf0f4a118f6b8303788c89bb24064346221e37af4ab4957c11b3",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19320170421019.htm"
+      }
+    },
+    "tax": {
+      "application": [
+        "DA00794",
+        "第十五条　新法の規定中不動産取得税に関する部分は、施行日以後の不動産の取得に対して課すべき不動産取得税について適用し、施行日前の不動産の取得に対して課する不動産取得税については、なお従前の例による。"
+      ],
+      "commencement_clauses": [
+        [
+          "DA00702",
+          "第一条　この法律は、平成三十年四月一日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+        ],
+        [
+          "DA00703",
+          "一　第一条中地方税法第七十二条の百九第二項の改正規定　公布の日から起算して十日を経過した日"
+        ],
+        [
+          "DA00704",
+          "二　第一条中地方税法第七十四条の改正規定、同法第七十四条の三の次に一条を加える改正規定、同法第七十四条の四、第七十四条の五及び第四百六十四条の改正規定、同法第四百六十六条の次に一条を加える改正規定並びに同法第四百六十七条及び第四百六十八条の改正規定並びに第七条（地方税法等の一部を改正する法律（平成二十七年法律第二号）附則第十二条第三項から第六項まで、第八項、第九項及び第十一項並びに第二十条第五項の改正規定を除く。）並びに附則第十条及び第二十三条の規定　平成三十年十月一日"
+        ],
+        [
+          "DA00705",
+          "三　第一条中地方税法第十九条の七第一項ただし書、第二十三条第一項第十八号、第四十五条の二第一項、第五十五条の二第一項、第七十二条第五号、第七十二条の三十九の二第一項、第二百九十二条第一項第十四号、第三百十七条の二第一項及び第三百二十一条の十一の二第一項の改正規定並びに同法附則第三十四条の二第三項及び第六項の改正規定並びに第九条（次号及び第七号に掲げる改正規定を除く。）並びに次条第一項及び第六項から第九項まで並びに附則第六条第二項から第八項まで、第十七条第一項及び第六項から第九項まで並びに第三十七条の規定　平成三十一年一月一日"
+        ],
+        [
+          "DA00706",
+          "四　第二条、第九条中外国居住者等の所得に対する相互主義による所得税等の非課税等に関する法律第四十条第三項の改正規定及び第十一条並びに附則第三条、第七条、第二十一条、第三十四条及び第三十五条の規定　平成三十一年四月一日"
+        ],
+        [
+          "DA00707",
+          "五　第三条（次号に掲げる改正規定を除く。）及び第十二条並びに附則第十一条及び第二十四条の規定　平成三十一年十月一日"
+        ],
+        [
+          "DA00708",
+          "六　第三条中地方税法第二十三条第一項、第五十三条第十五項、第二百九十二条第一項及び第三百二十一条の八第十五項の改正規定並びに同法附則第四十八条の改正規定並びに附則第四条及び第十八条の規定　平成三十二年一月一日"
+        ],
+        [
+          "DA00709",
+          "七　第四条（次号及び第九号に掲げる改正規定を除く。）並びに第九条中外国居住者等の所得に対する相互主義による所得税等の非課税等に関する法律第三十八条第一項ただし書の改正規定、同条第五項の改正規定（「第七十二条の三十三第三項」を「第七十二条の三十一第三項」に改める部分に限る。）及び同法第四十条第五項の改正規定（「第七十二条の三十三第三項」を「第七十二条の三十一第三項」に改める部分に限る。）並びに附則第五条第二項、第八条、第九条及び第十九条第二項の規定　平成三十二年四月一日"
+        ],
+        [
+          "DA00710",
+          "八　第四条中地方税法第七十四条の四第三項、第七十四条の五、第四百六十七条第三項及び第四百六十八条の改正規定並びに附則第十二条及び第二十五条の規定　平成三十二年十月一日"
+        ],
+        [
+          "DA00711",
+          "九　第四条中地方税法第二十三条第一項、第二十四条の五第一項第二号、第三十四条第一項第十号の二及び第二項、第三十七条、第二百九十二条第一項、第二百九十五条第一項第二号、第三百十四条の二第一項第十号の二及び第二項並びに第三百十四条の六の改正規定並びに同法附則第三条の三第一項の改正規定（「得た金額」の下に「に十万円を加算した金額」を加える改正規定に限る。）並びに同条第二項、第四項及び第五項の改正規定並びに附則第五条第一項及び第十九条第一項の規定　平成三十三年一月一日"
+        ],
+        [
+          "DA00712",
+          "十　第五条並びに附則第十三条及び第二十六条の規定　平成三十三年十月一日"
+        ],
+        [
+          "DA00713",
+          "十一　第六条並びに附則第十四条及び第二十七条の規定　平成三十四年十月一日"
+        ],
+        [
+          "DA00714",
+          "十二　第一条中地方税法附則第八条第十五項を同条第十七項とし、同項の前に二項を加える改正規定並びに同法附則第十五条に三項を加える改正規定（同条第四十七項に係る部分に限る。）並びに次条第三項及び第四項並びに附則第十七条第三項及び第四項の規定　生産性向上特別措置法（平成三十年法律第▼▼▼号）の施行の日"
+        ],
+        [
+          "DA00715",
+          "十三　第一条中地方税法附則第十一条に二項を加える改正規定（同条第十五項に係る部分に限る。）及び同法附則第十五条に三項を加える改正規定（同条第四十八項に係る部分に限る。）　都市再生特別措置法等の一部を改正する法律（平成三十年法律第▼▼▼号）の施行の日"
+        ],
+        [
+          "DA00716",
+          "十四　第一条中地方税法第七十三条の四第一項第二十一号の改正規定並びに同法附則第十一条に二項を加える改正規定（同条第十六項に係る部分に限る。）及び同法附則第十五条第四十三項の改正規定　産業競争力強化法等の一部を改正する法律（平成三十年法律第▼▼▼号）の施行の日"
+        ],
+        [
+          "DA00717",
+          "十五　第一条中地方税法第七十三条の十四第十四項及び第三百四十九条の三第三十一項の改正規定　生活困窮者等の自立を促進するための生活困窮者自立支援法等の一部を改正する法律（平成三十年法律第▼▼▼号）の施行の日"
+        ]
+      ],
+      "directive": [
+        "CA00040",
+        "第七十三条の四第一項第九号中「農業災害補償法」を「農業保険法」に、「第九十八条の二」を「第百三十一条第一項」に、「第百三十二条第一項」を「第百七十二条、第百七十四条及び第百八十七条」に改め、同項第十一号中「同条第一項第一号」を「同項第一号」に、「同条第一項第十三号」を「同項第十三号」に改め、同項第二十一号中「第四十二条第一項第一号」を「第五十四条第一項第一号」に改め、同項第三十二号中「）第十四条第一項第一号」を「。以下この号において「機構法」という。）第十四条第一項第一号に規定する業務（農業機械化促進法を廃止する等の法律（平成二十九年法律第十九号）第一条の規定による廃止前の農業機械化促進法（昭和二十八年法律第二百五十二号）第十六条第一項第一号及び第三号から第五号までに規定する業務に該当するものを除く。）又は機構法第十四条第一項第二号」に、「又は第三項から第五項まで」を「若しくは第二項から第四項まで」に改める。"
+      ],
+      "effective_date": "2018-04-01",
+      "replacements": [
+        [
+          "）第十四条第一項第一号",
+          "。以下この号において「機構法」という。）第十四条第一項第一号に規定する業務（農業機械化促進法を廃止する等の法律（平成二十九年法律第十九号）第一条の規定による廃止前の農業機械化促進法（昭和二十八年法律第二百五十二号）第十六条第一項第一号及び第三号から第五号までに規定する業務に該当するものを除く。）又は機構法第十四条第一項第二号"
+        ],
+        [
+          "又は第三項から第五項まで",
+          "若しくは第二項から第四項まで"
+        ]
+      ],
+      "same_article_exception": [
+        "DA00716",
+        "十四　第一条中地方税法第七十三条の四第一項第二十一号の改正規定並びに同法附則第十一条に二項を加える改正規定（同条第十六項に係る部分に限る。）及び同法附則第十五条第四十三項の改正規定　産業競争力強化法等の一部を改正する法律（平成三十年法律第▼▼▼号）の施行の日"
+      ],
+      "source": {
+        "archive": "ndl/house-enactments/8bfa9c1808c30596dc4b19f6e6d0789a09d4271d0e3a131a8f6985d3bd439400.html",
+        "bytes": 457501,
+        "page_title": "地方税法等の一部を改正する法律",
+        "sha256": "1f25e693709d75859f2f629f6e459d45da82cb305c34ce40eeb4ddce282eca26",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19620180331003.htm"
+      }
+    }
+  },
+  "range": {
+    "addresses": [
+      [
+        "16",
+        "1",
+        "1"
+      ],
+      [
+        "16",
+        "1",
+        "3"
+      ],
+      [
+        "16",
+        "1",
+        "4"
+      ],
+      [
+        "16",
+        "1",
+        "5"
+      ]
+    ],
+    "quote": "農業機械化促進法を廃止する等の法律（平成二十九年法律第十九号）第一条の規定による廃止前の農業機械化促進法（昭和二十八年法律第二百五十二号）第十六条第一項第一号及び第三号から第五号まで",
+    "range": [
+      3,
+      5
+    ],
+    "singleton": 1,
+    "span": [
+      100,
+      191
+    ]
+  },
+  "research_act_replay": {
+    "after": {
+      "article": [
+        {
+          "address": [
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "研究機構は、第四条第一項の目的を達成するため、次に掲げる業務を行う。"
+        },
+        {
+          "address": [
+            "1",
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "農業等に関する技術上の試験及び研究、調査、分析、鑑定、検査（農機具についての検査に限る。）並びに講習を行うこと。"
+        },
+        {
+          "address": [
+            "1",
+            "2"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "家畜及び家きん専用の血清類及び薬品の製造及び配布を行うこと。"
+        },
+        {
+          "address": [
+            "1",
+            "3"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[3]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "試験及び研究のため加工した食品並びにその原料又は材料の配布を行うこと。"
+        },
+        {
+          "address": [
+            "1",
+            "4"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[4]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "原蚕種並びに桑の接穂及び苗木の生産及び配布を行うこと。"
+        },
+        {
+          "address": [
+            "1",
+            "5"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[5]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "生物系特定産業技術に関する基礎的な試験及び研究を他に委託して行い、その成果を普及すること。"
+        },
+        {
+          "address": [
+            "1",
+            "6"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[6]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "前各号に掲げる業務に附帯する業務を行うこと。"
+        },
+        {
+          "address": [
+            "2"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[2]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "研究機構は、第四条第二項の目的を達成するため、次に掲げる業務を行う。"
+        },
+        {
+          "address": [
+            "2",
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[2]/Item[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[2]/Item[1]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "種苗法第十五条第二項及び第四十七条第二項の規定による栽培試験を行うこと。"
+        },
+        {
+          "address": [
+            "2",
+            "2"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[2]/Item[2]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[2]/Item[2]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "農作物（飼料作物を除く。）の種苗の検査を行うこと。"
+        },
+        {
+          "address": [
+            "2",
+            "3"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[2]/Item[3]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[2]/Item[3]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "ばれいしょ及びさとうきびの増殖に必要な種苗の生産及び配布を行うこと。"
+        },
+        {
+          "address": [
+            "2",
+            "4"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[2]/Item[4]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[2]/Item[4]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "前三号に掲げる業務に附帯する業務を行うこと。"
+        },
+        {
+          "address": [
+            "3"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[3]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "研究機構は、前二項に規定する業務のほか、次に掲げる業務を行う。"
+        },
+        {
+          "address": [
+            "3",
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[3]/Item[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "種苗法第六十三条第一項の規定による集取"
+        },
+        {
+          "address": [
+            "3",
+            "2"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[3]/Item[2]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[3]/Item[2]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "遺伝子組換え生物等の使用等の規制による生物の多様性の確保に関する法律（平成十五年法律第九十七号）第三十二条第一項の規定による立入り、質問、検査及び収去"
+        },
+        {
+          "address": [
+            "4"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[4]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "研究機構は、前三項に規定する業務のほか、これらの業務の遂行に支障のない範囲内で、林木の品種改良のための放射線の利用に関する試験及び研究を行うことができる。"
+        }
+      ],
+      "source": {
+        "date": "2018-04-01",
+        "labels": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429AC0000000019",
+          "current_revision_status": "PreviousEnforced",
+          "repeal_date": null,
+          "repeal_status": "None"
+        },
+        "revision": "411AC0000000192_20180401_429AC0000000019",
+        "sha256": "f72084a1a61d3018dd01d811fcc5128529bc0d4668725c5ff8ccb6c68802a1a3",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000192?asof=2018-04-01&response_format=xml"
+      }
+    },
+    "before": {
+      "article": [
+        {
+          "address": [
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "研究機構は、第四条第一項の目的を達成するため、次に掲げる業務を行う。"
+        },
+        {
+          "address": [
+            "1",
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "農業等に関する技術上の試験及び研究、調査、分析、鑑定並びに講習を行うこと（次項に規定する業務に該当するものを除く。）。"
+        },
+        {
+          "address": [
+            "1",
+            "2"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "家畜及び家きん専用の血清類及び薬品の製造及び配布を行うこと。"
+        },
+        {
+          "address": [
+            "1",
+            "3"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[3]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "試験及び研究のため加工した食品並びにその原料又は材料の配布を行うこと。"
+        },
+        {
+          "address": [
+            "1",
+            "4"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[4]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "原蚕種並びに桑の接穂及び苗木の生産及び配布を行うこと。"
+        },
+        {
+          "address": [
+            "1",
+            "5"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[5]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "生物系特定産業技術に関する基礎的な試験及び研究を他に委託して行い、その成果を普及すること。"
+        },
+        {
+          "address": [
+            "1",
+            "6"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[6]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "前各号に掲げる業務に附帯する業務を行うこと。"
+        },
+        {
+          "address": [
+            "2"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[2]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "研究機構は、第四条第二項の目的を達成するため、農業機械化促進法第十六条第一項に規定する業務を行う。"
+        },
+        {
+          "address": [
+            "3"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[3]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "研究機構は、第四条第三項の目的を達成するため、次に掲げる業務を行う。"
+        },
+        {
+          "address": [
+            "3",
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[3]/Item[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[3]/Item[1]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "種苗法第十五条第二項及び第四十七条第二項の規定による栽培試験を行うこと。"
+        },
+        {
+          "address": [
+            "3",
+            "2"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[3]/Item[2]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[3]/Item[2]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "農作物（飼料作物を除く。）の種苗の検査を行うこと。"
+        },
+        {
+          "address": [
+            "3",
+            "3"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[3]/Item[3]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[3]/Item[3]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "ばれいしょ及びさとうきびの増殖に必要な種苗の生産及び配布を行うこと。"
+        },
+        {
+          "address": [
+            "3",
+            "4"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[3]/Item[4]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[3]/Item[4]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "前三号に掲げる業務に附帯する業務を行うこと。"
+        },
+        {
+          "address": [
+            "4"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[4]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "研究機構は、前三項に規定する業務のほか、次に掲げる業務を行う。"
+        },
+        {
+          "address": [
+            "4",
+            "1"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[4]/Item[1]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[4]/Item[1]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "種苗法第六十三条第一項の規定による集取"
+        },
+        {
+          "address": [
+            "4",
+            "2"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[4]/Item[2]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[4]/Item[2]/ItemSentence[1]/Sentence[1]"
+          ],
+          "text": "遺伝子組換え生物等の使用等の規制による生物の多様性の確保に関する法律（平成十五年法律第九十七号）第三十二条第一項の規定による立入り、質問、検査及び収去"
+        },
+        {
+          "address": [
+            "5"
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[5]",
+          "sentences": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]"
+          ],
+          "text": "研究機構は、前各項に規定する業務のほか、これらの業務の遂行に支障のない範囲内で、林木の品種改良のための放射線の利用に関する試験及び研究を行うことができる。"
+        }
+      ],
+      "source": {
+        "date": "2018-03-31",
+        "labels": {
+          "amendment_enforcement_date": "2017-04-21",
+          "amendment_law_id": "429AC0000000019",
+          "current_revision_status": "PreviousEnforced",
+          "repeal_date": null,
+          "repeal_status": "None"
+        },
+        "revision": "411AC0000000192_20170421_429AC0000000019",
+        "sha256": "3a89dea0cabbb3416758fa51252ee30bc35a5d8a5188046aaab32036e03e2c3f",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/411AC0000000192?asof=2018-03-31&response_format=xml"
+      }
+    },
+    "deleted_paragraph": "2",
+    "edits": [
+      {
+        "address": [
+          "1",
+          "1"
+        ],
+        "after": "並びに講習を行うこと（次項に規定する業務に該当するものを除く。）。",
+        "amendment": "H29/19 Art 2",
+        "before": "農業等に関する技術上の試験及び研究、調査、分析、",
+        "new": "鑑定、検査（農機具についての検査に限る。）",
+        "old": "鑑定"
+      },
+      {
+        "address": [
+          "1",
+          "1"
+        ],
+        "after": "。",
+        "amendment": "H29/19 Art 2",
+        "before": "農業等に関する技術上の試験及び研究、調査、分析、鑑定、検査（農機具についての検査に限る。）並びに講習を行うこと",
+        "new": "",
+        "old": "（次項に規定する業務に該当するものを除く。）"
+      },
+      {
+        "address": [
+          "3"
+        ],
+        "after": "の目的を達成するため、次に掲げる業務を行う。",
+        "amendment": "H29/19 Art 2",
+        "before": "研究機構は、",
+        "new": "第四条第二項",
+        "old": "第四条第三項"
+      },
+      {
+        "address": [
+          "4"
+        ],
+        "after": "に規定する業務のほか、次に掲げる業務を行う。",
+        "amendment": "H29/19 Art 2",
+        "before": "研究機構は、",
+        "new": "前二項",
+        "old": "前三項"
+      },
+      {
+        "address": [
+          "5"
+        ],
+        "after": "に規定する業務のほか、これらの業務の遂行に支障のない範囲内で、林木の品種改良のための放射線の利用に関する試験及び研究を行うことができる。",
+        "amendment": "H29/19 Art 2",
+        "before": "研究機構は、",
+        "new": "前三項",
+        "old": "前各項"
+      }
+    ],
+    "paragraphs_renumbered": [
+      [
+        "3",
+        "2"
+      ],
+      [
+        "4",
+        "3"
+      ],
+      [
+        "5",
+        "4"
+      ]
+    ],
+    "projected": [
+      {
+        "address": [
+          "1"
+        ],
+        "text": "研究機構は、第四条第一項の目的を達成するため、次に掲げる業務を行う。"
+      },
+      {
+        "address": [
+          "1",
+          "1"
+        ],
+        "text": "農業等に関する技術上の試験及び研究、調査、分析、鑑定、検査（農機具についての検査に限る。）並びに講習を行うこと。"
+      },
+      {
+        "address": [
+          "1",
+          "2"
+        ],
+        "text": "家畜及び家きん専用の血清類及び薬品の製造及び配布を行うこと。"
+      },
+      {
+        "address": [
+          "1",
+          "3"
+        ],
+        "text": "試験及び研究のため加工した食品並びにその原料又は材料の配布を行うこと。"
+      },
+      {
+        "address": [
+          "1",
+          "4"
+        ],
+        "text": "原蚕種並びに桑の接穂及び苗木の生産及び配布を行うこと。"
+      },
+      {
+        "address": [
+          "1",
+          "5"
+        ],
+        "text": "生物系特定産業技術に関する基礎的な試験及び研究を他に委託して行い、その成果を普及すること。"
+      },
+      {
+        "address": [
+          "1",
+          "6"
+        ],
+        "text": "前各号に掲げる業務に附帯する業務を行うこと。"
+      },
+      {
+        "address": [
+          "2"
+        ],
+        "text": "研究機構は、第四条第二項の目的を達成するため、次に掲げる業務を行う。"
+      },
+      {
+        "address": [
+          "2",
+          "1"
+        ],
+        "text": "種苗法第十五条第二項及び第四十七条第二項の規定による栽培試験を行うこと。"
+      },
+      {
+        "address": [
+          "2",
+          "2"
+        ],
+        "text": "農作物（飼料作物を除く。）の種苗の検査を行うこと。"
+      },
+      {
+        "address": [
+          "2",
+          "3"
+        ],
+        "text": "ばれいしょ及びさとうきびの増殖に必要な種苗の生産及び配布を行うこと。"
+      },
+      {
+        "address": [
+          "2",
+          "4"
+        ],
+        "text": "前三号に掲げる業務に附帯する業務を行うこと。"
+      },
+      {
+        "address": [
+          "3"
+        ],
+        "text": "研究機構は、前二項に規定する業務のほか、次に掲げる業務を行う。"
+      },
+      {
+        "address": [
+          "3",
+          "1"
+        ],
+        "text": "種苗法第六十三条第一項の規定による集取"
+      },
+      {
+        "address": [
+          "3",
+          "2"
+        ],
+        "text": "遺伝子組換え生物等の使用等の規制による生物の多様性の確保に関する法律（平成十五年法律第九十七号）第三十二条第一項の規定による立入り、質問、検査及び収去"
+      },
+      {
+        "address": [
+          "4"
+        ],
+        "text": "研究機構は、前三項に規定する業務のほか、これらの業務の遂行に支障のない範囲内で、林木の品種改良のための放射線の利用に関する試験及び研究を行うことができる。"
+      }
+    ]
+  },
+  "source_reference": {
+    "address": [
+      "16",
+      "1",
+      "1"
+    ],
+    "asof": "2024-04-12",
+    "law_candidates": [
+      "328AC1000000252"
+    ],
+    "legal_applicability": "unverified",
+    "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[42]/ItemSentence[1]/Sentence[1]",
+    "quote": "昭和二十八年法律第二百五十二号）第十六条第一項第一号",
+    "revision": "325AC0000000226_20240412_506AC0000000004",
+    "source_sha256": "e10a4451d7b761ea9c17cd56d4a8b0f545e4ae9565fe05907178d1ebcfb5fb27",
+    "span": [
+      153,
+      179
+    ],
+    "status": "pre-cessation-context-unresolved",
+    "targets": [],
+    "temporal_qualifier": {
+      "law_title": "農業機械化促進法",
+      "quote": "廃止前の農業機械化促進法（",
+      "span": [
+        140,
+        153
+      ]
+    }
+  },
+  "tax_replay": {
+    "amended": {
+      "address": [
+        "73_4",
+        "1",
+        "32"
+      ],
+      "owner_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[42]",
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[42]/ItemSentence[1]/Sentence[1]",
+      "source": {
+        "date": "2018-04-01",
+        "labels": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "430AC0000000003",
+          "current_revision_status": "PreviousEnforced",
+          "repeal_date": null,
+          "repeal_status": "None"
+        },
+        "revision": "325AC0000000226_20180401_430AC0000000003",
+        "sha256": "271c352d6350355343e3d1327f545dac68807bb3e21d5c31c8b622688257d418",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2018-04-01&response_format=xml"
+      },
+      "text": "国立研究開発法人農業・食品産業技術総合研究機構が国立研究開発法人農業・食品産業技術総合研究機構法（平成十一年法律第百九十二号。以下この号において「機構法」という。）第十四条第一項第一号に規定する業務（農業機械化促進法を廃止する等の法律（平成二十九年法律第十九号）第一条の規定による廃止前の農業機械化促進法（昭和二十八年法律第二百五十二号）第十六条第一項第一号及び第三号から第五号までに規定する業務に該当するものを除く。）又は機構法第十四条第一項第二号から第四号まで若しくは第二項から第四項までに規定する業務の用に供する不動産で政令で定めるもの"
+    },
+    "before": {
+      "address": [
+        "73_4",
+        "1",
+        "32"
+      ],
+      "owner_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[42]",
+      "sentence_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[42]/ItemSentence[1]/Sentence[1]",
+      "source": {
+        "date": "2018-03-31",
+        "labels": {
+          "amendment_enforcement_date": "2018-01-01",
+          "amendment_law_id": "429AC0000000002",
+          "current_revision_status": "PreviousEnforced",
+          "repeal_date": null,
+          "repeal_status": "None"
+        },
+        "revision": "325AC0000000226_20180101_429AC0000000002",
+        "sha256": "5faf9130bfe21055488e60eb5bc0d36f94f0334fc1d4d7b7e8ac67f921d0bec0",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2018-03-31&response_format=xml"
+      },
+      "text": "国立研究開発法人農業・食品産業技術総合研究機構が国立研究開発法人農業・食品産業技術総合研究機構法（平成十一年法律第百九十二号）第十四条第一項第一号から第四号まで又は第三項から第五項までに規定する業務の用に供する不動産で政令で定めるもの"
+    },
+    "replayed_text": "国立研究開発法人農業・食品産業技術総合研究機構が国立研究開発法人農業・食品産業技術総合研究機構法（平成十一年法律第百九十二号。以下この号において「機構法」という。）第十四条第一項第一号に規定する業務（農業機械化促進法を廃止する等の法律（平成二十九年法律第十九号）第一条の規定による廃止前の農業機械化促進法（昭和二十八年法律第二百五十二号）第十六条第一項第一号及び第三号から第五号までに規定する業務に該当するものを除く。）又は機構法第十四条第一項第二号から第四号まで若しくは第二項から第四項までに規定する業務の用に供する不動産で政令で定めるもの",
+    "substitutions": [
+      {
+        "address": [
+          "73_4",
+          "1",
+          "32"
+        ],
+        "after": "から第四号まで又は第三項から第五項までに規定する業務の用に供する不動産で政令で定めるもの",
+        "amendment": "H30/3 Art 1",
+        "before": "国立研究開発法人農業・食品産業技術総合研究機構が国立研究開発法人農業・食品産業技術総合研究機構法（平成十一年法律第百九十二号",
+        "new": "。以下この号において「機構法」という。）第十四条第一項第一号に規定する業務（農業機械化促進法を廃止する等の法律（平成二十九年法律第十九号）第一条の規定による廃止前の農業機械化促進法（昭和二十八年法律第二百五十二号）第十六条第一項第一号及び第三号から第五号までに規定する業務に該当するものを除く。）又は機構法第十四条第一項第二号",
+        "old": "）第十四条第一項第一号"
+      },
+      {
+        "address": [
+          "73_4",
+          "1",
+          "32"
+        ],
+        "after": "に規定する業務の用に供する不動産で政令で定めるもの",
+        "amendment": "H30/3 Art 1",
+        "before": "国立研究開発法人農業・食品産業技術総合研究機構が国立研究開発法人農業・食品産業技術総合研究機構法（平成十一年法律第百九十二号。以下この号において「機構法」という。）第十四条第一項第一号に規定する業務（農業機械化促進法を廃止する等の法律（平成二十九年法律第十九号）第一条の規定による廃止前の農業機械化促進法（昭和二十八年法律第二百五十二号）第十六条第一項第一号及び第三号から第五号までに規定する業務に該当するものを除く。）又は機構法第十四条第一項第二号から第四号まで",
+        "new": "若しくは第二項から第四項まで",
+        "old": "又は第三項から第五項まで"
+      }
+    ]
+  }
+}

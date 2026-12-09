@@ -1,0 +1,22 @@
+{
+  "bindings": {
+    "47a38a41ae35cbd2e556deede137be7cae8af3b7a97d8eeb86bd180a3585cb85": {
+      "kind": "approval-duty-differs-on-compliant-special-project",
+      "report_sha256": "dd1b5538c53c030231652eae4112a32498306d0f1b62e8db754d856c6b9f45f6",
+      "revision": "324AC0000000195_20250601_504AC0000000068"
+    },
+    "eac4356e151264708ad8351c8eb25620b3d9382f28c79e11fea1d600794f8717": {
+      "kind": "no-conflict-under-either-next-paragraph-scope",
+      "report_sha256": "dd1b5538c53c030231652eae4112a32498306d0f1b62e8db754d856c6b9f45f6",
+      "revision": "324AC0000000195_20250601_504AC0000000068"
+    },
+    "f60d7e3c160f772b84cc6d9ddd78458905ec8102acaf8ccc81e170bd4238b81b": {
+      "kind": "hypothetical-omission-falsely-overlaps",
+      "report_sha256": "dd1b5538c53c030231652eae4112a32498306d0f1b62e8db754d856c6b9f45f6",
+      "revision": "324AC0000000195_20250601_504AC0000000068"
+    }
+  },
+  "lean_sha256": "fc4a1d658090265aded6f17e1ad8b262e198df63f87fc7525b18b26d9a5bf54c",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "report_sha256": "dd1b5538c53c030231652eae4112a32498306d0f1b62e8db754d856c6b9f45f6"
+}

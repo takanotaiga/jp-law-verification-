@@ -1,0 +1,37 @@
+{
+  "archive_snapshots_identical": false,
+  "conditions": "Concurrent workloads differed. Wall times describe these runs; date classification and available archives also changed.",
+  "grouped_scan": {
+    "candidate_editions": 3781,
+    "candidate_editions_projected": 1254,
+    "citation_edition_pairs": 26238,
+    "max_rss_kib": 277940,
+    "report_sha256": "4b7b886353dfb2627d680f36e8707463b25bf9f537a565360eb931032c190531",
+    "source_cache_hits": 0,
+    "source_revisions": 809,
+    "wall_seconds": 249.423
+  },
+  "interrupted_replay": {
+    "comparison": "byte-identical",
+    "exit_code": -9,
+    "killed_after": 1,
+    "resume_log": [
+      "Source revisions: 8/8, 1 resumed, 404 references",
+      "Candidate editions: 256/386, 113 projected",
+      "Candidate editions: 386/386, 168 projected",
+      "8 {'edition-candidates': 350, 'paragraph-context-unresolved': 36, 'context-unresolved': 7, 'law-unavailable': 9, 'pre-cessation-context-unresolved': 2} {'address-present': 188, 'body-unavailable': 227}"
+    ],
+    "total": 8
+  },
+  "prior_scan": {
+    "max_rss_kib": 315808,
+    "report_sha256": "30eebc144a713b2541d92d6dcd30156546d9caf4d978f99522878f79fe97cb64",
+    "wall_seconds": 1772.19
+  },
+  "reference_source_records_identical": 25336,
+  "reference_status_changes": {
+    "edition-candidates -> cessation-context-unresolved": 6,
+    "edition-candidates -> pre-cessation-context-unresolved": 52,
+    "edition-unavailable -> pre-cessation-context-unresolved": 54
+  }
+}

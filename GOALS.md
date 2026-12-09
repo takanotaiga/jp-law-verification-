@@ -32,7 +32,9 @@ The historical-text, population-wide reference accuracy, independent semantic re
 
 家畜伝染病予防法施行規則の標本 `anchor-06` では、第1条が「法」を家畜伝染病予防法と定義する。括弧内の「第九号を除く」に先行する引用は「法第四十六条の六第二項」で、同法の対象版に第46条の6第2項第9号がある。現行の抽出はその号を施行規則内の項に割り当てている。回帰検査では、略称の宣言、括弧内の先行する引用、対象版の原XMLの三者を照合し、省略が同一法令と同一項に限られる場合を確認する。 [固定した標本文](evidence/citation-sample.json) · [対象法令](https://laws.e-gov.go.jp/law/326AC1000000166)
 
-復興財源確保法の標本 `anchor-19` は第73行第2欄にあり、罫線が開いた第1欄を第20行までたどると租税特別措置法の表示がある。同法の対象版では第40条の3の3第22項第1・2号、第23項、第25項がすべて存在する。回帰検査では、同じ表の列と罫線を再構成し、法令名とセル内の省略番号を原XMLに結び付ける。 [固定した標本文](evidence/citation-sample.json) · [対象法令](https://laws.e-gov.go.jp/law/332AC0000000026)
+「法第…条第…項各号（第…号を除く。）」の固定した語形を索引10,955版の7,687,724文で監査した。48件のうち14件で有効な法令略称の宣言、引用先の法令、括弧内で除外される号を原XMLから確認した。既存の抽出結果ではこの14件中8件が欠落扱い、6件が別の自法の号に誤帰属していた。27件は基準日の現行版でないため、7件は本則の通常本文外のため保留した。`make alias-exception-audit` で候補と原文を再検査できる。 [全件の分類](evidence/alias-exception-items.json)
+
+復興財源確保法第33条第1項の読替表は、索引の3版すべてで四欄を再構成した。本文526行の第1欄を11の法令群に帰属できた。現行版の標本 `anchor-19` は第73行第2欄にあり、53箇所の開いた罫線を第20行までたどると租税特別措置法の表示がある。同法第40条の3の3第22項第1・2号、第23項、第25項を原XMLで確認した。令和8年法律第12号が2027年1月1日から指定する「第二十二項各号」は、索引の対象12版すべてで同じ四つの参照先になった。2028年表示版のAPIの日付は施行予定日。`make reconstruction-tax-substitution-audit` で公布文、表の罫線、参照先と公理依存ゼロのLean証明7件を再検査できる。 [四欄表の原文照合](evidence/reconstruction-tax-substitution-table.json)
 
 ## 次の反復で着手した作業
 
@@ -123,7 +125,15 @@ python -m jplaw.history_text \
 make history-backlog-audit
 ```
 
-`make history-backlog-source-scan` は、この809版を引用元として本則の明示的な法令番号付き参照を抽出する。引用元は取得記録で固定する。参照先の本文の保存状況は実行時のキャッシュに依存するため、比較の際は候補集合と本文ハッシュを確認する。基準となる旧方式の走査と、法令番号が文に現れない箇所を読み飛ばし廃止・失効境界を分ける更新方式の走査を開始した。完了後に引用範囲と参照候補を照合する。 [再実行コマンド](Makefile)
+809版すべてを引用元として本則の明示的な法令番号付き参照を走査した。25,336引用の位置・原文・条項番号が従来と一致し、独立XML解析でも全件の文字範囲を確認した。引用先を版ごとにまとめて読み込み、実行時間は1,772.19秒から249.42秒、最大RSSは315,808 KiBから277,940 KiBになった。二つの実測では並行負荷、保存済み本文、廃止前引用の分類が異なる。保存済みの引用元8版で処理を1版の結果の保存直後に強制終了し、再開後はその1版を再利用して中断なしの走査と同じ報告を得た。 [全件走査の結果](evidence/history-backlog-source-audit.json) · [性能と中断再開の記録](evidence/history-backlog-source-performance.json)
+
+`make history-backlog-source-scan` は実行時のキャッシュで走査する。`make history-backlog-source-audit` は取得記録と参照先の保存履歴1,039版を固定して結果のSHA-256と全引用範囲を再検査する。保存した参照先の復元には `python -m jplaw.history_text --replay-manifest evidence/history-backlog-source-target-bodies.json --output data/history-backlog-source-target-replay.json` を使う。 [参照先の版IDと原文ハッシュ](evidence/history-backlog-source-target-bodies.json) · [再現コマンド](Makefile)
+
+この固定走査の候補版では、12,672組で参照先が存在し、13,527組は本文未保存、35組は利用可能な本則なし、4組は対象条項なしだった。「廃止前の」と明記された106引用と、その他の廃止・失効境界を要確認とした6引用は分類を分けた。対象条項がなかった4組は同一引用の同日候補だった。令和5年法律第19号の公布文と施行日前後の公式XMLで、地方自治法第243条の2第2項の第243条の2の7第2項への改番と引用元の同時改正を確認した。35組は本則が空の地方税法7版に集中し、時点指定APIが返した同日の別候補には4種類の対象条項がすべて存在した。 [同日候補と公布文の監査](evidence/history-source-absences.json)
+
+この809版の走査を使って未保存の参照先を優先取得した。256版に続き、512版の試行では初回502版と再試行9版を保存し、計767版の独立XML監査で差異はなかった。再試行後も1版はHTTP 404。全履歴台帳の集計時点では54,429版中41,339版が未保存だった。 [256版の監査](evidence/history-source-256-priority-xml-audit.json) · [502版の監査](evidence/history-source-512-priority-xml-audit.json) · [再試行](evidence/history-source-512-retry.json) · [残件台帳のハッシュ](evidence/history-coverage-after-source-priority.json)
+
+再試行後に残った住民基本台帳法の1版について、版IDを指定したXML・JSONはともに404004だった。同じ2026年4月1日と5月21日の時点指定APIが返した別の候補版には、地方税法の5引用が指す第33条が存在した。この候補版は版ID指定でも同じ原XMLを取得でき、独立構造監査で差異はなかった。404だった版の本文は未確認。 [公式応答と5引用](evidence/history-source-resident-register-availability.json) · [別候補版の取得記録](evidence/resident-register-date-selected-body.json) · [構造監査](evidence/resident-register-date-selected-xml-audit.json)
 
 先行取得192版を版ID順に読み、本則の有効な引用外の先頭10万文で抽出部分を比較した。事前の法令番号検索を加えると、詳細な文法を適用する文は1,686文になり、該当する1,432引用の本文・文字位置・番号は旧方式と一致した。この部分の処理時間は3.247秒から0.207秒に短縮した。本文の展開と解析、候補版の照合はこの計測に含まない。 [先行取得記録](evidence/history-192-priority-batch.json) · [抽出処理](jplaw/history_crossrefs.py)
 
@@ -136,6 +146,10 @@ make history-backlog-audit
 追加取得の8法令各1版から抽出した404引用のうち、地方税法の2引用には「廃止前の簡易生命保険法」と「廃止前の農業機械化促進法」の指定があった。法令番号の直前の法令名を対象の履歴一覧に照合し、`pre-cessation-context-unresolved` に分類した。2引用の原文と文字位置を独立XML解析で確認した。残る402引用の結果は同一だった。この2引用が指す具体的な旧版と、経過措置の個別適用は未検証。 `JPLAW_INTEGRATION=1 python -m unittest discover -s tests -p test_history_cessation.py` で再検査できる。 [固定した8版](evidence/history-source-context-cohort.json) · [分類の比較と原文](evidence/history-source-context-audit.json)
 
 8版の計測では、候補版の投影取得が60.695秒のうち50.594秒を占めた。本文が保存されている版IDを実行開始時に取得し、本文未保存の候補に対する投影キャッシュの検索を除いた。分類更新前の比較では404引用の結果が一致し、投影関数のキャッシュ未命中呼出しは416回から186回になった。並行実行下では総処理時間の改善を確認できなかった。 [呼出しの変更](jplaw/history_crossrefs.py)
+
+地方税法第73条の4第1項第32号が参照する、廃止前の農業機械化促進法第16条第1項第1・3〜5号を原文で特定した。2018年4月1日の廃止版にも4号の本文が残っている。公布文から地方税法の改文を再現すると2018年の施行日版と2024年版に一致した。施行令第37条の9の5も同じ旧法の範囲を指定し、事務所用・宿舎用の不動産を除外する。施行令の3版を照合し、公理依存ゼロのLean証明6件を再検査した。政令の改正文原本と個々の取得事案への適用は未検証。 [本文・委任先・証明](evidence/agricultural-mechanization-repeal.json)
+
+地方税法第34条第7項第1号ロの参照先である廃止直前の簡易生命保険法第3条を公布文から復元した。2007年の廃止版と2017〜2020年の4版の「政府保証」の本文は復元結果と一致した。整備法附則第2条は旧契約の定義に第3条を引用し、附則第16条第1項は施行前に効力を生じた旧契約のために存続する規定から第3条を除く。公理依存ゼロのLean証明3件で原文からの改文と経過措置の範囲を照合した。 `make history-pre-repeal-audit` で両方を再検査できる。 [復元本文と保存条件](evidence/postal-life-insurance-repeal.json) · [公布文](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16320051021102.htm#DA01139)
 
 この4省令のうち本文が未保存だった3省令の7版を版ID指定で取得した。独立XML解析で全7版に差異はなかった。給与法の時点別再現で保存した1版と合わせ、未保存は42,111版になった。再現は `python -m jplaw.history_text --replay-manifest evidence/history-cessation-predecessors.json --output data/history-cessation-replay.json` と `make history-cessation-audit`。 [取得記録](evidence/history-cessation-predecessors.json) · [独立XML監査](evidence/history-cessation-predecessors-audit.json) · [残件台帳のハッシュ](evidence/history-coverage-after-cessation.json)
 
@@ -1199,6 +1213,8 @@ XML型の組に基づく初回走査で表示名を照合できなかった303�
 沖縄の復帰に伴う運輸省令の適用の特別措置等に関する省令第44条第2項は、現在のe-Gov XMLでも国際観光ホテル整備法の「別表第一第七号の二又は別表第三第四号の三」を引用する。関連政令第27条にも別表第一・第三への引用がある。1964年の改正法には前者と同じ参照と増改築までの経過措置がある。1992年公布の改正法には「別表第一から別表第三までを削る。」とあり、施行規則の附則が1993年4月1日の施行を明記する。現行の対象法律XMLにも本則直下の別表節点は存在しない。Lean証明は削除範囲、現行XMLと版の日付順を確認する。旧別表の内容が個別事案で経過措置により適用されるかは未検証。 [1964年の改正文](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04619640502079.htm) · [1992年の削除指示](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12319920529064.htm#CA00223) · [現行参照と証明書](evidence/okinawa-hotel-appendix.json)
 
 ## 同一条の義務・禁止と数値境界
+
+現行法令2,184,745文のうち、「次項の規定に該当する場合を除き」等の固定語形を含む125箇所を98版の原XMLで照合した。同一条の連番次項に結び付いた110箇所のうち、対象の義務と禁止が並ぶ語形は土地改良法第8条第4・5項の1件だった。次項の対象事業全体を除く読みと、次項が実際に禁止する場合を除く読みを個別に符号化し、いずれでも義務と禁止は同時に適用されなかった。要件に適合した特別事業に決定義務が生じるかは読み方で異なる。Lean証明3件を公理依存ゼロで検査した。 [原XMLと検査範囲](evidence/next-paragraph-exclusion.json) · [証明書](evidence/next-paragraph-exclusion-certificates.json)
 
 現行本則・附則の2,184,745文を走査し、同一条において同じ行為の文字列に「しなければならない」と「してはならない」が続く46組を、30版の原XMLで再照合した。5組に「前項の規定にかかわらず」、1組に「前項の場合以外の場合には」と続く文言があった。走査と照合は26.72秒、最大RSS172,352 KiB。語形の一致は同じ主体・適用範囲を立証しないため、別途検証した2組を除く44組は保留した。 [全候補と根拠箇所](evidence/same-article-opposition.json)
 

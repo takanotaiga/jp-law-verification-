@@ -1,22 +1,26 @@
 """Check explicitly numbered cross-law references against dated edition candidates."""
 import argparse
 from collections import Counter, defaultdict
+from dataclasses import asdict
 from datetime import date
 from functools import lru_cache
+from hashlib import sha256
+from inspect import getsource
 import json
 from pathlib import Path
 import re
 import sqlite3
 
-from .cite import EDITION_CUE, LAW_ONLY, Edition, Titles, citations, normalized_law_number
+from .cite import EDITION_CUE, LAW_ONLY, Citation, Edition, Titles, citations, normalized_law_number
 from .history_lookup import cessation_at, date_candidates
 from .history_refs import CONTEXT_CUE
 from .history_text import archived_revision_ids, manifest_checksums, read_history_body
 from .index import parse
-from .source import json_bytes, write_atomic
+from .source import digest, json_bytes, write_atomic
 
 
 PRE_CESSATION = re.compile(r"(?:廃止|失効)前の(?P<title>[^。！？、（）()]{1,120})[（(]\Z")
+MAIN_SCOPE = "/Law[1]/LawBody[1]/MainProvision[1]"
 
 
 def explicit_pre_cessation(text, start):
@@ -27,13 +31,71 @@ def explicit_pre_cessation(text, start):
     return None
 
 
-def evaluate(db, root, manifests):
+def source_witnesses(root, revision, checksum, cache, extractor):
+    body = read_history_body(root, revision)
+    if body is None:
+        raise ValueError(f"Missing archived body: {revision}")
+    path, raw = body
+    if sha256(raw).hexdigest() != checksum:
+        raise ValueError(f"Acquisition hash mismatch: {revision}")
+    receipt = cache / f"{revision}.json" if cache else None
+    if receipt and receipt.is_file():
+        try:
+            saved = json.loads(receipt.read_bytes())
+            if (saved["source_sha256"] == checksum and saved["extractor"] == extractor
+                    and sha256(json_bytes(saved["witnesses"])).hexdigest() == saved["witnesses_sha256"]):
+                return [(locator, text, Citation(**cite)) for locator, text, cite in saved["witnesses"]], True
+        except (OSError, ValueError, KeyError, TypeError):
+            pass
+    _, _, sentences = parse(raw, revision, "api", str(path), {})
+    witnesses, titles = [], Titles(())
+    for _, locator, _, scope, _, _, _, active, quoted, text in sentences:
+        # A number accepted by the empty title registry must occur in the source.
+        if active and not quoted and scope == MAIN_SCOPE and LAW_ONLY.search(text):
+            witnesses.extend((locator, text, cite) for cite in citations(text, titles)
+                             if LAW_ONLY.fullmatch(cite.law) and cite.article and not cite.relative and not cite.supplement)
+    if receipt:
+        encoded = [(locator, text, asdict(cite)) for locator, text, cite in witnesses]
+        write_atomic(receipt, json_bytes({"source_sha256": checksum, "extractor": extractor, "witnesses": encoded,
+                                         "witnesses_sha256": sha256(json_bytes(encoded)).hexdigest()}))
+    return witnesses, False
+
+
+def target_edition(db, root, indexed, revision):
+    if revision in indexed:
+        nodes = db.execute("SELECT path,parent,scope,kind,num,title,deleted,hidden,quoted,article,paragraph "
+                           "FROM node WHERE revision=?", (revision,))
+        return Edition(nodes), indexed[revision]
+    body = read_history_body(root, revision)
+    if body is None:
+        return None, None
+    path, raw = body
+    header, nodes, _ = parse(raw, revision, "api", str(path), {})
+    return Edition(row[1:] for row in nodes), header[10]
+
+
+def target_result(revision, address, projected, checksum):
+    state, paths = "body-unavailable", []
+    if projected is not None:
+        if not projected.main_available:
+            state = "main-provision-unavailable"
+        else:
+            matching = projected.targets.get((projected.main, *address), ())
+            paths = [p for p, deleted, hidden in matching if not deleted and not hidden]
+            state = ("address-ambiguous" if len(paths) > 1 else "address-present" if paths
+                     else "address-deleted-or-hidden" if matching else "address-absent")
+    return {"revision": revision, "source_sha256": checksum, "paths": paths, "status": state}
+
+
+def evaluate(db, root, manifests, *, source_cache=None, target_checksums=None, metrics=None, progress=None):
     numbers = defaultdict(set)
     for law, number in db.execute("SELECT DISTINCT law,number FROM revision WHERE number<>''"):
         numbers[normalized_law_number(number)].add(law)
     expected = manifest_checksums(manifests)
     indexed = dict(db.execute("SELECT id,sha256 FROM revision"))
-    available = indexed.keys() | archived_revision_ids(root / "api/historical-text")
+    archive_ids = (target_checksums.keys() if target_checksums is not None
+                   else archived_revision_ids(root / "api/historical-text"))
+    available = indexed.keys() | archive_ids
 
     @lru_cache(maxsize=256)
     def history(law):
@@ -51,86 +113,68 @@ def evaluate(db, root, manifests):
         candidates = date_candidates(catalog, day)["latest_dated_candidates"]
         return candidates, cessation_at(catalog, day, candidates)
 
-    @lru_cache(maxsize=12)
-    def edition(revision):
-        if revision in indexed:
-            nodes = db.execute("SELECT path,parent,scope,kind,num,title,deleted,hidden,quoted,article,paragraph "
-                               "FROM node WHERE revision=?", (revision,))
-            return Edition(nodes), indexed[revision]
-        body = read_history_body(root, revision)
-        if body is None:
-            return None, None
-        path, raw = body
-        header, nodes, _ = parse(raw, revision, "api", str(path), {})
-        return Edition(row[1:] for row in nodes), header[10]
-
-    def target(revision, address):
-        # Unavailable bodies must not evict the large cached XML projections.
-        projected, checksum = edition(revision) if revision in available else (None, None)
-        state, paths = "body-unavailable", []
-        if projected is not None:
-            if not projected.main_available:
-                state = "main-provision-unavailable"
-            else:
-                matching = projected.targets.get((projected.main, *address), ())
-                paths = [p for p, deleted, hidden in matching if not deleted and not hidden]
-                state = ("address-ambiguous" if len(paths) > 1 else "address-present" if paths
-                         else "address-deleted-or-hidden" if matching else "address-absent")
-        return {"revision": revision, "source_sha256": checksum, "paths": paths, "status": state}
-
-    rows = []
-    titles = Titles(())
-    for revision, checksum in sorted(expected.items()):
+    extractor = None
+    if source_cache:
+        inputs = [MAIN_SCOPE, getsource(source_witnesses), *(digest(Path(__file__).with_name(module))
+                  for module in ("cite.py", "history_text.py", "index.py", "source.py"))]
+        extractor = sha256(json_bytes(inputs)).hexdigest()
+    rows, pending, reused = [], defaultdict(list), 0
+    for position, (revision, checksum) in enumerate(sorted(expected.items()), 1):
         source_law = revision.split("_", 1)[0]
-        body = read_history_body(root, revision)
-        if body is None:
-            raise ValueError(f"Missing archived body: {revision}")
-        path, raw = body
-        header, _, sentences = parse(raw, revision, "api", str(path), {})
-        if header[10] != checksum:
-            raise ValueError(f"Acquisition hash mismatch: {revision}")
+        witnesses, reused_source = source_witnesses(root, revision, checksum, source_cache, extractor)
+        reused += int(reused_source)
         metadata = history(source_law).get(revision, {})
         day = metadata.get("amendment_enforcement_date")
         dated = day and metadata.get("current_revision_status") in {"CurrentEnforced", "PreviousEnforced"}
-        for _, source_path, _, scope, _, _, _, active, quoted, text in sentences:
-            # The accepted law number must be a substring of the source. With no
-            # title aliases, the grammar can only obtain it from the explicit law group.
-            if (not active or quoted or scope != "/Law[1]/LawBody[1]/MainProvision[1]"
-                    or not LAW_ONLY.search(text)):
+        for source_path, text, citation in witnesses:
+            law_ids = sorted(numbers[normalized_law_number(citation.law)])
+            if law_ids == [source_law]:
                 continue
-            for citation in citations(text, titles):
-                if not LAW_ONLY.fullmatch(citation.law) or not citation.article or citation.relative or citation.supplement:
-                    continue
-                law_ids = sorted(numbers[normalized_law_number(citation.law)])
-                if law_ids == [source_law]:
-                    continue
-                address = [citation.article, citation.paragraph, citation.item]
-                events = []
-                qualifier = explicit_pre_cessation(text, citation.start)
-                if len(law_ids) != 1:
-                    choices, state = [], "law-ambiguous" if law_ids else "law-unavailable"
-                elif qualifier and any(qualifier["law_title"] == entry.get("law_title")
-                                       for entry in history(law_ids[0]).values()):
-                    choices, state = [], "pre-cessation-context-unresolved"
-                elif citation.inherited or EDITION_CUE.search(text) or CONTEXT_CUE.search(text):
-                    choices, state = [], "context-unresolved"
-                elif citation.item and not citation.paragraph:
-                    choices, state = [], "paragraph-context-unresolved"
-                elif not dated:
-                    choices, state = [], "source-date-unverified"
-                else:
-                    candidates, events = dated_context(law_ids[0], date.fromisoformat(day))
-                    choices = [target(r, address) for r in candidates]
-                    state = "edition-candidates" if choices else "edition-unavailable"
-                row = {"revision": revision, "source_sha256": checksum, "path": source_path,
-                       "asof": day, "quote": citation.quote, "span": list((citation.start, citation.end)),
-                       "law_candidates": law_ids, "address": address, "targets": choices,
-                       "status": state, "legal_applicability": "unverified"}
-                if events:
-                    row.update(status="cessation-context-unresolved", cessation_events=events)
-                if state == "pre-cessation-context-unresolved":
-                    row["temporal_qualifier"] = qualifier
-                rows.append(row)
+            address = [citation.article, citation.paragraph, citation.item]
+            candidates, events = [], []
+            qualifier = explicit_pre_cessation(text, citation.start)
+            if len(law_ids) != 1:
+                state = "law-ambiguous" if law_ids else "law-unavailable"
+            elif qualifier and any(qualifier["law_title"] == entry.get("law_title")
+                                   for entry in history(law_ids[0]).values()):
+                state = "pre-cessation-context-unresolved"
+            elif citation.inherited or EDITION_CUE.search(text) or CONTEXT_CUE.search(text):
+                state = "context-unresolved"
+            elif citation.item and not citation.paragraph:
+                state = "paragraph-context-unresolved"
+            elif not dated:
+                state = "source-date-unverified"
+            else:
+                candidates, events = dated_context(law_ids[0], date.fromisoformat(day))
+                state = "edition-candidates" if candidates else "edition-unavailable"
+            row = {"revision": revision, "source_sha256": checksum, "path": source_path,
+                   "asof": day, "quote": citation.quote, "span": list((citation.start, citation.end)),
+                   "law_candidates": law_ids, "address": address, "targets": [None] * len(candidates),
+                   "status": state, "legal_applicability": "unverified"}
+            if events:
+                row.update(status="cessation-context-unresolved", cessation_events=events)
+            if state == "pre-cessation-context-unresolved":
+                row["temporal_qualifier"] = qualifier
+            rows.append(row)
+            for column, candidate in enumerate(candidates):
+                pending[candidate].append((len(rows) - 1, column))
+        if progress and (position % 64 == 0 or position == len(expected)):
+            progress(f"Source revisions: {position}/{len(expected)}, {reused} resumed, {len(rows)} references")
+    projected_editions = 0
+    for position, (candidate, requests) in enumerate(sorted(pending.items()), 1):
+        edition, checksum = target_edition(db, root, indexed, candidate) if candidate in available else (None, None)
+        if target_checksums is not None and candidate in target_checksums and checksum != target_checksums[candidate]:
+            raise ValueError(f"Missing or changed target listed in pinned manifest: {candidate}")
+        projected_editions += int(edition is not None)
+        for row_index, column in requests:
+            row = rows[row_index]
+            row["targets"][column] = target_result(candidate, row["address"], edition, checksum)
+        if progress and (position % 256 == 0 or position == len(pending)):
+            progress(f"Candidate editions: {position}/{len(pending)}, {projected_editions} projected")
+    if metrics is not None:
+        metrics.update(source_revisions=len(expected), source_cache_hits=reused, candidate_editions=len(pending),
+                       candidate_editions_projected=projected_editions,
+                       citation_edition_pairs=sum(len(requests) for requests in pending.values()))
     return {"revisions": len(expected), "statuses": dict(Counter(row["status"] for row in rows)),
             "edition_results": dict(Counter(target["status"] for row in rows for target in row["targets"])),
             "references": rows}
@@ -179,10 +223,15 @@ def main():
     parser.add_argument("--db", type=Path, default=Path("data/law.db"))
     parser.add_argument("--manifest", type=Path, action="append", required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--source-cache", type=Path, help="Resume completed source XML work from this directory")
+    parser.add_argument("--target-manifest", type=Path, action="append",
+                        help="Use only these archived candidate bodies, in addition to the baseline index")
     parser.add_argument("--baseline", type=Path, help="Compare with an earlier report of the same citation set")
     args = parser.parse_args()
+    pinned = manifest_checksums(args.target_manifest) if args.target_manifest is not None else None
     with sqlite3.connect(args.db.resolve().as_uri() + "?mode=ro", uri=True) as db:
-        report = evaluate(db, args.data, args.manifest)
+        report = evaluate(db, args.data, args.manifest, source_cache=args.source_cache, target_checksums=pinned,
+                          progress=lambda message: print(message, flush=True))
     if args.baseline:
         report["comparison"] = compare_reports(json.loads(args.baseline.read_bytes()), report)
     write_atomic(args.output, json_bytes(report))

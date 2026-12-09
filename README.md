@@ -48,6 +48,8 @@ For interrupted `history_text --all` runs, repeat the command with the same `--o
 
 `make history-cessation-audit` compares e-Gov history labels with the date-specific responses around four repeal and expiration boundaries. Historical references that meet a reported cessation boundary retain their structural candidates and are flagged for temporal review. [Evidence and reproduction](GOALS.md#廃止失効の境界と履歴一覧の施行ラベル)
 
+`make history-backlog-source-audit` replays the 809 additional bodies as citation sources, uses a pinned manifest for archived target editions, and checks all 25,336 citation spans with an independent XML parser. `make history-pre-repeal-audit` traces two explicit references to repealed laws through their printed amendments and savings. [Source scan and replay](GOALS.md#履歴参照の候補版を全件照合) · [Repeal-boundary evidence](GOALS.md#廃止失効の境界と履歴一覧の施行ラベル)
+
 `make archival-citation-audit` restores missing Gazette images and e-Gov XML from official endpoints, validates their hashes, and replays seven certificates for terminology shared by the current citations and the transcribed provisions. It also checks three Gazette transition sentences against the archived e-Gov XML. The scan-to-text step depends on manual transcription. Each excerpt includes image coordinates for review. [Audit report](evidence/historical-gazette-citations.json) · [Reproduction and limitations](GOALS.md#現行省令から参照される明治期3省令の官報本文)
 
 `make postal-enactment-audit` replays scoped substitutions in Article 2 of the Postal Correspondence Act from the House enactment texts. It compares each reconstructed unit with a later archived e-Gov edition and checks the Lean certificates for four older citations and three changed units. The [enactment inventory](evidence/historical-enactment-inventory.json) records publication acquisition separately from reconstruction coverage. [Reproduction and limitations](GOALS.md#制定法律の所在調査と信書便法第2条の復元)
@@ -159,6 +161,10 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 `make okinawa-hotel-appendix-audit` compares a surviving Okinawa hotel reference with the published amendments that added and later removed the cited schedules. It checks the current XML absence and preserves the historical transition clauses for review. [Okinawa source and proof](GOALS.md#沖縄のホテル登録に残る削除済み別表への参照)
 
 `make semantic-relation-audit` screens in-force provisions for same-article wording that suggests an obligation and a prohibition of the same act. It replays two source-bound scope decisions and checks fractional input gaps in the sprinkler testing schedule against the published amendment documents. Poppler extracts the aviation and fire-prevention publications. [Scope and numerical checks](GOALS.md#同一条の義務禁止と数値境界)
+
+`make alias-exception-audit` checks the explicit `法` alias in a narrow parenthetical item-exception pattern. `make next-paragraph-exclusion-audit` finds fixed formulations of a next-paragraph exception and checks two scoped models for a source-linked Land Improvement Act provision. [Reference context](GOALS.md#参照解決で残る再現可能な文脈の問題) · [Exceptions and obligations](GOALS.md#同一条の義務禁止と数値境界)
+
+`make reconstruction-tax-substitution-audit` reconstructs the four-column scope and compares the explicit and later collective references in the reconstruction tax table. [Table and edition audit](evidence/reconstruction-tax-substitution-table.json)
 
 `make local-citation-pilot-audit` scores the recorded local model responses against the prior annotated citation sample. The offline replay checks each suggested span against its source sentence. [Pilot and local inference setup](GOALS.md#ローカルllmによる参照候補の予備評価)
 

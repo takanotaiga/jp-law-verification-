@@ -26,6 +26,7 @@ ASOF ?= 2026-12-08
 .PHONY: counted-supplement-audit counted-supplement-publication-audit counted-meti-ordinances-audit numbered-appendix-audit okinawa-hotel-appendix-audit semantic-relation-audit local-citation-pilot-audit water-meter-history-audit
 .PHONY: adult-guardianship-phased-audit
 .PHONY: history-backlog-audit history-backlog-source-scan history-cessation-audit local-opposition-pilot-audit
+.PHONY: history-backlog-source-audit history-pre-repeal-audit alias-exception-audit next-paragraph-exclusion-audit reconstruction-tax-substitution-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -85,12 +86,45 @@ history-backlog-audit:
 
 history-backlog-source-scan:
 	$(PYTHON) -m jplaw.history_crossrefs $(HISTORY_BACKLOG_MANIFESTS) \
+		--source-cache data/history-crossref-source-cache \
 		--output data/history-backlog-source-crossrefs.json
+
+history-backlog-source-audit:
+	$(PYTHON) -m jplaw.history_crossrefs $(HISTORY_BACKLOG_MANIFESTS) \
+		--target-manifest evidence/history-backlog-source-target-bodies.json \
+		--source-cache data/history-crossref-source-cache \
+		--output data/history-backlog-source-frozen.json
+	$(PYTHON) -m jplaw.history_source_audit --verify $(HISTORY_BACKLOG_MANIFESTS) \
+		--report data/history-backlog-source-frozen.json --output evidence/history-backlog-source-audit.json \
+		--target-manifest evidence/history-backlog-source-target-bodies.json
+	$(PYTHON) -m jplaw.history_source_absence_audit --verify --crossrefs data/history-backlog-source-frozen.json
 
 history-cessation-audit:
 	$(PYTHON) -m jplaw.history_cessation --verify --output evidence/history-cessation-boundaries.json
 	$(PYTHON) -m jplaw.history_audit --verify --manifest evidence/history-cessation-predecessors.json \
 		--output evidence/history-cessation-predecessors-audit.json
+
+history-pre-repeal-audit:
+	$(PYTHON) -m jplaw.agricultural_mechanization_repeal --verify
+	$(PYTHON) -m jplaw.postal_life_insurance_repeal --verify \
+		--output evidence/postal-life-insurance-repeal.json \
+		--lean-output evidence/cases/PostalLifeInsuranceRepeal.lean \
+		--proof-manifest evidence/postal-life-insurance-repeal-certificates.json
+
+alias-exception-audit:
+	$(PYTHON) -m jplaw.alias_exception_items --verify --report evidence/alias-exception-items.json \
+		--rows data/alias-exception-items.jsonl
+
+reconstruction-tax-substitution-audit:
+	$(PYTHON) -m jplaw.reconstruction_tax_substitution_table --verify \
+		--report evidence/reconstruction-tax-substitution-table.json \
+		--lean-output evidence/cases/ReconstructionTaxSubstitutionCertificates.lean \
+		--manifest evidence/reconstruction-tax-substitution-table-certificates.json
+
+next-paragraph-exclusion-audit:
+	$(PYTHON) -m jplaw.next_paragraph_exclusion --verify --report evidence/next-paragraph-exclusion.json \
+		--lean-output evidence/cases/NextParagraphExclusionCertificates.lean \
+		--manifest evidence/next-paragraph-exclusion-certificates.json
 
 history-unqualified-item-audit:
 	lake build
