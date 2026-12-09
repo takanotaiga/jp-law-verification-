@@ -36,3 +36,4 @@ import JPVerify.NumberedTextReplay
 import JPVerify.ForeignMeasurementFee
 import JPVerify.ForeignMeasurementTariff
 import JPVerify.CurrencyPaymentBasis
+import JPVerify.CountedReference

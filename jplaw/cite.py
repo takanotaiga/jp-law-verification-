@@ -39,16 +39,18 @@ def normalized_law_number(text):
 ERA = r"(?:明治|大正|昭和|平成|令和)"
 LAWTYPE = r"(?:(?:[一-龯ぁ-んァ-ヶ・]{0,42})省令|法律|政令|勅令|太政官(?:布告|達)|内閣府令|府令|(?:[一-龯ぁ-んァ-ヶ・]{0,42})規則|(?:[一-龯ぁ-んァ-ヶ・]{0,42})命令)"
 LAWNUM = rf"{ERA}(?:元|{NUM})年(?:{LAWTYPE}第{NUM}号|憲法)"
+COUNTED_RELATIVE = re.compile(rf"([前次])({NUM})([条項号])")
+PROVISION_KIND = {"条": "Article", "項": "Paragraph", "号": "Item"}
 CITE = re.compile(
-    rf"(?:(?P<law>{LAWNUM})(?:[）)])?(?=附則|付則|第)|"
+    rf"(?:(?P<law>{LAWNUM})(?:[）)])?(?=附則|付則|第|[前次]{NUM}[条項号])|"
     r"(?P<law_relative>この法律|この政令|この省令|この府令|この命令|この規則|同法|同令|同規則))?"
     r"(?P<suppl>附則|付則)?(?:の)?"
-    rf"(?:(?:第(?P<article>{NUM})条(?P<suffix>(?:[のノ]{NUM})*))|(?P<relative>前条|次条|同条))?"
-    rf"(?:(?:第(?P<para>{NUM})項)|(?P<relative_para>前項|次項|同項))?"
-    rf"(?:(?:第(?P<item>{NUM})号(?P<item_suffix>(?:[のノ]{NUM})*))|(?P<relative_item>前号|次号|同号))?"
+    rf"(?:(?:第(?P<article>{NUM})条(?P<suffix>(?:[のノ]{NUM})*))|(?P<relative>[前次](?:{NUM})?条|同条))?"
+    rf"(?:(?:第(?P<para>{NUM})項)|(?P<relative_para>[前次](?:{NUM})?項|同項))?"
+    rf"(?:(?:第(?P<item>{NUM})号(?P<item_suffix>(?:[のノ]{NUM})*))|(?P<relative_item>[前次](?:{NUM})?号|同号))?"
 )
 # Search only at a real anchor. This avoids scanning every character with an empty match.
-ANCHOR = re.compile(r"明治|大正|昭和|平成|令和|この(?:法律|政令|省令|府令|命令|規則)|同(?:法|令|規則|条|項|号)|[附付]則|第|[前次][条項号]")
+ANCHOR = re.compile(rf"明治|大正|昭和|平成|令和|この(?:法律|政令|省令|府令|命令|規則)|同(?:法|令|規則|条|項|号)|[附付]則|第|[前次](?:{NUM})?[条項号]")
 LAW_ONLY = re.compile(LAWNUM)
 RANGE = re.compile(r"(?:から|ないし|乃至|若しくは|又は|及び|並びに|[～〜―・])$")
 QUALIFIER = re.compile(r"(?:に規定する|に基づく|による|の規定|に定める|を準用)")
@@ -93,7 +95,9 @@ def citations(text, titles):
         parts = [g[k] for k in ("article", "relative", "para", "relative_para", "item", "relative_item")]
         if not any(parts) and not g["suppl"]:
             continue
-        relative = g["relative"] or g["relative_para"] or g["relative_item"]
+        relatives = [rel for rel in (g["relative"], g["relative_para"], g["relative_item"]) if rel]
+        counted = next((rel for rel in relatives if COUNTED_RELATIVE.fullmatch(rel)), "")
+        relative = counted or next(iter(relatives), "")
         law = g["law"] or g["law_relative"]
         title = ""
         if not law:
@@ -117,11 +121,25 @@ def citations(text, titles):
         kind = "absolute" if not relative else "relative"
         if law:
             kind = "qualified" if not relative else "qualified-relative"
+        if counted:
+            kind = "counted-relative"
+            inherited |= sum(bool(part) for part in parts) != 1
         yield Citation(start, end, text[start:end], kind, law,
                        key(g["article"], g["suffix"]) if g["article"] else "",
                        number(g["para"]) if g["para"] else "",
                        key(g["item"], g["item_suffix"]) if g["item"] else "",
                        bool(g["suppl"]), relative, inherited)
+
+
+def quoted_before(text, start):
+    closing = {"「": "」", "『": "』"}
+    stack = []
+    for char in text[:start]:
+        if char in closing:
+            stack.append(closing[char])
+        elif stack and char == stack[-1]:
+            stack.pop()
+    return bool(stack)
 
 
 class Titles:
@@ -210,6 +228,44 @@ class Edition:
             return ""
         target_kind, num, _, _, _, _, quoted = self.paths[target_path]
         return num if target_kind == kind and not quoted else ""
+
+    def counted_relative(self, owner, scope, direction, level, count):
+        kind = PROVISION_KIND[level]
+        source = self.paths.get(owner)
+        if (source is None or source[0] not in PROVISION_KIND.values()
+                or source[3] != scope or any(source[4:]) or not legal_address_node(owner, scope, source[0])):
+            return "counted-relative-source-unresolved", []
+        current = owner
+        while current != scope and self.paths.get(current, (None,))[0] != kind:
+            current = current.rsplit("/", 1)[0]
+        if current == scope:
+            return "counted-relative-source-unresolved", []
+        if count < 2:
+            return "counted-relative-quantity-unresolved", []
+        parent, suffix = current.rsplit("/", 1)
+        position = int(suffix.split("[", 1)[1][:-1])
+        step = -1 if direction == "前" else 1
+        # A numbered article may be in a neighbouring chapter or section.
+        missing_status = ("counted-relative-container-boundary" if kind == "Article" and parent != scope
+                          else "counted-relative-insufficient-siblings")
+        if step == -1 and count >= position:
+            return missing_status, []
+        candidates = []
+        for distance in range(1, count + 1):
+            candidate = f"{parent}/{kind}[{position + step * distance}]"
+            record = self.paths.get(candidate)
+            if record is None:
+                return missing_status, []
+            if record[0] != kind or record[3] != scope or any(record[4:]) or not xml_order(record[1]):
+                return "counted-relative-sibling-unavailable", []
+            candidates.append(candidate)
+        if step == -1:
+            candidates.reverse()
+        sequence = [*candidates, current] if step == -1 else [current, *candidates]
+        numbers = [xml_order(self.paths[path][1]) for path in sequence]
+        if not all(numbers) or numbers != sorted(set(numbers)):
+            return "counted-relative-numbering-unresolved", []
+        return "address-range-resolved", candidates
 
 
 def xml_order(number_text):

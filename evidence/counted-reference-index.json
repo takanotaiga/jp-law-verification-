@@ -1,0 +1,715 @@
+{
+  "active_unquoted_phrase_counts": {
+    "前七号": 2,
+    "前七条": 4,
+    "前七項": 7,
+    "前三十七号": 1,
+    "前三十五号": 1,
+    "前三号": 6452,
+    "前三条": 4553,
+    "前三項": 12069,
+    "前九十一号": 1,
+    "前九十三号": 1,
+    "前九十二号": 1,
+    "前九十号": 1,
+    "前九号": 1,
+    "前九項": 1,
+    "前二十三条": 26,
+    "前二十八条": 26,
+    "前二十四条": 26,
+    "前二号": 12260,
+    "前二条": 6967,
+    "前二項": 34285,
+    "前五十四条": 26,
+    "前五号": 22,
+    "前五条": 29,
+    "前五項": 61,
+    "前八十九号": 1,
+    "前八十八号": 2,
+    "前八条": 1,
+    "前八項": 389,
+    "前六号": 12,
+    "前六条": 9,
+    "前六項": 44,
+    "前十一条": 14,
+    "前十三条": 26,
+    "前十二条": 2,
+    "前十五条": 3,
+    "前十八条": 55,
+    "前十号": 3,
+    "前十四条": 9,
+    "前十条": 1,
+    "前十項": 17,
+    "前四十五条": 26,
+    "前四号": 71,
+    "前四条": 132,
+    "前四項": 150,
+    "前２号": 3,
+    "前２条": 4,
+    "前２項": 11,
+    "前３条": 3,
+    "前３項": 4,
+    "前４号": 1,
+    "前４項": 1
+  },
+  "analysis_context_sha256": "cbe89dc3489c95f617016ce73e28f0900b8c7840fc38dd5a57dd3eccad96b4b6",
+  "asof": "2026-12-08",
+  "audited_source_revisions": 5467,
+  "examples": {
+    "address-range-resolved": [
+      {
+        "assumptions": [
+          "The range follows adjacent active XML siblings of the same kind and parent."
+        ],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]/Paragraph[1]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二条",
+        "relative": "前二条",
+        "revision": "127M10000040002_20190701_501M60000040005",
+        "source_sha256": "abe4bfda2e8b6c68ab734745346df4481ea014ad0b741c97c87cb17058975086",
+        "span": [
+          11,
+          14
+        ],
+        "status": "address-range-resolved",
+        "target_paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]",
+          "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]"
+        ],
+        "target_revision": "127M10000040002_20190701_501M60000040005",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      },
+      {
+        "assumptions": [
+          "The range follows adjacent active XML siblings of the same kind and parent."
+        ],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[3]/Article[17]/Paragraph[3]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[3]/Article[17]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二項",
+        "relative": "前二項",
+        "revision": "129AC0000000089_20260624_508AC0000000045",
+        "source_sha256": "4bbaa55efa592c2529a30e2a1aa6b653d11da3b61341ccc235d7d99571e650b7",
+        "span": [
+          17,
+          20
+        ],
+        "status": "address-range-resolved",
+        "target_paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[3]/Article[17]/Paragraph[1]",
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[3]/Article[17]/Paragraph[2]"
+        ],
+        "target_revision": "129AC0000000089_20260624_508AC0000000045",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      },
+      {
+        "assumptions": [
+          "The range follows adjacent active XML siblings of the same kind and parent."
+        ],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[5]/Article[3]/Paragraph[1]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[5]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二条",
+        "relative": "前二条",
+        "revision": "129AC0000000089_20260624_508AC0000000045",
+        "source_sha256": "4bbaa55efa592c2529a30e2a1aa6b653d11da3b61341ccc235d7d99571e650b7",
+        "span": [
+          0,
+          3
+        ],
+        "status": "address-range-resolved",
+        "target_paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[5]/Article[1]",
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[5]/Article[2]"
+        ],
+        "target_revision": "129AC0000000089_20260624_508AC0000000045",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      }
+    ],
+    "antecedent-or-range-unresolved": [
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Part[4]/Chapter[4]/Section[1]/Article[2]/Paragraph[7]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[4]/Chapter[4]/Section[1]/Article[2]/Paragraph[7]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二項",
+        "relative": "前二項",
+        "revision": "129AC0000000089_20260624_508AC0000000045",
+        "source_sha256": "4bbaa55efa592c2529a30e2a1aa6b653d11da3b61341ccc235d7d99571e650b7",
+        "span": [
+          10,
+          13
+        ],
+        "status": "antecedent-or-range-unresolved",
+        "target_paths": [],
+        "target_revision": "129AC0000000089_20260624_508AC0000000045",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Part[4]/Chapter[4]/Section[1]/Article[2]/Paragraph[7]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[4]/Chapter[4]/Section[1]/Article[2]/Paragraph[7]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二項",
+        "relative": "前二項",
+        "revision": "129AC0000000089_20270623_508AC0000000045",
+        "source_sha256": "07cbf5a04a8629552a6fc9f70951e514e8e76e0e089ff1cc7748820d5b127ba7",
+        "span": [
+          10,
+          13
+        ],
+        "status": "antecedent-or-range-unresolved",
+        "target_paths": [],
+        "target_revision": "129AC0000000089_20270623_508AC0000000045",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[7]/Section[2]/Subsection[2]/Article[9]/Paragraph[1]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[5]/Chapter[7]/Section[2]/Subsection[2]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二条",
+        "relative": "前二条",
+        "revision": "129AC0000000089_20270623_508AC0000000045",
+        "source_sha256": "07cbf5a04a8629552a6fc9f70951e514e8e76e0e089ff1cc7748820d5b127ba7",
+        "span": [
+          69,
+          72
+        ],
+        "status": "antecedent-or-range-unresolved",
+        "target_paths": [],
+        "target_revision": "129AC0000000089_20270623_508AC0000000045",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      }
+    ],
+    "counted-relative-container-boundary": [
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[12]/Article[1]/Paragraph[1]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[12]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二条",
+        "relative": "前二条",
+        "revision": "323AC1000000005_20261001_508AC1000000049",
+        "source_sha256": "f4f13f9346be3c419e1a4fde368fccb386adc4fb513058c67071c188855035b6",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-container-boundary",
+        "target_paths": [],
+        "target_revision": "323AC1000000005_20261001_508AC1000000049",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[12]/Article[1]/Paragraph[1]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[12]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二条",
+        "relative": "前二条",
+        "revision": "323AC1000000005_20261001_508AC1000000049",
+        "source_sha256": "f4f13f9346be3c419e1a4fde368fccb386adc4fb513058c67071c188855035b6",
+        "span": [
+          40,
+          43
+        ],
+        "status": "counted-relative-container-boundary",
+        "target_paths": [],
+        "target_revision": "323AC1000000005_20261001_508AC1000000049",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[12]/Article[1]/Paragraph[1]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[12]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二条",
+        "relative": "前二条",
+        "revision": "323AC1000000005_20270401_506AC0000000060",
+        "source_sha256": "76d25b7254ac49814843266bfbc30bf2982f7b4fb617825e0f522cb683d4f8ce",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-container-boundary",
+        "target_paths": [],
+        "target_revision": "323AC1000000005_20270401_506AC0000000060",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      }
+    ],
+    "counted-relative-inline-quotation": [
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[19]/Paragraph[2]",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[19]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二項",
+        "relative": "前二項",
+        "revision": "211AC0000000070_20261001_507AC0000000087",
+        "source_sha256": "4c4bc26095f69c799b1a018bff8c829e36925fd2e02e1cda50fcff07ba78b23b",
+        "span": [
+          73,
+          76
+        ],
+        "status": "counted-relative-inline-quotation",
+        "target_paths": [],
+        "target_revision": "211AC0000000070_20261001_507AC0000000087",
+        "target_scope": "/Law[1]/LawBody[1]/SupplProvision[1]"
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[19]/Paragraph[2]",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[19]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二項",
+        "relative": "前二項",
+        "revision": "211AC0000000070_20270301_508AC0000000031",
+        "source_sha256": "09bb6a7f5d2889261bca9febde615cf64b1f6095d5e7702129155fdf0d75851b",
+        "span": [
+          73,
+          76
+        ],
+        "status": "counted-relative-inline-quotation",
+        "target_paths": [],
+        "target_revision": "211AC0000000070_20270301_508AC0000000031",
+        "target_scope": "/Law[1]/LawBody[1]/SupplProvision[1]"
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[19]/Paragraph[2]",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[19]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二項",
+        "relative": "前二項",
+        "revision": "211AC0000000070_20270401_507AC0000000087",
+        "source_sha256": "27706cc16c9d7ed1534ac5d14ecf624efe40de5c8d1aa61780bdcc61a8d56278",
+        "span": [
+          73,
+          76
+        ],
+        "status": "counted-relative-inline-quotation",
+        "target_paths": [],
+        "target_revision": "211AC0000000070_20270401_507AC0000000087",
+        "target_scope": "/Law[1]/LawBody[1]/SupplProvision[1]"
+      }
+    ],
+    "counted-relative-insufficient-siblings": [
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二条",
+        "relative": "前二条",
+        "revision": "327AC0000000120_19520428_000000000000000",
+        "source_sha256": "0ffd9351ee2f538c76eabcd4b3d23697c72fc0a9e59b014a52ca5dae5628db2d",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-insufficient-siblings",
+        "target_paths": [],
+        "target_revision": "327AC0000000120_19520428_000000000000000",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前四条",
+        "relative": "前四条",
+        "revision": "328CO0000000402_19640825_339CO0000000277",
+        "source_sha256": "51cfa8a5b3d72bc8931e767bece46c6d7398944dcc4e74674e286c438875ab34",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-insufficient-siblings",
+        "target_paths": [],
+        "target_revision": "328CO0000000402_19640825_339CO0000000277",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Division[1]/Article[10]/Paragraph[1]/Item[5]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Division[1]/Article[10]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        "quote": "前五号",
+        "relative": "前五号",
+        "revision": "413M60000400001_20260805_508M60000400066",
+        "source_sha256": "4a12f90341694054e24e25847fcd024d3f318517ac9291888373895f24ce0dab",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-insufficient-siblings",
+        "target_paths": [],
+        "target_revision": "413M60000400001_20260805_508M60000400066",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      }
+    ],
+    "counted-relative-sentence-quotation-context": [
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[5]/Article[12]/Paragraph[3]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[5]/Article[12]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二項",
+        "relative": "前二項",
+        "revision": "132AC0000000048_20261202_508AC0000000090",
+        "source_sha256": "5f36437f414fd55e88981a7635fa96706350fa7ba0b35ced14776843b2f969e5",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-sentence-quotation-context",
+        "target_paths": [],
+        "target_revision": "132AC0000000048_20261202_508AC0000000090",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[5]/Article[12]/Paragraph[3]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[5]/Article[12]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二項",
+        "relative": "前二項",
+        "revision": "132AC0000000048_20271201_508AC0000000090",
+        "source_sha256": "69f24119576cb134aca754e92705b3e8b2d959f10499b86aea5305256944dc5f",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-sentence-quotation-context",
+        "target_paths": [],
+        "target_revision": "132AC0000000048_20271201_508AC0000000090",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[5]/Article[12]/Paragraph[3]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[5]/Article[12]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二項",
+        "relative": "前二項",
+        "revision": "132AC0000000048_20281223_508AC0000000046",
+        "source_sha256": "981562d48b07a42bee35054c2e39663455f0f668812d049cd544879ef01463fd",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-sentence-quotation-context",
+        "target_paths": [],
+        "target_revision": "132AC0000000048_20281223_508AC0000000046",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      }
+    ],
+    "counted-relative-sibling-unavailable": [
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[3]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前四条",
+        "relative": "前四条",
+        "revision": "327M50000040034_20201225_502M60000040089",
+        "source_sha256": "4b15bc94d3c60bda2b480eb791f46c3a335394dca52617d6c7c2abf6b321acaf",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-sibling-unavailable",
+        "target_paths": [],
+        "target_revision": "327M50000040034_20201225_502M60000040089",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[3]/Subsection[1]/Article[11]/Paragraph[1]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[3]/Subsection[1]/Article[11]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前十条",
+        "relative": "前十条",
+        "revision": "413M60000400001_20260805_508M60000400066",
+        "source_sha256": "4a12f90341694054e24e25847fcd024d3f318517ac9291888373895f24ce0dab",
+        "span": [
+          19,
+          22
+        ],
+        "status": "counted-relative-sibling-unavailable",
+        "target_paths": [],
+        "target_revision": "413M60000400001_20260805_508M60000400066",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      }
+    ],
+    "counted-relative-source-unresolved": [
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[2]/Article[24]/Paragraph[1]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[2]/Article[24]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[3]/Sentence[1]",
+        "quote": "前三条",
+        "relative": "前三条",
+        "revision": "132AC0000000048_20271201_508AC0000000090",
+        "source_sha256": "69f24119576cb134aca754e92705b3e8b2d959f10499b86aea5305256944dc5f",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-source-unresolved",
+        "target_paths": [],
+        "target_revision": "132AC0000000048_20271201_508AC0000000090",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[2]/Article[24]/Paragraph[1]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[9]/Section[2]/Article[24]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[33]/TableColumn[3]/Sentence[1]",
+        "quote": "前三条",
+        "relative": "前三条",
+        "revision": "132AC0000000048_20271201_508AC0000000090",
+        "source_sha256": "69f24119576cb134aca754e92705b3e8b2d959f10499b86aea5305256944dc5f",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-source-unresolved",
+        "target_paths": [],
+        "target_revision": "132AC0000000048_20271201_508AC0000000090",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[3]/Section[5]/Article[7]/Paragraph[1]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[3]/Section[5]/Article[7]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[3]/Sentence[1]",
+        "quote": "前三条",
+        "relative": "前三条",
+        "revision": "132AC0000000048_20271201_508AC0000000090",
+        "source_sha256": "69f24119576cb134aca754e92705b3e8b2d959f10499b86aea5305256944dc5f",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-source-unresolved",
+        "target_paths": [],
+        "target_revision": "132AC0000000048_20271201_508AC0000000090",
+        "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+      }
+    ],
+    "counted-relative-supplement-context": [
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/SupplProvision[4]/Article[26]/Paragraph[3]",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[4]/Article[26]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二項",
+        "relative": "前二項",
+        "revision": "129AC0000000089_20260624_508AC0000000045",
+        "source_sha256": "4bbaa55efa592c2529a30e2a1aa6b653d11da3b61341ccc235d7d99571e650b7",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-supplement-context",
+        "target_paths": [],
+        "target_revision": "129AC0000000089_20260624_508AC0000000045",
+        "target_scope": "/Law[1]/LawBody[1]/SupplProvision[4]"
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/SupplProvision[4]/Article[26]/Paragraph[3]",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[4]/Article[26]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二項",
+        "relative": "前二項",
+        "revision": "129AC0000000089_20270623_508AC0000000045",
+        "source_sha256": "07cbf5a04a8629552a6fc9f70951e514e8e76e0e089ff1cc7748820d5b127ba7",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-supplement-context",
+        "target_paths": [],
+        "target_revision": "129AC0000000089_20270623_508AC0000000045",
+        "target_scope": "/Law[1]/LawBody[1]/SupplProvision[4]"
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/SupplProvision[4]/Article[26]/Paragraph[3]",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[4]/Article[26]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二項",
+        "relative": "前二項",
+        "revision": "129AC0000000089_20271205_507AC0000000057",
+        "source_sha256": "77603fcdfdee655affa838cbeed9d788eacb5b1aa915c5ba796418d79141ada5",
+        "span": [
+          0,
+          3
+        ],
+        "status": "counted-relative-supplement-context",
+        "target_paths": [],
+        "target_revision": "129AC0000000089_20271205_507AC0000000057",
+        "target_scope": "/Law[1]/LawBody[1]/SupplProvision[4]"
+      }
+    ],
+    "historical-or-substitution-context": [
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Part[4]/Chapter[3]/Section[1]/Article[23]/Paragraph[4]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[4]/Chapter[3]/Section[1]/Article[23]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前三項",
+        "relative": "前三項",
+        "revision": "129AC0000000089_20260624_508AC0000000045",
+        "source_sha256": "4bbaa55efa592c2529a30e2a1aa6b653d11da3b61341ccc235d7d99571e650b7",
+        "span": [
+          0,
+          3
+        ],
+        "status": "historical-or-substitution-context",
+        "target_paths": [],
+        "target_revision": "129AC0000000089_20260624_508AC0000000045",
+        "target_scope": ""
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/SupplProvision[48]/Article[4]/Paragraph[1]",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[48]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二条",
+        "relative": "前二条",
+        "revision": "129AC0000000089_20260624_508AC0000000045",
+        "source_sha256": "4bbaa55efa592c2529a30e2a1aa6b653d11da3b61341ccc235d7d99571e650b7",
+        "span": [
+          23,
+          26
+        ],
+        "status": "historical-or-substitution-context",
+        "target_paths": [],
+        "target_revision": "129AC0000000089_20260624_508AC0000000045",
+        "target_scope": ""
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Part[4]/Chapter[3]/Section[1]/Article[23]/Paragraph[4]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[4]/Chapter[3]/Section[1]/Article[23]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前三項",
+        "relative": "前三項",
+        "revision": "129AC0000000089_20270623_508AC0000000045",
+        "source_sha256": "07cbf5a04a8629552a6fc9f70951e514e8e76e0e089ff1cc7748820d5b127ba7",
+        "span": [
+          0,
+          3
+        ],
+        "status": "historical-or-substitution-context",
+        "target_paths": [],
+        "target_revision": "129AC0000000089_20270623_508AC0000000045",
+        "target_scope": ""
+      }
+    ],
+    "nonoperative-xml-context": [
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Item[19]",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Item[19]/ItemSentence[1]/Sentence[1]",
+        "quote": "前二号",
+        "relative": "前二号",
+        "revision": "320IO0000000730_19451229_000000000000000",
+        "source_sha256": "d59623f001422fdb3b34ed9f746cc61e6dd5149d188a9bb1a1304c1eaab2885c",
+        "span": [
+          0,
+          3
+        ],
+        "status": "nonoperative-xml-context",
+        "target_paths": [],
+        "target_revision": "320IO0000000730_19451229_000000000000000",
+        "target_scope": ""
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/AppdxTable[1]",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[7]",
+        "quote": "前三号",
+        "relative": "前三号",
+        "revision": "322AC0000000050_20260717_508AC0000000060",
+        "source_sha256": "5fe6a145b5318a6cf5311427d5044166364bfdd6634f0f20870392fb86bb5657",
+        "span": [
+          2,
+          5
+        ],
+        "status": "nonoperative-xml-context",
+        "target_paths": [],
+        "target_revision": "322AC0000000050_20260717_508AC0000000060",
+        "target_scope": ""
+      },
+      {
+        "assumptions": [],
+        "owner": "/Law[1]/LawBody[1]/AppdxTable[1]",
+        "path": "/Law[1]/LawBody[1]/AppdxTable[1]/TableStruct[1]/Table[1]/TableRow[1]/TableColumn[1]/Sentence[7]",
+        "quote": "前三号",
+        "relative": "前三号",
+        "revision": "322AC0000000050_20270401_508AC0000000060",
+        "source_sha256": "24ebacb30a3ff0e9c2aa3209f1f6f67d76e6e014846796baa3c95aa8d1c70c00",
+        "span": [
+          2,
+          5
+        ],
+        "status": "nonoperative-xml-context",
+        "target_paths": [],
+        "target_revision": "322AC0000000050_20270401_508AC0000000060",
+        "target_scope": ""
+      }
+    ]
+  },
+  "index_bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "indexed_revisions": 10955,
+  "indexed_sentences": 7687724,
+  "lexical_candidate_sentences": 73000,
+  "lexical_phrases": 77817,
+  "limitations": [
+    "resolved targets are ordered XML siblings in the source edition",
+    "consolidated supplementary texts can omit parts of the original enacting provisions",
+    "legal effect, older editions and scopes outside the containing structure require review",
+    "a grouped production token can contain multiple literal anchor phrases"
+  ],
+  "production_references": 77817,
+  "receipt_sha256": "acaf36fe75a8698a5dca7558d6ef22c4f33859ae94cad1ce6fc92d94cd9dbc1f",
+  "sql_prefilter_sentences": 1440807,
+  "status_by_level": {
+    "号": {
+      "address-range-resolved": 14505,
+      "antecedent-or-range-unresolved": 1249,
+      "counted-relative-inline-quotation": 29,
+      "counted-relative-insufficient-siblings": 1,
+      "counted-relative-sentence-quotation-context": 74,
+      "counted-relative-source-unresolved": 440,
+      "counted-relative-supplement-context": 1473,
+      "historical-or-substitution-context": 575,
+      "nonoperative-xml-context": 490
+    },
+    "条": {
+      "address-range-resolved": 3950,
+      "antecedent-or-range-unresolved": 1610,
+      "counted-relative-container-boundary": 16,
+      "counted-relative-inline-quotation": 701,
+      "counted-relative-insufficient-siblings": 2,
+      "counted-relative-sentence-quotation-context": 273,
+      "counted-relative-sibling-unavailable": 2,
+      "counted-relative-source-unresolved": 101,
+      "counted-relative-supplement-context": 2813,
+      "historical-or-substitution-context": 2474
+    },
+    "項": {
+      "address-range-resolved": 30094,
+      "antecedent-or-range-unresolved": 3206,
+      "counted-relative-inline-quotation": 250,
+      "counted-relative-sentence-quotation-context": 1201,
+      "counted-relative-source-unresolved": 317,
+      "counted-relative-supplement-context": 6932,
+      "historical-or-substitution-context": 5009,
+      "nonoperative-xml-context": 30
+    }
+  },
+  "status_counts": {
+    "address-range-resolved": 48549,
+    "antecedent-or-range-unresolved": 6065,
+    "counted-relative-container-boundary": 16,
+    "counted-relative-inline-quotation": 980,
+    "counted-relative-insufficient-siblings": 3,
+    "counted-relative-sentence-quotation-context": 1548,
+    "counted-relative-sibling-unavailable": 2,
+    "counted-relative-source-unresolved": 858,
+    "counted-relative-supplement-context": 11218,
+    "historical-or-substitution-context": 8058,
+    "nonoperative-xml-context": 520
+  },
+  "status_in_force_main_and_supplement": {
+    "address-range-resolved": 17177,
+    "antecedent-or-range-unresolved": 1709,
+    "counted-relative-container-boundary": 6,
+    "counted-relative-inline-quotation": 151,
+    "counted-relative-insufficient-siblings": 3,
+    "counted-relative-sentence-quotation-context": 524,
+    "counted-relative-sibling-unavailable": 2,
+    "counted-relative-source-unresolved": 494,
+    "counted-relative-supplement-context": 2635,
+    "historical-or-substitution-context": 2143
+  }
+}

@@ -1076,3 +1076,15 @@ Leanは整数商と剰余を照合してから金額を返す。切捨て後の�
 - **特定計量器検定検査規則附則第31条第1項第4号**。2026年3月24日版の「前二項」に対し、同条の第1項に先行する項は存在しない。当該号の公布原文と改正履歴の確認は残っている。 [e-Govの対象版](https://laws.e-gov.go.jp/law/405M50000400070/20260324_508M60000400018) · [XMLの照合結果](evidence/counted-reference-witnesses.json)
 
 `make counted-reference-witness-audit` は、全件の候補抽出、両XMLでの原文照合、衆議院掲載の制定文・改正文の照合、Lean証明3件の再検査を行う。先行項の不足2件と、繰上げの指示・前後の本文一致を公理依存ゼロで証明した。各事案における経過措置と法的効力は未判定。 [証明書と原資料の対応](evidence/counted-reference-witness-certificates.json)
+
+## 数詞付き相対参照の実装と全件再検証
+
+「前二項」「前三条」「次二号」のような参照を標準の引用解析に組み込んだ。引用元と同じ親を持つ同種のXML節点を順に確認し、対象の全件を法令本文順で記録できる場合に参照先一覧を返す。読替え、別版、鍵括弧、階層境界、欠落や非表示を含む場合は理由を付けて保留する。附則の合成本では原改正法の必要な前後の条項が収録されない場合があるため、附則の通常解決も保留した。デジタル庁の法制事務調査でも、相対参照を出力できず改正の波及を目視で確認する課題が指摘されている。 [デジタル庁調査概要9頁](https://www.digital.go.jp/assets/contents/node/basic_page/field_ref_resources/2bffaa69-0ae4-4dc0-8db8-111703402ef6/e94b03b5/20240418_meeting_digital-system-reform-wg-legal-practice_outline_01.pdf#page=10)
+
+固定した全件索引10,955版、7,687,724文で、候補73,000文から77,817件を抽出した。引用範囲は5,467版の原XMLから独立に照合した。48,549件について参照先の並びと位置を原XMLから再構成し、Lean trust 0で506証明を再検査した。先行する確率標本で検出できなかった数詞付き相対参照6件は、新しい処理ですべての対象節点を確認した。この標本は開発の根拠にも用いた。 [全件集計と照合例](evidence/counted-reference-index.json) · [証明モジュールのハッシュ](evidence/counted-reference-index-certificates.json)
+
+同一親に必要数の節点がないと出力した3件を個別に確認した。昭和27年法律第120号第3条の「前二条」は、衆議院掲載の制定文では改め文を置く第1条と第2条を指し、e-Govの合成本は第3条から収録している。奄美群島の復帰に伴う自治省関係政令第5条の「前四条」も、合成本の最初が第5条だが、御署名原本の本文との照合は保留した。 [制定文と合成本の比較](evidence/counted-reference-source-review.json)
+
+経済産業省組織規則第314条では、2015年6月の旧e-Gov保存版で第6号にあった「前五号」が、2016年12月の保存版では第5号に残る。この期間に旧第3号の訟務に関する事務が表示からなくなり、後続の3号の本文は繰上げ後も一致する。2017年4月版と2026年8月版の公式XMLでも先行する号は4つだった。どの改正省令が変更を指示したかと、個別事案の効力は未確認。 [保存版、公式XMLと検査結果](evidence/counted-reference-source-review.json) · [原文比較の証明書](evidence/counted-reference-source-review-certificates.json)
+
+`make counted-reference-index-audit counted-source-review-audit` で全件走査と証明再検査を再現できる。固定した索引を読取専用で使い、全参照行をJSON Lines、生成したLeanソースをモジュール単位で `data/` に保存する。走査と原XML照合に236.88秒、子プロセス最大RSS646,156 KiBを要した。位置の証明再検査は4並列で68.86秒、子プロセス最大RSS282,376 KiBだった。 [再現コマンド](Makefile)

@@ -9,7 +9,7 @@ import sqlite3
 
 from .source import json_bytes, write_atomic
 
-RESOLVED = {"address-resolved", "law-identified"}
+RESOLVED = {"address-resolved", "address-range-resolved", "law-identified"}
 
 
 def one(db, query, args=()):

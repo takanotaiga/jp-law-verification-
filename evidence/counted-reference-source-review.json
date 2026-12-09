@@ -1,0 +1,420 @@
+{
+  "amami": {
+    "catalogue_record": {
+      "archive": "counted-reference-review/amami-676829.json",
+      "pages": 7,
+      "sha256": "b4a2e0d7e8776f76283761b0a8568aaa4317a3b585f98f96aa3056f71ec8ce25",
+      "title": "奄美群島の復帰に伴う自治庁関係法令の適用の暫定措置等に関する政令・御署名原本・昭和二十八年・政令第四〇二号",
+      "url": "https://www.digital.archives.go.jp/api/iiif/676829/manifest.json"
+    },
+    "consolidated_articles": [
+      {
+        "number": 5,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]"
+      },
+      {
+        "number": 6,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]"
+      }
+    ],
+    "legal_applicability": "unverified",
+    "reference": {
+      "assumptions": [],
+      "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "前四条",
+      "relative": "前四条",
+      "revision": "328CO0000000402_19640825_339CO0000000277",
+      "source_sha256": "51cfa8a5b3d72bc8931e767bece46c6d7398944dcc4e74674e286c438875ab34",
+      "span": [
+        0,
+        3
+      ],
+      "status": "counted-relative-insufficient-siblings",
+      "target_paths": [],
+      "target_revision": "328CO0000000402_19640825_339CO0000000277",
+      "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+    },
+    "source_text": "前四条に定めるものの外、法の施行の際現に奄美群島に施行されている法令で地方自治法及びこれに基く命令に相当するものによつてした手続その他の行為は、地方自治法及びこれに基く命令中の相当規定によつてした手続その他の行為とみなす。",
+    "status": "original-text-required-for-omitted-prefix",
+    "xml_source": {
+      "amendment": "昭和三十九年政令第二百七十七号",
+      "archive": "api/historical-text/328CO0000000402_19640825_339CO0000000277.xml",
+      "date": "1964-08-25",
+      "law_number": "昭和二十八年政令第四百二号",
+      "revision": "328CO0000000402_19640825_339CO0000000277",
+      "sha256": "c40b859bb8fe6eb6cbf7221a7129f21e5e4baa3644e0e0a9e89d82a83cca6d5f",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/328CO0000000402_19640825_339CO0000000277?response_format=xml"
+    }
+  },
+  "index_report_sha256": "e6eca80cc793e98015741c046548f9c755e04365f175a6e2bf5b03f66e2a187d",
+  "limitations": [
+    "the 1952 original establishes the missing amending articles",
+    "the original Amami pages and the METI amending ordinance itself require review",
+    "the comparison encodes visible text and item positions, without deciding legal interpretation"
+  ],
+  "meti": {
+    "earliest_xml_source": {
+      "amendment": "平成二十九年経済産業省令第三十五号",
+      "archive": "api/historical-text/413M60000400001_20170401_429M60000400035.xml",
+      "date": "2017-04-01",
+      "law_number": "平成十三年経済産業省令第一号",
+      "revision": "413M60000400001_20170401_429M60000400035",
+      "sha256": "071d7dab9e86dd0b5becdf034fc287034f5b6123f961f8f1b0a18b58e99f2fdd",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000400001_20170401_429M60000400035?response_format=xml"
+    },
+    "historical_displays": [
+      {
+        "printed_latest_amendment": "平成二七年三月三一日経済産業省令第三一号",
+        "source": {
+          "archive": "api/legacy-egov/a4816ce5610bc56656cb0333f159b6bd3d916b65cd392c0671cf68915d65ecb9.html",
+          "bytes": 300170,
+          "captured_utc": "2015-06-30T01:35:47+00:00",
+          "cdx_archive": "api/legacy-egov/022e327cd5131f1837fc346b5f9711919aa649b35f6d79a780cfdccdd09b9370.json",
+          "cdx_record": {
+            "digest": "JR3O5HVDVMJEHTI6NRRCVQZV7DDM6JVC",
+            "length": "35635",
+            "mimetype": "text/html",
+            "original": "http://law.e-gov.go.jp:80/htmldata/H13/H13F15001000001.html",
+            "statuscode": "200",
+            "timestamp": "20150630013547",
+            "urlkey": "jp,go,e-gov,law)/htmldata/h13/h13f15001000001.html"
+          },
+          "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH13%2FH13F15001000001.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20150601&to=20161231",
+          "sha256": "a4816ce5610bc56656cb0333f159b6bd3d916b65cd392c0671cf68915d65ecb9",
+          "timestamp": "20150630013547",
+          "url": "https://web.archive.org/web/20150630013547id_/http://law.e-gov.go.jp:80/htmldata/H13/H13F15001000001.html"
+        },
+        "units": [
+          {
+            "address": [
+              "1"
+            ],
+            "anchors": [
+              "1000000000000000000000000000000000000000000000031400000000001000000000000000000"
+            ],
+            "label": "第三百十四条",
+            "original": "審査業務課は、次に掲げる事務をつかさどる。",
+            "text": "審査業務課は、次に掲げる事務をつかさどる。"
+          },
+          {
+            "address": [
+              "1",
+              "1"
+            ],
+            "anchors": [
+              "1000000000000000000000000000000000000000000000031400000000001000000001000000000"
+            ],
+            "label": "一",
+            "original": "工業所有権に関する出願書類（実用新案技術評価に関する書類及び工業所有権に関する手続等の特例に関する法律\nの規定により出願書類又は実用新案技術評価に関する書類とみなされるものを含む。以下同じ。）の方式審査に関すること（出願課の所掌に属するものを除く。）。",
+            "text": "工業所有権に関する出願書類（実用新案技術評価に関する書類及び工業所有権に関する手続等の特例に関する法律の規定により出願書類又は実用新案技術評価に関する書類とみなされるものを含む。以下同じ。）の方式審査に関すること（出願課の所掌に属するものを除く。）。"
+          },
+          {
+            "address": [
+              "1",
+              "2"
+            ],
+            "anchors": [
+              "1000000000000000000000000000000000000000000000031400000000001000000002000000000"
+            ],
+            "label": "二",
+            "original": "工業所有権に関する出願書類の整理及び保管に関すること（出願課の所掌に属するものを除く。）。",
+            "text": "工業所有権に関する出願書類の整理及び保管に関すること（出願課の所掌に属するものを除く。）。"
+          },
+          {
+            "address": [
+              "1",
+              "3"
+            ],
+            "anchors": [
+              "1000000000000000000000000000000000000000000000031400000000001000000003000000000"
+            ],
+            "label": "三",
+            "original": "特許庁の所掌事務に係る訟務に関する事務の総括に関すること（審判部の所掌に属するものを除く。）。",
+            "text": "特許庁の所掌事務に係る訟務に関する事務の総括に関すること（審判部の所掌に属するものを除く。）。"
+          },
+          {
+            "address": [
+              "1",
+              "4"
+            ],
+            "anchors": [
+              "1000000000000000000000000000000000000000000000031400000000001000000004000000000"
+            ],
+            "label": "四",
+            "original": "工業所有権の登録に関すること（出願課の所掌に属するものを除く。）。",
+            "text": "工業所有権の登録に関すること（出願課の所掌に属するものを除く。）。"
+          },
+          {
+            "address": [
+              "1",
+              "5"
+            ],
+            "anchors": [
+              "1000000000000000000000000000000000000000000000031400000000001000000005000000000"
+            ],
+            "label": "五",
+            "original": "工業所有権に関する出願及び登録に関する事務の連絡調整に関すること。",
+            "text": "工業所有権に関する出願及び登録に関する事務の連絡調整に関すること。"
+          },
+          {
+            "address": [
+              "1",
+              "6"
+            ],
+            "anchors": [
+              "1000000000000000000000000000000000000000000000031400000000001000000006000000000"
+            ],
+            "label": "六",
+            "original": "前五号に掲げる事務のほか、工業所有権に関する出願及び登録に関すること（出願課の所掌に属するものを除く。）。",
+            "text": "前五号に掲げる事務のほか、工業所有権に関する出願及び登録に関すること（出願課の所掌に属するものを除く。）。"
+          }
+        ]
+      },
+      {
+        "printed_latest_amendment": "平成二八年六月一七日経済産業省令第七五号",
+        "source": {
+          "archive": "api/legacy-egov/771c5c226972fe260a58457791dbced25a4b12813ec67655611470c2bdb91ba5.html",
+          "bytes": 302091,
+          "captured_utc": "2016-12-22T00:21:30+00:00",
+          "cdx_archive": "api/legacy-egov/022e327cd5131f1837fc346b5f9711919aa649b35f6d79a780cfdccdd09b9370.json",
+          "cdx_record": {
+            "digest": "3FQUEMC2DEU7TYWYFP2EJBM3ICFMIQ3E",
+            "length": "35831",
+            "mimetype": "text/html",
+            "original": "http://law.e-gov.go.jp/htmldata/H13/H13F15001000001.html",
+            "statuscode": "200",
+            "timestamp": "20161222002130",
+            "urlkey": "jp,go,e-gov,law)/htmldata/h13/h13f15001000001.html"
+          },
+          "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH13%2FH13F15001000001.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20150601&to=20161231",
+          "sha256": "771c5c226972fe260a58457791dbced25a4b12813ec67655611470c2bdb91ba5",
+          "timestamp": "20161222002130",
+          "url": "https://web.archive.org/web/20161222002130id_/http://law.e-gov.go.jp/htmldata/H13/H13F15001000001.html"
+        },
+        "units": [
+          {
+            "address": [
+              "1"
+            ],
+            "anchors": [
+              "1000000000000000000000000000000000000000000000031400000000001000000000000000000"
+            ],
+            "label": "第三百十四条",
+            "original": "審査業務課は、次に掲げる事務をつかさどる。",
+            "text": "審査業務課は、次に掲げる事務をつかさどる。"
+          },
+          {
+            "address": [
+              "1",
+              "1"
+            ],
+            "anchors": [
+              "1000000000000000000000000000000000000000000000031400000000001000000001000000000"
+            ],
+            "label": "一",
+            "original": "工業所有権に関する出願書類（実用新案技術評価に関する書類及び工業所有権に関する手続等の特例に関する法律\nの規定により出願書類又は実用新案技術評価に関する書類とみなされるものを含む。以下同じ。）の方式審査に関すること（出願課の所掌に属するものを除く。）。",
+            "text": "工業所有権に関する出願書類（実用新案技術評価に関する書類及び工業所有権に関する手続等の特例に関する法律の規定により出願書類又は実用新案技術評価に関する書類とみなされるものを含む。以下同じ。）の方式審査に関すること（出願課の所掌に属するものを除く。）。"
+          },
+          {
+            "address": [
+              "1",
+              "2"
+            ],
+            "anchors": [
+              "1000000000000000000000000000000000000000000000031400000000001000000002000000000"
+            ],
+            "label": "二",
+            "original": "工業所有権に関する出願書類の整理及び保管に関すること（出願課の所掌に属するものを除く。）。",
+            "text": "工業所有権に関する出願書類の整理及び保管に関すること（出願課の所掌に属するものを除く。）。"
+          },
+          {
+            "address": [
+              "1",
+              "3"
+            ],
+            "anchors": [
+              "1000000000000000000000000000000000000000000000031400000000001000000003000000000"
+            ],
+            "label": "三",
+            "original": "工業所有権の登録に関すること（出願課の所掌に属するものを除く。）。",
+            "text": "工業所有権の登録に関すること（出願課の所掌に属するものを除く。）。"
+          },
+          {
+            "address": [
+              "1",
+              "4"
+            ],
+            "anchors": [
+              "1000000000000000000000000000000000000000000000031400000000001000000004000000000"
+            ],
+            "label": "四",
+            "original": "工業所有権に関する出願及び登録に関する事務の連絡調整に関すること。",
+            "text": "工業所有権に関する出願及び登録に関する事務の連絡調整に関すること。"
+          },
+          {
+            "address": [
+              "1",
+              "5"
+            ],
+            "anchors": [
+              "1000000000000000000000000000000000000000000000031400000000001000000005000000000"
+            ],
+            "label": "五",
+            "original": "前五号に掲げる事務のほか、工業所有権に関する出願及び登録に関すること（出願課の所掌に属するものを除く。）。",
+            "text": "前五号に掲げる事務のほか、工業所有権に関する出願及び登録に関すること（出願課の所掌に属するものを除く。）。"
+          }
+        ]
+      }
+    ],
+    "latest_xml_source": {
+      "amendment": "令和八年経済産業省令第六十六号",
+      "archive": "api/historical-text/413M60000400001_20260805_508M60000400066.xml",
+      "date": "2026-08-05",
+      "law_number": "平成十三年経済産業省令第一号",
+      "revision": "413M60000400001_20260805_508M60000400066",
+      "sha256": "6d260b2a2b0bc4ed968724f4f4a691a31573be2363460eef5ceda178f5e5f85a",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/413M60000400001_20260805_508M60000400066?response_format=xml"
+    },
+    "legal_applicability": "unverified",
+    "new_predecessor_items": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "new_reference_item": {
+      "address": [
+        "1",
+        "5"
+      ],
+      "anchors": [
+        "1000000000000000000000000000000000000000000000031400000000001000000005000000000"
+      ],
+      "label": "五",
+      "original": "前五号に掲げる事務のほか、工業所有権に関する出願及び登録に関すること（出願課の所掌に属するものを除く。）。",
+      "text": "前五号に掲げる事務のほか、工業所有権に関する出願及び登録に関すること（出願課の所掌に属するものを除く。）。"
+    },
+    "old_predecessor_items": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "old_reference_item": {
+      "address": [
+        "1",
+        "6"
+      ],
+      "anchors": [
+        "1000000000000000000000000000000000000000000000031400000000001000000006000000000"
+      ],
+      "label": "六",
+      "original": "前五号に掲げる事務のほか、工業所有権に関する出願及び登録に関すること（出願課の所掌に属するものを除く。）。",
+      "text": "前五号に掲げる事務のほか、工業所有権に関する出願及び登録に関すること（出願課の所掌に属するものを除く。）。"
+    },
+    "reference": {
+      "assumptions": [],
+      "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Division[1]/Article[10]/Paragraph[1]/Item[5]",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Division[1]/Article[10]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+      "quote": "前五号",
+      "relative": "前五号",
+      "revision": "413M60000400001_20260805_508M60000400066",
+      "source_sha256": "4a12f90341694054e24e25847fcd024d3f318517ac9291888373895f24ce0dab",
+      "span": [
+        0,
+        3
+      ],
+      "status": "counted-relative-insufficient-siblings",
+      "target_paths": [],
+      "target_revision": "413M60000400001_20260805_508M60000400066",
+      "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+    },
+    "removed_item": {
+      "address": [
+        "1",
+        "3"
+      ],
+      "anchors": [
+        "1000000000000000000000000000000000000000000000031400000000001000000003000000000"
+      ],
+      "label": "三",
+      "original": "特許庁の所掌事務に係る訟務に関する事務の総括に関すること（審判部の所掌に属するものを除く。）。",
+      "text": "特許庁の所掌事務に係る訟務に関する事務の総括に関すること（審判部の所掌に属するものを除く。）。"
+    },
+    "required_predecessors": 5,
+    "status": "displayed-item-removal-retains-previous-five-reference"
+  },
+  "postwar": {
+    "consolidated_articles": [
+      {
+        "number": 3,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]"
+      },
+      {
+        "number": 4,
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]"
+      }
+    ],
+    "house_article_3_body": "前二条に規定する命令並びに左に掲げる命令及び命令の規定は、日本国との平和条約の最初の効力発生の日以後も、法律としての効力を有するものとする。",
+    "house_articles": [
+      {
+        "anchor": "CA00003",
+        "text": "第一条　引揚援護庁設置令（昭和二十三年政令第百二十四号）の一部を次のように改正する。"
+      },
+      {
+        "anchor": "CA00006",
+        "text": "第二条　死産の届出に関する規程（昭和二十一年厚生省令第四十二号）の一部を次のように改正する。"
+      },
+      {
+        "anchor": "CA00028",
+        "text": "第三条　前二条に規定する命令並びに左に掲げる命令及び命令の規定は、日本国との平和条約の最初の効力発生の日以後も、法律としての効力を有するものとする。"
+      },
+      {
+        "anchor": "CA00033",
+        "text": "第四条　引揚者の秩序保持に関する政令（昭和二十四年政令第三百号）は、廃止する。但し、この法律の施行前にした行為に対する罰則の適用については、なお従前の例による。"
+      }
+    ],
+    "house_source": {
+      "archive": "ndl/house-enactments/0e4a1311c2987781aa3d7e95789f21474340f03adc0e34378dc48dceb7b9b510.html",
+      "bytes": 10137,
+      "page_title": "法律第百二十号（昭二七・四・二八）",
+      "sha256": "d3e2be12f7115e9a0ed110c76cf2a46bd6507c55d03589b31cfd8b6b13279846",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01319520428120.htm"
+    },
+    "legal_applicability": "unverified",
+    "original_target_numbers": [
+      1,
+      2
+    ],
+    "reference": {
+      "assumptions": [],
+      "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "前二条",
+      "relative": "前二条",
+      "revision": "327AC0000000120_19520428_000000000000000",
+      "source_sha256": "0ffd9351ee2f538c76eabcd4b3d23697c72fc0a9e59b014a52ca5dae5628db2d",
+      "span": [
+        0,
+        3
+      ],
+      "status": "counted-relative-insufficient-siblings",
+      "target_paths": [],
+      "target_revision": "327AC0000000120_19520428_000000000000000",
+      "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+    },
+    "status": "source-projection-omits-original-amending-provisions",
+    "xml_article_3_body": "前二条に規定する命令並びに左に掲げる命令及び命令の規定は、日本国との平和条約の最初の効力発生の日以後も、法律としての効力を有するものとする。",
+    "xml_source": {
+      "amendment": "",
+      "archive": "api/historical-text/327AC0000000120_19520428_000000000000000.xml",
+      "date": "1952-04-28",
+      "law_number": "昭和二十七年法律第百二十号",
+      "revision": "327AC0000000120_19520428_000000000000000",
+      "sha256": "20e066dd6f98eb3fd2689ecbb24433938a48a7b9b64ecab9d0417ddaff926c1c",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/327AC0000000120_19520428_000000000000000?response_format=xml"
+    }
+  }
+}

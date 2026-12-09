@@ -10,14 +10,15 @@ import json
 import re
 import sqlite3
 
-from .cite import (Edition, Titles, citations, key, NUM, LAW_ONLY, normalized_law_number,
-                   EDITION_CUE, xml_order, legal_address_node)
+from .cite import (COUNTED_RELATIVE, Edition, Titles, citations, key, NUM, LAW_ONLY, normalized_law_number,
+                   EDITION_CUE, legal_address_node, number, quoted_before, xml_order)
 from .index import database
 from .semantic import definition_leads, signals
 
 ARTICLE_TITLE = re.compile(rf"第({NUM})条((?:[のノ]{NUM})*)")
 ARABIC_TITLE = re.compile(r"[0-9０-９]+")
-VERSION = "15"
+OWNER_PROSE = re.compile(r"/(?:Article|Paragraph|Item)Sentence\[\d+\](?:/Column\[\d+\])?/Sentence\[\d+\]")
+VERSION = "16"
 
 
 def json_text(value):
@@ -61,7 +62,7 @@ class Analyzer:
             "FROM node WHERE revision=?", (revision,)))
 
     def resolve(self, citation, source, sentence):
-        _, _, scope, src_article, src_para, src_item, active, quoted, text = sentence
+        path, owner, scope, src_article, src_para, src_item, active, quoted, text = sentence
         article, para, item = citation.article, citation.paragraph, citation.item
         target = source
         paths, assumptions = [], []
@@ -74,6 +75,11 @@ class Analyzer:
             status = "nonoperative-xml-context"
         elif EDITION_CUE.search(text):
             status = "historical-or-substitution-context"
+        elif citation.kind == "counted-relative":
+            status, paths = self.resolve_counted(citation, source, path, owner, scope, text)
+            if status == "address-range-resolved":
+                assumptions.append("The range follows adjacent active XML siblings of the same kind and parent.")
+            return status, target, scope, "", "", "", paths, assumptions
         elif ("/SupplProvision[" in scope and not citation.law and not citation.supplement):
             status = "supplement-context-unresolved"
         elif citation.inherited or citation.law in {"同法", "同令", "同規則"}:
@@ -153,6 +159,26 @@ class Analyzer:
         else:
             status = "address-resolved"
         return status, target, target_scope, article, para, item, paths, assumptions
+
+    def resolve_counted(self, citation, source, path, owner, scope, text):
+        if quoted_before(text, citation.start):
+            return "counted-relative-inline-quotation", []
+        if citation.law or citation.supplement or citation.inherited:
+            return "antecedent-or-range-unresolved", []
+        # Consolidated supplementary text may retain only a subset of its enacting provisions.
+        if "/SupplProvision[" in scope:
+            return "counted-relative-supplement-context", []
+        if not path.startswith(owner) or not OWNER_PROSE.fullmatch(path[len(owner):]):
+            return "counted-relative-source-unresolved", []
+        siblings = self.db.execute(
+            "SELECT path,text FROM sentence WHERE revision=? AND path>=? AND path<? AND owner=? AND path<>?",
+            (source, owner + "/", owner + "0", owner, path),
+        )
+        if any(OWNER_PROSE.fullmatch(p[len(owner):]) and any(mark in sentence for mark in "「」『』")
+               for p, sentence in siblings):
+            return "counted-relative-sentence-quotation-context", []
+        direction, count, level = COUNTED_RELATIVE.fullmatch(citation.relative).groups()
+        return self.edition(source).counted_relative(owner, scope, direction, level, int(number(count)))
 
     def findings(self, revision):
         edition = self.edition(revision)

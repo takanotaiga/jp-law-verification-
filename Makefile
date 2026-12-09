@@ -22,7 +22,7 @@ ASOF ?= 2026-12-08
 .PHONY: consumption-customs-history-audit
 .PHONY: bond-transfer-history-audit
 .PHONY: foreign-measurement-fee-audit foreign-measurement-tariff-audit april-2016-citation-audit currency-payment-basis-audit
-.PHONY: currency-rule-census citation-probability-audit counted-reference-witness-audit
+.PHONY: currency-rule-census citation-probability-audit counted-reference-witness-audit counted-reference-index-audit counted-source-review-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -168,6 +168,24 @@ counted-reference-witness-audit:
 		--output evidence/counted-reference-witnesses.json \
 		--lean-output evidence/cases/CountedReferenceWitnessCertificates.lean \
 		--proof-manifest evidence/counted-reference-witness-certificates.json
+
+counted-reference-index-audit:
+	lake build
+	$(PYTHON) -m jplaw.counted_reference_index --verify \
+		--output evidence/counted-reference-index.json \
+		--rows data/counted-reference-index.jsonl
+	$(PYTHON) -m jplaw.counted_reference_proof --verify \
+		--report evidence/counted-reference-index.json \
+		--rows data/counted-reference-index.jsonl \
+		--modules data/counted-reference-proofs \
+		--output evidence/counted-reference-index-certificates.json
+
+counted-source-review-audit:
+	$(PYTHON) -m jplaw.counted_source_review --verify \
+		--index-report evidence/counted-reference-index.json \
+		--output evidence/counted-reference-source-review.json \
+		--lean-output evidence/cases/CountedSourceReviewCertificates.lean \
+		--proof-manifest evidence/counted-reference-source-review-certificates.json
 
 real-property-audit:
 	lake build

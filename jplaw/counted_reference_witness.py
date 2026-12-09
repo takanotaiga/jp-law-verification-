@@ -11,7 +11,7 @@ from zipfile import ZipFile
 
 from .audit import independent
 from .citation_probability import SENTENCES
-from .cite import NUM, number
+from .cite import NUM, number, quoted_before
 from .dated_enactment import xml_record
 from .enactments import house_document
 from .prove import check, lean_list, lean_string
@@ -80,17 +80,6 @@ def projection(raw, spec):
             "paragraphs": paragraphs, "containing_paragraph": paragraph, "preceding_local_paragraphs": preceding,
             "citation": {"text": text, "quote": cited[0], "span": list(cited.span()), "path": source_path,
                          "required_predecessors": required}}
-
-
-def quoted_before(text, start):
-    closing = {"「": "」", "『": "』"}
-    stack = []
-    for char in text[:start]:
-        if char in closing:
-            stack.append(closing[char])
-        elif stack and char == stack[-1]:
-            stack.pop()
-    return bool(stack)
 
 
 def discover(database, bulk_hash):
