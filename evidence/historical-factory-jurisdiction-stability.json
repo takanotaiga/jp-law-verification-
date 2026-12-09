@@ -1,0 +1,1274 @@
+{
+  "assumptions": [
+    "the dated left display and original promulgation provide the baseline for the numbered text",
+    "bracket publications and printed notices provide the amendment inventory",
+    "the reviewed model does not determine the appropriate court or apply the analogy to case facts"
+  ],
+  "citation": {
+    "address": [
+      "10",
+      "2",
+      ""
+    ],
+    "asof": "2011-06-30",
+    "law_candidates": [
+      "408AC0000000109"
+    ],
+    "legal_applicability": "unverified",
+    "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[55]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+    "quote": "平成八年法律第百九号）第十条第二項",
+    "revision": "138AC0000000054_20110630_422AC0000000065",
+    "source_sha256": "7c9aaf7484aca40ee112456b9754c4c714687aea26be0c4ecb3606fcc58d6645",
+    "span": [
+      6,
+      23
+    ],
+    "status": "edition-unavailable",
+    "targets": []
+  },
+  "citation_audit": {
+    "revisions": 1,
+    "spans": 3
+  },
+  "civil": {
+    "commencement": {
+      "exceptions": [],
+      "general": {
+        "earliest": "2011-05-02",
+        "kind": "statutory-deadline",
+        "latest": "2012-05-02"
+      },
+      "marker": {
+        "anchor": "DA00072",
+        "paragraph": 109,
+        "text": "附　則"
+      },
+      "separate_application": null,
+      "source": {
+        "anchor": "DA00074",
+        "paragraph": 111,
+        "text": "第一条　この法律は、公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。"
+      }
+    },
+    "coordinate": [
+      "main",
+      "条",
+      1
+    ],
+    "neighbor": {
+      "directive": {
+        "anchor": "CA00011",
+        "paragraph": 19,
+        "text": "第十条の次に次の一条を加える。"
+      },
+      "former": [
+        10
+      ],
+      "inserted": {
+        "anchor": "CA00013",
+        "paragraph": 21,
+        "text": "第十条の二　前節の規定により日本の裁判所が管轄権を有する訴えについて、この法律の他の規定又は他の法令の規定により管轄裁判所が定まらないときは、その訴えは、最高裁判所規則で定める地を管轄する裁判所の管轄に属する。"
+      },
+      "new": [
+        10,
+        2
+      ]
+    },
+    "number": "平成23年法律第36号",
+    "passage": {
+      "archive": "ndl/house-enactments/805c4fe9f81bbe2373ce7030f6698fad0355f98ca9267912d5f914441d1169a0.html",
+      "bytes": 26433,
+      "ndl_link": null,
+      "page_title": "民事訴訟法及び民事保全法の一部を改正する法律",
+      "sha256": "10f8fc9db322ae918a81327a79f8dcf108a01d70f0223341f2428da722a14222",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110502036.htm"
+    },
+    "scope": {
+      "boundary": {
+        "anchor": "CB00062",
+        "paragraph": 99,
+        "text": "（民事保全法の一部改正）"
+      },
+      "opening": {
+        "anchor": "CA00003",
+        "paragraph": 4,
+        "text": "第一条　民事訴訟法（平成八年法律第百九号）の一部を次のように改正する。"
+      },
+      "operands": [
+        {
+          "anchor": "CA00010",
+          "area": "main",
+          "articles": [
+            [
+              5
+            ]
+          ],
+          "paragraph": 18,
+          "ranges": []
+        },
+        {
+          "anchor": "CA00013",
+          "area": "main",
+          "articles": [
+            [
+              10,
+              2
+            ]
+          ],
+          "paragraph": 21,
+          "ranges": []
+        },
+        {
+          "anchor": "CA00014",
+          "area": "main",
+          "articles": [
+            [
+              11
+            ]
+          ],
+          "paragraph": 22,
+          "ranges": []
+        },
+        {
+          "anchor": "CA00018",
+          "area": "main",
+          "articles": [
+            [
+              3,
+              2
+            ]
+          ],
+          "paragraph": 26,
+          "ranges": []
+        },
+        {
+          "anchor": "CA00022",
+          "area": "main",
+          "articles": [
+            [
+              3,
+              3
+            ]
+          ],
+          "paragraph": 30,
+          "ranges": []
+        },
+        {
+          "anchor": "CA00025",
+          "area": "main",
+          "articles": [
+            [
+              3,
+              4
+            ]
+          ],
+          "paragraph": 62,
+          "ranges": []
+        },
+        {
+          "anchor": "CA00033",
+          "area": "main",
+          "articles": [
+            [
+              3,
+              6
+            ],
+            [
+              38
+            ]
+          ],
+          "paragraph": 70,
+          "ranges": []
+        },
+        {
+          "anchor": "CA00035",
+          "area": "main",
+          "articles": [
+            [
+              3,
+              7
+            ]
+          ],
+          "paragraph": 72,
+          "ranges": []
+        },
+        {
+          "anchor": "CA00046",
+          "area": "main",
+          "articles": [
+            [
+              3,
+              8
+            ]
+          ],
+          "paragraph": 83,
+          "ranges": []
+        },
+        {
+          "anchor": "CA00048",
+          "area": "main",
+          "articles": [
+            [
+              3,
+              9
+            ]
+          ],
+          "paragraph": 85,
+          "ranges": []
+        },
+        {
+          "anchor": "CA00052",
+          "area": "main",
+          "articles": [
+            [
+              3,
+              11
+            ]
+          ],
+          "paragraph": 89,
+          "ranges": []
+        },
+        {
+          "anchor": "CA00054",
+          "area": "main",
+          "articles": [
+            [
+              3,
+              12
+            ]
+          ],
+          "paragraph": 91,
+          "ranges": []
+        },
+        {
+          "anchor": "CA00055",
+          "area": "main",
+          "articles": [
+            [
+              145
+            ]
+          ],
+          "paragraph": 92,
+          "ranges": []
+        },
+        {
+          "anchor": "CA00057",
+          "area": "main",
+          "articles": [
+            [
+              146
+            ]
+          ],
+          "paragraph": 94,
+          "ranges": []
+        },
+        {
+          "anchor": "CA00059",
+          "area": "main",
+          "articles": [
+            [
+              147
+            ]
+          ],
+          "paragraph": 96,
+          "ranges": []
+        },
+        {
+          "anchor": "CA00060",
+          "area": "main",
+          "articles": [
+            [
+              312
+            ]
+          ],
+          "paragraph": 97,
+          "ranges": []
+        }
+      ],
+      "reviewed_exceptions": [
+        {
+          "anchor": "CA00009",
+          "main_articles": [],
+          "paragraph": 17,
+          "reason": "Only renumbers the existing second section in Chapter II.",
+          "sha256": "850816b77ecdbd76740e98abded38120cc64443f411c8ddfe52ffc241cd157e4",
+          "text": "第一編第二章中第二節を第三節とする。"
+        },
+        {
+          "anchor": "CA00011",
+          "main_articles": [
+            [
+              10,
+              2
+            ]
+          ],
+          "paragraph": 19,
+          "reason": "Insertion immediately after Article 10. The new Article 10-2 is labeled below.",
+          "sha256": "439253eaae8f42d2951631aa61fd37ad782aabaa9da4c9fea2a0e46637a0fd97",
+          "text": "第十条の次に次の一条を加える。"
+        },
+        {
+          "anchor": "CA00015",
+          "main_articles": [],
+          "paragraph": 23,
+          "reason": "Renumbers the first section of Chapter II and inserts a new section preceding it. The inserted articles are numbered below.",
+          "sha256": "8236fe72496e8fd1eebfd089553ad25600db5202e7131fc59ca9b2e6589e4398",
+          "text": "第一編第二章中第一節を第二節とし、同節の前に次の一節を加える。"
+        },
+        {
+          "anchor": "CA00016",
+          "main_articles": [],
+          "paragraph": 24,
+          "reason": "Heading of the inserted international jurisdiction section.",
+          "sha256": "541dcf1da3cba0b7bcc07ed2584bc424ba22d529f21d015549d93b06e124c108",
+          "text": "第一節　日本の裁判所の管轄権"
+        },
+        {
+          "anchor": "CA00029",
+          "main_articles": [
+            [
+              3,
+              5
+            ]
+          ],
+          "paragraph": 66,
+          "reason": "Substantive Article 3-5. Its other divisions are references within the provision.",
+          "sha256": "d18a092deaa521c8987c64b7c939f1cbcee70c9359facd15cf4c299ae8cc0623",
+          "text": "第三条の五　会社法第七編第二章に規定する訴え（同章第四節及び第六節に規定するものを除く。）、一般社団法人及び一般財団法人に関する法律（平成十八年法律第四十八号）第六章第二節に規定する訴えその他これらの法令以外の日本の法令により設立された社団又は財団に関する訴えでこれらに準ずるものの管轄権は、日本の裁判所に専属する。"
+        },
+        {
+          "anchor": "CA00050",
+          "main_articles": [
+            [
+              3,
+              10
+            ]
+          ],
+          "paragraph": 87,
+          "reason": "Substantive Article 3-10. The relative range lies within its own text.",
+          "sha256": "b90ddf08dbfd4ab3c9a151ac5aa03bbd33d97c29827be2486a31703e1dd48193",
+          "text": "第三条の十　第三条の二から第三条の四まで及び第三条の六から前条までの規定は、訴えについて法令に日本の裁判所の管轄権の専属に関する定めがある場合には、適用しない。"
+        }
+      ],
+      "scope": {
+        "main": {
+          "articles": [
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              3
+            ],
+            [
+              3,
+              4
+            ],
+            [
+              3,
+              5
+            ],
+            [
+              3,
+              6
+            ],
+            [
+              3,
+              7
+            ],
+            [
+              3,
+              8
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              3,
+              10
+            ],
+            [
+              3,
+              11
+            ],
+            [
+              3,
+              12
+            ],
+            [
+              5
+            ],
+            [
+              10,
+              2
+            ],
+            [
+              11
+            ],
+            [
+              38
+            ],
+            [
+              145
+            ],
+            [
+              146
+            ],
+            [
+              147
+            ],
+            [
+              312
+            ]
+          ],
+          "ranges": []
+        },
+        "supplement": {
+          "articles": [],
+          "ranges": []
+        }
+      },
+      "sha256": "1cc56752d334d79769330865a58e95f3ea71f49e389facb782ae5a0a5cdb17a5",
+      "table_of_contents": [
+        {
+          "anchor": "CA00004",
+          "paragraph": 5,
+          "text": "目次中"
+        },
+        {
+          "anchor": "CA00005",
+          "paragraph": 6,
+          "text": "「"
+        },
+        {
+          "anchor": null,
+          "paragraph": 7,
+          "text": "第一節　管轄（第四条－第二十二条）"
+        },
+        {
+          "anchor": null,
+          "paragraph": 8,
+          "text": "第二節　裁判所職員の除斥及び忌避（第二十三条－第二十七条）"
+        },
+        {
+          "anchor": null,
+          "paragraph": 9,
+          "text": "」"
+        },
+        {
+          "anchor": "CA00006",
+          "paragraph": 10,
+          "text": "を"
+        },
+        {
+          "anchor": "CA00007",
+          "paragraph": 11,
+          "text": "「"
+        },
+        {
+          "anchor": null,
+          "paragraph": 12,
+          "text": "第一節　日本の裁判所の管轄権（第三条の二－第三条の十二）"
+        },
+        {
+          "anchor": null,
+          "paragraph": 13,
+          "text": "第二節　管轄（第四条－第二十二条）"
+        },
+        {
+          "anchor": null,
+          "paragraph": 14,
+          "text": "第三節　裁判所職員の除斥及び忌避（第二十三条－第二十七条）"
+        },
+        {
+          "anchor": null,
+          "paragraph": 15,
+          "text": "」"
+        },
+        {
+          "anchor": "CA00008",
+          "paragraph": 16,
+          "text": "に改める。"
+        }
+      ]
+    }
+  },
+  "comparison": {
+    "adjacent": {
+      "address": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[9]/Paragraph[1]",
+      "sentences": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "text": "前節の規定により日本の裁判所が管轄権を有する訴えについて、この法律の他の規定又は他の法令の規定により管轄裁判所が定まらないときは、その訴えは、最高裁判所規則で定める地を管轄する裁判所の管轄に属する。"
+    },
+    "article": [
+      {
+        "address": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[8]/Paragraph[1]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[8]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "管轄裁判所が法律上又は事実上裁判権を行うことができないときは、その裁判所の直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。"
+      },
+      {
+        "address": [
+          "2"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[8]/Paragraph[2]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "裁判所の管轄区域が明確でないため管轄裁判所が定まらないときは、関係のある裁判所に共通する直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。"
+      },
+      {
+        "address": [
+          "3"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[8]/Paragraph[3]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[8]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "前二項の決定に対しては、不服を申し立てることができない。"
+      }
+    ],
+    "edition": {
+      "amendment": "平成二十四年法律第三十号",
+      "archive": "api/historical-text/408AC0000000109_20121001_424AC0000000030.xml",
+      "date": "2012-10-01",
+      "law_number": "平成八年法律第百九号",
+      "revision": "408AC0000000109_20121001_424AC0000000030",
+      "sha256": "4e6e20f4f5140a81ade19c8466f4c75191ec674b31c800f8b9ff3cf53f621bb7",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109_20121001_424AC0000000030?response_format=xml"
+    }
+  },
+  "criminal": {
+    "calendar": {
+      "boundary": {
+        "anchor": "DB00244",
+        "paragraph": 248,
+        "text": "（経過措置）"
+      },
+      "calendar": {
+        "exceptions": [
+          {
+            "date_clause": "公布の日から起算して一年を超えない範囲内において政令で定める日",
+            "number": 1,
+            "selector": "第二条の規定、第三条中組織的な犯罪の処罰及び犯罪収益の規制等に関する法律（以下「組織的犯罪処罰法」という。）第七十一条第一項の改正規定、第四条及び第五条の規定並びに附則第十条から第十二条まで及び第十六条の規定",
+            "source": {
+              "anchor": "DA00239",
+              "paragraph": 243,
+              "text": "一　第二条の規定、第三条中組織的な犯罪の処罰及び犯罪収益の規制等に関する法律（以下「組織的犯罪処罰法」という。）第七十一条第一項の改正規定、第四条及び第五条の規定並びに附則第十条から第十二条まで及び第十六条の規定　公布の日から起算して一年を超えない範囲内において政令で定める日"
+            },
+            "window": {
+              "earliest": "2011-06-24",
+              "kind": "statutory-deadline",
+              "latest": "2012-06-24"
+            }
+          },
+          {
+            "date_clause": "サイバー犯罪に関する条約が日本国について効力を生ずる日",
+            "number": 2,
+            "selector": "第六条の規定",
+            "source": {
+              "anchor": "DA00240",
+              "paragraph": 244,
+              "text": "二　第六条の規定　サイバー犯罪に関する条約が日本国について効力を生ずる日"
+            },
+            "window": null
+          },
+          {
+            "date_clause": "児童買春、児童ポルノに係る行為等の処罰及び児童の保護等に関する法律の一部を改正する法律（平成二十三年法律第▼▼▼号。同条及び附則第五十九条において「児童買春等処罰法一部改正法」という。）の公布の日又はこの法律の施行の日（以下「施行日」という。）のいずれか遅い日",
+            "number": 3,
+            "selector": "附則第五十八条の規定",
+            "source": {
+              "anchor": "DA00241",
+              "paragraph": 245,
+              "text": "三　附則第五十八条の規定　児童買春、児童ポルノに係る行為等の処罰及び児童の保護等に関する法律の一部を改正する法律（平成二十三年法律第▼▼▼号。同条及び附則第五十九条において「児童買春等処罰法一部改正法」という。）の公布の日又はこの法律の施行の日（以下「施行日」という。）のいずれか遅い日"
+            },
+            "window": null
+          },
+          {
+            "date_clause": "労働者派遣事業の適正な運営の確保及び派遣労働者の就業条件の整備等に関する法律等の一部を改正する法律（平成二十三年法律第▼▼▼号。同条及び附則第六十一条において「労働者派遣法等一部改正法」という。）の公布の日又は施行日のいずれか遅い日",
+            "number": 4,
+            "selector": "附則第六十条の規定",
+            "source": {
+              "anchor": "DA00242",
+              "paragraph": 246,
+              "text": "四　附則第六十条の規定　労働者派遣事業の適正な運営の確保及び派遣労働者の就業条件の整備等に関する法律等の一部を改正する法律（平成二十三年法律第▼▼▼号。同条及び附則第六十一条において「労働者派遣法等一部改正法」という。）の公布の日又は施行日のいずれか遅い日"
+            },
+            "window": null
+          },
+          {
+            "date_clause": "不正競争防止法の一部を改正する法律（平成二十三年法律第六十二号。同条及び附則第六十三条において「不正競争防止法一部改正法」という。）の公布の日又は施行日のいずれか遅い日",
+            "number": 5,
+            "selector": "附則第六十二条の規定",
+            "source": {
+              "anchor": "DA00243",
+              "paragraph": 247,
+              "text": "五　附則第六十二条の規定　不正競争防止法の一部を改正する法律（平成二十三年法律第六十二号。同条及び附則第六十三条において「不正競争防止法一部改正法」という。）の公布の日又は施行日のいずれか遅い日"
+            },
+            "window": null
+          }
+        ],
+        "general": {
+          "earliest": "2011-07-14",
+          "kind": "fixed-elapsed-calendar-time",
+          "latest": "2011-07-14"
+        },
+        "marker": {
+          "anchor": "DA00236",
+          "paragraph": 240,
+          "text": "附　則"
+        },
+        "separate_application": null,
+        "source": {
+          "anchor": "DA00238",
+          "paragraph": 242,
+          "text": "第一条　この法律は、公布の日から起算して二十日を経過した日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+        }
+      },
+      "date": "2011-07-14",
+      "rows": [
+        {
+          "anchor": "DA00238",
+          "paragraph": 242,
+          "text": "第一条　この法律は、公布の日から起算して二十日を経過した日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+        },
+        {
+          "anchor": "DA00239",
+          "paragraph": 243,
+          "text": "一　第二条の規定、第三条中組織的な犯罪の処罰及び犯罪収益の規制等に関する法律（以下「組織的犯罪処罰法」という。）第七十一条第一項の改正規定、第四条及び第五条の規定並びに附則第十条から第十二条まで及び第十六条の規定　公布の日から起算して一年を超えない範囲内において政令で定める日"
+        },
+        {
+          "anchor": "DA00240",
+          "paragraph": 244,
+          "text": "二　第六条の規定　サイバー犯罪に関する条約が日本国について効力を生ずる日"
+        },
+        {
+          "anchor": "DA00241",
+          "paragraph": 245,
+          "text": "三　附則第五十八条の規定　児童買春、児童ポルノに係る行為等の処罰及び児童の保護等に関する法律の一部を改正する法律（平成二十三年法律第▼▼▼号。同条及び附則第五十九条において「児童買春等処罰法一部改正法」という。）の公布の日又はこの法律の施行の日（以下「施行日」という。）のいずれか遅い日"
+        },
+        {
+          "anchor": "DA00242",
+          "paragraph": 246,
+          "text": "四　附則第六十条の規定　労働者派遣事業の適正な運営の確保及び派遣労働者の就業条件の整備等に関する法律等の一部を改正する法律（平成二十三年法律第▼▼▼号。同条及び附則第六十一条において「労働者派遣法等一部改正法」という。）の公布の日又は施行日のいずれか遅い日"
+        },
+        {
+          "anchor": "DA00243",
+          "paragraph": 247,
+          "text": "五　附則第六十二条の規定　不正競争防止法の一部を改正する法律（平成二十三年法律第六十二号。同条及び附則第六十三条において「不正競争防止法一部改正法」という。）の公布の日又は施行日のいずれか遅い日"
+        }
+      ],
+      "scope_selectors": [
+        "附則第十条から第十二条までの規定",
+        "附則第十六条の規定",
+        "第六条の規定",
+        "附則第五十八条の規定",
+        "附則第六十条の規定",
+        "附則第六十二条の規定"
+      ]
+    },
+    "companies": {
+      "amended_company_operands": [
+        144,
+        145
+      ],
+      "bond": {
+        "archive": "ndl/house-enactments/91c9c4fd8f3afa0478dadcd8c5d0f0031613b25f9de572c3816d102018955397.html",
+        "bytes": 747831,
+        "ndl_link": null,
+        "page_title": "株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律",
+        "sha256": "73bb3f637c23362b5f98d4fd8896d65c42d4928b726a639052904ef7341812fe",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040609088.htm"
+      },
+      "bond_boundary": {
+        "anchor": "DB02258",
+        "paragraph": 4159,
+        "text": "（中部国際空港の設置及び管理に関する法律の一部改正）"
+      },
+      "bond_parent": [
+        {
+          "anchor": "DA02256",
+          "paragraph": 4157,
+          "text": "第百十三条　民事訴訟法（平成八年法律第百九号）の一部を次のように改正する。"
+        },
+        {
+          "anchor": "DA02257",
+          "paragraph": 4158,
+          "text": "第七十六条中「社債等の振替に関する法律」を「社債、株式等の振替に関する法律」に、「第百二十九条第一項」を「第三百条第一項」に、「振替社債等」を「振替債」に改める。"
+        }
+      ],
+      "boundary": {
+        "anchor": "DB00380",
+        "paragraph": 384,
+        "text": "（風俗営業等の規制及び業務の適正化等に関する法律の一部を改正する法律の一部改正）"
+      },
+      "commencement": {
+        "boundary": null,
+        "preserved": {
+          "anchor": "DA19687",
+          "paragraph": 22146,
+          "text": "一　第二百四十二条の規定　この法律の公布の日"
+        },
+        "publication": "2005-07-26",
+        "removed": {
+          "anchor": "DA19689",
+          "paragraph": 22148,
+          "text": "三　第百四十四条中組織的な犯罪の処罰及び犯罪収益の規制等に関する法律別表第二第二号、第三号、第十四号から第十六号まで及び第二十号の改正規定並びに同表に一号を加える改正規定　犯罪の国際化及び組織化並びに情報処理の高度化に対処するための刑法等の一部を改正する法律の施行の日又は施行日のいずれか遅い日"
+        }
+      },
+      "company": {
+        "archive": "ndl/house-enactments/336a33c2c738f3df8b4b07d820b250fa52843c8f34fc162371597ca690a696b3.html",
+        "bytes": 4433233,
+        "ndl_link": null,
+        "page_title": "会社法の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "1418e20943c72fe9b1965319cb980cdd7097466b7e50c0e1c6334ef59289382b",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm"
+      },
+      "company_boundary": {
+        "anchor": "CB14151",
+        "paragraph": 16582,
+        "text": "（金融機能の強化のための特別措置に関する法律の一部改正）"
+      },
+      "directive": {
+        "anchor": "CA14140",
+        "paragraph": 16571,
+        "text": "附則第百十三条中「第三百条第一項」を「第二百七十八条第一項」に改める。"
+      },
+      "operands": [
+        {
+          "anchor": "DA02257",
+          "area": "main",
+          "articles": [
+            [
+              76
+            ]
+          ],
+          "paragraph": 4158,
+          "ranges": []
+        }
+      ],
+      "relay": [
+        {
+          "anchor": "DA00376",
+          "paragraph": 380,
+          "text": "第三十二条　会社法の施行に伴う関係法律の整備等に関する法律（平成十七年法律第八十七号）の一部を次のように改正する。"
+        },
+        {
+          "anchor": "DA00377",
+          "paragraph": 381,
+          "text": "第百四十四条中組織的な犯罪の処罰及び犯罪収益の規制等に関する法律別表第二第二号、第三号、第十四号から第十六号まで及び第二十号の改正規定並びに同表に一号を加える改正規定を削る。"
+        },
+        {
+          "anchor": "DA00378",
+          "paragraph": 382,
+          "text": "第百四十五条第二項を削る。"
+        },
+        {
+          "anchor": "DA00379",
+          "paragraph": 383,
+          "text": "附則第三号を削る。"
+        }
+      ],
+      "rewrite": {
+        "left": "第七十六条中「社債等の振替に関する法律」を「社債、株式等の振替に関する法律」に、「第百二十九条第一項」を「",
+        "new": "第二百七十八条第一項",
+        "old": "第三百条第一項",
+        "result": "第七十六条中「社債等の振替に関する法律」を「社債、株式等の振替に関する法律」に、「第百二十九条第一項」を「第二百七十八条第一項」に、「振替社債等」を「振替債」に改める。",
+        "right": "」に、「振替社債等」を「振替債」に改める。"
+      },
+      "scope": {
+        "main": {
+          "articles": [
+            [
+              76
+            ]
+          ],
+          "ranges": []
+        },
+        "supplement": {
+          "articles": [],
+          "ranges": []
+        }
+      }
+    },
+    "publication": {
+      "archive": "ndl/house-enactments/ee312146ddcf1dcb0cc78428716260b54dd2c7ad1e27e9885ca4af909ffe0761.html",
+      "bytes": 94156,
+      "ndl_link": null,
+      "page_title": "情報処理の高度化等に対処するための刑法等の一部を改正する法律",
+      "sha256": "6692ff6a611fe98cf0ecea59c7cedb07687df083569bd5a7fa1d3a79376e318d",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110624074.htm"
+    },
+    "trade": {
+      "boundary": {
+        "anchor": "DB00375",
+        "paragraph": 379,
+        "text": "（会社法の施行に伴う関係法律の整備等に関する法律の一部改正）"
+      },
+      "changed_commencement_proviso": {
+        "anchor": "DA00369",
+        "paragraph": 373,
+        "text": "附則第一条ただし書を削る。"
+      },
+      "earlier_boundary": {
+        "anchor": "DB00110",
+        "paragraph": 111,
+        "text": "（組織的犯罪処罰法の一部改正）"
+      },
+      "earlier_civil_clause": [
+        {
+          "anchor": "DA00108",
+          "paragraph": 109,
+          "text": "第十二条　民事訴訟法（平成八年法律第百九号）の一部を次のように改正する。"
+        },
+        {
+          "anchor": "DA00109",
+          "paragraph": 110,
+          "text": "第九十二条第一項第二号中「第二条第四項」を「第二条第六項」に改める。"
+        }
+      ],
+      "operands": [
+        {
+          "anchor": "DA00109",
+          "area": "main",
+          "articles": [
+            [
+              92
+            ]
+          ],
+          "paragraph": 110,
+          "ranges": []
+        }
+      ],
+      "predecessor_scope": {
+        "main": {
+          "articles": [],
+          "ranges": []
+        },
+        "supplement": {
+          "articles": [
+            [
+              1
+            ],
+            [
+              3
+            ],
+            [
+              4
+            ],
+            [
+              5
+            ],
+            [
+              6
+            ],
+            [
+              13
+            ],
+            [
+              14
+            ]
+          ],
+          "ranges": []
+        }
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/c4362b4930dd441fbd11fb55a09fb97e68f24050f46b595e210e0491f8965bad.html",
+        "bytes": 25257,
+        "ndl_link": null,
+        "page_title": "不正競争防止法等の一部を改正する法律",
+        "sha256": "81fef78a07d8387a0cc197437c8daf8ad7b276a64b78ed11a76a09cccb249d6c",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050629075.htm"
+      },
+      "relay": [
+        {
+          "anchor": "DA00368",
+          "paragraph": 372,
+          "text": "第三十一条　不正競争防止法等の一部を改正する法律（平成十七年法律第七十五号）の一部を次のように改正する。"
+        },
+        {
+          "anchor": "DA00369",
+          "paragraph": 373,
+          "text": "附則第一条ただし書を削る。"
+        },
+        {
+          "anchor": "DA00370",
+          "paragraph": 374,
+          "text": "附則第三条及び第四条を次のように改める。"
+        },
+        {
+          "anchor": "DA00371",
+          "paragraph": 375,
+          "text": "第三条及び第四条　削除"
+        },
+        {
+          "anchor": "DA00372",
+          "paragraph": 376,
+          "text": "附則第五条中「前三条」を「附則第二条」に改める。"
+        },
+        {
+          "anchor": "DA00373",
+          "paragraph": 377,
+          "text": "附則第六条中「平成五年旧実用新案法」を「特許法等の一部を改正する法律（平成五年法律第二十六号）附則第四条第一項の規定によりなおその効力を有するものとされた同法第三条の規定による改正前の実用新案法」に改める。"
+        },
+        {
+          "anchor": "DA00374",
+          "paragraph": 378,
+          "text": "附則第十三条及び第十四条を削る。"
+        }
+      ],
+      "scope": {
+        "main": {
+          "articles": [
+            [
+              92
+            ]
+          ],
+          "ranges": []
+        },
+        "supplement": {
+          "articles": [],
+          "ranges": []
+        }
+      }
+    }
+  },
+  "differences": {
+    "archival": [],
+    "original": [],
+    "xml": []
+  },
+  "displays": {
+    "after": {
+      "day": "2011-08-06",
+      "notices": [
+        {
+          "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%94%aa%96%40%88%ea%81%5a%8b%e3&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%4f%94%4e%8c%dc%8c%8e%93%f1%93%fa%96%40%97%a5%91%e6%8e%4f%8f%5c%98%5a%8d%86&H_PATH=/miseko/H08HO109/H23HO036.html",
+          "law_number": "平成23年法律第36号",
+          "printed": "平成二十三年五月二日法律第三十六号"
+        }
+      ],
+      "source": {
+        "archive": "api/legacy-egov/9048fbcf3e6e023aa2ec6378553da768ba2a3bf8617b195003e77f7e5e7ec7a5.html",
+        "bytes": 404717,
+        "captured_utc": "2011-08-06T06:28:50+00:00",
+        "cdx_archive": "api/legacy-egov/bac929482759cabdc0ca39ad4a4eb715b81192bcc3edd30b935d4bb1c2821659.json",
+        "cdx_record": {
+          "digest": "EEK4RWZYCQYJWVUX7ALE7MV7G5HBUJQC",
+          "length": "63160",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/H08/H08HO109.html",
+          "statuscode": "200",
+          "timestamp": "20110806062850",
+          "urlkey": "jp,go,e-gov,law)/htmldata/h08/h08ho109.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH08%2FH08HO109.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20100629&to=20120630",
+        "sha256": "9048fbcf3e6e023aa2ec6378553da768ba2a3bf8617b195003e77f7e5e7ec7a5",
+        "timestamp": "20110806062850",
+        "url": "https://web.archive.org/web/20110806062850id_/http://law.e-gov.go.jp/htmldata/H08/H08HO109.html"
+      },
+      "units": [
+        {
+          "address": [
+            "2"
+          ],
+          "anchors": [
+            "1000000000000000000000000000000000000000000000001000000000002000000000000000000"
+          ],
+          "label": "２",
+          "original": "裁判所の管轄区域が明確でないため管轄裁判所が定まらないときは、関係のある裁判所に共通する直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。",
+          "text": "裁判所の管轄区域が明確でないため管轄裁判所が定まらないときは、関係のある裁判所に共通する直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。"
+        }
+      ],
+      "whole_article": [
+        {
+          "address": [
+            "1"
+          ],
+          "anchors": [
+            "1000000000000000000000000000000000000000000000001000000000001000000000000000000"
+          ],
+          "label": "第十条",
+          "original": "管轄裁判所が法律上又は事実上裁判権を行うことができないときは、その裁判所の直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。",
+          "text": "管轄裁判所が法律上又は事実上裁判権を行うことができないときは、その裁判所の直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。"
+        },
+        {
+          "address": [
+            "2"
+          ],
+          "anchors": [
+            "1000000000000000000000000000000000000000000000001000000000002000000000000000000"
+          ],
+          "label": "２",
+          "original": "裁判所の管轄区域が明確でないため管轄裁判所が定まらないときは、関係のある裁判所に共通する直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。",
+          "text": "裁判所の管轄区域が明確でないため管轄裁判所が定まらないときは、関係のある裁判所に共通する直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。"
+        },
+        {
+          "address": [
+            "3"
+          ],
+          "anchors": [
+            "1000000000000000000000000000000000000000000000001000000000003000000000000000000"
+          ],
+          "label": "３",
+          "original": "前二項の決定に対しては、不服を申し立てることができない。",
+          "text": "前二項の決定に対しては、不服を申し立てることができない。"
+        }
+      ]
+    },
+    "before": {
+      "day": "2009-03-02",
+      "notices": [],
+      "source": {
+        "archive": "api/legacy-egov/94f2bb7687fa187fe2bc9d95b338c23c7f78092efa8ac285bc0358045960ec80.html",
+        "bytes": 403279,
+        "captured_utc": "2009-03-02T10:55:34+00:00",
+        "cdx_archive": "api/legacy-egov/fe81ab6db2ca35f9f44c0e129f92ede763d2f7b288677bdc122d79d7e1293f15.json",
+        "cdx_record": {
+          "digest": "FYGGU4KZHFBOIBJG6AY5DQTPPWVLGNIO",
+          "length": "62497",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/H08/H08HO109.html",
+          "statuscode": "200",
+          "timestamp": "20090302105534",
+          "urlkey": "jp,go,e-gov,law)/htmldata/h08/h08ho109.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH08%2FH08HO109.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20020101&to=20110630",
+        "sha256": "94f2bb7687fa187fe2bc9d95b338c23c7f78092efa8ac285bc0358045960ec80",
+        "timestamp": "20090302105534",
+        "url": "https://web.archive.org/web/20090302105534id_/http://law.e-gov.go.jp:80/htmldata/H08/H08HO109.html"
+      },
+      "units": [
+        {
+          "address": [
+            "2"
+          ],
+          "anchors": [
+            "1000000000000000000000000000000000000000000000001000000000002000000000000000000"
+          ],
+          "label": "２",
+          "original": "裁判所の管轄区域が明確でないため管轄裁判所が定まらないときは、関係のある裁判所に共通する直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。",
+          "text": "裁判所の管轄区域が明確でないため管轄裁判所が定まらないときは、関係のある裁判所に共通する直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。"
+        }
+      ],
+      "whole_article": [
+        {
+          "address": [
+            "1"
+          ],
+          "anchors": [
+            "1000000000000000000000000000000000000000000000001000000000001000000000000000000"
+          ],
+          "label": "第十条",
+          "original": "管轄裁判所が法律上又は事実上裁判権を行うことができないときは、その裁判所の直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。",
+          "text": "管轄裁判所が法律上又は事実上裁判権を行うことができないときは、その裁判所の直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。"
+        },
+        {
+          "address": [
+            "2"
+          ],
+          "anchors": [
+            "1000000000000000000000000000000000000000000000001000000000002000000000000000000"
+          ],
+          "label": "２",
+          "original": "裁判所の管轄区域が明確でないため管轄裁判所が定まらないときは、関係のある裁判所に共通する直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。",
+          "text": "裁判所の管轄区域が明確でないため管轄裁判所が定まらないときは、関係のある裁判所に共通する直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。"
+        },
+        {
+          "address": [
+            "3"
+          ],
+          "anchors": [
+            "1000000000000000000000000000000000000000000000001000000000003000000000000000000"
+          ],
+          "label": "３",
+          "original": "前二項の決定に対しては、不服を申し立てることができない。",
+          "text": "前二項の決定に対しては、不服を申し立てることができない。"
+        }
+      ]
+    }
+  },
+  "index": {
+    "detail": {
+      "archive": "api/ndl-index/1657e58094543bdf578b9d15ef65042a2e66c8bda91004d07dce6e5e44f772d3.json",
+      "sha256": "8024c7a7157f43a1f401d676ce46980e74d85908299ede404bf9868dbbb7528a",
+      "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000082297"
+    },
+    "history": {
+      "archive": "api/ndl-index/a3235cb4494c544ab5299fa3860cd0a5fb4b95b93263f1311af9724b07ecd331.json",
+      "sha256": "13c1d6101c64c975dc60d7ad8e74f03e8f8e00f1353ec47fd8cd61bd807cf232",
+      "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000082297"
+    },
+    "links": {
+      "archive": "api/ndl-index/a30db8f7589bf04447cbaa83dc0cc652b5f5bca0f8505d2c635544923933f65c.json",
+      "sha256": "9770c79e8161c1e38a6e6acf7c5d603e86fcb10e585e5dd2a3277e99f203162c",
+      "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000082297"
+    }
+  },
+  "inputs": {
+    "captures": "37e8f5a849e13f85f2cbee9fe226d3c04d6f7b82db04f8277b8edb69e211c0e1",
+    "earlier_review": "5e342d9ac38f467477d7d90320ca8f55116e0844bf76ec089b53180187f166a2",
+    "ndl_report": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df",
+    "review": "9d2a306d2055ee3614b00ba18e7fe43404648ae70e79d8080d8ed4e6837776e8"
+  },
+  "inventory": {
+    "平成23年法律第36号": {
+      "announcement": "平成23年5月2日法律第36号",
+      "note": "平成23年5月2日号外　法律第36号〔民事訴訟法及び民事保全法の一部を改正する法律一条による改正〕",
+      "promulgated": "2011-05-02",
+      "related_ndl_id": "0000122936",
+      "relation": "改正"
+    },
+    "平成23年法律第74号": {
+      "announcement": "平成23年6月24日法律第74号",
+      "note": "平成23年6月24日号外　法律第74号〔情報処理の高度化等に対処するための刑法等の一部を改正する法律附則三一・三二条による改正〕",
+      "promulgated": "2011-06-24",
+      "related_ndl_id": "0000123257",
+      "relation": "改正附則への改正"
+    }
+  },
+  "law": "408AC0000000109",
+  "legal_applicability": "unverified",
+  "model": {
+    "direct_nonappeal_predecessors": [
+      1,
+      2
+    ],
+    "factory_source": [
+      {
+        "address": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[55]/Paragraph[1]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Article[55]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "工場財団ノ差押、仮差押又ハ仮処分ハ工場所在地ノ地方裁判所ノ管轄トス"
+      },
+      {
+        "address": [
+          "2"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[55]/Paragraph[2]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Article[55]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "民事訴訟法（平成八年法律第百九号）第十条第二項及第三項ノ規定ハ工場カ数箇ノ地方裁判所ノ管轄地ニ跨カリ又ハ工場財団ヲ組成スル数箇ノ工場カ数箇ノ地方裁判所ノ管轄地内ニ在ル場合ニ之ヲ準用ス"
+      }
+    ],
+    "imported_paragraphs": [
+      2,
+      3
+    ],
+    "incorporated_text": [
+      {
+        "address": [
+          "2"
+        ],
+        "anchors": [
+          "1000000000000000000000000000000000000000000000001000000000002000000000000000000"
+        ],
+        "label": "２",
+        "original": "裁判所の管轄区域が明確でないため管轄裁判所が定まらないときは、関係のある裁判所に共通する直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。",
+        "text": "裁判所の管轄区域が明確でないため管轄裁判所が定まらないときは、関係のある裁判所に共通する直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。"
+      },
+      {
+        "address": [
+          "3"
+        ],
+        "anchors": [
+          "1000000000000000000000000000000000000000000000001000000000003000000000000000000"
+        ],
+        "label": "３",
+        "original": "前二項の決定に対しては、不服を申し立てることができない。",
+        "text": "前二項の決定に対しては、不服を申し立てることができない。"
+      }
+    ],
+    "input_scope": "applicable edition, factory preservation proceeding, geographical facts and basis of a rendered decision",
+    "legal_applicability": "unverified",
+    "oracle_worlds": {
+      "appeal": 9,
+      "factory": 81,
+      "imported_appeal": 9,
+      "ordinary": 27
+    },
+    "status": "verified-numbered-premises",
+    "unverified": [
+      "the corresponding application of the court designation facts",
+      "the identity of the actual common superior court",
+      "individual legal applicability"
+    ]
+  },
+  "original": {
+    "following": {
+      "anchor": "CB00038",
+      "paragraph": 126,
+      "text": "（管轄の合意）"
+    },
+    "publication": {
+      "archive": "ndl/house-enactments/7a7fb4081534dbe88461e7a6344ddd9ae6629cb1aad134e6634280d93270030c.html",
+      "bytes": 218373,
+      "ndl_link": null,
+      "page_title": "法律第百九号（平八・六・二六）",
+      "sha256": "ff197f6b423e144c34742f58c37e674f503ef2972c6b64246f86d76ab4296102",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13619960626109.htm"
+    },
+    "text": [
+      {
+        "anchor": "CA00035",
+        "paragraph": 123,
+        "text": "第十条　管轄裁判所が法律上又は事実上裁判権を行うことができないときは、その裁判所の直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。"
+      },
+      {
+        "anchor": "CA00036",
+        "paragraph": 124,
+        "text": "２　裁判所の管轄区域が明確でないため管轄裁判所が定まらないときは、関係のある裁判所に共通する直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。"
+      },
+      {
+        "anchor": "CA00037",
+        "paragraph": 125,
+        "text": "３　前二項の決定に対しては、不服を申し立てることができない。"
+      }
+    ],
+    "units": [
+      {
+        "address": [
+          "1"
+        ],
+        "text": "管轄裁判所が法律上又は事実上裁判権を行うことができないときは、その裁判所の直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。"
+      },
+      {
+        "address": [
+          "2"
+        ],
+        "text": "裁判所の管轄区域が明確でないため管轄裁判所が定まらないときは、関係のある裁判所に共通する直近上級の裁判所は、申立てにより、決定で、管轄裁判所を定める。"
+      },
+      {
+        "address": [
+          "3"
+        ],
+        "text": "前二項の決定に対しては、不服を申し立てることができない。"
+      }
+    ]
+  },
+  "source": {
+    "amendment": "平成二十二年法律第六十五号",
+    "archive": "api/historical-text/138AC0000000054_20110630_422AC0000000065.xml",
+    "date": "2011-06-30",
+    "law_number": "明治三十八年法律第五十四号",
+    "revision": "138AC0000000054_20110630_422AC0000000065",
+    "sha256": "7c9aaf7484aca40ee112456b9754c4c714687aea26be0c4ecb3606fcc58d6645",
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/138AC0000000054_20110630_422AC0000000065?response_format=xml"
+  },
+  "status": "numbered-jurisdiction-text-stable-under-reviewed-2011-amendments",
+  "unresolved": []
+}

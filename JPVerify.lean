@@ -19,6 +19,7 @@ import JPVerify.BondAdministration
 import JPVerify.BondDelegation
 import JPVerify.SocialMedicalBond
 import JPVerify.PostalBankRevenue
+import JPVerify.FactoryJurisdiction
 import JPVerify.ElectronicFilingFees
 import JPVerify.ArticleTextHistory
 import JPVerify.RailwayPermissionTransition

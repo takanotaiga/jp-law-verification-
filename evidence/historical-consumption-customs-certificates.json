@@ -1,0 +1,65 @@
+{
+  "bindings": {
+    "b9c85b96413681dcc356889ad89970ec59784f14b5b8ebb667544d40a92eb91b": {
+      "citation": {
+        "address": [
+          "47",
+          "2",
+          ""
+        ],
+        "asof": "2009-04-01",
+        "law_candidates": [
+          "363AC0000000108"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和六十三年法律第百八号）第四十七条第二項",
+        "revision": "133IO0000000052_20090401_421CO0000000107",
+        "source_sha256": "e1820d74c3a05124a17c4e28d2e3760267930a6e8582404ae13098e80db45ce0",
+        "span": [
+          5,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "import-declaration-numbered-provenance",
+      "law": "363AC0000000108",
+      "report_sha256": "55bd457318024db329c6cd42e9d8b5ee94e67cf28947ceeca255c5d5d0114bb3"
+    },
+    "c6332d8b7d777c59ae28a1911f8698f3babbdf2ac704a16cd12c89fc18e0de80": {
+      "citation": {
+        "address": [
+          "47",
+          "2",
+          ""
+        ],
+        "asof": "2009-04-01",
+        "law_candidates": [
+          "363AC0000000108"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和六十三年法律第百八号）第四十七条第二項",
+        "revision": "133IO0000000052_20090401_421CO0000000107",
+        "source_sha256": "e1820d74c3a05124a17c4e28d2e3760267930a6e8582404ae13098e80db45ce0",
+        "span": [
+          5,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "separate-annex-and-predecessor-supplement-addresses",
+      "law": "363AC0000000108",
+      "report_sha256": "55bd457318024db329c6cd42e9d8b5ee94e67cf28947ceeca255c5d5d0114bb3"
+    }
+  },
+  "kernel_inputs": {
+    "JPVerify/ArticleTextHistory.lean": "a793b6f9981cc40df365d8dc385931f2d706bd71f9c98e739a5fdd70236e6601",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "lean_sha256": "bbc0755eca014536a0d054e357cef52e2493a0bf3839cd0ecaafe8d79e7b0e46",
+  "namespace": "JPVerify.ConsumptionCustomsHistoryCertificates",
+  "report_sha256": "55bd457318024db329c6cd42e9d8b5ee94e67cf28947ceeca255c5d5d0114bb3"
+}

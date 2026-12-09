@@ -18,6 +18,8 @@ ASOF ?= 2026-12-08
 .PHONY: may-2015-historical-cohort-audit
 .PHONY: december-2014-historical-cohort-audit
 .PHONY: october-2012-historical-cohort-audit
+.PHONY: factory-jurisdiction-history-audit
+.PHONY: consumption-customs-history-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -461,6 +463,27 @@ october-2012-historical-cohort-audit: legacy-citation-comparison-audit
 		--output evidence/historical-october-2012-cohort.json \
 		--lean-output evidence/cases/October2012HistoricalCohortCertificates.lean \
 		--proof-manifest evidence/historical-october-2012-cohort-certificates.json
+
+factory-jurisdiction-history-audit: legacy-citation-comparison-audit
+	lake build
+	$(PYTHON) -m jplaw.factory_jurisdiction_history --verify \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--captures evidence/legacy-citation-comparison.json \
+		--earlier-review research/civil-execution-registration-history.json \
+		--review research/factory-jurisdiction-history.json \
+		--output evidence/historical-factory-jurisdiction-stability.json \
+		--lean-output evidence/cases/FactoryJurisdictionHistoryCertificates.lean \
+		--proof-manifest evidence/historical-factory-jurisdiction-certificates.json
+
+consumption-customs-history-audit: legacy-citation-comparison-audit
+	lake build
+	$(PYTHON) -m jplaw.consumption_customs_history --verify \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--captures evidence/legacy-citation-comparison.json \
+		--review research/consumption-customs-history.json \
+		--output evidence/historical-consumption-customs-stability.json \
+		--lean-output evidence/cases/ConsumptionCustomsHistoryCertificates.lean \
+		--proof-manifest evidence/historical-consumption-customs-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes

@@ -1,0 +1,126 @@
+{
+  "civil": {
+    "adjacent": [
+      "CA00011",
+      "CA00013"
+    ],
+    "block": {
+      "end": "CB00062",
+      "kind": "direct",
+      "reviewed": {
+        "CA00009": {
+          "main_articles": [],
+          "reason": "Only renumbers the existing second section in Chapter II.",
+          "sha256": "850816b77ecdbd76740e98abded38120cc64443f411c8ddfe52ffc241cd157e4"
+        },
+        "CA00011": {
+          "main_articles": [
+            [
+              10,
+              2
+            ]
+          ],
+          "reason": "Insertion immediately after Article 10. The new Article 10-2 is labeled below.",
+          "sha256": "439253eaae8f42d2951631aa61fd37ad782aabaa9da4c9fea2a0e46637a0fd97"
+        },
+        "CA00015": {
+          "main_articles": [],
+          "reason": "Renumbers the first section of Chapter II and inserts a new section preceding it. The inserted articles are numbered below.",
+          "sha256": "8236fe72496e8fd1eebfd089553ad25600db5202e7131fc59ca9b2e6589e4398"
+        },
+        "CA00016": {
+          "main_articles": [],
+          "reason": "Heading of the inserted international jurisdiction section.",
+          "sha256": "541dcf1da3cba0b7bcc07ed2584bc424ba22d529f21d015549d93b06e124c108"
+        },
+        "CA00029": {
+          "main_articles": [
+            [
+              3,
+              5
+            ]
+          ],
+          "reason": "Substantive Article 3-5. Its other divisions are references within the provision.",
+          "sha256": "d18a092deaa521c8987c64b7c939f1cbcee70c9359facd15cf4c299ae8cc0623"
+        },
+        "CA00050": {
+          "main_articles": [
+            [
+              3,
+              10
+            ]
+          ],
+          "reason": "Substantive Article 3-10. The relative range lies within its own text.",
+          "sha256": "b90ddf08dbfd4ab3c9a151ac5aa03bbd33d97c29827be2486a31703e1dd48193"
+        }
+      },
+      "sha256": "1cc56752d334d79769330865a58e95f3ea71f49e389facb782ae5a0a5cdb17a5",
+      "start": "CA00003"
+    },
+    "house": {
+      "ndl_id": "0000122936",
+      "sha256": "10f8fc9db322ae918a81327a79f8dcf108a01d70f0223341f2428da722a14222",
+      "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110502036.htm"
+    }
+  },
+  "companies": {
+    "bond_civil_clause": {
+      "end": "DB02258",
+      "sha256": "8e4cf49d8dca0ff9cf8921590c411e95e709f695b95d2e9b8d1ef872bf9dcee6",
+      "start": "DA02256"
+    },
+    "directive": "CA14140",
+    "relay": {
+      "end": "DB00380",
+      "sha256": "067d93a203fa383a7aa4af0364a4d48d757aab7f85cd7790ec2e8c538ff6a7af",
+      "start": "DA00376"
+    }
+  },
+  "comparison": {
+    "revision": "408AC0000000109_20121001_424AC0000000030",
+    "sha256": "4e6e20f4f5140a81ade19c8466f4c75191ec674b31c800f8b9ff3cf53f621bb7"
+  },
+  "earlier": {
+    "capture": {
+      "sha256": "94f2bb7687fa187fe2bc9d95b338c23c7f78092efa8ac285bc0358045960ec80",
+      "timestamp": "20090302105534"
+    },
+    "window": {
+      "from": "20020101",
+      "through": "20110630"
+    }
+  },
+  "original": {
+    "block": {
+      "end": "CB00038",
+      "sha256": "c8fd8b0fe87007754162b4a7ae8483c7045cc68c28ffd2e5de6f3d515e6464e6",
+      "start": "CA00035"
+    },
+    "house": {
+      "ndl_id": "0000082297",
+      "sha256": "ff197f6b423e144c34742f58c37e674f503ef2972c6b64246f86d76ab4296102",
+      "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13619960626109.htm"
+    }
+  },
+  "source": {
+    "revision": "138AC0000000054_20110630_422AC0000000065",
+    "sha256": "7c9aaf7484aca40ee112456b9754c4c714687aea26be0c4ecb3606fcc58d6645"
+  },
+  "trade": {
+    "direct": {
+      "end": "DB00110",
+      "sha256": "3ca80dfbb3ecce01c067a441cf22db7e1de06db8c46ff4adc4fe0964758594e5",
+      "start": "DA00108"
+    },
+    "house": {
+      "ndl_id": "0000102558",
+      "sha256": "81fef78a07d8387a0cc197437c8daf8ad7b276a64b78ed11a76a09cccb249d6c",
+      "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050629075.htm"
+    },
+    "relay": {
+      "end": "DB00375",
+      "sha256": "096159166715a2b60ede8909208256a822bcfc57ef72ce613ee731a5f53b121c",
+      "start": "DA00368"
+    }
+  }
+}

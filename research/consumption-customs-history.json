@@ -1,0 +1,130 @@
+{
+  "amendments": {
+    "平成17年法律第123号": {
+      "blocks": {
+        "109": {
+          "end": "DA01443",
+          "kind": "annex",
+          "sha256": "1e5ad948799c5e586ad69e42c257372d536fb88c773ab41704f86ddaba2c2a55",
+          "start": "DA01441"
+        },
+        "110": {
+          "end": "DA01446",
+          "kind": "annex",
+          "sha256": "62a3a740a91d8f54528b33bce4ac9b661d3842bf5472a7e78ea72ee20168ea48",
+          "start": "DA01443"
+        },
+        "111": {
+          "end": "DB01448",
+          "kind": "annex",
+          "sha256": "01eaeab4942c578ae693f871e0bc738da72de300dcb21c8bddfebf4e8c24bee9",
+          "start": "DA01446"
+        }
+      },
+      "house": {
+        "ndl_id": "0000103921",
+        "sha256": "469ef9a3ed9639a663f47dac7928cf8dcb2d483cd260041d645dee6d51cc5a84",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16320051107123.htm"
+      },
+      "publication_title": "障害者自立支援法"
+    },
+    "平成19年法律第20号": {
+      "blocks": {
+        "12": {
+          "end": "DB00290",
+          "kind": "direct",
+          "sha256": "e44089d0b48cff1f7b6d9e39fc500f3c80fbb968669523414c63ca2e44b66d5b",
+          "start": "DA00287"
+        }
+      },
+      "house": {
+        "ndl_id": "0000109702",
+        "sha256": "15fbb360b76b026946185ec8a78aa53783bf2b0a633515f8cfe58c8d591549ca",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16620070331020.htm"
+      }
+    },
+    "平成20年法律第23号": {
+      "blocks": {
+        "6": {
+          "end": "CB00186",
+          "kind": "direct",
+          "sha256": "bd99134ed0a3dd6e8f8ee840d3427406deefa68e1625ca3e1a31c6ecc417ed16",
+          "start": "CA00178"
+        }
+      },
+      "house": {
+        "ndl_id": "0000113638",
+        "sha256": "c8438d92d7983e5b30dfced51d0a59a42e691bebdc8846d8340a49d9b923b1af",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16920080430023.htm"
+      }
+    },
+    "平成21年法律第10号": {
+      "blocks": {
+        "15": {
+          "end": "DB00149",
+          "kind": "annex",
+          "sha256": "c1007ab46eb9f68b0c2dcc1e6044332960ab1ec5bfea2b85079778f52d874194",
+          "start": "DA00146"
+        }
+      },
+      "house": {
+        "ndl_id": "0000117026",
+        "sha256": "96d91d11594d1d8a623a8f9d3d5b2835d3cb1ba08d35fbb07dd8b43ca74511e1",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17120090331010.htm"
+      }
+    },
+    "平成21年法律第13号": {
+      "blocks": {
+        "7": {
+          "end": "DA01248",
+          "kind": "unknown",
+          "sha256": "42f2806f2f80681cf85e4a93d2e88f0bcb9b900460ae03e07ba1fdc94d9cf06a",
+          "start": "CA01231"
+        }
+      },
+      "house": {
+        "ndl_id": "0000116961",
+        "sha256": "45ec7f5914f760c3f0d93efae0fec4bc3afc55370645769320c86a5057ad5544",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17120090331013.htm"
+      }
+    },
+    "平成21年法律第74号": {
+      "blocks": {
+        "44": {
+          "end": "DB01141",
+          "kind": "annex",
+          "sha256": "3279824a85534f9da474558f195e6a3879990171ca31adc357abae7f77cdc21a",
+          "start": "DA01137"
+        }
+      },
+      "house": {
+        "ndl_id": "0000117994",
+        "sha256": "9858069a747d90f3bea0b97a69afaebfa1dfa203b130a59b351f2d777da625fa",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17120090710074.htm"
+      }
+    },
+    "平成21年法律第9号": {
+      "blocks": {
+        "29": {
+          "end": "DB00904",
+          "kind": "annex",
+          "sha256": "d1ed88e79d1098dc571eaa94d490d7d836256382152a5cc12c6f2cc2d1d02b50",
+          "start": "DA00902"
+        }
+      },
+      "house": {
+        "ndl_id": "0000117025",
+        "sha256": "77ad51e1e849660359263abdea793ca5f68ab4ee77f6945b9e218f888fab8aee",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17120090331009.htm"
+      }
+    }
+  },
+  "comparison": {
+    "revision": "363AC0000000108_20170401_428AC0000000039",
+    "sha256": "2c29cce5681623995b4deaf733f25fffdccc76c07779bd9b887089bce06dbeb2"
+  },
+  "source": {
+    "revision": "133IO0000000052_20090401_421CO0000000107",
+    "sha256": "e1820d74c3a05124a17c4e28d2e3760267930a6e8582404ae13098e80db45ce0"
+  }
+}

@@ -30,6 +30,8 @@ RECOVERIES = {
     "may-2015-cohort": "whole-article-stable-under-reviewed-may-2015-amendments",
     "december-2014-cohort": "numbered-text-stable-under-reviewed-december-2014-amendments",
     "october-2012-cohort": "numbered-text-stable-under-reviewed-october-2012-amendments",
+    "factory-jurisdiction-stability": "numbered-jurisdiction-text-stable-under-reviewed-2011-amendments",
+    "consumption-customs-stability": "numbered-import-declaration-stable-under-reviewed-2009-amendments",
 }
 LOCAL_ARCHIVE = "local-government-history.json"
 LOCAL_TRANSITIONS = "local-government-transition.json"
@@ -140,6 +142,8 @@ def reconcile(directory):
                                                      "civil-execution-registration-stability",
                                                      "december-2014-cohort",
                                                      "october-2012-cohort",
+                                                     "factory-jurisdiction-stability",
+                                                     "consumption-customs-stability",
                                                      "may-2015-cohort")}
     eligible = {key for key, row in references.items() if row["law"][3:5] == "AC" and row["law"] != LOCAL_GOVERNMENT
                 and row["text_status"] in {"unverified", *legacy_recoveries}}
