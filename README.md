@@ -126,9 +126,11 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make foreign-measurement-fee-audit` verifies the statutory gross tonnage and boat exclusions, foreign ship measurement fee tables, and currency truncation using official XML editions and the Ministry of Finance's published rate amendment. The smallest payable currency unit is an input. The audit uses Poppler's `pdftotext`. [Evidence and reproduction](GOALS.md#船舶総トン数の測度手数料と外貨の端数処理)
 
+`make foreign-measurement-tariff-audit` verifies the schedule selected for the application method and measurement, the deemed full remeasurement rule, and tariff selection for cases that end after work begins. [Evidence and reproduction](GOALS.md#測度手数料表の選択と着手後の取下げ)
+
 `make currency-rule-census` rechecks the corpus-wide lexical screening of currency conversion and fractions. It preserves nearby sentences and independently verifies each result against the indexed source XML. [Census results](evidence/currency-rule-census.json)
 
-`make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 30 reconstructed and 31 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
+`make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 53 reconstructed and 8 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
 

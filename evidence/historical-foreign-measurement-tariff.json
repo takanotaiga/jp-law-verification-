@@ -1,0 +1,4766 @@
+{
+  "article50": [
+    {
+      "address": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[4]/Paragraph[1]",
+      "sentences": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "text": "船舶法第四条又ハ第九条ノ規定ニ依リ船舶ノ総トン数ノ測度又ハ改測ヲ受ケタルトキハ船舶所有者ハ当該管海官庁ノ指定スル所ニ従ヒ別表二船舶総トン数測度手数料表ニ定ムル測度手数料（電子情報処理組織ニ依リ船舶ノ総トン数ノ測度又ハ改測ヲ申請スル場合ニ於テハ別表二ノ二船舶総トン数測度手数料表ニ定ムル測度手数料）ヲ納付スヘシ"
+    },
+    {
+      "address": [
+        "2"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[4]/Paragraph[2]",
+      "sentences": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[4]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "text": "前項ノ測度手数料ハ外国ニ於テ測度又ハ改測ヲ受ケタル場合ニハ別表三外国ニ於ケル船舶総トン数測度手数料表（電子情報処理組織ニ依リ船舶ノ総トン数ノ測度又ハ改測ヲ申請スル場合ニ於テハ別表三ノ二外国ニ於ケル船舶総トン数測度手数料表）ノ定ムル所ニ依ル"
+    },
+    {
+      "address": [
+        "3"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[4]/Paragraph[3]",
+      "sentences": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[4]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "text": "申請人ノ都合ニ依リ測度ノ申請ヲ取下ケ又ハ船舶カ測度ヲ要セサルモノトナリタル場合ト雖測度著手後ナルトキハ測度手数料ヲ徴収ス改測ノ場合ニ付亦同シ"
+    }
+  ],
+  "case_counts": {
+    "boundary": 432,
+    "collection": 72,
+    "control": 16
+  },
+  "date": "2016-04-01",
+  "examples": [
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]"
+      ],
+      "case": "boundary:0:1:0:newMeasurement:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20000,
+          1000
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": null,
+        "registered": null,
+        "reviewed": true,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": [
+          20000,
+          1000
+        ]
+      },
+      "result": [
+        "fee",
+        48700,
+        "actual"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]"
+      ],
+      "case": "boundary:0:1:0:partialRemeasurement:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20000,
+          1000
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": null,
+        "registered": null,
+        "reviewed": true,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": [
+          20000,
+          1000
+        ]
+      },
+      "result": [
+        "fee",
+        48700,
+        "actual"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[4]/Sentence[1]"
+      ],
+      "case": "boundary:0:1:0:partialRemeasurement:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20000,
+          1000
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": null,
+        "registered": null,
+        "reviewed": true,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": [
+          20000,
+          1000
+        ]
+      },
+      "result": [
+        "fee",
+        31500,
+        "actual"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]"
+      ],
+      "case": "boundary:1:1:0:newMeasurement:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20000,
+          1000
+        ],
+        "actualKnown": true,
+        "electronic": true,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": null,
+        "registered": null,
+        "reviewed": true,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": [
+          20000,
+          1000
+        ]
+      },
+      "result": [
+        "fee",
+        48600,
+        "actual"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]"
+      ],
+      "case": "boundary:1:1:0:partialRemeasurement:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20000,
+          1000
+        ],
+        "actualKnown": true,
+        "electronic": true,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": null,
+        "registered": null,
+        "reviewed": true,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": [
+          20000,
+          1000
+        ]
+      },
+      "result": [
+        "fee",
+        48600,
+        "actual"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[4]/Sentence[1]"
+      ],
+      "case": "boundary:1:1:0:partialRemeasurement:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20000,
+          1000
+        ],
+        "actualKnown": true,
+        "electronic": true,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": null,
+        "registered": null,
+        "reviewed": true,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": [
+          20000,
+          1000
+        ]
+      },
+      "result": [
+        "fee",
+        31500,
+        "actual"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]"
+      ],
+      "case": "collection:withdrawnForApplicantReasons:True:newMeasurement:None:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "fee",
+        48700,
+        "actual"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[3]/Sentence[1]"
+      ],
+      "case": "collection:withdrawnForApplicantReasons:True:newMeasurement:None:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "fee",
+        78500,
+        "planned"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:True:newMeasurement:None:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]"
+      ],
+      "case": "collection:withdrawnForApplicantReasons:True:fullRemeasurement:None:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "fee",
+        48700,
+        "actual"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[3]/Sentence[1]"
+      ],
+      "case": "collection:withdrawnForApplicantReasons:True:fullRemeasurement:None:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "fee",
+        1317200,
+        "registered"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:True:fullRemeasurement:None:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]"
+      ],
+      "case": "collection:withdrawnForApplicantReasons:True:partialRemeasurement:True:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "fee",
+        48700,
+        "actual"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[3]/Sentence[1]"
+      ],
+      "case": "collection:withdrawnForApplicantReasons:True:partialRemeasurement:True:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "fee",
+        1317200,
+        "registered"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:True:partialRemeasurement:True:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[4]/Sentence[1]"
+      ],
+      "case": "collection:withdrawnForApplicantReasons:True:partialRemeasurement:False:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "fee",
+        31500,
+        "actual"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]"
+      ],
+      "case": "collection:withdrawnForApplicantReasons:True:partialRemeasurement:False:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "fee",
+        129800,
+        "registered"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:True:partialRemeasurement:False:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:False:newMeasurement:None:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:False:newMeasurement:None:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:False:newMeasurement:None:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:False:fullRemeasurement:None:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:False:fullRemeasurement:None:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:False:fullRemeasurement:None:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:False:partialRemeasurement:True:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:False:partialRemeasurement:True:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:False:partialRemeasurement:True:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:False:partialRemeasurement:False:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:False:partialRemeasurement:False:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:False:partialRemeasurement:False:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:None:newMeasurement:None:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:None:newMeasurement:None:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:None:newMeasurement:None:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:None:fullRemeasurement:None:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:None:fullRemeasurement:None:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:None:fullRemeasurement:None:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:None:partialRemeasurement:True:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:None:partialRemeasurement:True:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:None:partialRemeasurement:True:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:None:partialRemeasurement:False:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:None:partialRemeasurement:False:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:withdrawnForApplicantReasons:None:partialRemeasurement:False:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]"
+      ],
+      "case": "collection:noLongerRequired:True:newMeasurement:None:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "fee",
+        48700,
+        "actual"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[3]/Sentence[1]"
+      ],
+      "case": "collection:noLongerRequired:True:newMeasurement:None:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "fee",
+        78500,
+        "planned"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:True:newMeasurement:None:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]"
+      ],
+      "case": "collection:noLongerRequired:True:fullRemeasurement:None:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "fee",
+        48700,
+        "actual"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[3]/Sentence[1]"
+      ],
+      "case": "collection:noLongerRequired:True:fullRemeasurement:None:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "fee",
+        1317200,
+        "registered"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:True:fullRemeasurement:None:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]"
+      ],
+      "case": "collection:noLongerRequired:True:partialRemeasurement:True:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "fee",
+        48700,
+        "actual"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[3]/Sentence[1]"
+      ],
+      "case": "collection:noLongerRequired:True:partialRemeasurement:True:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "fee",
+        1317200,
+        "registered"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:True:partialRemeasurement:True:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[4]/Sentence[1]"
+      ],
+      "case": "collection:noLongerRequired:True:partialRemeasurement:False:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "fee",
+        31500,
+        "actual"
+      ]
+    },
+    {
+      "amount_cells": [
+        "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]"
+      ],
+      "case": "collection:noLongerRequired:True:partialRemeasurement:False:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "fee",
+        129800,
+        "registered"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:True:partialRemeasurement:False:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:False:newMeasurement:None:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:False:newMeasurement:None:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:False:newMeasurement:None:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:False:fullRemeasurement:None:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:False:fullRemeasurement:None:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:False:fullRemeasurement:None:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:False:partialRemeasurement:True:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:False:partialRemeasurement:True:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:False:partialRemeasurement:True:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:False:partialRemeasurement:False:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:False:partialRemeasurement:False:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:False:partialRemeasurement:False:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          false
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:None:newMeasurement:None:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:None:newMeasurement:None:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:None:newMeasurement:None:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:None:fullRemeasurement:None:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:None:fullRemeasurement:None:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:None:fullRemeasurement:None:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:None:partialRemeasurement:True:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:None:partialRemeasurement:True:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:None:partialRemeasurement:True:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          true
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:None:partialRemeasurement:False:True",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:None:partialRemeasurement:False:False",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "collection:noLongerRequired:None:partialRemeasurement:False:None",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": null,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          false
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "noLongerRequired",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "control:territory",
+      "facts": {
+        "abroad": false,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "control:territory-unknown",
+      "facts": {
+        "abroad": null,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "control:edition-unknown",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": null,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "control:boat-excluded",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": true,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "outOfScope"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "control:boat-unknown",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": null,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "control:statutory-unknown",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": null
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "control:statutory-invalid",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": [
+          20,
+          0
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "control:channel-unknown",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": null,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "control:operation-unknown",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": null,
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "control:status-unknown",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "unknown",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "control:indeterminable-on-completion",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "control:invalid-reported-tonnage",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          0
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "control:deeming-unknown",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": true,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "partialRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "completed",
+          null
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "control:missing-plan",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": null,
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "control:missing-registration",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "fullRemeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": null,
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          true
+        ],
+        "statutory": [
+          20,
+          1
+        ]
+      },
+      "result": [
+        "unknown"
+      ]
+    },
+    {
+      "amount_cells": [],
+      "case": "control:unknown-eligibility-with-plan",
+      "facts": {
+        "abroad": true,
+        "actual": [
+          20,
+          1
+        ],
+        "actualKnown": false,
+        "electronic": false,
+        "excluded": false,
+        "operation": [
+          "newMeasurement",
+          null
+        ],
+        "planned": [
+          50,
+          1
+        ],
+        "registered": [
+          100000,
+          1
+        ],
+        "reviewed": true,
+        "stage": [
+          "withdrawnForApplicantReasons",
+          true
+        ],
+        "statutory": null
+      },
+      "result": [
+        "unknown"
+      ]
+    }
+  ],
+  "fee_report_sha256": "e62236b09e823c5eef132a48c747859f2b034478e75fc00d821a3576bf62109f",
+  "schedule_comparisons": {
+    "full": {
+      "minimum_increase_by_schedule": [
+        29800,
+        29800
+      ],
+      "paper_minus_electronic_range": [
+        100,
+        1800
+      ],
+      "same_fee_in_both_schedules": 0
+    },
+    "partial": {
+      "minimum_increase_by_schedule": [
+        0,
+        0
+      ],
+      "paper_minus_electronic_range": [
+        0,
+        200
+      ],
+      "same_fee_in_both_schedules": 2
+    }
+  },
+  "sources": [
+    {
+      "amendment": "平成二十八年国土交通省令第二十四号",
+      "archive": "api/historical-text/132M10001000024_20160401_428M60000800024.xml",
+      "date": "2016-04-01",
+      "law_number": "明治三十二年逓信省令第二十四号",
+      "revision": "132M10001000024_20160401_428M60000800024",
+      "sha256": "040f56a69d252e5861eedd2407b4a51a744c00281cfd13db97ef195042dd363b",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/132M10001000024_20160401_428M60000800024?response_format=xml"
+    },
+    {
+      "amendment": "平成二十八年国土交通省令第二十五号",
+      "archive": "api/historical-text/132M10001000024_20160401_428M60000800025.xml",
+      "date": "2016-04-01",
+      "law_number": "明治三十二年逓信省令第二十四号",
+      "revision": "132M10001000024_20160401_428M60000800025",
+      "sha256": "81d5de5c4ab37ad833887f9107fb540c4c1062ce31693037cafb2e76106efd9e",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/132M10001000024_20160401_428M60000800025?response_format=xml"
+    }
+  ],
+  "statute": {
+    "excluded_boat_description": "端舟其他櫓櫂ノミヲ以テ運転シ又ハ主トシテ櫓櫂ヲ以テ運転スル舟",
+    "exclusion": {
+      "address": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[22]/Paragraph[1]",
+      "sentences": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[22]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "text": "第四条乃至前条ノ規定ハ総トン数二十トン未満ノ船舶及ヒ端舟其他櫓櫂ノミヲ以テ運転シ又ハ主トシテ櫓櫂ヲ以テ運転スル舟ニハ之ヲ適用セス"
+    },
+    "exclusion_range": [
+      4,
+      19
+    ],
+    "measurement": [
+      {
+        "address": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "日本船舶ノ所有者ハ日本ニ船籍港ヲ定メ其船籍港ヲ管轄スル管海官庁ニ船舶ノ総トン数ノ測度ヲ申請スルコトヲ要ス"
+      },
+      {
+        "address": [
+          "2"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[2]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "船籍港ヲ管轄スル管海官庁ハ他ノ管海官庁ニ船舶ノ総トン数ノ測度ヲ嘱託スルコトヲ得"
+      },
+      {
+        "address": [
+          "3"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[3]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "外国ニ於テ取得シタル船舶ヲ外国各港ノ間ニ於テ航行セシムルトキハ船舶所有者ハ日本ノ領事ニ其船舶ノ総トン数ノ測度ヲ申請スルコトヲ得"
+      }
+    ],
+    "minimum_tonnage": 20,
+    "predecessor": [
+      {
+        "address": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[21]/Paragraph[1]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Article[21]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "第十一条乃至第十四条ノ規定ハ仮船舶国籍証書ニ之ヲ準用ス"
+      }
+    ],
+    "remeasurement": [
+      {
+        "address": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "船舶所有者カ其船舶ヲ修繕シタル場合ニ於テ其総トン数ニ変更ヲ生シタルモノト認ムルトキハ遅滞ナク船籍港ヲ管轄スル管海官庁ニ其船舶ノ総トン数ノ改測ヲ申請スルコトヲ要ス"
+      },
+      {
+        "address": [
+          "2"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[2]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "第四条第二項及ヒ第三項ノ規定ハ前項ノ場合ニ之ヲ準用ス"
+      }
+    ],
+    "source": {
+      "amendment": "平成二十六年法律第六十九号",
+      "archive": "api/historical-text/132AC0000000046_20160401_426AC0000000069.xml",
+      "date": "2016-04-01",
+      "law_number": "明治三十二年法律第四十六号",
+      "revision": "132AC0000000046_20160401_426AC0000000069",
+      "sha256": "4b2aca1e687b0bb1b9c929c8bed1bc362ac31642ef5caf4103b7e672c908cf1e",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/132AC0000000046_20160401_426AC0000000069?response_format=xml"
+    }
+  },
+  "tariffs": [
+    {
+      "brackets": [
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]",
+            "text": "４８，７００円",
+            "yen": 48700
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+              "text": "２０トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[2]/Sentence[1]",
+              "text": "５０トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[4]/Sentence[1]",
+            "text": "３１，５００円",
+            "yen": 31500
+          },
+          "tonnage": [
+            20,
+            50
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[3]/Sentence[1]",
+            "text": "７８，５００円",
+            "yen": 78500
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+              "text": "５０トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[2]/Sentence[1]",
+              "text": "１００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[4]/Sentence[1]",
+            "text": "３１，５００円",
+            "yen": 31500
+          },
+          "tonnage": [
+            50,
+            100
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[3]/Sentence[1]",
+            "text": "１１３，４００円",
+            "yen": 113400
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[1]/Sentence[1]",
+              "text": "１００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[2]/Sentence[1]",
+              "text": "３００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[4]/Sentence[1]",
+            "text": "５１，１００円",
+            "yen": 51100
+          },
+          "tonnage": [
+            100,
+            300
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[3]/Sentence[1]",
+            "text": "１６０，９００円",
+            "yen": 160900
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[1]/Sentence[1]",
+              "text": "３００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[2]/Sentence[1]",
+              "text": "５００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[4]/Sentence[1]",
+            "text": "５１，１００円",
+            "yen": 51100
+          },
+          "tonnage": [
+            300,
+            500
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[3]/Sentence[1]",
+            "text": "２０７，８００円",
+            "yen": 207800
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[1]/Sentence[1]",
+              "text": "５００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[2]/Sentence[1]",
+              "text": "１，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[4]/Sentence[1]",
+            "text": "７５，９００円",
+            "yen": 75900
+          },
+          "tonnage": [
+            500,
+            1000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[3]/Sentence[1]",
+            "text": "２７２，１００円",
+            "yen": 272100
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+              "text": "１，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[2]/Sentence[1]",
+              "text": "２，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[4]/Sentence[1]",
+            "text": "７５，９００円",
+            "yen": 75900
+          },
+          "tonnage": [
+            1000,
+            2000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+            "text": "３３５，９００円",
+            "yen": 335900
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[1]/Sentence[1]",
+              "text": "２，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[2]/Sentence[1]",
+              "text": "３，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            2000,
+            3000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[3]/Sentence[1]",
+            "text": "３７７，１００円",
+            "yen": 377100
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[1]/Sentence[1]",
+              "text": "３，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[2]/Sentence[1]",
+              "text": "４，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            3000,
+            4000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[3]/Sentence[1]",
+            "text": "４１１，３００円",
+            "yen": 411300
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[1]/Sentence[1]",
+              "text": "４，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[2]/Sentence[1]",
+              "text": "６，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            4000,
+            6000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[12]/TableColumn[3]/Sentence[1]",
+            "text": "５０５，６００円",
+            "yen": 505600
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[12]/TableColumn[1]/Sentence[1]",
+              "text": "６，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[12]/TableColumn[2]/Sentence[1]",
+              "text": "８，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            6000,
+            8000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[13]/TableColumn[3]/Sentence[1]",
+            "text": "５９７，６００円",
+            "yen": 597600
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[13]/TableColumn[1]/Sentence[1]",
+              "text": "８，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[13]/TableColumn[2]/Sentence[1]",
+              "text": "１０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            8000,
+            10000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[3]/Sentence[1]",
+            "text": "６６８，４００円",
+            "yen": 668400
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[1]/Sentence[1]",
+              "text": "１０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[2]/Sentence[1]",
+              "text": "１５，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            10000,
+            15000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[15]/TableColumn[3]/Sentence[1]",
+            "text": "７９９，１００円",
+            "yen": 799100
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[15]/TableColumn[1]/Sentence[1]",
+              "text": "１５，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[15]/TableColumn[2]/Sentence[1]",
+              "text": "２０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            15000,
+            20000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[16]/TableColumn[3]/Sentence[1]",
+            "text": "１，０２５，７００円",
+            "yen": 1025700
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[16]/TableColumn[1]/Sentence[1]",
+              "text": "２０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[16]/TableColumn[2]/Sentence[1]",
+              "text": "３０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            20000,
+            30000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[17]/TableColumn[3]/Sentence[1]",
+            "text": "１，０７８，３００円",
+            "yen": 1078300
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[17]/TableColumn[1]/Sentence[1]",
+              "text": "３０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[17]/TableColumn[2]/Sentence[1]",
+              "text": "５０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[3]/Sentence[1]",
+            "text": "１，２３３，９００円",
+            "yen": 1233900
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[1]/Sentence[1]",
+              "text": "５０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[2]/Sentence[1]",
+              "text": "７０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+            "text": "１２９，８００円",
+            "yen": 129800
+          },
+          "tonnage": [
+            50000,
+            70000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[19]/TableColumn[3]/Sentence[1]",
+            "text": "１，２６９，２００円",
+            "yen": 1269200
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[19]/TableColumn[1]/Sentence[1]",
+              "text": "７０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[19]/TableColumn[2]/Sentence[1]",
+              "text": "１００，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+            "text": "１２９，８００円",
+            "yen": 129800
+          },
+          "tonnage": [
+            70000,
+            100000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[3]/Sentence[1]",
+            "text": "１，３１７，２００円",
+            "yen": 1317200
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[1]/Sentence[1]",
+              "text": "１００，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[2]/Sentence[1]",
+              "text": ""
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+            "text": "１２９，８００円",
+            "yen": 129800
+          },
+          "tonnage": [
+            100000,
+            null
+          ]
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]",
+      "remarks": [
+        {
+          "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Remarks[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "text": "上甲板下全部、区分甲板下全部又は船体主部全部の改測を受けたときは、これを全部改測とみなし、この表に定める手数料を徴収する。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Remarks[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "text": "第５０条第３項の場合において、総トン数を定めることができないときは、計画総トン数（総トン数の改測の場合にあつては、現に登録されている総トン数）により手数料を徴収する。"
+        }
+      ],
+      "title": "別表三"
+    },
+    {
+      "brackets": [
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]",
+            "text": "４８，６００円",
+            "yen": 48600
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+              "text": "２０トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[2]/Sentence[1]",
+              "text": "５０トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[4]/Sentence[1]",
+            "text": "３１，５００円",
+            "yen": 31500
+          },
+          "tonnage": [
+            20,
+            50
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[3]/Sentence[1]",
+            "text": "７８，４００円",
+            "yen": 78400
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+              "text": "５０トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[2]/Sentence[1]",
+              "text": "１００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[4]/Sentence[1]",
+            "text": "３１，５００円",
+            "yen": 31500
+          },
+          "tonnage": [
+            50,
+            100
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[3]/Sentence[1]",
+            "text": "１１３，３００円",
+            "yen": 113300
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[1]/Sentence[1]",
+              "text": "１００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[2]/Sentence[1]",
+              "text": "３００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[4]/Sentence[1]",
+            "text": "５１，０００円",
+            "yen": 51000
+          },
+          "tonnage": [
+            100,
+            300
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[3]/Sentence[1]",
+            "text": "１６０，６００円",
+            "yen": 160600
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[1]/Sentence[1]",
+              "text": "３００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[2]/Sentence[1]",
+              "text": "５００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[4]/Sentence[1]",
+            "text": "５１，０００円",
+            "yen": 51000
+          },
+          "tonnage": [
+            300,
+            500
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[3]/Sentence[1]",
+            "text": "２０７，５００円",
+            "yen": 207500
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[1]/Sentence[1]",
+              "text": "５００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[2]/Sentence[1]",
+              "text": "１，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[4]/Sentence[1]",
+            "text": "７５，８００円",
+            "yen": 75800
+          },
+          "tonnage": [
+            500,
+            1000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[3]/Sentence[1]",
+            "text": "２７１，７００円",
+            "yen": 271700
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+              "text": "１，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[2]/Sentence[1]",
+              "text": "２，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[4]/Sentence[1]",
+            "text": "７５，８００円",
+            "yen": 75800
+          },
+          "tonnage": [
+            1000,
+            2000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+            "text": "３３５，４００円",
+            "yen": 335400
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[1]/Sentence[1]",
+              "text": "２，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[2]/Sentence[1]",
+              "text": "３，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            2000,
+            3000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[3]/Sentence[1]",
+            "text": "３７６，５００円",
+            "yen": 376500
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[1]/Sentence[1]",
+              "text": "３，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[2]/Sentence[1]",
+              "text": "４，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            3000,
+            4000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[3]/Sentence[1]",
+            "text": "４１０，７００円",
+            "yen": 410700
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[1]/Sentence[1]",
+              "text": "４，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[2]/Sentence[1]",
+              "text": "６，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            4000,
+            6000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[12]/TableColumn[3]/Sentence[1]",
+            "text": "５０４，９００円",
+            "yen": 504900
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[12]/TableColumn[1]/Sentence[1]",
+              "text": "６，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[12]/TableColumn[2]/Sentence[1]",
+              "text": "８，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            6000,
+            8000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[13]/TableColumn[3]/Sentence[1]",
+            "text": "５９６，８００円",
+            "yen": 596800
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[13]/TableColumn[1]/Sentence[1]",
+              "text": "８，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[13]/TableColumn[2]/Sentence[1]",
+              "text": "１０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            8000,
+            10000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[3]/Sentence[1]",
+            "text": "６６７，５００円",
+            "yen": 667500
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[1]/Sentence[1]",
+              "text": "１０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[2]/Sentence[1]",
+              "text": "１５，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            10000,
+            15000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[15]/TableColumn[3]/Sentence[1]",
+            "text": "７９８，０００円",
+            "yen": 798000
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[15]/TableColumn[1]/Sentence[1]",
+              "text": "１５，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[15]/TableColumn[2]/Sentence[1]",
+              "text": "２０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            15000,
+            20000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[16]/TableColumn[3]/Sentence[1]",
+            "text": "１，０２４，３００円",
+            "yen": 1024300
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[16]/TableColumn[1]/Sentence[1]",
+              "text": "２０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[16]/TableColumn[2]/Sentence[1]",
+              "text": "３０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            20000,
+            30000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[17]/TableColumn[3]/Sentence[1]",
+            "text": "１，０７６，８００円",
+            "yen": 1076800
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[17]/TableColumn[1]/Sentence[1]",
+              "text": "３０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[17]/TableColumn[2]/Sentence[1]",
+              "text": "５０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[3]/Sentence[1]",
+            "text": "１，２３２，２００円",
+            "yen": 1232200
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[1]/Sentence[1]",
+              "text": "５０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[2]/Sentence[1]",
+              "text": "７０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+            "text": "１２９，７００円",
+            "yen": 129700
+          },
+          "tonnage": [
+            50000,
+            70000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[19]/TableColumn[3]/Sentence[1]",
+            "text": "１，２６７，５００円",
+            "yen": 1267500
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[19]/TableColumn[1]/Sentence[1]",
+              "text": "７０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[19]/TableColumn[2]/Sentence[1]",
+              "text": "１００，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+            "text": "１２９，７００円",
+            "yen": 129700
+          },
+          "tonnage": [
+            70000,
+            100000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[3]/Sentence[1]",
+            "text": "１，３１５，４００円",
+            "yen": 1315400
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[1]/Sentence[1]",
+              "text": "１００，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[2]/Sentence[1]",
+              "text": ""
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+            "text": "１２９，７００円",
+            "yen": 129700
+          },
+          "tonnage": [
+            100000,
+            null
+          ]
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]",
+      "remarks": [
+        {
+          "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Remarks[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "text": "上甲板下全部、区分甲板下全部又は船体主部全部の改測を受けたときは、これを全部改測とみなし、この表に定める手数料を徴収する。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Remarks[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "text": "第５０条第３項の場合において、総トン数を定めることができないときは、計画総トン数（総トン数の改測の場合にあつては、現に登録されている総トン数）により手数料を徴収する。"
+        }
+      ],
+      "title": "別表三ノ二"
+    }
+  ],
+  "unverified": [
+    "authoritative gross tonnage and exclusion facts for any real vessel",
+    "whether a partial remeasurement actually comprised a whole specified part",
+    "whether the applicant withdrew for their own reasons or the measurement ceased to be required",
+    "whether the currency-payment procedure also applies to an unfinished measurement",
+    "amendment history beyond the two dated source editions and legal applicability to any other proceeding"
+  ]
+}
