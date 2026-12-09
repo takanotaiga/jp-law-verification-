@@ -19,6 +19,7 @@
     "numerical_cases": 432,
     "rounded_cases": 408,
     "scope_and_invalid_input_cases": 34,
+    "statutory_vessel_threshold_cases": 15,
     "tariff_brackets": 36,
     "tariff_values_from_distinct_cells": 46
   },
@@ -137,6 +138,16 @@
       ]
     }
   ],
+  "fee_authority": {
+    "address": [
+      "1"
+    ],
+    "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[4]/Paragraph[1]",
+    "sentences": [
+      "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+    ],
+    "text": "船舶法第四条又ハ第九条ノ規定ニ依リ船舶ノ総トン数ノ測度又ハ改測ヲ受ケタルトキハ船舶所有者ハ当該管海官庁ノ指定スル所ニ従ヒ別表二船舶総トン数測度手数料表ニ定ムル測度手数料（電子情報処理組織ニ依リ船舶ノ総トン数ノ測度又ハ改測ヲ申請スル場合ニ於テハ別表二ノ二船舶総トン数測度手数料表ニ定ムル測度手数料）ヲ納付スヘシ"
+  },
   "inputs": {
     "ndl_report_sha256": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df"
   },
@@ -197,8 +208,10 @@
     "date": "2016-04-01",
     "files": {
       "html": {
+        "canonicalization": "Only a single trailing Incapsula resource is removable, with exact whole-page digest replay.",
         "local": "mof/KO-20160311-0080.html",
         "sha256": "69290a76e5887108bf33d64e972ba638fe8b07dc1521434b2e5876870020af67",
+        "transport_local": "mof/KO-20160311-0080.html.raw",
         "url": "https://www.mof.go.jp/about_mof/act/kokuji_tsuutatsu/kokuji/KO-20160311-0080.html"
       },
       "pdf": {
@@ -1299,5 +1312,395 @@
     "which fee inputs and exceptions apply to an individual measurement",
     "full currency notice schedule beyond the two rows replaced on the given date",
     "citation-date text of Budget Order Article 114 and legal effect of transitional provisions"
-  ]
+  ],
+  "vessel_examples": [
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        100
+      ],
+      "calculated": [
+        "outOfScope"
+      ],
+      "case": "vessel-threshold:1",
+      "excluded_boat": true,
+      "fee_yen": 48700,
+      "gross_tonnage": [
+        19999,
+        1000
+      ],
+      "notice_quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        100
+      ],
+      "calculated": [
+        "outOfScope"
+      ],
+      "case": "vessel-threshold:2",
+      "excluded_boat": false,
+      "fee_yen": 48700,
+      "gross_tonnage": [
+        19999,
+        1000
+      ],
+      "notice_quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        100
+      ],
+      "calculated": [
+        "outOfScope"
+      ],
+      "case": "vessel-threshold:3",
+      "excluded_boat": null,
+      "fee_yen": 48700,
+      "gross_tonnage": [
+        19999,
+        1000
+      ],
+      "notice_quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        100
+      ],
+      "calculated": [
+        "outOfScope"
+      ],
+      "case": "vessel-threshold:4",
+      "excluded_boat": true,
+      "fee_yen": 48700,
+      "gross_tonnage": [
+        20,
+        1
+      ],
+      "notice_quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        100
+      ],
+      "calculated": [
+        "payment",
+        124871,
+        31
+      ],
+      "case": "vessel-threshold:5",
+      "excluded_boat": false,
+      "fee_yen": 48700,
+      "gross_tonnage": [
+        20,
+        1
+      ],
+      "notice_quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        100
+      ],
+      "calculated": [
+        "unknown"
+      ],
+      "case": "vessel-threshold:6",
+      "excluded_boat": null,
+      "fee_yen": 48700,
+      "gross_tonnage": [
+        20,
+        1
+      ],
+      "notice_quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        100
+      ],
+      "calculated": [
+        "outOfScope"
+      ],
+      "case": "vessel-threshold:7",
+      "excluded_boat": true,
+      "fee_yen": 48700,
+      "gross_tonnage": [
+        20001,
+        1000
+      ],
+      "notice_quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        100
+      ],
+      "calculated": [
+        "payment",
+        124871,
+        31
+      ],
+      "case": "vessel-threshold:8",
+      "excluded_boat": false,
+      "fee_yen": 48700,
+      "gross_tonnage": [
+        20001,
+        1000
+      ],
+      "notice_quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        100
+      ],
+      "calculated": [
+        "unknown"
+      ],
+      "case": "vessel-threshold:9",
+      "excluded_boat": null,
+      "fee_yen": 48700,
+      "gross_tonnage": [
+        20001,
+        1000
+      ],
+      "notice_quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        100
+      ],
+      "calculated": [
+        "outOfScope"
+      ],
+      "case": "vessel-threshold:10",
+      "excluded_boat": true,
+      "fee_yen": 48700,
+      "gross_tonnage": null,
+      "notice_quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        100
+      ],
+      "calculated": [
+        "unknown"
+      ],
+      "case": "vessel-threshold:11",
+      "excluded_boat": false,
+      "fee_yen": 48700,
+      "gross_tonnage": null,
+      "notice_quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        100
+      ],
+      "calculated": [
+        "unknown"
+      ],
+      "case": "vessel-threshold:12",
+      "excluded_boat": null,
+      "fee_yen": 48700,
+      "gross_tonnage": null,
+      "notice_quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        100
+      ],
+      "calculated": [
+        "outOfScope"
+      ],
+      "case": "vessel-threshold:13",
+      "excluded_boat": true,
+      "fee_yen": 48700,
+      "gross_tonnage": [
+        20,
+        0
+      ],
+      "notice_quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        100
+      ],
+      "calculated": [
+        "unknown"
+      ],
+      "case": "vessel-threshold:14",
+      "excluded_boat": false,
+      "fee_yen": 48700,
+      "gross_tonnage": [
+        20,
+        0
+      ],
+      "notice_quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        100
+      ],
+      "calculated": [
+        "unknown"
+      ],
+      "case": "vessel-threshold:15",
+      "excluded_boat": null,
+      "fee_yen": 48700,
+      "gross_tonnage": [
+        20,
+        0
+      ],
+      "notice_quote": [
+        1,
+        39
+      ]
+    }
+  ],
+  "vessel_scope": {
+    "excluded_boat_description": "端舟其他櫓櫂ノミヲ以テ運転シ又ハ主トシテ櫓櫂ヲ以テ運転スル舟",
+    "exclusion": {
+      "address": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[22]/Paragraph[1]",
+      "sentences": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Article[22]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "text": "第四条乃至前条ノ規定ハ総トン数二十トン未満ノ船舶及ヒ端舟其他櫓櫂ノミヲ以テ運転シ又ハ主トシテ櫓櫂ヲ以テ運転スル舟ニハ之ヲ適用セス"
+    },
+    "exclusion_range": [
+      4,
+      19
+    ],
+    "measurement": [
+      {
+        "address": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "日本船舶ノ所有者ハ日本ニ船籍港ヲ定メ其船籍港ヲ管轄スル管海官庁ニ船舶ノ総トン数ノ測度ヲ申請スルコトヲ要ス"
+      },
+      {
+        "address": [
+          "2"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[2]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "船籍港ヲ管轄スル管海官庁ハ他ノ管海官庁ニ船舶ノ総トン数ノ測度ヲ嘱託スルコトヲ得"
+      },
+      {
+        "address": [
+          "3"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[3]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "外国ニ於テ取得シタル船舶ヲ外国各港ノ間ニ於テ航行セシムルトキハ船舶所有者ハ日本ノ領事ニ其船舶ノ総トン数ノ測度ヲ申請スルコトヲ得"
+      }
+    ],
+    "minimum_tonnage": 20,
+    "predecessor": [
+      {
+        "address": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[21]/Paragraph[1]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Article[21]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "第十一条乃至第十四条ノ規定ハ仮船舶国籍証書ニ之ヲ準用ス"
+      }
+    ],
+    "remeasurement": [
+      {
+        "address": [
+          "1"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "船舶所有者カ其船舶ヲ修繕シタル場合ニ於テ其総トン数ニ変更ヲ生シタルモノト認ムルトキハ遅滞ナク船籍港ヲ管轄スル管海官庁ニ其船舶ノ総トン数ノ改測ヲ申請スルコトヲ要ス"
+      },
+      {
+        "address": [
+          "2"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[2]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "第四条第二項及ヒ第三項ノ規定ハ前項ノ場合ニ之ヲ準用ス"
+      }
+    ],
+    "source": {
+      "amendment": "平成二十六年法律第六十九号",
+      "archive": "api/historical-text/132AC0000000046_20160401_426AC0000000069.xml",
+      "date": "2016-04-01",
+      "law_number": "明治三十二年法律第四十六号",
+      "revision": "132AC0000000046_20160401_426AC0000000069",
+      "sha256": "4b2aca1e687b0bb1b9c929c8bed1bc362ac31642ef5caf4103b7e672c908cf1e",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/132AC0000000046_20160401_426AC0000000069?response_format=xml"
+    }
+  }
 }

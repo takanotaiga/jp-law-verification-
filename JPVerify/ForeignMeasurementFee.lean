@@ -60,6 +60,24 @@ def evaluate (facts : Facts) : Result :=
       | _, _, _ => .unknown
   | _ => .unknown
 
+/-- Report gross tonnage without rounding values near the statutory cutoff. -/
+structure Tonnage where
+  numerator : Nat
+  denominator : Nat
+  deriving Repr
+
+def meetsTonnage (minimum : Nat) : Option Tonnage → Truth
+  | none => .unknown
+  | some tons =>
+    if tons.denominator == 0 then .unknown
+    else if minimum * tons.denominator ≤ tons.numerator then .yes else .no
+
+/-- `excludedBoat` is the independently established boat description in Ship Law Article 20. -/
+def evaluateUnderShipLaw (minimumTons : Nat) (tonnage : Option Tonnage)
+    (excludedBoat : Truth) (facts : Facts) : Result :=
+  let vesselCovered := (meetsTonnage minimumTons tonnage).both excludedBoat.negate
+  evaluate { facts with measuredOrRemeasured := facts.measuredOrRemeasured.both vesselCovered }
+
 /-- A checked Euclidean remainder bounds the exact converted amount. -/
 theorem floorBounds {exactNumerator denominator units remainder : Nat}
     (sum : exactNumerator = units * denominator + remainder)

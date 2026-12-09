@@ -124,7 +124,7 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make bond-transfer-history-audit historical-recovery-status` replays the book-entry bond deposit provision cited by the Railway Mortgage Act on January 5, 2009, including its renumbering and the subsequent amendment that accounts for the wording in later XML. [Evidence and reproduction](GOALS.md#振替債の供託を定める第278条の復元調査)
 
-`make foreign-measurement-fee-audit` verifies foreign ship measurement fees and currency truncation using two official XML editions and the Ministry of Finance's published rate amendment. The smallest payable currency unit is an input. The audit uses Poppler's `pdftotext`. [Evidence and reproduction](GOALS.md#船舶総トン数の測度手数料と外貨の端数処理)
+`make foreign-measurement-fee-audit` verifies the statutory gross tonnage and boat exclusions, foreign ship measurement fee tables, and currency truncation using official XML editions and the Ministry of Finance's published rate amendment. The smallest payable currency unit is an input. The audit uses Poppler's `pdftotext`. [Evidence and reproduction](GOALS.md#船舶総トン数の測度手数料と外貨の端数処理)
 
 `make currency-rule-census` rechecks the corpus-wide lexical screening of currency conversion and fractions. It preserves nearby sentences and independently verifies each result against the indexed source XML. [Census results](evidence/currency-rule-census.json)
 

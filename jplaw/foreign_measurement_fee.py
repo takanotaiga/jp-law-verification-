@@ -26,6 +26,8 @@ from .source import fetch, json_bytes, write_atomic
 DAY = "2016-04-01"
 FEE_LAW = "132M10001000024"
 BUDGET_ORDER = "322IO0000000165"
+SHIP_LAW = {"revision": "132AC0000000046_20160401_426AC0000000069",
+            "sha256": "4b2aca1e687b0bb1b9c929c8bed1bc362ac31642ef5caf4103b7e672c908cf1e"}
 SOURCES = {
     "132M10001000024_20160401_428M60000800024": "040f56a69d252e5861eedd2407b4a51a744c00281cfd13db97ef195042dd363b",
     "132M10001000024_20160401_428M60000800025": "81d5de5c4ab37ad833887f9107fb540c4c1062ce31693037cafb2e76106efd9e",
@@ -35,6 +37,12 @@ MOF = {
     "pdf": ("f680e2df715a4ca7c8ba27aa61b9c658b7c241070244b6c01fdd5ad86d2f7902", "pdf"),
 }
 RATE_PAGE = "https://www.mof.go.jp/about_mof/act/kokuji_tsuutatsu/kokuji/KO-20160311-0080."
+# The HTML transport can append an Imperva resource immediately before the
+# closing body. Only accept removal if the entire page then matches the pin.
+NOTICE_TRAILER = re.compile(
+    rb'<script type="text/javascript" src="/_Incapsula_Resource\?SWJIYLWA=[0-9a-f]+'
+    rb'&ns=[0-9]+&cb=[0-9]+" async></script>(?=</body>\s*</html>\s*\Z)'
+)
 NAMESPACE = "JPVerify.ForeignMeasurementFeeCertificates"
 RATE_PREFIX = "出納官吏事務規程（昭和二十二年大蔵省令第九十五号）第十四条及び第十六条に規定する外国貨幣換算率を定める等の件"
 RATE_AMENDMENT = RATE_PREFIX + "（平成二十七年十二月財務省告示第四百号）の一部を次のように改正し、平成二十八年四月一日から適用する。"
@@ -52,6 +60,10 @@ TABLE_TITLE = "外国における船舶総トン数測度手数料表（第五�
 TABLES = ("別表三", "別表三ノ二")
 TONS = re.compile(r"([0-9０-９，,]+)トン(以上|未満)")
 YEN = re.compile(r"([0-9０-９，,]+)円")
+VESSEL_EXCLUSION = re.compile(
+    rf"第四条乃至前条ノ規定ハ総トン数(?P<tonnage>{NUM})トン未満ノ船舶及ヒ"
+    r"(?P<boat>端舟其他櫓櫂ノミヲ以テ運転シ又ハ主トシテ櫓櫂ヲ以テ運転スル舟)ニハ之ヲ適用セス"
+)
 UNVERIFIED = (
     "which currency and smallest payable unit apply to the individual payment",
     "which fee inputs and exceptions apply to an individual measurement",
@@ -120,6 +132,17 @@ def parse_notice(raw, pdf_text):
     return rows
 
 
+def checked_notice_bytes(path, role, expected):
+    raw = path.read_bytes()
+    if sha256(raw).hexdigest() == expected:
+        return raw
+    if role == "html":
+        canonical, removed = NOTICE_TRAILER.subn(b"", raw)
+        if removed == 1 and sha256(canonical).hexdigest() == expected:
+            return canonical
+    raise ValueError(f"Ministry notice {role} digest mismatch")
+
+
 def ministry_notice(root, *, offline):
     files = {}
     provenance = {}
@@ -127,17 +150,29 @@ def ministry_notice(root, *, offline):
         dest = root / "mof" / f"KO-20160311-0080.{extension}"
         url = RATE_PAGE + extension
 
-        def verify(path):
-            if sha256(path.read_bytes()).hexdigest() != expected:
-                raise ValueError("Ministry notice digest mismatch")
-            return path
-
-        if not dest.exists():
+        if role == "html":
+            received = dest.with_suffix(".html.raw")
+            if not received.exists() and not dest.exists():
+                if offline:
+                    raise FileNotFoundError(dest)
+                fetch(url, received, lambda path: checked_notice_bytes(path, role, expected))
+            if received.exists():
+                canonical = checked_notice_bytes(received, role, expected)
+                if not dest.exists():
+                    write_atomic(dest, canonical)
+        elif not dest.exists():
             if offline:
                 raise FileNotFoundError(dest)
-            fetch(url, dest, verify)
-        files[role] = verify(dest)
+            fetch(url, dest, lambda path: checked_notice_bytes(path, role, expected))
+        if sha256(dest.read_bytes()).hexdigest() != expected:
+            raise ValueError(f"Stored ministry notice {role} digest mismatch")
+        files[role] = dest
         provenance[role] = {"url": url, "sha256": expected, "local": dest.relative_to(root).as_posix()}
+        if role == "html":
+            provenance[role].update({
+                "transport_local": received.relative_to(root).as_posix(),
+                "canonicalization": "Only a single trailing Incapsula resource is removable, with exact whole-page digest replay.",
+            })
     pdf = subprocess.run(["pdftotext", "-layout", str(files["pdf"]), "-"], check=True, capture_output=True,
                          text=True, encoding="utf-8", timeout=30)
     return {"authority": "Ministry of Finance Notice No. 80 of 2016", "date": DAY,
@@ -173,7 +208,7 @@ def tariff_tables(raw):
             raise ValueError("Operation labels differ in fee schedule")
 
         result = []
-        last_end = 20
+        last_end = None
         carried = None
         end_of_partial_span = 0
         for row_index, row in enumerate(rows[2:], 3):
@@ -191,7 +226,8 @@ def tariff_tables(raw):
                 cells.append({"text": text, "path": sentence_path})
             lower = integer(cells[0]["text"], TONS, "以上")
             upper = integer(cells[1]["text"], TONS, "未満") if cells[1]["text"] else None
-            if lower != last_end or (upper is None) != (row_index == len(rows)) or (upper is not None and upper <= lower):
+            if ((result and lower != last_end) or (upper is None) != (row_index == len(rows))
+                    or (upper is not None and upper <= lower)):
                 raise ValueError("Unexpected gap, overlap, or unbounded intermediate fee bracket")
             last_end = upper
             if not within_span:
@@ -218,11 +254,33 @@ def bind_law(raw, citation):
     matches = CURRENCY_TEXT.fullmatch(row["text"])
     if not matches or row["sentences"] != [citation["path"]]:
         raise ValueError("Article 50-2(2) or the cited passage differs from the reviewed scope")
-    antecedent, = [row for row in xml_article(raw, "50") if row["address"] == ["2"]]
-    if any(phrase not in antecedent["text"] for phrase in ("外国ニ於テ測度又ハ改測", "別表三外国", "別表三ノ二外国")):
-        raise ValueError("Article 50(2) no longer names the two foreign schedules")
+    fee_authority, antecedent, _ = xml_article(raw, "50")
+    if (not fee_authority["text"].startswith("船舶法第四条又ハ第九条ノ規定ニ依リ船舶ノ総トン数ノ測度又ハ改測ヲ受ケタルトキハ")
+            or any(phrase not in antecedent["text"] for phrase in ("外国ニ於テ測度又ハ改測", "別表三外国", "別表三ノ二外国"))):
+        raise ValueError("Article 50 no longer binds Ship Law Articles 4 and 9 to the foreign schedules")
     phrases = {role: {"span": list(matches.span(role)), "text": value} for role, value in matches.groupdict().items()}
-    return {"clause": row, "antecedent": antecedent, "phrases": phrases, "tariffs": tariff_tables(raw)}
+    return {"clause": row, "fee_authority": fee_authority, "antecedent": antecedent,
+            "phrases": phrases, "tariffs": tariff_tables(raw)}
+
+
+def ship_scope(root, *, offline):
+    raw, source = xml_record(root, SHIP_LAW, offline=offline)
+    exclusion, = xml_article(raw, "20")
+    text = VESSEL_EXCLUSION.fullmatch(exclusion["text"])
+    measurement = xml_article(raw, "4")
+    remeasurement = xml_article(raw, "9")
+    predecessor = xml_article(raw, "19")
+    prior_article = predecessor[0]["path"].rsplit("/", 1)[0]
+    prior_parent, prior_index = prior_article.rsplit("[", 1)
+    next_article = f"{prior_parent}[{int(prior_index[:-1]) + 1}]"
+    if (source["date"] != DAY or not text or len(measurement) != 3 or len(remeasurement) != 2
+            or exclusion["path"].rsplit("/", 1)[0] != next_article
+            or not measurement[2]["text"].endswith("日本ノ領事ニ其船舶ノ総トン数ノ測度ヲ申請スルコトヲ得")
+            or remeasurement[1]["text"] != "第四条第二項及ヒ第三項ノ規定ハ前項ノ場合ニ之ヲ準用ス"):
+        raise ValueError("The concurrent statute does not establish the reviewed exclusions and foreign measurement route")
+    return {"source": source, "exclusion": exclusion, "measurement": measurement, "remeasurement": remeasurement,
+            "predecessor": predecessor, "exclusion_range": [4, 19], "minimum_tonnage": int(number(text["tonnage"])),
+            "excluded_boat_description": text["boat"]}
 
 
 def oracle(scope, fee, quote, minimum):
@@ -274,6 +332,25 @@ def gates(report):
         yield (f"missing-or-invalid:{i}", (True, True, True), fee, rate, minimum)
 
 
+def vessel_cases(report):
+    cutoff = report["vessel_scope"]["minimum_tonnage"]
+    amounts = ((1000 * cutoff - 1, 1000), (cutoff, 1), (1000 * cutoff + 1, 1000), None, (cutoff, 0))
+    band = report["tariffs"][0]["brackets"][0]
+    quote = report["rate_notice"]["quoted_rows"][0]["after"]
+    base = ((True, True, True), band["full"]["yen"], (quote["currency_units"], quote["yen"]), (1, 100))
+    for index, (tonnage, boat) in enumerate(product(amounts, (True, False, None)), 1):
+        if tonnage is None or tonnage[1] <= 0:
+            size_allowed = None
+        else:
+            size_allowed = Fraction(*tonnage) >= cutoff
+        if boat is True or size_allowed is False:
+            allowed = False
+        else:
+            allowed = True if boat is False and size_allowed is True else None
+        label = f"vessel-threshold:{index}"
+        yield (label, cutoff, tonnage, boat, (label, *base), oracle((True, True, allowed), *base[1:]))
+
+
 def project(root, index, *, offline):
     cites = [citation for law, _, citation in cohort(index) if law == BUDGET_ORDER and citation["asof"] == DAY
              and citation["revision"].startswith(FEE_LAW + "_")]
@@ -291,11 +368,16 @@ def project(root, index, *, offline):
     if left != right:
         raise ValueError("The two contemporary fee schedules or clauses disagree")
     notice = ministry_notice(root, offline=offline)
+    scope = ship_scope(root, offline=offline)
+    if any(table["brackets"][0]["tonnage"][0] != scope["minimum_tonnage"] for table in left["tariffs"]):
+        raise ValueError("The tariff's lower boundary differs from the statutory tonnage threshold")
     report = {"date": DAY, "sources": sources, "rate_notice": notice, **left,
+              "vessel_scope": scope,
               "synthetic_minimum_units": [[1, 100], [1, 20], [1, 1]], "unverified": list(UNVERIFIED),
               "legal_applicability": "unverified"}
     groups = list(matrix(report))
     controls = list(gates(report))
+    vessels = list(vessel_cases(report))
     exact_count = 0
     floor_diffs = {"nearest_ties_up": 0, "ceiling": 0}
     for _, scope, fee, quote, minimum in groups:
@@ -312,11 +394,17 @@ def project(root, index, *, offline):
                                                   for op in ("full", "partial")}),
         "tariff_brackets": sum(len(table["brackets"]) for table in left["tariffs"]),
         "numerical_cases": len(groups), "scope_and_invalid_input_cases": len(controls), "exact_cases": exact_count,
+        "statutory_vessel_threshold_cases": len(vessels),
         "rounded_cases": len(groups) - exact_count, "hypothetical_algorithm_counterexamples": floor_diffs,
     }
     report["examples"] = [{"case": label, "fee_yen": fee, "notice_quote": quote, "assumed_minimum_currency_unit": minimum,
                            "calculated": oracle(scope, fee, quote, minimum)}
                           for label, scope, fee, quote, minimum in groups[:len(notice["quoted_rows"]) * 3]]
+    report["vessel_examples"] = [
+        {"case": label, "gross_tonnage": tonnage, "excluded_boat": boat, "fee_yen": fee, "notice_quote": quote,
+         "assumed_minimum_currency_unit": minimum, "calculated": expected}
+        for label, _, tonnage, boat, (_, _, fee, quote, minimum), expected in vessels
+    ]
     return report
 
 
@@ -335,13 +423,21 @@ def generate(report):
     def pair_lean(value):
         return "none" if value is None else f"some ⟨{value[0]}, {value[1]}⟩"
 
-    def term(row):
+    def truth_lean(fact):
+        return "." + {True: "yes", False: "no", None: "unknown"}[fact]
+
+    def facts_lean(row):
         _, scope, fee, quote, minimum = row
-        parts = ["." + {True: "yes", False: "no", None: "unknown"}[fact] for fact in scope]
+        parts = [truth_lean(fact) for fact in scope]
         parts += ["none" if fee is None else f"some {fee}", pair_lean(quote), pair_lean(minimum)]
-        case, *payload = oracle(scope, fee, quote, minimum)
-        expected = f".{case}" if not payload else f".payment ⟨{payload[0]}, {payload[1]}⟩"
-        return f"(⟨{', '.join(parts)}⟩, {expected})"
+        return f"⟨{', '.join(parts)}⟩"
+
+    def outcome_lean(outcome):
+        case, *payload = outcome
+        return f".{case}" if not payload else f".payment ⟨{payload[0]}, {payload[1]}⟩"
+
+    def term(row):
+        return f"({facts_lean(row)}, {outcome_lean(oracle(*row[1:]))})"
 
     add("universal-floor-bounds",
         "∀ {n d q r : Nat}, n = q * d + r → r < d → q * d ≤ n ∧ n < (q + 1) * d",
@@ -359,6 +455,11 @@ def generate(report):
             f"checked {lean_list(batch, term)} = true", cases=(row[0] for row in batch))
     tests = list(gates(report))
     add("scope-and-invalid-inputs", f"checked {lean_list(tests, term)} = true", cases=(row[0] for row in tests))
+    vessels = list(vessel_cases(report))
+    vessel_terms = [f"(evaluateUnderShipLaw {cutoff} ({pair_lean(tonnage)}) {truth_lean(boat)} {facts_lean(row)}"
+                    f" == {outcome_lean(expected)})" for _, cutoff, tonnage, boat, row, expected in vessels]
+    add("ship-law-article-20-tonnage-and-boat-exclusions",
+        f"(List.all {lean_list(vessel_terms, str)} id) = true", cases=(row[0] for row in vessels))
     prefix = f"""import JPVerify.ForeignMeasurementFee
 
 namespace {NAMESPACE}
