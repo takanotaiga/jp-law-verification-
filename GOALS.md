@@ -973,3 +973,5 @@ Lean 4で、指定と個別事務の移譲が必要であること、および�
 復元対応後のLeanビルドと3件のLeanテストに加え、公式資料からの再計算を含む36モジュール223テストが通過した。4並列で230.89秒で、GitHub CIも通過した。 [テスト](tests/test_october_2012_historical_cohort.py) · [GitHub CI](https://github.com/takanotaiga/jp-law-verification-/actions/runs/48218447016)
 
 医療法施行規則の改正原文について、平成26年9月25日付官報号外第211号の目次から、省令第108号が22頁に掲載されていることを確認した。目次の保存版は取得できたが、該当頁本文の保存版は確認できなかった。 [国立印刷局の官報目次の保存版](https://web.archive.org/web/20170611205052id_/http://kanpou.npb.go.jp:80/old/20140925/20140925g00211/20140925g002110000f.html)
+
+厚生労働省が公開した平成26年厚生労働省令第87号の条文PDFを取得した（SHA-256 `83c0c0de13b802e6a28cc1efaabb03471aba52496747411ed0de1b5865dc9ba7`）。第17条の指示は、医療法施行規則第9条の7、第14条、第24条第8号、第30条の32の2第1項第13号を対象とする。同省は第87号を改める第128号の条文も同じページに掲載している。第128号の間接改正と経過措置、第108号の本文を確認し、当時の第33条の6に対する検証結果を更新する。 [厚生労働省の公布条文](https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iyakuhin/dl/140825_3-1.pdf) · [後続の第128号](https://www.mhlw.go.jp/file/06-Seisakujouhou-11120000-Iyakushokuhinkyoku/0000066864.pdf)
