@@ -175,7 +175,9 @@ make history-backlog-audit
 
 拡張調査の項番号省略2,453引用を対象に時点指定照合を開始した。APIの時点指定範囲より前の44引用を、対象版を記録済みの9件、候補が索引より前の22件、未保存の候補を特定した13件に分けた。未保存候補10版をすべて版ID指定で取得し、独立XML監査で差異はなかった。全履歴台帳の未保存数は39,044版になった。`data/history-source-new-revisions-crossrefs.json` と各取得台帳を入力とする `make history-source-new-unqualified-scan` で再開できる。取得済みの時点指定本文は再利用する。 [対象母集団](evidence/history-source-new-revisions-audit.json) · [取得10版](evidence/history-source-new-unqualified-pre-api-bodies.json) · [独立XML監査](evidence/history-source-new-unqualified-pre-api-xml-audit.json) · [履歴台帳](evidence/history-coverage-after-new-unqualified-pre-api.json)
 
-時点指定APIでHTMLしか返らなかった照会は、`asof` と `response_format` の順を入れ替えた公式URLでも取得できるようにした。元の応答の拒否記録を保持し、代替経路のXMLにも同じ法令ID・版IDの検査を適用する。保存本文のハッシュと実際に取得したURLを監査し、一致を失ったキャッシュから証拠を作れないことを変異テストで検査した。 [取得と出典検査](jplaw/asof_probe.py) · [改変テスト](tests/test_pipeline.py)
+その22件のうち2件は2016年6月19日付の漁業法第14条第9項の2版にあり、会社法第2条第5号の公開会社を同項の世帯数の算定から除外する。漁業法の両版で同じ文言を確認し、会社法の定義は引用日の前後に保存された旧e-Gov本文、公布文、後年のXMLで一致した。`make history-company-public-company-audit` で公理依存ゼロの1証明と原文を再検査する。個別事案への適用は未検証。 [原文と保存日の照合](evidence/history-company-public-company.json)
+
+時点指定APIでHTMLしか返らなかった照会は、`asof` と `response_format` の順を入れ替えた公式URLでも取得できるようにした。拡張調査中の6照会で、元のURLが4回ずつHTMLを返した後に、順を入れ替えたURLから検査を通るXMLを取得した。保存本文のハッシュと実際に取得したURLを監査し、一致を失ったキャッシュから証拠を作れないことを変異テストで検査した。 [6照会とHTTP応答の記録](evidence/asof-alternate-transport-observations.json) · [取得と出典検査](jplaw/asof_probe.py) · [改変テスト](tests/test_pipeline.py)
 
 この取得で再試行後も404004だった番号利用法の1版について、2026年4月1日と5月21日の時点指定APIが返した別候補には、地方税法の5引用が指す第2条第5項が存在した。別候補を版ID指定で取得し、独立構造監査で差異はなかった。404だった版の本文は未確認。 [公式応答と5引用](evidence/history-source-individual-number-availability.json) · [別候補のXML監査](evidence/individual-number-date-selected-xml-audit.json)
 

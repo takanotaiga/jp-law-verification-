@@ -1,0 +1,306 @@
+{
+  "responses": [
+    {
+      "alternate_url": "https://laws.e-gov.go.jp/api/2/law_data/344AC0000000038?response_format=xml&asof=2017-06-02",
+      "date": "2017-06-02",
+      "edition": "344AC0000000038_20170602_429AC0000000045",
+      "law": "344AC0000000038",
+      "primary_receipt_sha256": "f89f16d37c0c72aa3c5fae83f5381f8a0464737feb94a3bd5ed506f82ae759a0",
+      "primary_rejections": {
+        "attempts": [
+          {
+            "attempt": 1,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 2,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 3,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 4,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          }
+        ],
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/344AC0000000038?asof=2017-06-02&response_format=xml"
+      },
+      "xml_bytes": 808162,
+      "xml_sha256": "8b08740a42b7fb835583acd9e4fc0d12c9fdb96505d001b7a67dcb97afc0091f"
+    },
+    {
+      "alternate_url": "https://laws.e-gov.go.jp/api/2/law_data/344AC0000000038?response_format=xml&asof=2019-04-01",
+      "date": "2019-04-01",
+      "edition": "344AC0000000038_20180713_430AC0000000072",
+      "law": "344AC0000000038",
+      "primary_receipt_sha256": "bf136bff77001970e0a72cdb583d6d5982d87c97a8ba8158c36c99036cf91c45",
+      "primary_rejections": {
+        "attempts": [
+          {
+            "attempt": 1,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 2,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 3,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 4,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          }
+        ],
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/344AC0000000038?asof=2019-04-01&response_format=xml"
+      },
+      "xml_bytes": 810759,
+      "xml_sha256": "34bd65c1e106a571de023adc5f2cc7cc629855967e7b7095a643dd81f0347ee8"
+    },
+    {
+      "alternate_url": "https://laws.e-gov.go.jp/api/2/law_data/344AC0000000038?response_format=xml&asof=2020-04-01",
+      "date": "2020-04-01",
+      "edition": "344AC0000000038_20200401_430AC0000000072",
+      "law": "344AC0000000038",
+      "primary_receipt_sha256": "7ff7fbb23bab594e251f1c5957e3e17b52b40e426942f678ea69beeb09378aef",
+      "primary_rejections": {
+        "attempts": [
+          {
+            "attempt": 1,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 2,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 3,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 4,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          }
+        ],
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/344AC0000000038?asof=2020-04-01&response_format=xml"
+      },
+      "xml_bytes": 814349,
+      "xml_sha256": "7921547bd8667bc4cc04250401aa43d1f2cb3ad6c2513f8d806cca6ed0fdb03e"
+    },
+    {
+      "alternate_url": "https://laws.e-gov.go.jp/api/2/law_data/431AC0000000004?response_format=xml&asof=2021-01-01",
+      "date": "2021-01-01",
+      "edition": "431AC0000000004_20210101_502AC0000000005",
+      "law": "431AC0000000004",
+      "primary_receipt_sha256": "2464053210ffcab21f37a6e52f6516f8ae0e38ae9f96b8ccdc2f6eb8f9fe2c2b",
+      "primary_rejections": {
+        "attempts": [
+          {
+            "attempt": 1,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 2,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 3,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 4,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          }
+        ],
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/431AC0000000004?asof=2021-01-01&response_format=xml"
+      },
+      "xml_bytes": 112426,
+      "xml_sha256": "a520a22b29f06e10e452c2bab417b3d03f870ddf4c5250b85da791d8824d7e4c"
+    },
+    {
+      "alternate_url": "https://laws.e-gov.go.jp/api/2/law_data/431AC0000000004?response_format=xml&asof=2022-04-01",
+      "date": "2022-04-01",
+      "edition": "431AC0000000004_20220401_504AC0000000001",
+      "law": "431AC0000000004",
+      "primary_receipt_sha256": "18751fc08dbe9e90b6e23dc58632c380c4c982589982d17e7f5fe7e758570b2b",
+      "primary_rejections": {
+        "attempts": [
+          {
+            "attempt": 1,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 2,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 3,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 4,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          }
+        ],
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/431AC0000000004?asof=2022-04-01&response_format=xml"
+      },
+      "xml_bytes": 120299,
+      "xml_sha256": "f9baf54bcfba7794ddd9ef996299aab17cfc6e2e1c86ea98e3460be2c3584edf"
+    },
+    {
+      "alternate_url": "https://laws.e-gov.go.jp/api/2/law_data/431AC0000000004?response_format=xml&asof=2024-01-01",
+      "date": "2024-01-01",
+      "edition": "431AC0000000004_20240101_505AC0000000001",
+      "law": "431AC0000000004",
+      "primary_receipt_sha256": "d7f690f13928ac827fb899bad256b7f5d02e8a99628be4ebd1a2c50e6c602a80",
+      "primary_rejections": {
+        "attempts": [
+          {
+            "attempt": 1,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 2,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 3,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          },
+          {
+            "attempt": 4,
+            "bytes": 34170,
+            "media_type": "text/html",
+            "sha256": "94c034233f798876c8b58d33665da2c71edae4b2d157166e33e543420fdb7f75",
+            "shape": "html-doctype",
+            "status": 200,
+            "validation_error": "DTD in API XML"
+          }
+        ],
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/431AC0000000004?asof=2024-01-01&response_format=xml"
+      },
+      "xml_bytes": 133673,
+      "xml_sha256": "cbcfc40e58cc0c43a27d6bc95d1a1fe9269f976e60731049237b874996bd16e7"
+    }
+  ],
+  "selection": "Date groups with a retained alternate-origin receipt at this measurement. This is an in-progress capture, not the final census.",
+  "source_scan_sha256": "ef6feb976854af99ad664c06e5852d15a72bbf0ebcb7ae6696d03c0b046cc5f4"
+}

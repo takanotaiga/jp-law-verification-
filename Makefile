@@ -30,7 +30,7 @@ ASOF ?= 2026-12-08
 .PHONY: history-source-priority-audit history-pre-repeal-coverage-audit history-retained-proof-check
 .PHONY: history-edition-corrections-audit history-source-third-priority-audit
 .PHONY: history-source-fourth-priority-audit quantum-item-range-audit civil-distribution-timing-audit
-.PHONY: history-source-exact-tail-audit history-company-electronic-notice-audit history-company-notice-delegation-audit
+.PHONY: history-source-exact-tail-audit history-company-electronic-notice-audit history-company-notice-delegation-audit history-company-public-company-audit
 .PHONY: retained-case-proof-check toll-road-opening-timing-audit civil-jurisdiction-table-audit appendix-row-audit ir-fee-cell-audit
 .PHONY: history-source-new-revisions-audit history-source-new-nonpresent-audit history-source-new-revisions-priority-audit addressed-opposition-pilot-audit
 .PHONY: history-source-new-unqualified-scan
@@ -54,6 +54,9 @@ retained-case-proof-check:
 	$(PYTHON) -m jplaw.retained_case_proof evidence/history-company-notice-delegation-certificates.json \
 		evidence/history-company-notice-delegation.json evidence/cases/CompanyElectronicNoticeDelegationCertificates.lean \
 		JPVerify.CompanyElectronicNoticeDelegation
+	$(PYTHON) -m jplaw.retained_case_proof evidence/history-company-public-company-certificates.json \
+		evidence/history-company-public-company.json evidence/cases/CompanyPublicCompanyHistoryCertificates.lean \
+		JPVerify.CompanyPublicCompanyHistory
 	$(PYTHON) -m jplaw.retained_case_proof evidence/toll-road-opening-timing.manifest.json \
 		evidence/toll-road-opening-timing.json evidence/cases/TollRoadOpeningTimingCertificates.lean \
 		JPVerify.TollRoadOpeningTimingCertificates
@@ -329,6 +332,9 @@ history-company-electronic-notice-audit:
 
 history-company-notice-delegation-audit: history-company-electronic-notice-audit
 	$(PYTHON) -m jplaw.history_company_notice_delegation --verify
+
+history-company-public-company-audit:
+	$(PYTHON) -m jplaw.history_company_public_company --verify
 
 civil-jurisdiction-table-audit: history-source-unqualified-census-audit
 	$(PYTHON) -m jplaw.civil_jurisdiction_table_publication --verify --output evidence/civil-jurisdiction-table-publication.json \

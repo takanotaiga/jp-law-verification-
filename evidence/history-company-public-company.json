@@ -1,0 +1,341 @@
+{
+  "catalogues": {
+    "324AC0000000267": {
+      "date_candidates": {
+        "date": "2016-06-19",
+        "excluded_or_unranked": [],
+        "latest_dated_candidates": [
+          "324AC0000000267_20160619_427AC1000000043",
+          "324AC0000000267_20160619_428AC0000000024"
+        ],
+        "legal_applicability": "unverified"
+      },
+      "sha256": "b78b23c3037607c9e72a347ac82c0677a5149f555abc3deee46d8c54678d5f3c",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/324AC0000000267?response_format=json"
+    },
+    "417AC0000000086": {
+      "date_candidates": {
+        "date": "2016-06-19",
+        "excluded_or_unranked": [
+          "417AC0000000086_20270401_508AC0000000064",
+          "417AC0000000086_20270722_508AC0000000064",
+          "417AC0000000086_20271205_507AC0000000057",
+          "417AC0000000086_20280613_505AC0000000053",
+          "417AC0000000086_20281223_508AC0000000046"
+        ],
+        "latest_dated_candidates": [],
+        "legal_applicability": "unverified"
+      },
+      "sha256": "ce8650a54e8e57b8d61f197c7a7adbea3beddfa4297139455fdf54dce3918d63",
+      "url": "https://laws.e-gov.go.jp/api/2/law_revisions/417AC0000000086?response_format=json"
+    }
+  },
+  "corpus_observation_sha256": "ef6feb976854af99ad664c06e5852d15a72bbf0ebcb7ae6696d03c0b046cc5f4",
+  "date": "2016-06-19",
+  "legal_applicability": "unverified",
+  "limits": [
+    "Both recorded Fishery Act editions preserve the same paragraph. A unique applicable edition for the whole statute is unverified.",
+    "The Company Act item is bracketed by matching archived displays, with no same-date target XML.",
+    "The exclusion is local to the printed household-counting clause. Fishery licence eligibility and particular facts are unverified."
+  ],
+  "published_exclusion": {
+    "after": "公開会社（会社法（平成十七年法律第八十六号）第二条第五号に規定する公開会社をいう。以下同じ。）でない",
+    "before": "定款に株式の譲渡につき取締役会の承認を要する旨の定めがある",
+    "directive": [
+      "CA16179",
+      "第十四条第九項中「定款に株式の譲渡につき取締役会の承認を要する旨の定めがある」を「公開会社（会社法（平成十七年法律第八十六号）第二条第五号に規定する公開会社をいう。以下同じ。）でない」に改める。"
+    ],
+    "heading": [
+      "CA16178",
+      "第三百五十七条　漁業法（昭和二十四年法律第二百六十七号）の一部を次のように改正する。"
+    ],
+    "role": "explicit-exclusion-in-household-counting-clause",
+    "source": {
+      "archive": "ndl/house-enactments/336a33c2c738f3df8b4b07d820b250fa52843c8f34fc162371597ca690a696b3.html",
+      "bytes": 4433233,
+      "page_title": "会社法の施行に伴う関係法律の整備等に関する法律",
+      "sha256": "1418e20943c72fe9b1965319cb980cdd7097466b7e50c0e1c6334ef59289382b",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm"
+    }
+  },
+  "source_editions": [
+    {
+      "item": {
+        "address": [
+          "9"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[10]/Paragraph[9]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[10]/Paragraph[9]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "第二項各号、第六項各号又は前項各号の規定により世帯の数を計算する場合において、当該漁業を営む者が法人であるときは、当該法人（株式会社にあつては、公開会社（会社法（平成十七年法律第八十六号）第二条第五号に規定する公開会社をいう。以下同じ。）でないものに限る。以下この項において同じ。）の組合員、社員若しくは株主又は当該法人の組合員、社員若しくは株主である法人の組合員、社員若しくは株主のうち当該漁業の漁業従事者である者の属する世帯の数により計算するものとする。"
+      },
+      "publication": {
+        "affected_article": "第八十七条",
+        "application": [
+          "DA00020",
+          "２　第三条の規定による改正後の漁業法（附則第四条及び第六条において「新漁業法」という。）の規定及び第四条の規定による改正後の農業委員会等に関する法律（附則第四条及び第六条において「新農業委員会等に関する法律」という。）の規定は、公示日以後に調製され、確定する選挙人名簿（以下この項において「新選挙人名簿」という。）を用いて行われる選挙について適用し、新選挙人名簿以外の選挙人名簿を用いて行われる選挙については、なお従前の例による。"
+        ],
+        "commencement": [
+          "DA00017",
+          "第一条　この法律は、公布の日から起算して一年を経過した日から施行する。ただし、附則第三条及び第十一条の規定は、公布の日から施行する。"
+        ],
+        "fishery_scope": [
+          [
+            "CA00010",
+            "第三条　漁業法（昭和二十四年法律第二百六十七号）の一部を次のように改正する。"
+          ],
+          [
+            "CA00011",
+            "第八十七条第一項中「左の各号の一」を「次の各号のいずれか」に改め、同項第一号中「二十年」を「年齢満十八年」に改める。"
+          ]
+        ],
+        "source": {
+          "archive": "ndl/house-enactments/d52500fffdb58c1c65b5e06d54c47c0586541ec8d09bb90ffc474f2f601a8ab8.html",
+          "bytes": 15625,
+          "page_title": "公職選挙法等の一部を改正する法律",
+          "sha256": "d524828889167a8067310a1b5d8d8300dfb05abc88ac94d8da6ae94e1fda601d",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18920150619043.htm"
+        }
+      },
+      "reference": {
+        "address": [
+          "2",
+          "",
+          "5"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[10]/Paragraph[9]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十七年法律第八十六号）第二条第五号",
+        "span": [
+          81,
+          100
+        ]
+      },
+      "source": {
+        "amendment": "平成二十七年法律第四十三号",
+        "archive": "api/historical-text/324AC0000000267_20160619_427AC1000000043.xml",
+        "date": "2016-06-19",
+        "law_number": "昭和二十四年法律第二百六十七号",
+        "revision": "324AC0000000267_20160619_427AC1000000043",
+        "sha256": "e9f99a7048c8dc5f97ed0b9463079206dca3143d78ab4b181c80d7b60f95d2a3",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/324AC0000000267_20160619_427AC1000000043?response_format=xml"
+      }
+    },
+    {
+      "item": {
+        "address": [
+          "9"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[10]/Paragraph[9]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[10]/Paragraph[9]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "第二項各号、第六項各号又は前項各号の規定により世帯の数を計算する場合において、当該漁業を営む者が法人であるときは、当該法人（株式会社にあつては、公開会社（会社法（平成十七年法律第八十六号）第二条第五号に規定する公開会社をいう。以下同じ。）でないものに限る。以下この項において同じ。）の組合員、社員若しくは株主又は当該法人の組合員、社員若しくは株主である法人の組合員、社員若しくは株主のうち当該漁業の漁業従事者である者の属する世帯の数により計算するものとする。"
+      },
+      "publication": {
+        "affected_article": "第九十四条",
+        "application": [
+          "DA00175",
+          "３　第二条の規定による改正後の国会議員の選挙等の執行経費の基準に関する法律の規定、第三条の規定による改正後の公職選挙法（以下この項及び次項において「新公職選挙法」という。）の規定（新公職選挙法第二十条第一項及び第二百六十九条の規定を除く。）、附則第四条の規定による改正後の地方自治法別表第一国会議員の選挙等の執行経費の基準に関する法律（昭和二十五年法律第百七十九号）の項の規定、附則第五条の規定による改正後の漁業法（昭和二十四年法律第二百六十七号）第九十四条の規定並びに附則第六条の規定による改正後の地方公共団体の議会の議員及び長の選挙に係る電磁的記録式投票機を用いて行う投票方法等の特例に関する法律（平成十三年法律第百四十七号）第三条第一項及び第八条の規定は、前条ただし書に規定する規定の施行の日（以下この条において「一部施行日」という。）の翌日以後初めてその期日を公示される衆議院議員の総選挙の期日の公示の日又は一部施行日の翌日以後初めてその期日を公示される参議院議員の通常選挙の期日の公示の日のうちいずれか早い日（以下この項及び第五項において「公示日」という。）以後その期日を公示され又は告示される選挙、最高裁判所裁判官国民審査又は日本国憲法第九十五条の規定による投票について適用し、公示日の前日までにその期日を公示され又は告示された選挙、最高裁判所裁判官国民審査又は日本国憲法第九十五条の規定による投票については、なお従前の例による。"
+        ],
+        "commencement": [
+          "DA00171",
+          "第一条　この法律は、公布の日から施行する。ただし、第二条及び第三条の規定並びに次条第三項から第五項まで並びに附則第四条から第七条まで及び第九条の規定は、公職選挙法等の一部を改正する法律（平成二十七年法律第四十三号）の施行の日から施行する。"
+        ],
+        "fishery_scope": [
+          [
+            "DA00186",
+            "第五条　漁業法の一部を次のように改正する。"
+          ],
+          [
+            "DA00187",
+            "第九十四条の表第三十四条第四項第六号の項の次に次のように加える。"
+          ],
+          [
+            null,
+            "第四十一条の二第五項"
+          ],
+          [
+            null,
+            "第四十五条第一項、第四十六条第一項から第三項まで"
+          ],
+          [
+            null,
+            "第四十五条第一項"
+          ],
+          [
+            null,
+            "及び第四十八条第二項"
+          ],
+          [
+            null,
+            "、第四十八条第二項及び漁業法第九十条第三項"
+          ],
+          [
+            null,
+            "第四十一条の二第六項（同条第七項の規定により読み替えて適用する場合を含む。）"
+          ],
+          [
+            null,
+            "前二条"
+          ],
+          [
+            "DA00189",
+            "前条"
+          ],
+          [
+            null,
+            "第九十四条の表第四十八条の二第二項の項中「第四十八条の二第二項」を「第四十八条の二第五項」に改め、同表第四十八条の二第三項の項中「第四十八条の二第三項」を「第四十八条の二第六項」に改める。"
+          ]
+        ],
+        "source": {
+          "archive": "ndl/house-enactments/6c408b5a5b976b7cc39607b8ceff425e278019b6ffc49763b7ed8cbebb1a5229.html",
+          "bytes": 178095,
+          "page_title": "国会議員の選挙等の執行経費の基準に関する法律及び公職選挙法の一部を改正する法律",
+          "sha256": "f0e808515f61bcdb337239025c6666b2b014cdfe4f8c79daff965fac8c8c499b",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19020160411024.htm"
+        }
+      },
+      "reference": {
+        "address": [
+          "2",
+          "",
+          "5"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[10]/Paragraph[9]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十七年法律第八十六号）第二条第五号",
+        "span": [
+          81,
+          100
+        ]
+      },
+      "source": {
+        "amendment": "平成二十八年法律第二十四号",
+        "archive": "api/historical-text/324AC0000000267_20160619_428AC0000000024.xml",
+        "date": "2016-06-19",
+        "law_number": "昭和二十四年法律第二百六十七号",
+        "revision": "324AC0000000267_20160619_428AC0000000024",
+        "sha256": "fa2dde025300d935d3893fd42ff9f9d88a2d3706fb18d474218d84d72f423fd5",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/324AC0000000267_20160619_428AC0000000024?response_format=xml"
+      }
+    }
+  ],
+  "status": "same-source-paragraph-and-bracketed-numbered-target",
+  "target": {
+    "captures": [
+      {
+        "date_jst": "2016-06-13",
+        "item": {
+          "address": [
+            "1",
+            "5"
+          ],
+          "anchors": [
+            "1000000000000000000000000000000000000000000000000200000000001000000005000000000"
+          ],
+          "label": "五",
+          "original": "公開会社　その発行する全部又は一部の株式の内容として譲渡による当該株式の取得について株式会社の承認を要する旨の定款の定めを設けていない株式会社をいう。",
+          "text": "公開会社　その発行する全部又は一部の株式の内容として譲渡による当該株式の取得について株式会社の承認を要する旨の定款の定めを設けていない株式会社をいう。"
+        },
+        "source": {
+          "archive": "api/legacy-egov/22b4c19dab894c54cbeb11591c4f8a5c503dbc1efe80fa8401cff1d9ef4113c6.html",
+          "bytes": 1774398,
+          "captured_utc": "2016-06-13T00:58:54+00:00",
+          "cdx_archive": "api/legacy-egov/7e150cf21bf647d72c2d05afe55eafd750581eb2712b3c752fcb474cdff4327a.json",
+          "cdx_record": {
+            "digest": "XACZIFDZ54DJU5B46EH35DJ2WHHSRKLU",
+            "length": "231704",
+            "mimetype": "text/html",
+            "original": "http://law.e-gov.go.jp:80/htmldata/H17/H17HO086.html",
+            "statuscode": "200",
+            "timestamp": "20160613005854",
+            "urlkey": "jp,go,e-gov,law)/htmldata/h17/h17ho086.html"
+          },
+          "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH17%2FH17HO086.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20160613&to=20160620",
+          "sha256": "22b4c19dab894c54cbeb11591c4f8a5c503dbc1efe80fa8401cff1d9ef4113c6",
+          "timestamp": "20160613005854",
+          "url": "https://web.archive.org/web/20160613005854id_/http://law.e-gov.go.jp:80/htmldata/H17/H17HO086.html"
+        }
+      },
+      {
+        "date_jst": "2016-06-20",
+        "item": {
+          "address": [
+            "1",
+            "5"
+          ],
+          "anchors": [
+            "1000000000000000000000000000000000000000000000000200000000001000000005000000000"
+          ],
+          "label": "五",
+          "original": "公開会社　その発行する全部又は一部の株式の内容として譲渡による当該株式の取得について株式会社の承認を要する旨の定款の定めを設けていない株式会社をいう。",
+          "text": "公開会社　その発行する全部又は一部の株式の内容として譲渡による当該株式の取得について株式会社の承認を要する旨の定款の定めを設けていない株式会社をいう。"
+        },
+        "source": {
+          "archive": "api/legacy-egov/22b4c19dab894c54cbeb11591c4f8a5c503dbc1efe80fa8401cff1d9ef4113c6.html",
+          "bytes": 1774398,
+          "captured_utc": "2016-06-20T12:53:04+00:00",
+          "cdx_archive": "api/legacy-egov/7e150cf21bf647d72c2d05afe55eafd750581eb2712b3c752fcb474cdff4327a.json",
+          "cdx_record": {
+            "digest": "XACZIFDZ54DJU5B46EH35DJ2WHHSRKLU",
+            "length": "231699",
+            "mimetype": "text/html",
+            "original": "http://law.e-gov.go.jp:80/htmldata/H17/H17HO086.html",
+            "statuscode": "200",
+            "timestamp": "20160620125304",
+            "urlkey": "jp,go,e-gov,law)/htmldata/h17/h17ho086.html"
+          },
+          "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH17%2FH17HO086.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20160613&to=20160620",
+          "sha256": "22b4c19dab894c54cbeb11591c4f8a5c503dbc1efe80fa8401cff1d9ef4113c6",
+          "timestamp": "20160620125304",
+          "url": "https://web.archive.org/web/20160620125304id_/http://law.e-gov.go.jp:80/htmldata/H17/H17HO086.html"
+        }
+      }
+    ],
+    "definition": "公開会社　その発行する全部又は一部の株式の内容として譲渡による当該株式の取得について株式会社の承認を要する旨の定款の定めを設けていない株式会社をいう。",
+    "historical_date_api": {
+      "archive": "api/asof-text/417AC0000000086/2016-06-19.company-history-rejection.xml",
+      "date": "2016-06-19",
+      "raw": "<ErrorInfo><code>400044</code><message>法令の時点（asof）には2017-04-01以降を指定してください。</message></ErrorInfo>",
+      "sha256": "e5425e1395f3a362aebfff0390b1e8cb7b396b2b3090f6cbaf5b6ec6c46c377d",
+      "status": 400,
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/417AC0000000086?asof=2016-06-19&response_format=xml"
+    },
+    "later_comparison": {
+      "item": {
+        "address": [
+          "1",
+          "5"
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[7]",
+        "sentences": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[7]/ItemSentence[1]/Column[1]/Sentence[1]",
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[7]/ItemSentence[1]/Column[2]/Sentence[1]"
+        ],
+        "text": "公開会社　その発行する全部又は一部の株式の内容として譲渡による当該株式の取得について株式会社の承認を要する旨の定款の定めを設けていない株式会社をいう。"
+      },
+      "source": {
+        "amendment": "平成二十八年法律第六十二号",
+        "archive": "api/historical-text/417AC0000000086_20170401_428AC0000000062.xml",
+        "date": "2017-04-01",
+        "law_number": "平成十七年法律第八十六号",
+        "revision": "417AC0000000086_20170401_428AC0000000062",
+        "sha256": "1098fa7fe34d2f4eec5756c09a22566f66577c2a1b0341ca5821197eabc1e54e",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/417AC0000000086_20170401_428AC0000000062?response_format=xml"
+      }
+    },
+    "original": {
+      "item": [
+        "CA00013",
+        "五　公開会社　その発行する全部又は一部の株式の内容として譲渡による当該株式の取得について株式会社の承認を要する旨の定款の定めを設けていない株式会社をいう。"
+      ],
+      "source": {
+        "archive": "ndl/house-enactments/d96003bfbd58c5369e014640682b1f8474e5cbdfec316f04d6822792624bf2a6.html",
+        "bytes": 1030861,
+        "page_title": "会社法",
+        "sha256": "5fba8e8c89efbd5d31dc3813566566d1a5fbb22fcd46be5b1c1b0c52f5254f94",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726086.htm"
+      }
+    }
+  }
+}
