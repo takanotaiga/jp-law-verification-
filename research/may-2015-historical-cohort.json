@@ -1,4 +1,85 @@
 {
+  "closures": {
+    "agricultural_capture": {
+      "sha256": "2b3126769058c66e5f4e0873da52711ee9e2d99d43165d763f96d453ec9d3b92",
+      "timestamp": "20160613114634"
+    },
+    "publications": {
+      "平成25年法律第45号": {
+        "calendar": {
+          "end": "DB01503",
+          "sha256": "0f52fdb08c10ebaa329520a1286c14afbb82d098dac4fdcf74eba8cd08f81a03",
+          "start": "DA01499"
+        },
+        "house": {
+          "ndl_id": "0000129750",
+          "sha256": "0b90de244b891a90bf4f93d4ea95f30e6b7fe0f7b0abc9d942337fdeb6c6e862",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18320130619045.htm"
+        },
+        "norinchukin": {
+          "end": "CB01439",
+          "sha256": "12025f624648f4db596edab2c991323cac1a2555b0fe8a0ba9258c3b674802c0",
+          "start": "CA01405"
+        }
+      },
+      "平成27年法律第63号": {
+        "agriculture": {
+          "end": "CB00472",
+          "sha256": "1f19de7cb6e0dc0cad8327e8a2331be494e9b694becd37da1731a3072a400322",
+          "start": "CA00003"
+        },
+        "calendar": {
+          "end": "DB00823",
+          "sha256": "ebad0892cb3a134a01466c9d2c67ef006d48a0b529679acfcb9ee615784302ee",
+          "start": "DA00819"
+        },
+        "civil_relay": {
+          "end": "DB01302",
+          "sha256": "f50fa2b03c4bf58e03e71fa1b71731cbb2c408dcb4f19dcd351985ec211de74b",
+          "start": "DA01286"
+        },
+        "house": {
+          "ndl_id": "0000136778",
+          "sha256": "0229757ba1de6eaa44267b46909396ba05eab655128c6e187367ffb1a6e10976",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18920150904063.htm"
+        },
+        "medical_relay": {
+          "end": "DB01311",
+          "sha256": "952a91bf2f90993a113b71a5af2b3ff1c4140eb83c3adf615fa5781f90488dc2",
+          "start": "DA01303"
+        }
+      },
+      "平成27年法律第74号": {
+        "house": {
+          "ndl_id": "0000136931",
+          "sha256": "61910735bcaf567717c66ca06a19023ac7e0d99f34dcb083ab976f556ce93414",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18920150928074.htm"
+        }
+      },
+      "平成28年法律第62号": {
+        "agriculture": {
+          "end": "CB00066",
+          "sha256": "cecade2999e0e62770307895d5a22644c88885899782b9dbe471fec1364d177e",
+          "start": "CA00063"
+        },
+        "calendar": {
+          "end": "DB00415",
+          "sha256": "d927e9df488a4d6cc1d2573373e6450337e56d7a4abe97ab4cd699d5e91bd3be",
+          "start": "DA00414"
+        },
+        "house": {
+          "ndl_id": "0000139711",
+          "sha256": "558cd64cfdab2d8b0ed518f7469a36b4a051f1cf8a9cb45e975425830c0c3ca5",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19020160603062.htm"
+        },
+        "norinchukin": {
+          "end": "CB00168",
+          "sha256": "ca76469b53d34ffd902e5a1013310a00c3c81e6c6a96eb10821f34c9234286eb",
+          "start": "CA00148"
+        }
+      }
+    }
+  },
   "commercial_intermediary": {
     "anchors": [
       "CA00070",

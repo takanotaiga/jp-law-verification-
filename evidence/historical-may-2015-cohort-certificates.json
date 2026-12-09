@@ -1,6 +1,114 @@
 {
   "bindings": {
-    "08a84e3497fe4ea233316a86ed3bc0c95648c6ef3ad235c3e9c6e3215163a6a5": {
+    "086614caabc8adeb5e9a091bd3ca928b64fea3df96adc3a5e7d20687bca32ceb": {
+      "citation": {
+        "address": [
+          "10",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "322AC0000000132"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[8]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十二年法律第百三十二号）第十条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          8,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "enacted-commencement-window-at-citation",
+      "law": "322AC0000000132",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
+    },
+    "0f8d80335675f77c058c39a52d2321a3c9e04fb26d1a2a4c52139feec7f70b18": {
+      "citation": {
+        "address": [
+          "10",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "322AC0000000132"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[8]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十二年法律第百三十二号）第十条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          8,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "whole-article-provenance-and-scope",
+      "law": "322AC0000000132",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
+    },
+    "11dfd9f1a6b1687394709c5bb25a18483b37786f0c4387cb414a7db57ab491c4": {
+      "citation": {
+        "address": [
+          "6",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "327AC0000000187"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十七年法律第百八十七号）第六条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          8,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "enacted-commencement-window-at-citation",
+      "law": "327AC0000000187",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
+    },
+    "151819c4ef4e9de34f7cfd14470c271cde211f6b76ab13d3a3ca3b02bad8816e": {
+      "citation": {
+        "address": [
+          "6",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "327AC0000000187"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十七年法律第百八十七号）第六条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          8,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "whole-article-provenance-and-scope",
+      "law": "327AC0000000187",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
+    },
+    "1977b8d8df89efbb7aafe69a820393cafd939bcb200e30a439f9e71850c771d0": {
       "citation": {
         "address": [
           "9_8",
@@ -25,36 +133,90 @@
       },
       "kind": "enacted-commencement-window-at-citation",
       "law": "324AC0000000181",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
     },
-    "13d76dc76b1fe2c09987a19dec59e0c95678a58309c153505857b53c3b76ca10": {
+    "19b22e7a3dbaa842035311ca45a65dc2f0c1c133cad274284eb8b3a6a688972b": {
       "citation": {
         "address": [
-          "97",
+          "21",
           "",
           ""
         ],
         "asof": "2015-05-01",
         "law_candidates": [
-          "407AC0000000105"
+          "419AC0000000074"
         ],
         "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
-        "quote": "平成七年法律第百五号）第九十七条",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成十九年法律第七十四号）第二十一条",
         "revision": "138AC0000000052_20150501_426AC0000000091",
         "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
         "span": [
-          5,
+          14,
+          32
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "whole-article-provenance-and-scope",
+      "law": "419AC0000000074",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
+    },
+    "1acb718e5844c43f503c3318c692472729be8f537dfe0bc4601926ef2e5bdeb1": {
+      "citation": {
+        "address": [
+          "53",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "326AC1000000238"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十六年法律第二百三十八号）第五十三条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          6,
+          27
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "enacted-commencement-window-at-citation",
+      "law": "326AC1000000238",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
+    },
+    "24e53d4a63a5e951035ac587dbd4fa89043de9c905c5a0fd290846b1546b2cc3": {
+      "citation": {
+        "address": [
+          "10",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "356AC0000000059"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和五十六年法律第五十九号）第十条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          4,
           21
         ],
         "status": "edition-unavailable",
         "targets": []
       },
       "kind": "enacted-commencement-window-at-citation",
-      "law": "407AC0000000105",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
+      "law": "356AC0000000059",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
     },
-    "1a09570689cb827e4ca8879f2856ce52cff909afe03690a438b5082971fa4709": {
+    "2a38e816ec187aab691f14b17ff6e612f3927ff15a94c37c5f052bb066542143": {
       "citation": {
         "address": [
           "97",
@@ -79,9 +241,9 @@
       },
       "kind": "insurance-intermediary-平成26年法律第45号-3",
       "law": "407AC0000000105",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
     },
-    "2147aadd04987443fce90920f557f2cf31442575b5be7686f28bac9cd4ed3a36": {
+    "44bd836bd85a8fc00bccee4febf423eb83d7ad70c92b47a3f30a9c26c2236c4e": {
       "citation": {
         "address": [
           "3",
@@ -104,24 +266,51 @@
         "status": "edition-unavailable",
         "targets": []
       },
-      "kind": "whole-article-provenance-and-scope",
+      "kind": "enacted-commencement-window-at-citation",
       "law": "416AC0000000154",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
     },
-    "23f8cd9f337acdf20eca3383d7e8655e3ab6eb462eaa556e649bce303e3e9125": {
+    "4c5438c5ed4b52c23b5f9e672bc812b00852c654391c708b623f9dc559a665f6": {
       "citation": {
         "address": [
-          "6",
+          "515",
           "",
           ""
         ],
         "asof": "2015-05-01",
         "law_candidates": [
-          "327AC0000000187"
+          "132AC0000000048"
         ],
         "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
-        "quote": "昭和二十七年法律第百八十七号）第六条",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治三十二年法律第四十八号）第五百十五条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          67,
+          87
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "whole-article-provenance-and-scope",
+      "law": "132AC0000000048",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
+    },
+    "60800e542d6b86440711c73e265a474c6d25b6675fb0d2326cbd8efe177ba935": {
+      "citation": {
+        "address": [
+          "54",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "413AC0000000093"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成十三年法律第九十三号）第五十四条",
         "revision": "138AC0000000052_20150501_426AC0000000091",
         "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
         "span": [
@@ -131,65 +320,65 @@
         "status": "edition-unavailable",
         "targets": []
       },
-      "kind": "whole-article-provenance-and-scope",
-      "law": "327AC0000000187",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
+      "kind": "enacted-commencement-window-at-citation",
+      "law": "413AC0000000093",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
     },
-    "2e2c41c224aeccb660e647cb99883f6254fce7d797ead8eb172ef2b44ddb0db7": {
+    "6699465316ea6ad8523a7385b3176fb646aaa0235f607323c5d3e0ca538fb820": {
       "citation": {
         "address": [
-          "58_2",
+          "515",
           "",
           ""
         ],
         "asof": "2015-05-01",
         "law_candidates": [
-          "328AC0100000227"
+          "132AC0000000048"
         ],
         "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[7]/ItemSentence[1]/Sentence[1]",
-        "quote": "昭和二十八年法律第二百二十七号）第五十八条の二",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治三十二年法律第四十八号）第五百十五条",
         "revision": "138AC0000000052_20150501_426AC0000000091",
         "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
         "span": [
-          6,
-          29
+          67,
+          87
         ],
         "status": "edition-unavailable",
         "targets": []
       },
-      "kind": "whole-article-provenance-and-scope",
-      "law": "328AC0100000227",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
+      "kind": "enacted-commencement-window-at-citation",
+      "law": "132AC0000000048",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
     },
-    "2e4b201a7f85d139499fcdd680130a2fae0c18c835a042da07ee890afac84232": {
+    "67e282db3f6069d605b9a8e4ebe44a5fa9b32d330b74bb960475395e76cf4797": {
       "citation": {
         "address": [
-          "9_8",
+          "21",
           "",
           ""
         ],
         "asof": "2015-05-01",
         "law_candidates": [
-          "324AC0000000181"
+          "419AC0000000074"
         ],
         "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
-        "quote": "昭和二十四年法律第百八十一号）第九条の八",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成十九年法律第七十四号）第二十一条",
         "revision": "138AC0000000052_20150501_426AC0000000091",
         "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
         "span": [
-          11,
-          31
+          14,
+          32
         ],
         "status": "edition-unavailable",
         "targets": []
       },
-      "kind": "whole-article-provenance-and-scope",
-      "law": "324AC0000000181",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
+      "kind": "enacted-commencement-window-at-citation",
+      "law": "419AC0000000074",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
     },
-    "30d67aa8afe955f66173c70b16ecee681b6f2cc0990ab1b234126df831ad1d42": {
+    "75015c5e8b41f95ab5a3afbc578e2253e9e68150e164675e1f4348b35c31c796": {
       "citation": {
         "address": [
           "97",
@@ -214,36 +403,90 @@
       },
       "kind": "insurance-intermediary-平成26年法律第91号-54",
       "law": "407AC0000000105",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
     },
-    "32c09040e62128106ae377d32176936ddebfdc740be7509129b2886f86f1a629": {
+    "8c47ed438d5f6093dc86488ba456f10cfcf8e4ca010a015a2a7398c0dd56546b": {
       "citation": {
         "address": [
-          "3",
+          "58_2",
           "",
           ""
         ],
         "asof": "2015-05-01",
         "law_candidates": [
-          "416AC0000000154"
+          "328AC0100000227"
         ],
         "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
-        "quote": "平成十六年法律第百五十四号）第三条",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[7]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十八年法律第二百二十七号）第五十八条の二",
         "revision": "138AC0000000052_20150501_426AC0000000091",
         "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
         "span": [
-          103,
-          120
+          6,
+          29
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "whole-article-provenance-and-scope",
+      "law": "328AC0100000227",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
+    },
+    "8d5a810c826b336833984d2341606875c06c833e097c13f3c36ada04587f8434": {
+      "citation": {
+        "address": [
+          "97",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "407AC0000000105"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成七年法律第百五号）第九十七条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          5,
+          21
         ],
         "status": "edition-unavailable",
         "targets": []
       },
       "kind": "enacted-commencement-window-at-citation",
-      "law": "416AC0000000154",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
+      "law": "407AC0000000105",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
     },
-    "35fde6ce639f7cde49c2de4c8546d2dcc007e13cc1c3fcf37ced8a98fe3d685f": {
+    "9ab5f13e8a518e478cf464b2096253772db3091b17014733df384ac7db2a7816": {
+      "citation": {
+        "address": [
+          "10",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "356AC0000000059"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和五十六年法律第五十九号）第十条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          4,
+          21
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "whole-article-provenance-and-scope",
+      "law": "356AC0000000059",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
+    },
+    "a359f9f3c5ff9d3e2ce78fdfe7c8b747e9a19b195f45daa37ed5dbc8a98ab4db": {
       "citation": {
         "address": [
           "58_2",
@@ -268,171 +511,36 @@
       },
       "kind": "enacted-commencement-window-at-citation",
       "law": "328AC0100000227",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
     },
-    "361788f98dd3a199819e4514aa2198b50f244fd5af2047e2421ad155becafd6d": {
+    "b50feb743a8eed94a945abbf3fb1e32d14a120c02fee74c44766016eaa6e4b87": {
       "citation": {
         "address": [
-          "21",
+          "97",
           "",
           ""
         ],
         "asof": "2015-05-01",
         "law_candidates": [
-          "419AC0000000074"
+          "407AC0000000105"
         ],
         "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
-        "quote": "平成十九年法律第七十四号）第二十一条",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成七年法律第百五号）第九十七条",
         "revision": "138AC0000000052_20150501_426AC0000000091",
         "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
         "span": [
-          14,
-          32
-        ],
-        "status": "edition-unavailable",
-        "targets": []
-      },
-      "kind": "observed-numbered-text-differences",
-      "law": "419AC0000000074",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
-    },
-    "425faafc120ea13674ca320ee65ba72984f5a5e0ad738bf12ffdcf3608d2ce96": {
-      "citation": {
-        "address": [
-          "10",
-          "",
-          ""
-        ],
-        "asof": "2015-05-01",
-        "law_candidates": [
-          "356AC0000000059"
-        ],
-        "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
-        "quote": "昭和五十六年法律第五十九号）第十条",
-        "revision": "138AC0000000052_20150501_426AC0000000091",
-        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
-        "span": [
-          4,
-          21
-        ],
-        "status": "edition-unavailable",
-        "targets": []
-      },
-      "kind": "enacted-commencement-window-at-citation",
-      "law": "356AC0000000059",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
-    },
-    "427fe7230478997fe324cc77fdde870e78f437bdcd84a42db1f9f92969f1b100": {
-      "citation": {
-        "address": [
-          "515",
-          "",
-          ""
-        ],
-        "asof": "2015-05-01",
-        "law_candidates": [
-          "132AC0000000048"
-        ],
-        "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
-        "quote": "明治三十二年法律第四十八号）第五百十五条",
-        "revision": "138AC0000000052_20150501_426AC0000000091",
-        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
-        "span": [
-          67,
-          87
-        ],
-        "status": "edition-unavailable",
-        "targets": []
-      },
-      "kind": "whole-article-provenance-and-scope",
-      "law": "132AC0000000048",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
-    },
-    "48365bd8945eed5abac43da8877f7431077a6ac5276ce7044d280f0ee9b4920c": {
-      "citation": {
-        "address": [
-          "54",
-          "",
-          ""
-        ],
-        "asof": "2015-05-01",
-        "law_candidates": [
-          "413AC0000000093"
-        ],
-        "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
-        "quote": "平成十三年法律第九十三号）第五十四条",
-        "revision": "138AC0000000052_20150501_426AC0000000091",
-        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
-        "span": [
-          8,
-          26
-        ],
-        "status": "edition-unavailable",
-        "targets": []
-      },
-      "kind": "enacted-commencement-window-at-citation",
-      "law": "413AC0000000093",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
-    },
-    "6944880f8892c6e7caf941bc195a428cf59efe04bffcee42d18844a0373493ee": {
-      "citation": {
-        "address": [
-          "10",
-          "",
-          ""
-        ],
-        "asof": "2015-05-01",
-        "law_candidates": [
-          "356AC0000000059"
-        ],
-        "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
-        "quote": "昭和五十六年法律第五十九号）第十条",
-        "revision": "138AC0000000052_20150501_426AC0000000091",
-        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
-        "span": [
-          4,
+          5,
           21
         ],
         "status": "edition-unavailable",
         "targets": []
       },
       "kind": "whole-article-provenance-and-scope",
-      "law": "356AC0000000059",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
+      "law": "407AC0000000105",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
     },
-    "6ce687fbed550b4b502b36946db4eb2aeb4ea8acddd51d9a936b2e12b0f7ff82": {
-      "citation": {
-        "address": [
-          "515",
-          "",
-          ""
-        ],
-        "asof": "2015-05-01",
-        "law_candidates": [
-          "132AC0000000048"
-        ],
-        "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
-        "quote": "明治三十二年法律第四十八号）第五百十五条",
-        "revision": "138AC0000000052_20150501_426AC0000000091",
-        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
-        "span": [
-          67,
-          87
-        ],
-        "status": "edition-unavailable",
-        "targets": []
-      },
-      "kind": "commercial-intermediary-scope",
-      "law": "132AC0000000048",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
-    },
-    "7d745bb3f475806046405285fbd4aca770441d87b164b08ff48a47a23f230b8d": {
+    "cd3bf511aa4ae71df5960af5214c499b46ae6382b61c24a43a4504fc483cabe0": {
       "citation": {
         "address": [
           "97",
@@ -457,9 +565,63 @@
       },
       "kind": "insurance-intermediary-平成26年法律第45号-2",
       "law": "407AC0000000105",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
     },
-    "88bc159a16b81be4570e182bd50b8c0f005d9bfe7e4bb716e100db8e5fc668bf": {
+    "dbdbbccc6976ff50c508780e16be41b43e8f72039a8b78a87869619d13b6ac58": {
+      "citation": {
+        "address": [
+          "53",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "326AC1000000238"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十六年法律第二百三十八号）第五十三条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          6,
+          27
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "whole-article-provenance-and-scope",
+      "law": "326AC1000000238",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
+    },
+    "e04ed949bfe22968725601a734dc2cb0e93f4731a5207c2e1a9e76b13522cf2d": {
+      "citation": {
+        "address": [
+          "9_8",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "324AC0000000181"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十四年法律第百八十一号）第九条の八",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          11,
+          31
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "whole-article-provenance-and-scope",
+      "law": "324AC0000000181",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
+    },
+    "e36d2a33fc396f00981ba3393abc6a84ce72c2b5200a580a9fd89c660b1dcb99": {
       "citation": {
         "address": [
           "515",
@@ -482,200 +644,38 @@
         "status": "edition-unavailable",
         "targets": []
       },
-      "kind": "enacted-commencement-window-at-citation",
+      "kind": "commercial-intermediary-scope",
       "law": "132AC0000000048",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
     },
-    "a151f75e4d4a3025d0f108087bbec2f6fb97f4fe39ea5663e6cfa49ee34ab275": {
+    "e5ad5631c40db7743f5dc783128968b40b943b33ca1ecc88a10e0d66ade45731": {
       "citation": {
         "address": [
-          "6",
+          "3",
           "",
           ""
         ],
         "asof": "2015-05-01",
         "law_candidates": [
-          "327AC0000000187"
+          "416AC0000000154"
         ],
         "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
-        "quote": "昭和二十七年法律第百八十七号）第六条",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十六年法律第百五十四号）第三条",
         "revision": "138AC0000000052_20150501_426AC0000000091",
         "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
         "span": [
-          8,
-          26
-        ],
-        "status": "edition-unavailable",
-        "targets": []
-      },
-      "kind": "enacted-commencement-window-at-citation",
-      "law": "327AC0000000187",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
-    },
-    "a826a91d4b18c9ba538540df071a0d1a1e43f12181f6375b29a0cb0a565e0091": {
-      "citation": {
-        "address": [
-          "21",
-          "",
-          ""
-        ],
-        "asof": "2015-05-01",
-        "law_candidates": [
-          "419AC0000000074"
-        ],
-        "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
-        "quote": "平成十九年法律第七十四号）第二十一条",
-        "revision": "138AC0000000052_20150501_426AC0000000091",
-        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
-        "span": [
-          14,
-          32
-        ],
-        "status": "edition-unavailable",
-        "targets": []
-      },
-      "kind": "enacted-commencement-window-at-citation",
-      "law": "419AC0000000074",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
-    },
-    "ad6f76e19e4006b4159379cb09f75c149c2853a1035bb69b54554da65ff14148": {
-      "citation": {
-        "address": [
-          "97",
-          "",
-          ""
-        ],
-        "asof": "2015-05-01",
-        "law_candidates": [
-          "407AC0000000105"
-        ],
-        "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
-        "quote": "平成七年法律第百五号）第九十七条",
-        "revision": "138AC0000000052_20150501_426AC0000000091",
-        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
-        "span": [
-          5,
-          21
+          103,
+          120
         ],
         "status": "edition-unavailable",
         "targets": []
       },
       "kind": "whole-article-provenance-and-scope",
-      "law": "407AC0000000105",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
+      "law": "416AC0000000154",
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
     },
-    "b17864e191e0f0afa12db0450ec34466d3455f3d83fa0653e1692f1db8fcb1ae": {
-      "citation": {
-        "address": [
-          "10",
-          "",
-          ""
-        ],
-        "asof": "2015-05-01",
-        "law_candidates": [
-          "322AC0000000132"
-        ],
-        "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[8]/ItemSentence[1]/Sentence[1]",
-        "quote": "昭和二十二年法律第百三十二号）第十条",
-        "revision": "138AC0000000052_20150501_426AC0000000091",
-        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
-        "span": [
-          8,
-          26
-        ],
-        "status": "edition-unavailable",
-        "targets": []
-      },
-      "kind": "enacted-commencement-window-at-citation",
-      "law": "322AC0000000132",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
-    },
-    "caa54a121c9a72c22d15724515ecf7cdd6a18b442f2285bafeaca552ffd035e5": {
-      "citation": {
-        "address": [
-          "10",
-          "",
-          ""
-        ],
-        "asof": "2015-05-01",
-        "law_candidates": [
-          "322AC0000000132"
-        ],
-        "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[8]/ItemSentence[1]/Sentence[1]",
-        "quote": "昭和二十二年法律第百三十二号）第十条",
-        "revision": "138AC0000000052_20150501_426AC0000000091",
-        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
-        "span": [
-          8,
-          26
-        ],
-        "status": "edition-unavailable",
-        "targets": []
-      },
-      "kind": "observed-numbered-text-differences",
-      "law": "322AC0000000132",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
-    },
-    "dba33f72c7c4a57df7e90cd4fa18476f667c7901e850e10350c41babed04838a": {
-      "citation": {
-        "address": [
-          "53",
-          "",
-          ""
-        ],
-        "asof": "2015-05-01",
-        "law_candidates": [
-          "326AC1000000238"
-        ],
-        "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
-        "quote": "昭和二十六年法律第二百三十八号）第五十三条",
-        "revision": "138AC0000000052_20150501_426AC0000000091",
-        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
-        "span": [
-          6,
-          27
-        ],
-        "status": "edition-unavailable",
-        "targets": []
-      },
-      "kind": "enacted-commencement-window-at-citation",
-      "law": "326AC1000000238",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
-    },
-    "e7eee999db47bd0bb8f312a693a6bdc8a4f72eb3034e455bb242e595d4ef5bb9": {
-      "citation": {
-        "address": [
-          "53",
-          "",
-          ""
-        ],
-        "asof": "2015-05-01",
-        "law_candidates": [
-          "326AC1000000238"
-        ],
-        "legal_applicability": "unverified",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
-        "quote": "昭和二十六年法律第二百三十八号）第五十三条",
-        "revision": "138AC0000000052_20150501_426AC0000000091",
-        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
-        "span": [
-          6,
-          27
-        ],
-        "status": "edition-unavailable",
-        "targets": []
-      },
-      "kind": "whole-article-provenance-and-scope",
-      "law": "326AC1000000238",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
-    },
-    "f7d071305783c417092e88b1baaaa6c1a15f63c20acd039ab30221144a99be93": {
+    "ff2bc789b897e0f5e00de679847b1d90bf226aed49af0b9f3fead7f54828f5dc": {
       "citation": {
         "address": [
           "54",
@@ -698,17 +698,18 @@
         "status": "edition-unavailable",
         "targets": []
       },
-      "kind": "observed-numbered-text-differences",
+      "kind": "whole-article-provenance-and-scope",
       "law": "413AC0000000093",
-      "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
+      "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
     }
   },
   "kernel_inputs": {
     "JPVerify/ArticleTextHistory.lean": "a793b6f9981cc40df365d8dc385931f2d706bd71f9c98e739a5fdd70236e6601",
     "JPVerify/CommencementSchedule.lean": "715f2dc6c5ad103c4b3614483a4cff679b1516712a182a875d70005fee7a59d1",
+    "JPVerify/NumberedReference.lean": "39bcea54c72d3042bb9e2723f32481c1d91783b0d86a790adf3f32320964575d",
     "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
   },
-  "lean_sha256": "1e6c2e19f308f581fa909801e7079704a614a27a6da8c496be4e122ff39145f6",
+  "lean_sha256": "8eeaec4e42197efd89c87c724e9cfa716051cd71ea76ca25c75caa1dba1965cb",
   "namespace": "JPVerify.May2015HistoricalCohortCertificates",
-  "report_sha256": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba"
+  "report_sha256": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de"
 }

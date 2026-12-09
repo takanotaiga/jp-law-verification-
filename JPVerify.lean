@@ -2,6 +2,7 @@ import JPVerify.Core
 import JPVerify.CivilTransition
 import JPVerify.CivilExecutionTransition
 import JPVerify.RegistrationCommission
+import JPVerify.NumberedReference
 import JPVerify.HistoricalCitation
 import JPVerify.HistoricalItem
 import JPVerify.HistoricalAvailability

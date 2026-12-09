@@ -18,6 +18,7 @@ from .legacy_citation_comparison import JAPAN, capture_window
 from .legacy_egov import capture_time, captures
 from .legacy_location import project, statute_path
 from .local_government_definition import note_clauses
+from .may_2015_followup import FINANCIAL, NORINCHUKIN, publications as closure_publications, resolve
 from .ndl_history import law_number_key, lookup
 from .numbered_article import archive_article, xml_article
 from .prove import check, lean_list, lean_string
@@ -280,6 +281,7 @@ def evaluate(root, ndl, legacy, base, spec, *, offline):
             chosen.keys() != comparisons.keys() or chosen.keys() != spec["comparison"].keys()):
         raise ValueError("The cohort recipe must account for every citation on the selected date")
     sources = merged_publications(root, base["amendments"], spec["extra_publications"], offline=offline)
+    closure_sources = closure_publications(root, spec["closures"], offline=offline)
     _, citation_xml = xml_record(root, spec["source"], offline=offline)
     citations = [cite for _, cite in chosen.values()]
     if any((c["revision"], c["source_sha256"]) != (citation_xml["revision"], citation_xml["sha256"]) for c in citations):
@@ -298,12 +300,23 @@ def evaluate(root, ndl, legacy, base, spec, *, offline):
         left, right = (captured[k]["units"] for k in ("before", "after"))
         differences = {"archival": compared(left, right), "later_xml": compared(right, compared_article)}
         amendments = inspect_amendments(root, law, authority, cite, captured, sources, spec, offline=offline)
+        closure = resolve(root, law, authority, spec["closures"], closure_sources, captured, compared_article, raw,
+                          edition, differences, DAY, offline=offline)
         unresolved = [key for key, values in differences.items() if values]
         later_replay = None
         if law == "327AC0000000187" and differences["later_xml"]:
             later_replay = later_credit_bank(root, authority, spec["later_long_term_credit_bank"], captured["after"]["day"],
                                              edition, differences["later_xml"], offline=offline)
             unresolved.remove("later_xml")
+        if "late" in closure or "width" in closure:
+            unresolved.remove("later_xml")
+        if "early" in closure:
+            if law != NORINCHUKIN or amendments["unresolved"] != [{"number": FINANCIAL, "clause": ("main", "条", 19),
+                                                                   "reason": "possible-target-overlap"}]:
+                raise ValueError("The early amendment replay can only resolve its verified catalogue clause")
+            amendments["resolved_by_explicit_replay"] = amendments["unresolved"]
+            amendments["unresolved"] = []
+            unresolved.remove("archival")
         if amendments["unresolved"]:
             unresolved.append("amendment-scope")
         if edition["date"] < captured["after"]["day"]:
@@ -313,7 +326,8 @@ def evaluate(root, ndl, legacy, base, spec, *, offline):
             comparison_relation = "at-or-after-later-display"
         results.append({"law": law, "title": authority["title"], "citation": cite, "displays": captured,
                         "comparison": {"edition": edition, "article": compared_article, "relationship": comparison_relation},
-                        "differences": differences, "later_replay": later_replay, "scope": amendments, "unresolved": unresolved,
+                        "differences": differences, "later_replay": later_replay, "reconciliation": closure,
+                        "scope": amendments, "unresolved": unresolved,
                         "status": RECOVERED if not unresolved else "unverified", "legal_applicability": "unverified"})
     metrics = {"citations": len(results), "reconstructed": sum(c["status"] == RECOVERED for c in results),
                "numbered_units": sum(len(c["comparison"]["article"]) for c in results),
@@ -325,7 +339,7 @@ def evaluate(root, ndl, legacy, base, spec, *, offline):
             "publications": {k: v[0] for k, v in sources.items()}, "legal_applicability": "unverified",
             "assumptions": ["legacy first display includes previously operative texts except for discrepancies under review",
                             "amendment candidates are the union of NDL bracket publications and printed pending notices",
-                            "independent text comparison removes archive CR and LF only; wording and legal addresses remain significant",
+                            "strict comparisons remove archive CR and LF only; a decimal width variant requires a separate verified reference",
                             "the independent XML is an additional text witness, and does not determine individual legal applicability"]}
 
 
@@ -355,6 +369,20 @@ def generate(report):
     def rows(units):
         return lean_list(units, lambda u: f"({addr(u['address'])}, {lean_string(u['text'])})")
 
+    def edits(steps):
+        return lean_list(steps, lambda edit: "Edit.substitute " + " ".join(
+            lean_string(edit[key]) for key in ("left", "old", "new", "right")))
+
+    def rewrite(phase, first, last):
+        changes = phase["changes"]
+        terms = [f"changed {first} {last} = {lean_list([entry['address'] for entry in changes], addr)}"]
+        for entry in changes:
+            key = addr(entry["address"])
+            before, after = (lean_string(entry[name]) for name in ("before", "after"))
+            terms.extend([f"transcribed {first} {key} = some {before}", f"transcribed {last} {key} = some {after}",
+                          f"List.foldlM (fun t e => Edit.execute e t) (some {before}) {edits(entry['edits'])} = some (some {after})"])
+        return terms
+
     for index, case in enumerate(report["cases"]):
         a, b = (case["displays"][side] for side in ("before", "after"))
         read_names = [f"article_{index}_{name}" for name in ("before", "after", "xml")]
@@ -369,19 +397,51 @@ def generate(report):
                  f"changed {left} {right} = {lean_list([op['address'] for op in d['archival']], addr)}",
                  f"changed {right} {xml} = {lean_list([op['address'] for op in d['later_xml']], addr)}"]
         if case["status"] == RECOVERED:
-            terms.append(f"{left} = {right}")
-            direct = [r["review"]["scope"]["main"] for r in case["scope"]["checks"] if r["review"]["scope"] is not None]
+            reconciled = case["reconciliation"]
+            early = reconciled.get("early")
+            direct = []
+            for checked in case["scope"]["checks"]:
+                value = checked["review"]["scope"]
+                if early and checked["number"] == FINANCIAL and list(checked["clause"]) == ["main", "条", 19]:
+                    value = early["residual_scope"]
+                if value is not None:
+                    direct.append(value["main"])
             target = nums(case["citation"]["address"][0].split("_"))
             terms.append(f"List.all {lean_list(direct, scope)} (fun (s : Scope) => s.clear {target}) = true")
+            if early:
+                lo, hi = map(date_key, early["window"])
+                terms.extend([f"decide ({x} < {lo} ∧ {lo} ≤ {hi} ∧ {hi} ≤ {day}) = true", *rewrite(early, left, right)])
+            else:
+                terms.append(f"{left} = {right}")
             later = case["later_replay"]
+            closure = reconciled.get("late")
+            width = reconciled.get("width")
             if later:
-                edits = lean_list(later["edits"], lambda edit: "Edit.substitute " + " ".join(
-                    lean_string(edit[key]) for key in ("left", "old", "new", "right")))
                 address = addr(later["address"])
                 terms.extend([f"decide ({y} ≤ {date_key(later['date'])} ∧ {day} < {date_key(later['date'])}) = true",
                               f"transcribed {right} {address} = some {lean_string(later['older_text'])}",
                               f"transcribed {xml} {address} = some {lean_string(later['later_text'])}",
-                              f"List.foldlM (fun t e => Edit.execute e t) (transcribed {right} {address}) {edits} = some (transcribed {xml} {address})"])
+                              f"List.foldlM (fun t e => Edit.execute e t) (transcribed {right} {address}) {edits(later['edits'])} = some (transcribed {xml} {address})"])
+            elif closure:
+                lo, hi = map(date_key, closure["window"])
+                terms.extend([f"decide ({y} < {lo} ∧ {lo} ≤ {hi} ∧ {hi} ≤ {date_key(case['comparison']['edition']['date'])}) = true",
+                              *rewrite(closure, right, xml)])
+                if post := closure.get("post_effective_display"):
+                    postname = f"article_{index}_post_effective"
+                    declarations.append(f"private def {postname} : List UnitText := {rows(post['units'])}")
+                    terms.extend([f"decide ({hi} ≤ {date_key(post['day'])}) = true", f"{postname} = {xml}"])
+            elif width:
+                related = addr(width["referred_address"])
+                sibling = addr(width["changes"][0]["address"])
+                latin = width["reference_num"]
+                change, = width["changes"][0]["edits"]
+                references = (width["legacy_label"], width["xml_label"], change["old"], change["new"])
+                terms.extend([*rewrite(width, right, xml),
+                              f"({related} : List String).dropLast = ({sibling} : List String).dropLast",
+                              f"({related} : List String).getLast? = some {lean_string(str(latin))}",
+                              f"transcribed {right} {related} = some {lean_string(width['legacy_ref_text'])}",
+                              f"transcribed {xml} {related} = some {lean_string(width['legacy_ref_text'])}",
+                              *(f"JPVerify.NumberedReference.parenthesizedDecimal {lean_string(text)} = some {latin}" for text in references)])
             else:
                 terms.append(f"{right} = {xml}")
         certificate(case, "whole-article-provenance-and-scope" if case["status"] == RECOVERED else "observed-numbered-text-differences", terms)
@@ -401,7 +461,7 @@ def generate(report):
             else:
                 certificate(case, f"insurance-intermediary-{reviewed['number']}-{reviewed['clause'][2]}", [
                     f"{nums(indirect['supplementary_scope']['main']['articles'])} = ([] : List (List Nat))"])
-    header = ("import JPVerify.ArticleTextHistory\nimport JPVerify.CommencementSchedule\n\n"
+    header = ("import JPVerify.ArticleTextHistory\nimport JPVerify.CommencementSchedule\nimport JPVerify.NumberedReference\n\n"
               f"namespace {NAMESPACE}\nopen ArticleTextHistory\n"
               "set_option maxRecDepth 8192\nset_option maxHeartbeats 12000000\n\n"
               "private abbrev UnitText := List String × String\n"
@@ -429,7 +489,8 @@ def main():
     manifest = json_bytes({"namespace": NAMESPACE, "bindings": bindings, "report_sha256": sha256(raw).hexdigest(),
                            "lean_sha256": sha256(lean).hexdigest(), "kernel_inputs": {
                                name: sha256(Path(name).read_bytes()).hexdigest() for name in (
-                                   "lean-toolchain", "JPVerify/ArticleTextHistory.lean", "JPVerify/CommencementSchedule.lean")}})
+                                   "lean-toolchain", "JPVerify/ArticleTextHistory.lean", "JPVerify/CommencementSchedule.lean",
+                                   "JPVerify/NumberedReference.lean")}})
     artifacts = [(args.output, raw), (args.lean_output, lean), (args.proof_manifest, manifest)]
     if args.verify and any(path.read_bytes() != data for path, data in artifacts):
         raise ValueError("The cohort source recomputation differs from its proof bundle")
