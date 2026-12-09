@@ -15,6 +15,7 @@ ASOF ?= 2026-12-08
 .PHONY: legacy-citation-comparison-audit legacy-civil-preservation-audit
 .PHONY: shared-legacy-commencement-audit legacy-stable-article-audit penal-provision-history-audit penal-article-two-history-audit trademark-commencement-history-audit
 .PHONY: civil-execution-deposit-history-audit civil-execution-registration-history-audit
+.PHONY: may-2015-historical-cohort-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -425,6 +426,17 @@ civil-execution-registration-history-audit: civil-execution-deposit-history-audi
 		--output evidence/historical-civil-execution-registration-stability.json \
 		--lean-output evidence/cases/CivilExecutionRegistrationHistoryCertificates.lean \
 		--proof-manifest evidence/historical-civil-execution-registration-certificates.json
+
+may-2015-historical-cohort-audit: legacy-citation-comparison-audit
+	lake build
+	$(PYTHON) -m jplaw.may_2015_historical_cohort --verify \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--captures evidence/legacy-citation-comparison.json \
+		--shared-review research/shared-legacy-commencement.json \
+		--review research/may-2015-historical-cohort.json \
+		--output evidence/historical-may-2015-cohort.json \
+		--lean-output evidence/cases/May2015HistoricalCohortCertificates.lean \
+		--proof-manifest evidence/historical-may-2015-cohort-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes

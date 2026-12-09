@@ -27,6 +27,7 @@ RECOVERIES = {
     "trademark-commencement-stability": "whole-article-stable-under-reviewed-phased-commencement",
     "civil-execution-deposit-replay": "paragraph-reconstructed-under-reviewed-dated-deposit-amendment",
     "civil-execution-registration-stability": "whole-article-stable-under-reviewed-registration-amendments",
+    "may-2015-cohort": "whole-article-stable-under-reviewed-may-2015-amendments",
 }
 LOCAL_ARCHIVE = "local-government-history.json"
 LOCAL_TRANSITIONS = "local-government-transition.json"
@@ -134,7 +135,8 @@ def reconcile(directory):
                                                      "penal-article-two-stability",
                                                      "trademark-commencement-stability",
                                                      "civil-execution-deposit-replay",
-                                                     "civil-execution-registration-stability")}
+                                                     "civil-execution-registration-stability",
+                                                     "may-2015-cohort")}
     eligible = {key for key, row in references.items() if row["law"][3:5] == "AC" and row["law"] != LOCAL_GOVERNMENT
                 and row["text_status"] in {"unverified", *legacy_recoveries}}
     if targets.keys() != eligible:
@@ -155,6 +157,22 @@ def reconcile(directory):
             raise ValueError("Unmatched or duplicated shared legacy commencement review")
         seen.add(binding)
         target["legacy_commencement_evidence"] = SHARED_LEGACY_COMMENCEMENT
+    filename = "historical-may-2015-cohort.json"
+    may = read(filename)
+    month_keys = set()
+    recovered = RECOVERIES["may-2015-cohort"]
+    for item in may["cases"]:
+        key = citation_key(item["law"], item["citation"])
+        reference = targets.get(key)
+        if (key in month_keys or reference is None or reference["citation"] != item["citation"] or
+                item["status"] not in {"unverified", recovered} or bool(item["unresolved"]) != (item["status"] == "unverified") or
+                (item["status"] == recovered and reference["text_status"] != recovered) or
+                item["legal_applicability"] != "unverified"):
+            raise ValueError("The May 2015 cohort status differs from the recovery evidence")
+        month_keys.add(key)
+        reference["may_2015_cohort_evidence"] = filename
+    if month_keys != {key for key, target in targets.items() if target["citation"]["asof"] == may["day"]}:
+        raise ValueError("The May 2015 audit does not cover the eligible historical comparisons")
     records = [references[key] for key in sorted(references)]
     pending = [row for row in records if row["text_status"] == "unverified"]
     return {"inputs": inputs, "cohort_count": len(records), "reconstructed": len(records) - len(pending),

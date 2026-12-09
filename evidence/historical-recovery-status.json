@@ -9,6 +9,7 @@
     "historical-civil-rehabilitation-replay.json": "e6e86b19d6e34e7b589bc5102ee6ca9c4f6a34156ea46f84cd52cc0802ee996d",
     "historical-company-act-replay.json": "b9274451b43614b39f8aa1b4be8f17d22007e90673730235cff4a6c079dcb22d",
     "historical-digital-procedures-replay.json": "7c585f63f3b8c744dc6f50871679014061c3c7569e0eb56bd6d43f2010090326",
+    "historical-may-2015-cohort.json": "6156fbeca915211162d317fb9fdd98465180d3b7fc9e1ced867fe93ff2875cba",
     "historical-ndl-index-gaps.json": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df",
     "historical-penal-article-two-stability.json": "a75fea89d79e5df97123f80decc92badf1b922ce86b1ac5323a1cd2756392b03",
     "historical-penal-provision-replay.json": "eabf6d24ef870c9d9549a86426d2ece482f05bdea037974cc0e1577c58a8d0aa",
@@ -26,7 +27,7 @@
     "local-government-transition.json": "082c494df1eb27c4aa24b2912bd74e2823ef93a60475446a56059f2a954ffa65",
     "shared-legacy-commencement.json": "eb7a609cb4b8af1c621d8d52d363d4baf44325cddd2f8ee8c70781a5ab52ee25"
   },
-  "reconstructed": 32,
+  "reconstructed": 40,
   "records": [
     {
       "citation": {
@@ -138,11 +139,13 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-may-2015-cohort.json",
       "law": "132AC0000000048",
       "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "may_2015_cohort_evidence": "historical-may-2015-cohort.json",
+      "text_status": "whole-article-stable-under-reviewed-may-2015-amendments",
       "title": "商法"
     },
     {
@@ -357,6 +360,7 @@
       "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
+      "may_2015_cohort_evidence": "historical-may-2015-cohort.json",
       "text_status": "unverified",
       "title": "農業協同組合法"
     },
@@ -499,11 +503,13 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-may-2015-cohort.json",
       "law": "324AC0000000181",
       "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "may_2015_cohort_evidence": "historical-may-2015-cohort.json",
+      "text_status": "whole-article-stable-under-reviewed-may-2015-amendments",
       "title": "中小企業等協同組合法"
     },
     {
@@ -616,11 +622,13 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-may-2015-cohort.json",
       "law": "326AC1000000238",
       "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "may_2015_cohort_evidence": "historical-may-2015-cohort.json",
+      "text_status": "whole-article-stable-under-reviewed-may-2015-amendments",
       "title": "信用金庫法"
     },
     {
@@ -646,10 +654,12 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-may-2015-cohort.json",
       "law": "327AC0000000187",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "may_2015_cohort_evidence": "historical-may-2015-cohort.json",
+      "text_status": "whole-article-stable-under-reviewed-may-2015-amendments",
       "title": "長期信用銀行法"
     },
     {
@@ -675,10 +685,12 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-may-2015-cohort.json",
       "law": "328AC0100000227",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "may_2015_cohort_evidence": "historical-may-2015-cohort.json",
+      "text_status": "whole-article-stable-under-reviewed-may-2015-amendments",
       "title": "労働金庫法"
     },
     {
@@ -850,11 +862,13 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-may-2015-cohort.json",
       "law": "356AC0000000059",
       "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "may_2015_cohort_evidence": "historical-may-2015-cohort.json",
+      "text_status": "whole-article-stable-under-reviewed-may-2015-amendments",
       "title": "銀行法"
     },
     {
@@ -1056,11 +1070,13 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-may-2015-cohort.json",
       "law": "407AC0000000105",
       "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "may_2015_cohort_evidence": "historical-may-2015-cohort.json",
+      "text_status": "whole-article-stable-under-reviewed-may-2015-amendments",
       "title": "保険業法"
     },
     {
@@ -1235,6 +1251,7 @@
       "law": "413AC0000000093",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
+      "may_2015_cohort_evidence": "historical-may-2015-cohort.json",
       "text_status": "unverified",
       "title": "農林中央金庫法"
     },
@@ -1522,11 +1539,13 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-may-2015-cohort.json",
       "law": "416AC0000000154",
       "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "may_2015_cohort_evidence": "historical-may-2015-cohort.json",
+      "text_status": "whole-article-stable-under-reviewed-may-2015-amendments",
       "title": "信託業法"
     },
     {
@@ -1817,33 +1836,28 @@
       "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
+      "may_2015_cohort_evidence": "historical-may-2015-cohort.json",
       "text_status": "unverified",
       "title": "株式会社商工組合中央金庫法"
     }
   ],
-  "unverified": 29,
+  "unverified": 21,
   "unverified_by_law": {
-    "132AC0000000048": 1,
     "322AC0000000067": 3,
     "322AC0000000132": 1,
     "322IO0000000165": 2,
     "323AC0000000205": 1,
-    "324AC0000000181": 1,
     "325AC0000000226": 1,
     "325M50000040031": 1,
     "326AC0100000198": 1,
-    "326AC1000000238": 1,
-    "327AC0000000187": 1,
-    "328AC0100000227": 1,
     "338M50000800041": 2,
-    "356AC0000000059": 2,
+    "356AC0000000059": 1,
     "363AC0000000108": 1,
-    "407AC0000000105": 2,
+    "407AC0000000105": 1,
     "408AC0000000109": 1,
     "410AC0000000105": 1,
     "413AC0000000075": 1,
     "413AC0000000093": 1,
-    "416AC0000000154": 1,
     "417AC0000000097": 1,
     "419AC0000000074": 1
   },

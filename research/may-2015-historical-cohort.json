@@ -1,0 +1,366 @@
+{
+  "commercial_intermediary": {
+    "anchors": [
+      "CA00070",
+      "CA00075",
+      "CA00142",
+      "CA00176",
+      "CA00596"
+    ],
+    "house": {
+      "ndl_id": "0000102829",
+      "sha256": "1418e20943c72fe9b1965319cb980cdd7097466b7e50c0e1c6334ef59289382b",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm"
+    }
+  },
+  "comparison": {
+    "132AC0000000048": {
+      "revision": "132AC0000000048_20160401_426AC0000000042",
+      "sha256": "83d8da010462f1aa911763caf5ab8eabda1aedb5e856fa459176b344f3cfbddb"
+    },
+    "322AC0000000132": {
+      "revision": "322AC0000000132_20170401_428AC0000000062",
+      "sha256": "647b761b4bcd78322fdcac67c0c70c70f92d8bfc648e0f69e0ff517067dc9e3e"
+    },
+    "324AC0000000181": {
+      "revision": "324AC0000000181_20160529_426AC0000000045",
+      "sha256": "eaa551ab9c80f39eaebd094e248ba6170dca71767ede96df23a4d7b912b95b6a"
+    },
+    "326AC1000000238": {
+      "revision": "326AC1000000238_20170401_428AC0000000062",
+      "sha256": "33d7ca7788c158e58460869d263f71269a9587d7a9f95af099479c59b4bb6ff6"
+    },
+    "327AC0000000187": {
+      "revision": "327AC0000000187_20170401_428AC0000000062",
+      "sha256": "9dc75f4dcb672cecbf927e549ffd56ee69a49575c9d5fe5e774e41e1847f38f7"
+    },
+    "328AC0100000227": {
+      "revision": "328AC0100000227_20170401_428AC0000000062",
+      "sha256": "a94bc2537f8e02a6dcde156d6a513d5fe36b14a518f3341e76b047320ab03acd"
+    },
+    "356AC0000000059": {
+      "revision": "356AC0000000059_20170401_428AC0000000062",
+      "sha256": "e5b47e68fd797164150ee7accbca5d698a8819263a3478e422f19240c6cf4fbc"
+    },
+    "407AC0000000105": {
+      "revision": "407AC0000000105_20161202_428AC0000000098",
+      "sha256": "771aaac461b0ecb8499f989ef15ecef39e1f5ab7e7232bfc23b2ed7ba2f31dc7"
+    },
+    "413AC0000000093": {
+      "revision": "413AC0000000093_20170401_428AC0000000062",
+      "sha256": "7801b079ffd2f577a22f3ec1af450d553a9a17cb70956c193b145c0fc9e7ef95"
+    },
+    "416AC0000000154": {
+      "revision": "416AC0000000154_20170401_428AC0000000062",
+      "sha256": "129899d890eca178ab0f1aeb6ace4b9ef5f73aa858add22b227027b48648314b"
+    },
+    "419AC0000000074": {
+      "revision": "419AC0000000074_20150901_424AC0000000086",
+      "sha256": "f70e4394af21a8c6a82ffde14b1912052834267d666eb1b395493c2de07bc4ed"
+    }
+  },
+  "extended_brackets": {
+    "327AC0000000187": {
+      "sha256": "c7503bd75b5b269da5f8ce939bd31c9b3f091bfac8deef43e7aa38648c7ba336",
+      "timestamp": "20130622165149"
+    },
+    "328AC0100000227": {
+      "sha256": "1cc4f310e2ce94761cd5b73fb0ab6555ae53c0a670c7003feba8faac298355bf",
+      "timestamp": "20130208141542"
+    },
+    "413AC0000000093": {
+      "sha256": "d1912a8871a2db9dcd545fcc5662a1546eacfa4eee9e74b961f6c073be7f3665",
+      "timestamp": "20130209005314"
+    }
+  },
+  "extra_publications": {
+    "平成24年法律第86号": {
+      "blocks": {
+        "327AC0000000187/supplement/8": {
+          "end": "DA00273",
+          "kind": "numbered-list",
+          "sha256": "83d0afe22981c76929b95f7f90419e3ec6fd627ffae2e78033361ca5ead72510",
+          "start": "DA00265"
+        },
+        "327AC0000000187/supplement/9": {
+          "end": "DB00281",
+          "kind": "paired-list",
+          "sha256": "f559fb9440ebb66f06dabdc3aa9149b37a535e19e442d9c36f92eb03f40929aa",
+          "start": "DA00273"
+        },
+        "328AC0100000227/supplement/8": {
+          "end": "DA00273",
+          "kind": "numbered-list",
+          "sha256": "83d0afe22981c76929b95f7f90419e3ec6fd627ffae2e78033361ca5ead72510",
+          "start": "DA00265"
+        },
+        "328AC0100000227/supplement/9": {
+          "end": "DB00281",
+          "kind": "paired-list",
+          "sha256": "f559fb9440ebb66f06dabdc3aa9149b37a535e19e442d9c36f92eb03f40929aa",
+          "start": "DA00273"
+        },
+        "413AC0000000093/supplement/6": {
+          "end": "DA00256",
+          "kind": "numbered-list",
+          "sha256": "f3b72d477df841f62afcc788a48010b6347d0664ee513527897195d4c8b15125",
+          "start": "DA00248"
+        },
+        "413AC0000000093/supplement/7": {
+          "end": "DB00264",
+          "kind": "paired-list",
+          "sha256": "cfdfddeac3603e253b33ecf688d7c55319f7a7d5ff0de5004569f9a813921c39",
+          "start": "DA00256"
+        }
+      },
+      "house": {
+        "ndl_id": "0000127509",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      }
+    },
+    "平成25年法律第100号": {
+      "blocks": {
+        "324AC0000000181/supplement/20": {
+          "end": "DB00189",
+          "kind": "direct",
+          "sha256": "837624e7cbbb1f0e4fd249dd502bf1e2255601e836c0251a79a34a3d769f63b1",
+          "start": "DA00179"
+        }
+      },
+      "house": {
+        "ndl_id": "0000130918",
+        "sha256": "d44245440ba14b3224a6469af1a09ce419303cd33f023053e4449b33bcc86c5a",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18520131213100.htm"
+      }
+    },
+    "平成25年法律第28号": {
+      "blocks": {
+        "326AC1000000238/main/6": {
+          "end": "CB00032",
+          "kind": "numbered-list",
+          "sha256": "c590bcb33bcc119fc862fc65b555ff19fe5bb1410802f3d4a6a21f7c6418a766",
+          "start": "CA00027"
+        },
+        "328AC0100000227/main/6": {
+          "end": "CB00032",
+          "kind": "numbered-list",
+          "sha256": "c590bcb33bcc119fc862fc65b555ff19fe5bb1410802f3d4a6a21f7c6418a766",
+          "start": "CA00027"
+        },
+        "407AC0000000105/main/23": {
+          "end": "CB00435",
+          "kind": "direct",
+          "sha256": "b8629e77a6ad42d5f5e297b8eb03ee3ab922dfda9826d73406e6de1039a90bbe",
+          "start": "CA00432"
+        }
+      },
+      "house": {
+        "ndl_id": "0000129594",
+        "sha256": "9a93709647c1bd1681fe541fdfc8c05b10f9527806e0bd7667f2ad4d405dcb70",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18320130531028.htm"
+      }
+    },
+    "平成25年法律第45号": {
+      "blocks": {
+        "328AC0100000227/main/12": {
+          "end": "CB00625",
+          "kind": "direct",
+          "sha256": "73df3da8521d3deffde6332801488acee56e02b53885995fdb376f4877381c90",
+          "start": "CA00611"
+        },
+        "413AC0000000093/main/19": {
+          "end": "CB01439",
+          "kind": "direct",
+          "sha256": "12025f624648f4db596edab2c991323cac1a2555b0fe8a0ba9258c3b674802c0",
+          "start": "CA01405"
+        }
+      },
+      "house": {
+        "ndl_id": "0000129750",
+        "sha256": "0b90de244b891a90bf4f93d4ea95f30e6b7fe0f7b0abc9d942337fdeb6c6e862",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18320130619045.htm"
+      }
+    },
+    "平成26年法律第42号": {
+      "blocks": {
+        "132AC0000000048/supplement/5": {
+          "end": "DB00160",
+          "kind": "numbered-list",
+          "sha256": "5cd2583d144482a32607626d482db46c7d987d630acfe80ceee3d3fcfe987b53",
+          "start": "DA00154"
+        }
+      },
+      "house": {
+        "ndl_id": "0000132759",
+        "sha256": "acfef44ede37e30dfb87bf1aba43ca28a5eb06e412f2ab0f5b611886ba33774f",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140530042.htm"
+      }
+    },
+    "平成26年法律第44号": {
+      "blocks": {
+        "327AC0000000187/main/11": {
+          "end": "CB00399",
+          "kind": "direct",
+          "reviewed": {
+            "CA00389": {
+              "reason": "Terminal addition whose new article labels remain in this bounded provision.",
+              "sha256": "da194c18ab7706c8d7882b9f698ab5401f99ab596bf2c55f1d136783890551fb"
+            }
+          },
+          "sha256": "7bd35280497f0417d0b751104e888d33efed65c42a461bc75d879ca3e70631f6",
+          "start": "CA00384"
+        },
+        "328AC0100000227/main/12": {
+          "end": "CB00419",
+          "kind": "direct",
+          "reviewed": {
+            "CA00408": {
+              "reason": "Terminal addition whose new article labels remain in this bounded provision.",
+              "sha256": "3a9cae9f3d70b06cde55dd9504286169cd7d83cfb6eeb674fb58a9dfbe156176"
+            },
+            "CA00409": {
+              "reason": "Terminal addition whose new article labels remain in this bounded provision.",
+              "sha256": "0fd8c972c8a3a4278ff0dabc2b63b49ec12e46427f2d69dbc25035ea0818157c"
+            }
+          },
+          "sha256": "b1e8f62bae421907da460f71dc1af26295582e300564c7150169121aa92cda86",
+          "start": "CA00400"
+        },
+        "413AC0000000093/main/16": {
+          "end": "CB00504",
+          "kind": "direct",
+          "reviewed": {
+            "CA00493": {
+              "reason": "Terminal addition whose new article labels remain in this bounded provision.",
+              "sha256": "3a9cae9f3d70b06cde55dd9504286169cd7d83cfb6eeb674fb58a9dfbe156176"
+            },
+            "CA00494": {
+              "reason": "Terminal addition whose new article labels remain in this bounded provision.",
+              "sha256": "0fd8c972c8a3a4278ff0dabc2b63b49ec12e46427f2d69dbc25035ea0818157c"
+            }
+          },
+          "sha256": "e11c79537d932e3bd4e93050c7155087fa57f4180e92812b1b8f8b08f0c983c8",
+          "start": "CA00483"
+        }
+      },
+      "house": {
+        "ndl_id": "0000132746",
+        "sha256": "6343899d3b806fa04cb201884dab05c89bb0866d88a00838fa3802516edd0860",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140530044.htm"
+      }
+    },
+    "平成26年法律第45号": {
+      "blocks": {
+        "324AC0000000181/supplement/4": {
+          "end": "DB00085",
+          "kind": "direct",
+          "sha256": "de24ace3fef5a51ca7a114462f8deb73c4afcd431ebf7863183505a9f673adbc",
+          "start": "DA00081"
+        },
+        "407AC0000000105/main/1": {
+          "end": "CB00053",
+          "kind": "direct",
+          "sha256": "3b58283ab9c58bebec7b4773b2a93ebcdc2160ca76bd51779ea81ee8067e4215",
+          "start": "CA00003"
+        },
+        "407AC0000000105/main/2": {
+          "end": "CB00063",
+          "kind": "transitional",
+          "sha256": "97f2b93cd9e4e448c140e5086fe286102925758ebcd96919ad2a307d13a623e0",
+          "start": "CA00054"
+        },
+        "407AC0000000105/main/3": {
+          "end": "DA00066",
+          "kind": "transitional",
+          "sha256": "072d9fbc576ec5c5711b60c4fbb3cea840b609623c6716778b317f37c0e8ee3e",
+          "start": "CA00064"
+        }
+      },
+      "house": {
+        "ndl_id": "0000132770",
+        "sha256": "1661a570764bae2a15dd6dd4040e2af451e49688dfb03823b7af65d9ff27c591",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140530045.htm"
+      }
+    },
+    "平成26年法律第51号": {
+      "blocks": {
+        "324AC0000000181/main/43": {
+          "end": "CB00275",
+          "kind": "direct",
+          "sha256": "23cf6ad3d7c4289ea415544f8b267a28742bddfcddc2f23a2ece76a2ea934fc0",
+          "start": "CA00273"
+        }
+      },
+      "house": {
+        "ndl_id": "0000132799",
+        "sha256": "06e308a4df7a6e00cfe08bcbca3320a3cf372fe9696c690db7d06a6da6b8e4a8",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140604051.htm"
+      }
+    },
+    "平成26年法律第91号": {
+      "blocks": {
+        "328AC0100000227/main/35": {
+          "end": "CB00401",
+          "kind": "direct",
+          "sha256": "1f6b42df83bd52370d5d1d9ee0dcccf4e9308ba67b91f78bf60142176e109f2a",
+          "start": "CA00363"
+        },
+        "413AC0000000093/main/89": {
+          "end": "CB01284",
+          "kind": "direct",
+          "sha256": "7b201a75b70fbb4cdb3a50bd524065ae37418bc7ccf82e35574854c58c71427a",
+          "start": "CA01270"
+        }
+      },
+      "house": {
+        "ndl_id": "0000132966",
+        "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+      }
+    },
+    "平成27年法律第29号": {
+      "blocks": {
+        "419AC0000000074/main/1": {
+          "end": "CB00053",
+          "kind": "direct",
+          "sha256": "4d2b8905b797154194d5bda425587067e98672df1b26819c557433cb6250b881",
+          "start": "CA00003"
+        }
+      },
+      "house": {
+        "ndl_id": "0000136156",
+        "sha256": "36caea4537258e08dc84dda4b838c6e7cf04f5feeb5101ba1d067b6038ab7f69",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18920150527029.htm"
+      }
+    }
+  },
+  "insurance_intermediaries": {
+    "平成17年法律第38号": {
+      "ndl_id": "0000102045",
+      "sha256": "d86995d2c5a42b151d59a645c80a5c9452051bd56c173c0ebae4270cdec1e1a9",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050502038.htm"
+    },
+    "平成22年法律第51号": {
+      "ndl_id": "0000121403",
+      "sha256": "9344bf632f6a7ec0b04f5012ae14333eb372fbbe9acfbb2d2ecf7fed84a02f8e",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17620101119051.htm"
+    }
+  },
+  "later_long_term_credit_bank": {
+    "house": {
+      "ndl_id": "0000139711",
+      "sha256": "558cd64cfdab2d8b0ed518f7469a36b4a051f1cf8a9cb45e975425830c0c3ca5",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19020160603062.htm"
+    },
+    "region": {
+      "end": "CB00128",
+      "sha256": "e509d5ea8b62f5d5f4ab30b464d332948ff18fb9e0f1d320ff10c3da3bacb5a0",
+      "start": "CA00111"
+    }
+  },
+  "source": {
+    "revision": "138AC0000000052_20150501_426AC0000000091",
+    "sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9"
+  }
+}

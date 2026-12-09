@@ -114,6 +114,8 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make civil-execution-registration-history-audit historical-recovery-status` verifies the full text of Article 82 on 2011-06-30 and checks a conditional paper-filing witness using the registration statute and the published Supreme Court rules. Poppler's `pdftotext` extracts the court source. [Evidence and reproduction](GOALS.md#民事執行法第82条の復元と登記嘱託の書面手続)
 
+`make may-2015-historical-cohort-audit historical-recovery-status` audits the eleven remaining citations dated 2015-05-01 in one batch. It compares legal addresses and Japanese wording across archive captures and independent XML, rechecks common commencement rules and each amending scope, and records every unresolved difference. [Evidence and reproduction](GOALS.md#2015年5月1日の履歴引用の一括検証)
+
 `make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 30 reconstructed and 31 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
