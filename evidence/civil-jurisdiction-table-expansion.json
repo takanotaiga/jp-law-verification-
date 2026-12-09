@@ -1,0 +1,1485 @@
+{
+  "address_bindings": 15,
+  "census_sha256": "9f23943929bae6dca19adf1292c043e1801877cc7f8344db1e99973a86f2814a",
+  "legal_applicability": "unverified",
+  "limits": [
+    "Article 185 contributes two address observations per census hit, as its sentence cites both leaves.",
+    "Article 185 expressly reads 発起人 as 設立企画人 in both referenced provisions. Article 47 deems the ministry location to be the property location for the rights in its sentence.",
+    "Article 5 scope covers No. 4, No. 8 and its ordered labels. Its neighboring ロ wording differs by の; the official publication and XML readings are retained without attributing the change.",
+    "Eight receipts are date endpoint responses. The 2016 selection is an exact archived revision and inherits the earlier census selection basis.",
+    "The observations establish citation addresses and printed text, without encoding case-specific applicability."
+  ],
+  "method": "independent publication and XML replay",
+  "observations": [
+    {
+      "citations": [
+        {
+          "address": [
+            "5",
+            "4"
+          ],
+          "quote": "平成八年法律第百九号）第五条第四号",
+          "span": [
+            79,
+            96
+          ],
+          "target": {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+            "text": "四　日本国内に住所（法人にあっては、事務所又は営業所。以下この号において同じ。）がない者又は住所が知れない者に対する財産権上の訴え"
+          }
+        }
+      ],
+      "legal_applicability": "unverified",
+      "reference": {
+        "address": [
+          "5",
+          "",
+          "4"
+        ],
+        "asof": "2016-04-01",
+        "law_candidates": [
+          "408AC0000000109"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成八年法律第百九号）第五条第四号",
+        "revision": "360AC0000000043_20160401_426AC0000000069",
+        "source_sha256": "6879089657c3be69018f4729cf024ea762ca6ba7b5c2888907aca8b321189523",
+        "span": [
+          79,
+          96
+        ],
+        "status": "paragraph-context-unresolved",
+        "targets": []
+      },
+      "source_archive": "api/historical-text/360AC0000000043_20160401_426AC0000000069.xml.gz",
+      "source_article": "47",
+      "source_sentence": "日本国内に住所又は居所（法人にあつては、営業所）を有しない者の回路配置利用権その他回路配置利用権に関する権利については、経済産業省の所在地をもつて民事訴訟法（平成八年法律第百九号）第五条第四号の財産の所在地とみなす。",
+      "target_receipt": {
+        "date": "2016-04-01",
+        "selection": "exact-revision-from-history",
+        "sha256": "4e6e20f4f5140a81ade19c8466f4c75191ec674b31c800f8b9ff3cf53f621bb7",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109_20121001_424AC0000000030?response_format=xml"
+      },
+      "target_revision": "408AC0000000109_20121001_424AC0000000030"
+    },
+    {
+      "citations": [
+        {
+          "address": [
+            "5",
+            "4"
+          ],
+          "quote": "平成八年法律第百九号）第五条第四号",
+          "span": [
+            79,
+            96
+          ],
+          "target": {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+            "text": "四　日本国内に住所（法人にあっては、事務所又は営業所。以下この号において同じ。）がない者又は住所が知れない者に対する財産権上の訴え"
+          }
+        }
+      ],
+      "legal_applicability": "unverified",
+      "reference": {
+        "address": [
+          "5",
+          "",
+          "4"
+        ],
+        "asof": "2017-06-02",
+        "law_candidates": [
+          "408AC0000000109"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成八年法律第百九号）第五条第四号",
+        "revision": "360AC0000000043_20170602_429AC0000000045",
+        "source_sha256": "ef0617e91e635f2bc00532387150deba633e315853921e14458033885a09c15c",
+        "span": [
+          79,
+          96
+        ],
+        "status": "paragraph-context-unresolved",
+        "targets": []
+      },
+      "source_archive": "api/historical-text/360AC0000000043_20170602_429AC0000000045.xml.gz",
+      "source_article": "47",
+      "source_sentence": "日本国内に住所又は居所（法人にあつては、営業所）を有しない者の回路配置利用権その他回路配置利用権に関する権利については、経済産業省の所在地をもつて民事訴訟法（平成八年法律第百九号）第五条第四号の財産の所在地とみなす。",
+      "target_receipt": {
+        "date": "2017-06-02",
+        "selection": "as-of-api",
+        "sha256": "231110936aba8f29cd1f075a9f7a33d67d7faab25c4baf1ada7b3f957f2202e8",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2017-06-02&response_format=xml"
+      },
+      "target_revision": "408AC0000000109_20170602_429AC0000000045"
+    },
+    {
+      "citations": [
+        {
+          "address": [
+            "3_3",
+            "7",
+            "ハ"
+          ],
+          "quote": "平成八年法律第百九号）第三条の三第七号ハ",
+          "span": [
+            6,
+            26
+          ],
+          "suffix": "ハ",
+          "suffix_span": [
+            25,
+            26
+          ],
+          "target": {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[1]/Sentence[1]",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          }
+        },
+        {
+          "address": [
+            "5",
+            "8",
+            "ハ"
+          ],
+          "quote": "第五条第八号ハ",
+          "span": [
+            28,
+            35
+          ],
+          "suffix": "ハ",
+          "suffix_span": [
+            34,
+            35
+          ],
+          "target": {
+            "label": "ハ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[4]",
+            "publication_text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          }
+        }
+      ],
+      "legal_applicability": "unverified",
+      "reference": {
+        "address": [
+          "3_3",
+          "",
+          "7"
+        ],
+        "asof": "2019-06-07",
+        "law_candidates": [
+          "408AC0000000109"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[15]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成八年法律第百九号）第三条の三第七号",
+        "revision": "326AC0100000198_20190607_501AC0000000028",
+        "source_sha256": "beb8bfaf1ebfadeaecf3feb568009e55fb2c2861d957378d19e4bd4ec38f80fc",
+        "span": [
+          6,
+          25
+        ],
+        "status": "paragraph-context-unresolved",
+        "targets": []
+      },
+      "source_archive": "api/historical-text/326AC0100000198_20190607_501AC0000000028.xml.gz",
+      "source_article": "185",
+      "source_companion_sentence": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[15]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "text": "この場合において、これらの規定中「発起人」とあるのは、「設立企画人」と読み替えるものとする。"
+      },
+      "source_sentence": "民事訴訟法（平成八年法律第百九号）第三条の三第七号ハ及び第五条第八号ハの規定は、投資法人について準用する。",
+      "target_receipt": {
+        "date": "2019-06-07",
+        "selection": "as-of-api",
+        "sha256": "231110936aba8f29cd1f075a9f7a33d67d7faab25c4baf1ada7b3f957f2202e8",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2019-06-07&response_format=xml"
+      },
+      "target_revision": "408AC0000000109_20170602_429AC0000000045"
+    },
+    {
+      "citations": [
+        {
+          "address": [
+            "3_3",
+            "7",
+            "ハ"
+          ],
+          "quote": "平成八年法律第百九号）第三条の三第七号ハ",
+          "span": [
+            6,
+            26
+          ],
+          "suffix": "ハ",
+          "suffix_span": [
+            25,
+            26
+          ],
+          "target": {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[1]/Sentence[1]",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          }
+        },
+        {
+          "address": [
+            "5",
+            "8",
+            "ハ"
+          ],
+          "quote": "第五条第八号ハ",
+          "span": [
+            28,
+            35
+          ],
+          "suffix": "ハ",
+          "suffix_span": [
+            34,
+            35
+          ],
+          "target": {
+            "label": "ハ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[4]",
+            "publication_text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          }
+        }
+      ],
+      "legal_applicability": "unverified",
+      "reference": {
+        "address": [
+          "3_3",
+          "",
+          "7"
+        ],
+        "asof": "2019-06-14",
+        "law_candidates": [
+          "408AC0000000109"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[15]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成八年法律第百九号）第三条の三第七号",
+        "revision": "326AC0100000198_20190614_501AC0000000037",
+        "source_sha256": "20feb0021b9f68f7ef582b2eace09116f4d5524385bcfb193be9d22c695f7fdf",
+        "span": [
+          6,
+          25
+        ],
+        "status": "paragraph-context-unresolved",
+        "targets": []
+      },
+      "source_archive": "api/historical-text/326AC0100000198_20190614_501AC0000000037.xml.gz",
+      "source_article": "185",
+      "source_companion_sentence": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[15]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "text": "この場合において、これらの規定中「発起人」とあるのは、「設立企画人」と読み替えるものとする。"
+      },
+      "source_sentence": "民事訴訟法（平成八年法律第百九号）第三条の三第七号ハ及び第五条第八号ハの規定は、投資法人について準用する。",
+      "target_receipt": {
+        "date": "2019-06-14",
+        "selection": "as-of-api",
+        "sha256": "231110936aba8f29cd1f075a9f7a33d67d7faab25c4baf1ada7b3f957f2202e8",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2019-06-14&response_format=xml"
+      },
+      "target_revision": "408AC0000000109_20170602_429AC0000000045"
+    },
+    {
+      "citations": [
+        {
+          "address": [
+            "3_3",
+            "7",
+            "ハ"
+          ],
+          "quote": "平成八年法律第百九号）第三条の三第七号ハ",
+          "span": [
+            6,
+            26
+          ],
+          "suffix": "ハ",
+          "suffix_span": [
+            25,
+            26
+          ],
+          "target": {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[1]/Sentence[1]",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          }
+        },
+        {
+          "address": [
+            "5",
+            "8",
+            "ハ"
+          ],
+          "quote": "第五条第八号ハ",
+          "span": [
+            28,
+            35
+          ],
+          "suffix": "ハ",
+          "suffix_span": [
+            34,
+            35
+          ],
+          "target": {
+            "label": "ハ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[4]",
+            "publication_text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          }
+        }
+      ],
+      "legal_applicability": "unverified",
+      "reference": {
+        "address": [
+          "3_3",
+          "",
+          "7"
+        ],
+        "asof": "2020-05-01",
+        "law_candidates": [
+          "408AC0000000109"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[15]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成八年法律第百九号）第三条の三第七号",
+        "revision": "326AC0100000198_20200501_501AC0000000028",
+        "source_sha256": "9851be1c7bac6601109c5cfca035fbf5b9564db40bc381269711ad2eb808b8f3",
+        "span": [
+          6,
+          25
+        ],
+        "status": "paragraph-context-unresolved",
+        "targets": []
+      },
+      "source_archive": "api/historical-text/326AC0100000198_20200501_501AC0000000028.xml.gz",
+      "source_article": "185",
+      "source_companion_sentence": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[15]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "text": "この場合において、これらの規定中「発起人」とあるのは、「設立企画人」と読み替えるものとする。"
+      },
+      "source_sentence": "民事訴訟法（平成八年法律第百九号）第三条の三第七号ハ及び第五条第八号ハの規定は、投資法人について準用する。",
+      "target_receipt": {
+        "date": "2020-05-01",
+        "selection": "as-of-api",
+        "sha256": "c227345c47dee7e39e746b56960c050b98ab3989ef789e05015f213db5f85ec4",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2020-05-01&response_format=xml"
+      },
+      "target_revision": "408AC0000000109_20200401_429AC0000000045"
+    },
+    {
+      "citations": [
+        {
+          "address": [
+            "3_3",
+            "7",
+            "ハ"
+          ],
+          "quote": "平成八年法律第百九号）第三条の三第七号ハ",
+          "span": [
+            6,
+            26
+          ],
+          "suffix": "ハ",
+          "suffix_span": [
+            25,
+            26
+          ],
+          "target": {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[1]/Sentence[1]",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          }
+        },
+        {
+          "address": [
+            "5",
+            "8",
+            "ハ"
+          ],
+          "quote": "第五条第八号ハ",
+          "span": [
+            28,
+            35
+          ],
+          "suffix": "ハ",
+          "suffix_span": [
+            34,
+            35
+          ],
+          "target": {
+            "label": "ハ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[4]",
+            "publication_text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          }
+        }
+      ],
+      "legal_applicability": "unverified",
+      "reference": {
+        "address": [
+          "3_3",
+          "",
+          "7"
+        ],
+        "asof": "2021-02-15",
+        "law_candidates": [
+          "408AC0000000109"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[15]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成八年法律第百九号）第三条の三第七号",
+        "revision": "326AC0100000198_20210215_501AC0000000071",
+        "source_sha256": "a0ec8e9a7c213ffd9aebc9354b079b046559016f47e4a022b421ebad4aca6a39",
+        "span": [
+          6,
+          25
+        ],
+        "status": "paragraph-context-unresolved",
+        "targets": []
+      },
+      "source_archive": "api/historical-text/326AC0100000198_20210215_501AC0000000071.xml.gz",
+      "source_article": "185",
+      "source_companion_sentence": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[15]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "text": "この場合において、これらの規定中「発起人」とあるのは、「設立企画人」と読み替えるものとする。"
+      },
+      "source_sentence": "民事訴訟法（平成八年法律第百九号）第三条の三第七号ハ及び第五条第八号ハの規定は、投資法人について準用する。",
+      "target_receipt": {
+        "date": "2021-02-15",
+        "selection": "as-of-api",
+        "sha256": "3bc1ce6841491193c91e753f81be9ec4797f4c4d70799a53d7b345fffe907e61",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2021-02-15&response_format=xml"
+      },
+      "target_revision": "408AC0000000109_20201001_502AC0000000022"
+    },
+    {
+      "citations": [
+        {
+          "address": [
+            "5",
+            "4"
+          ],
+          "quote": "平成八年法律第百九号）第五条第四号",
+          "span": [
+            79,
+            96
+          ],
+          "target": {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+            "text": "四　日本国内に住所（法人にあっては、事務所又は営業所。以下この号において同じ。）がない者又は住所が知れない者に対する財産権上の訴え"
+          }
+        }
+      ],
+      "legal_applicability": "unverified",
+      "reference": {
+        "address": [
+          "5",
+          "",
+          "4"
+        ],
+        "asof": "2022-05-25",
+        "law_candidates": [
+          "408AC0000000109"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成八年法律第百九号）第五条第四号",
+        "revision": "360AC0000000043_20220525_504AC0000000048",
+        "source_sha256": "628f654123e5177649a4de3b33ef1a466c7c02a336f3255978a99c52ff07ea5f",
+        "span": [
+          79,
+          96
+        ],
+        "status": "paragraph-context-unresolved",
+        "targets": []
+      },
+      "source_archive": "api/historical-text/360AC0000000043_20220525_504AC0000000048.xml.gz",
+      "source_article": "47",
+      "source_sentence": "日本国内に住所又は居所（法人にあつては、営業所）を有しない者の回路配置利用権その他回路配置利用権に関する権利については、経済産業省の所在地をもつて民事訴訟法（平成八年法律第百九号）第五条第四号の財産の所在地とみなす。",
+      "target_receipt": {
+        "date": "2022-05-25",
+        "selection": "as-of-api",
+        "sha256": "69bc70578df57aecae38841fe7e00aecac323dd88f3b95d9c28c369f7963153d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2022-05-25&response_format=xml"
+      },
+      "target_revision": "408AC0000000109_20220525_504AC0000000048"
+    },
+    {
+      "citations": [
+        {
+          "address": [
+            "3_3",
+            "7",
+            "ハ"
+          ],
+          "quote": "平成八年法律第百九号）第三条の三第七号ハ",
+          "span": [
+            6,
+            26
+          ],
+          "suffix": "ハ",
+          "suffix_span": [
+            25,
+            26
+          ],
+          "target": {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[1]/Sentence[1]",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          }
+        },
+        {
+          "address": [
+            "5",
+            "8",
+            "ハ"
+          ],
+          "quote": "第五条第八号ハ",
+          "span": [
+            28,
+            35
+          ],
+          "suffix": "ハ",
+          "suffix_span": [
+            34,
+            35
+          ],
+          "target": {
+            "label": "ハ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[4]",
+            "publication_text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          }
+        }
+      ],
+      "legal_applicability": "unverified",
+      "reference": {
+        "address": [
+          "3_3",
+          "",
+          "7"
+        ],
+        "asof": "2022-06-01",
+        "law_candidates": [
+          "408AC0000000109"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[15]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成八年法律第百九号）第三条の三第七号",
+        "revision": "326AC0100000198_20220601_503AC0000000072",
+        "source_sha256": "4d150e39b5fb545e0e3a2687a2f3bb0d29884933a7f071fd877056f8b449c61b",
+        "span": [
+          6,
+          25
+        ],
+        "status": "paragraph-context-unresolved",
+        "targets": []
+      },
+      "source_archive": "api/historical-text/326AC0100000198_20220601_503AC0000000072.xml.gz",
+      "source_article": "185",
+      "source_companion_sentence": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[15]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "text": "この場合において、これらの規定中「発起人」とあるのは、「設立企画人」と読み替えるものとする。"
+      },
+      "source_sentence": "民事訴訟法（平成八年法律第百九号）第三条の三第七号ハ及び第五条第八号ハの規定は、投資法人について準用する。",
+      "target_receipt": {
+        "date": "2022-06-01",
+        "selection": "as-of-api",
+        "sha256": "69bc70578df57aecae38841fe7e00aecac323dd88f3b95d9c28c369f7963153d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2022-06-01&response_format=xml"
+      },
+      "target_revision": "408AC0000000109_20220525_504AC0000000048"
+    },
+    {
+      "citations": [
+        {
+          "address": [
+            "3_3",
+            "7",
+            "ハ"
+          ],
+          "quote": "平成八年法律第百九号）第三条の三第七号ハ",
+          "span": [
+            6,
+            26
+          ],
+          "suffix": "ハ",
+          "suffix_span": [
+            25,
+            26
+          ],
+          "target": {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[1]/Sentence[1]",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          }
+        },
+        {
+          "address": [
+            "5",
+            "8",
+            "ハ"
+          ],
+          "quote": "第五条第八号ハ",
+          "span": [
+            28,
+            35
+          ],
+          "suffix": "ハ",
+          "suffix_span": [
+            34,
+            35
+          ],
+          "target": {
+            "label": "ハ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[4]",
+            "publication_text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          }
+        }
+      ],
+      "legal_applicability": "unverified",
+      "reference": {
+        "address": [
+          "3_3",
+          "",
+          "7"
+        ],
+        "asof": "2023-11-29",
+        "law_candidates": [
+          "408AC0000000109"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[15]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成八年法律第百九号）第三条の三第七号",
+        "revision": "326AC0100000198_20231129_505AC0000000080",
+        "source_sha256": "57115a6163170ebd6380f22cc9ecd994bd433104b8d59c00719fdbee60d0405e",
+        "span": [
+          6,
+          25
+        ],
+        "status": "paragraph-context-unresolved",
+        "targets": []
+      },
+      "source_archive": "api/historical-text/326AC0100000198_20231129_505AC0000000080.xml.gz",
+      "source_article": "185",
+      "source_companion_sentence": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[3]/Chapter[1]/Section[15]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "text": "この場合において、これらの規定中「発起人」とあるのは、「設立企画人」と読み替えるものとする。"
+      },
+      "source_sentence": "民事訴訟法（平成八年法律第百九号）第三条の三第七号ハ及び第五条第八号ハの規定は、投資法人について準用する。",
+      "target_receipt": {
+        "date": "2023-11-29",
+        "selection": "as-of-api",
+        "sha256": "048a9da67cfc14667586bd5c149b98483d6ef9c838c20a951c0e70e5aff68502",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000109?asof=2023-11-29&response_format=xml"
+      },
+      "target_revision": "408AC0000000109_20231115_505AC0000000028"
+    }
+  ],
+  "publications": {
+    "article_3_3": {
+      "cells": [
+        {
+          "item": 1,
+          "left": [
+            "一　契約上の債務の履行の請求を目的とする訴え又は契約上の債務に関して行われた事務管理若しくは生じた不当利得に係る請求、契約上の債務の不履行による損害賠償の請求その他契約上の債務に関する請求を目的とする訴え"
+          ],
+          "right": "契約において定められた当該債務の履行地が日本国内にあるとき、又は契約において選択された地の法によれば当該債務の履行地が日本国内にあるとき。"
+        },
+        {
+          "item": 2,
+          "left": [
+            "二　手形又は小切手による金銭の支払の請求を目的とする訴え"
+          ],
+          "right": "手形又は小切手の支払地が日本国内にあるとき。"
+        },
+        {
+          "item": 3,
+          "left": [
+            "三　財産権上の訴え"
+          ],
+          "right": "請求の目的が日本国内にあるとき、又は当該訴えが金銭の支払を請求するものである場合には差し押さえることができる被告の財産が日本国内にあるとき（その財産の価額が著しく低いときを除く。）。"
+        },
+        {
+          "item": 4,
+          "left": [
+            "四　事務所又は営業所を有する者に対する訴えでその事務所又は営業所における業務に関するもの"
+          ],
+          "right": "当該事務所又は営業所が日本国内にあるとき。"
+        },
+        {
+          "item": 5,
+          "left": [
+            "五　日本において事業を行う者（日本において取引を継続してする外国会社（会社法（平成十七年法律第八十六号）第二条第二号に規定する外国会社をいう。）を含む。）に対する訴え"
+          ],
+          "right": "当該訴えがその者の日本における業務に関するものであるとき。"
+        },
+        {
+          "item": 6,
+          "left": [
+            "六　船舶債権その他船舶を担保とする債権に基づく訴え"
+          ],
+          "right": "船舶が日本国内にあるとき。"
+        },
+        {
+          "item": 7,
+          "left": [
+            "七　会社その他の社団又は財団に関する訴えで次に掲げるもの",
+            "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+            "ロ　社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+            "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの"
+          ],
+          "right": "社団又は財団が法人である場合にはそれが日本の法令により設立されたものであるとき、法人でない場合にはその主たる事務所又は営業所が日本国内にあるとき。"
+        },
+        {
+          "item": 8,
+          "left": [
+            "八　不法行為に関する訴え"
+          ],
+          "right": "不法行為があった地が日本国内にあるとき（外国で行われた加害行為の結果が日本国内で発生した場合において、日本国内におけるその結果の発生が通常予見することのできないものであったときを除く。）。"
+        },
+        {
+          "item": 9,
+          "left": [
+            "九　船舶の衝突その他海上の事故に基づく損害賠償の訴え"
+          ],
+          "right": "損害を受けた船舶が最初に到達した地が日本国内にあるとき。"
+        },
+        {
+          "item": 10,
+          "left": [
+            "十　海難救助に関する訴え"
+          ],
+          "right": "海難救助があった地又は救助された船舶が最初に到達した地が日本国内にあるとき。"
+        },
+        {
+          "item": 11,
+          "left": [
+            "十一　不動産に関する訴え"
+          ],
+          "right": "不動産が日本国内にあるとき。"
+        },
+        {
+          "item": 12,
+          "left": [
+            "十二　相続権若しくは遺留分に関する訴え又は遺贈その他死亡によって効力を生ずべき行為に関する訴え"
+          ],
+          "right": "相続開始の時における被相続人の住所が日本国内にあるとき、住所がない場合又は住所が知れない場合には相続開始の時における被相続人の居所が日本国内にあるとき、居所がない場合又は居所が知れない場合には被相続人が相続開始の前に日本国内に住所を有していたとき（日本国内に最後に住所を有していた後に外国に住所を有していたときを除く。）。"
+        },
+        {
+          "item": 13,
+          "left": [
+            "十三　相続債権その他相続財産の負担に関する訴えで前号に掲げる訴えに該当しないもの"
+          ],
+          "right": "同号に定めるとき。"
+        }
+      ],
+      "commencement_and_transitional_provisions": [
+        [
+          "DA00074",
+          "第一条　この法律は、公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。"
+        ],
+        [
+          "DA00076",
+          "第二条　第一条の規定による改正後の民事訴訟法の規定（第三条の七を除く。）は、この法律の施行の際現に係属している訴訟の日本の裁判所の管轄権及び管轄に関しては、適用しない。"
+        ],
+        [
+          "DA00077",
+          "２　第一条の規定による改正後の民事訴訟法第三条の七の規定は、この法律の施行前にした特定の国の裁判所に訴えを提起することができる旨の合意については、適用しない。"
+        ]
+      ],
+      "house_logical_table": 3,
+      "investment_act_article_185_edit": [
+        [
+          "DA00080",
+          "第三条　投資信託及び投資法人に関する法律（昭和二十六年法律第百九十八号）の一部を次のように改正する。"
+        ],
+        [
+          "DA00081",
+          "第百八十五条中「（平成八年法律第百九号）」の下に「第三条の三第七号ハ及び」を加え、「同号ハ」を「これらの規定」に改める。"
+        ]
+      ],
+      "item_7_subitems": [
+        {
+          "body": "会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+          "label": "イ",
+          "printed": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの"
+        },
+        {
+          "body": "社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+          "label": "ロ",
+          "printed": "ロ　社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの"
+        },
+        {
+          "body": "会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+          "label": "ハ",
+          "printed": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+        },
+        {
+          "body": "会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+          "label": "ニ",
+          "printed": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの"
+        }
+      ],
+      "lead": [
+        "CA00022",
+        "第三条の三　次の各号に掲げる訴えは、それぞれ当該各号に定めるときは、日本の裁判所に提起することができる。"
+      ],
+      "source": {
+        "archive": "ndl/house-enactments/805c4fe9f81bbe2373ce7030f6698fad0355f98ca9267912d5f914441d1169a0.html",
+        "bytes": 26433,
+        "page_title": "民事訴訟法及び民事保全法の一部を改正する法律",
+        "sha256": "10f8fc9db322ae918a81327a79f8dcf108a01d70f0223341f2428da722a14222",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110502036.htm"
+      }
+    },
+    "article_5": {
+      "anchor": "CA00021",
+      "item_4": [
+        "四　日本国内に住所（法人にあっては、事務所又は営業所。以下この号において同じ。）がない者又は住所が知れない者に対する財産権上の訴え",
+        "請求若しくはその担保の目的又は差し押さえることができる被告の財産の所在地"
+      ],
+      "item_8": [
+        "八　会社その他の社団又は財団に関する訴えで次に掲げるもの",
+        "社団又は財団の普通裁判籍の所在地"
+      ],
+      "item_8_subitems": [
+        {
+          "body": "会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+          "label": "イ",
+          "printed": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの"
+        },
+        {
+          "body": "社団又は財団から役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+          "label": "ロ",
+          "printed": "ロ　社団又は財団から役員又は役員であった者に対する訴えで役員としての資格に基づくもの"
+        },
+        {
+          "body": "会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+          "label": "ハ",
+          "printed": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+        },
+        {
+          "body": "会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+          "label": "ニ",
+          "printed": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの"
+        }
+      ],
+      "lead": "次の各号に掲げる訴えは、それぞれ当該各号に定める地を管轄する裁判所に提起することができる。",
+      "source": {
+        "archive": "ndl/house-enactments/7a7fb4081534dbe88461e7a6344ddd9ae6629cb1aad134e6634280d93270030c.html",
+        "bytes": 218373,
+        "page_title": "法律第百九号（平八・六・二六）",
+        "sha256": "ff197f6b423e144c34742f58c37e674f503ef2972c6b64246f86d76ab4296102",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13619960626109.htm"
+      }
+    },
+    "investment_article_185_before_2011": {
+      "anchor": "CA04864",
+      "source": {
+        "archive": "ndl/house-enactments/336a33c2c738f3df8b4b07d820b250fa52843c8f34fc162371597ca690a696b3.html",
+        "bytes": 4433233,
+        "page_title": "会社法の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "1418e20943c72fe9b1965319cb980cdd7097466b7e50c0e1c6334ef59289382b",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm"
+      },
+      "text": "第百八十五条　民事訴訟法（平成八年法律第百九号）第五条第八号ハの規定は、投資法人について準用する。この場合において、同号ハ中「発起人」とあるのは、「設立企画人」と読み替えるものとする。"
+    },
+    "layout_act_article_47": {
+      "citation_amendment": {
+        "article_lead": [
+          "CA00301",
+          "第四十六条　半導体集積回路の回路配置に関する法律（昭和六十年法律第四十三号）の一部を次のように改正する。"
+        ],
+        "directive": [
+          "CA00302",
+          "第四十七条中「民事訴訟法（明治二十三年法律第二十九号）第八条」を「民事訴訟法（平成八年法律第百九号）第五条第四号」に改める。"
+        ],
+        "source": {
+          "archive": "ndl/house-enactments/c332bcad43e63c5d7441ffecac2adf13a7b3d0e881ab427b06a225b973be30b0.html",
+          "bytes": 67110,
+          "page_title": "法律第百十号（平八・六・二六）",
+          "sha256": "95498258c5dd25a0d92aacd20792803cc91471d866a0f0ba99d8fe6f0a450dfa",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13619960626110.htm"
+        }
+      },
+      "ministry_amendment": {
+        "article_lead": "第九百六十六条　半導体集積回路の回路配置に関する法律（昭和六十年法律第四十三号）の一部を次のように改正する。",
+        "directive": "本則中「通商産業大臣」を「経済産業大臣」に、「通商産業省令」を「経済産業省令」に、「通商産業省の」を「経済産業省の」に\n改める。",
+        "source": {
+          "archive": "ndl/house-enactments/690d444ed3f5052529d040a6bcdca11874b5fe9588cb2b2c8d80e24daf7a71aa.html",
+          "bytes": 1004854,
+          "page_title": "中央省庁等改革関係法施行法",
+          "sha256": "48f3cf20c8e8aa1623891db920990f143333d51103fd17e133c9ca9e4c08f2f0",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h146160.htm"
+        }
+      },
+      "original": {
+        "anchor": "CA00192",
+        "source": {
+          "archive": "ndl/house-enactments/1ba51973649155307fd8db172bbb63ede9cce7c441b3f3dd7a92f457132c71b8.html",
+          "bytes": 47733,
+          "page_title": "法律第四十三号（昭六〇・五・三一）",
+          "sha256": "479a8650045c145ab2284473562258df0c51eba7144da92a91fe22be175160a5",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10219850531043.htm"
+        },
+        "text": "第四十七条　日本国内に住所又は居所（法人にあつては、営業所）を有しない者の回路配置利用権その他回路配置利用権に関する権利については、通商産業省の所在地をもつて民事訴訟法（明治二十三年法律第二十九号）第八条の財産の所在地とみなす。"
+      },
+      "reconstructed_article_47": "日本国内に住所又は居所（法人にあつては、営業所）を有しない者の回路配置利用権その他回路配置利用権に関する権利については、経済産業省の所在地をもつて民事訴訟法（平成八年法律第百九号）第五条第四号の財産の所在地とみなす。"
+    },
+    "reconstructed_investment_article_185": "民事訴訟法（平成八年法律第百九号）第三条の三第七号ハ及び第五条第八号ハの規定は、投資法人について準用する。この場合において、これらの規定中「発起人」とあるのは、「設立企画人」と読み替えるものとする。"
+  },
+  "target_editions": [
+    {
+      "article_5": {
+        "item_4": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+            "text": "四　日本国内に住所（法人にあっては、事務所又は営業所。以下この号において同じ。）がない者又は住所が知れない者に対する財産権上の訴え"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[2]/Sentence[1]",
+            "text": "請求若しくはその担保の目的又は差し押さえることができる被告の財産の所在地"
+          }
+        ],
+        "item_8": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+            "text": "八　会社その他の社団又は財団に関する訴えで次に掲げるもの"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[2]/Sentence[1]",
+            "text": "社団又は財団の普通裁判籍の所在地"
+          }
+        ],
+        "item_8_subitems": [
+          {
+            "label": "イ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[1]/Sentence[1]",
+            "publication_text": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+            "text": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの"
+          },
+          {
+            "label": "ロ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[1]/Sentence[1]",
+            "publication_text": "ロ　社団又は財団から役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+            "text": "ロ　社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの"
+          },
+          {
+            "label": "ハ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[1]/Sentence[1]",
+            "publication_text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          },
+          {
+            "label": "ニ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[12]/TableColumn[1]/Sentence[1]",
+            "publication_text": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+            "text": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの"
+          }
+        ],
+        "layout": "subitems-in-rows",
+        "rows": 19
+      },
+      "revision": "408AC0000000109_20121001_424AC0000000030"
+    },
+    {
+      "article_3_3": {
+        "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]",
+        "condition_rowspan": 5,
+        "item_7_condition": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[2]/Sentence[1]",
+          "text": "社団又は財団が法人である場合にはそれが日本の法令により設立されたものであるとき、法人でない場合にはその主たる事務所又は営業所が日本国内にあるとき。"
+        },
+        "item_7_parent": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[1]/Sentence[1]",
+          "text": "七　会社その他の社団又は財団に関する訴えで次に掲げるもの"
+        },
+        "item_7_subitems": [
+          {
+            "body": "会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+            "label": "イ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+            "printed": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+            "row": 8
+          },
+          {
+            "body": "社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+            "label": "ロ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[1]/Sentence[1]",
+            "printed": "ロ　社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+            "row": 9
+          },
+          {
+            "body": "会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "label": "ハ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[1]/Sentence[1]",
+            "printed": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "row": 10
+          },
+          {
+            "body": "会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+            "label": "ニ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[1]/Sentence[1]",
+            "printed": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+            "row": 11
+          }
+        ],
+        "logical_rows": 13,
+        "matched_logical_cells": 26,
+        "physical_rows": 17,
+        "table_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]"
+      },
+      "article_5": {
+        "item_4": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+            "text": "四　日本国内に住所（法人にあっては、事務所又は営業所。以下この号において同じ。）がない者又は住所が知れない者に対する財産権上の訴え"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[3]/Sentence[1]",
+            "text": "請求若しくはその担保の目的又は差し押さえることができる被告の財産の所在地"
+          }
+        ],
+        "item_8": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+            "text": "八　会社その他の社団又は財団に関する訴えで次に掲げるもの"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[3]/Sentence[1]",
+            "text": "社団又は財団の普通裁判籍の所在地"
+          }
+        ],
+        "item_8_subitems": [
+          {
+            "label": "イ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[2]",
+            "publication_text": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+            "text": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの"
+          },
+          {
+            "label": "ロ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[3]",
+            "publication_text": "ロ　社団又は財団から役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+            "text": "ロ　社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの"
+          },
+          {
+            "label": "ハ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[4]",
+            "publication_text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          },
+          {
+            "label": "ニ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[5]",
+            "publication_text": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+            "text": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの"
+          }
+        ],
+        "layout": "subitems-in-cell",
+        "rows": 15
+      },
+      "revision": "408AC0000000109_20170602_429AC0000000045"
+    },
+    {
+      "article_3_3": {
+        "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]",
+        "condition_rowspan": 5,
+        "item_7_condition": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[2]/Sentence[1]",
+          "text": "社団又は財団が法人である場合にはそれが日本の法令により設立されたものであるとき、法人でない場合にはその主たる事務所又は営業所が日本国内にあるとき。"
+        },
+        "item_7_parent": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[1]/Sentence[1]",
+          "text": "七　会社その他の社団又は財団に関する訴えで次に掲げるもの"
+        },
+        "item_7_subitems": [
+          {
+            "body": "会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+            "label": "イ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+            "printed": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+            "row": 8
+          },
+          {
+            "body": "社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+            "label": "ロ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[1]/Sentence[1]",
+            "printed": "ロ　社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+            "row": 9
+          },
+          {
+            "body": "会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "label": "ハ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[1]/Sentence[1]",
+            "printed": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "row": 10
+          },
+          {
+            "body": "会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+            "label": "ニ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[1]/Sentence[1]",
+            "printed": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+            "row": 11
+          }
+        ],
+        "logical_rows": 13,
+        "matched_logical_cells": 26,
+        "physical_rows": 17,
+        "table_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]"
+      },
+      "article_5": {
+        "item_4": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+            "text": "四　日本国内に住所（法人にあっては、事務所又は営業所。以下この号において同じ。）がない者又は住所が知れない者に対する財産権上の訴え"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[3]/Sentence[1]",
+            "text": "請求若しくはその担保の目的又は差し押さえることができる被告の財産の所在地"
+          }
+        ],
+        "item_8": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+            "text": "八　会社その他の社団又は財団に関する訴えで次に掲げるもの"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[3]/Sentence[1]",
+            "text": "社団又は財団の普通裁判籍の所在地"
+          }
+        ],
+        "item_8_subitems": [
+          {
+            "label": "イ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[2]",
+            "publication_text": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+            "text": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの"
+          },
+          {
+            "label": "ロ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[3]",
+            "publication_text": "ロ　社団又は財団から役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+            "text": "ロ　社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの"
+          },
+          {
+            "label": "ハ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[4]",
+            "publication_text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          },
+          {
+            "label": "ニ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[5]",
+            "publication_text": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+            "text": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの"
+          }
+        ],
+        "layout": "subitems-in-cell",
+        "rows": 15
+      },
+      "revision": "408AC0000000109_20200401_429AC0000000045"
+    },
+    {
+      "article_3_3": {
+        "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]",
+        "condition_rowspan": 5,
+        "item_7_condition": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[2]/Sentence[1]",
+          "text": "社団又は財団が法人である場合にはそれが日本の法令により設立されたものであるとき、法人でない場合にはその主たる事務所又は営業所が日本国内にあるとき。"
+        },
+        "item_7_parent": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[1]/Sentence[1]",
+          "text": "七　会社その他の社団又は財団に関する訴えで次に掲げるもの"
+        },
+        "item_7_subitems": [
+          {
+            "body": "会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+            "label": "イ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+            "printed": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+            "row": 8
+          },
+          {
+            "body": "社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+            "label": "ロ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[1]/Sentence[1]",
+            "printed": "ロ　社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+            "row": 9
+          },
+          {
+            "body": "会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "label": "ハ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[1]/Sentence[1]",
+            "printed": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "row": 10
+          },
+          {
+            "body": "会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+            "label": "ニ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[1]/Sentence[1]",
+            "printed": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+            "row": 11
+          }
+        ],
+        "logical_rows": 13,
+        "matched_logical_cells": 26,
+        "physical_rows": 17,
+        "table_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]"
+      },
+      "article_5": {
+        "item_4": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+            "text": "四　日本国内に住所（法人にあっては、事務所又は営業所。以下この号において同じ。）がない者又は住所が知れない者に対する財産権上の訴え"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[3]/Sentence[1]",
+            "text": "請求若しくはその担保の目的又は差し押さえることができる被告の財産の所在地"
+          }
+        ],
+        "item_8": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+            "text": "八　会社その他の社団又は財団に関する訴えで次に掲げるもの"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[3]/Sentence[1]",
+            "text": "社団又は財団の普通裁判籍の所在地"
+          }
+        ],
+        "item_8_subitems": [
+          {
+            "label": "イ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[2]",
+            "publication_text": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+            "text": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの"
+          },
+          {
+            "label": "ロ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[3]",
+            "publication_text": "ロ　社団又は財団から役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+            "text": "ロ　社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの"
+          },
+          {
+            "label": "ハ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[4]",
+            "publication_text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          },
+          {
+            "label": "ニ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[5]",
+            "publication_text": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+            "text": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの"
+          }
+        ],
+        "layout": "subitems-in-cell",
+        "rows": 15
+      },
+      "revision": "408AC0000000109_20201001_502AC0000000022"
+    },
+    {
+      "article_3_3": {
+        "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]",
+        "condition_rowspan": 5,
+        "item_7_condition": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[2]/Sentence[1]",
+          "text": "社団又は財団が法人である場合にはそれが日本の法令により設立されたものであるとき、法人でない場合にはその主たる事務所又は営業所が日本国内にあるとき。"
+        },
+        "item_7_parent": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[1]/Sentence[1]",
+          "text": "七　会社その他の社団又は財団に関する訴えで次に掲げるもの"
+        },
+        "item_7_subitems": [
+          {
+            "body": "会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+            "label": "イ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+            "printed": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+            "row": 8
+          },
+          {
+            "body": "社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+            "label": "ロ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[1]/Sentence[1]",
+            "printed": "ロ　社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+            "row": 9
+          },
+          {
+            "body": "会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "label": "ハ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[1]/Sentence[1]",
+            "printed": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "row": 10
+          },
+          {
+            "body": "会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+            "label": "ニ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[1]/Sentence[1]",
+            "printed": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+            "row": 11
+          }
+        ],
+        "logical_rows": 13,
+        "matched_logical_cells": 26,
+        "physical_rows": 17,
+        "table_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]"
+      },
+      "article_5": {
+        "item_4": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+            "text": "四　日本国内に住所（法人にあっては、事務所又は営業所。以下この号において同じ。）がない者又は住所が知れない者に対する財産権上の訴え"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[3]/Sentence[1]",
+            "text": "請求若しくはその担保の目的又は差し押さえることができる被告の財産の所在地"
+          }
+        ],
+        "item_8": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+            "text": "八　会社その他の社団又は財団に関する訴えで次に掲げるもの"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[3]/Sentence[1]",
+            "text": "社団又は財団の普通裁判籍の所在地"
+          }
+        ],
+        "item_8_subitems": [
+          {
+            "label": "イ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[2]",
+            "publication_text": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+            "text": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの"
+          },
+          {
+            "label": "ロ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[3]",
+            "publication_text": "ロ　社団又は財団から役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+            "text": "ロ　社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの"
+          },
+          {
+            "label": "ハ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[4]",
+            "publication_text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          },
+          {
+            "label": "ニ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[5]",
+            "publication_text": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+            "text": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの"
+          }
+        ],
+        "layout": "subitems-in-cell",
+        "rows": 15
+      },
+      "revision": "408AC0000000109_20220525_504AC0000000048"
+    },
+    {
+      "article_3_3": {
+        "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]",
+        "condition_rowspan": 5,
+        "item_7_condition": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[2]/Sentence[1]",
+          "text": "社団又は財団が法人である場合にはそれが日本の法令により設立されたものであるとき、法人でない場合にはその主たる事務所又は営業所が日本国内にあるとき。"
+        },
+        "item_7_parent": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[1]/Sentence[1]",
+          "text": "七　会社その他の社団又は財団に関する訴えで次に掲げるもの"
+        },
+        "item_7_subitems": [
+          {
+            "body": "会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+            "label": "イ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+            "printed": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+            "row": 8
+          },
+          {
+            "body": "社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+            "label": "ロ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[1]/Sentence[1]",
+            "printed": "ロ　社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+            "row": 9
+          },
+          {
+            "body": "会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "label": "ハ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[1]/Sentence[1]",
+            "printed": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "row": 10
+          },
+          {
+            "body": "会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+            "label": "ニ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[1]/Sentence[1]",
+            "printed": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+            "row": 11
+          }
+        ],
+        "logical_rows": 13,
+        "matched_logical_cells": 26,
+        "physical_rows": 17,
+        "table_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[1]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]"
+      },
+      "article_5": {
+        "item_4": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+            "text": "四　日本国内に住所（法人にあっては、事務所又は営業所。以下この号において同じ。）がない者又は住所が知れない者に対する財産権上の訴え"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[3]/Sentence[1]",
+            "text": "請求若しくはその担保の目的又は差し押さえることができる被告の財産の所在地"
+          }
+        ],
+        "item_8": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+            "text": "八　会社その他の社団又は財団に関する訴えで次に掲げるもの"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[3]/Sentence[1]",
+            "text": "社団又は財団の普通裁判籍の所在地"
+          }
+        ],
+        "item_8_subitems": [
+          {
+            "label": "イ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[2]",
+            "publication_text": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの",
+            "text": "イ　会社その他の社団からの社員若しくは社員であった者に対する訴え、社員からの社員若しくは社員であった者に対する訴え又は社員であった者からの社員に対する訴えで、社員としての資格に基づくもの"
+          },
+          {
+            "label": "ロ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[3]",
+            "publication_text": "ロ　社団又は財団から役員又は役員であった者に対する訴えで役員としての資格に基づくもの",
+            "text": "ロ　社団又は財団からの役員又は役員であった者に対する訴えで役員としての資格に基づくもの"
+          },
+          {
+            "label": "ハ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[4]",
+            "publication_text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの",
+            "text": "ハ　会社からの発起人若しくは発起人であった者又は検査役若しくは検査役であった者に対する訴えで発起人又は検査役としての資格に基づくもの"
+          },
+          {
+            "label": "ニ",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[2]/Section[2]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[5]",
+            "publication_text": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの",
+            "text": "ニ　会社その他の社団の債権者からの社員又は社員であった者に対する訴えで社員としての資格に基づくもの"
+          }
+        ],
+        "layout": "subitems-in-cell",
+        "rows": 15
+      },
+      "revision": "408AC0000000109_20231115_505AC0000000028"
+    }
+  ]
+}
