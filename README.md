@@ -102,7 +102,9 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make legacy-civil-preservation-audit` checks legacy e-Gov displays for 28 dated citations. It reconstructs Civil Preservation Act Article 56 at its 2009 citation date from the enacted amendment, corroborated commencement evidence and two original HTML captures. [Evidence and reproduction](GOALS.md#旧e-govの28照会と民事保全法第56条の復元)
 
-`make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 26 reconstructed and 35 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
+`make shared-legacy-commencement-audit` checks 28 citation–amendment pairs against enacted clauses and corroborating e-Gov revisions. `make legacy-stable-article-audit` verifies the evidence for National Government Organization Act Article 8 at the 2013-01-01 citation date. [Scope, evidence and reproduction](GOALS.md#共通改正法の条項別施行と国家行政組織法第8条)
+
+`make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 27 reconstructed and 34 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
 

@@ -1,6 +1,7 @@
 {
   "cohort_count": 61,
   "inputs": {
+    "historical-administrative-organization-html-stability.json": "da150e5596517aef2d15ffe20710e3f20af7fe09d81787d9e795c454f70709bb",
     "historical-civil-modernization-replay.json": "fadfc06cfb34203de40eb506d4161410f795f0002670ba6938af346086eeb49d",
     "historical-civil-preservation-html-replay.json": "a53881bbb0e68492c5ceddf60688de1f63aa459f8bfa254ac0549f0d251cf8df",
     "historical-civil-rehabilitation-replay.json": "e6e86b19d6e34e7b589bc5102ee6ca9c4f6a34156ea46f84cd52cc0802ee996d",
@@ -17,9 +18,10 @@
     "local-government-commencement.json": "22b7fe88b7ee020139d90bace683ffbf13263a985039b4f6af9e5b5cdf80fbc8",
     "local-government-definition.json": "a9237553b42511592f341508beced7576a62c328a90174ab8a181a67638d8739",
     "local-government-history.json": "6a8b3ab1636ff14c606d0fcddc311fc9b02ac2b016c8d86971fd6e8c4ed6ee6d",
-    "local-government-transition.json": "082c494df1eb27c4aa24b2912bd74e2823ef93a60475446a56059f2a954ffa65"
+    "local-government-transition.json": "082c494df1eb27c4aa24b2912bd74e2823ef93a60475446a56059f2a954ffa65",
+    "shared-legacy-commencement.json": "250efb5186ee787ab20694d3a931a4663bebd67efb4af2aa1f6a614ca6c07aba"
   },
-  "reconstructed": 26,
+  "reconstructed": 27,
   "records": [
     {
       "citation": {
@@ -132,6 +134,7 @@
         "targets": []
       },
       "law": "132AC0000000048",
+      "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
@@ -344,6 +347,7 @@
         "targets": []
       },
       "law": "322AC0000000132",
+      "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
@@ -428,10 +432,11 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-administrative-organization-html-stability.json",
       "law": "323AC0000000120",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "text_status": "whole-article-stable-under-reviewed-legacy-bracket",
       "title": "国家行政組織法"
     },
     {
@@ -458,6 +463,7 @@
         "targets": []
       },
       "law": "323AC0000000205",
+      "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
@@ -487,6 +493,7 @@
         "targets": []
       },
       "law": "324AC0000000181",
+      "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
@@ -573,6 +580,7 @@
         "targets": []
       },
       "law": "326AC0100000198",
+      "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
@@ -602,6 +610,7 @@
         "targets": []
       },
       "law": "326AC1000000238",
+      "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
@@ -832,6 +841,7 @@
         "targets": []
       },
       "law": "356AC0000000059",
+      "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
@@ -861,6 +871,7 @@
         "targets": []
       },
       "law": "356AC0000000059",
+      "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
@@ -1036,6 +1047,7 @@
         "targets": []
       },
       "law": "407AC0000000105",
+      "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
@@ -1123,6 +1135,7 @@
         "targets": []
       },
       "law": "410AC0000000105",
+      "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
@@ -1500,6 +1513,7 @@
         "targets": []
       },
       "law": "416AC0000000154",
+      "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
@@ -1790,20 +1804,20 @@
         "targets": []
       },
       "law": "419AC0000000074",
+      "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
       "text_status": "unverified",
       "title": "株式会社商工組合中央金庫法"
     }
   ],
-  "unverified": 35,
+  "unverified": 34,
   "unverified_by_law": {
     "132AC0000000048": 1,
     "140AC0000000045": 2,
     "322AC0000000067": 3,
     "322AC0000000132": 1,
     "322IO0000000165": 2,
-    "323AC0000000120": 1,
     "323AC0000000205": 1,
     "324AC0000000181": 1,
     "325AC0000000226": 1,

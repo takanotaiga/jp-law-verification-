@@ -1,0 +1,2980 @@
+{
+  "bindings": {
+    "05331179c3fba5abee7ff1abeb347365f0858e682ab7045a5a169fc8b8f2eff5": {
+      "amendment": "平成24年法律第86号",
+      "citation": {
+        "address": [
+          "10",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "322AC0000000132"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[8]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十二年法律第百三十二号）第十条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          8,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "supplement",
+        "条",
+        7
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/ffbf34f7f99f796e7c57401d296ee8132725fee75edccb56fff765770328ef9a.html",
+        "bytes": 89657,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      },
+      "law": "322AC0000000132",
+      "ndl_id": "0000127509",
+      "notices": [
+        {
+          "day": "2015-04-30",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%93%f1%96%40%88%ea%8e%4f%93%f1&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/S22HO132/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425.html",
+            "bytes": 863110,
+            "captured_utc": "2015-04-29T19:19:42+00:00",
+            "cdx_archive": "api/legacy-egov/c81eeb31d79d8f87bf2dbdb665eb303929ad797ef40cf09ce98128e6ebfe24d9.json",
+            "cdx_record": {
+              "digest": "NFKNOZKUZYAW72O5XUQQJADVBFFBHWKK",
+              "length": "121355",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/S22/S22HO132.html",
+              "statuscode": "200",
+              "timestamp": "20150429191942",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s22/s22ho132.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS22%2FS22HO132.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425",
+            "timestamp": "20150429191942",
+            "url": "https://web.archive.org/web/20150429191942id_/http://law.e-gov.go.jp/htmldata/S22/S22HO132.html"
+          }
+        },
+        {
+          "day": "2015-06-11",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%93%f1%96%40%88%ea%8e%4f%93%f1&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/S22HO132/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425.html",
+            "bytes": 863110,
+            "captured_utc": "2015-06-11T06:53:26+00:00",
+            "cdx_archive": "api/legacy-egov/c81eeb31d79d8f87bf2dbdb665eb303929ad797ef40cf09ce98128e6ebfe24d9.json",
+            "cdx_record": {
+              "digest": "NFKNOZKUZYAW72O5XUQQJADVBFFBHWKK",
+              "length": "121164",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S22/S22HO132.html",
+              "statuscode": "200",
+              "timestamp": "20150611065326",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s22/s22ho132.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS22%2FS22HO132.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425",
+            "timestamp": "20150611065326",
+            "url": "https://web.archive.org/web/20150611065326id_/http://law.e-gov.go.jp:80/htmldata/S22/S22HO132.html"
+          }
+        }
+      ],
+      "review_sha256": "ff88c1610bd4aae6ae65f110349332c3b4c6b75726323de7d6d62bcb7f67f81e",
+      "schedule_sha256": "178fe995e9af1175e95ec1a6c6988729790c4e9edccef0244b2912833a517ebe"
+    },
+    "1094f47742569e85c3b47df0dfaa46354ea5c580220f2f88ebb0c83f412722ba": {
+      "amendment": "平成24年法律第86号",
+      "citation": {
+        "address": [
+          "10",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "356AC0000000059"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和五十六年法律第五十九号）第十条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          4,
+          21
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "supplement",
+        "条",
+        9
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/ffbf34f7f99f796e7c57401d296ee8132725fee75edccb56fff765770328ef9a.html",
+        "bytes": 89657,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      },
+      "law": "356AC0000000059",
+      "ndl_id": "0000127509",
+      "notices": [
+        {
+          "day": "2015-04-19",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%98%5a%96%40%8c%dc%8b%e3&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/S56HO059/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/d985e9976efc1a8756c340a65716f6b2bf8f589902a97c7602deca478695b18a.html",
+            "bytes": 599411,
+            "captured_utc": "2015-04-19T03:51:50+00:00",
+            "cdx_archive": "api/legacy-egov/db03fcdf2e8dc92f5f6a86897ffb0b24c7ef69fac225c2e8e4ec762cc0e3c76e.json",
+            "cdx_record": {
+              "digest": "PX5WODZWNIFHIJYRWYWBCTJ7RV5LVBVV",
+              "length": "89619",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S56/S56HO059.html",
+              "statuscode": "200",
+              "timestamp": "20150419035150",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s56/s56ho059.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS56%2FS56HO059.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "d985e9976efc1a8756c340a65716f6b2bf8f589902a97c7602deca478695b18a",
+            "timestamp": "20150419035150",
+            "url": "https://web.archive.org/web/20150419035150id_/http://law.e-gov.go.jp:80/htmldata/S56/S56HO059.html"
+          }
+        }
+      ],
+      "review_sha256": "9f7c33c62d83ad854d3f2799334ec84aed2a5f1461d4014c9659fc073d615d9f",
+      "schedule_sha256": "178fe995e9af1175e95ec1a6c6988729790c4e9edccef0244b2912833a517ebe"
+    },
+    "1c3502368d17f4aca2c6617f154f010071e1068870ea09e02a5732dd05e9bce7": {
+      "amendment": "平成26年法律第91号",
+      "citation": {
+        "address": [
+          "97",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "407AC0000000105"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成七年法律第百五号）第九十七条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          5,
+          21
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        43
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/f2a031148efbf5f49d80617eb0f0a6e28c1fea4480ea3ad388a84693cb35baf5.html",
+        "bytes": 434396,
+        "ndl_link": null,
+        "page_title": "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+      },
+      "law": "407AC0000000105",
+      "ndl_id": "0000132966",
+      "notices": [
+        {
+          "day": "2015-03-29",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%8e%b5%96%40%88%ea%81%5a%8c%dc&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%98%5a%8c%8e%93%f1%8f%5c%8e%b5%93%fa%96%40%97%a5%91%e6%8b%e3%8f%5c%88%ea%8d%86&H_PATH=/miseko/H07HO105/H26HO091.html",
+            "law_number": "平成26年法律第91号",
+            "printed": "平成二十六年六月二十七日法律第九十一号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/b504c2cc934e1c9f229cab0886ce3b1219d87cc99d7cc278308b902aa0cbe4a4.html",
+            "bytes": 2191625,
+            "captured_utc": "2015-03-29T13:29:24+00:00",
+            "cdx_archive": "api/legacy-egov/acaeb1b30e91772cbc02145e861cf3967a79d04bd7e387a1eb962c1841aeec66.json",
+            "cdx_record": {
+              "digest": "DGQ3C62SQZNOQBRMI3KM7ZXNAPD7H26C",
+              "length": "303823",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/H07/H07HO105.html",
+              "statuscode": "200",
+              "timestamp": "20150329132924",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h07/h07ho105.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH07%2FH07HO105.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "b504c2cc934e1c9f229cab0886ce3b1219d87cc99d7cc278308b902aa0cbe4a4",
+            "timestamp": "20150329132924",
+            "url": "https://web.archive.org/web/20150329132924id_/http://law.e-gov.go.jp/htmldata/H07/H07HO105.html"
+          }
+        }
+      ],
+      "review_sha256": "f4e5e5a3fcaf9a5710eefe10ddcc8a32479941bb80cf9438cfe18ffbea374678",
+      "schedule_sha256": "a848f82a822b4a961d32e426ab252d958ece66fb2bad6705bde3134052a7fd13"
+    },
+    "212f35914eb48ebd4a4a7134e88e15e5f71a7450d740b06d581341213d089371": {
+      "amendment": "平成26年法律第91号",
+      "citation": {
+        "address": [
+          "3",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "416AC0000000154"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十六年法律第百五十四号）第三条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          103,
+          120
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        53
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/f2a031148efbf5f49d80617eb0f0a6e28c1fea4480ea3ad388a84693cb35baf5.html",
+        "bytes": 434396,
+        "ndl_link": null,
+        "page_title": "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+      },
+      "law": "416AC0000000154",
+      "ndl_id": "0000132966",
+      "notices": [
+        {
+          "day": "2015-01-14",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%88%ea%98%5a%96%40%88%ea%8c%dc%8e%6c&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%98%5a%8c%8e%93%f1%8f%5c%8e%b5%93%fa%96%40%97%a5%91%e6%8b%e3%8f%5c%88%ea%8d%86&H_PATH=/miseko/H16HO154/H26HO091.html",
+            "law_number": "平成26年法律第91号",
+            "printed": "平成二十六年六月二十七日法律第九十一号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/11965d5ac55f3194f5e17c0e410ad08b6f390d48c1f057056347026fca5973f0.html",
+            "bytes": 395718,
+            "captured_utc": "2015-01-14T04:09:43+00:00",
+            "cdx_archive": "api/legacy-egov/af35d122acdaab5a71ef8b6688737a2b721761ab5ee46b4ebcaabb06c364c7a6.json",
+            "cdx_record": {
+              "digest": "IA3ICDISDACVBTR6ZJ25I42Y64GX7IAE",
+              "length": "57709",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/H16/H16HO154.html",
+              "statuscode": "200",
+              "timestamp": "20150114040943",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h16/h16ho154.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH16%2FH16HO154.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "11965d5ac55f3194f5e17c0e410ad08b6f390d48c1f057056347026fca5973f0",
+            "timestamp": "20150114040943",
+            "url": "https://web.archive.org/web/20150114040943id_/http://law.e-gov.go.jp:80/htmldata/H16/H16HO154.html"
+          }
+        }
+      ],
+      "review_sha256": "34a6bfbcfe949a2ece7b85b67ff72e09cbf6ab460cd0e17a70c5b3d56a3b3d1e",
+      "schedule_sha256": "a848f82a822b4a961d32e426ab252d958ece66fb2bad6705bde3134052a7fd13"
+    },
+    "21890846fa6ea63d0f0f3e81ca9cb4981347204fd9d0000039a66708d9cc8870": {
+      "amendment": "平成26年法律第91号",
+      "citation": {
+        "address": [
+          "9_8",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "324AC0000000181"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十四年法律第百八十一号）第九条の八",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          11,
+          31
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        92
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/f2a031148efbf5f49d80617eb0f0a6e28c1fea4480ea3ad388a84693cb35baf5.html",
+        "bytes": 434396,
+        "ndl_link": null,
+        "page_title": "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+      },
+      "law": "324AC0000000181",
+      "ndl_id": "0000132966",
+      "notices": [
+        {
+          "day": "2015-03-24",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%8e%6c%96%40%88%ea%94%aa%88%ea&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%98%5a%8c%8e%93%f1%8f%5c%8e%b5%93%fa%96%40%97%a5%91%e6%8b%e3%8f%5c%88%ea%8d%86&H_PATH=/miseko/S24HO181/H26HO091.html",
+            "law_number": "平成26年法律第91号",
+            "printed": "平成二十六年六月二十七日法律第九十一号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/2b6dfa190b98bc430a43534c40833fb0f93781509051d3a7126f8908233dc828.html",
+            "bytes": 700602,
+            "captured_utc": "2015-03-24T11:29:17+00:00",
+            "cdx_archive": "api/legacy-egov/7c6a2f193aeced5ea9079aade9a401dff49dfd4618a03d0d9e1ed257d4db0721.json",
+            "cdx_record": {
+              "digest": "74WUHSA3VP6BYMUZ4AOUI2DCLEGTWIAZ",
+              "length": "98397",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/S24/S24HO181.html",
+              "statuscode": "200",
+              "timestamp": "20150324112917",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s24/s24ho181.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS24%2FS24HO181.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "2b6dfa190b98bc430a43534c40833fb0f93781509051d3a7126f8908233dc828",
+            "timestamp": "20150324112917",
+            "url": "https://web.archive.org/web/20150324112917id_/http://law.e-gov.go.jp/htmldata/S24/S24HO181.html"
+          }
+        }
+      ],
+      "review_sha256": "3bea2c8820e511212d24650ca943aa347685b3e8f20c86dbcd05af206837442b",
+      "schedule_sha256": "a848f82a822b4a961d32e426ab252d958ece66fb2bad6705bde3134052a7fd13"
+    },
+    "296768d6753b3a2465ddb57c4dae4963f1bf3299c8574321969867c69e4da049": {
+      "amendment": "平成26年法律第91号",
+      "citation": {
+        "address": [
+          "139_8",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "326AC0100000198"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[3]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "quote": "昭和二十六年法律第百九十八号）第百三十九条の八",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          17,
+          40
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        29
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/f2a031148efbf5f49d80617eb0f0a6e28c1fea4480ea3ad388a84693cb35baf5.html",
+        "bytes": 434396,
+        "ndl_link": null,
+        "page_title": "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+      },
+      "law": "326AC0100000198",
+      "ndl_id": "0000132966",
+      "notices": [
+        {
+          "day": "2014-09-30",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%98%5a%96%40%88%ea%8b%e3%94%aa&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%98%5a%8c%8e%93%f1%8f%5c%8e%b5%93%fa%96%40%97%a5%91%e6%8b%e3%8f%5c%88%ea%8d%86&H_PATH=/miseko/S26HO198/H26HO091.html",
+            "law_number": "平成26年法律第91号",
+            "printed": "平成二十六年六月二十七日法律第九十一号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/ca9f8501dbe164969e39900f3081b0630a0673e7ec71edfd002cf63216ffb8be.html",
+            "bytes": 880661,
+            "captured_utc": "2014-09-29T17:36:35+00:00",
+            "cdx_archive": "api/legacy-egov/22a2010e398ece910650ca7ca56f7f8891fc9b69e1773d32459e2ac45be5b510.json",
+            "cdx_record": {
+              "digest": "5PN5QGEJTZTNAUTAYWYNGQF3JUHTZ7WZ",
+              "length": "112397",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/S26/S26HO198.html",
+              "statuscode": "200",
+              "timestamp": "20140929173635",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s26/s26ho198.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS26%2FS26HO198.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+            "sha256": "ca9f8501dbe164969e39900f3081b0630a0673e7ec71edfd002cf63216ffb8be",
+            "timestamp": "20140929173635",
+            "url": "https://web.archive.org/web/20140929173635id_/http://law.e-gov.go.jp/htmldata/S26/S26HO198.html"
+          }
+        },
+        {
+          "day": "2015-01-07",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%98%5a%96%40%88%ea%8b%e3%94%aa&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%98%5a%8c%8e%93%f1%8f%5c%8e%b5%93%fa%96%40%97%a5%91%e6%8b%e3%8f%5c%88%ea%8d%86&H_PATH=/miseko/S26HO198/H26HO091.html",
+            "law_number": "平成26年法律第91号",
+            "printed": "平成二十六年六月二十七日法律第九十一号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/697bd00a60b479a793e6ceff26be034935fee3726171690c3f074dda2a5b3148.html",
+            "bytes": 957448,
+            "captured_utc": "2015-01-06T18:14:33+00:00",
+            "cdx_archive": "api/legacy-egov/22a2010e398ece910650ca7ca56f7f8891fc9b69e1773d32459e2ac45be5b510.json",
+            "cdx_record": {
+              "digest": "K25ISDG2JEJDZU2JKYBPQMOP2QIOHFMX",
+              "length": "121239",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/S26/S26HO198.html",
+              "statuscode": "200",
+              "timestamp": "20150106181433",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s26/s26ho198.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS26%2FS26HO198.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+            "sha256": "697bd00a60b479a793e6ceff26be034935fee3726171690c3f074dda2a5b3148",
+            "timestamp": "20150106181433",
+            "url": "https://web.archive.org/web/20150106181433id_/http://law.e-gov.go.jp/htmldata/S26/S26HO198.html"
+          }
+        }
+      ],
+      "review_sha256": "1618201d882ed7eaaae3ee1ed301d615c0333125904b14c7e12aa3c98a77d81f",
+      "schedule_sha256": "a848f82a822b4a961d32e426ab252d958ece66fb2bad6705bde3134052a7fd13"
+    },
+    "367c4f850af19bff328545b1918c5f480afcd16dc36d9f430198dfefed7a342b": {
+      "amendment": "平成26年法律第44号",
+      "citation": {
+        "address": [
+          "10",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "322AC0000000132"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[8]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十二年法律第百三十二号）第十条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          8,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        4
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/0bc41c2eb993c2cb374cf9849f1a876894013f8d5c166e0a7b8baa97b88c9921.html",
+        "bytes": 161188,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6343899d3b806fa04cb201884dab05c89bb0866d88a00838fa3802516edd0860",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140530044.htm"
+      },
+      "law": "322AC0000000132",
+      "ndl_id": "0000132746",
+      "notices": [
+        {
+          "day": "2015-04-30",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%93%f1%96%40%88%ea%8e%4f%93%f1&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%8c%dc%8c%8e%8e%4f%8f%5c%93%fa%96%40%97%a5%91%e6%8e%6c%8f%5c%8e%6c%8d%86&H_PATH=/miseko/S22HO132/H26HO044.html",
+            "law_number": "平成26年法律第44号",
+            "printed": "平成二十六年五月三十日法律第四十四号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425.html",
+            "bytes": 863110,
+            "captured_utc": "2015-04-29T19:19:42+00:00",
+            "cdx_archive": "api/legacy-egov/c81eeb31d79d8f87bf2dbdb665eb303929ad797ef40cf09ce98128e6ebfe24d9.json",
+            "cdx_record": {
+              "digest": "NFKNOZKUZYAW72O5XUQQJADVBFFBHWKK",
+              "length": "121355",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/S22/S22HO132.html",
+              "statuscode": "200",
+              "timestamp": "20150429191942",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s22/s22ho132.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS22%2FS22HO132.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425",
+            "timestamp": "20150429191942",
+            "url": "https://web.archive.org/web/20150429191942id_/http://law.e-gov.go.jp/htmldata/S22/S22HO132.html"
+          }
+        },
+        {
+          "day": "2015-06-11",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%93%f1%96%40%88%ea%8e%4f%93%f1&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%8c%dc%8c%8e%8e%4f%8f%5c%93%fa%96%40%97%a5%91%e6%8e%6c%8f%5c%8e%6c%8d%86&H_PATH=/miseko/S22HO132/H26HO044.html",
+            "law_number": "平成26年法律第44号",
+            "printed": "平成二十六年五月三十日法律第四十四号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425.html",
+            "bytes": 863110,
+            "captured_utc": "2015-06-11T06:53:26+00:00",
+            "cdx_archive": "api/legacy-egov/c81eeb31d79d8f87bf2dbdb665eb303929ad797ef40cf09ce98128e6ebfe24d9.json",
+            "cdx_record": {
+              "digest": "NFKNOZKUZYAW72O5XUQQJADVBFFBHWKK",
+              "length": "121164",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S22/S22HO132.html",
+              "statuscode": "200",
+              "timestamp": "20150611065326",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s22/s22ho132.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS22%2FS22HO132.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425",
+            "timestamp": "20150611065326",
+            "url": "https://web.archive.org/web/20150611065326id_/http://law.e-gov.go.jp:80/htmldata/S22/S22HO132.html"
+          }
+        }
+      ],
+      "review_sha256": "03ad0d951fab92db526e5d2cd746edb0579fac41292203dd766773145eb39208",
+      "schedule_sha256": "eb12d9d7317b7cd8a9696f53a10b1109ececfe3645513904718d5acbc5eedbd9"
+    },
+    "3ef7db9b503d63bacd6958bfb82cf82657d6fa0582daa471478d3506e2b2c745": {
+      "amendment": "平成24年法律第86号",
+      "citation": {
+        "address": [
+          "3",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "416AC0000000154"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十六年法律第百五十四号）第三条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          103,
+          120
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "supplement",
+        "条",
+        8
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/ffbf34f7f99f796e7c57401d296ee8132725fee75edccb56fff765770328ef9a.html",
+        "bytes": 89657,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      },
+      "law": "416AC0000000154",
+      "ndl_id": "0000127509",
+      "notices": [
+        {
+          "day": "2015-01-14",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%88%ea%98%5a%96%40%88%ea%8c%dc%8e%6c&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/H16HO154/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/11965d5ac55f3194f5e17c0e410ad08b6f390d48c1f057056347026fca5973f0.html",
+            "bytes": 395718,
+            "captured_utc": "2015-01-14T04:09:43+00:00",
+            "cdx_archive": "api/legacy-egov/af35d122acdaab5a71ef8b6688737a2b721761ab5ee46b4ebcaabb06c364c7a6.json",
+            "cdx_record": {
+              "digest": "IA3ICDISDACVBTR6ZJ25I42Y64GX7IAE",
+              "length": "57709",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/H16/H16HO154.html",
+              "statuscode": "200",
+              "timestamp": "20150114040943",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h16/h16ho154.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH16%2FH16HO154.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "11965d5ac55f3194f5e17c0e410ad08b6f390d48c1f057056347026fca5973f0",
+            "timestamp": "20150114040943",
+            "url": "https://web.archive.org/web/20150114040943id_/http://law.e-gov.go.jp:80/htmldata/H16/H16HO154.html"
+          }
+        }
+      ],
+      "review_sha256": "d46f9c319448edcaa11fa1949665494c2c7e5e262e33da4c4d6dae481bdfb9ab",
+      "schedule_sha256": "178fe995e9af1175e95ec1a6c6988729790c4e9edccef0244b2912833a517ebe"
+    },
+    "44cafaa0366ab0341fd94784a5f65336fdf086c374965690f258f30652a5fa09": {
+      "amendment": "平成24年法律第86号",
+      "citation": {
+        "address": [
+          "21",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "419AC0000000074"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成十九年法律第七十四号）第二十一条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          14,
+          32
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "supplement",
+        "条",
+        6
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/ffbf34f7f99f796e7c57401d296ee8132725fee75edccb56fff765770328ef9a.html",
+        "bytes": 89657,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      },
+      "law": "419AC0000000074",
+      "ndl_id": "0000127509",
+      "notices": [
+        {
+          "day": "2015-03-28",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%88%ea%8b%e3%96%40%8e%b5%8e%6c&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/H19HO074/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/ac4272dbf01e568056531c2070d7fe7ab33bbc125de1bbfd859a5a7aff98d6b5.html",
+            "bytes": 271214,
+            "captured_utc": "2015-03-28T03:32:00+00:00",
+            "cdx_archive": "api/legacy-egov/0eae2cad78554458608f146f688f56b5667bcd9d0260ec4d4a7b12b094d7890a.json",
+            "cdx_record": {
+              "digest": "WZSF4EWMKDYEQVZ2TZH7JIZSDYGV5LUL",
+              "length": "41498",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/H19/H19HO074.html",
+              "statuscode": "200",
+              "timestamp": "20150328033200",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h19/h19ho074.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH19%2FH19HO074.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "ac4272dbf01e568056531c2070d7fe7ab33bbc125de1bbfd859a5a7aff98d6b5",
+            "timestamp": "20150328033200",
+            "url": "https://web.archive.org/web/20150328033200id_/http://law.e-gov.go.jp:80/htmldata/H19/H19HO074.html"
+          }
+        }
+      ],
+      "review_sha256": "5b29c26348cd418d35f874d42f66648fbe01ac76181e1f6a323bd2171399952b",
+      "schedule_sha256": "178fe995e9af1175e95ec1a6c6988729790c4e9edccef0244b2912833a517ebe"
+    },
+    "46cb8ea55bcf71faced146b889b22a91b81775c4fa49ab7409d8dc939ee17038": {
+      "amendment": "平成24年法律第86号",
+      "citation": {
+        "address": [
+          "21",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "419AC0000000074"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成十九年法律第七十四号）第二十一条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          14,
+          32
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "supplement",
+        "条",
+        7
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/ffbf34f7f99f796e7c57401d296ee8132725fee75edccb56fff765770328ef9a.html",
+        "bytes": 89657,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      },
+      "law": "419AC0000000074",
+      "ndl_id": "0000127509",
+      "notices": [
+        {
+          "day": "2015-03-28",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%88%ea%8b%e3%96%40%8e%b5%8e%6c&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/H19HO074/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/ac4272dbf01e568056531c2070d7fe7ab33bbc125de1bbfd859a5a7aff98d6b5.html",
+            "bytes": 271214,
+            "captured_utc": "2015-03-28T03:32:00+00:00",
+            "cdx_archive": "api/legacy-egov/0eae2cad78554458608f146f688f56b5667bcd9d0260ec4d4a7b12b094d7890a.json",
+            "cdx_record": {
+              "digest": "WZSF4EWMKDYEQVZ2TZH7JIZSDYGV5LUL",
+              "length": "41498",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/H19/H19HO074.html",
+              "statuscode": "200",
+              "timestamp": "20150328033200",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h19/h19ho074.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH19%2FH19HO074.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "ac4272dbf01e568056531c2070d7fe7ab33bbc125de1bbfd859a5a7aff98d6b5",
+            "timestamp": "20150328033200",
+            "url": "https://web.archive.org/web/20150328033200id_/http://law.e-gov.go.jp:80/htmldata/H19/H19HO074.html"
+          }
+        }
+      ],
+      "review_sha256": "c3e119f57764091c8466178bcbf4bcec3ba1f3d2bca2add1104b150a31ee895c",
+      "schedule_sha256": "178fe995e9af1175e95ec1a6c6988729790c4e9edccef0244b2912833a517ebe"
+    },
+    "50bc392028a332d1d24590fb0d257fd6c3e0c31e550cc7d1702a2ce1dedddc67": {
+      "amendment": "平成26年法律第44号",
+      "citation": {
+        "address": [
+          "21",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "419AC0000000074"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成十九年法律第七十四号）第二十一条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          14,
+          32
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        18
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/0bc41c2eb993c2cb374cf9849f1a876894013f8d5c166e0a7b8baa97b88c9921.html",
+        "bytes": 161188,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6343899d3b806fa04cb201884dab05c89bb0866d88a00838fa3802516edd0860",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140530044.htm"
+      },
+      "law": "419AC0000000074",
+      "ndl_id": "0000132746",
+      "notices": [
+        {
+          "day": "2015-03-28",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%88%ea%8b%e3%96%40%8e%b5%8e%6c&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%8c%dc%8c%8e%8e%4f%8f%5c%93%fa%96%40%97%a5%91%e6%8e%6c%8f%5c%8e%6c%8d%86&H_PATH=/miseko/H19HO074/H26HO044.html",
+            "law_number": "平成26年法律第44号",
+            "printed": "平成二十六年五月三十日法律第四十四号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/ac4272dbf01e568056531c2070d7fe7ab33bbc125de1bbfd859a5a7aff98d6b5.html",
+            "bytes": 271214,
+            "captured_utc": "2015-03-28T03:32:00+00:00",
+            "cdx_archive": "api/legacy-egov/0eae2cad78554458608f146f688f56b5667bcd9d0260ec4d4a7b12b094d7890a.json",
+            "cdx_record": {
+              "digest": "WZSF4EWMKDYEQVZ2TZH7JIZSDYGV5LUL",
+              "length": "41498",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/H19/H19HO074.html",
+              "statuscode": "200",
+              "timestamp": "20150328033200",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h19/h19ho074.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH19%2FH19HO074.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "ac4272dbf01e568056531c2070d7fe7ab33bbc125de1bbfd859a5a7aff98d6b5",
+            "timestamp": "20150328033200",
+            "url": "https://web.archive.org/web/20150328033200id_/http://law.e-gov.go.jp:80/htmldata/H19/H19HO074.html"
+          }
+        }
+      ],
+      "review_sha256": "49a4f4b5e1ce5df8a5b52ad6919bddb1db5f75c494077627dbc0783c294c0fe8",
+      "schedule_sha256": "eb12d9d7317b7cd8a9696f53a10b1109ececfe3645513904718d5acbc5eedbd9"
+    },
+    "5298845d0105980198946b684e8147e0ae45fb9a4590fbff0fbdc89e839e68c7": {
+      "amendment": "平成24年法律第86号",
+      "citation": {
+        "address": [
+          "3",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "416AC0000000154"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十六年法律第百五十四号）第三条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          103,
+          120
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "supplement",
+        "条",
+        9
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/ffbf34f7f99f796e7c57401d296ee8132725fee75edccb56fff765770328ef9a.html",
+        "bytes": 89657,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      },
+      "law": "416AC0000000154",
+      "ndl_id": "0000127509",
+      "notices": [
+        {
+          "day": "2015-01-14",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%88%ea%98%5a%96%40%88%ea%8c%dc%8e%6c&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/H16HO154/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/11965d5ac55f3194f5e17c0e410ad08b6f390d48c1f057056347026fca5973f0.html",
+            "bytes": 395718,
+            "captured_utc": "2015-01-14T04:09:43+00:00",
+            "cdx_archive": "api/legacy-egov/af35d122acdaab5a71ef8b6688737a2b721761ab5ee46b4ebcaabb06c364c7a6.json",
+            "cdx_record": {
+              "digest": "IA3ICDISDACVBTR6ZJ25I42Y64GX7IAE",
+              "length": "57709",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/H16/H16HO154.html",
+              "statuscode": "200",
+              "timestamp": "20150114040943",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h16/h16ho154.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH16%2FH16HO154.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "11965d5ac55f3194f5e17c0e410ad08b6f390d48c1f057056347026fca5973f0",
+            "timestamp": "20150114040943",
+            "url": "https://web.archive.org/web/20150114040943id_/http://law.e-gov.go.jp:80/htmldata/H16/H16HO154.html"
+          }
+        }
+      ],
+      "review_sha256": "04df75fa26f96c852bd6bfadcecc57b58051729f73a75287c3dd0dde2e84428a",
+      "schedule_sha256": "178fe995e9af1175e95ec1a6c6988729790c4e9edccef0244b2912833a517ebe"
+    },
+    "54dfe20a687c77547db56a244226cc77d8f5e49a190aec60f590ee508ff1b341": {
+      "amendment": "平成26年法律第91号",
+      "citation": {
+        "address": [
+          "97",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "407AC0000000105"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成七年法律第百五号）第九十七条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          5,
+          21
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        54
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/f2a031148efbf5f49d80617eb0f0a6e28c1fea4480ea3ad388a84693cb35baf5.html",
+        "bytes": 434396,
+        "ndl_link": null,
+        "page_title": "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+      },
+      "law": "407AC0000000105",
+      "ndl_id": "0000132966",
+      "notices": [
+        {
+          "day": "2015-03-29",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%8e%b5%96%40%88%ea%81%5a%8c%dc&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%98%5a%8c%8e%93%f1%8f%5c%8e%b5%93%fa%96%40%97%a5%91%e6%8b%e3%8f%5c%88%ea%8d%86&H_PATH=/miseko/H07HO105/H26HO091.html",
+            "law_number": "平成26年法律第91号",
+            "printed": "平成二十六年六月二十七日法律第九十一号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/b504c2cc934e1c9f229cab0886ce3b1219d87cc99d7cc278308b902aa0cbe4a4.html",
+            "bytes": 2191625,
+            "captured_utc": "2015-03-29T13:29:24+00:00",
+            "cdx_archive": "api/legacy-egov/acaeb1b30e91772cbc02145e861cf3967a79d04bd7e387a1eb962c1841aeec66.json",
+            "cdx_record": {
+              "digest": "DGQ3C62SQZNOQBRMI3KM7ZXNAPD7H26C",
+              "length": "303823",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/H07/H07HO105.html",
+              "statuscode": "200",
+              "timestamp": "20150329132924",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h07/h07ho105.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH07%2FH07HO105.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "b504c2cc934e1c9f229cab0886ce3b1219d87cc99d7cc278308b902aa0cbe4a4",
+            "timestamp": "20150329132924",
+            "url": "https://web.archive.org/web/20150329132924id_/http://law.e-gov.go.jp/htmldata/H07/H07HO105.html"
+          }
+        }
+      ],
+      "review_sha256": "ddf98398c4ad190d3642637b653dfddc026711f2be357129281371c1d35b50a2",
+      "schedule_sha256": "a848f82a822b4a961d32e426ab252d958ece66fb2bad6705bde3134052a7fd13"
+    },
+    "6d08be851f90bdcdecf455b3f006a313785019c3c5baeb25d98110ffba868167": {
+      "amendment": "平成26年法律第44号",
+      "citation": {
+        "address": [
+          "97",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "407AC0000000105"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成七年法律第百五号）第九十七条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          5,
+          21
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        15
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/0bc41c2eb993c2cb374cf9849f1a876894013f8d5c166e0a7b8baa97b88c9921.html",
+        "bytes": 161188,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6343899d3b806fa04cb201884dab05c89bb0866d88a00838fa3802516edd0860",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140530044.htm"
+      },
+      "law": "407AC0000000105",
+      "ndl_id": "0000132746",
+      "notices": [
+        {
+          "day": "2015-03-29",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%8e%b5%96%40%88%ea%81%5a%8c%dc&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%8c%dc%8c%8e%8e%4f%8f%5c%93%fa%96%40%97%a5%91%e6%8e%6c%8f%5c%8e%6c%8d%86&H_PATH=/miseko/H07HO105/H26HO044.html",
+            "law_number": "平成26年法律第44号",
+            "printed": "平成二十六年五月三十日法律第四十四号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/b504c2cc934e1c9f229cab0886ce3b1219d87cc99d7cc278308b902aa0cbe4a4.html",
+            "bytes": 2191625,
+            "captured_utc": "2015-03-29T13:29:24+00:00",
+            "cdx_archive": "api/legacy-egov/acaeb1b30e91772cbc02145e861cf3967a79d04bd7e387a1eb962c1841aeec66.json",
+            "cdx_record": {
+              "digest": "DGQ3C62SQZNOQBRMI3KM7ZXNAPD7H26C",
+              "length": "303823",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/H07/H07HO105.html",
+              "statuscode": "200",
+              "timestamp": "20150329132924",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h07/h07ho105.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH07%2FH07HO105.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "b504c2cc934e1c9f229cab0886ce3b1219d87cc99d7cc278308b902aa0cbe4a4",
+            "timestamp": "20150329132924",
+            "url": "https://web.archive.org/web/20150329132924id_/http://law.e-gov.go.jp/htmldata/H07/H07HO105.html"
+          }
+        }
+      ],
+      "review_sha256": "31c6a75c4a8f7678a8cacd39df602ea923af3d4c6e871181b553f9fe7de1e9ff",
+      "schedule_sha256": "eb12d9d7317b7cd8a9696f53a10b1109ececfe3645513904718d5acbc5eedbd9"
+    },
+    "71baea680032e48bd076180013de192bfa5c31ebec3787a930e9c4bbd92dd359": {
+      "amendment": "平成24年法律第86号",
+      "citation": {
+        "address": [
+          "53",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "326AC1000000238"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十六年法律第二百三十八号）第五十三条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          6,
+          27
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "supplement",
+        "条",
+        8
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/ffbf34f7f99f796e7c57401d296ee8132725fee75edccb56fff765770328ef9a.html",
+        "bytes": 89657,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      },
+      "law": "326AC1000000238",
+      "ndl_id": "0000127509",
+      "notices": [
+        {
+          "day": "2015-04-13",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%98%5a%96%40%93%f1%8e%4f%94%aa&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/S26HO238/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/d046fcf32abe8e4754ce4e5f13a3ce3b58f975df7291e41b8197c255827a7ce0.html",
+            "bytes": 603771,
+            "captured_utc": "2015-04-13T06:06:57+00:00",
+            "cdx_archive": "api/legacy-egov/5f2a6cc1a3d563cf3013fddac46dcfb707b46cfee4e3010f6bbdbe3b3cae7d29.json",
+            "cdx_record": {
+              "digest": "YYLQNZ3YFZJSFINRBCDJECYRMWCOLDEL",
+              "length": "82962",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S26/S26HO238.html",
+              "statuscode": "200",
+              "timestamp": "20150413060657",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s26/s26ho238.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS26%2FS26HO238.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "d046fcf32abe8e4754ce4e5f13a3ce3b58f975df7291e41b8197c255827a7ce0",
+            "timestamp": "20150413060657",
+            "url": "https://web.archive.org/web/20150413060657id_/http://law.e-gov.go.jp:80/htmldata/S26/S26HO238.html"
+          }
+        },
+        {
+          "day": "2015-09-06",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%98%5a%96%40%93%f1%8e%4f%94%aa&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/S26HO238/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/a8b0d74ea51fc8d684dec55030f3df73f90b7c5b81bc82a81933756d4728f7e4.html",
+            "bytes": 604290,
+            "captured_utc": "2015-09-05T23:39:15+00:00",
+            "cdx_archive": "api/legacy-egov/5f2a6cc1a3d563cf3013fddac46dcfb707b46cfee4e3010f6bbdbe3b3cae7d29.json",
+            "cdx_record": {
+              "digest": "4AQKGKZ2Z6JTKG6AGWHZ24BYQ2RPYRGL",
+              "length": "83696",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S26/S26HO238.html",
+              "statuscode": "200",
+              "timestamp": "20150905233915",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s26/s26ho238.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS26%2FS26HO238.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "a8b0d74ea51fc8d684dec55030f3df73f90b7c5b81bc82a81933756d4728f7e4",
+            "timestamp": "20150905233915",
+            "url": "https://web.archive.org/web/20150905233915id_/http://law.e-gov.go.jp:80/htmldata/S26/S26HO238.html"
+          }
+        }
+      ],
+      "review_sha256": "94900cd9647b77b848df9fdb0ed009d01ee7edd82ce3cbb1da63f4d1dc2eb745",
+      "schedule_sha256": "178fe995e9af1175e95ec1a6c6988729790c4e9edccef0244b2912833a517ebe"
+    },
+    "76761a0a3799563ea459a3db0bab8e573c954c054fb0cbc6938f791dde934da8": {
+      "amendment": "平成24年法律第86号",
+      "citation": {
+        "address": [
+          "97",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "407AC0000000105"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成七年法律第百五号）第九十七条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          5,
+          21
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "supplement",
+        "条",
+        8
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/ffbf34f7f99f796e7c57401d296ee8132725fee75edccb56fff765770328ef9a.html",
+        "bytes": 89657,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      },
+      "law": "407AC0000000105",
+      "ndl_id": "0000127509",
+      "notices": [
+        {
+          "day": "2015-03-29",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%8e%b5%96%40%88%ea%81%5a%8c%dc&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/H07HO105/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/b504c2cc934e1c9f229cab0886ce3b1219d87cc99d7cc278308b902aa0cbe4a4.html",
+            "bytes": 2191625,
+            "captured_utc": "2015-03-29T13:29:24+00:00",
+            "cdx_archive": "api/legacy-egov/acaeb1b30e91772cbc02145e861cf3967a79d04bd7e387a1eb962c1841aeec66.json",
+            "cdx_record": {
+              "digest": "DGQ3C62SQZNOQBRMI3KM7ZXNAPD7H26C",
+              "length": "303823",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/H07/H07HO105.html",
+              "statuscode": "200",
+              "timestamp": "20150329132924",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h07/h07ho105.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH07%2FH07HO105.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "b504c2cc934e1c9f229cab0886ce3b1219d87cc99d7cc278308b902aa0cbe4a4",
+            "timestamp": "20150329132924",
+            "url": "https://web.archive.org/web/20150329132924id_/http://law.e-gov.go.jp/htmldata/H07/H07HO105.html"
+          }
+        }
+      ],
+      "review_sha256": "9cdf3eb09d0b79c3afd63ed297046d04729aaa3792b9c571a1ec5b0ed0fddb51",
+      "schedule_sha256": "178fe995e9af1175e95ec1a6c6988729790c4e9edccef0244b2912833a517ebe"
+    },
+    "82a3811f42af77ec723dd926fe582e56d43e29fe44c97533e00bf27c9d4a9b66": {
+      "amendment": "平成26年法律第44号",
+      "citation": {
+        "address": [
+          "3",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "416AC0000000154"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十六年法律第百五十四号）第三条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          103,
+          120
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        17
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/0bc41c2eb993c2cb374cf9849f1a876894013f8d5c166e0a7b8baa97b88c9921.html",
+        "bytes": 161188,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6343899d3b806fa04cb201884dab05c89bb0866d88a00838fa3802516edd0860",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140530044.htm"
+      },
+      "law": "416AC0000000154",
+      "ndl_id": "0000132746",
+      "notices": [
+        {
+          "day": "2015-01-14",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%88%ea%98%5a%96%40%88%ea%8c%dc%8e%6c&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%8c%dc%8c%8e%8e%4f%8f%5c%93%fa%96%40%97%a5%91%e6%8e%6c%8f%5c%8e%6c%8d%86&H_PATH=/miseko/H16HO154/H26HO044.html",
+            "law_number": "平成26年法律第44号",
+            "printed": "平成二十六年五月三十日法律第四十四号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/11965d5ac55f3194f5e17c0e410ad08b6f390d48c1f057056347026fca5973f0.html",
+            "bytes": 395718,
+            "captured_utc": "2015-01-14T04:09:43+00:00",
+            "cdx_archive": "api/legacy-egov/af35d122acdaab5a71ef8b6688737a2b721761ab5ee46b4ebcaabb06c364c7a6.json",
+            "cdx_record": {
+              "digest": "IA3ICDISDACVBTR6ZJ25I42Y64GX7IAE",
+              "length": "57709",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/H16/H16HO154.html",
+              "statuscode": "200",
+              "timestamp": "20150114040943",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h16/h16ho154.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH16%2FH16HO154.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "11965d5ac55f3194f5e17c0e410ad08b6f390d48c1f057056347026fca5973f0",
+            "timestamp": "20150114040943",
+            "url": "https://web.archive.org/web/20150114040943id_/http://law.e-gov.go.jp:80/htmldata/H16/H16HO154.html"
+          }
+        }
+      ],
+      "review_sha256": "d110378290328f35f3811af94290ac2984c400c1ffa9d74db111874fabc309b9",
+      "schedule_sha256": "eb12d9d7317b7cd8a9696f53a10b1109ececfe3645513904718d5acbc5eedbd9"
+    },
+    "8fcb707898d243ad80fe320ce4eb01879946ba4f7896173bf44abcca4380e5b0": {
+      "amendment": "平成26年法律第44号",
+      "citation": {
+        "address": [
+          "9_8",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "324AC0000000181"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十四年法律第百八十一号）第九条の八",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          11,
+          31
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        7
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/0bc41c2eb993c2cb374cf9849f1a876894013f8d5c166e0a7b8baa97b88c9921.html",
+        "bytes": 161188,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6343899d3b806fa04cb201884dab05c89bb0866d88a00838fa3802516edd0860",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140530044.htm"
+      },
+      "law": "324AC0000000181",
+      "ndl_id": "0000132746",
+      "notices": [
+        {
+          "day": "2015-03-24",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%8e%6c%96%40%88%ea%94%aa%88%ea&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%8c%dc%8c%8e%8e%4f%8f%5c%93%fa%96%40%97%a5%91%e6%8e%6c%8f%5c%8e%6c%8d%86&H_PATH=/miseko/S24HO181/H26HO044.html",
+            "law_number": "平成26年法律第44号",
+            "printed": "平成二十六年五月三十日法律第四十四号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/2b6dfa190b98bc430a43534c40833fb0f93781509051d3a7126f8908233dc828.html",
+            "bytes": 700602,
+            "captured_utc": "2015-03-24T11:29:17+00:00",
+            "cdx_archive": "api/legacy-egov/7c6a2f193aeced5ea9079aade9a401dff49dfd4618a03d0d9e1ed257d4db0721.json",
+            "cdx_record": {
+              "digest": "74WUHSA3VP6BYMUZ4AOUI2DCLEGTWIAZ",
+              "length": "98397",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/S24/S24HO181.html",
+              "statuscode": "200",
+              "timestamp": "20150324112917",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s24/s24ho181.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS24%2FS24HO181.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "2b6dfa190b98bc430a43534c40833fb0f93781509051d3a7126f8908233dc828",
+            "timestamp": "20150324112917",
+            "url": "https://web.archive.org/web/20150324112917id_/http://law.e-gov.go.jp/htmldata/S24/S24HO181.html"
+          }
+        }
+      ],
+      "review_sha256": "9ca7a5ef6a5eb9f0881b73b09701b5184566f567aa19ec63bd2771542d9ea1ab",
+      "schedule_sha256": "eb12d9d7317b7cd8a9696f53a10b1109ececfe3645513904718d5acbc5eedbd9"
+    },
+    "95d396f4a1bda408bfbd6e81f2e1f972f2d8bccceac2337ceb4724147db9d9d1": {
+      "amendment": "平成26年法律第44号",
+      "citation": {
+        "address": [
+          "53",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "326AC1000000238"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十六年法律第二百三十八号）第五十三条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          6,
+          27
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        10
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/0bc41c2eb993c2cb374cf9849f1a876894013f8d5c166e0a7b8baa97b88c9921.html",
+        "bytes": 161188,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6343899d3b806fa04cb201884dab05c89bb0866d88a00838fa3802516edd0860",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140530044.htm"
+      },
+      "law": "326AC1000000238",
+      "ndl_id": "0000132746",
+      "notices": [
+        {
+          "day": "2015-04-13",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%98%5a%96%40%93%f1%8e%4f%94%aa&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%8c%dc%8c%8e%8e%4f%8f%5c%93%fa%96%40%97%a5%91%e6%8e%6c%8f%5c%8e%6c%8d%86&H_PATH=/miseko/S26HO238/H26HO044.html",
+            "law_number": "平成26年法律第44号",
+            "printed": "平成二十六年五月三十日法律第四十四号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/d046fcf32abe8e4754ce4e5f13a3ce3b58f975df7291e41b8197c255827a7ce0.html",
+            "bytes": 603771,
+            "captured_utc": "2015-04-13T06:06:57+00:00",
+            "cdx_archive": "api/legacy-egov/5f2a6cc1a3d563cf3013fddac46dcfb707b46cfee4e3010f6bbdbe3b3cae7d29.json",
+            "cdx_record": {
+              "digest": "YYLQNZ3YFZJSFINRBCDJECYRMWCOLDEL",
+              "length": "82962",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S26/S26HO238.html",
+              "statuscode": "200",
+              "timestamp": "20150413060657",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s26/s26ho238.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS26%2FS26HO238.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "d046fcf32abe8e4754ce4e5f13a3ce3b58f975df7291e41b8197c255827a7ce0",
+            "timestamp": "20150413060657",
+            "url": "https://web.archive.org/web/20150413060657id_/http://law.e-gov.go.jp:80/htmldata/S26/S26HO238.html"
+          }
+        }
+      ],
+      "review_sha256": "ef13c79ada074de64fa9bbabc0de078373103464393fb945103cfdb6ebea6276",
+      "schedule_sha256": "eb12d9d7317b7cd8a9696f53a10b1109ececfe3645513904718d5acbc5eedbd9"
+    },
+    "9740c290d73d6150df0f6ebab112ce7ccf400384160adbe34141e66c236912d9": {
+      "amendment": "平成24年法律第86号",
+      "citation": {
+        "address": [
+          "2",
+          "14",
+          ""
+        ],
+        "asof": "2012-10-01",
+        "law_candidates": [
+          "356AC0000000059"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和五十六年法律第五十九号）第二条第十四項",
+        "revision": "205M10000040032_20121001_424M60000040056",
+        "source_sha256": "c544daf0984e6456b850362444e6881278793c57f9314ef1ee510f0c27336cb8",
+        "span": [
+          158,
+          179
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "supplement",
+        "条",
+        9
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/ffbf34f7f99f796e7c57401d296ee8132725fee75edccb56fff765770328ef9a.html",
+        "bytes": 89657,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      },
+      "law": "356AC0000000059",
+      "ndl_id": "0000127509",
+      "notices": [
+        {
+          "day": "2013-01-20",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%98%5a%96%40%8c%dc%8b%e3&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/S56HO059/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/82f2bbd15d5f8a2932737467d605cfb165bf7293b042e5ffdbe889f5788d9f0e.html",
+            "bytes": 562044,
+            "captured_utc": "2013-01-20T06:51:46+00:00",
+            "cdx_archive": "api/legacy-egov/9c1c2d5a3fbf38316a2891bb8e6fbf14fa28755c6c677c13cd6dd10c5b71b6d7.json",
+            "cdx_record": {
+              "digest": "DUKOZZRRQMBKWBIQQHH34B6X7CC3VVMT",
+              "length": "84052",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/S56/S56HO059.html",
+              "statuscode": "200",
+              "timestamp": "20130120065146",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s56/s56ho059.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS56%2FS56HO059.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20111001&to=20131002",
+            "sha256": "82f2bbd15d5f8a2932737467d605cfb165bf7293b042e5ffdbe889f5788d9f0e",
+            "timestamp": "20130120065146",
+            "url": "https://web.archive.org/web/20130120065146id_/http://law.e-gov.go.jp/htmldata/S56/S56HO059.html"
+          }
+        }
+      ],
+      "review_sha256": "9f7c33c62d83ad854d3f2799334ec84aed2a5f1461d4014c9659fc073d615d9f",
+      "schedule_sha256": "178fe995e9af1175e95ec1a6c6988729790c4e9edccef0244b2912833a517ebe"
+    },
+    "995d2e59edbbb3be41c072cf10185611810add3a84575c2691e71d754e8c4b98": {
+      "amendment": "平成26年法律第91号",
+      "citation": {
+        "address": [
+          "53",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "326AC1000000238"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十六年法律第二百三十八号）第五十三条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          6,
+          27
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        32
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/f2a031148efbf5f49d80617eb0f0a6e28c1fea4480ea3ad388a84693cb35baf5.html",
+        "bytes": 434396,
+        "ndl_link": null,
+        "page_title": "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+      },
+      "law": "326AC1000000238",
+      "ndl_id": "0000132966",
+      "notices": [
+        {
+          "day": "2015-04-13",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%98%5a%96%40%93%f1%8e%4f%94%aa&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%98%5a%8c%8e%93%f1%8f%5c%8e%b5%93%fa%96%40%97%a5%91%e6%8b%e3%8f%5c%88%ea%8d%86&H_PATH=/miseko/S26HO238/H26HO091.html",
+            "law_number": "平成26年法律第91号",
+            "printed": "平成二十六年六月二十七日法律第九十一号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/d046fcf32abe8e4754ce4e5f13a3ce3b58f975df7291e41b8197c255827a7ce0.html",
+            "bytes": 603771,
+            "captured_utc": "2015-04-13T06:06:57+00:00",
+            "cdx_archive": "api/legacy-egov/5f2a6cc1a3d563cf3013fddac46dcfb707b46cfee4e3010f6bbdbe3b3cae7d29.json",
+            "cdx_record": {
+              "digest": "YYLQNZ3YFZJSFINRBCDJECYRMWCOLDEL",
+              "length": "82962",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S26/S26HO238.html",
+              "statuscode": "200",
+              "timestamp": "20150413060657",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s26/s26ho238.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS26%2FS26HO238.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "d046fcf32abe8e4754ce4e5f13a3ce3b58f975df7291e41b8197c255827a7ce0",
+            "timestamp": "20150413060657",
+            "url": "https://web.archive.org/web/20150413060657id_/http://law.e-gov.go.jp:80/htmldata/S26/S26HO238.html"
+          }
+        }
+      ],
+      "review_sha256": "880d345c661fbc1398214cb4a9ff7dc181877de51bd2a72731e24b63a34bdea8",
+      "schedule_sha256": "a848f82a822b4a961d32e426ab252d958ece66fb2bad6705bde3134052a7fd13"
+    },
+    "9bb760d7148d781b4421b8b164810c04f6b18ce01371f26ae876e8ba032f6f89": {
+      "amendment": "平成26年法律第91号",
+      "citation": {
+        "address": [
+          "10",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "356AC0000000059"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和五十六年法律第五十九号）第十条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          4,
+          21
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        40
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/f2a031148efbf5f49d80617eb0f0a6e28c1fea4480ea3ad388a84693cb35baf5.html",
+        "bytes": 434396,
+        "ndl_link": null,
+        "page_title": "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+      },
+      "law": "356AC0000000059",
+      "ndl_id": "0000132966",
+      "notices": [
+        {
+          "day": "2015-04-19",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%98%5a%96%40%8c%dc%8b%e3&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%98%5a%8c%8e%93%f1%8f%5c%8e%b5%93%fa%96%40%97%a5%91%e6%8b%e3%8f%5c%88%ea%8d%86&H_PATH=/miseko/S56HO059/H26HO091.html",
+            "law_number": "平成26年法律第91号",
+            "printed": "平成二十六年六月二十七日法律第九十一号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/d985e9976efc1a8756c340a65716f6b2bf8f589902a97c7602deca478695b18a.html",
+            "bytes": 599411,
+            "captured_utc": "2015-04-19T03:51:50+00:00",
+            "cdx_archive": "api/legacy-egov/db03fcdf2e8dc92f5f6a86897ffb0b24c7ef69fac225c2e8e4ec762cc0e3c76e.json",
+            "cdx_record": {
+              "digest": "PX5WODZWNIFHIJYRWYWBCTJ7RV5LVBVV",
+              "length": "89619",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S56/S56HO059.html",
+              "statuscode": "200",
+              "timestamp": "20150419035150",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s56/s56ho059.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS56%2FS56HO059.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "d985e9976efc1a8756c340a65716f6b2bf8f589902a97c7602deca478695b18a",
+            "timestamp": "20150419035150",
+            "url": "https://web.archive.org/web/20150419035150id_/http://law.e-gov.go.jp:80/htmldata/S56/S56HO059.html"
+          }
+        }
+      ],
+      "review_sha256": "8a4b5c86d53124710cbe7c8d8692b797cce639eae8ca458924fed1266d67e603",
+      "schedule_sha256": "a848f82a822b4a961d32e426ab252d958ece66fb2bad6705bde3134052a7fd13"
+    },
+    "a58fe60786aa68afe0095c7d1483d81656a1324e4aa9d5a19d3b9e616dda76c3": {
+      "amendment": "平成26年法律第91号",
+      "citation": {
+        "address": [
+          "515",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "132AC0000000048"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治三十二年法律第四十八号）第五百十五条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          67,
+          87
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        1
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/f2a031148efbf5f49d80617eb0f0a6e28c1fea4480ea3ad388a84693cb35baf5.html",
+        "bytes": 434396,
+        "ndl_link": null,
+        "page_title": "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+      },
+      "law": "132AC0000000048",
+      "ndl_id": "0000132966",
+      "notices": [
+        {
+          "day": "2015-03-19",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%96%be%8e%4f%93%f1%96%40%8e%6c%94%aa&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%98%5a%8c%8e%93%f1%8f%5c%8e%b5%93%fa%96%40%97%a5%91%e6%8b%e3%8f%5c%88%ea%8d%86&H_PATH=/miseko/M32HO048/H26HO091.html",
+            "law_number": "平成26年法律第91号",
+            "printed": "平成二十六年六月二十七日法律第九十一号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/a68b421af2a725ab2fca716efe779f139b0c2c79c66152ac994ba1947abef152.html",
+            "bytes": 448419,
+            "captured_utc": "2015-03-19T13:19:20+00:00",
+            "cdx_archive": "api/legacy-egov/11a558458ba0c0e8d68a923bc5ef253cb4789a46f50854f05cb43d21ab29c569.json",
+            "cdx_record": {
+              "digest": "6JSEXP7NTRTLUEFLZ3SLS27YEXU2EDGH",
+              "length": "60277",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/M32/M32HO048.html",
+              "statuscode": "200",
+              "timestamp": "20150319131920",
+              "urlkey": "jp,go,e-gov,law)/htmldata/m32/m32ho048.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FM32%2FM32HO048.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "a68b421af2a725ab2fca716efe779f139b0c2c79c66152ac994ba1947abef152",
+            "timestamp": "20150319131920",
+            "url": "https://web.archive.org/web/20150319131920id_/http://law.e-gov.go.jp/htmldata/M32/M32HO048.html"
+          }
+        }
+      ],
+      "review_sha256": "282251d835d4ef8a6bc60fd5f1f9f2f318c987f8cb80e8b94a628d1be996af19",
+      "schedule_sha256": "a848f82a822b4a961d32e426ab252d958ece66fb2bad6705bde3134052a7fd13"
+    },
+    "bef9c3d60fa676dbad85ee16b48b5e0818219b5ccdb17e7e3ddaa38ddc096731": {
+      "amendment": "平成26年法律第44号",
+      "citation": {
+        "address": [
+          "139_8",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "326AC0100000198"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[3]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "quote": "昭和二十六年法律第百九十八号）第百三十九条の八",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          17,
+          40
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        9
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/0bc41c2eb993c2cb374cf9849f1a876894013f8d5c166e0a7b8baa97b88c9921.html",
+        "bytes": 161188,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6343899d3b806fa04cb201884dab05c89bb0866d88a00838fa3802516edd0860",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140530044.htm"
+      },
+      "law": "326AC0100000198",
+      "ndl_id": "0000132746",
+      "notices": [
+        {
+          "day": "2014-09-30",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%98%5a%96%40%88%ea%8b%e3%94%aa&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%8c%dc%8c%8e%8e%4f%8f%5c%93%fa%96%40%97%a5%91%e6%8e%6c%8f%5c%8e%6c%8d%86&H_PATH=/miseko/S26HO198/H26HO044.html",
+            "law_number": "平成26年法律第44号",
+            "printed": "平成二十六年五月三十日法律第四十四号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/ca9f8501dbe164969e39900f3081b0630a0673e7ec71edfd002cf63216ffb8be.html",
+            "bytes": 880661,
+            "captured_utc": "2014-09-29T17:36:35+00:00",
+            "cdx_archive": "api/legacy-egov/22a2010e398ece910650ca7ca56f7f8891fc9b69e1773d32459e2ac45be5b510.json",
+            "cdx_record": {
+              "digest": "5PN5QGEJTZTNAUTAYWYNGQF3JUHTZ7WZ",
+              "length": "112397",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/S26/S26HO198.html",
+              "statuscode": "200",
+              "timestamp": "20140929173635",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s26/s26ho198.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS26%2FS26HO198.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+            "sha256": "ca9f8501dbe164969e39900f3081b0630a0673e7ec71edfd002cf63216ffb8be",
+            "timestamp": "20140929173635",
+            "url": "https://web.archive.org/web/20140929173635id_/http://law.e-gov.go.jp/htmldata/S26/S26HO198.html"
+          }
+        },
+        {
+          "day": "2015-01-07",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%98%5a%96%40%88%ea%8b%e3%94%aa&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%8c%dc%8c%8e%8e%4f%8f%5c%93%fa%96%40%97%a5%91%e6%8e%6c%8f%5c%8e%6c%8d%86&H_PATH=/miseko/S26HO198/H26HO044.html",
+            "law_number": "平成26年法律第44号",
+            "printed": "平成二十六年五月三十日法律第四十四号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/697bd00a60b479a793e6ceff26be034935fee3726171690c3f074dda2a5b3148.html",
+            "bytes": 957448,
+            "captured_utc": "2015-01-06T18:14:33+00:00",
+            "cdx_archive": "api/legacy-egov/22a2010e398ece910650ca7ca56f7f8891fc9b69e1773d32459e2ac45be5b510.json",
+            "cdx_record": {
+              "digest": "K25ISDG2JEJDZU2JKYBPQMOP2QIOHFMX",
+              "length": "121239",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/S26/S26HO198.html",
+              "statuscode": "200",
+              "timestamp": "20150106181433",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s26/s26ho198.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS26%2FS26HO198.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+            "sha256": "697bd00a60b479a793e6ceff26be034935fee3726171690c3f074dda2a5b3148",
+            "timestamp": "20150106181433",
+            "url": "https://web.archive.org/web/20150106181433id_/http://law.e-gov.go.jp/htmldata/S26/S26HO198.html"
+          }
+        }
+      ],
+      "review_sha256": "7ee6bd37a57e80bd6314173bcaa3ab3a67828d9235f0ea2664f28764c56b8f7f",
+      "schedule_sha256": "eb12d9d7317b7cd8a9696f53a10b1109ececfe3645513904718d5acbc5eedbd9"
+    },
+    "c4d1195008c3fc62af5217ce264d66b1e0ff123165462a4ab93e463a3c6b8dec": {
+      "amendment": "平成26年法律第91号",
+      "citation": {
+        "address": [
+          "515",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "132AC0000000048"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治三十二年法律第四十八号）第五百十五条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          67,
+          87
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        14
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/f2a031148efbf5f49d80617eb0f0a6e28c1fea4480ea3ad388a84693cb35baf5.html",
+        "bytes": 434396,
+        "ndl_link": null,
+        "page_title": "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+      },
+      "law": "132AC0000000048",
+      "ndl_id": "0000132966",
+      "notices": [
+        {
+          "day": "2015-03-19",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%96%be%8e%4f%93%f1%96%40%8e%6c%94%aa&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%98%5a%8c%8e%93%f1%8f%5c%8e%b5%93%fa%96%40%97%a5%91%e6%8b%e3%8f%5c%88%ea%8d%86&H_PATH=/miseko/M32HO048/H26HO091.html",
+            "law_number": "平成26年法律第91号",
+            "printed": "平成二十六年六月二十七日法律第九十一号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/a68b421af2a725ab2fca716efe779f139b0c2c79c66152ac994ba1947abef152.html",
+            "bytes": 448419,
+            "captured_utc": "2015-03-19T13:19:20+00:00",
+            "cdx_archive": "api/legacy-egov/11a558458ba0c0e8d68a923bc5ef253cb4789a46f50854f05cb43d21ab29c569.json",
+            "cdx_record": {
+              "digest": "6JSEXP7NTRTLUEFLZ3SLS27YEXU2EDGH",
+              "length": "60277",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/M32/M32HO048.html",
+              "statuscode": "200",
+              "timestamp": "20150319131920",
+              "urlkey": "jp,go,e-gov,law)/htmldata/m32/m32ho048.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FM32%2FM32HO048.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "a68b421af2a725ab2fca716efe779f139b0c2c79c66152ac994ba1947abef152",
+            "timestamp": "20150319131920",
+            "url": "https://web.archive.org/web/20150319131920id_/http://law.e-gov.go.jp/htmldata/M32/M32HO048.html"
+          }
+        }
+      ],
+      "review_sha256": "ce13d687a6a8a506bae027fe1cee7580d75292f3c51d2a200590441a2684fdc4",
+      "schedule_sha256": "a848f82a822b4a961d32e426ab252d958ece66fb2bad6705bde3134052a7fd13"
+    },
+    "c9208c57eed2859a98e2879e715fc2fe1122fac4da2dc4d5c352c8fd7f16b974": {
+      "amendment": "平成24年法律第86号",
+      "citation": {
+        "address": [
+          "9_8",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "324AC0000000181"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十四年法律第百八十一号）第九条の八",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          11,
+          31
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "supplement",
+        "条",
+        6
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/ffbf34f7f99f796e7c57401d296ee8132725fee75edccb56fff765770328ef9a.html",
+        "bytes": 89657,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      },
+      "law": "324AC0000000181",
+      "ndl_id": "0000127509",
+      "notices": [
+        {
+          "day": "2015-03-24",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%8e%6c%96%40%88%ea%94%aa%88%ea&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/S24HO181/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/2b6dfa190b98bc430a43534c40833fb0f93781509051d3a7126f8908233dc828.html",
+            "bytes": 700602,
+            "captured_utc": "2015-03-24T11:29:17+00:00",
+            "cdx_archive": "api/legacy-egov/7c6a2f193aeced5ea9079aade9a401dff49dfd4618a03d0d9e1ed257d4db0721.json",
+            "cdx_record": {
+              "digest": "74WUHSA3VP6BYMUZ4AOUI2DCLEGTWIAZ",
+              "length": "98397",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/S24/S24HO181.html",
+              "statuscode": "200",
+              "timestamp": "20150324112917",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s24/s24ho181.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS24%2FS24HO181.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "2b6dfa190b98bc430a43534c40833fb0f93781509051d3a7126f8908233dc828",
+            "timestamp": "20150324112917",
+            "url": "https://web.archive.org/web/20150324112917id_/http://law.e-gov.go.jp/htmldata/S24/S24HO181.html"
+          }
+        },
+        {
+          "day": "2015-09-01",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%8e%6c%96%40%88%ea%94%aa%88%ea&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/S24HO181/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/80f67a9d490c4291db6ed31117641480f00a2cffd484b7f311bd95cd3e7246d3.html",
+            "bytes": 695600,
+            "captured_utc": "2015-09-01T01:11:46+00:00",
+            "cdx_archive": "api/legacy-egov/7c6a2f193aeced5ea9079aade9a401dff49dfd4618a03d0d9e1ed257d4db0721.json",
+            "cdx_record": {
+              "digest": "YITSSSMJMHG57FB6THSWUAUAJJYHJPHA",
+              "length": "97866",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S24/S24HO181.html",
+              "statuscode": "200",
+              "timestamp": "20150901011146",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s24/s24ho181.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS24%2FS24HO181.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "80f67a9d490c4291db6ed31117641480f00a2cffd484b7f311bd95cd3e7246d3",
+            "timestamp": "20150901011146",
+            "url": "https://web.archive.org/web/20150901011146id_/http://law.e-gov.go.jp:80/htmldata/S24/S24HO181.html"
+          }
+        }
+      ],
+      "review_sha256": "ab139a04586ce2a4f95f7f040a671abfbaaf430334c425b204f14632d26436c0",
+      "schedule_sha256": "178fe995e9af1175e95ec1a6c6988729790c4e9edccef0244b2912833a517ebe"
+    },
+    "cab7bcd7cd6fffc6e5381d0a424231cf2be0ce0c6d1b23d1b1a927a4375f62ae": {
+      "amendment": "平成24年法律第86号",
+      "citation": {
+        "address": [
+          "97",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "407AC0000000105"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成七年法律第百五号）第九十七条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          5,
+          21
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "supplement",
+        "条",
+        9
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/ffbf34f7f99f796e7c57401d296ee8132725fee75edccb56fff765770328ef9a.html",
+        "bytes": 89657,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      },
+      "law": "407AC0000000105",
+      "ndl_id": "0000127509",
+      "notices": [
+        {
+          "day": "2015-03-29",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%8e%b5%96%40%88%ea%81%5a%8c%dc&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/H07HO105/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/b504c2cc934e1c9f229cab0886ce3b1219d87cc99d7cc278308b902aa0cbe4a4.html",
+            "bytes": 2191625,
+            "captured_utc": "2015-03-29T13:29:24+00:00",
+            "cdx_archive": "api/legacy-egov/acaeb1b30e91772cbc02145e861cf3967a79d04bd7e387a1eb962c1841aeec66.json",
+            "cdx_record": {
+              "digest": "DGQ3C62SQZNOQBRMI3KM7ZXNAPD7H26C",
+              "length": "303823",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/H07/H07HO105.html",
+              "statuscode": "200",
+              "timestamp": "20150329132924",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h07/h07ho105.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH07%2FH07HO105.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "b504c2cc934e1c9f229cab0886ce3b1219d87cc99d7cc278308b902aa0cbe4a4",
+            "timestamp": "20150329132924",
+            "url": "https://web.archive.org/web/20150329132924id_/http://law.e-gov.go.jp/htmldata/H07/H07HO105.html"
+          }
+        }
+      ],
+      "review_sha256": "0bf623009ff4889cbb3bbe95e70ed206da290c9d02bf45592fbff3ac6b110fb1",
+      "schedule_sha256": "178fe995e9af1175e95ec1a6c6988729790c4e9edccef0244b2912833a517ebe"
+    },
+    "cc3be6bd022ba06c93b5d9f54fcad88116ddff4ee73cc37886dd0b81e920704c": {
+      "amendment": "平成26年法律第44号",
+      "citation": {
+        "address": [
+          "126",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "410AC0000000105"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[5]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "quote": "平成十年法律第百五号）第百二十六条",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          13,
+          30
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "supplement",
+        "条",
+        9
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/0bc41c2eb993c2cb374cf9849f1a876894013f8d5c166e0a7b8baa97b88c9921.html",
+        "bytes": 161188,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6343899d3b806fa04cb201884dab05c89bb0866d88a00838fa3802516edd0860",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140530044.htm"
+      },
+      "law": "410AC0000000105",
+      "ndl_id": "0000132746",
+      "notices": [
+        {
+          "day": "2015-03-11",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%88%ea%81%5a%96%40%88%ea%81%5a%8c%dc&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%8c%dc%8c%8e%8e%4f%8f%5c%93%fa%96%40%97%a5%91%e6%8e%6c%8f%5c%8e%6c%8d%86&H_PATH=/miseko/H10HO105/H26HO044.html",
+            "law_number": "平成26年法律第44号",
+            "printed": "平成二十六年五月三十日法律第四十四号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/3648551d373de99e990837337bb9d044c536ffe50c3208947a6e632c58cc6ef3.html",
+            "bytes": 913895,
+            "captured_utc": "2015-03-11T14:51:36+00:00",
+            "cdx_archive": "api/legacy-egov/42774a9ca43d41139713b3995b2c38b473e4cf633bcdc06ef776c7b68e372d81.json",
+            "cdx_record": {
+              "digest": "2ERPVHEQTOERIOWQ2PEQMOMSGFXWXCI3",
+              "length": "119537",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/H10/H10HO105.html",
+              "statuscode": "200",
+              "timestamp": "20150311145136",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h10/h10ho105.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH10%2FH10HO105.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+            "sha256": "3648551d373de99e990837337bb9d044c536ffe50c3208947a6e632c58cc6ef3",
+            "timestamp": "20150311145136",
+            "url": "https://web.archive.org/web/20150311145136id_/http://law.e-gov.go.jp:80/htmldata/H10/H10HO105.html"
+          }
+        }
+      ],
+      "review_sha256": "daf011fa9d151efdb2a8cd436f076d74e85c718401f107a5ae3550f582b7fc42",
+      "schedule_sha256": "eb12d9d7317b7cd8a9696f53a10b1109ececfe3645513904718d5acbc5eedbd9"
+    },
+    "cd52227a2bb488a8cc50171e24e96ffe8d327c1b4dc6fd0e39d653db275c2a7b": {
+      "amendment": "平成26年法律第91号",
+      "citation": {
+        "address": [
+          "10",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "322AC0000000132"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[8]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十二年法律第百三十二号）第十条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          8,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        77
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/f2a031148efbf5f49d80617eb0f0a6e28c1fea4480ea3ad388a84693cb35baf5.html",
+        "bytes": 434396,
+        "ndl_link": null,
+        "page_title": "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+      },
+      "law": "322AC0000000132",
+      "ndl_id": "0000132966",
+      "notices": [
+        {
+          "day": "2015-04-30",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%93%f1%96%40%88%ea%8e%4f%93%f1&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%98%5a%8c%8e%93%f1%8f%5c%8e%b5%93%fa%96%40%97%a5%91%e6%8b%e3%8f%5c%88%ea%8d%86&H_PATH=/miseko/S22HO132/H26HO091.html",
+            "law_number": "平成26年法律第91号",
+            "printed": "平成二十六年六月二十七日法律第九十一号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425.html",
+            "bytes": 863110,
+            "captured_utc": "2015-04-29T19:19:42+00:00",
+            "cdx_archive": "api/legacy-egov/c81eeb31d79d8f87bf2dbdb665eb303929ad797ef40cf09ce98128e6ebfe24d9.json",
+            "cdx_record": {
+              "digest": "NFKNOZKUZYAW72O5XUQQJADVBFFBHWKK",
+              "length": "121355",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/S22/S22HO132.html",
+              "statuscode": "200",
+              "timestamp": "20150429191942",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s22/s22ho132.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS22%2FS22HO132.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425",
+            "timestamp": "20150429191942",
+            "url": "https://web.archive.org/web/20150429191942id_/http://law.e-gov.go.jp/htmldata/S22/S22HO132.html"
+          }
+        },
+        {
+          "day": "2015-06-11",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%93%f1%96%40%88%ea%8e%4f%93%f1&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%98%5a%8c%8e%93%f1%8f%5c%8e%b5%93%fa%96%40%97%a5%91%e6%8b%e3%8f%5c%88%ea%8d%86&H_PATH=/miseko/S22HO132/H26HO091.html",
+            "law_number": "平成26年法律第91号",
+            "printed": "平成二十六年六月二十七日法律第九十一号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425.html",
+            "bytes": 863110,
+            "captured_utc": "2015-06-11T06:53:26+00:00",
+            "cdx_archive": "api/legacy-egov/c81eeb31d79d8f87bf2dbdb665eb303929ad797ef40cf09ce98128e6ebfe24d9.json",
+            "cdx_record": {
+              "digest": "NFKNOZKUZYAW72O5XUQQJADVBFFBHWKK",
+              "length": "121164",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S22/S22HO132.html",
+              "statuscode": "200",
+              "timestamp": "20150611065326",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s22/s22ho132.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS22%2FS22HO132.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425",
+            "timestamp": "20150611065326",
+            "url": "https://web.archive.org/web/20150611065326id_/http://law.e-gov.go.jp:80/htmldata/S22/S22HO132.html"
+          }
+        }
+      ],
+      "review_sha256": "0890d92c145662a4a2782ab57b55e6b21b390019cd3b0da02c311d2e2c8eef0c",
+      "schedule_sha256": "a848f82a822b4a961d32e426ab252d958ece66fb2bad6705bde3134052a7fd13"
+    },
+    "ceae18cb0d788e619e9b7300bbda827c0d0e722df4ae31ab69a90a24ba7267d0": {
+      "amendment": "平成26年法律第91号",
+      "citation": {
+        "address": [
+          "21",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "419AC0000000074"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]",
+        "quote": "平成十九年法律第七十四号）第二十一条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          14,
+          32
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        107
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/f2a031148efbf5f49d80617eb0f0a6e28c1fea4480ea3ad388a84693cb35baf5.html",
+        "bytes": 434396,
+        "ndl_link": null,
+        "page_title": "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+      },
+      "law": "419AC0000000074",
+      "ndl_id": "0000132966",
+      "notices": [
+        {
+          "day": "2015-03-28",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%88%ea%8b%e3%96%40%8e%b5%8e%6c&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%98%5a%8c%8e%93%f1%8f%5c%8e%b5%93%fa%96%40%97%a5%91%e6%8b%e3%8f%5c%88%ea%8d%86&H_PATH=/miseko/H19HO074/H26HO091.html",
+            "law_number": "平成26年法律第91号",
+            "printed": "平成二十六年六月二十七日法律第九十一号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/ac4272dbf01e568056531c2070d7fe7ab33bbc125de1bbfd859a5a7aff98d6b5.html",
+            "bytes": 271214,
+            "captured_utc": "2015-03-28T03:32:00+00:00",
+            "cdx_archive": "api/legacy-egov/0eae2cad78554458608f146f688f56b5667bcd9d0260ec4d4a7b12b094d7890a.json",
+            "cdx_record": {
+              "digest": "WZSF4EWMKDYEQVZ2TZH7JIZSDYGV5LUL",
+              "length": "41498",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/H19/H19HO074.html",
+              "statuscode": "200",
+              "timestamp": "20150328033200",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h19/h19ho074.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH19%2FH19HO074.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "ac4272dbf01e568056531c2070d7fe7ab33bbc125de1bbfd859a5a7aff98d6b5",
+            "timestamp": "20150328033200",
+            "url": "https://web.archive.org/web/20150328033200id_/http://law.e-gov.go.jp:80/htmldata/H19/H19HO074.html"
+          }
+        }
+      ],
+      "review_sha256": "8636123b473c20bf0815990bfea29b2721a6dee7a73e0dc6fa1c30a10856f8c1",
+      "schedule_sha256": "a848f82a822b4a961d32e426ab252d958ece66fb2bad6705bde3134052a7fd13"
+    },
+    "cf4ff1cc393eb6b73a0a371de371c728d6c9649451ff8e66638de9d3c28e3b1c": {
+      "amendment": "平成26年法律第91号",
+      "citation": {
+        "address": [
+          "54_5",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "323AC0000000205"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "quote": "昭和二十三年法律第二百五号）第五十四条の五",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          4,
+          25
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        73
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/f2a031148efbf5f49d80617eb0f0a6e28c1fea4480ea3ad388a84693cb35baf5.html",
+        "bytes": 434396,
+        "ndl_link": null,
+        "page_title": "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+      },
+      "law": "323AC0000000205",
+      "ndl_id": "0000132966",
+      "notices": [
+        {
+          "day": "2015-02-08",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%8e%4f%96%40%93%f1%81%5a%8c%dc&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%98%5a%8c%8e%93%f1%8f%5c%8e%b5%93%fa%96%40%97%a5%91%e6%8b%e3%8f%5c%88%ea%8d%86&H_PATH=/miseko/S23HO205/H26HO091.html",
+            "law_number": "平成26年法律第91号",
+            "printed": "平成二十六年六月二十七日法律第九十一号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/3f41481d3fecfb33fcf7c2427847d788b4f145936a31124606db513f8e44ad69.html",
+            "bytes": 358667,
+            "captured_utc": "2015-02-07T20:25:14+00:00",
+            "cdx_archive": "api/legacy-egov/f5e9f6a14b5f0859ad65fcd537891344b37aa3c762fc7b4f1ac543936e979393.json",
+            "cdx_record": {
+              "digest": "7PB3K35XAGXF7T4TETNWAO2CLWPHSUKP",
+              "length": "57540",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S23/S23HO205.html",
+              "statuscode": "200",
+              "timestamp": "20150207202514",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s23/s23ho205.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS23%2FS23HO205.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+            "sha256": "3f41481d3fecfb33fcf7c2427847d788b4f145936a31124606db513f8e44ad69",
+            "timestamp": "20150207202514",
+            "url": "https://web.archive.org/web/20150207202514id_/http://law.e-gov.go.jp:80/htmldata/S23/S23HO205.html"
+          }
+        }
+      ],
+      "review_sha256": "cab6625bc78020509a99bb67e3090424760d96b4cf869017dbea4fd4abb144fd",
+      "schedule_sha256": "a848f82a822b4a961d32e426ab252d958ece66fb2bad6705bde3134052a7fd13"
+    },
+    "cf82e90bc32b7eb3a5be4906ea245f9b9c845716ccf28b4b8d349a007ddbc91c": {
+      "amendment": "平成26年法律第44号",
+      "citation": {
+        "address": [
+          "10",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "356AC0000000059"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和五十六年法律第五十九号）第十条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          4,
+          21
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        13
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/0bc41c2eb993c2cb374cf9849f1a876894013f8d5c166e0a7b8baa97b88c9921.html",
+        "bytes": 161188,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6343899d3b806fa04cb201884dab05c89bb0866d88a00838fa3802516edd0860",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140530044.htm"
+      },
+      "law": "356AC0000000059",
+      "ndl_id": "0000132746",
+      "notices": [
+        {
+          "day": "2015-04-19",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%98%5a%96%40%8c%dc%8b%e3&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%8c%dc%8c%8e%8e%4f%8f%5c%93%fa%96%40%97%a5%91%e6%8e%6c%8f%5c%8e%6c%8d%86&H_PATH=/miseko/S56HO059/H26HO044.html",
+            "law_number": "平成26年法律第44号",
+            "printed": "平成二十六年五月三十日法律第四十四号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/d985e9976efc1a8756c340a65716f6b2bf8f589902a97c7602deca478695b18a.html",
+            "bytes": 599411,
+            "captured_utc": "2015-04-19T03:51:50+00:00",
+            "cdx_archive": "api/legacy-egov/db03fcdf2e8dc92f5f6a86897ffb0b24c7ef69fac225c2e8e4ec762cc0e3c76e.json",
+            "cdx_record": {
+              "digest": "PX5WODZWNIFHIJYRWYWBCTJ7RV5LVBVV",
+              "length": "89619",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S56/S56HO059.html",
+              "statuscode": "200",
+              "timestamp": "20150419035150",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s56/s56ho059.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS56%2FS56HO059.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "d985e9976efc1a8756c340a65716f6b2bf8f589902a97c7602deca478695b18a",
+            "timestamp": "20150419035150",
+            "url": "https://web.archive.org/web/20150419035150id_/http://law.e-gov.go.jp:80/htmldata/S56/S56HO059.html"
+          }
+        }
+      ],
+      "review_sha256": "9614569ffb6f4dfbf3fc8b22822eb4269262b0a0fd583b78421648175355d3d1",
+      "schedule_sha256": "eb12d9d7317b7cd8a9696f53a10b1109ececfe3645513904718d5acbc5eedbd9"
+    },
+    "d8b37bc329e331974462a8236b4200a5c14bfcb2ff6bb955c98fc5c209b0febc": {
+      "amendment": "平成26年法律第91号",
+      "citation": {
+        "address": [
+          "126",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "410AC0000000105"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[3]/Paragraph[6]/Item[5]/ItemSentence[1]/Column[1]/Sentence[1]",
+        "quote": "平成十年法律第百五号）第百二十六条",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          13,
+          30
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "main",
+        "条",
+        47
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/f2a031148efbf5f49d80617eb0f0a6e28c1fea4480ea3ad388a84693cb35baf5.html",
+        "bytes": 434396,
+        "ndl_link": null,
+        "page_title": "会社法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+      },
+      "law": "410AC0000000105",
+      "ndl_id": "0000132966",
+      "notices": [
+        {
+          "day": "2015-03-11",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%88%ea%81%5a%96%40%88%ea%81%5a%8c%dc&H_NO=%95%bd%90%ac%93%f1%8f%5c%98%5a%94%4e%98%5a%8c%8e%93%f1%8f%5c%8e%b5%93%fa%96%40%97%a5%91%e6%8b%e3%8f%5c%88%ea%8d%86&H_PATH=/miseko/H10HO105/H26HO091.html",
+            "law_number": "平成26年法律第91号",
+            "printed": "平成二十六年六月二十七日法律第九十一号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/3648551d373de99e990837337bb9d044c536ffe50c3208947a6e632c58cc6ef3.html",
+            "bytes": 913895,
+            "captured_utc": "2015-03-11T14:51:36+00:00",
+            "cdx_archive": "api/legacy-egov/42774a9ca43d41139713b3995b2c38b473e4cf633bcdc06ef776c7b68e372d81.json",
+            "cdx_record": {
+              "digest": "2ERPVHEQTOERIOWQ2PEQMOMSGFXWXCI3",
+              "length": "119537",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/H10/H10HO105.html",
+              "statuscode": "200",
+              "timestamp": "20150311145136",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h10/h10ho105.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH10%2FH10HO105.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+            "sha256": "3648551d373de99e990837337bb9d044c536ffe50c3208947a6e632c58cc6ef3",
+            "timestamp": "20150311145136",
+            "url": "https://web.archive.org/web/20150311145136id_/http://law.e-gov.go.jp:80/htmldata/H10/H10HO105.html"
+          }
+        }
+      ],
+      "review_sha256": "d7190fae19507edc5b257946977d3e8c07db7009fd0257b9ed238c3251eb3577",
+      "schedule_sha256": "a848f82a822b4a961d32e426ab252d958ece66fb2bad6705bde3134052a7fd13"
+    },
+    "dd33207a57a81cf82ceb0333a5226fe611e52b5c28cbc3179aa5326e49610307": {
+      "amendment": "平成24年法律第86号",
+      "citation": {
+        "address": [
+          "2",
+          "14",
+          ""
+        ],
+        "asof": "2012-10-01",
+        "law_candidates": [
+          "356AC0000000059"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和五十六年法律第五十九号）第二条第十四項",
+        "revision": "205M10000040032_20121001_424M60000040056",
+        "source_sha256": "c544daf0984e6456b850362444e6881278793c57f9314ef1ee510f0c27336cb8",
+        "span": [
+          158,
+          179
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "supplement",
+        "条",
+        8
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/ffbf34f7f99f796e7c57401d296ee8132725fee75edccb56fff765770328ef9a.html",
+        "bytes": 89657,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      },
+      "law": "356AC0000000059",
+      "ndl_id": "0000127509",
+      "notices": [
+        {
+          "day": "2013-01-20",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%98%5a%96%40%8c%dc%8b%e3&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/S56HO059/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/82f2bbd15d5f8a2932737467d605cfb165bf7293b042e5ffdbe889f5788d9f0e.html",
+            "bytes": 562044,
+            "captured_utc": "2013-01-20T06:51:46+00:00",
+            "cdx_archive": "api/legacy-egov/9c1c2d5a3fbf38316a2891bb8e6fbf14fa28755c6c677c13cd6dd10c5b71b6d7.json",
+            "cdx_record": {
+              "digest": "DUKOZZRRQMBKWBIQQHH34B6X7CC3VVMT",
+              "length": "84052",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/S56/S56HO059.html",
+              "statuscode": "200",
+              "timestamp": "20130120065146",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s56/s56ho059.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS56%2FS56HO059.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20111001&to=20131002",
+            "sha256": "82f2bbd15d5f8a2932737467d605cfb165bf7293b042e5ffdbe889f5788d9f0e",
+            "timestamp": "20130120065146",
+            "url": "https://web.archive.org/web/20130120065146id_/http://law.e-gov.go.jp/htmldata/S56/S56HO059.html"
+          }
+        }
+      ],
+      "review_sha256": "c930223ec274ae92db8060582a2843ccd8ef82d1afe60117eaf0c660e82ae03d",
+      "schedule_sha256": "178fe995e9af1175e95ec1a6c6988729790c4e9edccef0244b2912833a517ebe"
+    },
+    "e2a9e25b2e92bdb753501f087a1838565f6f044161571ef0e8fd207f0e713e1e": {
+      "amendment": "平成24年法律第86号",
+      "citation": {
+        "address": [
+          "10",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "322AC0000000132"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[8]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十二年法律第百三十二号）第十条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          8,
+          26
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "supplement",
+        "条",
+        6
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/ffbf34f7f99f796e7c57401d296ee8132725fee75edccb56fff765770328ef9a.html",
+        "bytes": 89657,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      },
+      "law": "322AC0000000132",
+      "ndl_id": "0000127509",
+      "notices": [
+        {
+          "day": "2015-04-30",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%93%f1%96%40%88%ea%8e%4f%93%f1&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/S22HO132/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425.html",
+            "bytes": 863110,
+            "captured_utc": "2015-04-29T19:19:42+00:00",
+            "cdx_archive": "api/legacy-egov/c81eeb31d79d8f87bf2dbdb665eb303929ad797ef40cf09ce98128e6ebfe24d9.json",
+            "cdx_record": {
+              "digest": "NFKNOZKUZYAW72O5XUQQJADVBFFBHWKK",
+              "length": "121355",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/S22/S22HO132.html",
+              "statuscode": "200",
+              "timestamp": "20150429191942",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s22/s22ho132.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS22%2FS22HO132.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425",
+            "timestamp": "20150429191942",
+            "url": "https://web.archive.org/web/20150429191942id_/http://law.e-gov.go.jp/htmldata/S22/S22HO132.html"
+          }
+        },
+        {
+          "day": "2015-06-11",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%93%f1%96%40%88%ea%8e%4f%93%f1&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/S22HO132/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425.html",
+            "bytes": 863110,
+            "captured_utc": "2015-06-11T06:53:26+00:00",
+            "cdx_archive": "api/legacy-egov/c81eeb31d79d8f87bf2dbdb665eb303929ad797ef40cf09ce98128e6ebfe24d9.json",
+            "cdx_record": {
+              "digest": "NFKNOZKUZYAW72O5XUQQJADVBFFBHWKK",
+              "length": "121164",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S22/S22HO132.html",
+              "statuscode": "200",
+              "timestamp": "20150611065326",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s22/s22ho132.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS22%2FS22HO132.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "1af3f8bd67e8ce9cdc8382a1762a7970547dd958f76475e848d7cffaf9615425",
+            "timestamp": "20150611065326",
+            "url": "https://web.archive.org/web/20150611065326id_/http://law.e-gov.go.jp:80/htmldata/S22/S22HO132.html"
+          }
+        }
+      ],
+      "review_sha256": "c5a184095c111821f9dc436aeedc13f7be2a8f825b7ffb1065766b79e55e903c",
+      "schedule_sha256": "178fe995e9af1175e95ec1a6c6988729790c4e9edccef0244b2912833a517ebe"
+    },
+    "e3c12bbf5c914746b564217cc4bf454110b3eabd2a0efc645a942ba9020fe670": {
+      "amendment": "平成24年法律第86号",
+      "citation": {
+        "address": [
+          "53",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "326AC1000000238"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十六年法律第二百三十八号）第五十三条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          6,
+          27
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "supplement",
+        "条",
+        9
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/ffbf34f7f99f796e7c57401d296ee8132725fee75edccb56fff765770328ef9a.html",
+        "bytes": 89657,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      },
+      "law": "326AC1000000238",
+      "ndl_id": "0000127509",
+      "notices": [
+        {
+          "day": "2015-04-13",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%98%5a%96%40%93%f1%8e%4f%94%aa&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/S26HO238/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/d046fcf32abe8e4754ce4e5f13a3ce3b58f975df7291e41b8197c255827a7ce0.html",
+            "bytes": 603771,
+            "captured_utc": "2015-04-13T06:06:57+00:00",
+            "cdx_archive": "api/legacy-egov/5f2a6cc1a3d563cf3013fddac46dcfb707b46cfee4e3010f6bbdbe3b3cae7d29.json",
+            "cdx_record": {
+              "digest": "YYLQNZ3YFZJSFINRBCDJECYRMWCOLDEL",
+              "length": "82962",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S26/S26HO238.html",
+              "statuscode": "200",
+              "timestamp": "20150413060657",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s26/s26ho238.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS26%2FS26HO238.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "d046fcf32abe8e4754ce4e5f13a3ce3b58f975df7291e41b8197c255827a7ce0",
+            "timestamp": "20150413060657",
+            "url": "https://web.archive.org/web/20150413060657id_/http://law.e-gov.go.jp:80/htmldata/S26/S26HO238.html"
+          }
+        },
+        {
+          "day": "2015-09-06",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%98%5a%96%40%93%f1%8e%4f%94%aa&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/S26HO238/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/a8b0d74ea51fc8d684dec55030f3df73f90b7c5b81bc82a81933756d4728f7e4.html",
+            "bytes": 604290,
+            "captured_utc": "2015-09-05T23:39:15+00:00",
+            "cdx_archive": "api/legacy-egov/5f2a6cc1a3d563cf3013fddac46dcfb707b46cfee4e3010f6bbdbe3b3cae7d29.json",
+            "cdx_record": {
+              "digest": "4AQKGKZ2Z6JTKG6AGWHZ24BYQ2RPYRGL",
+              "length": "83696",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S26/S26HO238.html",
+              "statuscode": "200",
+              "timestamp": "20150905233915",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s26/s26ho238.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS26%2FS26HO238.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "a8b0d74ea51fc8d684dec55030f3df73f90b7c5b81bc82a81933756d4728f7e4",
+            "timestamp": "20150905233915",
+            "url": "https://web.archive.org/web/20150905233915id_/http://law.e-gov.go.jp:80/htmldata/S26/S26HO238.html"
+          }
+        }
+      ],
+      "review_sha256": "6e021f05b70c8fb82568108e83998ffec67b5bbc127b25b82938cdf5a1e2d130",
+      "schedule_sha256": "178fe995e9af1175e95ec1a6c6988729790c4e9edccef0244b2912833a517ebe"
+    },
+    "e5192e49e4b4689a30abb4bc054a42ffd4d630aca395c0456e8420d3c2e5e35e": {
+      "amendment": "平成24年法律第86号",
+      "citation": {
+        "address": [
+          "10",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "356AC0000000059"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和五十六年法律第五十九号）第十条",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          4,
+          21
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "supplement",
+        "条",
+        8
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/ffbf34f7f99f796e7c57401d296ee8132725fee75edccb56fff765770328ef9a.html",
+        "bytes": 89657,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      },
+      "law": "356AC0000000059",
+      "ndl_id": "0000127509",
+      "notices": [
+        {
+          "day": "2015-04-19",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%98%5a%96%40%8c%dc%8b%e3&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/S56HO059/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/d985e9976efc1a8756c340a65716f6b2bf8f589902a97c7602deca478695b18a.html",
+            "bytes": 599411,
+            "captured_utc": "2015-04-19T03:51:50+00:00",
+            "cdx_archive": "api/legacy-egov/db03fcdf2e8dc92f5f6a86897ffb0b24c7ef69fac225c2e8e4ec762cc0e3c76e.json",
+            "cdx_record": {
+              "digest": "PX5WODZWNIFHIJYRWYWBCTJ7RV5LVBVV",
+              "length": "89619",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S56/S56HO059.html",
+              "statuscode": "200",
+              "timestamp": "20150419035150",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s56/s56ho059.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS56%2FS56HO059.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "d985e9976efc1a8756c340a65716f6b2bf8f589902a97c7602deca478695b18a",
+            "timestamp": "20150419035150",
+            "url": "https://web.archive.org/web/20150419035150id_/http://law.e-gov.go.jp:80/htmldata/S56/S56HO059.html"
+          }
+        }
+      ],
+      "review_sha256": "7d1e9f08a5730b38aa6926dc9ee20771324c5bb8092cfeb71aea3ee377cd8350",
+      "schedule_sha256": "178fe995e9af1175e95ec1a6c6988729790c4e9edccef0244b2912833a517ebe"
+    },
+    "ef07846f35c1e401b5e286f2220fc3d3faaf538fc89313044ade8342863a8470": {
+      "amendment": "平成24年法律第86号",
+      "citation": {
+        "address": [
+          "9_8",
+          "",
+          ""
+        ],
+        "asof": "2015-05-01",
+        "law_candidates": [
+          "324AC0000000181"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[5]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和二十四年法律第百八十一号）第九条の八",
+        "revision": "138AC0000000052_20150501_426AC0000000091",
+        "source_sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9",
+        "span": [
+          11,
+          31
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "clause": [
+        "supplement",
+        "条",
+        7
+      ],
+      "house": {
+        "archive": "ndl/house-enactments/ffbf34f7f99f796e7c57401d296ee8132725fee75edccb56fff765770328ef9a.html",
+        "bytes": 89657,
+        "ndl_link": null,
+        "page_title": "金融商品取引法等の一部を改正する法律",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      },
+      "law": "324AC0000000181",
+      "ndl_id": "0000127509",
+      "notices": [
+        {
+          "day": "2015-03-24",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%8e%6c%96%40%88%ea%94%aa%88%ea&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/S24HO181/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/2b6dfa190b98bc430a43534c40833fb0f93781509051d3a7126f8908233dc828.html",
+            "bytes": 700602,
+            "captured_utc": "2015-03-24T11:29:17+00:00",
+            "cdx_archive": "api/legacy-egov/7c6a2f193aeced5ea9079aade9a401dff49dfd4618a03d0d9e1ed257d4db0721.json",
+            "cdx_record": {
+              "digest": "74WUHSA3VP6BYMUZ4AOUI2DCLEGTWIAZ",
+              "length": "98397",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/S24/S24HO181.html",
+              "statuscode": "200",
+              "timestamp": "20150324112917",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s24/s24ho181.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS24%2FS24HO181.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "2b6dfa190b98bc430a43534c40833fb0f93781509051d3a7126f8908233dc828",
+            "timestamp": "20150324112917",
+            "url": "https://web.archive.org/web/20150324112917id_/http://law.e-gov.go.jp/htmldata/S24/S24HO181.html"
+          }
+        },
+        {
+          "day": "2015-09-01",
+          "notice": {
+            "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%93%f1%8e%6c%96%40%88%ea%94%aa%88%ea&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/S24HO181/H24HO086.html",
+            "law_number": "平成24年法律第86号",
+            "printed": "平成二十四年九月十二日法律第八十六号"
+          },
+          "source": {
+            "archive": "api/legacy-egov/80f67a9d490c4291db6ed31117641480f00a2cffd484b7f311bd95cd3e7246d3.html",
+            "bytes": 695600,
+            "captured_utc": "2015-09-01T01:11:46+00:00",
+            "cdx_archive": "api/legacy-egov/7c6a2f193aeced5ea9079aade9a401dff49dfd4618a03d0d9e1ed257d4db0721.json",
+            "cdx_record": {
+              "digest": "YITSSSMJMHG57FB6THSWUAUAJJYHJPHA",
+              "length": "97866",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S24/S24HO181.html",
+              "statuscode": "200",
+              "timestamp": "20150901011146",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s24/s24ho181.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS24%2FS24HO181.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20140430&to=20160501",
+            "sha256": "80f67a9d490c4291db6ed31117641480f00a2cffd484b7f311bd95cd3e7246d3",
+            "timestamp": "20150901011146",
+            "url": "https://web.archive.org/web/20150901011146id_/http://law.e-gov.go.jp:80/htmldata/S24/S24HO181.html"
+          }
+        }
+      ],
+      "review_sha256": "e090e851670023c6596736871b468d2a75ee8fea690d1d5d4d25457c79f7d56f",
+      "schedule_sha256": "178fe995e9af1175e95ec1a6c6988729790c4e9edccef0244b2912833a517ebe"
+    }
+  },
+  "kernel_inputs": {
+    "JPVerify/ArticleTextHistory.lean": "a793b6f9981cc40df365d8dc385931f2d706bd71f9c98e739a5fdd70236e6601",
+    "JPVerify/CommencementSchedule.lean": "715f2dc6c5ad103c4b3614483a4cff679b1516712a182a875d70005fee7a59d1",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "lean_sha256": "6e02c5fac2c3bf11bfd2db184f45332a4809ab1d64435d5eb660ad2f1b500e92",
+  "namespace": "JPVerify.SharedLegacyCommencementCertificates",
+  "report_sha256": "250efb5186ee787ab20694d3a931a4663bebd67efb4af2aa1f6a614ca6c07aba"
+}

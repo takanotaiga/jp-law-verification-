@@ -1,0 +1,601 @@
+{
+  "amendments": {
+    "平成24年法律第86号": {
+      "blocks": {
+        "322AC0000000132/supplement/6": {
+          "end": "DA00256",
+          "kind": "numbered-list",
+          "sha256": "f3b72d477df841f62afcc788a48010b6347d0664ee513527897195d4c8b15125",
+          "start": "DA00248"
+        },
+        "322AC0000000132/supplement/7": {
+          "end": "DB00264",
+          "kind": "paired-list",
+          "sha256": "cfdfddeac3603e253b33ecf688d7c55319f7a7d5ff0de5004569f9a813921c39",
+          "start": "DA00256"
+        },
+        "324AC0000000181/supplement/6": {
+          "end": "DA00256",
+          "kind": "numbered-list",
+          "sha256": "f3b72d477df841f62afcc788a48010b6347d0664ee513527897195d4c8b15125",
+          "start": "DA00248"
+        },
+        "324AC0000000181/supplement/7": {
+          "end": "DB00264",
+          "kind": "paired-list",
+          "sha256": "cfdfddeac3603e253b33ecf688d7c55319f7a7d5ff0de5004569f9a813921c39",
+          "start": "DA00256"
+        },
+        "326AC1000000238/supplement/8": {
+          "end": "DA00273",
+          "kind": "numbered-list",
+          "sha256": "83d0afe22981c76929b95f7f90419e3ec6fd627ffae2e78033361ca5ead72510",
+          "start": "DA00265"
+        },
+        "326AC1000000238/supplement/9": {
+          "end": "DB00281",
+          "kind": "paired-list",
+          "sha256": "f559fb9440ebb66f06dabdc3aa9149b37a535e19e442d9c36f92eb03f40929aa",
+          "start": "DA00273"
+        },
+        "356AC0000000059/supplement/8": {
+          "end": "DA00273",
+          "kind": "numbered-list",
+          "sha256": "83d0afe22981c76929b95f7f90419e3ec6fd627ffae2e78033361ca5ead72510",
+          "start": "DA00265"
+        },
+        "356AC0000000059/supplement/9": {
+          "end": "DB00281",
+          "kind": "paired-list",
+          "sha256": "f559fb9440ebb66f06dabdc3aa9149b37a535e19e442d9c36f92eb03f40929aa",
+          "start": "DA00273"
+        },
+        "407AC0000000105/supplement/8": {
+          "end": "DA00273",
+          "kind": "numbered-list",
+          "sha256": "83d0afe22981c76929b95f7f90419e3ec6fd627ffae2e78033361ca5ead72510",
+          "start": "DA00265"
+        },
+        "407AC0000000105/supplement/9": {
+          "end": "DB00281",
+          "kind": "paired-list",
+          "sha256": "f559fb9440ebb66f06dabdc3aa9149b37a535e19e442d9c36f92eb03f40929aa",
+          "start": "DA00273"
+        },
+        "416AC0000000154/supplement/8": {
+          "end": "DA00273",
+          "kind": "numbered-list",
+          "sha256": "83d0afe22981c76929b95f7f90419e3ec6fd627ffae2e78033361ca5ead72510",
+          "start": "DA00265"
+        },
+        "416AC0000000154/supplement/9": {
+          "end": "DB00281",
+          "kind": "paired-list",
+          "sha256": "f559fb9440ebb66f06dabdc3aa9149b37a535e19e442d9c36f92eb03f40929aa",
+          "start": "DA00273"
+        },
+        "419AC0000000074/supplement/6": {
+          "end": "DA00256",
+          "kind": "numbered-list",
+          "sha256": "f3b72d477df841f62afcc788a48010b6347d0664ee513527897195d4c8b15125",
+          "start": "DA00248"
+        },
+        "419AC0000000074/supplement/7": {
+          "end": "DB00264",
+          "kind": "paired-list",
+          "sha256": "cfdfddeac3603e253b33ecf688d7c55319f7a7d5ff0de5004569f9a813921c39",
+          "start": "DA00256"
+        }
+      },
+      "dates": {
+        "3": {
+          "corroborating_scope": {
+            "block": {
+              "end": "DB00264",
+              "kind": "paired-list",
+              "sha256": "cfdfddeac3603e253b33ecf688d7c55319f7a7d5ff0de5004569f9a813921c39",
+              "start": "DA00256"
+            },
+            "clause": [
+              "supplement",
+              7
+            ],
+            "prior": {
+              "end": "DA00256",
+              "sha256": "f3b72d477df841f62afcc788a48010b6347d0664ee513527897195d4c8b15125",
+              "start": "DA00248"
+            },
+            "title": "金融機関の信託業務の兼営等に関する法律"
+          },
+          "witness": {
+            "act_number": "平成24年法律第86号",
+            "mode": "amendment",
+            "xml": {
+              "revision": "318AC0000000043_20150901_424AC0000000086",
+              "sha256": "45756fb4bcf0dfd0352e3bdc36fa9d3e183ff4359172bf462f942830ebe0a1f7"
+            }
+          }
+        },
+        "general": {
+          "corroborating_scope": {
+            "block": {
+              "end": "DA00186",
+              "kind": "direct",
+              "sha256": "b0f979b74447aba3725b8ff780dc40ca25818b5eaa601b72712c7bfb14787579",
+              "start": "CA00183"
+            },
+            "clause": [
+              "main",
+              5
+            ],
+            "title": "金融商品の販売等に関する法律"
+          },
+          "witness": {
+            "act_number": "平成24年法律第86号",
+            "mode": "amendment",
+            "xml": {
+              "revision": "412AC0000000101_20140311_424AC0000000086",
+              "sha256": "6314cf80bd4f87d5593a81ceddb7f9a56f9a894f10776d4a5dee6528e42a8a69"
+            }
+          }
+        }
+      },
+      "house": {
+        "ndl_id": "0000127509",
+        "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+      },
+      "schedule": {
+        "end": "DB00192",
+        "sha256": "9a24d0b894df3a48cfb5204cd16078797982d3b2c2d702405332e7cc7545e09f",
+        "start": "DA00188"
+      }
+    },
+    "平成26年法律第44号": {
+      "blocks": {
+        "322AC0000000132/main/4": {
+          "end": "CB00267",
+          "kind": "direct",
+          "reviewed": {
+            "CA00259": {
+              "reason": "Append a new terminal division; the inserted article labels appear in the contiguous body.",
+              "sha256": "3a9cae9f3d70b06cde55dd9504286169cd7d83cfb6eeb674fb58a9dfbe156176"
+            },
+            "CA00260": {
+              "reason": "Heading of the appended division; the following new article numbers are retained.",
+              "sha256": "7fef5e460cc736489cafb08ec26a01e55bc1ceeddfe2f36ea83ada6b05d20e46"
+            }
+          },
+          "sha256": "6e9a3c2c6a532eadea4b3b87b36a593a8638de967f5b4f9b3a4b10df4ab6061e",
+          "start": "CA00249"
+        },
+        "324AC0000000181/main/7": {
+          "end": "CB00327",
+          "kind": "direct",
+          "reviewed": {
+            "CA00316": {
+              "reason": "Append a new terminal division; the inserted article labels appear in the contiguous body.",
+              "sha256": "3a9cae9f3d70b06cde55dd9504286169cd7d83cfb6eeb674fb58a9dfbe156176"
+            },
+            "CA00317": {
+              "reason": "Heading of the appended division; the following new article numbers are retained.",
+              "sha256": "7fef5e460cc736489cafb08ec26a01e55bc1ceeddfe2f36ea83ada6b05d20e46"
+            }
+          },
+          "sha256": "4889f0ea043616742e357d570da9031178e4fdc6d0b3414ae3edd321d3b3a5f0",
+          "start": "CA00309"
+        },
+        "326AC0100000198/main/9": {
+          "end": "CB00363",
+          "kind": "direct",
+          "reviewed": {
+            "CA00352": {
+              "reason": "Append a new terminal division; the inserted article labels appear in the contiguous body.",
+              "sha256": "b7d97cf6d614fe598909ac42ebb26c66b6efd21ade9f98b210ad697b00d10974"
+            },
+            "CA00353": {
+              "reason": "Heading of the appended division; the following new article numbers are retained.",
+              "sha256": "3d974f1535d630c2258ae348ddefc0651fdf0bc703b465e04ac32bb2acb17bfa"
+            }
+          },
+          "sha256": "063c7c0a84a886b133c74cc8a72a9471084763fb0ab95c7fb8911bd20be7b6ef",
+          "start": "CA00344"
+        },
+        "326AC1000000238/main/10": {
+          "end": "CB00383",
+          "kind": "direct",
+          "reviewed": {
+            "CA00372": {
+              "reason": "Append a new terminal division; the inserted article labels appear in the contiguous body.",
+              "sha256": "3a9cae9f3d70b06cde55dd9504286169cd7d83cfb6eeb674fb58a9dfbe156176"
+            },
+            "CA00373": {
+              "reason": "Heading of the appended division; the following new article numbers are retained.",
+              "sha256": "0fd8c972c8a3a4278ff0dabc2b63b49ec12e46427f2d69dbc25035ea0818157c"
+            }
+          },
+          "sha256": "6e3a96be6da51567b494b745a2e4ec6c3cbae7d7491e7782898c46509bd4b3a1",
+          "start": "CA00364"
+        },
+        "356AC0000000059/main/13": {
+          "end": "CB00442",
+          "kind": "direct",
+          "reviewed": {
+            "CA00431": {
+              "reason": "Append a new terminal division; the inserted article labels appear in the contiguous body.",
+              "sha256": "3a9cae9f3d70b06cde55dd9504286169cd7d83cfb6eeb674fb58a9dfbe156176"
+            },
+            "CA00432": {
+              "reason": "Heading of the appended division; the following new article numbers are retained.",
+              "sha256": "814644f373162bee5f7a3476c3682a2f5c9a852f53e11840f9f0b20e17801c3a"
+            }
+          },
+          "sha256": "5f8f2e65160594fd32fef73cb884cb2b0b5fb5c94ddc183cb990b5d1a3832724",
+          "start": "CA00420"
+        },
+        "407AC0000000105/main/15": {
+          "end": "CB00482",
+          "kind": "direct",
+          "reviewed": {
+            "CA00471": {
+              "reason": "Append a new terminal division; the inserted article labels appear in the contiguous body.",
+              "sha256": "b7d97cf6d614fe598909ac42ebb26c66b6efd21ade9f98b210ad697b00d10974"
+            },
+            "CA00472": {
+              "reason": "Heading of the appended division; the following new article numbers are retained.",
+              "sha256": "f315363ef730a88d95bc3cc021ad2491bc346fcccd98c7faf516b37f29650a51"
+            }
+          },
+          "sha256": "4d14c7c8b38e7bf65e0f738cbd9be1ea5f055c411e59859d97d1cd96c4c1dfed",
+          "start": "CA00463"
+        },
+        "410AC0000000105/supplement/9": {
+          "end": "DB00573",
+          "kind": "direct",
+          "sha256": "311cefb3b7ad24b19defdbdb4e0a720f445b7fdd70be12443d796b15d6d2fa4d",
+          "start": "DA00571"
+        },
+        "416AC0000000154/main/17": {
+          "end": "CB00525",
+          "kind": "direct",
+          "reviewed": {
+            "CA00513": {
+              "reason": "Append a new terminal division; the inserted article labels appear in the contiguous body.",
+              "sha256": "3a9cae9f3d70b06cde55dd9504286169cd7d83cfb6eeb674fb58a9dfbe156176"
+            },
+            "CA00514": {
+              "reason": "Heading of the appended division; the following new article numbers are retained.",
+              "sha256": "f41f93d5c235a7225b9d82a289ea41c6b03a550858af834090bf3f2dbda4e548"
+            }
+          },
+          "sha256": "55523daee74b57a1221359ca80c8bc3f2cfc845fc7d6d8752e27d299ab06ec2d",
+          "start": "CA00505"
+        },
+        "419AC0000000074/main/18": {
+          "end": "DA00545",
+          "kind": "direct",
+          "reviewed": {
+            "CA00534": {
+              "reason": "Append a new terminal division; the inserted article labels appear in the contiguous body.",
+              "sha256": "3a9cae9f3d70b06cde55dd9504286169cd7d83cfb6eeb674fb58a9dfbe156176"
+            },
+            "CA00535": {
+              "reason": "Heading of the appended division; the following new article numbers are retained.",
+              "sha256": "5aff228fb63a4420ef4d2a302209bdfe25236df5d5c17eea34c7d09888ef6204"
+            }
+          },
+          "sha256": "ac98c5d122de0aaf66090c42257150fb1d5571c3d7160fde13166eda54a0ec9c",
+          "start": "CA00526"
+        }
+      },
+      "dates": {
+        "general": {
+          "corroborating_scope": {
+            "block": {
+              "end": "DB00576",
+              "kind": "direct",
+              "sha256": "f15f9766abf1287ca34a3588fdab69b5cf7b3e5b0e9674e185af5b3c053d70f7",
+              "start": "DA00574"
+            },
+            "clause": [
+              "supplement",
+              10
+            ],
+            "title": "金融機関等が行う特定金融取引の一括清算に関する法律"
+          },
+          "witness": {
+            "act_number": "平成26年法律第44号",
+            "mode": "amendment",
+            "xml": {
+              "revision": "410AC0000000108_20150529_426AC0000000044",
+              "sha256": "c2aefe07df81cd47395355460e8a222d6174c880da734926e79c8e05e92a3d62"
+            }
+          }
+        }
+      },
+      "house": {
+        "ndl_id": "0000132746",
+        "sha256": "6343899d3b806fa04cb201884dab05c89bb0866d88a00838fa3802516edd0860",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140530044.htm"
+      },
+      "schedule": {
+        "end": "DB00552",
+        "sha256": "c55d85e4baf1ffd2c57aea1de703c48e5d8d17b2903320257d13332a8dbeb60a",
+        "start": "DA00547"
+      }
+    },
+    "平成26年法律第91号": {
+      "blocks": {
+        "132AC0000000048/main/1": {
+          "end": "CB00012",
+          "kind": "direct",
+          "reviewed": {
+            "CA00007": {
+              "main_articles": [
+                [
+                  18
+                ],
+                [
+                  19
+                ]
+              ],
+              "reason": "Insertion in Chapter IV after Article 18, followed by new Article 19.",
+              "sha256": "43f7c907ddc300a5cc3f8c7b9cdc82c36be04c6870e89d377af2b8b3f07f29c5"
+            }
+          },
+          "sha256": "4144a971f34e27fb366fb1424af0c6200aad1c163ed191ad88f0c06ba02916a0",
+          "start": "CA00005"
+        },
+        "132AC0000000048/main/14": {
+          "end": "CB00111",
+          "intermediary": {
+            "law_number": "平成17年法律第87号",
+            "title": "会社法の施行に伴う関係法律の整備等に関する法律"
+          },
+          "kind": "indirect",
+          "sha256": "a7b62fba3003bd88fff428aab003c340cf96286c03a68b495f5499d5664adb83",
+          "start": "CA00106"
+        },
+        "322AC0000000132/main/77": {
+          "end": "CB01201",
+          "kind": "direct",
+          "reviewed": {
+            "CA01176": {
+              "reason": "Article 10 occurs only as a reference inside the replacement paragraph of Article 30, whose lead command is retained.",
+              "sha256": "21926f1fb4df1805828e01d024d50d8832c4b675969a88c43867bf52da2a4266"
+            },
+            "CA01189": {
+              "main_articles": [
+                [
+                  65,
+                  3
+                ],
+                [
+                  65,
+                  4
+                ]
+              ],
+              "reason": "Insertion of Article 65-4 immediately after Article 65-3, both of which are retained.",
+              "sha256": "e12d721b03a59ad5b1704f7807f0203215f12eae7c6c37979aa46a215e66679d"
+            }
+          },
+          "sha256": "82c49aabcaf0efb1e867a25c8ec4f74a624fb5eb895362ef4fddbf2cf78d915e",
+          "start": "CA01174"
+        },
+        "323AC0000000205/main/73": {
+          "end": "CB01161",
+          "kind": "direct",
+          "sha256": "7318434b98e672dbf29ef04f67c4ed3715dd8d5d500b320df68e32288a7eca95",
+          "start": "CA01159"
+        },
+        "324AC0000000181/main/92": {
+          "end": "CB01319",
+          "kind": "title-and-heading",
+          "sha256": "4cc3f2d9ff322d0df95dfabf6511ca0714783bb9141432f08d814f0b9d58a5bf",
+          "start": "CA01292"
+        },
+        "326AC0100000198/main/29": {
+          "end": "CB00306",
+          "kind": "direct",
+          "sha256": "ac20f7b87c4bed886bcff4e2c24c3eb187e8a336286d87cde9de02dbd2dcc85e",
+          "start": "CA00260"
+        },
+        "326AC1000000238/main/32": {
+          "end": "CB00353",
+          "kind": "direct",
+          "sha256": "666961611c33e8db917d3503725238b4763d91f70fa408cbbc9da81884b0bf33",
+          "start": "CA00317"
+        },
+        "356AC0000000059/main/40": {
+          "end": "CB00496",
+          "kind": "direct",
+          "sha256": "f50b6f98e5da1a8de7d60b0cbbe8cec4c4aecd4e4537e17e186504dee74c344e",
+          "start": "CA00489"
+        },
+        "407AC0000000105/main/43": {
+          "end": "CB00725",
+          "kind": "direct",
+          "reviewed": {
+            "CA00571": {
+              "reason": "Renumbering of a division label within Chapter II, without renumbering its articles.",
+              "sha256": "93bd7cd42c4cfa7959473763c51d52b8a3ad1b05fcfcf2f5872d2d1873da6de8"
+            },
+            "CA00572": {
+              "reason": "Heading change within Chapter II, with no article-text replacement.",
+              "sha256": "e36a530dde0e2cface5affd7250f92f2a7d7a9f789a72718799e11cdef728851"
+            },
+            "CA00579": {
+              "reason": "Renumbering of a division and insertion of a division; the new articles appear below this instruction.",
+              "sha256": "7b24387f6ab7b9b575161f46d233166f2a038e469a8c237489281edcf7f65803"
+            },
+            "CA00580": {
+              "reason": "Inserted division heading preceding the explicitly numbered articles.",
+              "sha256": "bb8c884cc795efea9e5e5f3ec3e5490be920d05d4c08a128c1c8ddc9d5ad8681"
+            },
+            "CA00653": {
+              "main_articles": [
+                [
+                  96,
+                  4
+                ]
+              ],
+              "reason": "The division label appears in quoted replacement material. Retain the lead selector Article 96-4.",
+              "sha256": "466ae563e94e9682a8b6d7dd676543f00fc7572e1b4df3188fc33248a1295ec2"
+            },
+            "CA00654": {
+              "main_articles": [
+                [
+                  96,
+                  4
+                ],
+                [
+                  96,
+                  4,
+                  2
+                ],
+                [
+                  96,
+                  4,
+                  3
+                ]
+              ],
+              "reason": "Insert Articles 96-4-2 and 96-4-3 after 96-4, with both new labels in the following text.",
+              "sha256": "a15e11fe443831dc7f51e390fd9046ea798263ed707041bf60d5717190ceb453"
+            },
+            "CA00656": {
+              "main_articles": [
+                [
+                  96,
+                  4,
+                  2
+                ]
+              ],
+              "reason": "Full inserted Article 96-4-2, whose remaining division references are substantive cross-references.",
+              "sha256": "2eada2334329f04706a1b49d15b787d29c48a2082194eb8862e94f9c5b309b97"
+            }
+          },
+          "sha256": "e5c8e98a13c9469cc96dbc4edb9ea6785126f4831448524f1b5e33dced79cc1e",
+          "start": "CA00514"
+        },
+        "407AC0000000105/main/54": {
+          "end": "CB01059",
+          "intermediary": {
+            "law_number": "平成17年法律第38号",
+            "title": "保険業法等の一部を改正する法律"
+          },
+          "kind": "indirect",
+          "sha256": "cd73bbbe58ac7ce1c49bba2215be0ff9e0192e2cd39e913c7a7230abf993d9d0",
+          "start": "CA01054"
+        },
+        "410AC0000000105/main/47": {
+          "end": "CB00828",
+          "kind": "direct",
+          "reviewed": {
+            "CA00797": {
+              "main_articles": [
+                [
+                  25
+                ]
+              ],
+              "reason": "The division label appears in quoted replacement material. Retain the lead selector Article 25.",
+              "sha256": "cf8293a002259f917e7aa0dbc70fc936bc12d3b8c8d259331be852c5841c8e56"
+            }
+          },
+          "sha256": "6f773b71cf2c71d2dc808258a4a34d9292ac71fe0e5c9b0303fb66c4d5e7b05b",
+          "start": "CA00793"
+        },
+        "416AC0000000154/main/53": {
+          "end": "CB01053",
+          "kind": "direct",
+          "sha256": "7f6f16daaa3de1a500a091d6140a4c60ca6c131229ec97501c0f99f618fa283b",
+          "start": "CA01048"
+        },
+        "419AC0000000074/main/107": {
+          "end": "CB01473",
+          "kind": "direct",
+          "sha256": "df5f352098debbd558b770b36d1ccf9303aa7dff1a9d61a5923f79170dd3a732",
+          "start": "CA01468"
+        }
+      },
+      "dates": {
+        "general": {
+          "corroborating_scope": {
+            "block": {
+              "end": "CB00017",
+              "kind": "direct",
+              "sha256": "90f9431f71aa03cb7d55ba9162d6a8fdbafb065065d2a14cd3f7ea2dee1148ad",
+              "start": "CA00015"
+            },
+            "clause": [
+              "main",
+              3
+            ],
+            "title": "担保付社債信託法"
+          },
+          "witness": {
+            "act_number": "平成26年法律第91号",
+            "mode": "amendment",
+            "xml": {
+              "revision": "138AC0000000052_20150501_426AC0000000091",
+              "sha256": "5c705a874b1f5180ea3b9f5be17b084897d3ffe3f09f2776770a83950ab34db9"
+            }
+          }
+        }
+      },
+      "house": {
+        "ndl_id": "0000132966",
+        "sha256": "ca6ee2252141121fc5bbb8357c8677bafc4d1116f42452d4afd1fa8db0a873a1",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140627091.htm"
+      },
+      "link": {
+        "corroborating_scope": {
+          "block": {
+            "end": "DB01576",
+            "kind": "numbered-list",
+            "sha256": "9ecb178abde7b7c952c770a546740af424e96ca994be0904f1418fa1278e4d9f",
+            "start": "DA01573"
+          },
+          "clause": [
+            "supplement",
+            26
+          ],
+          "title": "破産法"
+        },
+        "definition": "CA00314",
+        "house": {
+          "ndl_id": "0000129750",
+          "sha256": "0b90de244b891a90bf4f93d4ea95f30e6b7fe0f7b0abc9d942337fdeb6c6e862",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18320130619045.htm"
+        },
+        "law_number": "平成25年法律第45号",
+        "schedule": {
+          "end": "DB01503",
+          "sha256": "0f52fdb08c10ebaa329520a1286c14afbb82d098dac4fdcf74eba8cd08f81a03",
+          "start": "DA01499"
+        },
+        "witness": {
+          "act_number": "平成25年法律第45号",
+          "mode": "amendment",
+          "xml": {
+            "revision": "416AC0000000075_20141201_425AC0000000045",
+            "sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2"
+          }
+        }
+      },
+      "parent": {
+        "law_number": "平成26年法律第90号",
+        "numbered_reference": "CA00064",
+        "title": "会社法の一部を改正する法律",
+        "xml": {
+          "revision": "342M50000040037_20260401_508M60000040008",
+          "sha256": "2083d631c85a01af09f17b5115008acc7d03213a8b7fe843771f8d42db2c5cef"
+        }
+      },
+      "schedule": {
+        "end": null,
+        "sha256": "cca41bc5663ee6bb77a338cc94a2a7e511ef62ba7178fbd65f4ed572c1494b75",
+        "start": "DA01523"
+      }
+    }
+  }
+}

@@ -13,6 +13,7 @@ ASOF ?= 2026-12-08
 .PHONY: local-government-facility-text-audit
 .PHONY: local-government-archived-text-audit
 .PHONY: legacy-citation-comparison-audit legacy-civil-preservation-audit
+.PHONY: shared-legacy-commencement-audit legacy-stable-article-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -353,6 +354,26 @@ legacy-civil-preservation-audit: legacy-citation-comparison-audit
 		--output evidence/historical-civil-preservation-html-replay.json \
 		--lean-output evidence/cases/CivilPreservationLegacyCertificates.lean \
 		--proof-manifest evidence/historical-civil-preservation-html-certificates.json
+
+shared-legacy-commencement-audit: legacy-citation-comparison-audit
+	lake build
+	$(PYTHON) -m jplaw.shared_legacy_commencement --verify \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--captures evidence/legacy-citation-comparison.json \
+		--review research/shared-legacy-commencement.json \
+		--output evidence/shared-legacy-commencement.json \
+		--lean-output evidence/cases/SharedLegacyCommencementCertificates.lean \
+		--proof-manifest evidence/shared-legacy-commencement-certificates.json
+
+legacy-stable-article-audit: legacy-citation-comparison-audit
+	lake build
+	$(PYTHON) -m jplaw.legacy_stable_article --verify \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--captures evidence/legacy-citation-comparison.json \
+		--review research/legacy-stable-article.json \
+		--output evidence/historical-administrative-organization-html-stability.json \
+		--lean-output evidence/cases/LegacyStableArticleCertificates.lean \
+		--proof-manifest evidence/legacy-stable-article-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes

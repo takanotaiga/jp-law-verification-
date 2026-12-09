@@ -21,6 +21,7 @@ RECOVERIES = {
     "railway-replay": "unit-reconstructed-from-reviewed-dated-amendments",
     "civil-modernization-replay": "whole-article-reconstructed-from-reviewed-replacement",
     "civil-preservation-html-replay": "whole-article-reconstructed-from-dated-legacy-bracket",
+    "administrative-organization-html-stability": "whole-article-stable-under-reviewed-legacy-bracket",
 }
 LOCAL_ARCHIVE = "local-government-history.json"
 LOCAL_TRANSITIONS = "local-government-transition.json"
@@ -28,6 +29,7 @@ LOCAL_COMMENCEMENT = "local-government-commencement.json"
 LOCAL_DEFINITION = "local-government-definition.json"
 LOCAL_ARCHIVED_TEXT = "local-government-archived-text.json"
 LEGACY_COMPARISONS = "legacy-citation-comparison.json"
+SHARED_LEGACY_COMMENCEMENT = "shared-legacy-commencement.json"
 
 
 def citation_key(law, citation):
@@ -121,12 +123,28 @@ def reconcile(directory):
                 or comparison["citation_date_text"] != "unverified" or comparison["legal_applicability"] != "unverified"):
             raise ValueError("Unmatched or duplicated legacy e-Gov citation comparison")
         targets[key] = record
+    legacy_recoveries = {RECOVERIES[name] for name in ("civil-preservation-html-replay",
+                                                     "administrative-organization-html-stability")}
     eligible = {key for key, row in references.items() if row["law"][3:5] == "AC" and row["law"] != LOCAL_GOVERNMENT
-                and row["text_status"] in {"unverified", RECOVERIES["civil-preservation-html-replay"]}}
+                and row["text_status"] in {"unverified", *legacy_recoveries}}
     if targets.keys() != eligible:
         raise ValueError("The legacy HTML comparison does not cover the eligible historical citations")
     for row in targets.values():
         row["legacy_egov_evidence"] = LEGACY_COMPARISONS
+    shared = read(SHARED_LEGACY_COMMENCEMENT)
+    if shared["inputs"]["captures"] != inputs[LEGACY_COMPARISONS]:
+        raise ValueError("The shared commencement review references a different archival comparison")
+    seen = set()
+    for edge in shared["comparisons"]:
+        citation = edge["citation"]
+        key = citation_key(edge["law"], citation)
+        binding = (key, edge["amendment"])
+        target = targets.get(key)
+        if (target is None or binding in seen or target["citation"] != citation
+                or edge["citation_date_text"] != "unverified" or edge["legal_applicability"] != "unverified"):
+            raise ValueError("Unmatched or duplicated shared legacy commencement review")
+        seen.add(binding)
+        target["legacy_commencement_evidence"] = SHARED_LEGACY_COMMENCEMENT
     records = [references[key] for key in sorted(references)]
     pending = [row for row in records if row["text_status"] == "unverified"]
     return {"inputs": inputs, "cohort_count": len(records), "reconstructed": len(records) - len(pending),

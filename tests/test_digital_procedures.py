@@ -10,7 +10,7 @@ from jplaw.electronic_filing_fees import NAMESPACE as FEE_NAMESPACE, audit as au
 from jplaw.enactments import EnactedLaw
 from jplaw.historical_recovery_status import (
     LEGACY_COMPARISONS, LOCAL_ARCHIVE, LOCAL_ARCHIVED_TEXT, LOCAL_COMMENCEMENT, LOCAL_DEFINITION,
-    LOCAL_TRANSITIONS, RECOVERIES, reconcile,
+    LOCAL_TRANSITIONS, RECOVERIES, SHARED_LEGACY_COMMENCEMENT, reconcile,
 )
 from jplaw.historical_stability import NAMESPACE, audit, generate
 from jplaw.prove import check
@@ -83,6 +83,7 @@ class DigitalProceduresTests(unittest.TestCase):
         self.assertEqual(sum("commencement_evidence" in r for r in report["records"]), 3)
         self.assertEqual(sum("archived_display_evidence" in r for r in report["records"]), 3)
         self.assertEqual(sum("legacy_egov_evidence" in r for r in report["records"]), 28)
+        self.assertEqual(sum("legacy_commencement_evidence" in r for r in report["records"]), 12)
         with TemporaryDirectory() as tmp:
             directory = Path(tmp)
             for name in (*RECOVERIES, "ndl-index-gaps"):
@@ -92,6 +93,7 @@ class DigitalProceduresTests(unittest.TestCase):
             (directory / LOCAL_ARCHIVE).symlink_to((evidence / LOCAL_ARCHIVE).resolve())
             (directory / LOCAL_ARCHIVED_TEXT).symlink_to((evidence / LOCAL_ARCHIVED_TEXT).resolve())
             (directory / LEGACY_COMPARISONS).symlink_to((evidence / LEGACY_COMPARISONS).resolve())
+            (directory / SHARED_LEGACY_COMMENCEMENT).symlink_to((evidence / SHARED_LEGACY_COMMENCEMENT).resolve())
             (directory / LOCAL_TRANSITIONS).symlink_to((evidence / LOCAL_TRANSITIONS).resolve())
             (directory / LOCAL_COMMENCEMENT).symlink_to((evidence / LOCAL_COMMENCEMENT).resolve())
             (directory / LOCAL_DEFINITION).symlink_to((evidence / LOCAL_DEFINITION).resolve())
