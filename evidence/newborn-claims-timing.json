@@ -1,0 +1,739 @@
+{
+  "asof": "2026-12-08",
+  "assumptions": [
+    "Domestic birth and an otherwise eligible general claimant. The municipality receives legally adequate forms and recognizes benefit eligibility under Article 7.",
+    "For the at-birth case the source for applying the 15-day exception is the Children and Families Agency's guidance. Article 8(3) itself states address changes or unavoidable impediments.",
+    "The calendar witnesses use weekdays outside national holidays. Both unextended periods are modeled, with no additional local closure or exceptional delay assumed.",
+    "Separate dates can be supplied for the birth notification and the recognition claim. The first accrual month describes entitlement months; Article 8(4) governs the separate disbursement calendar."
+  ],
+  "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "example_calendar": {
+    "15_day_allowance_cutoff": "2026-03-13",
+    "birth": "2026-02-26",
+    "birth_notice_cutoff": "2026-03-11",
+    "boundary_cases": [
+      {
+        "allowance_claim_filed": "2026-03-13",
+        "birth_notice_filed": "2026-03-13",
+        "birth_notification_timely": false,
+        "first_accrual_month": "2026-03-01",
+        "uses_birth_allowance_exception": true
+      },
+      {
+        "allowance_claim_filed": "2026-03-16",
+        "birth_notice_filed": "2026-03-11",
+        "birth_notification_timely": true,
+        "first_accrual_month": "2026-04-01",
+        "uses_birth_allowance_exception": false
+      }
+    ],
+    "late_allowance_claim": "2026-03-16",
+    "late_default_first_accrual_month": "2026-04-01",
+    "ordinary_days": [
+      {
+        "date": "2026-02-26",
+        "iso_weekday": 4,
+        "national_holiday": false
+      },
+      {
+        "date": "2026-03-11",
+        "iso_weekday": 3,
+        "national_holiday": false
+      },
+      {
+        "date": "2026-03-12",
+        "iso_weekday": 4,
+        "national_holiday": false
+      },
+      {
+        "date": "2026-03-13",
+        "iso_weekday": 5,
+        "national_holiday": false
+      },
+      {
+        "date": "2026-03-16",
+        "iso_weekday": 1,
+        "national_holiday": false
+      }
+    ],
+    "timely_special_first_accrual_month": "2026-03-01"
+  },
+  "limits": [
+    "Registration abroad, public-employee routes, higher amounts under Article 9, missing documentation, discretionary relief, additional municipal holidays and dependence on real records are outside this proof.",
+    "The statements concern modeled time cutoffs under the published rules. Individual filings and eligibility remain unverified."
+  ],
+  "official_guidance": {
+    "allowance": {
+      "archive": "newborn-claims/cfa-guide.html",
+      "sha256": "1fe0fd9fc767b4dd1779e33eb87df6054f4825e5f7d0fa56b8bc39adeeb39bb7",
+      "url": "https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai",
+      "wording": {
+        "birth_timing": "出生の日の翌日から15日以内に、現住所の市区町村に申請が必要です！",
+        "default_and_exception": "児童手当は、原則、申請した月の翌月分からの支給となります。ただし、出生日や転入した日（異動日）が月末に近い場合、申請日が翌月になっても異動日の翌日から15日以内であれば、申請月分から支給します。",
+        "late_effect": "申請が遅れると、原則、遅れた月分の手当を受けられなくなりますので、ご注意ください。"
+      }
+    },
+    "birth_notification": {
+      "archive": "newborn-claims/yokohama-birth.html",
+      "sha256": "64a655825bbb4d7f87099a32e9e491b6d523ef20074b6c3f851e22e66f02a138",
+      "url": "https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/todokede/koseki-juminhyo/todokede-touroku/koseki/syuxtusyou.html",
+      "wording": {
+        "closed_local_office": "14日目が区役所の閉庁日に当たるときは、翌開庁日が届出期間の末日となります。",
+        "domestic_timing": "生まれた日を含め14日以内"
+      }
+    },
+    "national_calendar": {
+      "archive": "newborn-claims/calendar.csv",
+      "sha256": "cec37a743c96995cdb9cb52b685c9003634682a9b0e1a640a6b9b96881fe964a",
+      "url": "https://www8.cao.go.jp/chosei/shukujitsu/syukujitsu.csv"
+    }
+  },
+  "sources": {
+    "allowance": {
+      "birth_date_body": {
+        "asof": "2026-02-26",
+        "metadata": {
+          "amendment_enforcement_date": "2025-06-01",
+          "amendment_law_id": "504AC0000000068",
+          "amendment_law_num": "令和四年法律第六十八号",
+          "amendment_promulgate_date": "2022-06-17",
+          "current_revision_status": "CurrentEnforced",
+          "law_number": "昭和四十六年法律第七十三号",
+          "law_revision_id": "346AC0000000073_20250601_504AC0000000068",
+          "law_title": "児童手当法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 34,
+            "xml_article_elements": 197
+          }
+        },
+        "revision": "346AC0000000073_20250601_504AC0000000068",
+        "sha256": "56b452a44666098543c2404ede41eb60c051a6ba93feccbbf13bf4363f88ff91",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073?asof=2026-02-26&response_format=xml"
+      },
+      "current_bulk_source": {
+        "revision": "346AC0000000073_20250601_504AC0000000068",
+        "sha256": "6445421bb4134ed3c4841a537a13f229727189f54f2c8a7504145e5ff1bd0b66"
+      },
+      "last_filing_date_body": {
+        "asof": "2026-03-16",
+        "metadata": {
+          "amendment_enforcement_date": "2025-06-01",
+          "amendment_law_id": "504AC0000000068",
+          "amendment_law_num": "令和四年法律第六十八号",
+          "amendment_promulgate_date": "2022-06-17",
+          "current_revision_status": "CurrentEnforced",
+          "law_number": "昭和四十六年法律第七十三号",
+          "law_revision_id": "346AC0000000073_20250601_504AC0000000068",
+          "law_title": "児童手当法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 34,
+            "xml_article_elements": 197
+          }
+        },
+        "revision": "346AC0000000073_20250601_504AC0000000068",
+        "sha256": "56b452a44666098543c2404ede41eb60c051a6ba93feccbbf13bf4363f88ff91",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/346AC0000000073?asof=2026-03-16&response_format=xml"
+      },
+      "reviewed_provisions": {
+        "claim": {
+          "address": [
+            "7",
+            "1",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+            },
+            {
+              "kind": "Article",
+              "number": "7",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[4]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[4]/Paragraph[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "児童手当の支給要件に該当する者（第四条第一項第一号から第三号までに係るものに限る。以下「一般受給資格者」という。）は、児童手当の支給を受けようとするときは、その受給資格及び児童手当の額について、内閣府令で定めるところにより、住所地（一般受給資格者が未成年後見人であり、かつ、法人である場合にあつては、主たる事務所の所在地とする。）の市町村長（特別区の区長を含む。以下同じ。）の認定を受けなければならない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[4]/Paragraph[1]"
+        },
+        "disbursement": {
+          "address": [
+            "8",
+            "4",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+            },
+            {
+              "kind": "Article",
+              "number": "8",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]/Paragraph[4]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+              "text": "児童手当は、毎年二月、四月、六月、八月、十月及び十二月の六期に、それぞれの前月までの分を支払う。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]/Paragraph[4]/ParagraphSentence[1]/Sentence[2]",
+              "text": "ただし、前支払期月に支払うべきであつた児童手当又は支給すべき事由が消滅した場合におけるその期の児童手当は、その支払期月でない月であつても、支払うものとする。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]/Paragraph[4]"
+        },
+        "general_start": {
+          "address": [
+            "8",
+            "2",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+            },
+            {
+              "kind": "Article",
+              "number": "8",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]/Paragraph[2]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+              "text": "児童手当の支給は、受給資格者が前条の規定による認定の請求をした日の属する月の翌月から始め、児童手当を支給すべき事由が消滅した日の属する月で終わる。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]/Paragraph[2]"
+        },
+        "special_start": {
+          "address": [
+            "8",
+            "3",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+            },
+            {
+              "kind": "Article",
+              "number": "8",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "3",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]/Paragraph[3]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+              "text": "受給資格者が住所を変更した場合又は災害その他やむを得ない理由により前条の規定による認定の請求をすることができなかつた場合において、住所を変更した後又はやむを得ない理由がやんだ後十五日以内にその請求をしたときは、児童手当の支給は、前項の規定にかかわらず、受給資格者が住所を変更した日又はやむを得ない理由により当該認定の請求をすることができなくなつた日の属する月の翌月から始める。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[5]/Paragraph[3]"
+        }
+      }
+    },
+    "allowance_ordinance": {
+      "birth_date_body": {
+        "asof": "2026-02-26",
+        "metadata": {
+          "amendment_enforcement_date": "2025-04-01",
+          "amendment_law_id": "507M60000002035",
+          "amendment_law_num": "令和七年内閣府令第三十五号",
+          "amendment_promulgate_date": "2025-03-31",
+          "current_revision_status": "CurrentEnforced",
+          "law_number": "昭和四十六年厚生省令第三十三号",
+          "law_revision_id": "346M50000100033_20250401_507M60000002035",
+          "law_title": "児童手当法施行規則",
+          "main_provision": {
+            "direct_children": [
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article"
+            ],
+            "present": true,
+            "structural_units": 25,
+            "xml_article_elements": 50
+          }
+        },
+        "revision": "346M50000100033_20250401_507M60000002035",
+        "sha256": "7b086bfc3485af432a6c41f65d894e0f02e407042756939908413284602dbd74",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000100033?response_format=xml&asof=2026-02-26"
+      },
+      "current_bulk_source": {
+        "revision": "346M50000100033_20250401_507M60000002035",
+        "sha256": "3ef5d1356716b15ad79ffc179c80c53707a1f6c2ee6d4f341ab2e6564623ceec"
+      },
+      "last_filing_date_body": {
+        "asof": "2026-03-16",
+        "metadata": {
+          "amendment_enforcement_date": "2025-04-01",
+          "amendment_law_id": "507M60000002035",
+          "amendment_law_num": "令和七年内閣府令第三十五号",
+          "amendment_promulgate_date": "2025-03-31",
+          "current_revision_status": "CurrentEnforced",
+          "law_number": "昭和四十六年厚生省令第三十三号",
+          "law_revision_id": "346M50000100033_20250401_507M60000002035",
+          "law_title": "児童手当法施行規則",
+          "main_provision": {
+            "direct_children": [
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article",
+              "Article"
+            ],
+            "present": true,
+            "structural_units": 25,
+            "xml_article_elements": 50
+          }
+        },
+        "revision": "346M50000100033_20250401_507M60000002035",
+        "sha256": "7b086bfc3485af432a6c41f65d894e0f02e407042756939908413284602dbd74",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/346M50000100033?asof=2026-03-16&response_format=xml"
+      },
+      "reviewed_provisions": {
+        "recognition_form": {
+          "address": [
+            "1_4",
+            "1",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "1_4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "法第七条第一項の規定による児童手当の受給資格及びその額についての認定の請求は、様式第二号による請求書を市町村長に提出することによつて行わなければならない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[1]"
+        }
+      }
+    },
+    "local_holidays": {
+      "birth_date_body": {
+        "asof": "2026-02-26",
+        "metadata": {
+          "amendment_enforcement_date": "2026-01-01",
+          "amendment_law_id": "506AC1000000064",
+          "amendment_law_num": "令和六年法律第六十四号",
+          "amendment_promulgate_date": "2024-06-26",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第六十七号",
+          "law_revision_id": "322AC0000000067_20260101_506AC1000000064",
+          "law_title": "地方自治法",
+          "main_provision": {
+            "direct_children": [
+              "Part",
+              "Part",
+              "Part",
+              "Part"
+            ],
+            "present": true,
+            "structural_units": 518,
+            "xml_article_elements": 1261
+          }
+        },
+        "revision": "322AC0000000067_20260101_506AC1000000064",
+        "sha256": "e7d39beb2eaf3435d8747bfbc40e5c3cf4406725faec7b4f509d9e71b43d2b88",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067?asof=2026-02-26&response_format=xml"
+      },
+      "current_bulk_source": {
+        "revision": "322AC0000000067_20261203_508AC0000000027",
+        "sha256": "8d6b419e7f9808c0cd78bbc54445ba5d555dbb4765db52cedae7ed8ca68ee001"
+      },
+      "last_filing_date_body": {
+        "asof": "2026-03-16",
+        "metadata": {
+          "amendment_enforcement_date": "2026-01-01",
+          "amendment_law_id": "506AC1000000064",
+          "amendment_law_num": "令和六年法律第六十四号",
+          "amendment_promulgate_date": "2024-06-26",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第六十七号",
+          "law_revision_id": "322AC0000000067_20260101_506AC1000000064",
+          "law_title": "地方自治法",
+          "main_provision": {
+            "direct_children": [
+              "Part",
+              "Part",
+              "Part",
+              "Part"
+            ],
+            "present": true,
+            "structural_units": 518,
+            "xml_article_elements": 1261
+          }
+        },
+        "revision": "322AC0000000067_20260101_506AC1000000064",
+        "sha256": "e7d39beb2eaf3435d8747bfbc40e5c3cf4406725faec7b4f509d9e71b43d2b88",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000067?asof=2026-03-16&response_format=xml"
+      },
+      "reviewed_provisions": {
+        "local_extension": {
+          "address": [
+            "4_2",
+            "4",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Part",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "4_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[7]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[7]/Paragraph[4]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[7]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+              "text": "地方公共団体の行政庁に対する申請、届出その他の行為の期限で法律又は法律に基づく命令で規定する期間（時をもつて定める期間を除く。）をもつて定めるものが第一項の規定に基づき条例で定められた地方公共団体の休日に当たるときは、地方公共団体の休日の翌日をもつてその期限とみなす。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[7]/Paragraph[4]/ParagraphSentence[1]/Sentence[2]",
+              "text": "ただし、法律又は法律に基づく命令に別段の定めがある場合は、この限りでない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Article[7]/Paragraph[4]"
+        }
+      }
+    },
+    "registration": {
+      "birth_date_body": {
+        "asof": "2026-02-26",
+        "metadata": {
+          "amendment_enforcement_date": "2025-10-01",
+          "amendment_law_id": "505AC0000000053",
+          "amendment_law_num": "令和五年法律第五十三号",
+          "amendment_promulgate_date": "2023-06-14",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第二百二十四号",
+          "law_revision_id": "322AC0000000224_20251001_505AC0000000053",
+          "law_title": "戸籍法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 171,
+            "xml_article_elements": 269
+          }
+        },
+        "revision": "322AC0000000224_20251001_505AC0000000053",
+        "sha256": "a924742a8fc19e94f7cab91298f2bd336a1239b9fe86f66d3bfb338055fe68d6",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000224?asof=2026-02-26&response_format=xml"
+      },
+      "current_bulk_source": {
+        "revision": "322AC0000000224_20260903_508AC0000000027",
+        "sha256": "caadc816dbda89050e23d93dbfbecc9066afd76e817b27a2ccca76dd05e3a671"
+      },
+      "last_filing_date_body": {
+        "asof": "2026-03-16",
+        "metadata": {
+          "amendment_enforcement_date": "2025-10-01",
+          "amendment_law_id": "505AC0000000053",
+          "amendment_law_num": "令和五年法律第五十三号",
+          "amendment_promulgate_date": "2023-06-14",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第二百二十四号",
+          "law_revision_id": "322AC0000000224_20251001_505AC0000000053",
+          "law_title": "戸籍法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 171,
+            "xml_article_elements": 269
+          }
+        },
+        "revision": "322AC0000000224_20251001_505AC0000000053",
+        "sha256": "a924742a8fc19e94f7cab91298f2bd336a1239b9fe86f66d3bfb338055fe68d6",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000224?asof=2026-03-16&response_format=xml"
+      },
+      "reviewed_provisions": {
+        "domestic_period": {
+          "address": [
+            "49",
+            "1",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+            },
+            {
+              "kind": "Section",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]"
+            },
+            {
+              "kind": "Article",
+              "number": "49",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]/Article[1]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]/Article[1]/Paragraph[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "出生の届出は、十四日以内（国外で出生があつたときは、三箇月以内）にこれをしなければならない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]/Article[1]/Paragraph[1]"
+        },
+        "inclusive_start": {
+          "address": [
+            "43",
+            "1",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+            },
+            {
+              "kind": "Section",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]"
+            },
+            {
+              "kind": "Article",
+              "number": "43",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[21]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[21]/Paragraph[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[21]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "届出期間は、届出事件発生の日からこれを起算する。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[21]/Paragraph[1]"
+        },
+        "who_notifies": {
+          "address": [
+            "52",
+            "1",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "4",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+            },
+            {
+              "kind": "Section",
+              "number": "2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]"
+            },
+            {
+              "kind": "Article",
+              "number": "52",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]/Article[4]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]/Article[4]/Paragraph[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "嫡出子出生の届出は、父又は母がこれをし、子の出生前に父母が離婚をした場合には、母がこれをしなければならない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]/Article[4]/Paragraph[1]"
+        }
+      }
+    }
+  },
+  "validated_windows": {
+    "allowance_days_after_birth": 15,
+    "birth_notification_days_including_birth": 14
+  }
+}

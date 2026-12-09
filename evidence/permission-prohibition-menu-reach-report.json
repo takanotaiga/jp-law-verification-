@@ -1,0 +1,125 @@
+{
+  "annotation_sha256": "0958e97e0abea19e65d329db600480e07736e301404e1b01671d25f680103170",
+  "cases": 6,
+  "outcomes": {
+    "2f2637ff91e61e7af50fbbf264472d9f38d200b5a108b77a8deecbb9d6c25b0f": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]",
+      "connected_items": 0,
+      "original_two_slots": [
+        "P003",
+        "B003"
+      ],
+      "relation_and_connected_children": {
+        "permission": "P003",
+        "prohibition": "B003",
+        "relation": "P003"
+      },
+      "revision": "326AC1000000145_20211122_503AC0000000046",
+      "separate_relation_slot": {
+        "permission": "P003",
+        "prohibition": "B003",
+        "relation": "P003"
+      }
+    },
+    "5631a85a375f4998207d68f0eb8b351f362318f387a3d0b42e936fb845fe56b0": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]",
+      "connected_items": 0,
+      "original_two_slots": [
+        "P001",
+        "B002"
+      ],
+      "relation_and_connected_children": {
+        "permission": "P001",
+        "prohibition": "B001",
+        "relation": "B002"
+      },
+      "revision": "506AC0000000027_20261102_508AC0000000062",
+      "separate_relation_slot": {
+        "permission": "P001",
+        "prohibition": "B001",
+        "relation": "B002"
+      }
+    },
+    "75b0458490bfd016112b3cc408e33b60592a483bfad0052727b520536a0f03f8": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]",
+      "connected_items": 0,
+      "original_two_slots": null,
+      "relation_and_connected_children": {
+        "permission": "P004",
+        "prohibition": "B002",
+        "relation": "P002"
+      },
+      "revision": "331AC0000000146_20250601_504AC0000000068",
+      "separate_relation_slot": {
+        "permission": "P004",
+        "prohibition": "B002",
+        "relation": "P002"
+      }
+    },
+    "b0fa07987f11858148db0409bc01e45b9013a9909543c37ce86bb1eb952c12d4": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]",
+      "connected_items": 0,
+      "original_two_slots": null,
+      "relation_and_connected_children": {
+        "permission": "P001",
+        "prohibition": "B001",
+        "relation": "P003"
+      },
+      "revision": "335AC0000000105_20260721_508AC0000000052",
+      "separate_relation_slot": {
+        "permission": "P001",
+        "prohibition": "B001",
+        "relation": "P003"
+      }
+    },
+    "cb55de854fbd720206310b449961b3fb4c6d889a216a6a95dc17b9421f7398fc": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]",
+      "connected_items": 2,
+      "original_two_slots": null,
+      "relation_and_connected_children": {
+        "permission": "P002",
+        "prohibition": "B004",
+        "relation": "P004"
+      },
+      "revision": "326M50004000019_20260331_508M60000800033",
+      "separate_relation_slot": null
+    },
+    "def9ecc1a611a7cd40b73e34a5cd601859733a90c50a58b4020c9b1d561e3bb2": {
+      "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]",
+      "connected_items": 0,
+      "original_two_slots": [
+        "P003",
+        "B002"
+      ],
+      "relation_and_connected_children": {
+        "permission": "P001",
+        "prohibition": "B002",
+        "relation": "P003"
+      },
+      "revision": "327AC0000000231_20251201_507AC0000000055",
+      "separate_relation_slot": {
+        "permission": "P001",
+        "prohibition": "B002",
+        "relation": "P003"
+      }
+    }
+  },
+  "previous_report_sha256": "08968b2a7e88c901f62f2c1d62dc7083d3aacc4f206db4dc53ee1b0f6b8788e3",
+  "reachable_cases": {
+    "original_two_slots": 3,
+    "relation_and_connected_children": 6,
+    "separate_relation_slot": 5
+  },
+  "scope": "Retrospective enumeration of selectable evidence against six previously reviewed examples, without model inference.",
+  "source_menu_sha256": "ee4e3da1f59ac7f69f6bf284ebffc2eda8e816eb6db6668049fe839ae03884cd",
+  "validated_annotations": {
+    "anchors": 54,
+    "cases": 6,
+    "editions": 8,
+    "judgments": {
+      "express-exception": 1,
+      "express-precedence": 4,
+      "purpose-scope-distinction": 1
+    }
+  }
+}

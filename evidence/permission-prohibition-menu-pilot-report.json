@@ -1,0 +1,164 @@
+{
+  "annotation_sha256": "0958e97e0abea19e65d329db600480e07736e301404e1b01671d25f680103170",
+  "attempts_sha256": "7c8096b2f6f4408be6b86a613b4265b8060532c92b91eb98b65720ecfc6ac35f",
+  "limits": [
+    "The same six published reviews support retrospective diagnostics only.",
+    "A source-valid or side-valid answer is not a proof of legal interpretation.",
+    "Scope overlap relies on reviewed anchors and may require contextual provisions.",
+    "No ability, accuracy gain, recall or calibration is inferred for other legislation."
+  ],
+  "metrics": {
+    "shared": {
+      "abstained": 6,
+      "class_agreement": 0,
+      "supported_class_agreement": 0,
+      "valid_ordered_side_pairs": 0,
+      "valid_source_pairs": 0,
+      "wrong_side_source_pairs": 0
+    },
+    "side-bound": {
+      "abstained": 6,
+      "class_agreement": 0,
+      "supported_class_agreement": 0,
+      "valid_ordered_side_pairs": 0,
+      "valid_source_pairs": 0,
+      "wrong_side_source_pairs": 0
+    }
+  },
+  "old_protocol_sha256": "64b1ce3d2782246f48aa1eb02cecc319793c5eb209cdcd913353d920881fe4ee",
+  "old_score_sha256": "0d8f27a64f08e4efb1a7ca14a562b97caaa5a21884cc3c032affb65f7b9bd92c",
+  "old_source_side_replay": {
+    "description": "A structural replay of earlier outputs, not an accuracy comparison across the two cohorts.",
+    "earlier_distinct_proposals": 3,
+    "rejected_by_ordered_witness_sides": 3
+  },
+  "oracle_cases_with_both_scope_anchors": 3,
+  "outcomes": {
+    "2f2637ff91e61e7af50fbbf264472d9f38d200b5a108b77a8deecbb9d6c25b0f": {
+      "article": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]",
+      "expected": "distinct",
+      "revision": "326AC1000000145_20211122_503AC0000000046",
+      "shared": {
+        "addresses_valid": false,
+        "decision": "unresolved",
+        "scope_and_relation_overlap": false,
+        "sides_valid": false,
+        "status": "abstained"
+      },
+      "side-bound": {
+        "addresses_valid": false,
+        "decision": "unresolved",
+        "scope_and_relation_overlap": false,
+        "sides_valid": false,
+        "status": "abstained"
+      }
+    },
+    "5631a85a375f4998207d68f0eb8b351f362318f387a3d0b42e936fb845fe56b0": {
+      "article": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]",
+      "expected": "express",
+      "revision": "506AC0000000027_20261102_508AC0000000062",
+      "shared": {
+        "addresses_valid": false,
+        "decision": "unresolved",
+        "scope_and_relation_overlap": false,
+        "sides_valid": false,
+        "status": "abstained"
+      },
+      "side-bound": {
+        "addresses_valid": false,
+        "decision": "unresolved",
+        "scope_and_relation_overlap": false,
+        "sides_valid": false,
+        "status": "abstained"
+      }
+    },
+    "75b0458490bfd016112b3cc408e33b60592a483bfad0052727b520536a0f03f8": {
+      "article": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]",
+      "expected": "express",
+      "revision": "331AC0000000146_20250601_504AC0000000068",
+      "shared": {
+        "addresses_valid": false,
+        "decision": "unresolved",
+        "scope_and_relation_overlap": false,
+        "sides_valid": false,
+        "status": "abstained"
+      },
+      "side-bound": {
+        "addresses_valid": false,
+        "decision": "unresolved",
+        "scope_and_relation_overlap": false,
+        "sides_valid": false,
+        "status": "abstained"
+      }
+    },
+    "b0fa07987f11858148db0409bc01e45b9013a9909543c37ce86bb1eb952c12d4": {
+      "article": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]",
+      "expected": "express",
+      "revision": "335AC0000000105_20260721_508AC0000000052",
+      "shared": {
+        "addresses_valid": false,
+        "decision": "unresolved",
+        "scope_and_relation_overlap": false,
+        "sides_valid": false,
+        "status": "abstained"
+      },
+      "side-bound": {
+        "addresses_valid": false,
+        "decision": "unresolved",
+        "scope_and_relation_overlap": false,
+        "sides_valid": false,
+        "status": "abstained"
+      }
+    },
+    "cb55de854fbd720206310b449961b3fb4c6d889a216a6a95dc17b9421f7398fc": {
+      "article": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]",
+      "expected": "express",
+      "revision": "326M50004000019_20260331_508M60000800033",
+      "shared": {
+        "addresses_valid": false,
+        "decision": "unresolved",
+        "scope_and_relation_overlap": false,
+        "sides_valid": false,
+        "status": "abstained"
+      },
+      "side-bound": {
+        "addresses_valid": false,
+        "decision": "unresolved",
+        "scope_and_relation_overlap": false,
+        "sides_valid": false,
+        "status": "abstained"
+      }
+    },
+    "def9ecc1a611a7cd40b73e34a5cd601859733a90c50a58b4020c9b1d561e3bb2": {
+      "article": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]",
+      "expected": "express",
+      "revision": "327AC0000000231_20251201_507AC0000000055",
+      "shared": {
+        "addresses_valid": false,
+        "decision": "unresolved",
+        "scope_and_relation_overlap": false,
+        "sides_valid": false,
+        "status": "abstained"
+      },
+      "side-bound": {
+        "addresses_valid": false,
+        "decision": "unresolved",
+        "scope_and_relation_overlap": false,
+        "sides_valid": false,
+        "status": "abstained"
+      }
+    }
+  },
+  "protocol_sha256": "e20bc4ae55a2b2b632f8eda41ba87b5ee4c1d10a251c41ac1bdaad325e2062b4",
+  "sample_size": 6,
+  "validated_annotations": {
+    "anchors": 54,
+    "cases": 6,
+    "editions": 8,
+    "judgments": {
+      "express-exception": 1,
+      "express-precedence": 4,
+      "purpose-scope-distinction": 1
+    }
+  }
+}

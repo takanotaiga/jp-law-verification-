@@ -217,6 +217,8 @@ make history-backlog-audit
 
 2015年5月29日付の日本政策金融公庫法第54条第1項が引用する信託法第3条第1号を照合した。信託法の公布文、2015年2月の保存された旧e-Gov、同年10月のXMLで第3条の全4単位が一致し、書誌に載る改正5件の改正指示も確認した。日本政策金融公庫法の原文は、契約先を特定の信託会社等に限定し、対象の信託・譲渡に係る回収業務の受託を求める。原文との対応を公理依存ゼロのLean証明3件で検査した。既知の版一覧より前の22件のうち、保存資料で確認したのは累計3件になった。 [原文と改正の照合](evidence/history-jfc-trust-method.json)
 
+2016年4月1日付の2引用について、暴力団対策法第2条第6号の定義を、公布原文、3月27日と4月12日の旧e-Gov保存本文、6月1日付のe-Gov XMLで照合した。裁判外紛争解決手続利用促進法第7条第8号は離脱後5年未満も含む。刑事収容施設法第103条第2項第2号は現役の構成員であることを、改善更生や社会復帰への支障が認められる受刑者の指導で配慮すべき事情として掲げる。公布時の第82条から第103条への改番も確認した。空の保存先からの再取得、原文照合、変異試験4件、公理依存ゼロのLean証明3件が通過した。固定22件のうち照合済みは5件。残る17件と個別事案への適用は未検証。 [引用元・参照先の版と公布原文](evidence/history-membership-definition.json) · [証明台帳](evidence/history-membership-definition-certificates.json)
+
 時点指定APIでHTMLしか返らなかった照会は、`asof` と `response_format` の順を入れ替えた公式URLでも取得できるようにした。拡張調査中の6照会で、元のURLが4回ずつHTMLを返した後に、順を入れ替えたURLから検査を通るXMLを取得した。保存本文のハッシュと実際に取得したURLを監査し、一致を失ったキャッシュから証拠を作れないことを変異テストで検査した。 [6照会とHTTP応答の記録](evidence/asof-alternate-transport-observations.json) · [取得と出典検査](jplaw/asof_probe.py) · [改変テスト](tests/test_pipeline.py)
 
 この取得で再試行後も404004だった番号利用法の1版について、2026年4月1日と5月21日の時点指定APIが返した別候補には、地方税法の5引用が指す第2条第5項が存在した。別候補を版ID指定で取得し、独立構造監査で差異はなかった。404だった版の本文は未確認。 [公式応答と5引用](evidence/history-source-individual-number-availability.json) · [別候補のXML監査](evidence/individual-number-date-selected-xml-audit.json)
@@ -1356,6 +1358,12 @@ python -m jplaw.local_citation_triage --per-stratum 3 \
   --cache data/local-citation-pilot-attempts.json --output data/local-citation-pilot-evaluation.json
 ```
 
+## 出生届と児童手当の期限の照合
+
+戸籍法第43条・第49条は国内出生の届出期間を出生日を含む14日とする。児童手当法第7条・第8条の認定請求と支給開始について、こども家庭庁は月末近くの出生時に翌日から15日以内の請求で請求月分から支給すると案内する。2026年2月26日出生で期限延長がなく、児童手当の受給要件を満たす例では、国内出生届の末日は3月11日。両手続を3月13日に行うと出生届は期間外だが、児童手当の認定請求は3月分からの支給を保持する。3月11日に出生届を出しても認定請求が3月16日なら通常則で4月分からとなる。両方の期日を使う個別事案の事実、例外的延長、公務員の認定手続は未検証。 [公式資料・該当条項・計算例](evidence/newborn-claims-timing.json) · [こども家庭庁の案内](https://www.cfa.go.jp/policies/kokoseido/jidouteate/annai) · [横浜市の出生届案内](https://www.city.yokohama.lg.jp/kurashi/koseki-zei-hoken/todokede/koseki-juminhyo/todokede-touroku/koseki/syuxtusyou.html)
+
+`make newborn-claims-timing-audit` で出生時・最終例示日・基準日の条項と行政資料を照合し、起算日の差と反例を公理依存ゼロのLean証明5件で再検査する。児童手当法第8条第3項が出生時に適用されることは、条文上の明文と区別してこども家庭庁の案内に基づく仮定として記録した。 [証明書と仮定](evidence/newborn-claims-timing-certificates.json) · [変異試験](tests/test_newborn_claims_timing.py)
+
 ## ローカルLLMによる同一条の義務・禁止の予備評価
 
 続く盲検では前回と重ならない12件を選び、許可された根拠IDだけを返す文法を使った。独立注釈は保留11件と明示の例外・優先1件。12応答が形式検査に通り、モデルが選んだ根拠IDはすべて原XMLの位置に一致した。分類一致は8件で、根拠付きの正しい確定判断は0件だった。対象が異なるとした3件は、各事例で同じ原文の1文から根拠を選んでいた。固定ルールは12件、全件保留は11件が一致した。モデルは事前の採用基準を満たさず、正解に対象・時点の違いがなかったため、その分類の再現率は推定できない。`make addressed-opposition-pilot-audit` で標本、独立注釈、保存応答の採点を再現する。 [固定した手順と入力](evidence/addressed-opposition-pilot-protocol.json) · [独立注釈](research/opposition-address-heldout-annotations.json) · [比較結果](evidence/addressed-opposition-pilot-evaluation.json)
@@ -1371,3 +1379,9 @@ python -m jplaw.local_opposition_triage \
   --model "$JPLAW_CITATION_MODEL" --runner "$JPLAW_LLAMA_SERVER" \
   --cache data/local-opposition-pilot-attempts.json --output data/local-opposition-pilot-evaluation.json
 ```
+
+### 許可・禁止の両側の根拠候補を指定する事後診断
+
+既存の許可・禁止の独立注釈6件で、根拠IDの順序を許可側・禁止側に限定した場合と順序を制約しない場合を比較した。原文と候補メニューは両条件で同一。モデルは両条件とも6件全てを保留し、根拠を選ばなかった。全候補を総当たりすると、独立注釈の両側の条件と関係の根拠を同時に指せたのは3件だった。工業用水法第5条と道路交通法第8条では許可条件と優先を異なる候補に分割し、公営住宅法施行規則第11条では禁止条件を置く配下の号が候補に入らなかった。過去の同一文内の根拠選択3件は順序検証で棄却できた。採点は `make permission-prohibition-menu-pilot-audit` で再現できる。この6件で文法制約による精度向上は観測できなかった。 [手順・モデル設定・失敗例](research/permission-prohibition-menu-pilot.md) · [保存応答](evidence/permission-prohibition-menu-pilot-attempts.json) · [採点結果](evidence/permission-prohibition-menu-pilot-report.json)
+
+同じ6件で関係の根拠を別枠にすると、注釈に対応する組がある事例は3件から5件に増えた。列挙を明示した本文の直下にある号も対象にすると6件になった。原文のアンカーの半分以上との重なりを要求すると順に1件、2件、3件だった。この追加検査は索引から選べる原文だけを測定した。改良後のモデル推論は未実施。 [原文範囲・除外条件・再現手順](research/permission-prohibition-menu-reach.md)

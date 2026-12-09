@@ -1,0 +1,57 @@
+{
+  "bindings": {
+    "334908c5f8858f5907317c2152c8222d78c6a608f8c105636d8698219509cb6e": {
+      "birth_date_source_revisions": {
+        "allowance": "346AC0000000073_20250601_504AC0000000068",
+        "allowance_ordinance": "346M50000100033_20250401_507M60000002035",
+        "local_holidays": "322AC0000000067_20260101_506AC1000000064",
+        "registration": "322AC0000000224_20251001_505AC0000000053"
+      },
+      "kind": "same-postbirth-date-registry-cutoff-implies-the-allowance-window",
+      "report_sha256": "4c61573406ede8a7c5bc613fee9ef394ed31e2464ff4ae7c22dcedcc7e302f66"
+    },
+    "3dc321f797a7c42fc9c45dc95a803c192c8335924feffbffba579f41da04ae9a": {
+      "birth_date_source_revisions": {
+        "allowance": "346AC0000000073_20250601_504AC0000000068",
+        "allowance_ordinance": "346M50000100033_20250401_507M60000002035",
+        "local_holidays": "322AC0000000067_20260101_506AC1000000064",
+        "registration": "322AC0000000224_20251001_505AC0000000053"
+      },
+      "kind": "last-allowance-day-is-outside-domestic-registration-window",
+      "report_sha256": "4c61573406ede8a7c5bc613fee9ef394ed31e2464ff4ae7c22dcedcc7e302f66"
+    },
+    "8b1b2d13714c2ee0b6ce15a4c7f3f3e3d00bfc807f77725673eed1f25a58023c": {
+      "birth_date_source_revisions": {
+        "allowance": "346AC0000000073_20250601_504AC0000000068",
+        "allowance_ordinance": "346M50000100033_20250401_507M60000002035",
+        "local_holidays": "322AC0000000067_20260101_506AC1000000064",
+        "registration": "322AC0000000224_20251001_505AC0000000053"
+      },
+      "kind": "same-day-birth-claim-uses-ordinary-month-rule",
+      "report_sha256": "4c61573406ede8a7c5bc613fee9ef394ed31e2464ff4ae7c22dcedcc7e302f66"
+    },
+    "a2517a4fac766e83a44b9b5f7641af77f9f4d0165264e17283d5124e6df362b3": {
+      "birth_date_source_revisions": {
+        "allowance": "346AC0000000073_20250601_504AC0000000068",
+        "allowance_ordinance": "346M50000100033_20250401_507M60000002035",
+        "local_holidays": "322AC0000000067_20260101_506AC1000000064",
+        "registration": "322AC0000000224_20251001_505AC0000000053"
+      },
+      "kind": "a-shared-14-day-count-and-a-shared-15-day-count-each-fail",
+      "report_sha256": "4c61573406ede8a7c5bc613fee9ef394ed31e2464ff4ae7c22dcedcc7e302f66"
+    },
+    "f18fa905a551789880b3b835b40277f2c6b8c3621e9b9e2650dd06043635b03b": {
+      "birth_date_source_revisions": {
+        "allowance": "346AC0000000073_20250601_504AC0000000068",
+        "allowance_ordinance": "346M50000100033_20250401_507M60000002035",
+        "local_holidays": "322AC0000000067_20260101_506AC1000000064",
+        "registration": "322AC0000000224_20251001_505AC0000000053"
+      },
+      "kind": "timely-birth-registration-does-not-preserve-benefit-month-for-a-separate-late-claim",
+      "report_sha256": "4c61573406ede8a7c5bc613fee9ef394ed31e2464ff4ae7c22dcedcc7e302f66"
+    }
+  },
+  "lean_sha256": "f9ae13492aef51a7891cbb9b631d35fb76e108d886bab3354f12769a8e91b940",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "report_sha256": "4c61573406ede8a7c5bc613fee9ef394ed31e2464ff4ae7c22dcedcc7e302f66"
+}

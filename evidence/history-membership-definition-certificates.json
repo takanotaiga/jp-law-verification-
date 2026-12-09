@@ -1,0 +1,19 @@
+{
+  "bindings": {
+    "2fd029ad7668cc190ec6b5446100d340b444c8207c141548a46c0475751cd663": {
+      "kind": "bounded-amendment-scope",
+      "report_sha256": "0234474a3271b8d9138d3f7ab37de54a99c35be3544d6c6b56829f9071ee29b3"
+    },
+    "be25b28b22bdbe0b07a26ac4017a3af8e3b1a7b65ff050aa8e47b776e1dca7e6": {
+      "kind": "definition-and-archival-bracket",
+      "report_sha256": "0234474a3271b8d9138d3f7ab37de54a99c35be3544d6c6b56829f9071ee29b3"
+    },
+    "dfc7f69ebc62d63a08cc095cf5cb09ab4fea3d164c63f209a39bd1f394accd97": {
+      "kind": "source-context-and-address",
+      "report_sha256": "0234474a3271b8d9138d3f7ab37de54a99c35be3544d6c6b56829f9071ee29b3"
+    }
+  },
+  "lean_sha256": "1a10e1b960d42162813f208e8effd7097c763ae4b6b8c6b41b339c51ce0806c9",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "report_sha256": "0234474a3271b8d9138d3f7ab37de54a99c35be3544d6c6b56829f9071ee29b3"
+}

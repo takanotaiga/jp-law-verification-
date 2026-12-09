@@ -1,0 +1,860 @@
+{
+  "design": {
+    "attachment": "A top-level explicit following-items case cue must precede the witness marker in its paragraph sentence. Attach all active direct item sentences only if at least two child items have condition-shaped endings. Nested items and neighboring paragraphs are excluded.",
+    "qualifiers": "One source option each from the permission and prohibition witness, optionally connected to direct enumerated child items.",
+    "reach_proxy": "One overlap per reviewed side qualifier and one separate relationship overlap. The threshold is four code points or the whole shorter reviewed anchor.",
+    "relation": "A separate option from the union of both menus. It may reuse a selected qualifier option with sufficient overlap."
+  },
+  "menus": {
+    "2f2637ff91e61e7af50fbbf264472d9f38d200b5a108b77a8deecbb9d6c25b0f": {
+      "added": [],
+      "article": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]",
+      "attachments": {},
+      "edition": "326AC1000000145_20211122_503AC0000000046",
+      "original": [
+        {
+          "id": "P001",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "国又は地方公共団体は、",
+          "side": "permission",
+          "span": [
+            0,
+            11
+          ]
+        },
+        {
+          "id": "P002",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "納税貯蓄組合に対し、",
+          "side": "permission",
+          "span": [
+            11,
+            21
+          ]
+        },
+        {
+          "id": "P003",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "組合の事務に必要な使用人の給料、",
+          "side": "permission",
+          "span": [
+            21,
+            37
+          ]
+        },
+        {
+          "id": "P004",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "帳簿書類の購入費、",
+          "side": "permission",
+          "span": [
+            37,
+            46
+          ]
+        },
+        {
+          "id": "P005",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "事務所の使用料その他欠くことができない事務費を補うため、",
+          "side": "permission",
+          "span": [
+            46,
+            74
+          ]
+        },
+        {
+          "id": "P006",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "予算の範囲内において、",
+          "side": "permission",
+          "span": [
+            74,
+            85
+          ]
+        },
+        {
+          "id": "P007",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "補助金を交付することができる。",
+          "side": "permission",
+          "span": [
+            85,
+            100
+          ]
+        },
+        {
+          "id": "B001",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "国又は地方公共団体は、",
+          "side": "prohibition",
+          "span": [
+            0,
+            11
+          ]
+        },
+        {
+          "id": "B002",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "納税貯蓄組合に対し、",
+          "side": "prohibition",
+          "span": [
+            11,
+            21
+          ]
+        },
+        {
+          "id": "B003",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "組合の役員又は組合員の報酬の支払に充てるため、",
+          "side": "prohibition",
+          "span": [
+            21,
+            44
+          ]
+        },
+        {
+          "id": "B004",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "補助金を交付してはならない。",
+          "side": "prohibition",
+          "span": [
+            44,
+            58
+          ]
+        }
+      ],
+      "relationship_ids": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P007",
+        "B001",
+        "B002",
+        "B003",
+        "B004"
+      ],
+      "source": {
+        "kind": "bulk",
+        "locator": "326AC1000000145_20211122_503AC0000000046/326AC1000000145_20211122_503AC0000000046.xml",
+        "sha256": "325b7f6fe29944dcac52852a79c8a723ea7c598333c67a6f5ee2d19533f2abe9",
+        "url": "https://laws.e-gov.go.jp/law/326AC1000000145/20211122_503AC0000000046"
+      }
+    },
+    "5631a85a375f4998207d68f0eb8b351f362318f387a3d0b42e936fb845fe56b0": {
+      "added": [],
+      "article": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]",
+      "attachments": {},
+      "edition": "506AC0000000027_20261102_508AC0000000062",
+      "original": [
+        {
+          "id": "P001",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "第四項に規定する適合事業者は、",
+          "side": "permission",
+          "span": [
+            0,
+            15
+          ]
+        },
+        {
+          "id": "P002",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "前条第一項第一号に掲げる場合（同号に規定する我が国の安全保障に著しい支障を及ぼすおそれが",
+          "side": "permission",
+          "span": [
+            15,
+            59
+          ]
+        },
+        {
+          "id": "P003",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "保障に著しい支障を及ぼすおそれがないと認めることについて、当該適合事業者が提供しようとす",
+          "side": "permission",
+          "span": [
+            43,
+            87
+          ]
+        },
+        {
+          "id": "P004",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "、当該適合事業者が提供しようとする重要経済安保情報について指定をした行政機関の長の同意を",
+          "side": "permission",
+          "span": [
+            71,
+            115
+          ]
+        },
+        {
+          "id": "P005",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "て指定をした行政機関の長の同意を得た場合に限る。）又は同項第二号若しくは第三号に掲げる場",
+          "side": "permission",
+          "span": [
+            99,
+            143
+          ]
+        },
+        {
+          "id": "P006",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "項第二号若しくは第三号に掲げる場合には、",
+          "side": "permission",
+          "span": [
+            127,
+            147
+          ]
+        },
+        {
+          "id": "P007",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "重要経済安保情報を提供することができる。",
+          "side": "permission",
+          "span": [
+            147,
+            167
+          ]
+        },
+        {
+          "id": "B001",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[7]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "第四項に規定する適合事業者は、",
+          "side": "prohibition",
+          "span": [
+            0,
+            15
+          ]
+        },
+        {
+          "id": "B002",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[7]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "前二項の規定により提供する場合を除き、",
+          "side": "prohibition",
+          "span": [
+            15,
+            34
+          ]
+        },
+        {
+          "id": "B003",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[7]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "重要経済安保情報を提供してはならない。",
+          "side": "prohibition",
+          "span": [
+            34,
+            53
+          ]
+        }
+      ],
+      "relationship_ids": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P007",
+        "B001",
+        "B002",
+        "B003"
+      ],
+      "source": {
+        "kind": "bulk",
+        "locator": "506AC0000000027_20261102_508AC0000000062/506AC0000000027_20261102_508AC0000000062.xml",
+        "sha256": "156cbb02884ad8f86e6410d5747339c0d7e99dc92bb0147406401b57ca8e2394",
+        "url": "https://laws.e-gov.go.jp/law/506AC0000000027/20261102_508AC0000000062"
+      }
+    },
+    "75b0458490bfd016112b3cc408e33b60592a483bfad0052727b520536a0f03f8": {
+      "added": [],
+      "article": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]",
+      "attachments": {},
+      "edition": "331AC0000000146_20250601_504AC0000000068",
+      "original": [
+        {
+          "id": "P001",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "都道府県知事は、",
+          "side": "permission",
+          "span": [
+            0,
+            8
+          ]
+        },
+        {
+          "id": "P002",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "前項の規定にかかわらず、",
+          "side": "permission",
+          "span": [
+            8,
+            20
+          ]
+        },
+        {
+          "id": "P003",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "第三条第一項の許可の申請に係る井戸により地下水を採取することがその指定地域における地下水",
+          "side": "permission",
+          "span": [
+            20,
+            64
+          ]
+        },
+        {
+          "id": "P004",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "ことがその指定地域における地下水の水源の保全に著しい支障を及ぼすおそれがない場合において",
+          "side": "permission",
+          "span": [
+            48,
+            92
+          ]
+        },
+        {
+          "id": "P005",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "を及ぼすおそれがない場合において、",
+          "side": "permission",
+          "span": [
+            76,
+            93
+          ]
+        },
+        {
+          "id": "P006",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "その井戸により採取する地下水をその用に供することがその工業の遂行上必要かつ適当であつて、",
+          "side": "permission",
+          "span": [
+            93,
+            137
+          ]
+        },
+        {
+          "id": "P007",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "他の水源をもつて代えることが著しく困難なときは、",
+          "side": "permission",
+          "span": [
+            137,
+            161
+          ]
+        },
+        {
+          "id": "P008",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "同項の許可をすることができる。",
+          "side": "permission",
+          "span": [
+            161,
+            176
+          ]
+        },
+        {
+          "id": "B001",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "都道府県知事は、",
+          "side": "prohibition",
+          "span": [
+            0,
+            8
+          ]
+        },
+        {
+          "id": "B002",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "第三条第一項の許可の申請に係る井戸のストレーナーの位置及び揚水機の吐出口の断面積が経済産",
+          "side": "prohibition",
+          "span": [
+            8,
+            52
+          ]
+        },
+        {
+          "id": "B003",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "び揚水機の吐出口の断面積が経済産業省令、",
+          "side": "prohibition",
+          "span": [
+            36,
+            56
+          ]
+        },
+        {
+          "id": "B004",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "環境省令で定める技術上の基準に適合していると認めるときでなければ、",
+          "side": "prohibition",
+          "span": [
+            56,
+            89
+          ]
+        },
+        {
+          "id": "B005",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "同項の許可をしてはならない。",
+          "side": "prohibition",
+          "span": [
+            89,
+            103
+          ]
+        }
+      ],
+      "relationship_ids": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P007",
+        "P008",
+        "B001",
+        "B002",
+        "B003",
+        "B004",
+        "B005"
+      ],
+      "source": {
+        "kind": "bulk",
+        "locator": "331AC0000000146_20250601_504AC0000000068/331AC0000000146_20250601_504AC0000000068.xml",
+        "sha256": "0c0a7a4347e2dc4653df4de5730859f1fcc759c4b63aa350aeef606cef66bfb9",
+        "url": "https://laws.e-gov.go.jp/law/331AC0000000146/20250601_504AC0000000068"
+      }
+    },
+    "b0fa07987f11858148db0409bc01e45b9013a9909543c37ce86bb1eb952c12d4": {
+      "added": [],
+      "article": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]",
+      "attachments": {},
+      "edition": "335AC0000000105_20260721_508AC0000000052",
+      "original": [
+        {
+          "id": "P001",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "車両は、",
+          "side": "permission",
+          "span": [
+            0,
+            4
+          ]
+        },
+        {
+          "id": "P002",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "警察署長が政令で定めるやむを得ない理由があると認めて許可をしたときは、",
+          "side": "permission",
+          "span": [
+            4,
+            39
+          ]
+        },
+        {
+          "id": "P003",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "前項の規定にかかわらず、",
+          "side": "permission",
+          "span": [
+            39,
+            51
+          ]
+        },
+        {
+          "id": "P004",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "道路標識等によりその通行を禁止されている道路又はその部分を通行することができる。",
+          "side": "permission",
+          "span": [
+            51,
+            91
+          ]
+        },
+        {
+          "id": "B001",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "歩行者等又は車両等は、",
+          "side": "prohibition",
+          "span": [
+            0,
+            11
+          ]
+        },
+        {
+          "id": "B002",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[8]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "道路標識等によりその通行を禁止されている道路又はその部分を通行してはならない。",
+          "side": "prohibition",
+          "span": [
+            11,
+            50
+          ]
+        }
+      ],
+      "relationship_ids": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "B001",
+        "B002"
+      ],
+      "source": {
+        "kind": "bulk",
+        "locator": "335AC0000000105_20260721_508AC0000000052/335AC0000000105_20260721_508AC0000000052.xml",
+        "sha256": "8cc93a3f9de98ab50ac8a45f191b495082104c11b66d3ea8619ce736543c6fd4",
+        "url": "https://laws.e-gov.go.jp/law/335AC0000000105/20260721_508AC0000000052"
+      }
+    },
+    "cb55de854fbd720206310b449961b3fb4c6d889a216a6a95dc17b9421f7398fc": {
+      "added": [
+        {
+          "id": "B004",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "quote": "当該承認による同居の後における当該入居者に係る収入が令第六条第一項に規定する金額を超える",
+          "side": "prohibition",
+          "span": [
+            0,
+            44
+          ]
+        },
+        {
+          "id": "B005",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "quote": "六条第一項に規定する金額を超える場合",
+          "side": "prohibition",
+          "span": [
+            28,
+            46
+          ]
+        },
+        {
+          "id": "B006",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "quote": "当該入居者が法第三十二条第一項第一号から第五号までのいずれかに該当する場合",
+          "side": "prohibition",
+          "span": [
+            0,
+            37
+          ]
+        }
+      ],
+      "article": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]",
+      "attachments": {
+        "prohibition": {
+          "cue": {
+            "quote": "次の各号のいずれかに該当する場合",
+            "span": [
+              6,
+              22
+            ]
+          },
+          "items": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/Item[1]",
+              "sentences": [
+                "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+              ]
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/Item[2]",
+              "sentences": [
+                "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]"
+              ]
+            }
+          ],
+          "parent": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]",
+          "witness_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        }
+      },
+      "edition": "326M50004000019_20260331_508M60000800033",
+      "original": [
+        {
+          "id": "P001",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "事業主体は、",
+          "side": "permission",
+          "span": [
+            0,
+            6
+          ]
+        },
+        {
+          "id": "P002",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "入居者が病気にかかつていることその他特別の事情により当該入居者が入居の際に同居した親族以",
+          "side": "permission",
+          "span": [
+            6,
+            50
+          ]
+        },
+        {
+          "id": "P003",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "入居者が入居の際に同居した親族以外の者を同居させることが必要であると認めるときは、",
+          "side": "permission",
+          "span": [
+            34,
+            75
+          ]
+        },
+        {
+          "id": "P004",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "前項の規定にかかわらず、",
+          "side": "permission",
+          "span": [
+            75,
+            87
+          ]
+        },
+        {
+          "id": "P005",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "法第二十七条第五項の規定による承認をすることができる。",
+          "side": "permission",
+          "span": [
+            87,
+            114
+          ]
+        },
+        {
+          "id": "B001",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "事業主体は、",
+          "side": "prohibition",
+          "span": [
+            0,
+            6
+          ]
+        },
+        {
+          "id": "B002",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "次の各号のいずれかに該当する場合においては、",
+          "side": "prohibition",
+          "span": [
+            6,
+            28
+          ]
+        },
+        {
+          "id": "B003",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[11]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "法第二十七条第五項の規定による承認をしてはならない。",
+          "side": "prohibition",
+          "span": [
+            28,
+            54
+          ]
+        }
+      ],
+      "relationship_ids": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "B001",
+        "B002",
+        "B003",
+        "B004",
+        "B005",
+        "B006"
+      ],
+      "source": {
+        "kind": "bulk",
+        "locator": "326M50004000019_20260331_508M60000800033/326M50004000019_20260331_508M60000800033.xml",
+        "sha256": "12eca6b249670beb4ce204d9a66390aa1b7959c8ba9454f0710e48226a0e78da",
+        "url": "https://laws.e-gov.go.jp/law/326M50004000019/20260331_508M60000800033"
+      }
+    },
+    "def9ecc1a611a7cd40b73e34a5cd601859733a90c50a58b4020c9b1d561e3bb2": {
+      "added": [],
+      "article": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]",
+      "attachments": {},
+      "edition": "327AC0000000231_20251201_507AC0000000055",
+      "original": [
+        {
+          "id": "P001",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "第十条の二第一項の滑空機であつて、",
+          "side": "permission",
+          "span": [
+            0,
+            17
+          ]
+        },
+        {
+          "id": "P002",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "耐空証明のあるものの使用者は、",
+          "side": "permission",
+          "span": [
+            17,
+            32
+          ]
+        },
+        {
+          "id": "P003",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "当該滑空機について前項の修理又は改造をする場合において、",
+          "side": "permission",
+          "span": [
+            32,
+            60
+          ]
+        },
+        {
+          "id": "P004",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "耐空検査員の検査を受け、",
+          "side": "permission",
+          "span": [
+            60,
+            72
+          ]
+        },
+        {
+          "id": "P005",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "これに合格したときは、",
+          "side": "permission",
+          "span": [
+            72,
+            83
+          ]
+        },
+        {
+          "id": "P006",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "同項の規定にかかわらず、",
+          "side": "permission",
+          "span": [
+            83,
+            95
+          ]
+        },
+        {
+          "id": "P007",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "これを航空の用に供することができる。",
+          "side": "permission",
+          "span": [
+            95,
+            113
+          ]
+        },
+        {
+          "id": "B001",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "耐空証明のある航空機の使用者は、",
+          "side": "prohibition",
+          "span": [
+            0,
+            16
+          ]
+        },
+        {
+          "id": "B002",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "当該航空機について国土交通省令で定める範囲の修理又は改造をする場合には、",
+          "side": "prohibition",
+          "span": [
+            16,
+            52
+          ]
+        },
+        {
+          "id": "B003",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "その計画（次条第一項の承認を受けた設計（同条第三項の承認があつたときは、その変更後のもの",
+          "side": "prohibition",
+          "span": [
+            52,
+            96
+          ]
+        },
+        {
+          "id": "B004",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "があつたときは、その変更後のもの。同条において同じ。）又は国土交通省令で定める輸入した航",
+          "side": "prohibition",
+          "span": [
+            80,
+            124
+          ]
+        },
+        {
+          "id": "B005",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "は国土交通省令で定める輸入した航空機の修理若しくは改造のための設計に係るものを除く。）及",
+          "side": "prohibition",
+          "span": [
+            108,
+            152
+          ]
+        },
+        {
+          "id": "B006",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "ための設計に係るものを除く。）及び実施について国土交通大臣の検査を受け、",
+          "side": "prohibition",
+          "span": [
+            136,
+            172
+          ]
+        },
+        {
+          "id": "B007",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "これに合格しなければ、",
+          "side": "prohibition",
+          "span": [
+            172,
+            183
+          ]
+        },
+        {
+          "id": "B008",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "quote": "これを航空の用に供してはならない。",
+          "side": "prohibition",
+          "span": [
+            183,
+            200
+          ]
+        }
+      ],
+      "relationship_ids": [
+        "P001",
+        "P002",
+        "P003",
+        "P004",
+        "P005",
+        "P006",
+        "P007",
+        "B001",
+        "B002",
+        "B003",
+        "B004",
+        "B005",
+        "B006",
+        "B007",
+        "B008"
+      ],
+      "source": {
+        "kind": "bulk",
+        "locator": "327AC0000000231_20251201_507AC0000000055/327AC0000000231_20251201_507AC0000000055.xml",
+        "sha256": "180243f2ce2d3be5a5ae4fe70d5f86abf392043f2509fa0ad27288119fbb574e",
+        "url": "https://laws.e-gov.go.jp/law/327AC0000000231/20251201_507AC0000000055"
+      }
+    }
+  },
+  "previous_protocol_sha256": "e20bc4ae55a2b2b632f8eda41ba87b5ee4c1d10a251c41ac1bdaad325e2062b4"
+}

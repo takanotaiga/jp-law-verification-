@@ -1,0 +1,83 @@
+{
+  "case_arms": {
+    "2f2637ff91e61e7af50fbbf264472d9f38d200b5a108b77a8deecbb9d6c25b0f": {
+      "shared": {
+        "grammar_sha256": "14f778cb008b9e62e51403da7abbcb58e3fed6c57934eaea8c5095242522b3dd",
+        "prompt_sha256": "adf26ad4077883988461a9c2676cb87ad90890682ab637357bbb7178d5bf0073"
+      },
+      "side-bound": {
+        "grammar_sha256": "61aaa80bf0fe6c24e441dba43dba1f54153b1ab2b222618bfab22a428554f71b",
+        "prompt_sha256": "adf26ad4077883988461a9c2676cb87ad90890682ab637357bbb7178d5bf0073"
+      }
+    },
+    "5631a85a375f4998207d68f0eb8b351f362318f387a3d0b42e936fb845fe56b0": {
+      "shared": {
+        "grammar_sha256": "8fa5f35b0cd4563dd09e5eac876785ee1119c70a592fa2be3e77997a5e3f3e7c",
+        "prompt_sha256": "40193ab16a2d687ad17709a1164a5f6ebf7cbb521ab5600c139d974ded6b75eb"
+      },
+      "side-bound": {
+        "grammar_sha256": "650cb5aa858dd21cdbad26cf21e22c340cdd22688101fa3d6d318f0add4a9b9f",
+        "prompt_sha256": "40193ab16a2d687ad17709a1164a5f6ebf7cbb521ab5600c139d974ded6b75eb"
+      }
+    },
+    "75b0458490bfd016112b3cc408e33b60592a483bfad0052727b520536a0f03f8": {
+      "shared": {
+        "grammar_sha256": "f0b5e0c8a6ea950a4ab34f5350b207b70d74c092804026f7daa892ceb42de6b2",
+        "prompt_sha256": "490f1aef3fe37e3b2e8428323cfd905b4c6ef27edb5be09f8d41f5690a75eac5"
+      },
+      "side-bound": {
+        "grammar_sha256": "836a5ef63047333ed4e00e367c628d7002d379da70194a8f9fe4d5584d74e2a2",
+        "prompt_sha256": "490f1aef3fe37e3b2e8428323cfd905b4c6ef27edb5be09f8d41f5690a75eac5"
+      }
+    },
+    "b0fa07987f11858148db0409bc01e45b9013a9909543c37ce86bb1eb952c12d4": {
+      "shared": {
+        "grammar_sha256": "1831b50d0a75381cceba6b72ebb5381115665c79d09affd80469290437f7ee32",
+        "prompt_sha256": "0f1505768ddf799455c823e5c9c79a15c36569be29417edaa2eda2bbf9875292"
+      },
+      "side-bound": {
+        "grammar_sha256": "b7f7cc8108ff7684c03060c71ca67a3118897d9d2022b582fe245802671c3324",
+        "prompt_sha256": "0f1505768ddf799455c823e5c9c79a15c36569be29417edaa2eda2bbf9875292"
+      }
+    },
+    "cb55de854fbd720206310b449961b3fb4c6d889a216a6a95dc17b9421f7398fc": {
+      "shared": {
+        "grammar_sha256": "7064aa64421f484347316e451f1642460f86cb39561b470ab2e72728aac9dac7",
+        "prompt_sha256": "4c586f6efe96c353b88259538823d5d1163286069171c4e7a0ed3fcc5f8038c6"
+      },
+      "side-bound": {
+        "grammar_sha256": "c6facc67c54cc24e2e62134d121f8501e61e1bd051caf4a8fea60342e23cbfbe",
+        "prompt_sha256": "4c586f6efe96c353b88259538823d5d1163286069171c4e7a0ed3fcc5f8038c6"
+      }
+    },
+    "def9ecc1a611a7cd40b73e34a5cd601859733a90c50a58b4020c9b1d561e3bb2": {
+      "shared": {
+        "grammar_sha256": "cb4298f2e0dbb60315817340af4a72c1e21cc12ee6a56fd5f77564593a8eb172",
+        "prompt_sha256": "f995dcae98c59cd5102cb95e14922c9c7f2bda9bff9cddb6e0aef58b72522a03"
+      },
+      "side-bound": {
+        "grammar_sha256": "130e4e0d29bea73771a1bea184a1cb6e850f5801645d1c09524426f21dba0aa6",
+        "prompt_sha256": "f995dcae98c59cd5102cb95e14922c9c7f2bda9bff9cddb6e0aef58b72522a03"
+      }
+    }
+  },
+  "design": "Retrospective pairing with byte-identical prompts. Only the allowed evidence IDs differ between arms.",
+  "generation": {
+    "cache_prompt": true,
+    "n_predict": 32,
+    "seed": 322421,
+    "temperature": 0
+  },
+  "metrics": {
+    "descriptive_agreement": "Classification matches the previously reviewed E/D/U category. Rejections are counted separately as misses.",
+    "scope_and_relation_support": "Each correctly sided window overlaps a reviewed non-action qualification anchor on that side, and at least one overlaps a reviewed relationship anchor. Minimum overlap is four code points or the whole anchor if shorter.",
+    "side_correct_pair": "The first window belongs to the permission witness and the second to the prohibition witness.",
+    "source_address_pair": "Both distinct identifiers select exact code-point windows in the source article."
+  },
+  "model_sha256": "6a1a2eb6d15622bf3c96857206351ba97e1af16c30d7a74ee38970e434e9407e",
+  "prior_scoring_context_known": "The six annotations were published before this experiment. Their case-level labels are not inference inputs.",
+  "prompt": "同じ条の許可と禁止を、示された原文だけで比較する。優先や例外が明文にあれば E、行為の対象・時点・使途が明確に分かれる場合は D、不明なら U。E と D は許可側の条件を示す根拠IDを一つ、禁止側の条件を示す根拠IDを一つ、必ずその順で選ぶ。主体名だけでは条件の根拠にならない。両側の条件を根拠で示せないときは U とする。回答は U、E P001 B001、D P001 B001 のいずれかの形式の一行だけで、根拠IDは実際の候補から選ぶ。",
+  "raw_source_inputs_sha256": "dc0486025d544e196197809786be8627c9541814bc5fcc4bda22797615b49524",
+  "runner_sha256": "738c121be78f9af317b668da199fe0c1b37a1fe24e47307f6eeee07c25112336",
+  "sample_sha256": "8dfbe5265e2f42bb567b912990721f24010d278aa785158bd01c9164ab55eabb"
+}

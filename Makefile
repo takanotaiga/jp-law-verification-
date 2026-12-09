@@ -43,6 +43,8 @@ ASOF ?= 2026-12-08
 .PHONY: history-source-expanded-ndl-context-audit history-jfc-trust-method-audit privacy-existence-notice-audit
 .PHONY: appendix-column-audit permission-prohibition-diagnostic-audit
 .PHONY: asof-archive-audit history-national-first-xml-audit
+.PHONY: history-membership-definition-audit newborn-claims-timing-audit permission-prohibition-menu-pilot-audit
+.PHONY: permission-prohibition-menu-reach-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -57,6 +59,12 @@ retained-case-proof-check:
 		evidence/history-ship-citation-year.json evidence/cases/ShipCitationYearCertificates.lean JPVerify.ShipCitationYear
 	$(PYTHON) -m jplaw.retained_case_proof evidence/history-jfc-trust-method-certificates.json \
 		evidence/history-jfc-trust-method.json evidence/cases/JFCTrustMethodHistoryCertificates.lean JPVerify.JFCTrustMethodHistory
+	$(PYTHON) -m jplaw.retained_case_proof evidence/history-membership-definition-certificates.json \
+		evidence/history-membership-definition.json evidence/cases/HistoricalMembershipDefinitionCertificates.lean \
+		JPVerify.HistoricalMembershipDefinition
+	$(PYTHON) -m jplaw.retained_case_proof evidence/newborn-claims-timing-certificates.json \
+		evidence/newborn-claims-timing.json evidence/cases/NewbornClaimsTimingCertificates.lean \
+		JPVerify.NewbornClaimsTimingCertificates
 	$(PYTHON) -m jplaw.retained_case_proof evidence/privacy-existence-notice-certificates.json \
 		evidence/privacy-existence-notice.json evidence/cases/PrivacyExistenceNoticeCertificates.lean JPVerify.PrivacyExistenceNoticeCertificates
 	$(PYTHON) -m jplaw.retained_case_proof evidence/quantum-item-range-certificates.json evidence/quantum-item-range.json \
@@ -376,6 +384,13 @@ history-source-expanded-ndl-context-audit: history-source-new-revisions-second-p
 history-jfc-trust-method-audit:
 	$(PYTHON) -m jplaw.history_jfc_trust_method --verify
 
+history-membership-definition-audit:
+	$(PYTHON) -m jplaw.history_membership_definition --verify
+
+newborn-claims-timing-audit:
+	$(PYTHON) -m jplaw.newborn_claims_timing --verify --report evidence/newborn-claims-timing.json \
+		--lean-output evidence/cases/NewbornClaimsTimingCertificates.lean --manifest evidence/newborn-claims-timing-certificates.json
+
 history-ship-citation-year-audit:
 	$(PYTHON) -m jplaw.history_ship_citation_year --verify
 
@@ -673,6 +688,14 @@ appendix-column-audit:
 permission-prohibition-diagnostic-audit:
 	$(PYTHON) -m jplaw.permission_prohibition_diagnostic --verify
 	$(PYTHON) -m jplaw.permission_prohibition_annotations
+
+permission-prohibition-menu-pilot-audit:
+	$(PYTHON) -m jplaw.permission_prohibition_menu_pilot score --verify \
+		--annotations research/permission-prohibition-diagnostic-annotations.json
+
+permission-prohibition-menu-reach-audit:
+	$(PYTHON) -m jplaw.permission_prohibition_menu_reach score --verify \
+		--annotations research/permission-prohibition-diagnostic-annotations.json
 
 ir-fee-cell-audit:
 	$(PYTHON) -m jplaw.ir_fee_cell_references --verify
