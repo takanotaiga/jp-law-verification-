@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 import unittest
 
 from jplaw.december_2014_historical_cohort import NAMESPACE, RECOVERED, evaluate, generate, paragraph_edits
+from jplaw.local_tax_amendment_relay import LAW as LOCAL_TAX, numbered_parent_selectors
 from jplaw.prove import check
 from jplaw.shared_legacy_commencement import separate_leading_toc
 from jplaw.social_medical_bond import expected_duty, thresholds
@@ -29,10 +30,9 @@ class DecemberHistoricalTests(unittest.TestCase):
     def test_all_cohort_citations_and_indirect_transitional_bounds(self):
         self.assertEqual(self.report["citation_spans"], {"revisions": 1, "spans": 12})
         self.assertEqual(self.report["counts"]["catalogue_events"], 33)
-        self.assertEqual(self.report["counts"]["reviewed_clauses"], 46)
-        self.assertEqual(sum(row["status"] == RECOVERED for row in self.rows.values()), 4)
-        self.assertEqual(self.rows["325AC0000000226"]["unresolved"], [
-            {"amendment": "平成25年法律第3号", "reason": "unbound-catalogue-amendment"}])
+        self.assertEqual(self.report["counts"]["reviewed_clauses"], 48)
+        self.assertEqual(sum(row["status"] == RECOVERED for row in self.rows.values()), 5)
+        self.assertEqual(self.rows[LOCAL_TAX]["unresolved"], [])
         insurance = self.rows["407AC0000000105"]
         self.assertEqual(insurance["displays"]["before"]["day"], "2013-05-02")
         self.assertEqual(insurance["comparison"]["units"][0]["address"], ["5"])
@@ -66,6 +66,29 @@ class DecemberHistoricalTests(unittest.TestCase):
                           for total in (149, 150, 151)], [False, True, True])
         self.assertIsNone(expected_duty(True, True, None, True, 100000000, 50, 149, 3))
 
+    def test_local_tax_relay_reconciles_the_renumbered_supplement(self):
+        local = self.rows[LOCAL_TAX]
+        self.assertEqual(local["comparison"]["units"][0]["address"], ["1", "14"])
+        relay = local["amendments"]["ordinal_amendment"]
+        self.assertEqual([r["opening"]["anchor"] for r in relay["supplementary_enactments"]],
+                         ["DA00284", "DA00287", "DA00290", "DA00292", "DA00301", "DA00308"])
+        self.assertEqual([w["window"][0] for w in relay["commencement"]["second_stage"]],
+                         ["2016-01-01", "2016-10-01", "2017-01-01"])
+        self.assertEqual(relay["late_relay"]["original_number"], 30)
+        self.assertEqual(relay["late_relay"]["catalogue_number"], 29)
+        self.assertEqual(relay["renumbering"]["scope"], [28, 32])
+        early = relay["early_relay"]
+        self.assertEqual(early["targets"], [
+            {"area": "main", "article": [71, 29]}, {"area": "supplement", "article": [41]}])
+        rows = deepcopy(early["text"][1:])
+        rows[0]["text"] = rows[0]["text"].replace("第二条のうち", "第一条のうち", 1)
+        with self.assertRaisesRegex(ValueError, "original Article 2 selector"):
+            numbered_parent_selectors(rows, early["original_commands"])
+        rows = deepcopy(early["text"][1:])
+        rows[2]["text"] += "第一条を削る。"
+        with self.assertRaisesRegex(ValueError, "another article"):
+            numbered_parent_selectors(rows, early["original_commands"])
+
     def test_kernel_rejects_address_scope_and_number_mutations(self):
         manifest = json.loads(MANIFEST.read_bytes())
         source, bindings = generate(self.report)
@@ -76,7 +99,7 @@ class DecemberHistoricalTests(unittest.TestCase):
             self.assertEqual(checksum, sha256(Path(name).read_bytes()).hexdigest())
         valid, diagnostic = check(PROOF, bindings, axiom_free=True, namespace=NAMESPACE)
         self.assertTrue(valid, diagnostic)
-        for mutation in ("paragraph", "whole-article", "delegated"):
+        for mutation in ("paragraph", "whole-article", "delegated", "renumbering", "indirect"):
             with self.subTest(mutation=mutation), TemporaryDirectory() as tmp:
                 altered = deepcopy(self.report)
                 if mutation == "paragraph":
@@ -86,8 +109,14 @@ class DecemberHistoricalTests(unittest.TestCase):
                 elif mutation == "whole-article":
                     medical = next(c for c in altered["cases"] if c["law"] == "323AC0000000205")
                     medical["amendments"]["reviews"][0]["review"]["scope"]["main"]["articles"].append([54, 5])
-                else:
+                elif mutation == "delegated":
                     altered["social_medical_bond"]["comparison"]["unit"]["text"] += "。"
+                else:
+                    relay = next(c for c in altered["cases"] if c["law"] == LOCAL_TAX)["amendments"]["ordinal_amendment"]
+                    if mutation == "renumbering":
+                        relay["late_relay"]["catalogue_number"] = 30
+                    else:
+                        relay["early_relay"]["targets"][0]["article"] = [1]
                 bad_source, bad_bindings = generate(altered)
                 proof = Path(tmp) / "Bad.lean"
                 proof.write_bytes(bad_source)

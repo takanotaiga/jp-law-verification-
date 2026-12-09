@@ -25,7 +25,7 @@ from .ndl_history import law_number_key, lookup
 from .numbered_article import archive_article, xml_article
 from .prove import check, lean_list, lean_string
 from .shared_legacy_commencement import DIRECT, branches, day_status, direct_scope, identity, opened_block, phase_windows, pinned_rows
-from . import social_medical_bond
+from . import local_tax_amendment_relay, social_medical_bond
 from .source import json_bytes, write_atomic
 
 
@@ -185,8 +185,16 @@ def review_clauses(root, law, authority, cite, displays, sources, recipe, *, off
         raise ValueError("The independently refreshed NDL catalogue differs")
     reviewed, unresolved = [], []
     target = tuple(map(int, cite["address"][0].split("_")))
+    ordinal_review = None
+    if law == local_tax_amendment_relay.LAW:
+        ordinal_review = local_tax_amendment_relay.audit(root, events, sources, recipe["local_tax_relay"], DAY, offline=offline)
     for name, event in events.items():
         coordinates = catalogue_clauses(event)
+        is_ordinal = ordinal_review is not None and name == local_tax_amendment_relay.ORDINAL_ACT
+        if is_ordinal:
+            if coordinates:
+                raise ValueError("Ordinal catalogue fallback would hide explicit clauses")
+            coordinates = ordinal_review["main_clauses"]
         if not coordinates or name not in sources:
             unresolved.append({"amendment": name, "reason": "unbound-catalogue-amendment"})
             continue
@@ -220,6 +228,10 @@ def review_clauses(root, law, authority, cite, displays, sources, recipe, *, off
                     window = phase_windows(calendar, phase)
                     windows.append({"phase": phase, "operands": operands, "window": window,
                                     "at_citation": day_status(DAY, window)})
+            elif is_ordinal and ordinal == 2:
+                windows = [{"phase": row["exception"], "operands": row["source"], "window": row["window"],
+                            "at_citation": day_status(DAY, row["window"])}
+                           for row in ordinal_review["commencement"]["second_stage"]]
             result = {**record, "review": check_, "date_windows": windows}
             scope = check_["scope"]
             if kind in {"indirect", "transitional"}:
@@ -249,7 +261,13 @@ def review_clauses(root, law, authority, cite, displays, sources, recipe, *, off
                 result["status"] = "unverified"
                 unresolved.append({**record, "reason": failure})
             reviewed.append(result)
-    return {"events": events, "index": refreshed["sources"], "reviews": reviewed, "unresolved": unresolved}
+    results = {"events": events, "index": refreshed["sources"], "reviews": reviewed, "unresolved": unresolved}
+    if ordinal_review is not None:
+        indirect = ordinal_review["early_relay"]["targets"]
+        if any(row["area"] == "main" and row["article"] == target for row in indirect):
+            unresolved.append({"amendment": local_tax_amendment_relay.EARLY_RELAY, "reason": "indirect-address-overlap"})
+        results["ordinal_amendment"] = ordinal_review
+    return results
 
 
 def evaluate(root, ndl, legacy, base, recipe, *, offline):
@@ -351,6 +369,29 @@ def generate(report):
             if paragraph_edits:
                 terms.append(f"List.all {numbers(paragraph_edits)} (fun p => p != {case['citation']['address'][1]}) = true")
         certificate(case, "historical-numbered-text-and-encoded-scope" if case["status"] == RECOVERED else "three-observed-transcriptions", terms)
+        if ordinal := case["amendments"].get("ordinal_amendment"):
+            early = ordinal["early_relay"]
+            late = ordinal["late_relay"]
+            renumbering = ordinal["renumbering"]
+            article = numbers(case["citation"]["address"][0].split("_"))
+            first = [row["article"] for row in early["targets"] if row["area"] == "main"]
+            supplementary = [row["article"] for row in early["targets"] if row["area"] == "supplement"]
+            command = early["insertion"]
+            old = early["original_commands"][0]["text"]
+            revised = command["left"] + command["new"] + command["right"]
+            lo, hi = renumbering["scope"]
+            actual, indexed = late["original_number"], late["catalogue_number"]
+            later, newer = date_key(late["promulgated"]), date_key(renumbering["promulgated"])
+            windows = [row["window"] for row in ordinal["commencement"]["second_stage"]]
+            certificate(case, "ordinal-amendment-relay", [
+                f"(⟨⟨{lean_list(first, numbers)}, []⟩, ⟨{lean_list(supplementary, numbers)}, []⟩⟩ : ActScope).clear (.main, {article}) = true",
+                "Edit.execute (Edit.substitute " + " ".join(lean_string(command[key]) for key in ("left", "old", "new", "right")) +
+                f") (some {lean_string(old)}) = some (some {lean_string(revised)})",
+                f"decide ({day} < {later} ∧ {later} < {newer}) = true",
+                f"decide ({lo} ≤ {actual} ∧ {actual} ≤ {hi} ∧ {indexed} + 1 = {actual}) = true",
+                *(f"CommencementSchedule.status {day} (some ⟨{date_key(start)}, {date_key(stop)}⟩) = .pending"
+                  for start, stop in windows),
+            ])
     delegated = report["social_medical_bond"]
     medical, = [case for case in report["cases"] if case["law"] == social_medical_bond.STATUTE]
     amount, limit = delegated["statutory_inclusive_minimum_yen"], delegated["delegated_exclusive_ratio"]

@@ -33,6 +33,135 @@
       }
     }
   },
+  "local_tax_relay": {
+    "calendar": {
+      "end": "DB00232",
+      "sha256": "40b364b5117ce0c91f0e3c6046f9dd602fdb4c13b0e7b329d2860e6a9fd005f1",
+      "start": "DA00222"
+    },
+    "early": {
+      "end": null,
+      "house": {
+        "ndl_id": "0000132239",
+        "sha256": "91a989feedd20c8f0271273a9102b3fd1a1d8cc15094c52f1d762bfb5d28907f",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140331004.htm"
+      },
+      "sha256": "5136767839200319acc1621e41bf0a1e9b5b40a2d0f810e059e6de8dbd29930e",
+      "start": "DA00423"
+    },
+    "late": {
+      "end": "DB00832",
+      "house": {
+        "ndl_id": "0000135492",
+        "sha256": "8907e3fd04d1395795bd7c70b054afec9ed27adfde6cc3b16cc49347b7f6454b",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18920150331002.htm"
+      },
+      "sha256": "4eb99b95d42cf7d43762f7311862fed66fd1b1b5f931f0101fce5b98128916b2",
+      "start": "DA00830"
+    },
+    "renumbering": {
+      "end": "CB01058",
+      "house": {
+        "ndl_id": "0000138956",
+        "sha256": "fadc8c601fa1524aac58e59d0db8e30d4e8a591026471e724f7a6a664eb53c33",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19020160331013.htm"
+      },
+      "sha256": "331483e687062d742564310b387394692790b53576557bb338f8139d2189bd5f",
+      "start": "CA01037"
+    },
+    "supplement": [
+      {
+        "block": {
+          "end": "DB00286",
+          "sha256": "c632b904907dca4c11f2f94786dda3ef5a2d23c1ad64f96974f035c5eafc779f",
+          "start": "DA00284"
+        },
+        "clause": 17,
+        "ndl_id": "0000038849",
+        "number": "昭和22年法律第67号",
+        "qualified": true,
+        "related": false
+      },
+      {
+        "block": {
+          "end": "DB00289",
+          "sha256": "c4c3d47dca136860114567ae2e04d63afe1a44d353acdfc12d6908bfda565900",
+          "start": "DA00287"
+        },
+        "clause": 18,
+        "ndl_id": "0000040175",
+        "number": "昭和23年法律第109号",
+        "qualified": true,
+        "related": false
+      },
+      {
+        "block": {
+          "end": "DA00292",
+          "sha256": "9e8e2c9c49e7ff940ccfc4ec5331ed2da5d58655c467a07e532a6c012215d698",
+          "start": "DA00290"
+        },
+        "clause": 19,
+        "house": {
+          "ndl_id": "0000060031",
+          "sha256": "e1ff33a6ff9dafb48009dc3a0c1e27459244b416726421d9973ba5f3b4ca2f7f",
+          "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06119690617046.htm"
+        },
+        "number": "昭和44年法律第46号",
+        "publication_title": "租税条約の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律",
+        "qualified": true,
+        "related": false
+      },
+      {
+        "block": {
+          "end": "DB00295",
+          "sha256": "58926e86ae8762c391cee702e18fc2a055eaa32c33ee604b61f4744d13b13418",
+          "start": "DA00292"
+        },
+        "clause": 20,
+        "house": {
+          "ndl_id": "0000060031",
+          "sha256": "e1ff33a6ff9dafb48009dc3a0c1e27459244b416726421d9973ba5f3b4ca2f7f",
+          "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/06119690617046.htm"
+        },
+        "number": "昭和44年法律第46号",
+        "publication_title": "租税条約の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律",
+        "qualified": false,
+        "related": false
+      },
+      {
+        "block": {
+          "end": "DB00304",
+          "sha256": "968bc637679f8a54ab105e1c3cca21556b2a793b59b0d9b301591e47f1cf4355",
+          "start": "DA00301"
+        },
+        "clause": 23,
+        "house": {
+          "ndl_id": "0000113663",
+          "sha256": "39328630accd10d9e1499db29a980e9c15c39d8d05e3a47314dd80700b9ca6a8",
+          "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16920080430021.htm"
+        },
+        "number": "平成20年法律第21号",
+        "qualified": true,
+        "related": true
+      },
+      {
+        "block": {
+          "end": null,
+          "sha256": "8d0611b3b312b9c17a896b3c756aa344227c4fece9105984eca74403648efbe7",
+          "start": "DA00308"
+        },
+        "clause": 25,
+        "house": {
+          "ndl_id": "0000126289",
+          "sha256": "19af35080617e2347f72d9c0920200f4658062941974719a379b27a226684f9c",
+          "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120331017.htm"
+        },
+        "number": "平成24年法律第17号",
+        "qualified": true,
+        "related": true
+      }
+    ]
+  },
   "publications": {
     "平成22年法律第4号": {
       "blocks": {
@@ -280,6 +409,13 @@
         "325AC0000000226/main/1": {
           "end": "CA00138",
           "kind": "direct",
+          "reviewed": {
+            "CA00054": {
+              "main_articles": [],
+              "reason": "Renumbers and inserts articles within the supplementary provisions.",
+              "sha256": "0029e20a6e069a7bb5b92a47072b3994fead6466204f73086db9b7c03ed27f0e"
+            }
+          },
           "sha256": "7bcdf45599467c5f8b909614567ba0356e41c96e6468f08ad516f69eb3ee5cfe",
           "start": "CA00003"
         },
@@ -290,6 +426,27 @@
             "end": "CA00138",
             "sha256": "7bcdf45599467c5f8b909614567ba0356e41c96e6468f08ad516f69eb3ee5cfe",
             "start": "CA00003"
+          },
+          "reviewed": {
+            "CA00175": {
+              "main_articles": [],
+              "reason": "Amends only the Chapter 6 heading.",
+              "sha256": "8a934aa43c45dd07365ac8cf758e8f76410c40b25bb8127e404d6990771c0914"
+            },
+            "CA00184": {
+              "main_articles": [
+                [
+                  754
+                ]
+              ],
+              "reason": "Sets out substantive Article 754. Its relative range is part of the enacted text.",
+              "sha256": "e69bf92a76acf02dc3b17013ce4d45bb62b2a545ccdc6afa2d535f5987cc32c8"
+            },
+            "CA00193": {
+              "main_articles": [],
+              "reason": "Renumbers and inserts articles within the supplementary provisions.",
+              "sha256": "ea033b99f00f17188cbeb19e6f1f7047f6fd8b0478aeca262a7cdac6c7ef315d"
+            }
           },
           "sha256": "f447314304d2d4c33f3a6ed9d2bd5f1d3bcf1287573c369b469d3dd2bc4a4924",
           "start": "CA00138"
