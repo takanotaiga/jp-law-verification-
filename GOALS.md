@@ -173,7 +173,7 @@ make history-backlog-audit
 
 511版の再照合で5,374組に対象条項が見つかり、Lean trust 0で公理依存ゼロの11ファイルに検査結果を保存した。拡張調査の候補37,513組中31,670組で対象が存在し、18組で対象なし、68組で利用可能な本則なし、5,757組で本文未保存になった。新たに利用可能な本則がなかった11組は、特定農山村法第9条第1項への引用だった。8件は時点指定の別版、3件はAPI対象外の2016年の同日ラベルを持つ別の版に条項を確認した。健康保険法のHTTP 404候補への5引用も、すべて日付指定の別版で条項を確認した。2016年の別版を保存した後、全履歴台帳の未保存数は39,054版だった。 `make history-source-new-revisions-priority-audit` で独立XML照合とLeanを再生できる。 [再照合と未保存数](evidence/history-source-new-revisions-priority-target-summary.json) · [証明台帳](evidence/history-source-new-revisions-priority-target-certificates.json) · [新たな例外の原文](evidence/history-source-priority-exceptions.json) · [全履歴の残件](evidence/history-coverage-after-priority-exceptions.json)
 
-拡張調査の項番号省略2,453引用を対象に時点指定照合を開始した。`data/history-source-new-revisions-crossrefs.json` と取得台帳を入力とする `make history-source-new-unqualified-scan` で再開できる。取得済みの時点指定本文は再利用する。照合結果と証明件数は集計後に記録する。 [対象母集団](evidence/history-source-new-revisions-audit.json)
+拡張調査の項番号省略2,453引用を対象に時点指定照合を開始した。APIの時点指定範囲より前の44引用を、対象版を記録済みの9件、候補が索引より前の22件、未保存の候補を特定した13件に分けた。未保存候補10版をすべて版ID指定で取得し、独立XML監査で差異はなかった。全履歴台帳の未保存数は39,044版になった。`data/history-source-new-revisions-crossrefs.json` と各取得台帳を入力とする `make history-source-new-unqualified-scan` で再開できる。取得済みの時点指定本文は再利用する。 [対象母集団](evidence/history-source-new-revisions-audit.json) · [取得10版](evidence/history-source-new-unqualified-pre-api-bodies.json) · [独立XML監査](evidence/history-source-new-unqualified-pre-api-xml-audit.json) · [履歴台帳](evidence/history-coverage-after-new-unqualified-pre-api.json)
 
 時点指定APIでHTMLしか返らなかった照会は、`asof` と `response_format` の順を入れ替えた公式URLでも取得できるようにした。元の応答の拒否記録を保持し、代替経路のXMLにも同じ法令ID・版IDの検査を適用する。保存本文のハッシュと実際に取得したURLを監査し、一致を失ったキャッシュから証拠を作れないことを変異テストで検査した。 [取得と出典検査](jplaw/asof_probe.py) · [改変テスト](tests/test_pipeline.py)
 

@@ -252,6 +252,7 @@ history-source-new-unqualified-scan:
 		--pre-api-manifest evidence/history-source-new-revisions-priority-retry.json \
 		--pre-api-manifest evidence/history-source-fourth-priority-batch.json \
 		--pre-api-manifest evidence/history-source-fifth-priority-batch.json \
+		--pre-api-manifest evidence/history-source-new-unqualified-pre-api-bodies.json \
 		--output data/history-source-new-unqualified-census.json --summary data/history-source-new-unqualified-census-summary.json
 
 history-cessation-audit:
