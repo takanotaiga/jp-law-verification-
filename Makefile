@@ -246,6 +246,7 @@ counted-supplement-publication-audit:
 	$(PYTHON) -m jplaw.supplement_window_crosscheck --verify --compare
 	$(PYTHON) -m jplaw.supplement_salary_amendment_replay --verify \
 		--output evidence/supplement-salary-amendment-replay.json
+	$(PYTHON) -m jplaw.supplement_salary_renumbering --verify
 
 adult-guardianship-phased-audit:
 	$(PYTHON) -m jplaw.adult_guardianship_phased --verify \
