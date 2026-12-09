@@ -1,0 +1,1303 @@
+{
+  "antecedent": {
+    "address": [
+      "2"
+    ],
+    "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[4]/Paragraph[2]",
+    "sentences": [
+      "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[4]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+    ],
+    "text": "前項ノ測度手数料ハ外国ニ於テ測度又ハ改測ヲ受ケタル場合ニハ別表三外国ニ於ケル船舶総トン数測度手数料表（電子情報処理組織ニ依リ船舶ノ総トン数ノ測度又ハ改測ヲ申請スル場合ニ於テハ別表三ノ二外国ニ於ケル船舶総トン数測度手数料表）ノ定ムル所ニ依ル"
+  },
+  "checks": {
+    "concurrent_official_xml_editions": 2,
+    "exact_cases": 24,
+    "hypothetical_algorithm_counterexamples": {
+      "ceiling": 408,
+      "nearest_ties_up": 214
+    },
+    "numerical_cases": 432,
+    "rounded_cases": 408,
+    "scope_and_invalid_input_cases": 34,
+    "tariff_brackets": 36,
+    "tariff_values_from_distinct_cells": 46
+  },
+  "clause": {
+    "address": [
+      "2"
+    ],
+    "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[5]/Paragraph[2]",
+    "sentences": [
+      "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]"
+    ],
+    "text": "外国ニ於テ測度又ハ改測ヲ受ケタル場合ニ於ケル前条ノ測度手数料ハ外国貨幣換算率（予算決算及び会計令（昭和二十二年勅令第百六十五号）第百十四条ノ規定ニ基キ財務大臣ガ定ムル外国貨幣換算率ヲ謂フ以下同ジ）ニ依リ換算シタル邦貨額ガ当該手数料ノ額ニ相当スル額ノ当該領事館所在国ノ通貨ヲ測度手数料納付書ニ添ヘテ納付スベシ此場合ニ於テ当該領事館所在国ノ通貨ノ最低単位ニ満タザル端数アルトキハ当該端数ヲ切捨テテ当該手数料ヲ納付スルモノトス"
+  },
+  "date": "2016-04-01",
+  "examples": [
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        100
+      ],
+      "calculated": [
+        "payment",
+        124871,
+        31
+      ],
+      "case": "別表三:1:full:12:[1, 100]",
+      "fee_yen": 48700,
+      "notice_quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        20
+      ],
+      "calculated": [
+        "payment",
+        24974,
+        14
+      ],
+      "case": "別表三:1:full:12:[1, 20]",
+      "fee_yen": 48700,
+      "notice_quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        1
+      ],
+      "calculated": [
+        "payment",
+        1248,
+        28
+      ],
+      "case": "別表三:1:full:12:[1, 1]",
+      "fee_yen": 48700,
+      "notice_quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        100
+      ],
+      "calculated": [
+        "payment",
+        773015,
+        550
+      ],
+      "case": "別表三:1:full:126:[1, 100]",
+      "fee_yen": 48700,
+      "notice_quote": [
+        100,
+        630
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        20
+      ],
+      "calculated": [
+        "payment",
+        154603,
+        110
+      ],
+      "case": "別表三:1:full:126:[1, 20]",
+      "fee_yen": 48700,
+      "notice_quote": [
+        100,
+        630
+      ]
+    },
+    {
+      "assumed_minimum_currency_unit": [
+        1,
+        1
+      ],
+      "calculated": [
+        "payment",
+        7730,
+        100
+      ],
+      "case": "別表三:1:full:126:[1, 1]",
+      "fee_yen": 48700,
+      "notice_quote": [
+        100,
+        630
+      ]
+    }
+  ],
+  "inputs": {
+    "ndl_report_sha256": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df"
+  },
+  "legal_applicability": "unverified",
+  "phrases": {
+    "currency": {
+      "span": [
+        124,
+        135
+      ],
+      "text": "当該領事館所在国ノ通貨"
+    },
+    "document": {
+      "span": [
+        136,
+        148
+      ],
+      "text": "測度手数料納付書ニ添ヘテ"
+    },
+    "equivalence": {
+      "span": [
+        98,
+        124
+      ],
+      "text": "ニ依リ換算シタル邦貨額ガ当該手数料ノ額ニ相当スル額ノ"
+    },
+    "minimum": {
+      "span": [
+        159,
+        182
+      ],
+      "text": "当該領事館所在国ノ通貨ノ最低単位ニ満タザル端数"
+    },
+    "rate": {
+      "span": [
+        31,
+        98
+      ],
+      "text": "外国貨幣換算率（予算決算及び会計令（昭和二十二年勅令第百六十五号）第百十四条ノ規定ニ基キ財務大臣ガ定ムル外国貨幣換算率ヲ謂フ以下同ジ）"
+    },
+    "rounding": {
+      "span": [
+        187,
+        196
+      ],
+      "text": "当該端数ヲ切捨テテ"
+    },
+    "scope": {
+      "span": [
+        0,
+        18
+      ],
+      "text": "外国ニ於テ測度又ハ改測ヲ受ケタル場合"
+    }
+  },
+  "rate_notice": {
+    "authority": "Ministry of Finance Notice No. 80 of 2016",
+    "date": "2016-04-01",
+    "files": {
+      "html": {
+        "local": "mof/KO-20160311-0080.html",
+        "sha256": "69290a76e5887108bf33d64e972ba638fe8b07dc1521434b2e5876870020af67",
+        "url": "https://www.mof.go.jp/about_mof/act/kokuji_tsuutatsu/kokuji/KO-20160311-0080.html"
+      },
+      "pdf": {
+        "local": "mof/KO-20160311-0080.pdf",
+        "sha256": "f680e2df715a4ca7c8ba27aa61b9c658b7c241070244b6c01fdd5ad86d2f7902",
+        "url": "https://www.mof.go.jp/about_mof/act/kokuji_tsuutatsu/kokuji/KO-20160311-0080.pdf"
+      }
+    },
+    "quoted_rows": [
+      {
+        "after": {
+          "currency": "ソル",
+          "currency_units": 1,
+          "text": "一ソルにつき本邦通貨三九円",
+          "yen": 39
+        },
+        "before": {
+          "currency": "ヌエボ・ソル",
+          "currency_units": 1,
+          "text": "一ヌエボ・ソルにつき本邦通貨三九円",
+          "yen": 39
+        },
+        "directive": "十二中「一ヌエボ・ソルにつき本邦通貨三九円」を「一ソルにつき本邦通貨三九円」に改める。",
+        "ordinal": 12
+      },
+      {
+        "after": {
+          "currency": "南スーダン・ポンド",
+          "currency_units": 100,
+          "text": "一○○南スーダン・ポンドにつき本邦通貨六三○円",
+          "yen": 630
+        },
+        "before": {
+          "currency": "南スーダン・ポンド",
+          "currency_units": 1,
+          "text": "一南スーダン・ポンドにつき本邦通貨四一円",
+          "yen": 41
+        },
+        "directive": "百二十六中「一南スーダン・ポンドにつき本邦通貨四一円」を「一○○南スーダン・ポンドにつき本邦通貨六三○円」に改める。",
+        "ordinal": 126
+      }
+    ]
+  },
+  "sources": [
+    {
+      "citation": {
+        "address": [
+          "114",
+          "",
+          ""
+        ],
+        "asof": "2016-04-01",
+        "law_candidates": [
+          "322IO0000000165"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十二年勅令第百六十五号）第百十四条",
+        "revision": "132M10001000024_20160401_428M60000800024",
+        "source_sha256": "040f56a69d252e5861eedd2407b4a51a744c00281cfd13db97ef195042dd363b",
+        "span": [
+          49,
+          69
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "source": {
+        "amendment": "平成二十八年国土交通省令第二十四号",
+        "archive": "api/historical-text/132M10001000024_20160401_428M60000800024.xml",
+        "date": "2016-04-01",
+        "law_number": "明治三十二年逓信省令第二十四号",
+        "revision": "132M10001000024_20160401_428M60000800024",
+        "sha256": "040f56a69d252e5861eedd2407b4a51a744c00281cfd13db97ef195042dd363b",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/132M10001000024_20160401_428M60000800024?response_format=xml"
+      }
+    },
+    {
+      "citation": {
+        "address": [
+          "114",
+          "",
+          ""
+        ],
+        "asof": "2016-04-01",
+        "law_candidates": [
+          "322IO0000000165"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十二年勅令第百六十五号）第百十四条",
+        "revision": "132M10001000024_20160401_428M60000800025",
+        "source_sha256": "81d5de5c4ab37ad833887f9107fb540c4c1062ce31693037cafb2e76106efd9e",
+        "span": [
+          49,
+          69
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "source": {
+        "amendment": "平成二十八年国土交通省令第二十五号",
+        "archive": "api/historical-text/132M10001000024_20160401_428M60000800025.xml",
+        "date": "2016-04-01",
+        "law_number": "明治三十二年逓信省令第二十四号",
+        "revision": "132M10001000024_20160401_428M60000800025",
+        "sha256": "81d5de5c4ab37ad833887f9107fb540c4c1062ce31693037cafb2e76106efd9e",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/132M10001000024_20160401_428M60000800025?response_format=xml"
+      }
+    }
+  ],
+  "synthetic_minimum_units": [
+    [
+      1,
+      100
+    ],
+    [
+      1,
+      20
+    ],
+    [
+      1,
+      1
+    ]
+  ],
+  "tariffs": [
+    {
+      "brackets": [
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]",
+            "text": "４８，７００円",
+            "yen": 48700
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+              "text": "２０トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[2]/Sentence[1]",
+              "text": "５０トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[4]/Sentence[1]",
+            "text": "３１，５００円",
+            "yen": 31500
+          },
+          "tonnage": [
+            20,
+            50
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[3]/Sentence[1]",
+            "text": "７８，５００円",
+            "yen": 78500
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+              "text": "５０トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[2]/Sentence[1]",
+              "text": "１００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[4]/Sentence[1]",
+            "text": "３１，５００円",
+            "yen": 31500
+          },
+          "tonnage": [
+            50,
+            100
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[3]/Sentence[1]",
+            "text": "１１３，４００円",
+            "yen": 113400
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[1]/Sentence[1]",
+              "text": "１００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[2]/Sentence[1]",
+              "text": "３００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[4]/Sentence[1]",
+            "text": "５１，１００円",
+            "yen": 51100
+          },
+          "tonnage": [
+            100,
+            300
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[3]/Sentence[1]",
+            "text": "１６０，９００円",
+            "yen": 160900
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[1]/Sentence[1]",
+              "text": "３００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[2]/Sentence[1]",
+              "text": "５００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[4]/Sentence[1]",
+            "text": "５１，１００円",
+            "yen": 51100
+          },
+          "tonnage": [
+            300,
+            500
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[3]/Sentence[1]",
+            "text": "２０７，８００円",
+            "yen": 207800
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[1]/Sentence[1]",
+              "text": "５００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[2]/Sentence[1]",
+              "text": "１，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[4]/Sentence[1]",
+            "text": "７５，９００円",
+            "yen": 75900
+          },
+          "tonnage": [
+            500,
+            1000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[3]/Sentence[1]",
+            "text": "２７２，１００円",
+            "yen": 272100
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+              "text": "１，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[2]/Sentence[1]",
+              "text": "２，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[4]/Sentence[1]",
+            "text": "７５，９００円",
+            "yen": 75900
+          },
+          "tonnage": [
+            1000,
+            2000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+            "text": "３３５，９００円",
+            "yen": 335900
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[1]/Sentence[1]",
+              "text": "２，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[2]/Sentence[1]",
+              "text": "３，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            2000,
+            3000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[3]/Sentence[1]",
+            "text": "３７７，１００円",
+            "yen": 377100
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[1]/Sentence[1]",
+              "text": "３，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[2]/Sentence[1]",
+              "text": "４，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            3000,
+            4000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[3]/Sentence[1]",
+            "text": "４１１，３００円",
+            "yen": 411300
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[1]/Sentence[1]",
+              "text": "４，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[2]/Sentence[1]",
+              "text": "６，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            4000,
+            6000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[12]/TableColumn[3]/Sentence[1]",
+            "text": "５０５，６００円",
+            "yen": 505600
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[12]/TableColumn[1]/Sentence[1]",
+              "text": "６，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[12]/TableColumn[2]/Sentence[1]",
+              "text": "８，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            6000,
+            8000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[13]/TableColumn[3]/Sentence[1]",
+            "text": "５９７，６００円",
+            "yen": 597600
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[13]/TableColumn[1]/Sentence[1]",
+              "text": "８，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[13]/TableColumn[2]/Sentence[1]",
+              "text": "１０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            8000,
+            10000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[3]/Sentence[1]",
+            "text": "６６８，４００円",
+            "yen": 668400
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[1]/Sentence[1]",
+              "text": "１０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[2]/Sentence[1]",
+              "text": "１５，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            10000,
+            15000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[15]/TableColumn[3]/Sentence[1]",
+            "text": "７９９，１００円",
+            "yen": 799100
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[15]/TableColumn[1]/Sentence[1]",
+              "text": "１５，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[15]/TableColumn[2]/Sentence[1]",
+              "text": "２０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            15000,
+            20000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[16]/TableColumn[3]/Sentence[1]",
+            "text": "１，０２５，７００円",
+            "yen": 1025700
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[16]/TableColumn[1]/Sentence[1]",
+              "text": "２０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[16]/TableColumn[2]/Sentence[1]",
+              "text": "３０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            20000,
+            30000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[17]/TableColumn[3]/Sentence[1]",
+            "text": "１，０７８，３００円",
+            "yen": 1078300
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[17]/TableColumn[1]/Sentence[1]",
+              "text": "３０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[17]/TableColumn[2]/Sentence[1]",
+              "text": "５０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，５００円",
+            "yen": 84500
+          },
+          "tonnage": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[3]/Sentence[1]",
+            "text": "１，２３３，９００円",
+            "yen": 1233900
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[1]/Sentence[1]",
+              "text": "５０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[2]/Sentence[1]",
+              "text": "７０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+            "text": "１２９，８００円",
+            "yen": 129800
+          },
+          "tonnage": [
+            50000,
+            70000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[19]/TableColumn[3]/Sentence[1]",
+            "text": "１，２６９，２００円",
+            "yen": 1269200
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[19]/TableColumn[1]/Sentence[1]",
+              "text": "７０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[19]/TableColumn[2]/Sentence[1]",
+              "text": "１００，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+            "text": "１２９，８００円",
+            "yen": 129800
+          },
+          "tonnage": [
+            70000,
+            100000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[3]/Sentence[1]",
+            "text": "１，３１７，２００円",
+            "yen": 1317200
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[1]/Sentence[1]",
+              "text": "１００，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[2]/Sentence[1]",
+              "text": ""
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+            "text": "１２９，８００円",
+            "yen": 129800
+          },
+          "tonnage": [
+            100000,
+            null
+          ]
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]",
+      "remarks": [
+        {
+          "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Remarks[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "text": "上甲板下全部、区分甲板下全部又は船体主部全部の改測を受けたときは、これを全部改測とみなし、この表に定める手数料を徴収する。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Remarks[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "text": "第５０条第３項の場合において、総トン数を定めることができないときは、計画総トン数（総トン数の改測の場合にあつては、現に登録されている総トン数）により手数料を徴収する。"
+        }
+      ],
+      "title": "別表三"
+    },
+    {
+      "brackets": [
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]",
+            "text": "４８，６００円",
+            "yen": 48600
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+              "text": "２０トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[2]/Sentence[1]",
+              "text": "５０トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[4]/Sentence[1]",
+            "text": "３１，５００円",
+            "yen": 31500
+          },
+          "tonnage": [
+            20,
+            50
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[3]/Sentence[1]",
+            "text": "７８，４００円",
+            "yen": 78400
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[1]/Sentence[1]",
+              "text": "５０トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[2]/Sentence[1]",
+              "text": "１００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[4]/Sentence[1]",
+            "text": "３１，５００円",
+            "yen": 31500
+          },
+          "tonnage": [
+            50,
+            100
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[3]/Sentence[1]",
+            "text": "１１３，３００円",
+            "yen": 113300
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[1]/Sentence[1]",
+              "text": "１００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[2]/Sentence[1]",
+              "text": "３００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[4]/Sentence[1]",
+            "text": "５１，０００円",
+            "yen": 51000
+          },
+          "tonnage": [
+            100,
+            300
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[3]/Sentence[1]",
+            "text": "１６０，６００円",
+            "yen": 160600
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[1]/Sentence[1]",
+              "text": "３００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[2]/Sentence[1]",
+              "text": "５００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[4]/Sentence[1]",
+            "text": "５１，０００円",
+            "yen": 51000
+          },
+          "tonnage": [
+            300,
+            500
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[3]/Sentence[1]",
+            "text": "２０７，５００円",
+            "yen": 207500
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[1]/Sentence[1]",
+              "text": "５００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[2]/Sentence[1]",
+              "text": "１，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[4]/Sentence[1]",
+            "text": "７５，８００円",
+            "yen": 75800
+          },
+          "tonnage": [
+            500,
+            1000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[3]/Sentence[1]",
+            "text": "２７１，７００円",
+            "yen": 271700
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+              "text": "１，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[2]/Sentence[1]",
+              "text": "２，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[4]/Sentence[1]",
+            "text": "７５，８００円",
+            "yen": 75800
+          },
+          "tonnage": [
+            1000,
+            2000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+            "text": "３３５，４００円",
+            "yen": 335400
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[1]/Sentence[1]",
+              "text": "２，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[2]/Sentence[1]",
+              "text": "３，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            2000,
+            3000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[3]/Sentence[1]",
+            "text": "３７６，５００円",
+            "yen": 376500
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[1]/Sentence[1]",
+              "text": "３，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[2]/Sentence[1]",
+              "text": "４，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            3000,
+            4000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[3]/Sentence[1]",
+            "text": "４１０，７００円",
+            "yen": 410700
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[1]/Sentence[1]",
+              "text": "４，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[2]/Sentence[1]",
+              "text": "６，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            4000,
+            6000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[12]/TableColumn[3]/Sentence[1]",
+            "text": "５０４，９００円",
+            "yen": 504900
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[12]/TableColumn[1]/Sentence[1]",
+              "text": "６，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[12]/TableColumn[2]/Sentence[1]",
+              "text": "８，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            6000,
+            8000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[13]/TableColumn[3]/Sentence[1]",
+            "text": "５９６，８００円",
+            "yen": 596800
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[13]/TableColumn[1]/Sentence[1]",
+              "text": "８，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[13]/TableColumn[2]/Sentence[1]",
+              "text": "１０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            8000,
+            10000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[3]/Sentence[1]",
+            "text": "６６７，５００円",
+            "yen": 667500
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[1]/Sentence[1]",
+              "text": "１０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[2]/Sentence[1]",
+              "text": "１５，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            10000,
+            15000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[15]/TableColumn[3]/Sentence[1]",
+            "text": "７９８，０００円",
+            "yen": 798000
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[15]/TableColumn[1]/Sentence[1]",
+              "text": "１５，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[15]/TableColumn[2]/Sentence[1]",
+              "text": "２０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            15000,
+            20000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[16]/TableColumn[3]/Sentence[1]",
+            "text": "１，０２４，３００円",
+            "yen": 1024300
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[16]/TableColumn[1]/Sentence[1]",
+              "text": "２０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[16]/TableColumn[2]/Sentence[1]",
+              "text": "３０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            20000,
+            30000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[17]/TableColumn[3]/Sentence[1]",
+            "text": "１，０７６，８００円",
+            "yen": 1076800
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[17]/TableColumn[1]/Sentence[1]",
+              "text": "３０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[17]/TableColumn[2]/Sentence[1]",
+              "text": "５０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+            "text": "８４，３００円",
+            "yen": 84300
+          },
+          "tonnage": [
+            30000,
+            50000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[3]/Sentence[1]",
+            "text": "１，２３２，２００円",
+            "yen": 1232200
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[1]/Sentence[1]",
+              "text": "５０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[2]/Sentence[1]",
+              "text": "７０，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+            "text": "１２９，７００円",
+            "yen": 129700
+          },
+          "tonnage": [
+            50000,
+            70000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[19]/TableColumn[3]/Sentence[1]",
+            "text": "１，２６７，５００円",
+            "yen": 1267500
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[19]/TableColumn[1]/Sentence[1]",
+              "text": "７０，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[19]/TableColumn[2]/Sentence[1]",
+              "text": "１００，０００トン未満"
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+            "text": "１２９，７００円",
+            "yen": 129700
+          },
+          "tonnage": [
+            70000,
+            100000
+          ]
+        },
+        {
+          "full": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[3]/Sentence[1]",
+            "text": "１，３１５，４００円",
+            "yen": 1315400
+          },
+          "limits": [
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[1]/Sentence[1]",
+              "text": "１００，０００トン以上"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[2]/Sentence[1]",
+              "text": ""
+            }
+          ],
+          "partial": {
+            "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+            "text": "１２９，７００円",
+            "yen": 129700
+          },
+          "tonnage": [
+            100000,
+            null
+          ]
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]",
+      "remarks": [
+        {
+          "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Remarks[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "text": "上甲板下全部、区分甲板下全部又は船体主部全部の改測を受けたときは、これを全部改測とみなし、この表に定める手数料を徴収する。"
+        },
+        {
+          "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Remarks[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+          "text": "第５０条第３項の場合において、総トン数を定めることができないときは、計画総トン数（総トン数の改測の場合にあつては、現に登録されている総トン数）により手数料を徴収する。"
+        }
+      ],
+      "title": "別表三ノ二"
+    }
+  ],
+  "unverified": [
+    "which currency and smallest payable unit apply to the individual payment",
+    "which fee inputs and exceptions apply to an individual measurement",
+    "full currency notice schedule beyond the two rows replaced on the given date",
+    "citation-date text of Budget Order Article 114 and legal effect of transitional provisions"
+  ]
+}

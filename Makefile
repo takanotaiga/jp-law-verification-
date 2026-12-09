@@ -21,6 +21,7 @@ ASOF ?= 2026-12-08
 .PHONY: factory-jurisdiction-history-audit
 .PHONY: consumption-customs-history-audit
 .PHONY: bond-transfer-history-audit
+.PHONY: foreign-measurement-fee-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -119,6 +120,14 @@ historical-body-audit:
 		--output evidence/historical-body-availability.json \
 		--lean-output evidence/cases/HistoricalBodyCertificates.lean \
 		--proof-manifest evidence/historical-body-certificates.json
+
+foreign-measurement-fee-audit:
+	lake build
+	$(PYTHON) -m jplaw.foreign_measurement_fee --verify \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--output evidence/historical-foreign-measurement-fee.json \
+		--lean-output evidence/cases/ForeignMeasurementFeeCertificates.lean \
+		--proof-manifest evidence/historical-foreign-measurement-fee-certificates.json
 
 real-property-audit:
 	lake build
