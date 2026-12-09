@@ -20,6 +20,7 @@ ASOF ?= 2026-12-08
 .PHONY: october-2012-historical-cohort-audit
 .PHONY: factory-jurisdiction-history-audit
 .PHONY: consumption-customs-history-audit
+.PHONY: bond-transfer-history-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -484,6 +485,16 @@ consumption-customs-history-audit: legacy-citation-comparison-audit
 		--output evidence/historical-consumption-customs-stability.json \
 		--lean-output evidence/cases/ConsumptionCustomsHistoryCertificates.lean \
 		--proof-manifest evidence/historical-consumption-customs-certificates.json
+
+bond-transfer-history-audit: legacy-citation-comparison-audit
+	lake build
+	$(PYTHON) -m jplaw.bond_transfer_history --verify \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--captures evidence/legacy-citation-comparison.json \
+		--review research/bond-transfer-history.json \
+		--output evidence/historical-bond-transfer-replay.json \
+		--lean-output evidence/cases/BondTransferHistoryCertificates.lean \
+		--proof-manifest evidence/historical-bond-transfer-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes

@@ -122,6 +122,8 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make factory-jurisdiction-history-audit consumption-customs-history-audit historical-recovery-status` rechecks the 2011 Factory Mortgage Act's incorporation of Civil Procedure Article 10, and the cited 2009 import declaration. [Evidence and reproduction](GOALS.md#工場抵当法が準用する民事訴訟法第10条)
 
+`make bond-transfer-history-audit historical-recovery-status` replays the book-entry bond deposit provision cited by the Railway Mortgage Act on January 5, 2009, including its renumbering and the subsequent amendment that accounts for the wording in later XML. [Evidence and reproduction](GOALS.md#振替債の供託を定める第278条の復元調査)
+
 `make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 30 reconstructed and 31 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.

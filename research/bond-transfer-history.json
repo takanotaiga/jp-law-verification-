@@ -1,0 +1,705 @@
+{
+  "company_order": {
+    "id": "0000105354",
+    "law_number": "平成18年政令第77号"
+  },
+  "comparison": {
+    "revision": "413AC0000000075_20160401_426AC0000000069",
+    "sha256": "cb115d07534733bc03ae13947b1ea267a53d2eeeb2f38f72249bd4db896a3dc3"
+  },
+  "delayed_order": {
+    "id": "0000119253",
+    "law_number": "平成22年政令第3号"
+  },
+  "implementing_order": {
+    "revision": "414CO0000000362_20260401_507CO0000000234",
+    "sha256": "f877ee4d2f79992fb965bc7cfcfcdb277669b48064fdd7cc0e52d0b9ef34ed01"
+  },
+  "main_notice": {
+    "order": {
+      "id": "0000115414",
+      "law_number": "平成20年政令第350号"
+    },
+    "sha256": "f1c7bee3d61037b3cc8f36d7601fa576896727806d94fae8c4640c58472cac23"
+  },
+  "older_captures": {
+    "captures": [
+      {
+        "sha256": "bda9a40b86f77d2da294aedc55804add5d4a5291e653ad27182dce8e00ae2e6a",
+        "timestamp": "20051125233501"
+      },
+      {
+        "sha256": "5f9f1913381e377aa25a1212dc639b997f0e24168ef28adbd1846eae45f584b6",
+        "timestamp": "20060527022313"
+      },
+      {
+        "sha256": "e3b177603411fda3eb31a6270bdf40d044d6ff4c781152bceb8b7615284e9892",
+        "timestamp": "20071228041657"
+      }
+    ],
+    "from": "20050101",
+    "through": "20080104"
+  },
+  "publications": {
+    "平成14年法律第65号": {
+      "blocks": {
+        "reform": {
+          "end": "CB00881",
+          "number": "平成13年法律第75号",
+          "operations": [
+            "CA00661"
+          ],
+          "ordinal": 1,
+          "sensitive_rows": [
+            [
+              null,
+              294
+            ],
+            [
+              "CA00388",
+              559
+            ],
+            [
+              "CA00661",
+              1508
+            ],
+            [
+              "CA00685",
+              1532
+            ]
+          ],
+          "sha256": "adbeabc601f0f63d987869609f7076d0167c8bb8ec659aede1be799a1b3242c6",
+          "start": "CA00003",
+          "title": "短期社債等の振替に関する法律"
+        },
+        "reform-supplement": {
+          "end": "DB01827",
+          "number": null,
+          "operations": [],
+          "ordinal": 78,
+          "sensitive_rows": [],
+          "sha256": "553e28e92ae0a2373f11fc8c17da22b52e0981272a525f8199a3e860cb436955",
+          "start": "DA01825",
+          "title": "社債等の振替に関する法律"
+        }
+      },
+      "house": {
+        "ndl_id": "0000092666",
+        "sha256": "3b77329dfb2d4bdd8b290254596c6f7bd0000c7605930d505d9931cbde9fcacc",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020612065.htm"
+      }
+    },
+    "平成16年法律第154号": {
+      "blocks": {
+        "earlier-trust": {
+          "end": "DB01498",
+          "number": null,
+          "operations": [
+            "DA01497"
+          ],
+          "ordinal": 102,
+          "sensitive_rows": [
+            [
+              "DA01497",
+              1724
+            ]
+          ],
+          "sha256": "a1e04c82d0024899cb3dc6b2a0eb5b6d9e719c4761685a17217ec21c0a8037b6",
+          "start": "DA01495",
+          "title": "社債等の振替に関する法律"
+        }
+      },
+      "house": {
+        "ndl_id": "0000099657",
+        "sha256": "cf677404edeef7c6267b6778595c08bc0509df4a15d5823aaffc199609228c3a",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041203154.htm"
+      }
+    },
+    "平成16年法律第88号": {
+      "blocks": {
+        "railway-source": {
+          "end": "DB01974",
+          "number": "明治38年法律第53号",
+          "operations": [
+            "DA01973"
+          ],
+          "ordinal": 45,
+          "sensitive_rows": [
+            [
+              "DA01973",
+              3874
+            ]
+          ],
+          "sha256": "05f8d0312ee0b6c07a1b1e6ec4a4f0f816e013ee321fed44b3c21d1ced5f4287",
+          "start": "DA01972",
+          "title": "鉄道抵当法"
+        },
+        "renumber": {
+          "end": "CB01564",
+          "number": "平成13年法律第75号",
+          "operations": [
+            "CA00004",
+            "CA00005",
+            "CA00256"
+          ],
+          "ordinal": 1,
+          "sensitive_rows": [
+            [
+              null,
+              16
+            ],
+            [
+              "CA00045",
+              82
+            ],
+            [
+              "CA00113",
+              150
+            ],
+            [
+              "CA00250",
+              296
+            ],
+            [
+              "CA00251",
+              297
+            ],
+            [
+              "CA00256",
+              302
+            ],
+            [
+              "CA00267",
+              313
+            ],
+            [
+              "CA00315",
+              361
+            ],
+            [
+              "CA00320",
+              366
+            ],
+            [
+              "CA00341",
+              387
+            ],
+            [
+              "CA00473",
+              591
+            ],
+            [
+              "CA00502",
+              668
+            ],
+            [
+              "CA00562",
+              962
+            ],
+            [
+              "CA00569",
+              987
+            ],
+            [
+              "CA00572",
+              990
+            ],
+            [
+              "CA00576",
+              994
+            ],
+            [
+              "CA00652",
+              1075
+            ],
+            [
+              "CA00672",
+              1095
+            ],
+            [
+              "CA00673",
+              1096
+            ],
+            [
+              "CA00674",
+              1097
+            ],
+            [
+              "CA01331",
+              1785
+            ],
+            [
+              null,
+              1788
+            ],
+            [
+              "CA01373",
+              2047
+            ],
+            [
+              "CA01396",
+              2296
+            ],
+            [
+              null,
+              2333
+            ],
+            [
+              null,
+              2334
+            ],
+            [
+              "CA01433",
+              2546
+            ],
+            [
+              "CA01461",
+              2760
+            ]
+          ],
+          "sha256": "ccced607326496ac1696665ba9bec121bff7e48943ae212c14a30cbee9eb49b6",
+          "start": "CA00003",
+          "title": "社債等の振替に関する法律"
+        }
+      },
+      "house": {
+        "ndl_id": "0000098353",
+        "sha256": "73bb3f637c23362b5f98d4fd8896d65c42d4928b726a639052904ef7341812fe",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040609088.htm"
+      }
+    },
+    "平成17年法律第102号": {
+      "blocks": {
+        "post-direct": {
+          "end": "CB00912",
+          "number": "平成13年法律第75号",
+          "operations": [],
+          "ordinal": 117,
+          "sensitive_rows": [],
+          "sha256": "1077c61cbc2d03fe3e9c9c3886c0c69b2a1f0a0fb6a17d356d298572ea502249",
+          "start": "CA00908",
+          "title": "社債等の振替に関する法律"
+        },
+        "post-reform": {
+          "end": "CB00966",
+          "number": "平成14年法律第65号",
+          "operations": [],
+          "ordinal": 124,
+          "sensitive_rows": [],
+          "sha256": "c22e11e81033f5dda9db10d4bc8ffa25b6c236b3895e85d5f06f360e8675e4c4",
+          "start": "CA00958",
+          "title": "証券決済制度等の改革による証券市場の整備のための関係法律の整備等に関する法律"
+        },
+        "post-renumber": {
+          "end": "CB00990",
+          "number": "平成16年法律第88号",
+          "operations": [],
+          "ordinal": 130,
+          "sensitive_rows": [],
+          "sha256": "a02719e619c99767b8635e00f28bf23f80ff2e388d63ffa5371511ec392a0d9b",
+          "start": "CA00984",
+          "title": "株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律"
+        }
+      },
+      "house": {
+        "ndl_id": "0000103821",
+        "sha256": "dc9c82aa04b3e0b43a4f548bf66e43f5d74a8f40c38e87bb5b706a2e3c0c67c2",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16320051021102.htm"
+      }
+    },
+    "平成17年法律第106号": {
+      "blocks": {
+        "bank-direct": {
+          "end": "DB00832",
+          "number": "平成13年法律第75号",
+          "operations": [],
+          "ordinal": 33,
+          "sensitive_rows": [],
+          "sha256": "48fd2f993727242d121e9cf7e0a5128a728e02c2e7fe47da8203735766e49d07",
+          "start": "DA00830",
+          "title": "社債等の振替に関する法律"
+        }
+      },
+      "house": {
+        "ndl_id": "0000103908",
+        "sha256": "36ee36dfcd4ec37bdad61a050f186223fabdd3b310c6ec92a241ebe00aa4ecea",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16320051102106.htm"
+      }
+    },
+    "平成17年法律第87号": {
+      "blocks": {
+        "company-direct": {
+          "end": "CB12812",
+          "number": "平成13年法律第75号",
+          "operations": [
+            "CA12759"
+          ],
+          "ordinal": 235,
+          "sensitive_rows": [
+            [
+              null,
+              13171
+            ],
+            [
+              "CA12759",
+              13821
+            ]
+          ],
+          "sha256": "96e228f1b3398014143dd13d8d45e8d3235c61071cbeb51147862ba2226ec156",
+          "start": "CA12578",
+          "title": "社債等の振替に関する法律"
+        },
+        "company-relay": {
+          "end": "CB14151",
+          "number": "平成16年法律第88号",
+          "operations": [
+            "CA13040",
+            "CA14117"
+          ],
+          "ordinal": 242,
+          "sensitive_rows": [
+            [
+              null,
+              14071
+            ],
+            [
+              "CA12925",
+              14133
+            ],
+            [
+              "CA13033",
+              14245
+            ],
+            [
+              "CA13034",
+              14246
+            ],
+            [
+              "CA13040",
+              14252
+            ],
+            [
+              "CA13051",
+              14263
+            ],
+            [
+              "CA13117",
+              14329
+            ],
+            [
+              "CA13191",
+              14403
+            ],
+            [
+              "CA13201",
+              14413
+            ],
+            [
+              "CA13204",
+              14416
+            ],
+            [
+              "CA13208",
+              14420
+            ],
+            [
+              "CA13280",
+              14497
+            ],
+            [
+              "CA13298",
+              14515
+            ],
+            [
+              "CA13299",
+              14516
+            ],
+            [
+              "CA13300",
+              14517
+            ],
+            [
+              "CA13814",
+              15068
+            ],
+            [
+              "CA13818",
+              15179
+            ],
+            [
+              "CA13851",
+              15249
+            ],
+            [
+              "CA13869",
+              15363
+            ],
+            [
+              "CA13871",
+              15487
+            ],
+            [
+              null,
+              15778
+            ],
+            [
+              null,
+              15921
+            ],
+            [
+              "CA14100",
+              16487
+            ],
+            [
+              "CA14117",
+              16548
+            ],
+            [
+              "CA14118",
+              16549
+            ],
+            [
+              "CA14120",
+              16551
+            ],
+            [
+              "CA14123",
+              16554
+            ],
+            [
+              "CA14125",
+              16556
+            ],
+            [
+              "CA14127",
+              16558
+            ],
+            [
+              "CA14130",
+              16561
+            ],
+            [
+              "CA14132",
+              16563
+            ],
+            [
+              "CA14135",
+              16566
+            ],
+            [
+              "CA14137",
+              16568
+            ],
+            [
+              "CA14138",
+              16569
+            ],
+            [
+              "CA14140",
+              16571
+            ],
+            [
+              "CA14148",
+              16579
+            ],
+            [
+              "CA14149",
+              16580
+            ]
+          ],
+          "sha256": "1f026228890be475e675706f6e935dee32ee59a6f5e5737646097f8340fdab00",
+          "start": "CA12888",
+          "title": "株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律"
+        }
+      },
+      "house": {
+        "ndl_id": "0000102829",
+        "sha256": "1418e20943c72fe9b1965319cb980cdd7097466b7e50c0e1c6334ef59289382b",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm"
+      }
+    },
+    "平成18年法律第109号": {
+      "blocks": {
+        "trust-delayed": {
+          "end": "CB01240",
+          "number": "平成13年法律第75号",
+          "operations": [
+            "CA01185"
+          ],
+          "ordinal": 61,
+          "sensitive_rows": [
+            [
+              "CA01185",
+              1219
+            ],
+            [
+              "CA01187",
+              1221
+            ]
+          ],
+          "sha256": "48cadc1f180145daaaa19345c6fbce6f760e5bc921ffebd51a7e4d261e92f092",
+          "start": "CA00931",
+          "title": "社債、株式等の振替に関する法律"
+        },
+        "trust-direct": {
+          "end": "CB00930",
+          "number": "平成13年法律第75号",
+          "operations": [
+            "CA00924"
+          ],
+          "ordinal": 60,
+          "sensitive_rows": [
+            [
+              "CA00924",
+              950
+            ]
+          ],
+          "sha256": "fba523139cb35c70bdf16d8e5b2a1059683baf1d2d9f307b81483d021b48586b",
+          "start": "CA00893",
+          "title": "社債等の振替に関する法律"
+        },
+        "trust-relay": {
+          "end": "CB01367",
+          "number": "平成16年法律第88号",
+          "operations": [],
+          "ordinal": 70,
+          "sensitive_rows": [
+            [
+              "CA01348",
+              1414
+            ]
+          ],
+          "sha256": "01ba4f73cbdeaa4ca9deb8403f7a5029e555b36fb4b6ecc96860afc48dfc5aa5",
+          "start": "CA01342",
+          "title": "株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律"
+        }
+      },
+      "house": {
+        "ndl_id": "0000108344",
+        "sha256": "d298b06ad15ff79e43efec67704eafe84baa0fdae65e5d02226e7ad6cc0b7552",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16520061215109.htm"
+      }
+    },
+    "平成18年法律第66号": {
+      "blocks": {
+        "markets-direct": {
+          "end": "CB00721",
+          "number": "平成13年法律第75号",
+          "operations": [],
+          "ordinal": 185,
+          "sensitive_rows": [],
+          "sha256": "fa5c11e7d935ba97e6c0c05f7faed8b4b4b97aa31a6a5a0fef39a3b9028f186b",
+          "start": "CA00709",
+          "title": "社債等の振替に関する法律"
+        },
+        "markets-post": {
+          "end": "CB00882",
+          "number": "平成17年法律第102号",
+          "operations": [],
+          "ordinal": 211,
+          "sensitive_rows": [],
+          "sha256": "024a46f18223c8ea3e8a45c23a6613056b486a0c533108fef91ba1ecd2b94ee8",
+          "start": "CA00874",
+          "title": "郵政民営化法等の施行に伴う関係法律の整備等に関する法律"
+        },
+        "markets-reform": {
+          "end": "CB00756",
+          "number": "平成14年法律第65号",
+          "operations": [],
+          "ordinal": 191,
+          "sensitive_rows": [],
+          "sha256": "ea377744b5202cd4163c6c11d5adf8c57e48944e22ec59b0f0152f129b264b39",
+          "start": "CA00754",
+          "title": "証券決済制度等の改革による証券市場の整備のための関係法律の整備等に関する法律"
+        },
+        "markets-renumber": {
+          "end": "CB00800",
+          "number": "平成16年法律第88号",
+          "operations": [],
+          "ordinal": 196,
+          "sensitive_rows": [],
+          "sha256": "002beadf8c5e5b05f5a36de887262c17180a95ab1606915c33c43aad57cb3a85",
+          "start": "CA00769",
+          "title": "株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律"
+        }
+      },
+      "house": {
+        "ndl_id": "0000106841",
+        "sha256": "c65fbe3bcd5b73fd69dc613d2499cdcb83752bfe9c448f05d893bfe763bedaf2",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060614066.htm"
+      }
+    },
+    "平成19年法律第22号": {
+      "blocks": {
+        "crime-renumber": {
+          "end": "DB00225",
+          "number": null,
+          "operations": [],
+          "ordinal": 15,
+          "sensitive_rows": [],
+          "sha256": "769c5319269f53b2c5bae7db1cfaa536480f3619859ecaa283bd2f27343681b0",
+          "start": "DA00221",
+          "title": "株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律"
+        }
+      },
+      "house": {
+        "ndl_id": "0000109687",
+        "sha256": "769930d88d9011400bf8e085b727e69c8252aaada23da002dd22c8fa436cd4f8",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16620070331022.htm"
+      }
+    },
+    "平成19年法律第74号": {
+      "blocks": {
+        "commerce-direct": {
+          "end": "DB00806",
+          "number": null,
+          "operations": [],
+          "ordinal": 82,
+          "sensitive_rows": [],
+          "sha256": "2c8fd7334cbfdc597ea758dc032c1fbe630dff0fabd2d92dd75e7df7df6771a9",
+          "start": "DA00802",
+          "title": "社債等の振替に関する法律"
+        }
+      },
+      "house": {
+        "ndl_id": "0000110289",
+        "sha256": "dfeab9ad22ab5098e987f8d09bf2200668e2cbba93abf58a088554bc12583089",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16620070601074.htm"
+      }
+    },
+    "平成20年法律第65号": {
+      "blocks": {
+        "later-direct": {
+          "end": "DB01054",
+          "number": "平成13年法律第75号",
+          "operations": [],
+          "ordinal": 33,
+          "sensitive_rows": [],
+          "sha256": "4d811a77be71fbe14a3b0c161a51cee3c48f4f614f4a8d6b4330c6a32b20d4a4",
+          "start": "DA01052",
+          "title": "社債、株式等の振替に関する法律"
+        }
+      },
+      "house": {
+        "ndl_id": "0000114043",
+        "sha256": "6f75e3dfefae6a237ed0bf6d6fa858a86f207f365f176ecb3f8e4fa0b3c2ba15",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16920080613065.htm"
+      }
+    }
+  },
+  "source": {
+    "revision": "138AC0000000053_20090105_416AC0000000088",
+    "sha256": "1e2ca47cb5dfe2f5ba897ac603456b221b3060e00d8cd3fba13d6fcaaba505d1"
+  },
+  "trust_date": {
+    "commencement_path": "/Law[1]/LawBody[1]/SupplProvision[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+    "law_number": "平成十九年内閣府令第四十七号",
+    "names_law": "信託法",
+    "qualification_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+    "target_law_number": "平成十八年法律第百八号",
+    "xml": {
+      "revision": "419M60000002047_20070930_000000000000000",
+      "sha256": "78694590246899d02f9448ee0973b26720affcea0ab00ffc462f812590dea420"
+    }
+  }
+}

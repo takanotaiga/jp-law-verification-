@@ -2,6 +2,7 @@
   "cohort_count": 61,
   "inputs": {
     "historical-administrative-organization-html-stability.json": "da150e5596517aef2d15ffe20710e3f20af7fe09d81787d9e795c454f70709bb",
+    "historical-bond-transfer-replay.json": "62cce2021330a2418c99ea0ca6a3c8ed8bb13a7b165c921c90d36bc15adc64a3",
     "historical-civil-execution-deposit-replay.json": "19e53ee8131b9a8d6daf638a2401f474c080d35e3427db6e8d650fa2a285d572",
     "historical-civil-execution-registration-stability.json": "27c471c84221405470199ee3f93c952f7e59bb83e13a652a54b01ee95216702d",
     "historical-civil-modernization-replay.json": "fadfc06cfb34203de40eb506d4161410f795f0002670ba6938af346086eeb49d",
@@ -31,7 +32,7 @@
     "local-government-transition.json": "082c494df1eb27c4aa24b2912bd74e2823ef93a60475446a56059f2a954ffa65",
     "shared-legacy-commencement.json": "eb7a609cb4b8af1c621d8d52d363d4baf44325cddd2f8ee8c70781a5ab52ee25"
   },
-  "reconstructed": 52,
+  "reconstructed": 53,
   "records": [
     {
       "citation": {
@@ -1238,10 +1239,11 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-bond-transfer-replay.json",
       "law": "413AC0000000075",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "text_status": "numbered-bond-deposit-reconstructed-from-phased-renumbering",
       "title": "社債、株式等の振替に関する法律"
     },
     {
@@ -1864,13 +1866,12 @@
       "title": "株式会社商工組合中央金庫法"
     }
   ],
-  "unverified": 9,
+  "unverified": 8,
   "unverified_by_law": {
     "322AC0000000067": 3,
     "322IO0000000165": 2,
     "325M50000040031": 1,
-    "338M50000800041": 2,
-    "413AC0000000075": 1
+    "338M50000800041": 2
   },
   "unverified_with_supporting_evidence": 3
 }
