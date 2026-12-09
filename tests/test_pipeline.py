@@ -16,7 +16,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 from jplaw.audit import independent
-from jplaw.asof_probe import probe
+from jplaw.asof_probe import asof_urls, probe, read_asof_body
 from jplaw.cite import Edition, Titles, citations, key, legal_address_node, number
 from jplaw.crossref_asof import evaluate as evaluate_asof
 from jplaw.crossref_asof_audit import address_paths, audit as audit_asof, audit_catalog_dates, audit_census
@@ -206,6 +206,44 @@ class AcquisitionTests(unittest.TestCase):
                 "bytes": len(error_page), "sha256": sha256(error_page).hexdigest(), "validation_error": "DTD in API XML",
             }])
             self.assertEqual(len(list((root / "api/historical-text").iterdir())), 1)
+
+    def test_asof_html_recovery_retains_the_actual_url_and_rejects_changed_origin(self):
+        class HtmlResponse(BytesIO):
+            status = 200
+            headers = {"Content-Type": "text/html"}
+
+        class XmlResponse(BytesIO):
+            status = 200
+            headers = {"Content-Type": "application/xml"}
+
+        law, day = "129AC0000000089", date(2018, 4, 1)
+        revision = f"{law}_20180401_429AC0000000044"
+        raw = (f'<response><law_info><law_id>{law}</law_id></law_info>'
+               f'<revision_info><law_revision_id>{revision}</law_revision_id></revision_info>'
+               '<law_full_text><Law><LawBody/></Law></law_full_text></response>').encode()
+        canonical, alternate = asof_urls(law, day)
+        requested = []
+
+        def urlopen(request, **_kwargs):
+            requested.append(request.full_url)
+            if request.full_url == canonical:
+                return HtmlResponse(b"<!doctype html><html><title>Retry</title></html>")
+            self.assertEqual(request.full_url, alternate)
+            return XmlResponse(raw)
+
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            with patch("jplaw.source.urlopen", side_effect=urlopen), patch("jplaw.source.time.sleep"):
+                self.assertEqual(read_asof_body(root, law, day), (raw, revision, alternate))
+            self.assertEqual(requested, [canonical] * 4 + [alternate])
+            path = root / "api/asof-text" / law / f"{day}.xml"
+            rejected = json.loads(path.with_suffix(".rejected.json").read_bytes())
+            self.assertEqual(rejected["url"], canonical)
+            self.assertEqual(len(rejected["attempts"]), 4)
+            self.assertEqual(read_asof_body(root, law, day, offline=True), (raw, revision, alternate))
+            path.write_bytes(raw + b" ")
+            with self.assertRaisesRegex(ValueError, "origin does not match"):
+                read_asof_body(root, law, day, offline=True)
 
 
 class HistoricalEditionTests(unittest.TestCase):
@@ -721,6 +759,9 @@ class OfficialCorpusTests(unittest.TestCase):
                                     for row in observed["results"]):
             self.skipTest("Requires the archived as-of response and historical citation sources")
         self.assertEqual(audit_asof(data, {"observations": [observed]})["mismatches"], [])
+        origin = {**observed, "url": asof_urls(observed["law"], observed["date"])[1]}
+        self.assertEqual(audit_asof(data, {"observations": [origin]})["mismatches"][0]["reason"],
+                         "target response origin differs")
         edition = {**observed, "edition": "different-edition"}
         self.assertEqual(audit_asof(data, {"observations": [observed, edition]})["mismatches"][0]["reason"],
                          "target response edition differs")

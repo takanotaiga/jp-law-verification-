@@ -7,11 +7,11 @@ from hashlib import sha256
 import json
 from pathlib import Path
 
-from .asof_probe import inspect_response
+from .asof_probe import archive_asof, asof_urls, inspect_response
 from .crossref_asof import evaluate as compare_date_selected
 from .crossref_asof_audit import audit, audit_census
 from .history_text import read_history_body
-from .source import API, LAW_ID, REVISION, json_bytes, write_atomic
+from .source import LAW_ID, REVISION, json_bytes, write_atomic
 
 
 def latest_failures(manifests):
@@ -56,15 +56,16 @@ def restore_date_responses(root, observations):
             continue
         law, day, revision = group["law"], group["date"], group["edition"]
         identity = REVISION.fullmatch(revision)
+        urls = asof_urls(law, day)
         if (not LAW_ID.fullmatch(law) or date.fromisoformat(day).isoformat() != day or identity is None or identity[1] != law
-                or group["url"] != f"{API}/law_data/{law}?asof={day}&response_format=xml"):
+                or group["url"] not in urls):
             raise ValueError("The retained date-response identity is invalid")
         path = root / "api/asof-text" / law / f"{day}.xml"
         if path.exists():
             continue
         archive = read_history_body(root, revision)
         if archive and sha256(archive[1]).hexdigest() == group["sha256"] and inspect_response(archive[1], law) == revision:
-            write_atomic(path, archive[1])
+            archive_asof(path, archive[1], group["url"], urls[0])
 
 
 def main():

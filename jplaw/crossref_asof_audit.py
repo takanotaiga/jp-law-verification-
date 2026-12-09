@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 import re
 
-from .asof_probe import inspect_response
+from .asof_probe import archived_asof_url, asof_urls, inspect_response
 from .audit import independent
 from .crossref_asof import group_references
 from .history_lookup import date_candidates
@@ -56,6 +56,9 @@ def audit(root, report):
         checksum = sha256(raw).hexdigest()
         if checksum != group["sha256"]:
             mismatches.append({"law": law, "date": day, "reason": "target response hash differs"})
+            continue
+        if archived_asof_url(path, raw, *asof_urls(law, day)) != group["url"]:
+            mismatches.append({"law": law, "date": day, "reason": "target response origin differs"})
             continue
         identity = law, checksum
         if identity != previous_response:

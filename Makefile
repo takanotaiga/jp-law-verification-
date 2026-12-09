@@ -32,6 +32,7 @@ ASOF ?= 2026-12-08
 .PHONY: history-source-fourth-priority-audit quantum-item-range-audit civil-distribution-timing-audit
 .PHONY: history-source-exact-tail-audit history-company-electronic-notice-audit history-company-notice-delegation-audit
 .PHONY: retained-case-proof-check toll-road-opening-timing-audit civil-jurisdiction-table-audit appendix-row-audit ir-fee-cell-audit
+.PHONY: history-source-new-revisions-audit history-source-new-nonpresent-audit addressed-opposition-pilot-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -134,6 +135,7 @@ HISTORY_SOURCE_FOURTH_MANIFESTS = --manifest evidence/history-source-fourth-prio
 	--manifest evidence/history-source-fourth-priority-retry.json
 HISTORY_SOURCE_FIFTH_MANIFESTS = --manifest evidence/history-source-fifth-priority-batch.json \
 	--manifest evidence/history-source-fifth-priority-retry.json
+HISTORY_NEW_SOURCE_MANIFESTS = $(HISTORY_SOURCE_FOURTH_MANIFESTS) $(HISTORY_SOURCE_FIFTH_MANIFESTS)
 HISTORY_TAIL_FAILURES = --failure-manifest evidence/history-priority-retry.json \
 	--failure-manifest evidence/history-source-512-retry.json \
 	--failure-manifest evidence/history-source-third-priority-retry.json \
@@ -214,6 +216,18 @@ history-source-exact-tail-audit: history-source-fourth-priority-audit
 	$(PYTHON) -m jplaw.history_missing_targets --verify --offline --restore-asof $(HISTORY_TAIL_FAILURES) \
 		--report data/history-source-exact-tail-review/scan.json --output evidence/history-source-exact-tail-audit.json
 	$(PYTHON) -m jplaw.history_nonpresent_coverage --verify
+
+history-source-new-revisions-audit:
+	$(PYTHON) -m jplaw.history_crossrefs $(HISTORY_NEW_SOURCE_MANIFESTS) --source-workers 3 \
+		--source-cache data/history-crossref-source-cache --target-cache data/history-crossref-target-cache/expanded \
+		--target-manifest evidence/history-source-new-revisions-target-bodies.json --output data/history-source-new-revisions-crossrefs.json
+	$(PYTHON) -m jplaw.history_source_audit --verify $(HISTORY_NEW_SOURCE_MANIFESTS) \
+		--report data/history-source-new-revisions-crossrefs.json --output evidence/history-source-new-revisions-audit.json \
+		--target-manifest evidence/history-source-new-revisions-target-bodies.json
+
+history-source-new-nonpresent-audit: history-source-new-revisions-audit
+	$(PYTHON) -m jplaw.history_source_new_address_audit --verify --report evidence/history-source-new-address-adjudication.json
+	$(PYTHON) -m jplaw.history_source_empty_main --verify --output evidence/history-source-empty-main-audit.json
 
 history-cessation-audit:
 	$(PYTHON) -m jplaw.history_cessation --verify --output evidence/history-cessation-boundaries.json
@@ -515,6 +529,11 @@ local-opposition-pilot-audit:
 	$(PYTHON) -m jplaw.local_opposition_triage --verify \
 		--cache evidence/local-opposition-pilot-attempts.json \
 		--output evidence/local-opposition-pilot-evaluation.json
+
+addressed-opposition-pilot-audit:
+	$(PYTHON) -m jplaw.addressed_opposition_sample --verify
+	$(PYTHON) -m jplaw.opposition_address_annotations
+	$(PYTHON) -m jplaw.addressed_opposition score --verify --labels research/opposition-address-heldout-annotations.json
 
 real-property-audit:
 	lake build

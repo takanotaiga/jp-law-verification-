@@ -165,6 +165,14 @@ make history-backlog-audit
 
 `--target-cache` は照合済みの候補版を、本文ハッシュ・照合した条項の集合・処理の版に結び付けて保存する。新規取得から一定間隔で抽出した13版の418引用では、427候補版のうち本文を読めた269版をすべて再利用し、本文の集合を固定した報告がキャッシュなしの場合とバイト単位で一致した。同じ並行負荷下で54.468秒の初回実行に対して、固定したキャッシュ再生は3.295秒だった。その間に取得した本文を含めると45組で対象条項が現れ、1組で空の本則を確認した。未取得状態がキャッシュに固定されないことをこの取得の前後で検査した。 [照合結果のハッシュと再現用台帳](evidence/history-target-cache-sample.json)
 
+追加取得した1,238版を引用元として、従来の809版とは別に再走査した。引用のあった1,228版から抽出した35,895件すべてで原XMLの文字範囲が一致した。候補37,513組のうち26,296組に対象条項があり、18組で対象なし、57組で利用できる本則なし、11,142組で候補本文が未保存だった。初回走査は14分23.600秒で、他の監査と並行した。`make history-source-new-revisions-audit` は参照先の版と本文ハッシュを固定して再検査する。 [拡張調査と出典](evidence/history-source-new-revisions-audit.json) · [参照先の固定台帳](evidence/history-source-new-revisions-target-bodies.json)
+
+18組の対象不在を調査し、11組は同日の時点指定版で対象条項を確認した。4組は農業保険と私立学校に関する同日施行の改文で引用元と引用先が置き換わった。残る3組は戦傷病者等への療養に係る旧一部負担金で、1960年改正が施行前の療養に係る徴収を経過措置で残した。現在の個別債権の存続、時効や免除の可否は未検証。利用できる本則のなかった57組は地方税法・地方交付税法の空の8版に対応し、時点指定が選んだ本文で9引用すべての条項を確認した。 [18組の公布文と原XML](evidence/history-source-new-address-adjudication.json) · [本則が空の57組](evidence/history-source-empty-main-audit.json)
+
+拡張調査を使って512候補を優先取得した。505版は初回、6版は再試行で得られ、511版すべての独立XML監査で差異はなかった。当初XML検査に失敗した6版のHTTP 200応答は、今回の診断ではHTMLだった。健康保険法の候補1版は再試行もHTTP 404。取得時点の全履歴台帳では54,429版中39,055版が未保存で、そのうち8版に取得失敗の記録がある。 [取得記録](evidence/history-source-new-revisions-priority-batch.json) · [再試行](evidence/history-source-new-revisions-priority-retry.json) · [全履歴の残件](evidence/history-coverage-after-new-revisions-priority.json)
+
+時点指定APIでHTMLしか返らなかった照会は、`asof` と `response_format` の順を入れ替えた公式URLでも取得できるようにした。元の応答の拒否記録を保持し、代替経路のXMLにも同じ法令ID・版IDの検査を適用する。保存本文のハッシュと実際に取得したURLを監査し、一致を失ったキャッシュから証拠を作れないことを変異テストで検査した。 [取得と出典検査](jplaw/asof_probe.py) · [改変テスト](tests/test_pipeline.py)
+
 この取得で再試行後も404004だった番号利用法の1版について、2026年4月1日と5月21日の時点指定APIが返した別候補には、地方税法の5引用が指す第2条第5項が存在した。別候補を版ID指定で取得し、独立構造監査で差異はなかった。404だった版の本文は未確認。 [公式応答と5引用](evidence/history-source-individual-number-availability.json) · [別候補のXML監査](evidence/individual-number-date-selected-xml-audit.json)
 
 再試行後に残った住民基本台帳法の1版について、版IDを指定したXML・JSONはともに404004だった。同じ2026年4月1日と5月21日の時点指定APIが返した別の候補版には、地方税法の5引用が指す第33条が存在した。この候補版は版ID指定でも同じ原XMLを取得でき、独立構造監査で差異はなかった。404だった版の本文は未確認。 [公式応答と5引用](evidence/history-source-resident-register-availability.json) · [別候補版の取得記録](evidence/resident-register-date-selected-body.json) · [構造監査](evidence/resident-register-date-selected-xml-audit.json)
@@ -1297,6 +1305,8 @@ python -m jplaw.local_citation_triage --per-stratum 3 \
 ```
 
 ## ローカルLLMによる同一条の義務・禁止の予備評価
+
+続く盲検では前回と重ならない12件を選び、許可された根拠IDだけを返す文法を使った。独立注釈は保留11件と明示の例外・優先1件。12応答が形式検査に通り、モデルが選んだ根拠IDはすべて原XMLの位置に一致した。分類一致は8件で、根拠付きの正しい確定判断は0件だった。対象が異なるとした3件は、各事例で同じ原文の1文から根拠を選んでいた。固定ルールは12件、全件保留は11件が一致した。モデルは事前の採用基準を満たさず、正解に対象・時点の違いがなかったため、その分類の再現率は推定できない。`make addressed-opposition-pilot-audit` で標本、独立注釈、保存応答の採点を再現する。 [固定した手順と入力](evidence/addressed-opposition-pilot-protocol.json) · [独立注釈](research/opposition-address-heldout-annotations.json) · [比較結果](evidence/addressed-opposition-pilot-evaluation.json)
 
 独立に注釈した同一条の12組について、対象条の原XML全文と候補の行番号を同じローカルモデルに与えた。注釈を入力に含めず、明示の例外・優先、対象や手続時点の違い、保留の3分類を出力させた。原文引用は指定行の4〜40字と一意に一致する場合に採点した。保留は3件、根拠の位置または長さが不適格だったものは4件、指定行に引用がなかったものは3件。原文内の位置を確認できた非保留の仮説は2件で、そのうち独立注釈と分類が一致したのは1件だった。いずれの引用も独立注釈の根拠範囲との重なりはなかった。不適格を不一致として全体では2/12件、全件を保留とする比較基準では7/12件。CPU2スレッドで計371.45秒。引用が法的な関係を立証するかは未評価で、実運用の判断にはこの仮説を使っていない。 [応答とモデル設定](evidence/local-opposition-pilot-attempts.json) · [原文照合と採点](evidence/local-opposition-pilot-evaluation.json)
 

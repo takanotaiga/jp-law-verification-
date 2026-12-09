@@ -1,0 +1,389 @@
+{
+  "attempts_sha256": "fa2c8b0559901970804d58e6090c5903b3924517fcbb7af56f6a9722764a0a3c",
+  "joint_comparison_gate": false,
+  "labels_sha256": "81a1a009560ce93f4c9a3a668e4fd845ac89c6cd90b51772f63527a69b866d81",
+  "limitations": [
+    "Exact substring addresses do not prove legal relevance.",
+    "Overlap with blinded review anchors is a separate measure of annotated support.",
+    "This targeted pilot does not establish corpus-wide accuracy or legal defects."
+  ],
+  "matrices": {
+    "all_unresolved": {
+      "express": {
+        "unresolved": 1
+      },
+      "unresolved": {
+        "unresolved": 11
+      }
+    },
+    "fixed_rule": {
+      "express": {
+        "express": 1
+      },
+      "unresolved": {
+        "unresolved": 11
+      }
+    },
+    "model": {
+      "express": {
+        "unresolved": 1
+      },
+      "unresolved": {
+        "distinct": 3,
+        "unresolved": 8
+      }
+    }
+  },
+  "metrics": {
+    "all_unresolved": {
+      "class_matches": 11,
+      "grounded_positives": 0,
+      "misleading_positives": 0
+    },
+    "fixed_rule": {
+      "class_matches": 12,
+      "grounded_positives": 1,
+      "misleading_positives": 0
+    },
+    "model": {
+      "class_matches": 8,
+      "grounded_positives": 0,
+      "misleading_positives": 3
+    }
+  },
+  "model_status": {
+    "abstained": 9,
+    "grounded-hypothesis": 3
+  },
+  "oracle_evidence_bank_coverage": {
+    "evidence_bank_covers_labels": 1,
+    "positive_cases": 1
+  },
+  "outcomes": {
+    "0e5459ab797c6bf439e681654424df3fd5e9e924c670a5a517ce75779f449ce8": {
+      "all_unresolved": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "article_xml_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[23]",
+      "fixed_rule": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "fixed-rule"
+      },
+      "label": "unresolved",
+      "model": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "revision": "346M50000800038_20260214_507M60000800090",
+      "source_sha256": "b35247f4d257ab4eb8a8db65bbc47732dbbba4a0c32d0733b61ee7ffa358b51f"
+    },
+    "19586ef9d02362d810f147b96fe053f3492b60d060520a5a03414597dfbf540f": {
+      "all_unresolved": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "article_xml_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[9]",
+      "fixed_rule": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "fixed-rule"
+      },
+      "label": "unresolved",
+      "model": {
+        "decision": "distinct",
+        "evidence": [
+          {
+            "id": "001",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "気象庁長官は、",
+            "span": [
+              0,
+              7
+            ]
+          },
+          {
+            "id": "002",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[9]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前条の規定により登録を申請した者（以下この項及び次項において「登録申請者」という。）が次",
+            "span": [
+              7,
+              51
+            ]
+          }
+        ],
+        "status": "grounded-hypothesis",
+        "support_overlap": false
+      },
+      "revision": "327AC0000000165_20260529_507AC0000000086",
+      "source_sha256": "4f7c5feb40d0345359909d41332e182a0f51aed1a3eaa65e8d59aac3119b8178"
+    },
+    "2e84a2b7e0c1e2635f559f06486ac772b62c924848d0a62164ec1a57bc2da28f": {
+      "all_unresolved": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "article_xml_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]",
+      "fixed_rule": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "fixed-rule"
+      },
+      "label": "unresolved",
+      "model": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "revision": "337M50000800043_20261001_508M60000800082",
+      "source_sha256": "aff3761fd306298ad673dfab87d5c306bce90ee6cc2a25c8b8dfb4152d333911"
+    },
+    "3a05403c26b439082f217b47d1139be6c8197b2a4a709ecfadd701fc9e73b8d4": {
+      "all_unresolved": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "article_xml_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Section[2]/Article[2]",
+      "fixed_rule": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "fixed-rule"
+      },
+      "label": "unresolved",
+      "model": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "revision": "401AC0000000083_20260521_505AC0000000063",
+      "source_sha256": "1626f758dfa4570ac555aaf5858ffc7ae5fe6cfc8a4179fdec7dfe3c508a3bb3"
+    },
+    "4d46107d8ed840afd890f593c6e1c329ab1dd6b3c9181bcd9e46d6e66ff7b71c": {
+      "all_unresolved": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "article_xml_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Section[2]/Article[2]",
+      "fixed_rule": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "fixed-rule"
+      },
+      "label": "unresolved",
+      "model": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "revision": "322AC0000000100_20260513_507AC0000000032",
+      "source_sha256": "f003293e75fc359614777dd8f938735ff2141cbfe6b438fad4672a142ba9c475"
+    },
+    "5608c2055a554522f92f67f52c8a985ce7ca1fd1732711c83168c0fffffdd5e6": {
+      "all_unresolved": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "article_xml_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]",
+      "fixed_rule": {
+        "decision": "express",
+        "evidence": [
+          {
+            "id": "044",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前項の規定にかかわらず、",
+            "span": [
+              32,
+              44
+            ]
+          }
+        ],
+        "status": "fixed-rule",
+        "support_overlap": true
+      },
+      "label": "express",
+      "model": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "revision": "419M60000100117_20141125_426M60000100087",
+      "source_sha256": "d0ef9624df50afdb6be23df486c48ebaa6b0ba6fe8c0d552b385a54d760d546d"
+    },
+    "591ddc17a3765ebf3eafe16c2547243da666e33cfd522a25727abb476ee5ff8b": {
+      "all_unresolved": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "article_xml_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Article[2]",
+      "fixed_rule": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "fixed-rule"
+      },
+      "label": "unresolved",
+      "model": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "revision": "326AC0000000149_20260214_507AC0000000032",
+      "source_sha256": "92bc911b702285f72bc87e6dc584247c0f3d4c2ba238d0d8c8b287087d66a5f7"
+    },
+    "5e0afde3e462af687fca1f15a4c4498695017faf32c1485f78a2d52664857abc": {
+      "all_unresolved": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "article_xml_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[12]",
+      "fixed_rule": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "fixed-rule"
+      },
+      "label": "unresolved",
+      "model": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "revision": "326M50000800091_20261001_508M60000800082",
+      "source_sha256": "de1860b1ef89976f7b3e60057ee1517d0979bbd8d45890bbf12541f35a765f5d"
+    },
+    "6a95e12eb1a93a6e22cf32f857529dc354b16be8e589d6390f66cfd4ad26c2b2": {
+      "all_unresolved": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "article_xml_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[2]",
+      "fixed_rule": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "fixed-rule"
+      },
+      "label": "unresolved",
+      "model": {
+        "decision": "distinct",
+        "evidence": [
+          {
+            "id": "001",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "国土交通大臣は、",
+            "span": [
+              0,
+              8
+            ]
+          },
+          {
+            "id": "002",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前条の規定による登録の申請に係る安全統括管理者講習が、",
+            "span": [
+              8,
+              35
+            ]
+          }
+        ],
+        "status": "grounded-hypothesis",
+        "support_overlap": false
+      },
+      "revision": "324AC0000000187_20260401_505AC0000000024",
+      "source_sha256": "1323b55bba970988d6dc3a99595369ad0db31d5b59b02d38d385b2a55ba2bf0e"
+    },
+    "6d200d8d75af68fa919ecb647078ba75cd349c949fd0ab94aad89b7ea2b73820": {
+      "all_unresolved": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "article_xml_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[2]",
+      "fixed_rule": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "fixed-rule"
+      },
+      "label": "unresolved",
+      "model": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "revision": "339M50000800053_20260401_508M60000800014",
+      "source_sha256": "8abcb0d618c19451c6cf13b02539c1f2349a273248fa25fa61aa43186a361aef"
+    },
+    "6e00e7f4d176444afc13a16bb276d6250f44d8b77211a6ee9c441192a685eeb3": {
+      "all_unresolved": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "article_xml_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[13]",
+      "fixed_rule": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "fixed-rule"
+      },
+      "label": "unresolved",
+      "model": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "revision": "337M50000800047_20261001_508M60000800082",
+      "source_sha256": "ecbedbba5769144f5e80da12637eb2347cfaee4430870c928caefb907124526a"
+    },
+    "72b54734ca9d8bc8b2e31adc07d129d182aaf46c680acbcc5ed1cac3d2feda2a": {
+      "all_unresolved": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "abstained"
+      },
+      "article_xml_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[29]",
+      "fixed_rule": {
+        "decision": "unresolved",
+        "evidence": [],
+        "status": "fixed-rule"
+      },
+      "label": "unresolved",
+      "model": {
+        "decision": "distinct",
+        "evidence": [
+          {
+            "id": "008",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[29]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+            "quote": "前条の規定により登録の申請をした者（以下この号及び次項において「登録申請者」という。）が",
+            "span": [
+              0,
+              44
+            ]
+          },
+          {
+            "id": "012",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[29]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+            "quote": "連事業者」という。）に支配されているものとして次のいずれかに該当するものでないこと。",
+            "span": [
+              81,
+              123
+            ]
+          }
+        ],
+        "status": "grounded-hypothesis",
+        "support_overlap": false
+      },
+      "revision": "326M50000800091_20261001_508M60000800082",
+      "source_sha256": "de1860b1ef89976f7b3e60057ee1517d0979bbd8d45890bbf12541f35a765f5d"
+    }
+  },
+  "protocol_sha256": "64b1ce3d2782246f48aa1eb02cecc319793c5eb209cdcd913353d920881fe4ee",
+  "sample_size": 12
+}

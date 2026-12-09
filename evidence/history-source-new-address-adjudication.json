@@ -1,0 +1,4911 @@
+{
+  "baseline": {
+    "reference_occurrences": 35895,
+    "sha256": "ef6feb976854af99ad664c06e5852d15a72bbf0ebcb7ae6696d03c0b046cc5f4",
+    "source_revisions": 1238
+  },
+  "by_host_target": [
+    {
+      "absent_pairs": 3,
+      "host": "325AC0000000226",
+      "target": "322AC0000000185"
+    },
+    {
+      "absent_pairs": 1,
+      "host": "325AC0000000226",
+      "target": "324AC0000000270"
+    },
+    {
+      "absent_pairs": 3,
+      "host": "331CO0000000337",
+      "target": "328AC0000000161"
+    },
+    {
+      "absent_pairs": 2,
+      "host": "331CO0000000337",
+      "target": "337AC0000000066"
+    },
+    {
+      "absent_pairs": 2,
+      "host": "408AC0000000095",
+      "target": "325AC0000000226"
+    },
+    {
+      "absent_pairs": 1,
+      "host": "408AC0000000095",
+      "target": "337AC0000000066"
+    },
+    {
+      "absent_pairs": 4,
+      "host": "414AC0000000154",
+      "target": "325AC0000000226"
+    },
+    {
+      "absent_pairs": 1,
+      "host": "414AC0000000154",
+      "target": "337AC0000000066"
+    },
+    {
+      "absent_pairs": 1,
+      "host": "425AC0000000105",
+      "target": "322AC0000000164"
+    }
+  ],
+  "counts": {
+    "absent_pairs": 18,
+    "affected_occurrences": 15,
+    "dispositions": {
+      "deleted-target-with-express-historic-saving": 3,
+      "enacted-source-and-target-replacement": 4,
+      "present-in-date-selected-target": 11
+    },
+    "distinct_host_target_pairs": 9
+  },
+  "current_legacy_claim_waiver_path": {
+    "delegating_act": {
+      "archive_member": "331AC0000000114_20260525_506AC0000000052/331AC0000000114_20260525_506AC0000000052.xml",
+      "revision": "331AC0000000114_20260525_506AC0000000052",
+      "sha256": "0be7fb7d12f9cec06084e6433f831256de0315459a2173cb86bc656c1bd218ac",
+      "url": "https://laws.e-gov.go.jp/law/331AC0000000114/20260525_506AC0000000052",
+      "waiver_provision": {
+        "address": [
+          "33",
+          "3",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+          },
+          {
+            "kind": "Article",
+            "number": "33",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[10]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[10]/Paragraph[3]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[10]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+            "text": "国が設置する教育施設の授業料に係る債権その他政令で定める国の債権及びこれらに係る延滞金については、弁済金額の合計額が当該債権の金額の全部に相当する金額に達することとなつた場合には、政令で定めるところにより、その時までに付される延滞金の額に相当する金額の全部又は一部を免除することができる。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[10]/Paragraph[3]"
+      }
+    },
+    "interpretation": "The order identifies a class of claims for a possible default-charge waiver under the Act after principal repayment. It does not authorize a new medical copayment.",
+    "order": {
+      "archive_member": "331CO0000000337_20261102_508CO0000000305/331CO0000000337_20261102_508CO0000000305.xml",
+      "legacy_item": {
+        "address": [
+          "34",
+          "1",
+          "4"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+          },
+          {
+            "kind": "Article",
+            "number": "34",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]/Item[4]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+            "text": "未帰還者留守家族等援護法（昭和二十八年法律第百六十一号）第二十条第二項に規定する一部負担金に係る債権"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]/Item[4]"
+      },
+      "qualification": {
+        "address": [
+          "34",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+          },
+          {
+            "kind": "Article",
+            "number": "34",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "法第三十三条第三項に規定する政令で定める国の債権は、次に掲げる債権とする。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]"
+      },
+      "revision": "331CO0000000337_20261102_508CO0000000305",
+      "sha256": "f93798533e1f20a7043b47ca3081dbcb466fb6eaba54cef621f63a2e723abd81",
+      "url": "https://laws.e-gov.go.jp/law/331CO0000000337/20261102_508CO0000000305"
+    }
+  },
+  "historic_copayment_path": {
+    "2018-04-01": {
+      "applicability": "Whether any individual surviving claim can be collected or waived is unverified.",
+      "deleted_range": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[14]",
+        "text": "削除"
+      },
+      "promulgation_and_effective_date": "1960-08-01",
+      "saved_collection": {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "text": "この法律の施行前に行なわれた療養の給付に係る一部負担金の徴収及びこの法律の施行前に行なわれた療養に係る療養費の額の算定については、なお従前の例による。"
+      },
+      "scope": "collection of copayments for medical benefits provided before commencement"
+    },
+    "2023-11-15": {
+      "applicability": "Whether any individual surviving claim can be collected or waived is unverified.",
+      "deleted_range": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[14]",
+        "text": "削除"
+      },
+      "promulgation_and_effective_date": "1960-08-01",
+      "saved_collection": {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "text": "この法律の施行前に行なわれた療養の給付に係る一部負担金の徴収及びこの法律の施行前に行なわれた療養に係る療養費の額の算定については、なお従前の例による。"
+      },
+      "scope": "collection of copayments for medical benefits provided before commencement"
+    }
+  },
+  "limitations": [
+    "The case review checks every absent pair in this exact 1,238-source run. Other unresolved references remain outside this report.",
+    "Date-specific XML and published amendments confirm the tested editions and substitutions. They do not decide legal applicability to a particular assessment, tax offence, service or debt.",
+    "The post-1960 date-selected body has a deleted range in the main provisions and the express saving in its supplementary provisions. The saving establishes a historical legal path without establishing continuing collectibility, entitlement to waiver, interruption or expiration of the limitation period, or the existence of any live claim."
+  ],
+  "pairs": [
+    {
+      "absent_candidate_pairs": 1,
+      "candidate_revisions": [
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "429AC0000000074",
+            "amendment_law_num": "平成二十九年法律第七十四号",
+            "amendment_promulgate_date": "2017-06-23",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年法律第百八十五号",
+            "law_revision_id": "322AC0000000185_20180401_429AC0000000074",
+            "law_title": "農業保険法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 231,
+              "xml_article_elements": 324
+            }
+          },
+          "paths": [],
+          "revision": "322AC0000000185_20180401_429AC0000000074",
+          "sha256": "2e25439e1d650900106da3fd26fd8e1761aefa4f55cb0ba77cda9e9589c37757",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000185_20180401_429AC0000000074?response_format=xml"
+        }
+      ],
+      "legal_applicability": "unverified",
+      "quote": "昭和二十二年法律第百八十五号）第九十八条の二",
+      "reported_address": [
+        "98_2",
+        "",
+        ""
+      ],
+      "selected_source": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "430AC0000000003",
+          "amendment_law_num": "平成三十年法律第三号",
+          "amendment_promulgate_date": "2018-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20180401_430AC0000000003",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 1285,
+            "xml_article_elements": 3547
+          }
+        },
+        "revision": "325AC0000000226_20180401_430AC0000000003",
+        "sha256": "271c352d6350355343e3d1327f545dac68807bb3e21d5c31c8b622688257d418",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2018-04-01&response_format=xml"
+      },
+      "selected_source_address": {
+        "address": [
+          "73_4",
+          "1",
+          "9"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+          },
+          {
+            "kind": "Section",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "73_4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "9",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[20]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[20]/ItemSentence[1]/Sentence[1]",
+            "text": "農業共済組合及び農業共済組合連合会が経営する家畜診療所の用に供する不動産並びにこれらの組合及び連合会が直接農業保険法（昭和二十二年法律第百八十五号）第百三十一条第一項（同法第百七十二条、第百七十四条及び第百八十七条において準用する場合を含む。）の規定による損害の額の認定の用に供する不動産"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[20]"
+      },
+      "selected_target": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429AC0000000074",
+          "amendment_law_num": "平成二十九年法律第七十四号",
+          "amendment_promulgate_date": "2017-06-23",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第百八十五号",
+          "law_revision_id": "322AC0000000185_20180401_429AC0000000074",
+          "law_title": "農業保険法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 231,
+            "xml_article_elements": 324
+          }
+        },
+        "revision": "322AC0000000185_20180401_429AC0000000074",
+        "sha256": "2e25439e1d650900106da3fd26fd8e1761aefa4f55cb0ba77cda9e9589c37757",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000185?asof=2018-04-01&response_format=xml"
+      },
+      "selected_target_address": {
+        "address": [
+          "131",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "131",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[35]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[35]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[35]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "組合等が支払うべき共済金に係る損害の額の認定は、農林水産省令で定める基準に従つてこれをしなければならない。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[35]/Paragraph[1]"
+      },
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "427AC0000000002",
+          "amendment_law_num": "平成二十七年法律第二号",
+          "amendment_promulgate_date": "2015-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20180401_427AC0000000002",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 1346,
+            "xml_article_elements": 3586
+          }
+        },
+        "revision": "325AC0000000226_20180401_427AC0000000002",
+        "sha256": "3b846a3ee1de3f5ff01b710e14cecb1e58884ab93a9d37e7d3c28a1a873b57c8",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20180401_427AC0000000002?response_format=xml"
+      },
+      "source_address": [
+        "73_4",
+        "1",
+        "9"
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[20]/ItemSentence[1]/Sentence[1]",
+      "source_text": "農業共済組合及び農業共済組合連合会が経営する家畜診療所の用に供する不動産並びにこれらの組合及び連合会が直接農業災害補償法（昭和二十二年法律第百八十五号）第九十八条の二（同法第百三十二条第一項において準用する場合を含む。）の規定による損害の額の認定の用に供する不動産",
+      "span": [
+        61,
+        83
+      ],
+      "status": "enacted-source-and-target-replacement"
+    },
+    {
+      "absent_candidate_pairs": 1,
+      "candidate_revisions": [
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "429AC0000000074",
+            "amendment_law_num": "平成二十九年法律第七十四号",
+            "amendment_promulgate_date": "2017-06-23",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年法律第百八十五号",
+            "law_revision_id": "322AC0000000185_20180401_429AC0000000074",
+            "law_title": "農業保険法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 231,
+              "xml_article_elements": 324
+            }
+          },
+          "paths": [],
+          "revision": "322AC0000000185_20180401_429AC0000000074",
+          "sha256": "2e25439e1d650900106da3fd26fd8e1761aefa4f55cb0ba77cda9e9589c37757",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000185_20180401_429AC0000000074?response_format=xml"
+        }
+      ],
+      "legal_applicability": "unverified",
+      "quote": "昭和二十二年法律第百八十五号）第九十八条の二",
+      "reported_address": [
+        "98_2",
+        "",
+        ""
+      ],
+      "selected_source": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "430AC0000000003",
+          "amendment_law_num": "平成三十年法律第三号",
+          "amendment_promulgate_date": "2018-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20180401_430AC0000000003",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 1285,
+            "xml_article_elements": 3547
+          }
+        },
+        "revision": "325AC0000000226_20180401_430AC0000000003",
+        "sha256": "271c352d6350355343e3d1327f545dac68807bb3e21d5c31c8b622688257d418",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2018-04-01&response_format=xml"
+      },
+      "selected_source_address": {
+        "address": [
+          "73_4",
+          "1",
+          "9"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+          },
+          {
+            "kind": "Section",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "73_4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "9",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[20]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[20]/ItemSentence[1]/Sentence[1]",
+            "text": "農業共済組合及び農業共済組合連合会が経営する家畜診療所の用に供する不動産並びにこれらの組合及び連合会が直接農業保険法（昭和二十二年法律第百八十五号）第百三十一条第一項（同法第百七十二条、第百七十四条及び第百八十七条において準用する場合を含む。）の規定による損害の額の認定の用に供する不動産"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[20]"
+      },
+      "selected_target": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429AC0000000074",
+          "amendment_law_num": "平成二十九年法律第七十四号",
+          "amendment_promulgate_date": "2017-06-23",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第百八十五号",
+          "law_revision_id": "322AC0000000185_20180401_429AC0000000074",
+          "law_title": "農業保険法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 231,
+            "xml_article_elements": 324
+          }
+        },
+        "revision": "322AC0000000185_20180401_429AC0000000074",
+        "sha256": "2e25439e1d650900106da3fd26fd8e1761aefa4f55cb0ba77cda9e9589c37757",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000185?asof=2018-04-01&response_format=xml"
+      },
+      "selected_target_address": {
+        "address": [
+          "131",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "131",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[35]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[35]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[35]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "組合等が支払うべき共済金に係る損害の額の認定は、農林水産省令で定める基準に従つてこれをしなければならない。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[35]/Paragraph[1]"
+      },
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "428AC0000000013",
+          "amendment_law_num": "平成二十八年法律第十三号",
+          "amendment_promulgate_date": "2016-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20180401_428AC0000000013",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 1346,
+            "xml_article_elements": 3586
+          }
+        },
+        "revision": "325AC0000000226_20180401_428AC0000000013",
+        "sha256": "47849208c1dfe0e4e675e0248cda357721541dcb68e3ca61eab90c1551424c5f",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20180401_428AC0000000013?response_format=xml"
+      },
+      "source_address": [
+        "73_4",
+        "1",
+        "9"
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[20]/ItemSentence[1]/Sentence[1]",
+      "source_text": "農業共済組合及び農業共済組合連合会が経営する家畜診療所の用に供する不動産並びにこれらの組合及び連合会が直接農業災害補償法（昭和二十二年法律第百八十五号）第九十八条の二（同法第百三十二条第一項において準用する場合を含む。）の規定による損害の額の認定の用に供する不動産",
+      "span": [
+        61,
+        83
+      ],
+      "status": "enacted-source-and-target-replacement"
+    },
+    {
+      "absent_candidate_pairs": 1,
+      "candidate_revisions": [
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "429AC0000000074",
+            "amendment_law_num": "平成二十九年法律第七十四号",
+            "amendment_promulgate_date": "2017-06-23",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年法律第百八十五号",
+            "law_revision_id": "322AC0000000185_20180401_429AC0000000074",
+            "law_title": "農業保険法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 231,
+              "xml_article_elements": 324
+            }
+          },
+          "paths": [],
+          "revision": "322AC0000000185_20180401_429AC0000000074",
+          "sha256": "2e25439e1d650900106da3fd26fd8e1761aefa4f55cb0ba77cda9e9589c37757",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000185_20180401_429AC0000000074?response_format=xml"
+        }
+      ],
+      "legal_applicability": "unverified",
+      "quote": "昭和二十二年法律第百八十五号）第九十八条の二",
+      "reported_address": [
+        "98_2",
+        "",
+        ""
+      ],
+      "selected_source": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "430AC0000000003",
+          "amendment_law_num": "平成三十年法律第三号",
+          "amendment_promulgate_date": "2018-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20180401_430AC0000000003",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 1285,
+            "xml_article_elements": 3547
+          }
+        },
+        "revision": "325AC0000000226_20180401_430AC0000000003",
+        "sha256": "271c352d6350355343e3d1327f545dac68807bb3e21d5c31c8b622688257d418",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2018-04-01&response_format=xml"
+      },
+      "selected_source_address": {
+        "address": [
+          "73_4",
+          "1",
+          "9"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+          },
+          {
+            "kind": "Section",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "73_4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "9",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[20]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[20]/ItemSentence[1]/Sentence[1]",
+            "text": "農業共済組合及び農業共済組合連合会が経営する家畜診療所の用に供する不動産並びにこれらの組合及び連合会が直接農業保険法（昭和二十二年法律第百八十五号）第百三十一条第一項（同法第百七十二条、第百七十四条及び第百八十七条において準用する場合を含む。）の規定による損害の額の認定の用に供する不動産"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[20]"
+      },
+      "selected_target": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429AC0000000074",
+          "amendment_law_num": "平成二十九年法律第七十四号",
+          "amendment_promulgate_date": "2017-06-23",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第百八十五号",
+          "law_revision_id": "322AC0000000185_20180401_429AC0000000074",
+          "law_title": "農業保険法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 231,
+            "xml_article_elements": 324
+          }
+        },
+        "revision": "322AC0000000185_20180401_429AC0000000074",
+        "sha256": "2e25439e1d650900106da3fd26fd8e1761aefa4f55cb0ba77cda9e9589c37757",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000185?asof=2018-04-01&response_format=xml"
+      },
+      "selected_target_address": {
+        "address": [
+          "131",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "131",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[35]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[35]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[35]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "組合等が支払うべき共済金に係る損害の額の認定は、農林水産省令で定める基準に従つてこれをしなければならない。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[35]/Paragraph[1]"
+      },
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429AC0000000002",
+          "amendment_law_num": "平成二十九年法律第二号",
+          "amendment_promulgate_date": "2017-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20180401_429AC0000000002",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 1287,
+            "xml_article_elements": 3532
+          }
+        },
+        "revision": "325AC0000000226_20180401_429AC0000000002",
+        "sha256": "5889e9cce3430c475eded65cc67147fa4a2624a96a3f82847df118e4bbc6e113",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20180401_429AC0000000002?response_format=xml"
+      },
+      "source_address": [
+        "73_4",
+        "1",
+        "9"
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[20]/ItemSentence[1]/Sentence[1]",
+      "source_text": "農業共済組合及び農業共済組合連合会が経営する家畜診療所の用に供する不動産並びにこれらの組合及び連合会が直接農業災害補償法（昭和二十二年法律第百八十五号）第九十八条の二（同法第百三十二条第一項において準用する場合を含む。）の規定による損害の額の認定の用に供する不動産",
+      "span": [
+        61,
+        83
+      ],
+      "status": "enacted-source-and-target-replacement"
+    },
+    {
+      "absent_candidate_pairs": 1,
+      "candidate_revisions": [
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2025-04-01",
+            "amendment_law_id": "505AC0000000021",
+            "amendment_law_num": "令和五年法律第二十一号",
+            "amendment_promulgate_date": "2023-05-08",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十四年法律第二百七十号",
+            "law_revision_id": "324AC0000000270_20250401_505AC0000000021",
+            "law_title": "私立学校法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 164,
+              "xml_article_elements": 241
+            }
+          },
+          "paths": [],
+          "revision": "324AC0000000270_20250401_505AC0000000021",
+          "sha256": "13bcde61d9dd13c53bfaa6c77315fbb8e7efc63f0cd3e2697b7e66c3137b2045",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/324AC0000000270_20250401_505AC0000000021?response_format=xml"
+        }
+      ],
+      "legal_applicability": "unverified",
+      "quote": "昭和二十四年法律第二百七十号）第六十四条第四項",
+      "reported_address": [
+        "64",
+        "4",
+        ""
+      ],
+      "selected_source": {
+        "date": "2025-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2025-04-01",
+          "amendment_law_id": "507AC0000000007",
+          "amendment_law_num": "令和七年法律第七号",
+          "amendment_promulgate_date": "2025-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20250401_507AC0000000007",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 1398,
+            "xml_article_elements": 3970
+          }
+        },
+        "revision": "325AC0000000226_20250401_507AC0000000007",
+        "sha256": "9236d6e8289a48a10715a6aacade8cfff8b51423a455f7058139dc5133b19888",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?response_format=xml&asof=2025-04-01"
+      },
+      "selected_source_address": {
+        "address": [
+          "25",
+          "1",
+          "2"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "25",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[1]/Article[8]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[1]/Article[8]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[1]/Article[8]/Paragraph[1]/Item[2]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[1]/Article[8]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+            "text": "日本赤十字社、社会福祉法人、更生保護法人、宗教法人、学校法人、私立学校法（昭和二十四年法律第二百七十号）第百五十二条第五項の法人、労働組合法（昭和二十四年法律第百七十四号）による労働組合、職員団体等に対する法人格の付与に関する法律（昭和五十三年法律第八十号）第二条第五項に規定する法人である職員団体等、漁船保険組合、漁業信用基金協会、漁業共済組合及び漁業共済組合連合会、信用保証協会、農業共済組合及び農業共済組合連合会、農業協同組合連合会（医療法（昭和二十三年法律第二百五号）第三十一条に規定する公的医療機関に該当する病院又は診療所を設置するもので政令で定めるものに限る。）、中小企業団体中央会、国民健康保険組合及び国民健康保険団体連合会、全国健康保険協会、健康保険組合及び健康保険組合連合会、国家公務員共済組合及び国家公務員共済組合連合会、地方公務員共済組合、全国市町村職員共済組合連合会、地方公務員共済組合連合会、日本私立学校振興・共済事業団、公益社団法人又は公益財団法人で博物館法（昭和二十六年法律第二百八十五号）第二条第一項の博物館を設置することを主たる目的とするもの又は学術の研究を目的とするもの並びに政党交付金の交付を受ける政党等に対する法人格の付与に関する法律第七条の二第一項に規定する法人である政党等"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[1]/Article[8]/Paragraph[1]/Item[2]"
+      },
+      "selected_target": {
+        "date": "2025-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2025-04-01",
+          "amendment_law_id": "505AC0000000021",
+          "amendment_law_num": "令和五年法律第二十一号",
+          "amendment_promulgate_date": "2023-05-08",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十四年法律第二百七十号",
+          "law_revision_id": "324AC0000000270_20250401_505AC0000000021",
+          "law_title": "私立学校法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 164,
+            "xml_article_elements": 241
+          }
+        },
+        "revision": "324AC0000000270_20250401_505AC0000000021",
+        "sha256": "13bcde61d9dd13c53bfaa6c77315fbb8e7efc63f0cd3e2697b7e66c3137b2045",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/324AC0000000270?asof=2025-04-01&response_format=xml"
+      },
+      "selected_target_address": {
+        "address": [
+          "152",
+          "5",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]"
+          },
+          {
+            "kind": "Article",
+            "number": "152",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[1]/Paragraph[5]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[1]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+            "text": "専修学校又は各種学校を設置しようとする者は、専修学校又は各種学校の設置のみを目的とする法人を設立することができる。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[1]/Paragraph[5]"
+      },
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2025-04-01",
+          "amendment_law_id": "505AC0000000047",
+          "amendment_law_num": "令和五年法律第四十七号",
+          "amendment_promulgate_date": "2023-06-07",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20250401_505AC0000000047",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 1398,
+            "xml_article_elements": 3951
+          }
+        },
+        "revision": "325AC0000000226_20250401_505AC0000000047",
+        "sha256": "563f699e11f2050bcb408d15c1ed930512f00328afccff3291c689a3f2b00d77",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20250401_505AC0000000047?response_format=xml"
+      },
+      "source_address": [
+        "25",
+        "1",
+        "2"
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[1]/Article[8]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+      "source_text": "日本赤十字社、社会福祉法人、更生保護法人、宗教法人、学校法人、私立学校法（昭和二十四年法律第二百七十号）第六十四条第四項の法人、労働組合法（昭和二十四年法律第百七十四号）による労働組合、職員団体等に対する法人格の付与に関する法律（昭和五十三年法律第八十号）第二条第五項に規定する法人である職員団体等、漁船保険組合、漁業信用基金協会、漁業共済組合及び漁業共済組合連合会、信用保証協会、農業共済組合及び農業共済組合連合会、農業協同組合連合会（医療法（昭和二十三年法律第二百五号）第三十一条に規定する公的医療機関に該当する病院又は診療所を設置するもので政令で定めるものに限る。）、中小企業団体中央会、国民健康保険組合及び国民健康保険団体連合会、全国健康保険協会、健康保険組合及び健康保険組合連合会、国家公務員共済組合及び国家公務員共済組合連合会、地方公務員共済組合、全国市町村職員共済組合連合会、地方公務員共済組合連合会、日本私立学校振興・共済事業団、公益社団法人又は公益財団法人で博物館法（昭和二十六年法律第二百八十五号）第二条第一項の博物館を設置することを主たる目的とするもの又は学術の研究を目的とするもの並びに政党交付金の交付を受ける政党等に対する法人格の付与に関する法律第七条の二第一項に規定する法人である政党等",
+      "span": [
+        37,
+        60
+      ],
+      "status": "enacted-source-and-target-replacement"
+    },
+    {
+      "absent_candidate_pairs": 1,
+      "candidate_revisions": [
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "427AC0000000009",
+            "amendment_law_num": "平成二十七年法律第九号",
+            "amendment_promulgate_date": "2015-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十七年法律第六十六号",
+            "law_revision_id": "337AC0000000066_20180401_427AC0000000009",
+            "law_title": "国税通則法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 160,
+              "xml_article_elements": 335
+            }
+          },
+          "paths": [],
+          "revision": "337AC0000000066_20180401_427AC0000000009",
+          "sha256": "4be5d466411d9a93e029a657159a8e274ef38adae59c1b8bd2811ced4136df7d",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066_20180401_427AC0000000009?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "429AC0000000004",
+            "amendment_law_num": "平成二十九年法律第四号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十七年法律第六十六号",
+            "law_revision_id": "337AC0000000066_20180401_429AC0000000004",
+            "law_title": "国税通則法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 191,
+              "xml_article_elements": 366
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+          ],
+          "revision": "337AC0000000066_20180401_429AC0000000004",
+          "sha256": "a3a61965fdddeb0101f10553f9b884d2eee093175a62649076006bf60eca4b9a",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066_20180401_429AC0000000004?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "430AC0000000007",
+            "amendment_law_num": "平成三十年法律第七号",
+            "amendment_promulgate_date": "2018-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十七年法律第六十六号",
+            "law_revision_id": "337AC0000000066_20180401_430AC0000000007",
+            "law_title": "国税通則法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 191,
+              "xml_article_elements": 370
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+          ],
+          "revision": "337AC0000000066_20180401_430AC0000000007",
+          "sha256": "357686122ec317d3bd4e1eaaa9d73829a20f26026defd36468418e5aeb26d22c",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066_20180401_430AC0000000007?response_format=xml"
+        }
+      ],
+      "legal_applicability": "unverified",
+      "quote": "昭和三十七年法律第六十六号）第百五十七条第一項",
+      "reported_address": [
+        "157",
+        "1",
+        ""
+      ],
+      "selected_source": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "430CO0000000054",
+          "amendment_law_num": "平成三十年政令第五十四号",
+          "amendment_promulgate_date": "2018-03-22",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十一年政令第三百三十七号",
+          "law_revision_id": "331CO0000000337_20180401_430CO0000000054",
+          "law_title": "国の債権の管理等に関する法律施行令",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 43,
+            "xml_article_elements": 73
+          }
+        },
+        "revision": "331CO0000000337_20180401_430CO0000000054",
+        "sha256": "dbebb1961ce9929abd1d5f38e63cfaabbb28e9095da178410583e70b12b7092d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/331CO0000000337?response_format=xml&asof=2018-04-01"
+      },
+      "selected_source_address": {
+        "address": [
+          "3",
+          "1",
+          "2"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[2]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+            "text": "国税通則法（昭和三十七年法律第六十六号）第百五十七条第一項又は関税法（昭和二十九年法律第六十一号）第百四十六条第一項（とん税法（昭和三十二年法律第三十七号）第十四条及び特別とん税法（昭和三十二年法律第三十八号）第十二条において準用する場合を含む。）の規定による通告処分に基づき納付する金額に係る徴収金"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[2]"
+      },
+      "selected_target": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "430AC0000000007",
+          "amendment_law_num": "平成三十年法律第七号",
+          "amendment_promulgate_date": "2018-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十七年法律第六十六号",
+          "law_revision_id": "337AC0000000066_20180401_430AC0000000007",
+          "law_title": "国税通則法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 191,
+            "xml_article_elements": 370
+          }
+        },
+        "revision": "337AC0000000066_20180401_430AC0000000007",
+        "sha256": "357686122ec317d3bd4e1eaaa9d73829a20f26026defd36468418e5aeb26d22c",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2018-04-01&response_format=xml"
+      },
+      "selected_target_address": {
+        "address": [
+          "157",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "11",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]"
+          },
+          {
+            "kind": "Section",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]"
+          },
+          {
+            "kind": "Article",
+            "number": "157",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "国税局長又は税務署長は、間接国税に関する犯則事件の調査により犯則の心証を得たときは、その理由を明示し、罰金に相当する金額、没収に該当する物件、追徴金に相当する金額並びに書類の送達並びに差押物件又は記録命令付差押物件の運搬及び保管に要した費用を指定の場所に納付すべき旨を書面により通告しなければならない。"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+            "text": "この場合において、没収に該当する物件については、納付の申出のみをすべき旨を通告することができる。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+      },
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429CO0000000127",
+          "amendment_law_num": "平成二十九年政令第百二十七号",
+          "amendment_promulgate_date": "2017-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十一年政令第三百三十七号",
+          "law_revision_id": "331CO0000000337_20180401_429CO0000000127",
+          "law_title": "国の債権の管理等に関する法律施行令",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 43,
+            "xml_article_elements": 73
+          }
+        },
+        "revision": "331CO0000000337_20180401_429CO0000000127",
+        "sha256": "dc54f59f8ed427d3b49e26039b7bf073c39e32f326e6cebfd1fd9fa5c69c549d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/331CO0000000337_20180401_429CO0000000127?response_format=xml"
+      },
+      "source_address": [
+        "3",
+        "1",
+        "2"
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+      "source_text": "国税通則法（昭和三十七年法律第六十六号）第百五十七条第一項又は関税法（昭和二十九年法律第六十一号）第百四十六条第一項（とん税法（昭和三十二年法律第三十七号）第十四条及び特別とん税法（昭和三十二年法律第三十八号）第十二条において準用する場合を含む。）の規定による通告処分に基づき納付する金額に係る徴収金",
+      "span": [
+        6,
+        29
+      ],
+      "status": "present-in-date-selected-target"
+    },
+    {
+      "absent_candidate_pairs": 1,
+      "candidate_revisions": [
+        {
+          "archive_member": "328AC0000000161_20010106_411AC0000000160/328AC0000000161_20010106_411AC0000000160.xml",
+          "paths": [],
+          "revision": "328AC0000000161_20010106_411AC0000000160",
+          "sha256": "2517365ec944ace75c06c06dfbf27eb062008e7f8630fc9a3a7b32489adaf639",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/law/328AC0000000161/20010106_411AC0000000160"
+        }
+      ],
+      "legal_applicability": "unverified",
+      "quote": "昭和二十八年法律第百六十一号）第二十条第二項",
+      "reported_address": [
+        "20",
+        "2",
+        ""
+      ],
+      "selected_source": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "430CO0000000054",
+          "amendment_law_num": "平成三十年政令第五十四号",
+          "amendment_promulgate_date": "2018-03-22",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十一年政令第三百三十七号",
+          "law_revision_id": "331CO0000000337_20180401_430CO0000000054",
+          "law_title": "国の債権の管理等に関する法律施行令",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 43,
+            "xml_article_elements": 73
+          }
+        },
+        "revision": "331CO0000000337_20180401_430CO0000000054",
+        "sha256": "dbebb1961ce9929abd1d5f38e63cfaabbb28e9095da178410583e70b12b7092d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/331CO0000000337?response_format=xml&asof=2018-04-01"
+      },
+      "selected_source_address": {
+        "address": [
+          "34",
+          "1",
+          "4"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+          },
+          {
+            "kind": "Article",
+            "number": "34",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]/Item[4]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+            "text": "未帰還者留守家族等援護法（昭和二十八年法律第百六十一号）第二十条第二項に規定する一部負担金に係る債権"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]/Item[4]"
+      },
+      "selected_target": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2001-01-06",
+          "amendment_law_id": "411AC0000000160",
+          "amendment_law_num": "平成十一年法律第百六十号",
+          "amendment_promulgate_date": "1999-12-22",
+          "current_revision_status": "CurrentEnforced",
+          "law_number": "昭和二十八年法律第百六十一号",
+          "law_revision_id": "328AC0000000161_20010106_411AC0000000160",
+          "law_title": "未帰還者留守家族等援護法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 31,
+            "xml_article_elements": 69
+          }
+        },
+        "revision": "328AC0000000161_20010106_411AC0000000160",
+        "sha256": "05577cef1049c9f5c3294250bf5cef2e4786905b8c45eb0998dbb8220412444d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/328AC0000000161?asof=2018-04-01&response_format=xml"
+      },
+      "selected_target_address": null,
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429CO0000000127",
+          "amendment_law_num": "平成二十九年政令第百二十七号",
+          "amendment_promulgate_date": "2017-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十一年政令第三百三十七号",
+          "law_revision_id": "331CO0000000337_20180401_429CO0000000127",
+          "law_title": "国の債権の管理等に関する法律施行令",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 43,
+            "xml_article_elements": 73
+          }
+        },
+        "revision": "331CO0000000337_20180401_429CO0000000127",
+        "sha256": "dc54f59f8ed427d3b49e26039b7bf073c39e32f326e6cebfd1fd9fa5c69c549d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/331CO0000000337_20180401_429CO0000000127?response_format=xml"
+      },
+      "source_address": [
+        "34",
+        "1",
+        "4"
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "source_text": "未帰還者留守家族等援護法（昭和二十八年法律第百六十一号）第二十条第二項に規定する一部負担金に係る債権",
+      "span": [
+        13,
+        35
+      ],
+      "status": "deleted-target-with-express-historic-saving"
+    },
+    {
+      "absent_candidate_pairs": 1,
+      "candidate_revisions": [
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "427AC0000000009",
+            "amendment_law_num": "平成二十七年法律第九号",
+            "amendment_promulgate_date": "2015-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十七年法律第六十六号",
+            "law_revision_id": "337AC0000000066_20180401_427AC0000000009",
+            "law_title": "国税通則法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 160,
+              "xml_article_elements": 335
+            }
+          },
+          "paths": [],
+          "revision": "337AC0000000066_20180401_427AC0000000009",
+          "sha256": "4be5d466411d9a93e029a657159a8e274ef38adae59c1b8bd2811ced4136df7d",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066_20180401_427AC0000000009?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "429AC0000000004",
+            "amendment_law_num": "平成二十九年法律第四号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十七年法律第六十六号",
+            "law_revision_id": "337AC0000000066_20180401_429AC0000000004",
+            "law_title": "国税通則法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 191,
+              "xml_article_elements": 366
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+          ],
+          "revision": "337AC0000000066_20180401_429AC0000000004",
+          "sha256": "a3a61965fdddeb0101f10553f9b884d2eee093175a62649076006bf60eca4b9a",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066_20180401_429AC0000000004?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "430AC0000000007",
+            "amendment_law_num": "平成三十年法律第七号",
+            "amendment_promulgate_date": "2018-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十七年法律第六十六号",
+            "law_revision_id": "337AC0000000066_20180401_430AC0000000007",
+            "law_title": "国税通則法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 191,
+              "xml_article_elements": 370
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+          ],
+          "revision": "337AC0000000066_20180401_430AC0000000007",
+          "sha256": "357686122ec317d3bd4e1eaaa9d73829a20f26026defd36468418e5aeb26d22c",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066_20180401_430AC0000000007?response_format=xml"
+        }
+      ],
+      "legal_applicability": "unverified",
+      "quote": "昭和三十七年法律第六十六号）第百五十七条第一項",
+      "reported_address": [
+        "157",
+        "1",
+        ""
+      ],
+      "selected_source": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "430CO0000000054",
+          "amendment_law_num": "平成三十年政令第五十四号",
+          "amendment_promulgate_date": "2018-03-22",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十一年政令第三百三十七号",
+          "law_revision_id": "331CO0000000337_20180401_430CO0000000054",
+          "law_title": "国の債権の管理等に関する法律施行令",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 43,
+            "xml_article_elements": 73
+          }
+        },
+        "revision": "331CO0000000337_20180401_430CO0000000054",
+        "sha256": "dbebb1961ce9929abd1d5f38e63cfaabbb28e9095da178410583e70b12b7092d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/331CO0000000337?response_format=xml&asof=2018-04-01"
+      },
+      "selected_source_address": {
+        "address": [
+          "3",
+          "1",
+          "2"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[2]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+            "text": "国税通則法（昭和三十七年法律第六十六号）第百五十七条第一項又は関税法（昭和二十九年法律第六十一号）第百四十六条第一項（とん税法（昭和三十二年法律第三十七号）第十四条及び特別とん税法（昭和三十二年法律第三十八号）第十二条において準用する場合を含む。）の規定による通告処分に基づき納付する金額に係る徴収金"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[2]"
+      },
+      "selected_target": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "430AC0000000007",
+          "amendment_law_num": "平成三十年法律第七号",
+          "amendment_promulgate_date": "2018-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十七年法律第六十六号",
+          "law_revision_id": "337AC0000000066_20180401_430AC0000000007",
+          "law_title": "国税通則法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 191,
+            "xml_article_elements": 370
+          }
+        },
+        "revision": "337AC0000000066_20180401_430AC0000000007",
+        "sha256": "357686122ec317d3bd4e1eaaa9d73829a20f26026defd36468418e5aeb26d22c",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2018-04-01&response_format=xml"
+      },
+      "selected_target_address": {
+        "address": [
+          "157",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "11",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]"
+          },
+          {
+            "kind": "Section",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]"
+          },
+          {
+            "kind": "Article",
+            "number": "157",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "国税局長又は税務署長は、間接国税に関する犯則事件の調査により犯則の心証を得たときは、その理由を明示し、罰金に相当する金額、没収に該当する物件、追徴金に相当する金額並びに書類の送達並びに差押物件又は記録命令付差押物件の運搬及び保管に要した費用を指定の場所に納付すべき旨を書面により通告しなければならない。"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+            "text": "この場合において、没収に該当する物件については、納付の申出のみをすべき旨を通告することができる。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+      },
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "430CO0000000054",
+          "amendment_law_num": "平成三十年政令第五十四号",
+          "amendment_promulgate_date": "2018-03-22",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十一年政令第三百三十七号",
+          "law_revision_id": "331CO0000000337_20180401_430CO0000000054",
+          "law_title": "国の債権の管理等に関する法律施行令",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 43,
+            "xml_article_elements": 73
+          }
+        },
+        "revision": "331CO0000000337_20180401_430CO0000000054",
+        "sha256": "dbebb1961ce9929abd1d5f38e63cfaabbb28e9095da178410583e70b12b7092d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/331CO0000000337_20180401_430CO0000000054?response_format=xml"
+      },
+      "source_address": [
+        "3",
+        "1",
+        "2"
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+      "source_text": "国税通則法（昭和三十七年法律第六十六号）第百五十七条第一項又は関税法（昭和二十九年法律第六十一号）第百四十六条第一項（とん税法（昭和三十二年法律第三十七号）第十四条及び特別とん税法（昭和三十二年法律第三十八号）第十二条において準用する場合を含む。）の規定による通告処分に基づき納付する金額に係る徴収金",
+      "span": [
+        6,
+        29
+      ],
+      "status": "present-in-date-selected-target"
+    },
+    {
+      "absent_candidate_pairs": 1,
+      "candidate_revisions": [
+        {
+          "archive_member": "328AC0000000161_20010106_411AC0000000160/328AC0000000161_20010106_411AC0000000160.xml",
+          "paths": [],
+          "revision": "328AC0000000161_20010106_411AC0000000160",
+          "sha256": "2517365ec944ace75c06c06dfbf27eb062008e7f8630fc9a3a7b32489adaf639",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/law/328AC0000000161/20010106_411AC0000000160"
+        }
+      ],
+      "legal_applicability": "unverified",
+      "quote": "昭和二十八年法律第百六十一号）第二十条第二項",
+      "reported_address": [
+        "20",
+        "2",
+        ""
+      ],
+      "selected_source": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "430CO0000000054",
+          "amendment_law_num": "平成三十年政令第五十四号",
+          "amendment_promulgate_date": "2018-03-22",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十一年政令第三百三十七号",
+          "law_revision_id": "331CO0000000337_20180401_430CO0000000054",
+          "law_title": "国の債権の管理等に関する法律施行令",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 43,
+            "xml_article_elements": 73
+          }
+        },
+        "revision": "331CO0000000337_20180401_430CO0000000054",
+        "sha256": "dbebb1961ce9929abd1d5f38e63cfaabbb28e9095da178410583e70b12b7092d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/331CO0000000337?response_format=xml&asof=2018-04-01"
+      },
+      "selected_source_address": {
+        "address": [
+          "34",
+          "1",
+          "4"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+          },
+          {
+            "kind": "Article",
+            "number": "34",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]/Item[4]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+            "text": "未帰還者留守家族等援護法（昭和二十八年法律第百六十一号）第二十条第二項に規定する一部負担金に係る債権"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]/Item[4]"
+      },
+      "selected_target": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2001-01-06",
+          "amendment_law_id": "411AC0000000160",
+          "amendment_law_num": "平成十一年法律第百六十号",
+          "amendment_promulgate_date": "1999-12-22",
+          "current_revision_status": "CurrentEnforced",
+          "law_number": "昭和二十八年法律第百六十一号",
+          "law_revision_id": "328AC0000000161_20010106_411AC0000000160",
+          "law_title": "未帰還者留守家族等援護法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 31,
+            "xml_article_elements": 69
+          }
+        },
+        "revision": "328AC0000000161_20010106_411AC0000000160",
+        "sha256": "05577cef1049c9f5c3294250bf5cef2e4786905b8c45eb0998dbb8220412444d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/328AC0000000161?asof=2018-04-01&response_format=xml"
+      },
+      "selected_target_address": null,
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "430CO0000000054",
+          "amendment_law_num": "平成三十年政令第五十四号",
+          "amendment_promulgate_date": "2018-03-22",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十一年政令第三百三十七号",
+          "law_revision_id": "331CO0000000337_20180401_430CO0000000054",
+          "law_title": "国の債権の管理等に関する法律施行令",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 43,
+            "xml_article_elements": 73
+          }
+        },
+        "revision": "331CO0000000337_20180401_430CO0000000054",
+        "sha256": "dbebb1961ce9929abd1d5f38e63cfaabbb28e9095da178410583e70b12b7092d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/331CO0000000337_20180401_430CO0000000054?response_format=xml"
+      },
+      "source_address": [
+        "34",
+        "1",
+        "4"
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "source_text": "未帰還者留守家族等援護法（昭和二十八年法律第百六十一号）第二十条第二項に規定する一部負担金に係る債権",
+      "span": [
+        13,
+        35
+      ],
+      "status": "deleted-target-with-express-historic-saving"
+    },
+    {
+      "absent_candidate_pairs": 1,
+      "candidate_revisions": [
+        {
+          "archive_member": "328AC0000000161_20010106_411AC0000000160/328AC0000000161_20010106_411AC0000000160.xml",
+          "paths": [],
+          "revision": "328AC0000000161_20010106_411AC0000000160",
+          "sha256": "2517365ec944ace75c06c06dfbf27eb062008e7f8630fc9a3a7b32489adaf639",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/law/328AC0000000161/20010106_411AC0000000160"
+        }
+      ],
+      "legal_applicability": "unverified",
+      "quote": "昭和二十八年法律第百六十一号）第二十条第二項",
+      "reported_address": [
+        "20",
+        "2",
+        ""
+      ],
+      "selected_source": {
+        "date": "2023-11-15",
+        "metadata": {
+          "amendment_enforcement_date": "2023-11-15",
+          "amendment_law_id": "505CO0000000323",
+          "amendment_law_num": "令和五年政令第三百二十三号",
+          "amendment_promulgate_date": "2023-11-10",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十一年政令第三百三十七号",
+          "law_revision_id": "331CO0000000337_20231115_505CO0000000323",
+          "law_title": "国の債権の管理等に関する法律施行令",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 43,
+            "xml_article_elements": 73
+          }
+        },
+        "revision": "331CO0000000337_20231115_505CO0000000323",
+        "sha256": "9b1671a47d4eb74509e026d3c738e9c5d6730097a0930c3d15ae2345145b46df",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/331CO0000000337?response_format=xml&asof=2023-11-15"
+      },
+      "selected_source_address": {
+        "address": [
+          "34",
+          "1",
+          "4"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+          },
+          {
+            "kind": "Article",
+            "number": "34",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]/Item[4]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+            "text": "未帰還者留守家族等援護法（昭和二十八年法律第百六十一号）第二十条第二項に規定する一部負担金に係る債権"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]/Item[4]"
+      },
+      "selected_target": {
+        "date": "2023-11-15",
+        "metadata": {
+          "amendment_enforcement_date": "2001-01-06",
+          "amendment_law_id": "411AC0000000160",
+          "amendment_law_num": "平成十一年法律第百六十号",
+          "amendment_promulgate_date": "1999-12-22",
+          "current_revision_status": "CurrentEnforced",
+          "law_number": "昭和二十八年法律第百六十一号",
+          "law_revision_id": "328AC0000000161_20010106_411AC0000000160",
+          "law_title": "未帰還者留守家族等援護法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 31,
+            "xml_article_elements": 69
+          }
+        },
+        "revision": "328AC0000000161_20010106_411AC0000000160",
+        "sha256": "05577cef1049c9f5c3294250bf5cef2e4786905b8c45eb0998dbb8220412444d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/328AC0000000161?asof=2023-11-15&response_format=xml"
+      },
+      "selected_target_address": null,
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2023-11-15",
+          "amendment_law_id": "505CO0000000323",
+          "amendment_law_num": "令和五年政令第三百二十三号",
+          "amendment_promulgate_date": "2023-11-10",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十一年政令第三百三十七号",
+          "law_revision_id": "331CO0000000337_20231115_505CO0000000323",
+          "law_title": "国の債権の管理等に関する法律施行令",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 43,
+            "xml_article_elements": 73
+          }
+        },
+        "revision": "331CO0000000337_20231115_505CO0000000323",
+        "sha256": "9b1671a47d4eb74509e026d3c738e9c5d6730097a0930c3d15ae2345145b46df",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/331CO0000000337_20231115_505CO0000000323?response_format=xml"
+      },
+      "source_address": [
+        "34",
+        "1",
+        "4"
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[11]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "source_text": "未帰還者留守家族等援護法（昭和二十八年法律第百六十一号）第二十条第二項に規定する一部負担金に係る債権",
+      "span": [
+        13,
+        35
+      ],
+      "status": "deleted-target-with-express-historic-saving"
+    },
+    {
+      "absent_candidate_pairs": 1,
+      "candidate_revisions": [
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "427AC0000000009",
+            "amendment_law_num": "平成二十七年法律第九号",
+            "amendment_promulgate_date": "2015-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十七年法律第六十六号",
+            "law_revision_id": "337AC0000000066_20180401_427AC0000000009",
+            "law_title": "国税通則法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 160,
+              "xml_article_elements": 335
+            }
+          },
+          "paths": [],
+          "revision": "337AC0000000066_20180401_427AC0000000009",
+          "sha256": "4be5d466411d9a93e029a657159a8e274ef38adae59c1b8bd2811ced4136df7d",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066_20180401_427AC0000000009?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "429AC0000000004",
+            "amendment_law_num": "平成二十九年法律第四号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十七年法律第六十六号",
+            "law_revision_id": "337AC0000000066_20180401_429AC0000000004",
+            "law_title": "国税通則法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 191,
+              "xml_article_elements": 366
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+          ],
+          "revision": "337AC0000000066_20180401_429AC0000000004",
+          "sha256": "a3a61965fdddeb0101f10553f9b884d2eee093175a62649076006bf60eca4b9a",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066_20180401_429AC0000000004?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "430AC0000000007",
+            "amendment_law_num": "平成三十年法律第七号",
+            "amendment_promulgate_date": "2018-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十七年法律第六十六号",
+            "law_revision_id": "337AC0000000066_20180401_430AC0000000007",
+            "law_title": "国税通則法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 191,
+              "xml_article_elements": 370
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+          ],
+          "revision": "337AC0000000066_20180401_430AC0000000007",
+          "sha256": "357686122ec317d3bd4e1eaaa9d73829a20f26026defd36468418e5aeb26d22c",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066_20180401_430AC0000000007?response_format=xml"
+        }
+      ],
+      "legal_applicability": "unverified",
+      "quote": "昭和三十七年法律第六十六号）第百五十七条第一項",
+      "reported_address": [
+        "157",
+        "1",
+        ""
+      ],
+      "selected_source": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429AC0000000004",
+          "amendment_law_num": "平成二十九年法律第四号",
+          "amendment_promulgate_date": "2017-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成八年法律第九十五号",
+          "law_revision_id": "408AC0000000095_20180401_429AC0000000004",
+          "law_title": "金融機関等の更生手続の特例等に関する法律",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 596,
+            "xml_article_elements": 710
+          }
+        },
+        "revision": "408AC0000000095_20180401_429AC0000000004",
+        "sha256": "05d00ef01e234c8aa70ee0a344cf935fe41d7fc0b5a51715bb305c5afd7ae06b",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000095?response_format=xml&asof=2018-04-01"
+      },
+      "selected_source_address": {
+        "address": [
+          "125",
+          "1",
+          "4"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+          },
+          {
+            "kind": "Section",
+            "number": "8",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[8]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[8]/Subsection[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "125",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[8]/Subsection[1]/Article[2]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[8]/Subsection[1]/Article[2]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[8]/Subsection[1]/Article[2]/Paragraph[1]/Item[4]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[8]/Subsection[1]/Article[2]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+            "text": "租税等の請求権（共助対象外国租税の請求権を除く。）のうち、これを免れ、若しくは免れようとし、不正の行為によりその還付を受け、又は徴収して納付し、若しくは納入すべきものを納付せず、若しくは納入しなかったことにより、更生手続開始後懲役若しくは罰金に処せられ、又は国税通則法（昭和三十七年法律第六十六号）第百五十七条第一項若しくは地方税法（昭和二十五年法律第二百二十六号）第二十二条の二十八第一項の規定による通告の旨を履行した場合における、免れ、若しくは免れようとし、還付を受け、又は納付せず、若しくは納入しなかった額の租税等の請求権で届出のないもの"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[8]/Subsection[1]/Article[2]/Paragraph[1]/Item[4]"
+      },
+      "selected_target": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "430AC0000000007",
+          "amendment_law_num": "平成三十年法律第七号",
+          "amendment_promulgate_date": "2018-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十七年法律第六十六号",
+          "law_revision_id": "337AC0000000066_20180401_430AC0000000007",
+          "law_title": "国税通則法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 191,
+            "xml_article_elements": 370
+          }
+        },
+        "revision": "337AC0000000066_20180401_430AC0000000007",
+        "sha256": "357686122ec317d3bd4e1eaaa9d73829a20f26026defd36468418e5aeb26d22c",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2018-04-01&response_format=xml"
+      },
+      "selected_target_address": {
+        "address": [
+          "157",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "11",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]"
+          },
+          {
+            "kind": "Section",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]"
+          },
+          {
+            "kind": "Article",
+            "number": "157",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "国税局長又は税務署長は、間接国税に関する犯則事件の調査により犯則の心証を得たときは、その理由を明示し、罰金に相当する金額、没収に該当する物件、追徴金に相当する金額並びに書類の送達並びに差押物件又は記録命令付差押物件の運搬及び保管に要した費用を指定の場所に納付すべき旨を書面により通告しなければならない。"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+            "text": "この場合において、没収に該当する物件については、納付の申出のみをすべき旨を通告することができる。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+      },
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429AC0000000004",
+          "amendment_law_num": "平成二十九年法律第四号",
+          "amendment_promulgate_date": "2017-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成八年法律第九十五号",
+          "law_revision_id": "408AC0000000095_20180401_429AC0000000004",
+          "law_title": "金融機関等の更生手続の特例等に関する法律",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 596,
+            "xml_article_elements": 710
+          }
+        },
+        "revision": "408AC0000000095_20180401_429AC0000000004",
+        "sha256": "05d00ef01e234c8aa70ee0a344cf935fe41d7fc0b5a51715bb305c5afd7ae06b",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000095_20180401_429AC0000000004?response_format=xml"
+      },
+      "source_address": [
+        "125",
+        "1",
+        "4"
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[8]/Subsection[1]/Article[2]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "source_text": "租税等の請求権（共助対象外国租税の請求権を除く。）のうち、これを免れ、若しくは免れようとし、不正の行為によりその還付を受け、又は徴収して納付し、若しくは納入すべきものを納付せず、若しくは納入しなかったことにより、更生手続開始後懲役若しくは罰金に処せられ、又は国税通則法（昭和三十七年法律第六十六号）第百五十七条第一項若しくは地方税法（昭和二十五年法律第二百二十六号）第二十二条の二十八第一項の規定による通告の旨を履行した場合における、免れ、若しくは免れようとし、還付を受け、又は納付せず、若しくは納入しなかった額の租税等の請求権で届出のないもの",
+      "span": [
+        135,
+        158
+      ],
+      "status": "present-in-date-selected-target"
+    },
+    {
+      "absent_candidate_pairs": 2,
+      "candidate_revisions": [
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "427AC0000000002",
+            "amendment_law_num": "平成二十七年法律第二号",
+            "amendment_promulgate_date": "2015-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十五年法律第二百二十六号",
+            "law_revision_id": "325AC0000000226_20180401_427AC0000000002",
+            "law_title": "地方税法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 1346,
+              "xml_article_elements": 3586
+            }
+          },
+          "paths": [],
+          "revision": "325AC0000000226_20180401_427AC0000000002",
+          "sha256": "3b846a3ee1de3f5ff01b710e14cecb1e58884ab93a9d37e7d3c28a1a873b57c8",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20180401_427AC0000000002?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "428AC0000000013",
+            "amendment_law_num": "平成二十八年法律第十三号",
+            "amendment_promulgate_date": "2016-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十五年法律第二百二十六号",
+            "law_revision_id": "325AC0000000226_20180401_428AC0000000013",
+            "law_title": "地方税法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 1346,
+              "xml_article_elements": 3586
+            }
+          },
+          "paths": [],
+          "revision": "325AC0000000226_20180401_428AC0000000013",
+          "sha256": "47849208c1dfe0e4e675e0248cda357721541dcb68e3ca61eab90c1551424c5f",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20180401_428AC0000000013?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "429AC0000000002",
+            "amendment_law_num": "平成二十九年法律第二号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十五年法律第二百二十六号",
+            "law_revision_id": "325AC0000000226_20180401_429AC0000000002",
+            "law_title": "地方税法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 1287,
+              "xml_article_elements": 3532
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]"
+          ],
+          "revision": "325AC0000000226_20180401_429AC0000000002",
+          "sha256": "5889e9cce3430c475eded65cc67147fa4a2624a96a3f82847df118e4bbc6e113",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20180401_429AC0000000002?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "430AC0000000003",
+            "amendment_law_num": "平成三十年法律第三号",
+            "amendment_promulgate_date": "2018-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十五年法律第二百二十六号",
+            "law_revision_id": "325AC0000000226_20180401_430AC0000000003",
+            "law_title": "地方税法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 1285,
+              "xml_article_elements": 3547
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]"
+          ],
+          "revision": "325AC0000000226_20180401_430AC0000000003",
+          "sha256": "271c352d6350355343e3d1327f545dac68807bb3e21d5c31c8b622688257d418",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20180401_430AC0000000003?response_format=xml"
+        }
+      ],
+      "legal_applicability": "unverified",
+      "quote": "昭和二十五年法律第二百二十六号）第二十二条の二十八第一項",
+      "reported_address": [
+        "22_28",
+        "1",
+        ""
+      ],
+      "selected_source": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429AC0000000004",
+          "amendment_law_num": "平成二十九年法律第四号",
+          "amendment_promulgate_date": "2017-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成八年法律第九十五号",
+          "law_revision_id": "408AC0000000095_20180401_429AC0000000004",
+          "law_title": "金融機関等の更生手続の特例等に関する法律",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 596,
+            "xml_article_elements": 710
+          }
+        },
+        "revision": "408AC0000000095_20180401_429AC0000000004",
+        "sha256": "05d00ef01e234c8aa70ee0a344cf935fe41d7fc0b5a51715bb305c5afd7ae06b",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000095?response_format=xml&asof=2018-04-01"
+      },
+      "selected_source_address": {
+        "address": [
+          "125",
+          "1",
+          "4"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+          },
+          {
+            "kind": "Section",
+            "number": "8",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[8]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[8]/Subsection[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "125",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[8]/Subsection[1]/Article[2]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[8]/Subsection[1]/Article[2]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[8]/Subsection[1]/Article[2]/Paragraph[1]/Item[4]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[8]/Subsection[1]/Article[2]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+            "text": "租税等の請求権（共助対象外国租税の請求権を除く。）のうち、これを免れ、若しくは免れようとし、不正の行為によりその還付を受け、又は徴収して納付し、若しくは納入すべきものを納付せず、若しくは納入しなかったことにより、更生手続開始後懲役若しくは罰金に処せられ、又は国税通則法（昭和三十七年法律第六十六号）第百五十七条第一項若しくは地方税法（昭和二十五年法律第二百二十六号）第二十二条の二十八第一項の規定による通告の旨を履行した場合における、免れ、若しくは免れようとし、還付を受け、又は納付せず、若しくは納入しなかった額の租税等の請求権で届出のないもの"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[8]/Subsection[1]/Article[2]/Paragraph[1]/Item[4]"
+      },
+      "selected_target": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "430AC0000000003",
+          "amendment_law_num": "平成三十年法律第三号",
+          "amendment_promulgate_date": "2018-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20180401_430AC0000000003",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 1285,
+            "xml_article_elements": 3547
+          }
+        },
+        "revision": "325AC0000000226_20180401_430AC0000000003",
+        "sha256": "271c352d6350355343e3d1327f545dac68807bb3e21d5c31c8b622688257d418",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2018-04-01&response_format=xml"
+      },
+      "selected_target_address": {
+        "address": [
+          "22_28",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+          },
+          {
+            "kind": "Section",
+            "number": "16",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]"
+          },
+          {
+            "kind": "Article",
+            "number": "22_28",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "地方団体の長は、間接地方税に関する犯則事件の調査により犯則の心証を得たときは、その理由を明示し、罰金に相当する金額、没収に該当する物件、追徴金に相当する金額並びに書類の送達並びに差押物件又は記録命令付差押物件の運搬及び保管に要した費用を指定の場所に納付すべき旨を書面により通告しなければならない。"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+            "text": "この場合において、没収に該当する物件については、納付の申出のみをすべき旨を通告することができる。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]"
+      },
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429AC0000000004",
+          "amendment_law_num": "平成二十九年法律第四号",
+          "amendment_promulgate_date": "2017-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成八年法律第九十五号",
+          "law_revision_id": "408AC0000000095_20180401_429AC0000000004",
+          "law_title": "金融機関等の更生手続の特例等に関する法律",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 596,
+            "xml_article_elements": 710
+          }
+        },
+        "revision": "408AC0000000095_20180401_429AC0000000004",
+        "sha256": "05d00ef01e234c8aa70ee0a344cf935fe41d7fc0b5a51715bb305c5afd7ae06b",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/408AC0000000095_20180401_429AC0000000004?response_format=xml"
+      },
+      "source_address": [
+        "125",
+        "1",
+        "4"
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[8]/Subsection[1]/Article[2]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "source_text": "租税等の請求権（共助対象外国租税の請求権を除く。）のうち、これを免れ、若しくは免れようとし、不正の行為によりその還付を受け、又は徴収して納付し、若しくは納入すべきものを納付せず、若しくは納入しなかったことにより、更生手続開始後懲役若しくは罰金に処せられ、又は国税通則法（昭和三十七年法律第六十六号）第百五十七条第一項若しくは地方税法（昭和二十五年法律第二百二十六号）第二十二条の二十八第一項の規定による通告の旨を履行した場合における、免れ、若しくは免れようとし、還付を受け、又は納付せず、若しくは納入しなかった額の租税等の請求権で届出のないもの",
+      "span": [
+        167,
+        195
+      ],
+      "status": "present-in-date-selected-target"
+    },
+    {
+      "absent_candidate_pairs": 2,
+      "candidate_revisions": [
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "427AC0000000002",
+            "amendment_law_num": "平成二十七年法律第二号",
+            "amendment_promulgate_date": "2015-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十五年法律第二百二十六号",
+            "law_revision_id": "325AC0000000226_20180401_427AC0000000002",
+            "law_title": "地方税法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 1346,
+              "xml_article_elements": 3586
+            }
+          },
+          "paths": [],
+          "revision": "325AC0000000226_20180401_427AC0000000002",
+          "sha256": "3b846a3ee1de3f5ff01b710e14cecb1e58884ab93a9d37e7d3c28a1a873b57c8",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20180401_427AC0000000002?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "428AC0000000013",
+            "amendment_law_num": "平成二十八年法律第十三号",
+            "amendment_promulgate_date": "2016-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十五年法律第二百二十六号",
+            "law_revision_id": "325AC0000000226_20180401_428AC0000000013",
+            "law_title": "地方税法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 1346,
+              "xml_article_elements": 3586
+            }
+          },
+          "paths": [],
+          "revision": "325AC0000000226_20180401_428AC0000000013",
+          "sha256": "47849208c1dfe0e4e675e0248cda357721541dcb68e3ca61eab90c1551424c5f",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20180401_428AC0000000013?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "429AC0000000002",
+            "amendment_law_num": "平成二十九年法律第二号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十五年法律第二百二十六号",
+            "law_revision_id": "325AC0000000226_20180401_429AC0000000002",
+            "law_title": "地方税法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 1287,
+              "xml_article_elements": 3532
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]"
+          ],
+          "revision": "325AC0000000226_20180401_429AC0000000002",
+          "sha256": "5889e9cce3430c475eded65cc67147fa4a2624a96a3f82847df118e4bbc6e113",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20180401_429AC0000000002?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "430AC0000000003",
+            "amendment_law_num": "平成三十年法律第三号",
+            "amendment_promulgate_date": "2018-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十五年法律第二百二十六号",
+            "law_revision_id": "325AC0000000226_20180401_430AC0000000003",
+            "law_title": "地方税法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 1285,
+              "xml_article_elements": 3547
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]"
+          ],
+          "revision": "325AC0000000226_20180401_430AC0000000003",
+          "sha256": "271c352d6350355343e3d1327f545dac68807bb3e21d5c31c8b622688257d418",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20180401_430AC0000000003?response_format=xml"
+        }
+      ],
+      "legal_applicability": "unverified",
+      "quote": "昭和二十五年法律第二百二十六号）第二十二条の二十八第一項",
+      "reported_address": [
+        "22_28",
+        "1",
+        ""
+      ],
+      "selected_source": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429AC0000000004",
+          "amendment_law_num": "平成二十九年法律第四号",
+          "amendment_promulgate_date": "2017-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成十四年法律第百五十四号",
+          "law_revision_id": "414AC0000000154_20180401_429AC0000000004",
+          "law_title": "会社更生法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 295,
+            "xml_article_elements": 336
+          }
+        },
+        "revision": "414AC0000000154_20180401_429AC0000000004",
+        "sha256": "68573c64c77133ee3febeb96f2b0f45a07184ef8f75800c6e4507671d4e03441",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000154?response_format=xml&asof=2018-04-01"
+      },
+      "selected_source_address": {
+        "address": [
+          "204",
+          "1",
+          "4"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "8",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "204",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]/Paragraph[1]/Item[4]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+            "text": "租税等の請求権（共助対象外国租税の請求権を除く。）のうち、これを免れ、若しくは免れようとし、不正の行為によりその還付を受け、又は徴収して納付し、若しくは納入すべきものを納付せず、若しくは納入しなかったことにより、更生手続開始後懲役若しくは罰金に処せられ、又は国税通則法（昭和三十七年法律第六十六号）第百五十七条第一項若しくは地方税法（昭和二十五年法律第二百二十六号）第二十二条の二十八第一項の規定による通告の旨を履行した場合における、免れ、若しくは免れようとし、還付を受け、又は納付せず、若しくは納入しなかった額の租税等の請求権で届出のないもの"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]/Paragraph[1]/Item[4]"
+      },
+      "selected_target": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "430AC0000000003",
+          "amendment_law_num": "平成三十年法律第三号",
+          "amendment_promulgate_date": "2018-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20180401_430AC0000000003",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 1285,
+            "xml_article_elements": 3547
+          }
+        },
+        "revision": "325AC0000000226_20180401_430AC0000000003",
+        "sha256": "271c352d6350355343e3d1327f545dac68807bb3e21d5c31c8b622688257d418",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2018-04-01&response_format=xml"
+      },
+      "selected_target_address": {
+        "address": [
+          "22_28",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+          },
+          {
+            "kind": "Section",
+            "number": "16",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]"
+          },
+          {
+            "kind": "Article",
+            "number": "22_28",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "地方団体の長は、間接地方税に関する犯則事件の調査により犯則の心証を得たときは、その理由を明示し、罰金に相当する金額、没収に該当する物件、追徴金に相当する金額並びに書類の送達並びに差押物件又は記録命令付差押物件の運搬及び保管に要した費用を指定の場所に納付すべき旨を書面により通告しなければならない。"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+            "text": "この場合において、没収に該当する物件については、納付の申出のみをすべき旨を通告することができる。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]"
+      },
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429AC0000000002",
+          "amendment_law_num": "平成二十九年法律第二号",
+          "amendment_promulgate_date": "2017-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成十四年法律第百五十四号",
+          "law_revision_id": "414AC0000000154_20180401_429AC0000000002",
+          "law_title": "会社更生法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 295,
+            "xml_article_elements": 335
+          }
+        },
+        "revision": "414AC0000000154_20180401_429AC0000000002",
+        "sha256": "0a05d61f9d69b4d27ffaa3860722db852b4e6b6b5a0010aaf0065893bea9e330",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000154_20180401_429AC0000000002?response_format=xml"
+      },
+      "source_address": [
+        "204",
+        "1",
+        "4"
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "source_text": "租税等の請求権（共助対象外国租税の請求権を除く。）のうち、これを免れ、若しくは免れようとし、不正の行為によりその還付を受け、又は徴収して納付し、若しくは納入すべきものを納付せず、若しくは納入しなかったことにより、更生手続開始後懲役若しくは罰金に処せられ、又は国税犯則取締法（明治三十三年法律第六十七号）第十四条第一項若しくは地方税法（昭和二十五年法律第二百二十六号）第二十二条の二十八第一項の規定による通告の旨を履行した場合における、免れ、若しくは免れようとし、還付を受け、又は納付せず、若しくは納入しなかった額の租税等の請求権で届出のないもの",
+      "span": [
+        167,
+        195
+      ],
+      "status": "present-in-date-selected-target"
+    },
+    {
+      "absent_candidate_pairs": 1,
+      "candidate_revisions": [
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "427AC0000000009",
+            "amendment_law_num": "平成二十七年法律第九号",
+            "amendment_promulgate_date": "2015-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十七年法律第六十六号",
+            "law_revision_id": "337AC0000000066_20180401_427AC0000000009",
+            "law_title": "国税通則法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 160,
+              "xml_article_elements": 335
+            }
+          },
+          "paths": [],
+          "revision": "337AC0000000066_20180401_427AC0000000009",
+          "sha256": "4be5d466411d9a93e029a657159a8e274ef38adae59c1b8bd2811ced4136df7d",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066_20180401_427AC0000000009?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "429AC0000000004",
+            "amendment_law_num": "平成二十九年法律第四号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十七年法律第六十六号",
+            "law_revision_id": "337AC0000000066_20180401_429AC0000000004",
+            "law_title": "国税通則法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 191,
+              "xml_article_elements": 366
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+          ],
+          "revision": "337AC0000000066_20180401_429AC0000000004",
+          "sha256": "a3a61965fdddeb0101f10553f9b884d2eee093175a62649076006bf60eca4b9a",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066_20180401_429AC0000000004?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "430AC0000000007",
+            "amendment_law_num": "平成三十年法律第七号",
+            "amendment_promulgate_date": "2018-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和三十七年法律第六十六号",
+            "law_revision_id": "337AC0000000066_20180401_430AC0000000007",
+            "law_title": "国税通則法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 191,
+              "xml_article_elements": 370
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+          ],
+          "revision": "337AC0000000066_20180401_430AC0000000007",
+          "sha256": "357686122ec317d3bd4e1eaaa9d73829a20f26026defd36468418e5aeb26d22c",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066_20180401_430AC0000000007?response_format=xml"
+        }
+      ],
+      "legal_applicability": "unverified",
+      "quote": "昭和三十七年法律第六十六号）第百五十七条第一項",
+      "reported_address": [
+        "157",
+        "1",
+        ""
+      ],
+      "selected_source": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429AC0000000004",
+          "amendment_law_num": "平成二十九年法律第四号",
+          "amendment_promulgate_date": "2017-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成十四年法律第百五十四号",
+          "law_revision_id": "414AC0000000154_20180401_429AC0000000004",
+          "law_title": "会社更生法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 295,
+            "xml_article_elements": 336
+          }
+        },
+        "revision": "414AC0000000154_20180401_429AC0000000004",
+        "sha256": "68573c64c77133ee3febeb96f2b0f45a07184ef8f75800c6e4507671d4e03441",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000154?response_format=xml&asof=2018-04-01"
+      },
+      "selected_source_address": {
+        "address": [
+          "204",
+          "1",
+          "4"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "8",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "204",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]/Paragraph[1]/Item[4]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+            "text": "租税等の請求権（共助対象外国租税の請求権を除く。）のうち、これを免れ、若しくは免れようとし、不正の行為によりその還付を受け、又は徴収して納付し、若しくは納入すべきものを納付せず、若しくは納入しなかったことにより、更生手続開始後懲役若しくは罰金に処せられ、又は国税通則法（昭和三十七年法律第六十六号）第百五十七条第一項若しくは地方税法（昭和二十五年法律第二百二十六号）第二十二条の二十八第一項の規定による通告の旨を履行した場合における、免れ、若しくは免れようとし、還付を受け、又は納付せず、若しくは納入しなかった額の租税等の請求権で届出のないもの"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]/Paragraph[1]/Item[4]"
+      },
+      "selected_target": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "430AC0000000007",
+          "amendment_law_num": "平成三十年法律第七号",
+          "amendment_promulgate_date": "2018-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十七年法律第六十六号",
+          "law_revision_id": "337AC0000000066_20180401_430AC0000000007",
+          "law_title": "国税通則法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 191,
+            "xml_article_elements": 370
+          }
+        },
+        "revision": "337AC0000000066_20180401_430AC0000000007",
+        "sha256": "357686122ec317d3bd4e1eaaa9d73829a20f26026defd36468418e5aeb26d22c",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/337AC0000000066?asof=2018-04-01&response_format=xml"
+      },
+      "selected_target_address": {
+        "address": [
+          "157",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "11",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]"
+          },
+          {
+            "kind": "Section",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]"
+          },
+          {
+            "kind": "Article",
+            "number": "157",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "国税局長又は税務署長は、間接国税に関する犯則事件の調査により犯則の心証を得たときは、その理由を明示し、罰金に相当する金額、没収に該当する物件、追徴金に相当する金額並びに書類の送達並びに差押物件又は記録命令付差押物件の運搬及び保管に要した費用を指定の場所に納付すべき旨を書面により通告しなければならない。"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+            "text": "この場合において、没収に該当する物件については、納付の申出のみをすべき旨を通告することができる。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+      },
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429AC0000000004",
+          "amendment_law_num": "平成二十九年法律第四号",
+          "amendment_promulgate_date": "2017-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成十四年法律第百五十四号",
+          "law_revision_id": "414AC0000000154_20180401_429AC0000000004",
+          "law_title": "会社更生法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 295,
+            "xml_article_elements": 336
+          }
+        },
+        "revision": "414AC0000000154_20180401_429AC0000000004",
+        "sha256": "68573c64c77133ee3febeb96f2b0f45a07184ef8f75800c6e4507671d4e03441",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000154_20180401_429AC0000000004?response_format=xml"
+      },
+      "source_address": [
+        "204",
+        "1",
+        "4"
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "source_text": "租税等の請求権（共助対象外国租税の請求権を除く。）のうち、これを免れ、若しくは免れようとし、不正の行為によりその還付を受け、又は徴収して納付し、若しくは納入すべきものを納付せず、若しくは納入しなかったことにより、更生手続開始後懲役若しくは罰金に処せられ、又は国税通則法（昭和三十七年法律第六十六号）第百五十七条第一項若しくは地方税法（昭和二十五年法律第二百二十六号）第二十二条の二十八第一項の規定による通告の旨を履行した場合における、免れ、若しくは免れようとし、還付を受け、又は納付せず、若しくは納入しなかった額の租税等の請求権で届出のないもの",
+      "span": [
+        135,
+        158
+      ],
+      "status": "present-in-date-selected-target"
+    },
+    {
+      "absent_candidate_pairs": 2,
+      "candidate_revisions": [
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "427AC0000000002",
+            "amendment_law_num": "平成二十七年法律第二号",
+            "amendment_promulgate_date": "2015-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十五年法律第二百二十六号",
+            "law_revision_id": "325AC0000000226_20180401_427AC0000000002",
+            "law_title": "地方税法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 1346,
+              "xml_article_elements": 3586
+            }
+          },
+          "paths": [],
+          "revision": "325AC0000000226_20180401_427AC0000000002",
+          "sha256": "3b846a3ee1de3f5ff01b710e14cecb1e58884ab93a9d37e7d3c28a1a873b57c8",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20180401_427AC0000000002?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "428AC0000000013",
+            "amendment_law_num": "平成二十八年法律第十三号",
+            "amendment_promulgate_date": "2016-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十五年法律第二百二十六号",
+            "law_revision_id": "325AC0000000226_20180401_428AC0000000013",
+            "law_title": "地方税法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 1346,
+              "xml_article_elements": 3586
+            }
+          },
+          "paths": [],
+          "revision": "325AC0000000226_20180401_428AC0000000013",
+          "sha256": "47849208c1dfe0e4e675e0248cda357721541dcb68e3ca61eab90c1551424c5f",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20180401_428AC0000000013?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "429AC0000000002",
+            "amendment_law_num": "平成二十九年法律第二号",
+            "amendment_promulgate_date": "2017-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十五年法律第二百二十六号",
+            "law_revision_id": "325AC0000000226_20180401_429AC0000000002",
+            "law_title": "地方税法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 1287,
+              "xml_article_elements": 3532
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]"
+          ],
+          "revision": "325AC0000000226_20180401_429AC0000000002",
+          "sha256": "5889e9cce3430c475eded65cc67147fa4a2624a96a3f82847df118e4bbc6e113",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20180401_429AC0000000002?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2018-04-01",
+            "amendment_law_id": "430AC0000000003",
+            "amendment_law_num": "平成三十年法律第三号",
+            "amendment_promulgate_date": "2018-03-31",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十五年法律第二百二十六号",
+            "law_revision_id": "325AC0000000226_20180401_430AC0000000003",
+            "law_title": "地方税法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 1285,
+              "xml_article_elements": 3547
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]"
+          ],
+          "revision": "325AC0000000226_20180401_430AC0000000003",
+          "sha256": "271c352d6350355343e3d1327f545dac68807bb3e21d5c31c8b622688257d418",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20180401_430AC0000000003?response_format=xml"
+        }
+      ],
+      "legal_applicability": "unverified",
+      "quote": "昭和二十五年法律第二百二十六号）第二十二条の二十八第一項",
+      "reported_address": [
+        "22_28",
+        "1",
+        ""
+      ],
+      "selected_source": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429AC0000000004",
+          "amendment_law_num": "平成二十九年法律第四号",
+          "amendment_promulgate_date": "2017-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成十四年法律第百五十四号",
+          "law_revision_id": "414AC0000000154_20180401_429AC0000000004",
+          "law_title": "会社更生法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 295,
+            "xml_article_elements": 336
+          }
+        },
+        "revision": "414AC0000000154_20180401_429AC0000000004",
+        "sha256": "68573c64c77133ee3febeb96f2b0f45a07184ef8f75800c6e4507671d4e03441",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000154?response_format=xml&asof=2018-04-01"
+      },
+      "selected_source_address": {
+        "address": [
+          "204",
+          "1",
+          "4"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "8",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "204",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]/Paragraph[1]/Item[4]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+            "text": "租税等の請求権（共助対象外国租税の請求権を除く。）のうち、これを免れ、若しくは免れようとし、不正の行為によりその還付を受け、又は徴収して納付し、若しくは納入すべきものを納付せず、若しくは納入しなかったことにより、更生手続開始後懲役若しくは罰金に処せられ、又は国税通則法（昭和三十七年法律第六十六号）第百五十七条第一項若しくは地方税法（昭和二十五年法律第二百二十六号）第二十二条の二十八第一項の規定による通告の旨を履行した場合における、免れ、若しくは免れようとし、還付を受け、又は納付せず、若しくは納入しなかった額の租税等の請求権で届出のないもの"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]/Paragraph[1]/Item[4]"
+      },
+      "selected_target": {
+        "date": "2018-04-01",
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "430AC0000000003",
+          "amendment_law_num": "平成三十年法律第三号",
+          "amendment_promulgate_date": "2018-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20180401_430AC0000000003",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 1285,
+            "xml_article_elements": 3547
+          }
+        },
+        "revision": "325AC0000000226_20180401_430AC0000000003",
+        "sha256": "271c352d6350355343e3d1327f545dac68807bb3e21d5c31c8b622688257d418",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2018-04-01&response_format=xml"
+      },
+      "selected_target_address": {
+        "address": [
+          "22_28",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+          },
+          {
+            "kind": "Section",
+            "number": "16",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]"
+          },
+          {
+            "kind": "Article",
+            "number": "22_28",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "地方団体の長は、間接地方税に関する犯則事件の調査により犯則の心証を得たときは、その理由を明示し、罰金に相当する金額、没収に該当する物件、追徴金に相当する金額並びに書類の送達並びに差押物件又は記録命令付差押物件の運搬及び保管に要した費用を指定の場所に納付すべき旨を書面により通告しなければならない。"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+            "text": "この場合において、没収に該当する物件については、納付の申出のみをすべき旨を通告することができる。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[16]/Subsection[2]/Article[3]/Paragraph[1]"
+      },
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2018-04-01",
+          "amendment_law_id": "429AC0000000004",
+          "amendment_law_num": "平成二十九年法律第四号",
+          "amendment_promulgate_date": "2017-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成十四年法律第百五十四号",
+          "law_revision_id": "414AC0000000154_20180401_429AC0000000004",
+          "law_title": "会社更生法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 295,
+            "xml_article_elements": 336
+          }
+        },
+        "revision": "414AC0000000154_20180401_429AC0000000004",
+        "sha256": "68573c64c77133ee3febeb96f2b0f45a07184ef8f75800c6e4507671d4e03441",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/414AC0000000154_20180401_429AC0000000004?response_format=xml"
+      },
+      "source_address": [
+        "204",
+        "1",
+        "4"
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "source_text": "租税等の請求権（共助対象外国租税の請求権を除く。）のうち、これを免れ、若しくは免れようとし、不正の行為によりその還付を受け、又は徴収して納付し、若しくは納入すべきものを納付せず、若しくは納入しなかったことにより、更生手続開始後懲役若しくは罰金に処せられ、又は国税通則法（昭和三十七年法律第六十六号）第百五十七条第一項若しくは地方税法（昭和二十五年法律第二百二十六号）第二十二条の二十八第一項の規定による通告の旨を履行した場合における、免れ、若しくは免れようとし、還付を受け、又は納付せず、若しくは納入しなかった額の租税等の請求権で届出のないもの",
+      "span": [
+        167,
+        195
+      ],
+      "status": "present-in-date-selected-target"
+    },
+    {
+      "absent_candidate_pairs": 1,
+      "candidate_revisions": [
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2024-04-01",
+            "amendment_law_id": "504AC0000000066",
+            "amendment_law_num": "令和四年法律第六十六号",
+            "amendment_promulgate_date": "2022-06-15",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年法律第百六十四号",
+            "law_revision_id": "322AC0000000164_20240401_504AC0000000066",
+            "law_title": "児童福祉法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 355,
+              "xml_article_elements": 660
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[6]/Paragraph[20]"
+          ],
+          "revision": "322AC0000000164_20240401_504AC0000000066",
+          "sha256": "9d33046a789d9a771d13f6c78267d97394d3ea9a092a6ee845effd848d198d90",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20240401_504AC0000000066?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2024-04-01",
+            "amendment_law_id": "504AC0000000102",
+            "amendment_law_num": "令和四年法律第百二号",
+            "amendment_promulgate_date": "2022-12-16",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年法律第百六十四号",
+            "law_revision_id": "322AC0000000164_20240401_504AC0000000102",
+            "law_title": "児童福祉法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 355,
+              "xml_article_elements": 660
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[6]/Paragraph[20]"
+          ],
+          "revision": "322AC0000000164_20240401_504AC0000000102",
+          "sha256": "3449f8b9c6e776d8788c024867bee9e4dfeb82ba66bb3ad1b928e80db58ec7d6",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20240401_504AC0000000102?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2024-04-01",
+            "amendment_law_id": "504AC0000000104",
+            "amendment_law_num": "令和四年法律第百四号",
+            "amendment_promulgate_date": "2022-12-16",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年法律第百六十四号",
+            "law_revision_id": "322AC0000000164_20240401_504AC0000000104",
+            "law_title": "児童福祉法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 366,
+              "xml_article_elements": 674
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[6]/Paragraph[20]"
+          ],
+          "revision": "322AC0000000164_20240401_504AC0000000104",
+          "sha256": "78e0f38a6d80581fcc93417a8c8f0a4a5333987b8d10c1f0d6a1e9896957bf8f",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20240401_504AC0000000104?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2024-04-01",
+            "amendment_law_id": "504AC0100000052",
+            "amendment_law_num": "令和四年法律第五十二号",
+            "amendment_promulgate_date": "2022-05-25",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年法律第百六十四号",
+            "law_revision_id": "322AC0000000164_20240401_504AC0100000052",
+            "law_title": "児童福祉法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 336,
+              "xml_article_elements": 631
+            }
+          },
+          "paths": [],
+          "revision": "322AC0000000164_20240401_504AC0100000052",
+          "sha256": "9ff45921b111016a45c98cd547ddaa81be07618bcf553ed6ec546644128a2575",
+          "status": "address-absent",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20240401_504AC0100000052?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2024-04-01",
+            "amendment_law_id": "505AC0000000019",
+            "amendment_law_num": "令和五年法律第十九号",
+            "amendment_promulgate_date": "2023-05-08",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年法律第百六十四号",
+            "law_revision_id": "322AC0000000164_20240401_505AC0000000019",
+            "law_title": "児童福祉法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 366,
+              "xml_article_elements": 675
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[6]/Paragraph[20]"
+          ],
+          "revision": "322AC0000000164_20240401_505AC0000000019",
+          "sha256": "ab80ba763be2da23c35d4401a4a079e1ad291a31a274b3eb9404401c1dec2440",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20240401_505AC0000000019?response_format=xml"
+        },
+        {
+          "metadata": {
+            "amendment_enforcement_date": "2024-04-01",
+            "amendment_law_id": "505AC0000000063",
+            "amendment_law_num": "令和五年法律第六十三号",
+            "amendment_promulgate_date": "2023-06-16",
+            "current_revision_status": "PreviousEnforced",
+            "law_number": "昭和二十二年法律第百六十四号",
+            "law_revision_id": "322AC0000000164_20240401_505AC0000000063",
+            "law_title": "児童福祉法",
+            "main_provision": {
+              "direct_children": [
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter",
+                "Chapter"
+              ],
+              "present": true,
+              "structural_units": 366,
+              "xml_article_elements": 676
+            }
+          },
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[6]/Paragraph[20]"
+          ],
+          "revision": "322AC0000000164_20240401_505AC0000000063",
+          "sha256": "5c8600bc9936d2e3db1473f8adc4c3b678824e46f8f1f537008d8cf8ce2c73ae",
+          "status": "address-present",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164_20240401_505AC0000000063?response_format=xml"
+        }
+      ],
+      "legal_applicability": "unverified",
+      "quote": "昭和二十二年法律第百六十四号）第六条の三第二十項",
+      "reported_address": [
+        "6_3",
+        "20",
+        ""
+      ],
+      "selected_source": {
+        "date": "2024-04-24",
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-24",
+          "amendment_law_id": "506AC0000000021",
+          "amendment_law_num": "令和六年法律第二十一号",
+          "amendment_promulgate_date": "2024-04-24",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成二十五年法律第百五号",
+          "law_revision_id": "425AC0000000105_20240424_506AC0000000021",
+          "law_title": "生活困窮者自立支援法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 30,
+            "xml_article_elements": 39
+          }
+        },
+        "revision": "425AC0000000105_20240424_506AC0000000021",
+        "sha256": "f22e3c293025d9145eb95a67ae60e6ba130daa7c035e04dcb9ae079053c82526",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000105?asof=2024-04-24&response_format=xml"
+      },
+      "selected_source_address": {
+        "address": [
+          "7",
+          "4",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+          },
+          {
+            "kind": "Article",
+            "number": "7",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[4]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+            "text": "都道府県等は、第一項に規定する事業及び給付金の支給並びに第二項各号に掲げる事業を行うに当たっては、母子及び父子並びに寡婦福祉法（昭和三十九年法律第百二十九号）第三十一条の五第一項第二号に掲げる業務及び同法第三十一条の十一第一項第二号に掲げる業務、児童福祉法（昭和二十二年法律第百六十四号）第六条の三第二十項に規定する児童育成支援拠点事業並びに社会教育法（昭和二十四年法律第二百七号）第五条第一項第十三号（同法第六条第一項において引用する場合を含む。）に規定する学習の機会を提供する事業その他関連する施策との連携を図るように努めるものとする。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[4]"
+      },
+      "selected_target": {
+        "date": "2024-04-24",
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-01",
+          "amendment_law_id": "505AC0000000063",
+          "amendment_law_num": "令和五年法律第六十三号",
+          "amendment_promulgate_date": "2023-06-16",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第百六十四号",
+          "law_revision_id": "322AC0000000164_20240401_505AC0000000063",
+          "law_title": "児童福祉法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 366,
+            "xml_article_elements": 676
+          }
+        },
+        "revision": "322AC0000000164_20240401_505AC0000000063",
+        "sha256": "5c8600bc9936d2e3db1473f8adc4c3b678824e46f8f1f537008d8cf8ce2c73ae",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000164?asof=2024-04-24&response_format=xml"
+      },
+      "selected_target_address": {
+        "address": [
+          "6_3",
+          "20",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+          },
+          {
+            "kind": "Section",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]"
+          },
+          {
+            "kind": "Article",
+            "number": "6_3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[6]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "20",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[6]/Paragraph[20]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[6]/Paragraph[20]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律で、児童育成支援拠点事業とは、養育環境等に関する課題を抱える児童について、当該児童に生活の場を与えるための場所を開設し、情報の提供、相談及び関係機関との連絡調整を行うとともに、必要に応じて当該児童の保護者に対し、情報の提供、相談及び助言その他の必要な支援を行う事業をいう。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[2]/Article[6]/Paragraph[20]"
+      },
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2024-04-24",
+          "amendment_law_id": "506AC0000000021",
+          "amendment_law_num": "令和六年法律第二十一号",
+          "amendment_promulgate_date": "2024-04-24",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成二十五年法律第百五号",
+          "law_revision_id": "425AC0000000105_20240424_506AC0000000021",
+          "law_title": "生活困窮者自立支援法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 30,
+            "xml_article_elements": 39
+          }
+        },
+        "revision": "425AC0000000105_20240424_506AC0000000021",
+        "sha256": "f22e3c293025d9145eb95a67ae60e6ba130daa7c035e04dcb9ae079053c82526",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000105_20240424_506AC0000000021?response_format=xml"
+      },
+      "source_address": [
+        "7",
+        "4",
+        ""
+      ],
+      "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[3]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+      "source_text": "都道府県等は、第一項に規定する事業及び給付金の支給並びに第二項各号に掲げる事業を行うに当たっては、母子及び父子並びに寡婦福祉法（昭和三十九年法律第百二十九号）第三十一条の五第一項第二号に掲げる業務及び同法第三十一条の十一第一項第二号に掲げる業務、児童福祉法（昭和二十二年法律第百六十四号）第六条の三第二十項に規定する児童育成支援拠点事業並びに社会教育法（昭和二十四年法律第二百七号）第五条第一項第十三号（同法第六条第一項において引用する場合を含む。）に規定する学習の機会を提供する事業その他関連する施策との連携を図るように努めるものとする。",
+      "span": [
+        129,
+        153
+      ],
+      "status": "present-in-date-selected-target"
+    }
+  ],
+  "published_amendments": {
+    "child-welfare-addition": {
+      "anchors": {
+        "CA00036": "この法律で、児童育成支援拠点事業とは、養育環境等に関する課題を抱える児童について、当該児童に生活の場を与えるための場所を開設し、情報の提供、相談及び関係機関との連絡調整を行うとともに、必要に応じて当該児童の保護者に対し、情報の提供、相談及び助言その他の必要な支援を行う事業をいう。",
+        "DA00269": "３　この法律の施行の際現に新児童福祉法第六条の三第二十項に規定する児童育成支援拠点事業に相当する事業を行っている国、都道府県及び市町村以外の者についての新児童福祉法第三十四条の十七の二第二項の規定の適用については、同項中「あらかじめ」とあるのは、「令和六年六月三十日までに」とする。"
+      },
+      "archive": "ndl/house-enactments/17876696e2411183516433e0d2c4843484756c2def76c2d6d5bdf5f3c812349c.html",
+      "bytes": 75639,
+      "page_title": "児童福祉法等の一部を改正する法律",
+      "promulgation_heading": "法律第六十六号（令四・六・一五）",
+      "sha256": "308f05f6aa627650e54bd0db7368f5666a13cd3c767b6f76939ec2cbfbfd01d3",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20820220615066.htm"
+    },
+    "farm-recast": {
+      "anchors": {
+        "CA00004": "農業保険法",
+        "DA00612": "第一条　この法律は、平成三十年四月一日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。",
+        "DA00665": "別表第三の二十三の項の第二欄中「農業災害補償法」を「農業保険法」に改め、同項の第三欄の第二号中「農業災害補償法第九十八条の二（損害認定の準則）（同法第百三十二条第一項（準用規定）」を「農業保険法第百三十一条第一項（損害認定）（同法第百七十二条（準用）、第百七十四条（準用）及び第百八十七条（準用）」に改める。"
+      },
+      "archive": "ndl/house-enactments/460578b5a4ac0484982765e74e39e6b14d7067c8845b2827c4f2dc8390151f10.html",
+      "bytes": 155336,
+      "page_title": "農業災害補償法の一部を改正する法律",
+      "promulgation_heading": "法律第七十四号（平二九・六・二三）",
+      "sha256": "b0fbc891cab8d75d55a9b76b7cfcbaaf9b00b59644e35f23caad6285e68387e5",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19320170623074.htm"
+    },
+    "local-tax-reform": {
+      "anchors": {
+        "CA00560": "第二十二条の二十八　地方団体の長は、間接地方税に関する犯則事件の調査により犯則の心証を得たときは、その理由を明示し、罰金に相当する金額、没収に該当する物件、追徴金に相当する金額並びに書類の送達並びに差押物件又は記録命令付差押物件の運搬及び保管に要した費用を指定の場所に納付すべき旨を書面により通告しなければならない。この場合において、没収に該当する物件については、納付の申出のみをすべき旨を通告することができる。",
+        "DA00827": "四　第二条（次号及び第六号に掲げる改正規定を除く。）並びに附則第三条、第四条、第十条、第十二条、第二十条、第二十四条から第三十条まで、第三十二条（外国居住者等の所得に対する相互主義による所得税等の非課税等に関する法律第八条第一項、第十二条第四項及び第十六条第一項の改正規定に限る。）、第三十五条、第三十六条、第三十八条（租税条約等の実施に伴う所得税法、法人税法及び地方税法の特例等に関する法律第三条の二の二第三項の改正規定に限る。）、第四十一条から第四十五条まで及び第四十六条（地方法人特別税等に関する暫定措置法（平成二十年法律第二十五号）第十九条の改正規定に限る。）の規定　平成三十年四月一日"
+      },
+      "archive": "ndl/house-enactments/f2633df0c96e0d84d9a9ad1727896d1c60d87103519ec079db9fb14f0b17bfbd.html",
+      "bytes": 349537,
+      "page_title": "地方税法及び航空機燃料譲与税法の一部を改正する法律",
+      "promulgation_heading": "法律第二号（平二九・三・三一）",
+      "sha256": "607f1e440da86b815fd720c6f304d853bd2bdfaffda868de14897da42903edef",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19320170331002.htm"
+    },
+    "national-tax-reform": {
+      "anchors": {
+        "CA00470": "第百五十七条　国税局長又は税務署長は、間接国税に関する犯則事件の調査により犯則の心証を得たときは、その理由を明示し、罰金に相当する金額、没収に該当する物件、追徴金に相当する金額並びに書類の送達並びに差押物件又は記録命令付差押物件の運搬及び保管に要した費用を指定の場所に納付すべき旨を書面により通告しなければならない。この場合において、没収に該当する物件については、納付の申出のみをすべき旨を通告することができる。"
+      },
+      "archive": "ndl/house-enactments/a8e544fa8edc96a7f90b7e9789b0e8d328b1bfc8bc52505073658885abf2c791.html",
+      "bytes": 1099523,
+      "page_title": "所得税法等の一部を改正する等の法律",
+      "promulgation_heading": "法律第四号（平二九・三・三一）",
+      "sha256": "7f48ca553345ecd24196c704b817063fb9c28f16f58f5e49cb28844591d92daf",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19320170331004.htm"
+    },
+    "original-relief-act": {
+      "anchors": {
+        "CA00077": "第二十条　療養の給付は、厚生大臣の指定する医療機関（以下「指定医療機関」という。）において、行うものとする。",
+        "CA00078": "２　前項の規定により指定医療機関へ収容して療養の給付を行う場合において、収容された者が恩給法の規定による増加恩給、傷病年金若しくは傷病賜金又は戦傷病者戦没者遺族等援護法（昭和二十七年法律第百二十七号。以下「遺族援護法」という。）の規定による障害年金を受ける権利を有するとき（傷病賜金については、その支給を受けた場合を含む。）は、政令で定めるところにより、その者からその者に係る収容中の実費の一部に相当する額を一部負担金として徴収するものとする。"
+      },
+      "archive": "ndl/house-enactments/7260d6a8398de6a250665e9945c86200d4867a9113d85cca77d301caec7cd5dc.html",
+      "bytes": 56301,
+      "page_title": "法律第百六十一号（昭二八・八・一）",
+      "promulgation_heading": "法律第百六十一号（昭二八・八・一）",
+      "sha256": "28fa4486aeaf2fb47349afa16a304a927fb41053a94a16b70873a12a44b3ba88",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/01619530801161.htm"
+    },
+    "relief-deletion-and-saving": {
+      "anchors": {
+        "CA00005": "第二十条第二項を削る。",
+        "DA00015": "１　この法律は、公布の日から施行する。",
+        "DA00017": "２　この法律の施行前に行なわれた療養の給付に係る一部負担金の徴収及びこの法律の施行前に行なわれた療養に係る療養費の額の算定については、なお従前の例による。"
+      },
+      "archive": "ndl/house-enactments/211eb47ddd3e77bbc45ed19995de81f9d42286e623200b35bb151e70c48c0a0c.html",
+      "bytes": 11049,
+      "page_title": "法律第百三十五号（昭三五・八・一）",
+      "promulgation_heading": "法律第百三十五号（昭三五・八・一）",
+      "sha256": "8296fdd884a3e11a1da249820e63ef479431147223e1d3b71cdab4e3cb13c15d",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/03419600801135.htm"
+    },
+    "school-recast": {
+      "anchors": {
+        "DA00683": "第一条　この法律は、令和七年四月一日から施行する。ただし、附則第十一条の規定は、公布の日から施行する。",
+        "DA00685": "第二条　この法律の施行の際現に在任する学校法人（この法律による改正後の私立学校法（以下「新私立学校法」という。）第百五十二条第五項の法人を含む。以下同じ。）の役員（新私立学校法第二十三条第二項に規定する役員をいう。以下同じ。）及び評議員については、この法律の施行の日（以下「施行日」という。）以後最初に招集される定時評議員会の終結の時までは、新私立学校法第三十一条、第四十六条、第六十二条及び第百四十六条第一項（これらの規定を新私立学校法第百五十二条第六項において準用する場合を含む。）の規定は適用せず、その資格及び構成については、なお従前の例による。"
+      },
+      "archive": "ndl/house-enactments/1a7eb8524f22e639cc9be5772a2d6f22ae1276234515849bb82639c0751e0966.html",
+      "bytes": 151435,
+      "page_title": "私立学校法の一部を改正する法律",
+      "promulgation_heading": "法律第二十一号（令五・五・八）",
+      "sha256": "1cddcec3749442867220b68d6f685209db6a577f2625e1a5f4ca4d4177892d40",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21120230508021.htm"
+    },
+    "social-support-citation": {
+      "anchors": {
+        "CA00011": "第七条第一項中「を行う」を「並びに生活困窮者居住支援事業のうち必要があると認めるものを行う」に改め、同条第二項中「次に掲げる」を「子どもの学習・生活支援事業及びその他の生活困窮者の自立の促進を図るために必要な」に改め、同項各号を削り、同条第五項中「及び生活困窮者家計改善支援事業の適切な実施を図るために必要な」を「、生活困窮者家計改善支援事業及び生活困窮者居住支援事業の全国的な実施及び支援の質の向上を図る観点から、これらの事業の実施に必要な体制の整備に関する」に改め、同項を同条第六項とし、同条第四項中「第二項各号に掲げる」を「第二項に規定する」に改め、「当たっては」の下に「、住宅確保要配慮者に対する賃貸住宅の供給の促進に関する法律（平成十九年法律第百十二号）第四十二条各号に掲げる業務」を加え、「業務並びに」を「業務、児童福祉法（昭和二十二年法律第百六十四号）第六条の三第二十項に規定する児童育成支援拠点事業並びに」に改め、同項を同条第五項とし、同条第三項の次に次の一項を加える。",
+        "DA00110": "二　第一条中生活困窮者自立支援法第七条第四項の改正規定（「業務並びに」を「業務、児童福祉法（昭和二十二年法律第百六十四号）第六条の三第二十項に規定する児童育成支援拠点事業並びに」に改める部分に限る。）　公布の日又は令和六年四月一日のいずれか遅い日"
+      },
+      "archive": "ndl/house-enactments/2a7df6b6b10d85e3671145d5423942707ae5bf33b3f29937beadc85bb9f001a1.html",
+      "bytes": 33117,
+      "page_title": "生活困窮者自立支援法等の一部を改正する法律",
+      "promulgation_heading": "法律第二十一号（令六・四・二四）",
+      "sha256": "c4de4ad6719e8e456b8f42e05f3842ed7132d5ff8bb633bd77b60ea46d2ab3a0",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240424021.htm"
+    },
+    "tax-farm-replacement": {
+      "anchors": {
+        "CA00040": "第七十三条の四第一項第九号中「農業災害補償法」を「農業保険法」に、「第九十八条の二」を「第百三十一条第一項」に、「第百三十二条第一項」を「第百七十二条、第百七十四条及び第百八十七条」に改め、同項第十一号中「同条第一項第一号」を「同項第一号」に、「同条第一項第十三号」を「同項第十三号」に改め、同項第二十一号中「第四十二条第一項第一号」を「第五十四条第一項第一号」に改め、同項第三十二号中「）第十四条第一項第一号」を「。以下この号において「機構法」という。）第十四条第一項第一号に規定する業務（農業機械化促進法を廃止する等の法律（平成二十九年法律第十九号）第一条の規定による廃止前の農業機械化促進法（昭和二十八年法律第二百五十二号）第十六条第一項第一号及び第三号から第五号までに規定する業務に該当するものを除く。）又は機構法第十四条第一項第二号」に、「又は第三項から第五項まで」を「若しくは第二項から第四項まで」に改める。",
+        "DA00702": "第一条　この法律は、平成三十年四月一日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+      },
+      "archive": "ndl/house-enactments/8bfa9c1808c30596dc4b19f6e6d0789a09d4271d0e3a131a8f6985d3bd439400.html",
+      "bytes": 457501,
+      "page_title": "地方税法等の一部を改正する法律",
+      "promulgation_heading": "法律第三号（平三〇・三・三一）",
+      "sha256": "1f25e693709d75859f2f629f6e459d45da82cb305c34ce40eeb4ddce282eca26",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19620180331003.htm"
+    },
+    "tax-school-replacement": {
+      "anchors": {
+        "CA00178": "第二条　地方税法の一部を次のように改正する。",
+        "CA00179": "第二十五条第一項第二号、第七十二条の五第一項第二号、第七十三条の四第一項第三号、第二百九十六条第一項第二号、第三百四十八条第二項第九号及び第七百一条の四十一第一項の表第二号中「第六十四条第四項」を「第百五十二条第五項」に改める。",
+        "DA00263": "三　第二条並びに附則第七条及び第十五条の規定　令和七年四月一日"
+      },
+      "archive": "ndl/house-enactments/79c8cebc7e7ad71d412d72c46bb1b55a10e0c6f0112f164c947d05e774bd5d97.html",
+      "bytes": 163771,
+      "page_title": "地方税法等の一部を改正する法律",
+      "promulgation_heading": "法律第四号（令六・三・三〇）",
+      "sha256": "c554ded99992f6cfe8822c73f687174c0efdf7c1c1b8b8531b338f0517f9fdd3",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21320240330004.htm"
+    }
+  },
+  "replacements": {
+    "322AC0000000185": {
+      "prior_target": {
+        "date": "2018-03-31",
+        "metadata": {
+          "amendment_enforcement_date": "2017-07-26",
+          "amendment_law_id": "429AC0000000025",
+          "amendment_law_num": "平成二十九年法律第二十五号",
+          "amendment_promulgate_date": "2017-04-26",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十二年法律第百八十五号",
+          "law_revision_id": "322AC0000000185_20170726_429AC0000000025",
+          "law_title": "農業災害補償法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 260,
+            "xml_article_elements": 367
+          }
+        },
+        "revision": "322AC0000000185_20170726_429AC0000000025",
+        "sha256": "53ac2eebf8d79b99f7a5ebe95fb81d089642b4e5805a7e0c38cc1ce2caf403da",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/322AC0000000185?asof=2018-03-31&response_format=xml"
+      },
+      "prior_target_address": {
+        "address": [
+          "98_2",
+          "",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "98_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[31]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[31]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "組合等が支払うべき共済金に係る損害の額の認定は、農林水産大臣が定める準則に従つてこれをしなければならない。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[31]"
+      },
+      "published_source_amendment": "tax-farm-replacement",
+      "replacement_target": {
+        "address": [
+          "131",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "131",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[35]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[35]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[35]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "組合等が支払うべき共済金に係る損害の額の認定は、農林水産省令で定める基準に従つてこれをしなければならない。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[35]/Paragraph[1]"
+      },
+      "source": {
+        "date": "2018-03-31",
+        "metadata": {
+          "amendment_enforcement_date": "2018-01-01",
+          "amendment_law_id": "429AC0000000002",
+          "amendment_law_num": "平成二十九年法律第二号",
+          "amendment_promulgate_date": "2017-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20180101_429AC0000000002",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 1346,
+            "xml_article_elements": 3586
+          }
+        },
+        "revision": "325AC0000000226_20180101_429AC0000000002",
+        "sha256": "5faf9130bfe21055488e60eb5bc0d36f94f0334fc1d4d7b7e8ac67f921d0bec0",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2018-03-31&response_format=xml"
+      },
+      "source_address": {
+        "address": [
+          "73_4",
+          "1",
+          "9"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+          },
+          {
+            "kind": "Section",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "73_4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "9",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[20]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[20]/ItemSentence[1]/Sentence[1]",
+            "text": "農業共済組合及び農業共済組合連合会が経営する家畜診療所の用に供する不動産並びにこれらの組合及び連合会が直接農業災害補償法（昭和二十二年法律第百八十五号）第九十八条の二（同法第百三十二条第一項において準用する場合を含む。）の規定による損害の額の認定の用に供する不動産"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[1]/Article[4]/Paragraph[1]/Item[20]"
+      }
+    },
+    "324AC0000000270": {
+      "prior_target": {
+        "date": "2025-03-31",
+        "metadata": {
+          "amendment_enforcement_date": "2023-05-08",
+          "amendment_law_id": "505AC0000000021",
+          "amendment_law_num": "令和五年法律第二十一号",
+          "amendment_promulgate_date": "2023-05-08",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十四年法律第二百七十号",
+          "law_revision_id": "324AC0000000270_20230508_505AC0000000021",
+          "law_title": "私立学校法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 95,
+            "xml_article_elements": 162
+          }
+        },
+        "revision": "324AC0000000270_20230508_505AC0000000021",
+        "sha256": "6c1949ce6184fe80e9bd24674bc94bced9a6d78e5e8a38e1628ed819379ac049",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/324AC0000000270?asof=2025-03-31&response_format=xml"
+      },
+      "prior_target_address": {
+        "address": [
+          "64",
+          "4",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+          },
+          {
+            "kind": "Article",
+            "number": "64",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "4",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[4]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+            "text": "専修学校又は各種学校を設置しようとする者は、専修学校又は各種学校の設置のみを目的とする法人を設立することができる。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[4]"
+      },
+      "published_source_amendment": "tax-school-replacement",
+      "replacement_target": {
+        "address": [
+          "152",
+          "5",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]"
+          },
+          {
+            "kind": "Article",
+            "number": "152",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[1]/Paragraph[5]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[1]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+            "text": "専修学校又は各種学校を設置しようとする者は、専修学校又は各種学校の設置のみを目的とする法人を設立することができる。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[1]/Paragraph[5]"
+      },
+      "source": {
+        "date": "2025-03-31",
+        "metadata": {
+          "amendment_enforcement_date": "2025-01-01",
+          "amendment_law_id": "506AC0000000004",
+          "amendment_law_num": "令和六年法律第四号",
+          "amendment_promulgate_date": "2024-03-30",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和二十五年法律第二百二十六号",
+          "law_revision_id": "325AC0000000226_20250101_506AC0000000004",
+          "law_title": "地方税法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 1398,
+            "xml_article_elements": 3948
+          }
+        },
+        "revision": "325AC0000000226_20250101_506AC0000000004",
+        "sha256": "69c62b2784b1a2f8b436cff87ae053b7afcf1ba9b712fb21e60be3418217f57b",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2025-03-31&response_format=xml"
+      },
+      "source_address": {
+        "address": [
+          "25",
+          "1",
+          "2"
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]"
+          },
+          {
+            "kind": "Section",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]"
+          },
+          {
+            "kind": "Subsection",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "25",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[1]/Article[8]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[1]/Article[8]/Paragraph[1]"
+          },
+          {
+            "kind": "Item",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[1]/Article[8]/Paragraph[1]/Item[2]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[1]/Article[8]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+            "text": "日本赤十字社、社会福祉法人、更生保護法人、宗教法人、学校法人、私立学校法（昭和二十四年法律第二百七十号）第六十四条第四項の法人、労働組合法（昭和二十四年法律第百七十四号）による労働組合、職員団体等に対する法人格の付与に関する法律（昭和五十三年法律第八十号）第二条第五項に規定する法人である職員団体等、漁船保険組合、漁業信用基金協会、漁業共済組合及び漁業共済組合連合会、信用保証協会、農業共済組合及び農業共済組合連合会、農業協同組合連合会（医療法（昭和二十三年法律第二百五号）第三十一条に規定する公的医療機関に該当する病院又は診療所を設置するもので政令で定めるものに限る。）、中小企業団体中央会、国民健康保険組合及び国民健康保険団体連合会、全国健康保険協会、健康保険組合及び健康保険組合連合会、国家公務員共済組合及び国家公務員共済組合連合会、地方公務員共済組合、全国市町村職員共済組合連合会、地方公務員共済組合連合会、日本私立学校振興・共済事業団、公益社団法人又は公益財団法人で博物館法（昭和二十六年法律第二百八十五号）第二条第一項の博物館を設置することを主たる目的とするもの又は学術の研究を目的とするもの並びに政党交付金の交付を受ける政党等に対する法人格の付与に関する法律第七条の二第一項に規定する法人である政党等"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[1]/Article[8]/Paragraph[1]/Item[2]"
+      }
+    }
+  }
+}
