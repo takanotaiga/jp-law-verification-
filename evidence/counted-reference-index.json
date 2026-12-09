@@ -52,7 +52,12 @@
     "前４号": 1,
     "前４項": 1
   },
-  "analysis_context_sha256": "cbe89dc3489c95f617016ce73e28f0900b8c7840fc38dd5a57dd3eccad96b4b6",
+  "after_closed_explanatory_parentheses": {
+    "address-range-resolved": 34,
+    "counted-relative-insufficient-siblings": 1,
+    "historical-or-substitution-context": 9
+  },
+  "analysis_context_sha256": "21b4c7a740c9eeb0c59a66398350a7e53cd24567839e7389fbabd393747084ef",
   "asof": "2026-12-08",
   "audited_source_revisions": 5467,
   "examples": {
@@ -319,20 +324,22 @@
         "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
       },
       {
-        "assumptions": [],
-        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Division[1]/Article[10]/Paragraph[1]/Item[5]",
-        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Division[1]/Article[10]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
-        "quote": "前五号",
-        "relative": "前五号",
-        "revision": "413M60000400001_20260805_508M60000400066",
-        "source_sha256": "4a12f90341694054e24e25847fcd024d3f318517ac9291888373895f24ce0dab",
+        "assumptions": [
+          "Earlier external citations are confined to closed explanatory parentheses."
+        ],
+        "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[1]/Paragraph[2]",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[1]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二項",
+        "relative": "前二項",
+        "revision": "356AC0000000093_19860515_361AC0000000048",
+        "source_sha256": "ed31ed3b8eb24e000058855b151755cb753e772a119eaaf148b34d427b05959d",
         "span": [
-          0,
-          3
+          610,
+          613
         ],
         "status": "counted-relative-insufficient-siblings",
         "target_paths": [],
-        "target_revision": "413M60000400001_20260805_508M60000400066",
+        "target_revision": "356AC0000000093_19860515_361AC0000000048",
         "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
       }
     ],
@@ -650,12 +657,84 @@
     "a grouped production token can contain multiple literal anchor phrases"
   ],
   "production_references": 77817,
-  "receipt_sha256": "acaf36fe75a8698a5dca7558d6ef22c4f33859ae94cad1ce6fc92d94cd9dbc1f",
+  "receipt_sha256": "3020093e9c66796ebf0803481fe99efaf3e49156adb043b065855fbb67226a7f",
+  "shortage_candidates": [
+    {
+      "assumptions": [],
+      "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "前二条",
+      "relative": "前二条",
+      "revision": "327AC0000000120_19520428_000000000000000",
+      "source_sha256": "0ffd9351ee2f538c76eabcd4b3d23697c72fc0a9e59b014a52ca5dae5628db2d",
+      "span": [
+        0,
+        3
+      ],
+      "status": "counted-relative-insufficient-siblings",
+      "target_paths": [],
+      "target_revision": "327AC0000000120_19520428_000000000000000",
+      "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+    },
+    {
+      "assumptions": [],
+      "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "前四条",
+      "relative": "前四条",
+      "revision": "328CO0000000402_19640825_339CO0000000277",
+      "source_sha256": "51cfa8a5b3d72bc8931e767bece46c6d7398944dcc4e74674e286c438875ab34",
+      "span": [
+        0,
+        3
+      ],
+      "status": "counted-relative-insufficient-siblings",
+      "target_paths": [],
+      "target_revision": "328CO0000000402_19640825_339CO0000000277",
+      "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+    },
+    {
+      "assumptions": [
+        "Earlier external citations are confined to closed explanatory parentheses."
+      ],
+      "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[1]/Paragraph[2]",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[1]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "前二項",
+      "relative": "前二項",
+      "revision": "356AC0000000093_19860515_361AC0000000048",
+      "source_sha256": "ed31ed3b8eb24e000058855b151755cb753e772a119eaaf148b34d427b05959d",
+      "span": [
+        610,
+        613
+      ],
+      "status": "counted-relative-insufficient-siblings",
+      "target_paths": [],
+      "target_revision": "356AC0000000093_19860515_361AC0000000048",
+      "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+    },
+    {
+      "assumptions": [],
+      "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Division[1]/Article[10]/Paragraph[1]/Item[5]",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Division[1]/Article[10]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+      "quote": "前五号",
+      "relative": "前五号",
+      "revision": "413M60000400001_20260805_508M60000400066",
+      "source_sha256": "4a12f90341694054e24e25847fcd024d3f318517ac9291888373895f24ce0dab",
+      "span": [
+        0,
+        3
+      ],
+      "status": "counted-relative-insufficient-siblings",
+      "target_paths": [],
+      "target_revision": "413M60000400001_20260805_508M60000400066",
+      "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+    }
+  ],
   "sql_prefilter_sentences": 1440807,
   "status_by_level": {
     "号": {
-      "address-range-resolved": 14505,
-      "antecedent-or-range-unresolved": 1249,
+      "address-range-resolved": 14506,
+      "antecedent-or-range-unresolved": 1248,
       "counted-relative-inline-quotation": 29,
       "counted-relative-insufficient-siblings": 1,
       "counted-relative-sentence-quotation-context": 74,
@@ -665,8 +744,8 @@
       "nonoperative-xml-context": 490
     },
     "条": {
-      "address-range-resolved": 3950,
-      "antecedent-or-range-unresolved": 1610,
+      "address-range-resolved": 3960,
+      "antecedent-or-range-unresolved": 1600,
       "counted-relative-container-boundary": 16,
       "counted-relative-inline-quotation": 701,
       "counted-relative-insufficient-siblings": 2,
@@ -677,9 +756,10 @@
       "historical-or-substitution-context": 2474
     },
     "項": {
-      "address-range-resolved": 30094,
-      "antecedent-or-range-unresolved": 3206,
+      "address-range-resolved": 30117,
+      "antecedent-or-range-unresolved": 3182,
       "counted-relative-inline-quotation": 250,
+      "counted-relative-insufficient-siblings": 1,
       "counted-relative-sentence-quotation-context": 1201,
       "counted-relative-source-unresolved": 317,
       "counted-relative-supplement-context": 6932,
@@ -688,11 +768,11 @@
     }
   },
   "status_counts": {
-    "address-range-resolved": 48549,
-    "antecedent-or-range-unresolved": 6065,
+    "address-range-resolved": 48583,
+    "antecedent-or-range-unresolved": 6030,
     "counted-relative-container-boundary": 16,
     "counted-relative-inline-quotation": 980,
-    "counted-relative-insufficient-siblings": 3,
+    "counted-relative-insufficient-siblings": 4,
     "counted-relative-sentence-quotation-context": 1548,
     "counted-relative-sibling-unavailable": 2,
     "counted-relative-source-unresolved": 858,
@@ -701,11 +781,11 @@
     "nonoperative-xml-context": 520
   },
   "status_in_force_main_and_supplement": {
-    "address-range-resolved": 17177,
-    "antecedent-or-range-unresolved": 1709,
+    "address-range-resolved": 17194,
+    "antecedent-or-range-unresolved": 1691,
     "counted-relative-container-boundary": 6,
     "counted-relative-inline-quotation": 151,
-    "counted-relative-insufficient-siblings": 3,
+    "counted-relative-insufficient-siblings": 4,
     "counted-relative-sentence-quotation-context": 524,
     "counted-relative-sibling-unavailable": 2,
     "counted-relative-source-unresolved": 494,

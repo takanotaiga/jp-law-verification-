@@ -18,7 +18,7 @@ from .semantic import definition_leads, signals
 ARTICLE_TITLE = re.compile(rf"第({NUM})条((?:[のノ]{NUM})*)")
 ARABIC_TITLE = re.compile(r"[0-9０-９]+")
 OWNER_PROSE = re.compile(r"/(?:Article|Paragraph|Item)Sentence\[\d+\](?:/Column\[\d+\])?/Sentence\[\d+\]")
-VERSION = "16"
+VERSION = "17"
 
 
 def json_text(value):
@@ -77,6 +77,8 @@ class Analyzer:
             status = "historical-or-substitution-context"
         elif citation.kind == "counted-relative":
             status, paths = self.resolve_counted(citation, source, path, owner, scope, text)
+            if citation.closed_aside:
+                assumptions.append("Earlier external citations are confined to closed explanatory parentheses.")
             if status == "address-range-resolved":
                 assumptions.append("The range follows adjacent active XML siblings of the same kind and parent.")
             return status, target, scope, "", "", "", paths, assumptions

@@ -47,7 +47,7 @@
       "url": "https://laws.e-gov.go.jp/api/2/law_data/328CO0000000402_19640825_339CO0000000277?response_format=xml"
     }
   },
-  "index_report_sha256": "e6eca80cc793e98015741c046548f9c755e04365f175a6e2bf5b03f66e2a187d",
+  "index_report_sha256": "3341c296acf0d5a07bf5100049342d4e0ef2940d3093d21047618a625ab624ec",
   "limitations": [
     "the 1952 original establishes the missing amending articles",
     "the original Amami pages and the METI amending ordinance itself require review",
@@ -839,5 +839,55 @@
       "sha256": "20e066dd6f98eb3fd2689ecbb24433938a48a7b9b64ecab9d0417ddaff926c1c",
       "url": "https://laws.e-gov.go.jp/api/2/law_data/327AC0000000120_19520428_000000000000000?response_format=xml"
     }
-  }
+  },
+  "subsidies": {
+    "legal_applicability": "unverified",
+    "preceding_local_paragraphs": [
+      "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[1]/Paragraph[1]"
+    ],
+    "prior_witness": {
+      "certificates": [
+        "8bc78a425471cab84a7f8dc1cd70ee4400af9cd8f4b6d2e2b37518e4a8b7be88",
+        "d4a5e4825ca0dbbdadd1aeb2dc86a82c9135dca111e9c9cf7b5bb73989b96115"
+      ],
+      "manifest": "evidence/counted-reference-witness-certificates.json",
+      "manifest_sha256": "8ed4190afd2eb0619dae4fb65a7555160bfefe93a340f3cc2f73b63c71c3e420",
+      "path": "evidence/counted-reference-witnesses.json",
+      "sha256": "79b532e03455ea0156865722a417f4d09cb62da9eedce6daa82f7a4a1ffd330d"
+    },
+    "reference": {
+      "assumptions": [
+        "Earlier external citations are confined to closed explanatory parentheses."
+      ],
+      "owner": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[1]/Paragraph[2]",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[1]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "前二項",
+      "relative": "前二項",
+      "revision": "356AC0000000093_19860515_361AC0000000048",
+      "source_sha256": "ed31ed3b8eb24e000058855b151755cb753e772a119eaaf148b34d427b05959d",
+      "span": [
+        610,
+        613
+      ],
+      "status": "counted-relative-insufficient-siblings",
+      "target_paths": [],
+      "target_revision": "356AC0000000093_19860515_361AC0000000048",
+      "target_scope": "/Law[1]/LawBody[1]/MainProvision[1]"
+    },
+    "status": "verbatim-reference-retained-after-deletion-and-renumbering",
+    "xml_source": {
+      "amendment": "昭和六十一年法律第四十八号",
+      "archive": "api/historical-text/356AC0000000093_19860515_361AC0000000048.xml",
+      "article": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[1]",
+      "bulk_sha256": "ed31ed3b8eb24e000058855b151755cb753e772a119eaaf148b34d427b05959d",
+      "date": "1986-05-15",
+      "law_number": "昭和五十六年法律第九十三号",
+      "number": "14",
+      "revision": "356AC0000000093_19860515_361AC0000000048",
+      "sha256": "34d272b1eaa6d9022629f7d6580beff7da79b7c46f123d77181132973b73be1e",
+      "source": "/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/356AC0000000093_19860515_361AC0000000048?response_format=xml"
+    }
+  },
+  "unreviewed_shortages": []
 }

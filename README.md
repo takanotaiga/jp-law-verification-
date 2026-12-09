@@ -138,7 +138,7 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make counted-reference-witness-audit` screens compound references to preceding paragraphs across the in-force main and supplementary provisions. It replays two local predecessor shortages from the official XML and compares one against the original House enactment and amendments. [Evidence and reproduction](GOALS.md#前二項の参照不足と改正による繰上げ)
 
-`make counted-reference-index-audit counted-source-review-audit` replays the production resolver for numbered relative ranges on the complete pinned index, checks the output against raw XML, verifies Lean certificates for same-parent positions, and reviews the visible predecessor shortages against original or archived material. The command writes the full reference rows and generated proof modules under `data/`. [Results and reproduction](GOALS.md#数詞付き相対参照の実装と全件再検証)
+`make counted-reference-index-audit counted-source-review-audit` replays the resolver for numbered relative ranges on the complete pinned index, including references that follow closed explanatory parentheses. It checks results against raw XML, verifies Lean certificates for same-parent positions, and reviews the shortage queue against promulgated or archived text. The command writes the full reference rows and generated proof modules under `data/`. [Results and reproduction](GOALS.md#数詞付き相対参照の実装と全件再検証)
 
 `make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 53 reconstructed and 8 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 

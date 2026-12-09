@@ -1,20 +1,20 @@
 {
   "bindings": {
-    "0b6f3b1633d4c0d9f68582fb6e48fffe943343e40b629d0259c4140b7a8f1555": {
-      "kind": "meti-removed-item-text-occurs-in-article-307",
-      "report_sha256": "bb8f58e1be6d636df892acb997b0a0c11403942b3a50af73cc12696e3358e2c0"
-    },
-    "f99cd331de0ad87561c9606076809116363c5c960f862209595e49c66627f765": {
-      "kind": "original-1952-amending-articles-absent-in-xml",
-      "report_sha256": "bb8f58e1be6d636df892acb997b0a0c11403942b3a50af73cc12696e3358e2c0"
-    },
-    "ff56acfeec41170fa9766d4074dc8668ce5c08dd0b8ee4ea02e5c10586a44cc1": {
+    "6959156473b9f2eb1f729ccbebe85969a6566ec8785a811180baa0e2f24eba24": {
       "kind": "meti-retained-reference-has-fewer-preceding-items",
-      "report_sha256": "bb8f58e1be6d636df892acb997b0a0c11403942b3a50af73cc12696e3358e2c0"
+      "report_sha256": "1bd4065d6b4e4364a44de84381d583edc10a62a5a7cb374d2bb66766f61f6e82"
+    },
+    "7ec8e6b3c0445362f6a88f39f11080db87ec050aea3bb4439bc536c5ffa59a81": {
+      "kind": "meti-removed-item-text-occurs-in-article-307",
+      "report_sha256": "1bd4065d6b4e4364a44de84381d583edc10a62a5a7cb374d2bb66766f61f6e82"
+    },
+    "d30a0186c21b0fe5c14762aa38eeeac35a17910a4a7059a74cf9651c4f71fb56": {
+      "kind": "original-1952-amending-articles-absent-in-xml",
+      "report_sha256": "1bd4065d6b4e4364a44de84381d583edc10a62a5a7cb374d2bb66766f61f6e82"
     }
   },
-  "lean_sha256": "ac7658ee253519e02e5aac338fe2cc5f012890276444659f4b44a663dd97e74d",
+  "lean_sha256": "e6ea8c42328462ea271d31b7f7e5167c162dce3924cf4bd83d380ca3b3409f25",
   "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
   "namespace": "JPVerify.CountedSourceReviewCertificates",
-  "report_sha256": "bb8f58e1be6d636df892acb997b0a0c11403942b3a50af73cc12696e3358e2c0"
+  "report_sha256": "1bd4065d6b4e4364a44de84381d583edc10a62a5a7cb374d2bb66766f61f6e82"
 }

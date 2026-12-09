@@ -38,6 +38,42 @@ def analyzer_for(content, area="MainProvision"):
 
 
 class CountedReferenceTests(unittest.TestCase):
+    def test_external_citations_in_balanced_explanatory_parentheses_do_not_leak(self):
+        enclosed = "市町村（地方自治法第一条に規定するものに限る。以下この条において同じ。）について"
+        labels = Titles(("地方自治法",))
+        recovered = list(citations(enclosed + "前二項を適用する。", labels))[-1]
+        self.assertEqual(recovered.kind, "counted-relative")
+        self.assertTrue(recovered.closed_aside)
+        self.assertFalse(recovered.inherited)
+
+        conservative = (
+            "地方自治法 （昭和二十二年法律第六十七号。以下この条において同じ。）により前二項を適用する。",
+            enclosed + "前二項を適用する（施行日。",
+            "地方自治法第一条により、" + enclosed + "前二項を適用する。",
+            enclosed + "（前二項を適用する。）",
+            "市町村（地方自治法第一条に規定するもの）について前二項を適用する。",
+        )
+        for example in conservative:
+            with self.subTest(example=example):
+                retained = list(citations(example, labels))[-1]
+                self.assertFalse(retained.closed_aside)
+                self.assertTrue(retained.inherited)
+
+    def test_published_subsidies_reference_reaches_the_shortage_check(self):
+        report = json.loads(Path("evidence/counted-reference-witnesses.json").read_bytes())
+        source = report["observations"][0]["citation"]
+        article = '<Article Num="14">' + xml_paragraph(1, "前提。") + xml_paragraph(2, source["text"]) + "</Article>"
+        db, analyzer = analyzer_for(article)
+        analyzer.titles = Titles(("地方自治法", "港湾法"))
+        try:
+            _, references, _, _ = analyzer.run_revision(REVISION)
+            hit, = [row for row in references if row[4] == source["quote"]]
+            self.assertEqual([hit[2], hit[3]], source["span"])
+            self.assertEqual(hit[6], "counted-relative-insufficient-siblings")
+            self.assertIn("closed explanatory parentheses", hit[13])
+        finally:
+            db.close()
+
     def test_explicit_count_and_target_modifiers_remain_distinct(self):
         rows = list(citations("前２項を準用し、第三条前二項第一号を除く。", Titles(())))
         self.assertEqual([row.quote for row in rows], ["前２項", "第三条前二項第一号"])

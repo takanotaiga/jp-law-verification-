@@ -49,6 +49,26 @@ class CountedSourceReviewTests(unittest.TestCase):
         valid, output = check(PROOF, bindings, axiom_free=True, namespace=NAMESPACE)
         self.assertTrue(valid, output)
 
+    def test_shortage_queue_retains_the_supported_amendment_and_exact_span(self):
+        report = json.loads(INDEX.read_bytes())
+        covered = [self.result[name]["reference"] for name in ("postwar", "amami", "subsidies", "meti")]
+        covered.extend(self.result["unreviewed_shortages"])
+        self.assertCountEqual(covered, report["shortage_candidates"])
+        self.assertEqual(len(covered), report["status_counts"]["counted-relative-insufficient-siblings"])
+        subsidies = self.result["subsidies"]
+        self.assertEqual(subsidies["reference"]["span"], [610, 613])
+        self.assertEqual(subsidies["reference"]["quote"], "前二項")
+        self.assertEqual(len(subsidies["preceding_local_paragraphs"]), 1)
+        self.assertEqual(subsidies["status"], "verbatim-reference-retained-after-deletion-and-renumbering")
+        linkage = subsidies["prior_witness"]
+        manifest = Path(linkage["manifest"]).read_bytes()
+        self.assertEqual(sha256(manifest).hexdigest(), linkage["manifest_sha256"])
+        self.assertEqual(sha256(Path(linkage["path"]).read_bytes()).hexdigest(), linkage["sha256"])
+        bound = json.loads(manifest)["bindings"]
+        self.assertEqual(len(linkage["certificates"]), 2)
+        self.assertTrue(all(bound[cert]["revision"] == subsidies["reference"]["revision"]
+                            for cert in linkage["certificates"]))
+
     @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "requires archived publications")
     def test_original_publication_replay(self):
         indexed = INDEX.read_bytes()

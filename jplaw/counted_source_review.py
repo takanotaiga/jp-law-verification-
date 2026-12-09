@@ -1,4 +1,4 @@
-"""Adjudicate the three local shortages against official publication layers."""
+"""Adjudicate local shortages against official publication layers."""
 import argparse
 from hashlib import sha256
 import json
@@ -7,6 +7,7 @@ import re
 from tempfile import TemporaryDirectory
 
 from .audit import independent
+from .counted_reference_witness import FINDINGS as PARAGRAPH_FINDINGS, amendment_replay, projection
 from .dated_enactment import xml_record
 from .enactments import house_document
 from .legacy_egov import captures
@@ -38,6 +39,12 @@ METI_WINDOW = {"from": "20150601", "through": "20161231", "captures": [
 METI_AUTHORITY = {"title": "経済産業省組織規則", "announcement": "平成13年1月6日経済産業省令第1号",
                   "promulgated": "2001-01-06"}
 MAIN_ARTICLE = re.compile(r"/Law\[1\]/LawBody\[1\]/MainProvision\[1\]/Article\[(\d+)\]")
+FIRST_PARAGRAPH = "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+METI_SOURCE_PATH = ("/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Division[1]/"
+                    "Article[10]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]")
+SUBSIDIES = PARAGRAPH_FINDINGS[0]
+WITNESS_REPORT = Path("evidence/counted-reference-witnesses.json")
+WITNESS_CERTIFICATES = Path("evidence/counted-reference-witness-certificates.json")
 
 
 def citation_source(root, spec, ref, *, offline):
@@ -131,15 +138,57 @@ def meti(root, ref, *, offline):
             "legal_applicability": "unverified"}
 
 
+def subsidies(root, ref, *, offline):
+    raw, api = xml_record(root, SUBSIDIES, offline=offline)
+    observed = projection(raw, SUBSIDIES)
+    citation = observed["citation"]
+    if any(ref[key] != citation[key] for key in ("path", "span", "quote")):
+        raise ValueError("The independently projected subsidy reference differs from the indexed span")
+    replay = amendment_replay(root, observed, offline=offline)
+    prior_bytes, manifest_bytes = WITNESS_REPORT.read_bytes(), WITNESS_CERTIFICATES.read_bytes()
+    prior, manifest = json.loads(prior_bytes), json.loads(manifest_bytes)
+    prior_hash = sha256(prior_bytes).hexdigest()
+    if (manifest["report_sha256"] != prior_hash or prior["act_93_amendment_replay"] != replay
+            or any(prior["observations"][0][key] != value for key, value in observed.items())):
+        raise ValueError("The reproduced amendment differs from the retained witness")
+    certificates = {key: binding for key, binding in manifest["bindings"].items()
+                    if binding["revision"] == ref["revision"]}
+    if (len(certificates) != 2 or any(binding["report_sha256"] != prior_hash for binding in certificates.values())
+            or sum(binding.get("path") == ref["path"] and binding.get("span") == ref["span"]
+                   for binding in certificates.values()) != 1
+            or sum(binding.get("kind") == replay["status"] for binding in certificates.values()) != 1):
+        raise ValueError("The retained certificates do not bind both the shortage and the amendment")
+    return {"reference": ref, "xml_source": api, "status": replay["status"], "legal_applicability": "unverified",
+            "preceding_local_paragraphs": observed["preceding_local_paragraphs"],
+            "prior_witness": {"path": WITNESS_REPORT.as_posix(), "sha256": prior_hash,
+                              "manifest": WITNESS_CERTIFICATES.as_posix(),
+                              "manifest_sha256": sha256(manifest_bytes).hexdigest(),
+                              "certificates": sorted(certificates)}}
+
+
 def review(root, index, *, offline):
-    by_revision = {row["revision"]: row for row in index["examples"][STATUS]}
-    if (index["status_counts"][STATUS] != 3
-            or by_revision.keys() != {POSTWAR["revision"], AMAMI["revision"], METI[1]["revision"]}):
-        raise ValueError("The three source dispositions must cover the whole shortage queue")
+    rows = index["shortage_candidates"]
+    keys = {(row["revision"], row["path"], tuple(row["span"])) for row in rows}
+    if len(keys) != len(rows) or len(rows) != index["status_counts"].get(STATUS, 0):
+        raise ValueError("The detailed shortage queue must cover each indexed candidate once")
+    reviewers = {
+        (POSTWAR["revision"], FIRST_PARAGRAPH, "前二条"): ("postwar", postwar),
+        (AMAMI["revision"], FIRST_PARAGRAPH, "前四条"): ("amami", amami),
+        (METI[1]["revision"], METI_SOURCE_PATH, "前五号"): ("meti", meti),
+        (SUBSIDIES["revision"], SUBSIDIES["article"] + SUBSIDIES["source"], "前二項"): ("subsidies", subsidies),
+    }
+    reviewed, pending = {}, []
+    for ref in rows:
+        case = reviewers.get((ref["revision"], ref["path"], ref["quote"]))
+        if case is None or case[0] in reviewed:
+            pending.append(ref)
+        else:
+            name, inspect = case
+            reviewed[name] = inspect(root, ref, offline=offline)
+    if len(reviewed) != len(reviewers):
+        raise ValueError("An established source disposition is missing from the shortage queue")
     return {
-        "postwar": postwar(root, by_revision[POSTWAR["revision"]], offline=offline),
-        "amami": amami(root, by_revision[AMAMI["revision"]], offline=offline),
-        "meti": meti(root, by_revision[METI[1]["revision"]], offline=offline),
+        **reviewed, "unreviewed_shortages": pending,
         "limitations": ["the 1952 original establishes the missing amending articles",
                         "the original Amami pages and the METI amending ordinance itself require review",
                         "the comparison encodes visible text and item positions, without deciding legal interpretation"]}
@@ -207,7 +256,9 @@ def main():
     if not args.verify:
         for path, content in artifacts:
             write_atomic(path, content)
-    print(len(bindings), "certificates across three source-review cases")
+    print(len(bindings), "source-review certificates;",
+          len(report["subsidies"]["prior_witness"]["certificates"]), "linked prior certificates;",
+          len(report["unreviewed_shortages"]), "unreviewed shortages")
 
 
 if __name__ == "__main__":

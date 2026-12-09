@@ -59,6 +59,8 @@ EDITION_CUE = re.compile(
     r"なおその効力|なお、その効力|施行前|読替|読み替"
 )
 GENERIC = re.compile(r"(?:法|令|条例|別表|別記|様式|付表|附表|規則)[のノ]?$")
+EXPLANATORY_END = re.compile(r"以下(?:(?:この|同)[条項節章款目編部](?:において|中)?)?同じ。\Z")
+PARENTHETICAL_LAW_HEAD = frozenset("法令律則程約条項号等")
 
 
 @dataclass(frozen=True)
@@ -74,11 +76,43 @@ class Citation:
     supplement: bool = False
     relative: str = ""
     inherited: bool = False
+    closed_aside: bool = False
+
+
+def explanatory_asides(text):
+    """Find balanced outer parentheses with an explicit explanatory ending."""
+    closing = {"(": ")", "（": "）", "「": "」", "『": "』"}
+    stack, nested, asides = [], [], []
+    for index, char in enumerate(text):
+        if char in closing:
+            stack.append((index, closing[char]))
+        elif char in closing.values():
+            if not stack or stack[-1][1] != char:
+                return [], []
+            start, _ = stack.pop()
+            if not stack:
+                nested.append((start, index))
+                head = text[:start].rstrip()
+                if (char in ")）" and head and head[-1] not in PARENTHETICAL_LAW_HEAD
+                        and EXPLANATORY_END.search(text[start + 1:index])):
+                    asides.append((start, index))
+    return ([], []) if stack else (nested, asides)
 
 
 def citations(text, titles):
     end = 0
     external_seen = False
+    external_end = 0
+    exterior_end = 0
+    nested, asides = explanatory_asides(text) if COUNTED_RELATIVE.search(text) else ([], [])
+
+    def remember_external(start, stop):
+        nonlocal external_seen, external_end, exterior_end
+        external_seen = True
+        external_end = stop
+        if not any(left < start and stop <= right for left, right in asides):
+            exterior_end = stop
+
     for anchor in ANCHOR.finditer(text):
         start = anchor.start()
         if start < end:
@@ -88,7 +122,7 @@ def citations(text, titles):
             standalone = LAW_ONLY.match(text, start)
             if standalone:
                 end = standalone.end()
-                external_seen = True
+                remember_external(start, end)
                 yield Citation(start, end, text[start:end], "law-number", law=standalone[0])
             continue
         g = match.groupdict(default="")
@@ -110,10 +144,13 @@ def citations(text, titles):
             continue
         left_context = text[max(0, start-12):start]
         inherited = bool(RANGE.search(left_context))
+        closed_aside = (counted and external_seen and not exterior_end
+                        and not any(left < start <= right for left, right in nested)
+                        and any(left < external_end <= right < start for left, right in asides))
         if not law:
-            inherited |= external_seen or bool(GENERIC.search(left_context))
+            inherited |= (external_seen and not closed_aside) or bool(GENERIC.search(left_context))
         elif not law.startswith("この"):
-            external_seen = True
+            remember_external(start, end)
         if g["item"] and not any(parts[:4]) and text[end:].startswith(("施行日", "様式")):
             inherited = True
         if start and text[start-1] in "上下" and not law:
@@ -128,7 +165,7 @@ def citations(text, titles):
                        key(g["article"], g["suffix"]) if g["article"] else "",
                        number(g["para"]) if g["para"] else "",
                        key(g["item"], g["item_suffix"]) if g["item"] else "",
-                       bool(g["suppl"]), relative, inherited)
+                       bool(g["suppl"]), relative, inherited, bool(closed_aside and not law and not inherited))
 
 
 def quoted_before(text, start):

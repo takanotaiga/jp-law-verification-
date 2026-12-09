@@ -91,7 +91,9 @@ def evaluate(root, db, receipt):
         raise ValueError("A completed index with the same official bundle is required")
     engine = Analyzer(db, meta["asof"])
     status_counts, finite_counts, active_words, current_status = Counter(), Counter(), Counter(), Counter()
+    explanatory_status = Counter()
     examples = defaultdict(list)
+    shortage_candidates = []
     indexed = db.execute("SELECT count(*) FROM revision").fetchone()[0]
     expected = db.execute("SELECT count(*) FROM sentence").fetchone()[0]
     raw_revisions = 0
@@ -123,6 +125,8 @@ def evaluate(root, db, receipt):
                            "target_scope": target_scope, "target_paths": target_paths, "assumptions": assumptions}
                     result.append(ref)
                     status_counts[status] += 1
+                    if token.closed_aside:
+                        explanatory_status[status] += 1
                     finite_counts[token.relative[-1], status] += 1
                     if active and not quoted:
                         active_words[token.relative] += 1
@@ -141,6 +145,8 @@ def evaluate(root, db, receipt):
                 receipt_digest.update(encoded)
                 if len(examples[ref["status"]]) < 3:
                     examples[ref["status"]].append(ref)
+                if ref["status"] == "counted-relative-insufficient-siblings":
+                    shortage_candidates.append(ref)
     return {"asof": meta["asof"], "index_bulk_sha256": meta["bulk_sha256"], "analysis_context_sha256": engine.context,
             "indexed_revisions": indexed, "indexed_sentences": expected, "sql_prefilter_sentences": input_rows,
             "lexical_candidate_sentences": candidate_sentences, "lexical_phrases": literal_phrases,
@@ -150,6 +156,8 @@ def evaluate(root, db, receipt):
                 for level in PROVISION_KIND},
             "active_unquoted_phrase_counts": dict(active_words), "examples": dict(examples),
             "status_in_force_main_and_supplement": dict(current_status),
+            "after_closed_explanatory_parentheses": dict(explanatory_status),
+            "shortage_candidates": shortage_candidates,
             "receipt_sha256": receipt_digest.hexdigest(),
             "limitations": ["resolved targets are ordered XML siblings in the source edition",
                             "consolidated supplementary texts can omit parts of the original enacting provisions",
