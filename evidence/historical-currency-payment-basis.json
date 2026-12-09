@@ -1,0 +1,1810 @@
+{
+  "cases": [
+    {
+      "accounting_scenario_result": [
+        "payment",
+        124871,
+        31
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]",
+        "text": "４８，７００円",
+        "yen": 48700
+      },
+      "cash_scenario_result": [
+        "payment",
+        24974,
+        70
+      ],
+      "difference_accounting_units": 1,
+      "id": "別表三:1:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        80769,
+        9
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[4]/Sentence[1]",
+        "text": "３１，５００円",
+        "yen": 31500
+      },
+      "cash_scenario_result": [
+        "payment",
+        16153,
+        165
+      ],
+      "difference_accounting_units": 4,
+      "id": "別表三:1:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        201282,
+        2
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[3]/Sentence[1]",
+        "text": "７８，５００円",
+        "yen": 78500
+      },
+      "cash_scenario_result": [
+        "payment",
+        40256,
+        80
+      ],
+      "difference_accounting_units": 2,
+      "id": "別表三:2:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        80769,
+        9
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[4]/Sentence[1]",
+        "text": "３１，５００円",
+        "yen": 31500
+      },
+      "cash_scenario_result": [
+        "payment",
+        16153,
+        165
+      ],
+      "difference_accounting_units": 4,
+      "id": "別表三:2:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        290769,
+        9
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[3]/Sentence[1]",
+        "text": "１１３，４００円",
+        "yen": 113400
+      },
+      "cash_scenario_result": [
+        "payment",
+        58153,
+        165
+      ],
+      "difference_accounting_units": 4,
+      "id": "別表三:3:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        131025,
+        25
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[4]/Sentence[1]",
+        "text": "５１，１００円",
+        "yen": 51100
+      },
+      "cash_scenario_result": [
+        "payment",
+        26205,
+        25
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三:3:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        412564,
+        4
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[3]/Sentence[1]",
+        "text": "１６０，９００円",
+        "yen": 160900
+      },
+      "cash_scenario_result": [
+        "payment",
+        82512,
+        160
+      ],
+      "difference_accounting_units": 4,
+      "id": "別表三:4:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        131025,
+        25
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[4]/Sentence[1]",
+        "text": "５１，１００円",
+        "yen": 51100
+      },
+      "cash_scenario_result": [
+        "payment",
+        26205,
+        25
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三:4:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        532820,
+        20
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[3]/Sentence[1]",
+        "text": "２０７，８００円",
+        "yen": 207800
+      },
+      "cash_scenario_result": [
+        "payment",
+        106564,
+        20
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三:5:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        194615,
+        15
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[4]/Sentence[1]",
+        "text": "７５，９００円",
+        "yen": 75900
+      },
+      "cash_scenario_result": [
+        "payment",
+        38923,
+        15
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三:5:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        697692,
+        12
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[3]/Sentence[1]",
+        "text": "２７２，１００円",
+        "yen": 272100
+      },
+      "cash_scenario_result": [
+        "payment",
+        139538,
+        90
+      ],
+      "difference_accounting_units": 2,
+      "id": "別表三:6:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        194615,
+        15
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[4]/Sentence[1]",
+        "text": "７５，９００円",
+        "yen": 75900
+      },
+      "cash_scenario_result": [
+        "payment",
+        38923,
+        15
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三:6:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        861282,
+        2
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+        "text": "３３５，９００円",
+        "yen": 335900
+      },
+      "cash_scenario_result": [
+        "payment",
+        172256,
+        80
+      ],
+      "difference_accounting_units": 2,
+      "id": "別表三:7:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216666,
+        26
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，５００円",
+        "yen": 84500
+      },
+      "cash_scenario_result": [
+        "payment",
+        43333,
+        65
+      ],
+      "difference_accounting_units": 1,
+      "id": "別表三:7:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        966923,
+        3
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[3]/Sentence[1]",
+        "text": "３７７，１００円",
+        "yen": 377100
+      },
+      "cash_scenario_result": [
+        "payment",
+        193384,
+        120
+      ],
+      "difference_accounting_units": 3,
+      "id": "別表三:8:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216666,
+        26
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，５００円",
+        "yen": 84500
+      },
+      "cash_scenario_result": [
+        "payment",
+        43333,
+        65
+      ],
+      "difference_accounting_units": 1,
+      "id": "別表三:8:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        1054615,
+        15
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[3]/Sentence[1]",
+        "text": "４１１，３００円",
+        "yen": 411300
+      },
+      "cash_scenario_result": [
+        "payment",
+        210923,
+        15
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三:9:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216666,
+        26
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，５００円",
+        "yen": 84500
+      },
+      "cash_scenario_result": [
+        "payment",
+        43333,
+        65
+      ],
+      "difference_accounting_units": 1,
+      "id": "別表三:9:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        1296410,
+        10
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[12]/TableColumn[3]/Sentence[1]",
+        "text": "５０５，６００円",
+        "yen": 505600
+      },
+      "cash_scenario_result": [
+        "payment",
+        259282,
+        10
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三:10:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216666,
+        26
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，５００円",
+        "yen": 84500
+      },
+      "cash_scenario_result": [
+        "payment",
+        43333,
+        65
+      ],
+      "difference_accounting_units": 1,
+      "id": "別表三:10:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        1532307,
+        27
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[13]/TableColumn[3]/Sentence[1]",
+        "text": "５９７，６００円",
+        "yen": 597600
+      },
+      "cash_scenario_result": [
+        "payment",
+        306461,
+        105
+      ],
+      "difference_accounting_units": 2,
+      "id": "別表三:11:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216666,
+        26
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，５００円",
+        "yen": 84500
+      },
+      "cash_scenario_result": [
+        "payment",
+        43333,
+        65
+      ],
+      "difference_accounting_units": 1,
+      "id": "別表三:11:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        1713846,
+        6
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[3]/Sentence[1]",
+        "text": "６６８，４００円",
+        "yen": 668400
+      },
+      "cash_scenario_result": [
+        "payment",
+        342769,
+        45
+      ],
+      "difference_accounting_units": 1,
+      "id": "別表三:12:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216666,
+        26
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，５００円",
+        "yen": 84500
+      },
+      "cash_scenario_result": [
+        "payment",
+        43333,
+        65
+      ],
+      "difference_accounting_units": 1,
+      "id": "別表三:12:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        2048974,
+        14
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[15]/TableColumn[3]/Sentence[1]",
+        "text": "７９９，１００円",
+        "yen": 799100
+      },
+      "cash_scenario_result": [
+        "payment",
+        409794,
+        170
+      ],
+      "difference_accounting_units": 4,
+      "id": "別表三:13:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216666,
+        26
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，５００円",
+        "yen": 84500
+      },
+      "cash_scenario_result": [
+        "payment",
+        43333,
+        65
+      ],
+      "difference_accounting_units": 1,
+      "id": "別表三:13:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        2630000,
+        0
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[16]/TableColumn[3]/Sentence[1]",
+        "text": "１，０２５，７００円",
+        "yen": 1025700
+      },
+      "cash_scenario_result": [
+        "payment",
+        526000,
+        0
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三:14:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216666,
+        26
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，５００円",
+        "yen": 84500
+      },
+      "cash_scenario_result": [
+        "payment",
+        43333,
+        65
+      ],
+      "difference_accounting_units": 1,
+      "id": "別表三:14:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        2764871,
+        31
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[17]/TableColumn[3]/Sentence[1]",
+        "text": "１，０７８，３００円",
+        "yen": 1078300
+      },
+      "cash_scenario_result": [
+        "payment",
+        552974,
+        70
+      ],
+      "difference_accounting_units": 1,
+      "id": "別表三:15:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216666,
+        26
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，５００円",
+        "yen": 84500
+      },
+      "cash_scenario_result": [
+        "payment",
+        43333,
+        65
+      ],
+      "difference_accounting_units": 1,
+      "id": "別表三:15:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        3163846,
+        6
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[3]/Sentence[1]",
+        "text": "１，２３３，９００円",
+        "yen": 1233900
+      },
+      "cash_scenario_result": [
+        "payment",
+        632769,
+        45
+      ],
+      "difference_accounting_units": 1,
+      "id": "別表三:16:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        332820,
+        20
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+        "text": "１２９，８００円",
+        "yen": 129800
+      },
+      "cash_scenario_result": [
+        "payment",
+        66564,
+        20
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三:16:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        3254358,
+        38
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[19]/TableColumn[3]/Sentence[1]",
+        "text": "１，２６９，２００円",
+        "yen": 1269200
+      },
+      "cash_scenario_result": [
+        "payment",
+        650871,
+        155
+      ],
+      "difference_accounting_units": 3,
+      "id": "別表三:17:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        332820,
+        20
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+        "text": "１２９，８００円",
+        "yen": 129800
+      },
+      "cash_scenario_result": [
+        "payment",
+        66564,
+        20
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三:17:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        3377435,
+        35
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[3]/Sentence[1]",
+        "text": "１，３１７，２００円",
+        "yen": 1317200
+      },
+      "cash_scenario_result": [
+        "payment",
+        675487,
+        35
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三:18:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        332820,
+        20
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+        "text": "１２９，８００円",
+        "yen": 129800
+      },
+      "cash_scenario_result": [
+        "payment",
+        66564,
+        20
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三:18:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        124615,
+        15
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]",
+        "text": "４８，６００円",
+        "yen": 48600
+      },
+      "cash_scenario_result": [
+        "payment",
+        24923,
+        15
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三ノ二:1:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        80769,
+        9
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[4]/Sentence[1]",
+        "text": "３１，５００円",
+        "yen": 31500
+      },
+      "cash_scenario_result": [
+        "payment",
+        16153,
+        165
+      ],
+      "difference_accounting_units": 4,
+      "id": "別表三ノ二:1:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        201025,
+        25
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[4]/TableColumn[3]/Sentence[1]",
+        "text": "７８，４００円",
+        "yen": 78400
+      },
+      "cash_scenario_result": [
+        "payment",
+        40205,
+        25
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三ノ二:2:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        80769,
+        9
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[4]/Sentence[1]",
+        "text": "３１，５００円",
+        "yen": 31500
+      },
+      "cash_scenario_result": [
+        "payment",
+        16153,
+        165
+      ],
+      "difference_accounting_units": 4,
+      "id": "別表三ノ二:2:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        290512,
+        32
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[3]/Sentence[1]",
+        "text": "１１３，３００円",
+        "yen": 113300
+      },
+      "cash_scenario_result": [
+        "payment",
+        58102,
+        110
+      ],
+      "difference_accounting_units": 2,
+      "id": "別表三ノ二:3:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        130769,
+        9
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[4]/Sentence[1]",
+        "text": "５１，０００円",
+        "yen": 51000
+      },
+      "cash_scenario_result": [
+        "payment",
+        26153,
+        165
+      ],
+      "difference_accounting_units": 4,
+      "id": "別表三ノ二:3:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        411794,
+        34
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[6]/TableColumn[3]/Sentence[1]",
+        "text": "１６０，６００円",
+        "yen": 160600
+      },
+      "cash_scenario_result": [
+        "payment",
+        82358,
+        190
+      ],
+      "difference_accounting_units": 4,
+      "id": "別表三ノ二:4:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        130769,
+        9
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[5]/TableColumn[4]/Sentence[1]",
+        "text": "５１，０００円",
+        "yen": 51000
+      },
+      "cash_scenario_result": [
+        "payment",
+        26153,
+        165
+      ],
+      "difference_accounting_units": 4,
+      "id": "別表三ノ二:4:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        532051,
+        11
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[3]/Sentence[1]",
+        "text": "２０７，５００円",
+        "yen": 207500
+      },
+      "cash_scenario_result": [
+        "payment",
+        106410,
+        50
+      ],
+      "difference_accounting_units": 1,
+      "id": "別表三ノ二:5:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        194358,
+        38
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[4]/Sentence[1]",
+        "text": "７５，８００円",
+        "yen": 75800
+      },
+      "cash_scenario_result": [
+        "payment",
+        38871,
+        155
+      ],
+      "difference_accounting_units": 3,
+      "id": "別表三ノ二:5:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        696666,
+        26
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[3]/Sentence[1]",
+        "text": "２７１，７００円",
+        "yen": 271700
+      },
+      "cash_scenario_result": [
+        "payment",
+        139333,
+        65
+      ],
+      "difference_accounting_units": 1,
+      "id": "別表三ノ二:6:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        194358,
+        38
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[7]/TableColumn[4]/Sentence[1]",
+        "text": "７５，８００円",
+        "yen": 75800
+      },
+      "cash_scenario_result": [
+        "payment",
+        38871,
+        155
+      ],
+      "difference_accounting_units": 3,
+      "id": "別表三ノ二:6:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        860000,
+        0
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+        "text": "３３５，４００円",
+        "yen": 335400
+      },
+      "cash_scenario_result": [
+        "payment",
+        172000,
+        0
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三ノ二:7:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216153,
+        33
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，３００円",
+        "yen": 84300
+      },
+      "cash_scenario_result": [
+        "payment",
+        43230,
+        150
+      ],
+      "difference_accounting_units": 3,
+      "id": "別表三ノ二:7:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        965384,
+        24
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[3]/Sentence[1]",
+        "text": "３７６，５００円",
+        "yen": 376500
+      },
+      "cash_scenario_result": [
+        "payment",
+        193076,
+        180
+      ],
+      "difference_accounting_units": 4,
+      "id": "別表三ノ二:8:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216153,
+        33
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，３００円",
+        "yen": 84300
+      },
+      "cash_scenario_result": [
+        "payment",
+        43230,
+        150
+      ],
+      "difference_accounting_units": 3,
+      "id": "別表三ノ二:8:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        1053076,
+        36
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[3]/Sentence[1]",
+        "text": "４１０，７００円",
+        "yen": 410700
+      },
+      "cash_scenario_result": [
+        "payment",
+        210615,
+        75
+      ],
+      "difference_accounting_units": 1,
+      "id": "別表三ノ二:9:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216153,
+        33
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，３００円",
+        "yen": 84300
+      },
+      "cash_scenario_result": [
+        "payment",
+        43230,
+        150
+      ],
+      "difference_accounting_units": 3,
+      "id": "別表三ノ二:9:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        1294615,
+        15
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[12]/TableColumn[3]/Sentence[1]",
+        "text": "５０４，９００円",
+        "yen": 504900
+      },
+      "cash_scenario_result": [
+        "payment",
+        258923,
+        15
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三ノ二:10:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216153,
+        33
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，３００円",
+        "yen": 84300
+      },
+      "cash_scenario_result": [
+        "payment",
+        43230,
+        150
+      ],
+      "difference_accounting_units": 3,
+      "id": "別表三ノ二:10:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        1530256,
+        16
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[13]/TableColumn[3]/Sentence[1]",
+        "text": "５９６，８００円",
+        "yen": 596800
+      },
+      "cash_scenario_result": [
+        "payment",
+        306051,
+        55
+      ],
+      "difference_accounting_units": 1,
+      "id": "別表三ノ二:11:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216153,
+        33
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，３００円",
+        "yen": 84300
+      },
+      "cash_scenario_result": [
+        "payment",
+        43230,
+        150
+      ],
+      "difference_accounting_units": 3,
+      "id": "別表三ノ二:11:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        1711538,
+        18
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[14]/TableColumn[3]/Sentence[1]",
+        "text": "６６７，５００円",
+        "yen": 667500
+      },
+      "cash_scenario_result": [
+        "payment",
+        342307,
+        135
+      ],
+      "difference_accounting_units": 3,
+      "id": "別表三ノ二:12:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216153,
+        33
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，３００円",
+        "yen": 84300
+      },
+      "cash_scenario_result": [
+        "payment",
+        43230,
+        150
+      ],
+      "difference_accounting_units": 3,
+      "id": "別表三ノ二:12:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        2046153,
+        33
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[15]/TableColumn[3]/Sentence[1]",
+        "text": "７９８，０００円",
+        "yen": 798000
+      },
+      "cash_scenario_result": [
+        "payment",
+        409230,
+        150
+      ],
+      "difference_accounting_units": 3,
+      "id": "別表三ノ二:13:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216153,
+        33
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，３００円",
+        "yen": 84300
+      },
+      "cash_scenario_result": [
+        "payment",
+        43230,
+        150
+      ],
+      "difference_accounting_units": 3,
+      "id": "別表三ノ二:13:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        2626410,
+        10
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[16]/TableColumn[3]/Sentence[1]",
+        "text": "１，０２４，３００円",
+        "yen": 1024300
+      },
+      "cash_scenario_result": [
+        "payment",
+        525282,
+        10
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三ノ二:14:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216153,
+        33
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，３００円",
+        "yen": 84300
+      },
+      "cash_scenario_result": [
+        "payment",
+        43230,
+        150
+      ],
+      "difference_accounting_units": 3,
+      "id": "別表三ノ二:14:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        2761025,
+        25
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[17]/TableColumn[3]/Sentence[1]",
+        "text": "１，０７６，８００円",
+        "yen": 1076800
+      },
+      "cash_scenario_result": [
+        "payment",
+        552205,
+        25
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三ノ二:15:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        216153,
+        33
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[4]/Sentence[1]",
+        "text": "８４，３００円",
+        "yen": 84300
+      },
+      "cash_scenario_result": [
+        "payment",
+        43230,
+        150
+      ],
+      "difference_accounting_units": 3,
+      "id": "別表三ノ二:15:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        3159487,
+        7
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[3]/Sentence[1]",
+        "text": "１，２３２，２００円",
+        "yen": 1232200
+      },
+      "cash_scenario_result": [
+        "payment",
+        631897,
+        85
+      ],
+      "difference_accounting_units": 2,
+      "id": "別表三ノ二:16:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        332564,
+        4
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+        "text": "１２９，７００円",
+        "yen": 129700
+      },
+      "cash_scenario_result": [
+        "payment",
+        66512,
+        160
+      ],
+      "difference_accounting_units": 4,
+      "id": "別表三ノ二:16:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        3250000,
+        0
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[19]/TableColumn[3]/Sentence[1]",
+        "text": "１，２６７，５００円",
+        "yen": 1267500
+      },
+      "cash_scenario_result": [
+        "payment",
+        650000,
+        0
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三ノ二:17:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        332564,
+        4
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+        "text": "１２９，７００円",
+        "yen": 129700
+      },
+      "cash_scenario_result": [
+        "payment",
+        66512,
+        160
+      ],
+      "difference_accounting_units": 4,
+      "id": "別表三ノ二:17:partial",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        3372820,
+        20
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[20]/TableColumn[3]/Sentence[1]",
+        "text": "１，３１５，４００円",
+        "yen": 1315400
+      },
+      "cash_scenario_result": [
+        "payment",
+        674564,
+        20
+      ],
+      "difference_accounting_units": 0,
+      "id": "別表三ノ二:18:full",
+      "quote": [
+        1,
+        39
+      ]
+    },
+    {
+      "accounting_scenario_result": [
+        "payment",
+        332564,
+        4
+      ],
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[5]/TableStruct[1]/Table[1]/TableRow[18]/TableColumn[4]/Sentence[1]",
+        "text": "１２９，７００円",
+        "yen": 129700
+      },
+      "cash_scenario_result": [
+        "payment",
+        66512,
+        160
+      ],
+      "difference_accounting_units": 4,
+      "id": "別表三ノ二:18:partial",
+      "quote": [
+        1,
+        39
+      ]
+    }
+  ],
+  "date": "2016-04-01",
+  "inputs": {
+    "fee_report": "e62236b09e823c5eef132a48c747859f2b034478e75fc00d821a3576bf62109f",
+    "ndl_report": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df"
+  },
+  "limitations": [
+    "the five-cent grid is a conditional comparison, supported by the exchange and withdrawal notices",
+    "the ordinary scope of the Peruvian consumer rounding rule in this consular procedure is unverified",
+    "the later and differently scoped consular publications do not establish the ship fee rule",
+    "South Sudanese fractional units and payable tender as of April 2016 are unverified"
+  ],
+  "peru": {
+    "2011_excerpts": [
+      "Artículo 1. Retirar de circulación las monedas de la denominación de S/. 0,01 a partir del 1 de mayo de 2011.",
+      "Artículo 2. Mantener la denominación de S/. 0,01 como unidad de cuenta, para efectos contables y para las transacciones que se pagan con medios diferentes al efectivo.",
+      "Artículo 3. A partir del 1 de mayo de 2011 las monedas de S/. 0,01 sólo podrán ser canjeadas, por su valor facial, por un plazo ilimitado, en las oficinas del Banco Central de Reserva del Perú o de las empresas del sistema financiero (ESF), en múltiplos de S/. 0,05.",
+      "Artículo 4. A partir del 1 de mayo de 2011, sólo para los pagos en efectivo y sobre el monto total a pagar, se procederá al redondeo tomando como referencia lo dispuesto en el Artículo 44° de la Ley N° 29571, Código de Protección y Defensa del Consumidor, que a la letra dice: “Se encuentra prohibido que los proveedores redondeen los precios en perjuicio del consumidor, salvo que éste manifieste expresamente su aceptación al momento de efectuar el pago del producto o servicio.”"
+    ],
+    "2018_excerpts": [
+      "Artículo 1. Retirar de circulación las monedas de la denominación de S/ 0,05 a partir del 1 de enero de 2019.",
+      "Artículo 5. El retiro de circulación previsto en la presente Circular no afecta el uso del céntimo de Sol y sus múltiplos como unidad de cuenta, ni para el pago de transacciones con medios diferentes al efectivo."
+    ],
+    "accounting_unit": [
+      1,
+      100
+    ],
+    "cash_grid_comparison": [
+      5,
+      100
+    ],
+    "cusco_consular_event": {
+      "date_excerpt": "2016年8月3日（水）",
+      "event": "2016-08-03",
+      "fee_excerpt": "旅券，証明書の 手数料 は，以下のとおりです。",
+      "scope": "passports and certificates",
+      "source": "peru-cusco-consular-2016.html",
+      "tender_excerpt": "現金（ソル）のみの取り扱いとなります。また，お手数ですが，手数料支払いの際に 釣り銭が要らないよう予めご用意ください"
+    },
+    "five_cent_withdrawal_date": "2019-01-01",
+    "law_30381": {
+      "article": "2",
+      "dpi": 180,
+      "excerpt": "el “Nuevo Sol” divisible en 100 “céntimos”, cuyo símbolo será “S/.”, de manera tal que toda referencia al Nuevo Sol se debe entender como Sol, cuyo símbolo es “S/”.",
+      "method": "visually reviewed transcription with independent OCR cue",
+      "page": 1,
+      "pixels": [
+        140,
+        770,
+        575,
+        340
+      ],
+      "publication_page": 568476,
+      "source": "peru-law-30381.pdf"
+    },
+    "measurement_fee_minimum_unit": null,
+    "one_cent_withdrawal_date": "2011-05-01"
+  },
+  "sources": {
+    "peru-circular-002-2011.pdf": {
+      "archive": "currency/peru-circular-002-2011.pdf",
+      "archive_sha1": "B7ZQLGXF6BQPFHUNKE3Q5NJN7JT6EXDS",
+      "bytes": 8161,
+      "issuer": "Banco Central de Reserva del Perú",
+      "sha256": "bca7cc46cfc214489d9534f5009d7ac6c3f3d01e74eaa91badc387e07d36bf4e",
+      "url": "https://web.archive.org/web/20120816100056id_/http://www.bcrp.gob.pe:80/docs/Transparencia/Normas-Legales/Circulares/2011/Circular-002-2011-BCRP.pdf"
+    },
+    "peru-circular-033-2018.pdf": {
+      "archive": "currency/peru-circular-033-2018.pdf",
+      "archive_sha1": "NEZAWPXIUXLIDI7FGWQPHZOD3NOVV46J",
+      "bytes": 81574,
+      "issuer": "Banco Central de Reserva del Perú",
+      "sha256": "3280cbe4521f0c62ea0645247ed14c11c5fe6fa85c6ccc8069d3b806bc871f46",
+      "url": "https://web.archive.org/web/20190717190401id_/http://www.bcrp.gob.pe:80/docs/Transparencia/Normas-Legales/Circulares/2018/circular-033-2018-bcrp.pdf"
+    },
+    "peru-cusco-consular-2016.html": {
+      "archive": "currency/peru-cusco-consular-2016.html",
+      "bytes": 20711,
+      "issuer": "Embassy of Japan in Peru",
+      "sha256": "e839c19db2d8700cdc33ef48a41d0d2ad97aeac8e7d757a9f20fba725e9bb3f9",
+      "url": "https://www.pe.emb-japan.go.jp/itprtop_ja/00_000004.html"
+    },
+    "peru-law-30381.pdf": {
+      "archive": "currency/peru-law-30381.pdf",
+      "archive_sha1": "YMJNTXYJUPJGV4WZNDXIUDNQLVTLGPDT",
+      "bytes": 711184,
+      "issuer": "Congreso de la República del Perú",
+      "sha256": "4210ba65b8fd5784aa7f4eb5b12df75a08e264f507070a12b8e07b48f55b9bde",
+      "url": "https://web.archive.org/web/20180219161604id_/http://www.leyes.congreso.gob.pe:80/Documentos/Leyes/30381.pdf"
+    },
+    "south-sudan-bank-act-2011.pdf": {
+      "archive": "currency/south-sudan-bank-act-2011.pdf",
+      "archive_sha1": "JGOXAIQNZEIQ675CIHHBJCGAKRUDKCQU",
+      "bytes": 14868985,
+      "issuer": "Bank of South Sudan",
+      "sha256": "497eee7a3e1f8ff3510f70f6ba641f22c5cb754a8c32b208f5647aa02f2102bc",
+      "url": "https://web.archive.org/web/20210812215509id_/http://www.boss.gov.ss/reg/2011/TheBankofSouthSudanAct.2011.pdf"
+    },
+    "south-sudan-consular-2025.pdf": {
+      "archive": "currency/south-sudan-consular-2025.pdf",
+      "bytes": 70947,
+      "issuer": "Embassy of Japan in South Sudan",
+      "sha256": "dc0451ddb676c23d0948a73c091c63cb14c7fdb5ffb9dab09a20c103fc61a77b",
+      "url": "https://www.ss.emb-japan.go.jp/files/100875102.pdf"
+    }
+  },
+  "south_sudan": {
+    "accounting_unit": null,
+    "bank_act_2011": {
+      "dpi": 145,
+      "excerpt": "The currency of South Sudan and its monetary unit is the South Sudanese pound, the symbol of which shall be “SSP.” The South Sudanese pound shall be issued and put into circulation by the Bank.",
+      "method": "visually reviewed transcription with independent OCR cue",
+      "page": 29,
+      "pixels": [
+        85,
+        450,
+        1020,
+        310
+      ],
+      "printed_page": 23,
+      "section": "39",
+      "source": "south-sudan-bank-act-2011.pdf"
+    },
+    "cash_grid_comparison": null,
+    "consular_listing_2025": {
+      "currency_label": "単位：南－ダンポンド（SSP）",
+      "heading": "2025年度(令和7年)領事手数料一覧（南スーダン）",
+      "page": 1,
+      "source": "south-sudan-consular-2025.pdf"
+    },
+    "measurement_example": {
+      "amount_source": {
+        "path": "/Law[1]/LawBody[1]/AppdxTable[4]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[3]/Sentence[1]",
+        "text": "４８，７００円",
+        "yen": 48700
+      },
+      "measurement_result": [
+        "unknown"
+      ],
+      "quote": [
+        100,
+        630
+      ]
+    },
+    "measurement_fee_minimum_unit": null
+  },
+  "summary": {
+    "different_truncated_amount": 52,
+    "largest_difference_in_accounting_units": 4,
+    "schedule_rows": 72
+  }
+}

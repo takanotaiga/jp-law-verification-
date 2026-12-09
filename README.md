@@ -132,6 +132,8 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make currency-rule-census` rechecks the corpus-wide lexical screening of currency conversion and fractions. It preserves nearby sentences and independently verifies each result against the indexed source XML. [Census results](evidence/currency-rule-census.json)
 
+`make currency-payment-basis-audit` replays dated Peruvian currency and cash sources, compares the resulting calculation scenarios using official ship fee amounts, and checks that consular measurement instructions require their own evidence. The audit uses Poppler and Tesseract for scans of two legislative sources. [Evidence and reproduction](GOALS.md#会計単位現金と領事館の測度手数料)
+
 `make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 53 reconstructed and 8 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.

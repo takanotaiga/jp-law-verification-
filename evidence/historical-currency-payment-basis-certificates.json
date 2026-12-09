@@ -1,0 +1,123 @@
+{
+  "bindings": {
+    "11f3150c8a3c0b809932bbb0beaf45ea4767a935eea3e21286b14d86b1d55c7b": {
+      "cases": [
+        "別表三:10:full",
+        "別表三:10:partial",
+        "別表三:11:full",
+        "別表三:11:partial",
+        "別表三:12:full",
+        "別表三:12:partial",
+        "別表三:13:full",
+        "別表三:13:partial",
+        "別表三:14:full",
+        "別表三:14:partial",
+        "別表三:15:full",
+        "別表三:15:partial",
+        "別表三:16:full",
+        "別表三:16:partial",
+        "別表三:17:full",
+        "別表三:17:partial",
+        "別表三:18:full",
+        "別表三:18:partial"
+      ],
+      "report_sha256": "e89f3850dce31b58e9f7e32f5d6f4aa639aea7b40e9b338d1662f36167af327f"
+    },
+    "2af9df536c78b1a84372c767abb0bccd771e37966a677c7fc4d6379862e2a211": {
+      "cases": [
+        "south-sudan-measurement-unit-unverified"
+      ],
+      "report_sha256": "e89f3850dce31b58e9f7e32f5d6f4aa639aea7b40e9b338d1662f36167af327f"
+    },
+    "2c02fc12fac5ccafc966ddf5c2a9eed3fbad68e65be560ef213d7c85b35939b0": {
+      "cases": [
+        "別表三ノ二:10:full",
+        "別表三ノ二:10:partial",
+        "別表三ノ二:11:full",
+        "別表三ノ二:11:partial",
+        "別表三ノ二:12:full",
+        "別表三ノ二:12:partial",
+        "別表三ノ二:13:full",
+        "別表三ノ二:13:partial",
+        "別表三ノ二:14:full",
+        "別表三ノ二:14:partial",
+        "別表三ノ二:15:full",
+        "別表三ノ二:15:partial",
+        "別表三ノ二:16:full",
+        "別表三ノ二:16:partial",
+        "別表三ノ二:17:full",
+        "別表三ノ二:17:partial",
+        "別表三ノ二:18:full",
+        "別表三ノ二:18:partial"
+      ],
+      "report_sha256": "e89f3850dce31b58e9f7e32f5d6f4aa639aea7b40e9b338d1662f36167af327f"
+    },
+    "387e3ba6a03461a1f64fa20d7d869427b3f0fbe2155c47361a3ccc21c4e47132": {
+      "cases": [
+        "nested-grid-bounds"
+      ],
+      "report_sha256": "e89f3850dce31b58e9f7e32f5d6f4aa639aea7b40e9b338d1662f36167af327f"
+    },
+    "c300ff9374ca706ff2d1a1d505cc9345de9c1cffc6d664b08b415b5de0e05f10": {
+      "cases": [
+        "別表三:1:full",
+        "別表三:1:partial",
+        "別表三:2:full",
+        "別表三:2:partial",
+        "別表三:3:full",
+        "別表三:3:partial",
+        "別表三:4:full",
+        "別表三:4:partial",
+        "別表三:5:full",
+        "別表三:5:partial",
+        "別表三:6:full",
+        "別表三:6:partial",
+        "別表三:7:full",
+        "別表三:7:partial",
+        "別表三:8:full",
+        "別表三:8:partial",
+        "別表三:9:full",
+        "別表三:9:partial"
+      ],
+      "report_sha256": "e89f3850dce31b58e9f7e32f5d6f4aa639aea7b40e9b338d1662f36167af327f"
+    },
+    "f362c020bfe31de456f11f0c93e0ce1b4020abfae5dc03a82b9e0d44104ecc1b": {
+      "cases": [
+        "independent-ship-fee-rule"
+      ],
+      "report_sha256": "e89f3850dce31b58e9f7e32f5d6f4aa639aea7b40e9b338d1662f36167af327f"
+    },
+    "f3bf5323f0bf163e0ffb0772ed49588d7a46aa59aa15a07400b5ca8c37962873": {
+      "cases": [
+        "別表三ノ二:1:full",
+        "別表三ノ二:1:partial",
+        "別表三ノ二:2:full",
+        "別表三ノ二:2:partial",
+        "別表三ノ二:3:full",
+        "別表三ノ二:3:partial",
+        "別表三ノ二:4:full",
+        "別表三ノ二:4:partial",
+        "別表三ノ二:5:full",
+        "別表三ノ二:5:partial",
+        "別表三ノ二:6:full",
+        "別表三ノ二:6:partial",
+        "別表三ノ二:7:full",
+        "別表三ノ二:7:partial",
+        "別表三ノ二:8:full",
+        "別表三ノ二:8:partial",
+        "別表三ノ二:9:full",
+        "別表三ノ二:9:partial"
+      ],
+      "report_sha256": "e89f3850dce31b58e9f7e32f5d6f4aa639aea7b40e9b338d1662f36167af327f"
+    }
+  },
+  "kernel_inputs": {
+    "JPVerify/BondAdministration.lean": "c5a95d3da0ce5e278b1d70cbc33e65eb2c23626e048730dc1cad947824e30eca",
+    "JPVerify/CurrencyPaymentBasis.lean": "1b9cd691f13b386f0c1c7e1eb945d87483bbd6072cae3a25732a185ef086432f",
+    "JPVerify/ForeignMeasurementFee.lean": "d9bde2880069a182b091b7568f5d5a3b14596fe05b5618c40e15b2ca17814f04",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "lean_sha256": "495958875d8fe35733e954a6670f48395249ba9c4b427790b26493186199c9c0",
+  "namespace": "JPVerify.CurrencyPaymentBasisCertificates",
+  "report_sha256": "e89f3850dce31b58e9f7e32f5d6f4aa639aea7b40e9b338d1662f36167af327f"
+}
