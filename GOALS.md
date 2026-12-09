@@ -116,6 +116,12 @@ e-Govの8版を選択し、1版をキャッシュした時点で取得プロセ�
 
 基準索引と履歴一覧を取得した環境で `python -m jplaw.history_text --replay-manifest evidence/history-national-first-unprioritized-batch.json --replay-manifest evidence/history-national-first-unprioritized-retry.json --output data/history-national-first-unprioritized-replay.json` を実行し、成功応答を再取得してハッシュを照合する。続けて `make history-national-first-xml-audit` で独立XML監査を再生する。
 
+続く `--spread-laws` では、直前の124法令と重ならない1,024法令から1版ずつ保存した。初回に取得できなかった27版では、XMLを要求したのにHTTP 200のHTML応答が返った。直列再試行で27版すべてのXMLを取得した。2回の独立監査で1,582,886要素、281,478構造節点、453,046文を照合し、差異は0件。履歴一覧54,429版のうち、本文保存済みは19,820版（36.41%）、本文がないのは34,609版だった。 [取得記録](evidence/history-national-first-spread-batch.json) · [再試行記録](evidence/history-national-first-spread-retry.json) · [独立XML監査](evidence/history-national-first-spread-xml-audit.json) · [再試行の独立XML監査](evidence/history-national-first-spread-retry-xml-audit.json) · [履歴本文台帳](evidence/history-coverage-after-national-spread.json)
+
+両バッチの本則から法令番号と条項が明示された36,099引用を抽出し、独立XML解析で全件の原文範囲を照合した。候補版との組で表示上の条項が存在するものは26,183、対象条項が本則に見つからないものは102、本則が空のものは110、候補版の本文が未保存のものは11,064だった。内訳は取得順に依存する。抽出対象外の参照を含めた漏れの評価と個々の条項の法的適用は未検証。 [版ID順の監査](evidence/history-national-first-crossref-audit.json) · [法令の分散取得の監査](evidence/history-national-first-spread-crossref-audit.json)
+
+分散取得分の対象本文744版をe-Govの応答または公式配布XMLから読み直し、2,448組の条項パスと状態を独立に確認した。条項がある2,402組を、5モジュールのLean証明で公理依存ゼロとして再検査した。この証明は候補版での表示上の条項の存在を確認する。原文から再検査するには各取得台帳と対象版台帳を `history_text --replay-manifest` に指定し、`make history-national-spread-audit` を実行する。取得済みの本文と解析キャッシュを使用した全再検査は84.093秒、子プロセス単体の最大RSSは328,776 KiB。版ID順の引用範囲の再検査は `make history-national-first-crossref-audit`。 [版ID順の対象版台帳](evidence/history-national-first-crossref-target-bodies.json) · [分散取得の対象版台帳](evidence/history-national-first-spread-crossref-target-bodies.json) · [分散取得の証明台帳](evidence/history-national-first-spread-target-certificates.json)
+
 ### 履歴参照の候補版を全件照合
 
 以前の履歴参照レポートで版候補を得た2,400引用を対象に、手元になかった本文をe-Govの版ID指定で取得した。新たに86法令809版を保存した。独立XML監査で11,569,383要素、2,611,266構造ノード、2,801,042文を照合し、差異は0件だった。新規本文の照合で940引用の原文範囲を再検査し、1,161の引用・候補版の組に対象条項があることを確認した。新規1,161組の証明は Lean の trust 0 で公理依存ゼロだった。独立解析で照合した対象節点と祖先の情報を証明生成に再利用し、224.88秒で保存済み証明書の再生成と検査を終えた。 [各版の構造監査](evidence/history-backlog-batch-audit.json) · [追加分の原文照合](evidence/history-backlog-target-changes.json) · [証明書台帳](evidence/history-backlog-certificates.json)

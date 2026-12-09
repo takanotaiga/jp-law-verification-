@@ -1,0 +1,40 @@
+{
+  "asof": "2026-12-08",
+  "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "counts": {
+    "candidate_editions": 4983,
+    "edition_statuses": {
+      "address-absent": 96,
+      "address-present": 23781,
+      "body-unavailable": 10478,
+      "main-provision-unavailable": 70
+    },
+    "missing_candidate_editions": 2004,
+    "missing_candidate_laws": 247,
+    "reference_statuses": {
+      "cessation-context-unresolved": 2,
+      "context-unresolved": 685,
+      "edition-candidates": 25514,
+      "edition-unavailable": 102,
+      "law-unavailable": 1872,
+      "paragraph-context-unresolved": 3479,
+      "pre-cessation-context-unresolved": 2
+    },
+    "references": 31656,
+    "source_revisions": 1022,
+    "source_revisions_with_references": 964
+  },
+  "independent_source_spans": {
+    "revisions": 964,
+    "spans": 31656
+  },
+  "legal_applicability": "unverified",
+  "report_sha256": "a324db291f78c917925758388eb275a56cdaa03e0678495c0cab4b8e46ecee00",
+  "scope": "Explicitly numbered cross-law citations in unquoted main-provision XML",
+  "source_manifests": {
+    "evidence/history-national-first-unprioritized-batch.json": "466c3011b16be260f0c3893cc0dba735de0784bd94dd5e22afc202d675a45d86",
+    "evidence/history-national-first-unprioritized-retry.json": "6b453fcdf45fca59cf6d27f3976d1b326ad03fe366b6598df64ee401bca38b78"
+  },
+  "target_archive_dependencies": 2716,
+  "target_archive_manifest_sha256": "02533fc1f094ccc8d113e746cbbf34dc4d7d765215ed771111c3a6d4ec6324d9"
+}

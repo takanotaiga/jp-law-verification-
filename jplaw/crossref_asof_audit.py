@@ -27,18 +27,18 @@ def main_unit_paths(nodes):
             if kind in {"Article", "Paragraph"} and not quoted and MAIN_UNIT_PATH.fullmatch(path)]
 
 
-def address_paths(nodes, address, *, scope=MAIN):
+def address_paths(nodes, address, *, scope=MAIN, include_inactive=False):
     if scope != MAIN and not SUPPLEMENT_PATH.fullmatch(scope):
         raise ValueError(f"Unsupported consolidated address scope: {scope}")
     article_path = ARTICLE_PATH if scope == MAIN else re.compile(re.escape(scope) + CONTAINERS + r"/Article\[[1-9]\d*\]")
     article, paragraph, item = address
     parents = {p for p, (kind, number, deleted, hidden, quoted) in nodes.items()
-               if kind == "Article" and number == article and not (deleted or hidden or quoted)
+               if kind == "Article" and number == article and not quoted and (include_inactive or not (deleted or hidden))
                and article_path.fullmatch(p)}
     for key, level in ((paragraph, "Paragraph"), (item, "Item")):
         if key:
             parents = {p for p, (kind, number, deleted, hidden, quoted) in nodes.items()
-                       if kind == level and number == key and not (deleted or hidden or quoted)
+                       if kind == level and number == key and not quoted and (include_inactive or not (deleted or hidden))
                        and p.rsplit("/", 1)[0] in parents}
     return sorted(parents)
 
