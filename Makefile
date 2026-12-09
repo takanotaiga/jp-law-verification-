@@ -35,6 +35,7 @@ ASOF ?= 2026-12-08
 .PHONY: history-source-new-revisions-audit history-source-new-nonpresent-audit history-source-new-revisions-priority-audit addressed-opposition-pilot-audit
 .PHONY: history-source-new-revisions-second-priority-audit
 .PHONY: history-source-new-revisions-third-priority-audit history-ship-citation-year-audit
+.PHONY: history-source-new-revisions-fourth-priority-audit history-supplement-alternatives-audit
 .PHONY: history-source-new-unqualified-scan history-source-new-unqualified-audit civil-jurisdiction-table-expansion-audit
 .PHONY: history-source-expanded-ndl-context-audit history-jfc-trust-method-audit privacy-existence-notice-audit
 .PHONY: appendix-column-audit permission-prohibition-diagnostic-audit
@@ -156,6 +157,8 @@ HISTORY_NEW_SECOND_PRIORITY_MANIFESTS = --manifest evidence/history-source-new-r
 	--manifest evidence/history-source-new-revisions-second-priority-retry.json
 HISTORY_NEW_THIRD_PRIORITY_MANIFESTS = --manifest evidence/history-source-new-revisions-third-priority-batch.json \
 	--manifest evidence/history-source-new-revisions-third-priority-retry.json
+HISTORY_NEW_FOURTH_PRIORITY_MANIFESTS = --manifest evidence/history-source-new-revisions-fourth-priority-batch.json \
+	--manifest evidence/history-source-new-revisions-fourth-priority-retry.json
 HISTORY_NEW_ITEM_MANIFESTS = --pre-api-manifest evidence/history-backlog-source-target-bodies.json \
 	--pre-api-manifest evidence/history-source-new-revisions-target-bodies.json \
 	--pre-api-manifest evidence/history-source-new-revisions-priority-batch.json \
@@ -191,6 +194,8 @@ history-retained-proof-check:
 		--shard-dir evidence/cases/HistoricalExpandedSecondPriorityTargets
 	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-new-revisions-third-priority-target-certificates.json \
 		--shard-dir evidence/cases/HistoricalExpandedThirdPriorityTargets
+	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-new-revisions-fourth-priority-target-certificates.json \
+		--shard-dir evidence/cases/HistoricalExpandedFourthPriorityTargets
 
 history-source-priority-audit: history-backlog-source-audit
 	lake build
@@ -289,6 +294,18 @@ history-source-new-revisions-third-priority-audit: history-source-new-revisions-
 	$(PYTHON) -m jplaw.history_candidate_proof --verify --baseline data/history-source-new-revisions-second-priority-review/scan.json \
 		--report data/history-source-new-revisions-third-priority-review/changes.json $(HISTORY_NEW_THIRD_PRIORITY_MANIFESTS) \
 		--shard-dir evidence/cases/HistoricalExpandedThirdPriorityTargets --output evidence/history-source-new-revisions-third-priority-target-certificates.json
+
+history-source-new-revisions-fourth-priority-audit: history-source-new-revisions-third-priority-audit
+	$(PYTHON) -m jplaw.history_target_refresh --report data/history-source-new-revisions-third-priority-review/scan.json \
+		$(HISTORY_NEW_FOURTH_PRIORITY_MANIFESTS) --bundle --verify-source-spans --output data/history-source-new-revisions-fourth-priority-review
+	cmp data/history-source-new-revisions-fourth-priority-review/summary.json evidence/history-source-new-revisions-fourth-priority-target-summary.json
+	$(PYTHON) -m jplaw.history_candidate_proof --verify --baseline data/history-source-new-revisions-third-priority-review/scan.json \
+		--report data/history-source-new-revisions-fourth-priority-review/changes.json $(HISTORY_NEW_FOURTH_PRIORITY_MANIFESTS) \
+		--shard-dir evidence/cases/HistoricalExpandedFourthPriorityTargets --output evidence/history-source-new-revisions-fourth-priority-target-certificates.json
+
+history-supplement-alternatives-audit: history-source-new-revisions-fourth-priority-audit
+	$(PYTHON) -m jplaw.history_supplement_alternatives --verify --scan data/history-source-new-revisions-fourth-priority-review/scan.json \
+		--output evidence/history-source-expanded-supplement-alternatives.json
 
 history-source-expanded-ndl-context-audit: history-source-new-revisions-second-priority-audit
 	$(PYTHON) -m jplaw.ndl_history --baseline data/history-source-new-revisions-second-priority-review/scan.json \

@@ -1,0 +1,309 @@
+{
+  "candidate_pairs": 87,
+  "candidates": [
+    {
+      "alternatives": [
+        {
+          "amending_law_number": null,
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[2]",
+          "printed_label": "附　則",
+          "supplement_path": "/Law[1]/LawBody[1]/SupplProvision[1]"
+        }
+      ],
+      "source": {
+        "address": [
+          "32",
+          "",
+          ""
+        ],
+        "asof": "2017-06-02",
+        "law_candidates": [
+          "323AC0000000109"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和二十三年法律第百九号）第三十二条",
+        "revision": "323AC0000000144_20170602_429AC0000000045",
+        "source_sha256": "0c56b596fd3eb2979de9e9a8d676f7173c5a966c4bc9e625bb4815bf66ee6dd5",
+        "span": [
+          53,
+          71
+        ],
+        "status": "edition-candidates",
+        "targets": [
+          {
+            "paths": [],
+            "revision": "323AC0000000109_20170401_429AC0000000003",
+            "source_sha256": "65290c1442c073e8615377b8dbe0367ddfb12685ec4d768846ed19f9ad9bc164",
+            "status": "address-absent",
+            "verification": "production and independent XML address paths agree"
+          }
+        ]
+      },
+      "source_sentence": "都道府県並びに地方自治法（昭和二十二年法律第六十七号）第二百五十二条の十九第一項の指定都市及び地方財政法（昭和二十三年法律第百九号）第三十二条の規定により戦災による財政上の特別の必要を勘案して総務大臣が指定する市（以下これらの市を特定市という。）は、同条に規定する公共事業その他公益の増進を目的とする事業で地方行政の運営上緊急に推進する必要があるものとして総務省令で定める事業（次項及び第六条第三項において「公共事業等」という。）の費用の財源に充てるため必要があると認めたときは、都道府県及び特定市の議会が議決した金額の範囲内において、この法律の定めるところに従い、総務大臣の許可を受けて、当せん金付証票を発売することができる。",
+      "target": {
+        "paths": [],
+        "revision": "323AC0000000109_20170401_429AC0000000003",
+        "source_sha256": "65290c1442c073e8615377b8dbe0367ddfb12685ec4d768846ed19f9ad9bc164",
+        "status": "address-absent",
+        "verification": "production and independent XML address paths agree"
+      }
+    },
+    {
+      "alternatives": [
+        {
+          "amending_law_number": "平成一九年三月三〇日法律第六号",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[65]/Article[3]/Paragraph[1]",
+          "printed_label": "附　則",
+          "supplement_path": "/Law[1]/LawBody[1]/SupplProvision[65]"
+        }
+      ],
+      "source": {
+        "address": [
+          "157",
+          "1",
+          ""
+        ],
+        "asof": "2018-04-01",
+        "law_candidates": [
+          "337AC0000000066"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和三十七年法律第六十六号）第百五十七条第一項",
+        "revision": "331CO0000000337_20180401_429CO0000000127",
+        "source_sha256": "dc54f59f8ed427d3b49e26039b7bf073c39e32f326e6cebfd1fd9fa5c69c549d",
+        "span": [
+          6,
+          29
+        ],
+        "status": "edition-candidates",
+        "targets": [
+          {
+            "paths": [],
+            "revision": "337AC0000000066_20180401_427AC0000000009",
+            "source_sha256": "4be5d466411d9a93e029a657159a8e274ef38adae59c1b8bd2811ced4136df7d",
+            "status": "address-absent"
+          },
+          {
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+            ],
+            "revision": "337AC0000000066_20180401_429AC0000000004",
+            "source_sha256": "a3a61965fdddeb0101f10553f9b884d2eee093175a62649076006bf60eca4b9a",
+            "status": "address-present"
+          },
+          {
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+            ],
+            "revision": "337AC0000000066_20180401_430AC0000000007",
+            "source_sha256": "357686122ec317d3bd4e1eaaa9d73829a20f26026defd36468418e5aeb26d22c",
+            "status": "address-present"
+          }
+        ]
+      },
+      "source_sentence": "国税通則法（昭和三十七年法律第六十六号）第百五十七条第一項又は関税法（昭和二十九年法律第六十一号）第百四十六条第一項（とん税法（昭和三十二年法律第三十七号）第十四条及び特別とん税法（昭和三十二年法律第三十八号）第十二条において準用する場合を含む。）の規定による通告処分に基づき納付する金額に係る徴収金",
+      "target": {
+        "paths": [],
+        "revision": "337AC0000000066_20180401_427AC0000000009",
+        "source_sha256": "4be5d466411d9a93e029a657159a8e274ef38adae59c1b8bd2811ced4136df7d",
+        "status": "address-absent"
+      }
+    },
+    {
+      "alternatives": [
+        {
+          "amending_law_number": "平成一九年三月三〇日法律第六号",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[65]/Article[3]/Paragraph[1]",
+          "printed_label": "附　則",
+          "supplement_path": "/Law[1]/LawBody[1]/SupplProvision[65]"
+        }
+      ],
+      "source": {
+        "address": [
+          "157",
+          "1",
+          ""
+        ],
+        "asof": "2018-04-01",
+        "law_candidates": [
+          "337AC0000000066"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和三十七年法律第六十六号）第百五十七条第一項",
+        "revision": "331CO0000000337_20180401_430CO0000000054",
+        "source_sha256": "dbebb1961ce9929abd1d5f38e63cfaabbb28e9095da178410583e70b12b7092d",
+        "span": [
+          6,
+          29
+        ],
+        "status": "edition-candidates",
+        "targets": [
+          {
+            "paths": [],
+            "revision": "337AC0000000066_20180401_427AC0000000009",
+            "source_sha256": "4be5d466411d9a93e029a657159a8e274ef38adae59c1b8bd2811ced4136df7d",
+            "status": "address-absent"
+          },
+          {
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+            ],
+            "revision": "337AC0000000066_20180401_429AC0000000004",
+            "source_sha256": "a3a61965fdddeb0101f10553f9b884d2eee093175a62649076006bf60eca4b9a",
+            "status": "address-present"
+          },
+          {
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+            ],
+            "revision": "337AC0000000066_20180401_430AC0000000007",
+            "source_sha256": "357686122ec317d3bd4e1eaaa9d73829a20f26026defd36468418e5aeb26d22c",
+            "status": "address-present"
+          }
+        ]
+      },
+      "source_sentence": "国税通則法（昭和三十七年法律第六十六号）第百五十七条第一項又は関税法（昭和二十九年法律第六十一号）第百四十六条第一項（とん税法（昭和三十二年法律第三十七号）第十四条及び特別とん税法（昭和三十二年法律第三十八号）第十二条において準用する場合を含む。）の規定による通告処分に基づき納付する金額に係る徴収金",
+      "target": {
+        "paths": [],
+        "revision": "337AC0000000066_20180401_427AC0000000009",
+        "source_sha256": "4be5d466411d9a93e029a657159a8e274ef38adae59c1b8bd2811ced4136df7d",
+        "status": "address-absent"
+      }
+    },
+    {
+      "alternatives": [
+        {
+          "amending_law_number": "平成一九年三月三〇日法律第六号",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[65]/Article[3]/Paragraph[1]",
+          "printed_label": "附　則",
+          "supplement_path": "/Law[1]/LawBody[1]/SupplProvision[65]"
+        }
+      ],
+      "source": {
+        "address": [
+          "157",
+          "1",
+          ""
+        ],
+        "asof": "2018-04-01",
+        "law_candidates": [
+          "337AC0000000066"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[8]/Subsection[1]/Article[2]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和三十七年法律第六十六号）第百五十七条第一項",
+        "revision": "408AC0000000095_20180401_429AC0000000004",
+        "source_sha256": "05d00ef01e234c8aa70ee0a344cf935fe41d7fc0b5a51715bb305c5afd7ae06b",
+        "span": [
+          135,
+          158
+        ],
+        "status": "edition-candidates",
+        "targets": [
+          {
+            "paths": [],
+            "revision": "337AC0000000066_20180401_427AC0000000009",
+            "source_sha256": "4be5d466411d9a93e029a657159a8e274ef38adae59c1b8bd2811ced4136df7d",
+            "status": "address-absent"
+          },
+          {
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+            ],
+            "revision": "337AC0000000066_20180401_429AC0000000004",
+            "source_sha256": "a3a61965fdddeb0101f10553f9b884d2eee093175a62649076006bf60eca4b9a",
+            "status": "address-present"
+          },
+          {
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+            ],
+            "revision": "337AC0000000066_20180401_430AC0000000007",
+            "source_sha256": "357686122ec317d3bd4e1eaaa9d73829a20f26026defd36468418e5aeb26d22c",
+            "status": "address-present"
+          }
+        ]
+      },
+      "source_sentence": "租税等の請求権（共助対象外国租税の請求権を除く。）のうち、これを免れ、若しくは免れようとし、不正の行為によりその還付を受け、又は徴収して納付し、若しくは納入すべきものを納付せず、若しくは納入しなかったことにより、更生手続開始後懲役若しくは罰金に処せられ、又は国税通則法（昭和三十七年法律第六十六号）第百五十七条第一項若しくは地方税法（昭和二十五年法律第二百二十六号）第二十二条の二十八第一項の規定による通告の旨を履行した場合における、免れ、若しくは免れようとし、還付を受け、又は納付せず、若しくは納入しなかった額の租税等の請求権で届出のないもの",
+      "target": {
+        "paths": [],
+        "revision": "337AC0000000066_20180401_427AC0000000009",
+        "source_sha256": "4be5d466411d9a93e029a657159a8e274ef38adae59c1b8bd2811ced4136df7d",
+        "status": "address-absent"
+      }
+    },
+    {
+      "alternatives": [
+        {
+          "amending_law_number": "平成一九年三月三〇日法律第六号",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[65]/Article[3]/Paragraph[1]",
+          "printed_label": "附　則",
+          "supplement_path": "/Law[1]/LawBody[1]/SupplProvision[65]"
+        }
+      ],
+      "source": {
+        "address": [
+          "157",
+          "1",
+          ""
+        ],
+        "asof": "2018-04-01",
+        "law_candidates": [
+          "337AC0000000066"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[2]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+        "quote": "昭和三十七年法律第六十六号）第百五十七条第一項",
+        "revision": "414AC0000000154_20180401_429AC0000000004",
+        "source_sha256": "68573c64c77133ee3febeb96f2b0f45a07184ef8f75800c6e4507671d4e03441",
+        "span": [
+          135,
+          158
+        ],
+        "status": "edition-candidates",
+        "targets": [
+          {
+            "paths": [],
+            "revision": "337AC0000000066_20180401_427AC0000000009",
+            "source_sha256": "4be5d466411d9a93e029a657159a8e274ef38adae59c1b8bd2811ced4136df7d",
+            "status": "address-absent"
+          },
+          {
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+            ],
+            "revision": "337AC0000000066_20180401_429AC0000000004",
+            "source_sha256": "a3a61965fdddeb0101f10553f9b884d2eee093175a62649076006bf60eca4b9a",
+            "status": "address-present"
+          },
+          {
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[13]/Section[2]/Article[3]/Paragraph[1]"
+            ],
+            "revision": "337AC0000000066_20180401_430AC0000000007",
+            "source_sha256": "357686122ec317d3bd4e1eaaa9d73829a20f26026defd36468418e5aeb26d22c",
+            "status": "address-present"
+          }
+        ]
+      },
+      "source_sentence": "租税等の請求権（共助対象外国租税の請求権を除く。）のうち、これを免れ、若しくは免れようとし、不正の行為によりその還付を受け、又は徴収して納付し、若しくは納入すべきものを納付せず、若しくは納入しなかったことにより、更生手続開始後懲役若しくは罰金に処せられ、又は国税通則法（昭和三十七年法律第六十六号）第百五十七条第一項若しくは地方税法（昭和二十五年法律第二百二十六号）第二十二条の二十八第一項の規定による通告の旨を履行した場合における、免れ、若しくは免れようとし、還付を受け、又は納付せず、若しくは納入しなかった額の租税等の請求権で届出のないもの",
+      "target": {
+        "paths": [],
+        "revision": "337AC0000000066_20180401_427AC0000000009",
+        "source_sha256": "4be5d466411d9a93e029a657159a8e274ef38adae59c1b8bd2811ced4136df7d",
+        "status": "address-absent"
+      }
+    }
+  ],
+  "legal_applicability": "unverified",
+  "outcomes": {
+    "candidate-found": 5,
+    "no-active-supplementary-address": 82
+  },
+  "scan_sha256": "27fc69d2ea4d659bd2a1373e06d666a56d7e33e0a6dfdda71520252f64c67837",
+  "source_spans": 36,
+  "target_editions": 17
+}

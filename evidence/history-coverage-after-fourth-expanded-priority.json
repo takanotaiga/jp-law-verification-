@@ -1,0 +1,91 @@
+{
+  "archived_outside_catalog": [],
+  "by_law_type": {
+    "Act": {
+      "acquisition-failed": 11,
+      "archived": 5810,
+      "indexed": 3036,
+      "not-acquired": 6981
+    },
+    "Act,CabinetOrder": {
+      "archived": 17,
+      "indexed": 20,
+      "not-acquired": 27
+    },
+    "Act,ImperialOrder": {
+      "archived": 2,
+      "indexed": 3,
+      "not-acquired": 4
+    },
+    "Act,MinisterialOrdinance": {
+      "indexed": 2,
+      "not-acquired": 4
+    },
+    "CabinetOrder": {
+      "archived": 19,
+      "indexed": 2609,
+      "not-acquired": 8334
+    },
+    "Constitution": {
+      "indexed": 1
+    },
+    "ImperialOrder": {
+      "archived": 10,
+      "indexed": 72,
+      "not-acquired": 52
+    },
+    "MinisterialOrdinance": {
+      "archived": 112,
+      "indexed": 4742,
+      "not-acquired": 19933
+    },
+    "Rule": {
+      "indexed": 464,
+      "not-acquired": 2164
+    }
+  },
+  "by_revision_status": {
+    "CurrentEnforced": {
+      "archived": 3,
+      "indexed": 8998
+    },
+    "PreviousEnforced": {
+      "acquisition-failed": 11,
+      "archived": 5963,
+      "indexed": 40,
+      "not-acquired": 37426
+    },
+    "Repeal": {
+      "archived": 4,
+      "indexed": 561,
+      "not-acquired": 47
+    },
+    "UnEnforced": {
+      "indexed": 1350,
+      "not-acquired": 26
+    }
+  },
+  "counts": {
+    "acquisition-failed": 11,
+    "archived": 5970,
+    "indexed": 10949,
+    "not-acquired": 37499
+  },
+  "definition": "Indexed/archived describe local presence; acquisition-failed is a recorded batch failure without a local copy. Integrity verification is separate.",
+  "historical_revision_count": 54429,
+  "history_catalog_sha256": "c21ba6d91809fc44029924d0b712d832221f8d74fd1942ed9b5981cd50df7439",
+  "indexed_outside_catalog": [
+    "211AC0000000070_20270518_505AC0000000031",
+    "314AC0000000073_20270518_505AC0000000031",
+    "342AC0000000035_21171231_507AC0000000013",
+    "342AC0000000035_21171231_507AC0000000032",
+    "342AC0000000081_20270518_505AC0000000031",
+    "411AC0000000097_20270620_506AC0000000060"
+  ],
+  "law_count": 9585,
+  "missing_body_ledger": {
+    "records": 37510,
+    "sha256": "31bc8cf214cdaf1e18302015d6748359bb2af3f7007d3964aaceb78653f2a0c7"
+  },
+  "missing_catalogs": []
+}

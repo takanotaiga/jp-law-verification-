@@ -15,9 +15,11 @@ from .history_text import read_history_body
 from .source import LAW_ID, REVISION, json_bytes, write_atomic
 
 MAIN = "/Law[1]/LawBody[1]/MainProvision[1]"
-MAIN_CONTAINERS = re.escape(MAIN) + r"(?:/(?:Part|Chapter|Section|Subsection|Division)\[[1-9]\d*\])*"
+CONTAINERS = r"(?:/(?:Part|Chapter|Section|Subsection|Division)\[[1-9]\d*\])*"
+MAIN_CONTAINERS = re.escape(MAIN) + CONTAINERS
 ARTICLE_PATH = re.compile(MAIN_CONTAINERS + r"/Article\[[1-9]\d*\]")
 MAIN_UNIT_PATH = re.compile(MAIN_CONTAINERS + r"/(?:Article|Paragraph)\[[1-9]\d*\]")
+SUPPLEMENT_PATH = re.compile(r"/Law\[1\]/LawBody\[1\]/SupplProvision\[[1-9]\d*\]")
 
 
 def main_unit_paths(nodes):
@@ -25,11 +27,14 @@ def main_unit_paths(nodes):
             if kind in {"Article", "Paragraph"} and not quoted and MAIN_UNIT_PATH.fullmatch(path)]
 
 
-def address_paths(nodes, address):
+def address_paths(nodes, address, *, scope=MAIN):
+    if scope != MAIN and not SUPPLEMENT_PATH.fullmatch(scope):
+        raise ValueError(f"Unsupported consolidated address scope: {scope}")
+    article_path = ARTICLE_PATH if scope == MAIN else re.compile(re.escape(scope) + CONTAINERS + r"/Article\[[1-9]\d*\]")
     article, paragraph, item = address
     parents = {p for p, (kind, number, deleted, hidden, quoted) in nodes.items()
                if kind == "Article" and number == article and not (deleted or hidden or quoted)
-               and ARTICLE_PATH.fullmatch(p)}
+               and article_path.fullmatch(p)}
     for key, level in ((paragraph, "Paragraph"), (item, "Item")):
         if key:
             parents = {p for p, (kind, number, deleted, hidden, quoted) in nodes.items()
