@@ -230,6 +230,7 @@ def main():
     args = parser.parse_args()
     pinned = manifest_checksums(args.target_manifest) if args.target_manifest is not None else None
     with sqlite3.connect(args.db.resolve().as_uri() + "?mode=ro", uri=True) as db:
+        db.execute("BEGIN")
         report = evaluate(db, args.data, args.manifest, source_cache=args.source_cache, target_checksums=pinned,
                           progress=lambda message: print(message, flush=True))
     if args.baseline:

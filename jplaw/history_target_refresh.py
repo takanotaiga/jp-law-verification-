@@ -22,6 +22,14 @@ def subset(report, before):
             "edition_results": dict(Counter(t["status"] for ref in references for t in ref["targets"]))}
 
 
+def updated_scan(baseline, rechecked):
+    replacements = {(row["revision"], row["path"], *row["span"]): row for row in rechecked["references"]}
+    references = [replacements.get((row["revision"], row["path"], *row["span"]), row)
+                  for row in baseline["references"]]
+    return {**baseline, "references": references,
+            "edition_results": dict(Counter(target["status"] for row in references for target in row["targets"]))}
+
+
 def refresh(root, prior, checksums=None, *, witness_nodes=None):
     references = [{**ref, "targets": list(ref["targets"])} for ref in prior["references"]]
     pending = defaultdict(list)
@@ -119,6 +127,8 @@ def main():
                       help="Keep counts and hashes without repeating the source reference rows")
     mode.add_argument("--nonpresent-only", action="store_true",
                       help="Retain newly checked citations whose candidate edition did not supply an active address")
+    mode.add_argument("--updated-scan", action="store_true",
+                      help="Preserve the full source scan with refreshed targets for a later acquisition batch")
     parser.add_argument("--manifest", type=Path, action="append",
                         help="Only read new targets listed in these acquisition manifests and verify their hashes")
     parser.add_argument("--verify-source-spans", action="store_true",
@@ -126,7 +136,8 @@ def main():
     parser.add_argument("--verify", action="store_true", help="Require the retained report to match")
     args = parser.parse_args()
     raw = args.report.read_bytes()
-    prior = subset(json.loads(raw), args.before)
+    baseline = json.loads(raw)
+    prior = subset(baseline, args.before)
     if args.queue_only:
         if args.manifest or args.verify_source_spans or args.verify:
             parser.error("--manifest, --verify-source-spans and --verify apply only when rechecking targets")
@@ -134,7 +145,8 @@ def main():
         return
     checksums = manifest_checksums(args.manifest) if args.manifest else None
     result = refresh(args.data, prior, checksums)
-    result["comparison"] = compare_reports(prior, result)
+    comparison = compare_reports(prior, result)
+    result["comparison"] = comparison
     result["source_report_sha256"] = sha256(raw).hexdigest()
     result["date_before"] = args.before.isoformat() if args.before else None
     if args.manifest:
@@ -170,13 +182,15 @@ def main():
     if args.nonpresent_only:
         result["references"] = changes
         result["reference_selection"] = "newly-checked-nonpresent-targets"
+    if args.updated_scan:
+        result = updated_scan(baseline, result)
     encoded = json_bytes(result)
     if args.verify:
         if args.output.read_bytes() != encoded:
             raise ValueError("Historical target refresh differs from replay")
     else:
         write_atomic(args.output, encoded)
-    print(result["comparison"])
+    print(comparison)
 
 
 if __name__ == "__main__":

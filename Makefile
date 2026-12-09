@@ -27,12 +27,14 @@ ASOF ?= 2026-12-08
 .PHONY: adult-guardianship-phased-audit
 .PHONY: history-backlog-audit history-backlog-source-scan history-cessation-audit local-opposition-pilot-audit
 .PHONY: history-backlog-source-audit history-pre-repeal-audit alias-exception-audit next-paragraph-exclusion-audit reconstruction-tax-substitution-audit
-.PHONY: history-source-priority-audit history-pre-repeal-coverage-audit
+.PHONY: history-source-priority-audit history-pre-repeal-coverage-audit history-retained-proof-check
+.PHONY: history-edition-corrections-audit history-source-third-priority-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
 	lake env lean -t 0 tests/CivilTransition.lean
 	lake env lean -t 0 tests/CivilEstateRole.lean
+	$(MAKE) history-retained-proof-check
 	$(PYTHON) -m unittest discover -s tests -v
 
 acquire:
@@ -103,6 +105,12 @@ history-backlog-source-audit:
 HISTORY_SOURCE_SECOND_MANIFESTS = --manifest evidence/history-source-512-priority-batch.json \
 	--manifest evidence/history-source-512-retry.json --manifest evidence/resident-register-date-selected-body.json
 
+history-retained-proof-check:
+	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-256-target-certificates.json \
+		--shard-dir evidence/cases/HistoricalSourcePriorityTargets
+	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-512-target-certificates.json \
+		--shard-dir evidence/cases/HistoricalSourceSecondPriorityTargets
+
 history-source-priority-audit: history-backlog-source-audit
 	lake build
 	$(PYTHON) -m jplaw.history_target_refresh --report data/history-backlog-source-frozen.json \
@@ -111,9 +119,23 @@ history-source-priority-audit: history-backlog-source-audit
 	$(PYTHON) -m jplaw.history_candidate_proof --verify --baseline data/history-backlog-source-frozen.json \
 		--report data/history-source-256-target-changes.json --manifest evidence/history-source-256-priority-batch.json \
 		--shard-dir evidence/cases/HistoricalSourcePriorityTargets --output evidence/history-source-256-target-certificates.json
+	$(PYTHON) -m jplaw.history_target_refresh --report data/history-backlog-source-frozen.json \
+		$(HISTORY_SOURCE_SECOND_MANIFESTS) --changes-only --verify-source-spans \
+		--output data/history-source-512-target-changes.json
+	$(PYTHON) -m jplaw.history_candidate_proof --verify --baseline data/history-backlog-source-frozen.json \
+		--report data/history-source-512-target-changes.json $(HISTORY_SOURCE_SECOND_MANIFESTS) \
+		--shard-dir evidence/cases/HistoricalSourceSecondPriorityTargets --output evidence/history-source-512-target-certificates.json
 	$(PYTHON) -m jplaw.history_target_refresh --verify --report data/history-backlog-source-frozen.json \
 		--manifest evidence/history-source-256-priority-batch.json $(HISTORY_SOURCE_SECOND_MANIFESTS) \
 		--counts-only --verify-source-spans --output evidence/history-source-priority-target-summary.json
+
+history-source-third-priority-audit: history-backlog-source-audit
+	$(PYTHON) -m jplaw.history_target_refresh --updated-scan --report data/history-backlog-source-frozen.json \
+		--manifest evidence/history-source-256-priority-batch.json $(HISTORY_SOURCE_SECOND_MANIFESTS) \
+		--output data/history-backlog-source-after-priority.json
+	$(PYTHON) -m jplaw.history_target_refresh --verify --report data/history-backlog-source-after-priority.json \
+		--manifest evidence/history-source-third-priority-batch.json --manifest evidence/history-source-third-priority-retry.json \
+		--counts-only --verify-source-spans --output evidence/history-source-third-priority-target-summary.json
 
 history-cessation-audit:
 	$(PYTHON) -m jplaw.history_cessation --verify --output evidence/history-cessation-boundaries.json
@@ -129,6 +151,11 @@ history-pre-repeal-audit:
 
 history-pre-repeal-coverage-audit: history-backlog-source-audit history-pre-repeal-audit
 	$(PYTHON) -m jplaw.history_pre_repeal_coverage --verify
+
+history-edition-corrections-audit:
+	$(PYTHON) -m jplaw.employment_mediation_history --verify
+	$(PYTHON) -m jplaw.employment_mediation_proof --verify
+	$(PYTHON) -m jplaw.agricultural_land_consolidation --verify
 
 alias-exception-audit:
 	$(PYTHON) -m jplaw.alias_exception_items --verify --report evidence/alias-exception-items.json \

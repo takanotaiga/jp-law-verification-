@@ -1,0 +1,131 @@
+{
+  "comparison": {
+    "after": {
+      "address-absent": 12,
+      "address-present": 23537,
+      "body-unavailable": 2652,
+      "main-provision-unavailable": 37
+    },
+    "before": {
+      "address-absent": 12,
+      "address-present": 21906,
+      "body-unavailable": 4285,
+      "main-provision-unavailable": 35
+    },
+    "changed_pairs": {
+      "body-unavailable -> address-present": 1631,
+      "body-unavailable -> main-provision-unavailable": 2
+    },
+    "citations": 22124,
+    "citations_newly_present_in_at_least_one_candidate": 1631
+  },
+  "date_before": null,
+  "edition_results": {
+    "address-absent": 12,
+    "address-present": 23537,
+    "body-unavailable": 2652,
+    "main-provision-unavailable": 37
+  },
+  "manifests": {
+    "evidence/history-source-third-priority-batch.json": "c4a0e6327a534570e7b33710968e07b7bbce9a405df6b0c4099fbf109cc04627",
+    "evidence/history-source-third-priority-retry.json": "31f77757b43e6572d72d89313a1f856a1ba7ef663a825cd20b4b0c426794362b"
+  },
+  "reference_selection": "newly-checked-nonpresent-targets",
+  "references": [
+    {
+      "address": [
+        "14",
+        "2",
+        ""
+      ],
+      "asof": "2017-06-02",
+      "law_candidates": [
+        "325AC0000000211"
+      ],
+      "legal_applicability": "unverified",
+      "new_nonpresent_targets": [
+        {
+          "paths": [],
+          "revision": "325AC0000000211_20170401_428AC0000000044",
+          "source_sha256": "1f0e7cf23322e8b54ca865b657af559f0b99fa48f5bd508991707d896a0ec2a1",
+          "status": "main-provision-unavailable",
+          "verification": "production and independent XML address paths agree"
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[12]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "昭和二十五年法律第二百十一号）第十四条第二項",
+      "revision": "325AC0000000226_20170602_429AC0000000045",
+      "source_sha256": "e25b286d7c23a7a17ff64e8805a679f47e455397740c7b49f0f3aa385a12a11a",
+      "span": [
+        67,
+        89
+      ],
+      "status": "edition-candidates",
+      "targets": [
+        {
+          "paths": [],
+          "revision": "325AC0000000211_20170401_428AC0000000044",
+          "source_sha256": "1f0e7cf23322e8b54ca865b657af559f0b99fa48f5bd508991707d896a0ec2a1",
+          "status": "main-provision-unavailable",
+          "verification": "production and independent XML address paths agree"
+        },
+        {
+          "paths": [],
+          "revision": "325AC0000000211_20170401_429AC0000000003",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        }
+      ]
+    },
+    {
+      "address": [
+        "14",
+        "2",
+        ""
+      ],
+      "asof": "2017-06-02",
+      "law_candidates": [
+        "325AC0000000211"
+      ],
+      "legal_applicability": "unverified",
+      "new_nonpresent_targets": [
+        {
+          "paths": [],
+          "revision": "325AC0000000211_20170401_428AC0000000044",
+          "source_sha256": "1f0e7cf23322e8b54ca865b657af559f0b99fa48f5bd508991707d896a0ec2a1",
+          "status": "main-provision-unavailable",
+          "verification": "production and independent XML address paths agree"
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[2]/Subsection[1]/Article[12]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "昭和二十五年法律第二百十一号）第十四条第二項",
+      "revision": "325AC0000000226_20170602_429AC0000000046",
+      "source_sha256": "6039c85805cfbb2bb7d298900ad92edec4cded0df17d7e2fd61487a17d871c31",
+      "span": [
+        67,
+        89
+      ],
+      "status": "edition-candidates",
+      "targets": [
+        {
+          "paths": [],
+          "revision": "325AC0000000211_20170401_428AC0000000044",
+          "source_sha256": "1f0e7cf23322e8b54ca865b657af559f0b99fa48f5bd508991707d896a0ec2a1",
+          "status": "main-provision-unavailable",
+          "verification": "production and independent XML address paths agree"
+        },
+        {
+          "paths": [],
+          "revision": "325AC0000000211_20170401_429AC0000000003",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        }
+      ]
+    }
+  ],
+  "source_report_sha256": "7b76803b90367e5892e9731f09d3a9bd566adb5fc14a7cf837cee1833baf7e2b",
+  "source_span_audit": {
+    "revisions": 2,
+    "spans": 2
+  }
+}

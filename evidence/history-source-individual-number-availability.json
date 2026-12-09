@@ -1,0 +1,645 @@
+{
+  "api_errors": {
+    "json": {
+      "archive": "exact-json.raw",
+      "bytes": 120,
+      "content_type": "application/json",
+      "error": {
+        "code": "404004",
+        "message": "指定のパラメータで取得できる法令本文ファイルは存在しません。"
+      },
+      "http_status": 404,
+      "sha256": "5f8822968e4d74d1df85262fe2089a0391bcb525c5cf1def661028a21a172ead",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000027_20260401_506AC0000000047?response_format=json"
+    },
+    "xml": {
+      "archive": "exact-xml.raw",
+      "bytes": 151,
+      "content_type": "application/xml",
+      "error": {
+        "code": "404004",
+        "message": "指定のパラメータで取得できる法令本文ファイルは存在しません。"
+      },
+      "http_status": 404,
+      "sha256": "fefd684fee5333e34334eb16224948faf42e89e6a246164cf62aaaebf99c02c6",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000027_20260401_506AC0000000047?response_format=xml"
+    }
+  },
+  "batch_sha256": "c4a0e6327a534570e7b33710968e07b7bbce9a405df6b0c4099fbf109cc04627",
+  "catalogue": {
+    "archive": "catalogue.raw",
+    "bytes": 109700,
+    "content_type": "application/json",
+    "http_status": 200,
+    "law_info": {
+      "law_id": "425AC0000000027",
+      "law_num": "平成二十五年法律第二十七号",
+      "law_num_era": "Heisei",
+      "law_num_num": "027",
+      "law_num_type": "Act",
+      "law_num_year": 25,
+      "law_type": "Act",
+      "promulgation_date": "2013-05-31"
+    },
+    "same_day_entries": [
+      {
+        "abbrev": "マイナンバー法,個人番号法,番号法",
+        "amendment_enforcement_comment": null,
+        "amendment_enforcement_date": "2026-04-01",
+        "amendment_law_id": "508AC0000000012",
+        "amendment_law_num": "令和八年法律第十二号",
+        "amendment_law_title": "所得税法等の一部を改正する法律",
+        "amendment_law_title_kana": null,
+        "amendment_promulgate_date": "2026-03-31",
+        "amendment_scheduled_enforcement_date": null,
+        "amendment_type": "3",
+        "category": "行政手続",
+        "current_revision_status": "PreviousEnforced",
+        "law_revision_id": "425AC0000000027_20260401_508AC0000000012",
+        "law_title": "行政手続における特定の個人を識別するための番号の利用等に関する法律",
+        "law_title_kana": "ぎょうせいてつづきにおけるとくていのこじんをしきべつするためのばんごうのりようとうにかんするほうりつ",
+        "law_type": "Act",
+        "mission": "New",
+        "remain_in_force": false,
+        "repeal_date": null,
+        "repeal_status": "None",
+        "updated": "2026-05-27T14:37:31+09:00"
+      },
+      {
+        "abbrev": "マイナンバー法,個人番号法,番号法",
+        "amendment_enforcement_comment": null,
+        "amendment_enforcement_date": "2026-04-01",
+        "amendment_law_id": "506AC0000000047",
+        "amendment_law_num": "令和六年法律第四十七号",
+        "amendment_law_title": "子ども・子育て支援法等の一部を改正する法律",
+        "amendment_law_title_kana": null,
+        "amendment_promulgate_date": "2024-06-12",
+        "amendment_scheduled_enforcement_date": null,
+        "amendment_type": "3",
+        "category": "行政手続",
+        "current_revision_status": "PreviousEnforced",
+        "law_revision_id": "425AC0000000027_20260401_506AC0000000047",
+        "law_title": "行政手続における特定の個人を識別するための番号の利用等に関する法律",
+        "law_title_kana": "ぎょうせいてつづきにおけるとくていのこじんをしきべつするためのばんごうのりようとうにかんするほうりつ",
+        "law_type": "Act",
+        "mission": "New",
+        "remain_in_force": false,
+        "repeal_date": null,
+        "repeal_status": "None",
+        "updated": "2026-05-27T14:21:48+09:00"
+      }
+    ],
+    "sha256": "efc409984c1d7f553995b4b0ac4ae1c7fb8718304c7ca04fab9829977ffdf928",
+    "url": "https://laws.e-gov.go.jp/api/2/law_revisions/425AC0000000027"
+  },
+  "legal_applicability": "unverified",
+  "limitations": [
+    "The service returned a different official revision ID for the same date.",
+    "The retrieved body supports the cited address but cannot identify the contents of the missing revision."
+  ],
+  "references": [
+    {
+      "address": [
+        "2",
+        "5",
+        ""
+      ],
+      "asof": "2026-04-01",
+      "law_candidates": [
+        "425AC0000000027"
+      ],
+      "legal_applicability": "unverified",
+      "original_archive": "api/historical-text/325AC0000000226_20260401_507AC0000000007.xml.gz",
+      "original_sentence": "金融機関等（預金保険法（昭和四十六年法律第三十四号）第二条第一項各号に掲げる者及び農水産業協同組合貯金保険法（昭和四十八年法律第五十三号）第二条第一項に規定する農水産業協同組合をいう。以下この条において同じ。）は、政令で定めるところにより、預貯金者等情報（預貯金者等（預金保険法第二条第三項に規定する預金者等及び農水産業協同組合貯金保険法第二条第三項に規定する貯金者等をいう。以下この条において同じ。）の氏名（法人にあつては、名称。次条及び第二十条の十一の四において同じ。）及び住所又は居所（法人にあつては、事務所又は事業所の所在地。次条及び第二十条の十一の四において同じ。）その他預貯金等（預金保険法第二条第二項に規定する預金等及び農水産業協同組合貯金保険法第二条第二項に規定する貯金等をいう。）の内容に関する事項であつて総務省令で定めるものをいう。）を当該金融機関等が保有する預貯金者等の個人番号（行政手続における特定の個人を識別するための番号の利用等に関する法律（平成二十五年法律第二十七号）第二条第五項に規定する個人番号をいう。次条及び第二十条の十一の四において同じ。）（法人にあつては、法人番号（同法第二条第十六項に規定する法人番号をいう。）。次条及び第二十条の十一の四において同じ。）により検索することができる状態で管理しなければならない。",
+      "original_url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20260401_507AC0000000007?response_format=xml",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "平成二十五年法律第二十七号）第二条第五項",
+      "revision": "325AC0000000226_20260401_507AC0000000007",
+      "source_ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+        },
+        {
+          "kind": "Section",
+          "number": "14",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]"
+        },
+        {
+          "kind": "Article",
+          "number": "20_11_2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]/Paragraph[1]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        }
+      ],
+      "source_sha256": "89f88816ae638f193964f48a14d502a14f2ac34dee5edddd3c7b11d0c4e0b4ec",
+      "span": [
+        435,
+        455
+      ],
+      "status": "edition-candidates",
+      "targets": [
+        {
+          "paths": [],
+          "revision": "425AC0000000027_20260401_506AC0000000047",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [],
+          "revision": "425AC0000000027_20260401_508AC0000000012",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        }
+      ]
+    },
+    {
+      "address": [
+        "2",
+        "5",
+        ""
+      ],
+      "asof": "2026-04-01",
+      "law_candidates": [
+        "425AC0000000027"
+      ],
+      "legal_applicability": "unverified",
+      "original_archive": "api/historical-text/325AC0000000226_20260401_507AC0000000087.xml.gz",
+      "original_sentence": "金融機関等（預金保険法（昭和四十六年法律第三十四号）第二条第一項各号に掲げる者及び農水産業協同組合貯金保険法（昭和四十八年法律第五十三号）第二条第一項に規定する農水産業協同組合をいう。以下この条において同じ。）は、政令で定めるところにより、預貯金者等情報（預貯金者等（預金保険法第二条第三項に規定する預金者等及び農水産業協同組合貯金保険法第二条第三項に規定する貯金者等をいう。以下この条において同じ。）の氏名（法人にあつては、名称。次条及び第二十条の十一の四において同じ。）及び住所又は居所（法人にあつては、事務所又は事業所の所在地。次条及び第二十条の十一の四において同じ。）その他預貯金等（預金保険法第二条第二項に規定する預金等及び農水産業協同組合貯金保険法第二条第二項に規定する貯金等をいう。）の内容に関する事項であつて総務省令で定めるものをいう。）を当該金融機関等が保有する預貯金者等の個人番号（行政手続における特定の個人を識別するための番号の利用等に関する法律（平成二十五年法律第二十七号）第二条第五項に規定する個人番号をいう。次条及び第二十条の十一の四において同じ。）（法人にあつては、法人番号（同法第二条第十六項に規定する法人番号をいう。）。次条及び第二十条の十一の四において同じ。）により検索することができる状態で管理しなければならない。",
+      "original_url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20260401_507AC0000000087?response_format=xml",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "平成二十五年法律第二十七号）第二条第五項",
+      "revision": "325AC0000000226_20260401_507AC0000000087",
+      "source_ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+        },
+        {
+          "kind": "Section",
+          "number": "14",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]"
+        },
+        {
+          "kind": "Article",
+          "number": "20_11_2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]/Paragraph[1]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        }
+      ],
+      "source_sha256": "f7b502b9d1ba2a38579d2323f2b0f0f84012a06e8e4154f463e12350f329cf77",
+      "span": [
+        435,
+        455
+      ],
+      "status": "edition-candidates",
+      "targets": [
+        {
+          "paths": [],
+          "revision": "425AC0000000027_20260401_506AC0000000047",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [],
+          "revision": "425AC0000000027_20260401_508AC0000000012",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        }
+      ]
+    },
+    {
+      "address": [
+        "2",
+        "5",
+        ""
+      ],
+      "asof": "2026-04-01",
+      "law_candidates": [
+        "425AC0000000027"
+      ],
+      "legal_applicability": "unverified",
+      "original_archive": "api/historical-text/325AC0000000226_20260401_508AC0000000002.xml.gz",
+      "original_sentence": "金融機関等（預金保険法（昭和四十六年法律第三十四号）第二条第一項各号に掲げる者及び農水産業協同組合貯金保険法（昭和四十八年法律第五十三号）第二条第一項に規定する農水産業協同組合をいう。以下この条において同じ。）は、政令で定めるところにより、預貯金者等情報（預貯金者等（預金保険法第二条第三項に規定する預金者等及び農水産業協同組合貯金保険法第二条第三項に規定する貯金者等をいう。以下この条において同じ。）の氏名（法人にあつては、名称。次条及び第二十条の十一の四において同じ。）及び住所又は居所（法人にあつては、事務所又は事業所の所在地。次条及び第二十条の十一の四において同じ。）その他預貯金等（預金保険法第二条第二項に規定する預金等及び農水産業協同組合貯金保険法第二条第二項に規定する貯金等をいう。）の内容に関する事項であつて総務省令で定めるものをいう。）を当該金融機関等が保有する預貯金者等の個人番号（行政手続における特定の個人を識別するための番号の利用等に関する法律（平成二十五年法律第二十七号）第二条第五項に規定する個人番号をいう。次条及び第二十条の十一の四において同じ。）（法人にあつては、法人番号（同法第二条第十六項に規定する法人番号をいう。）。次条及び第二十条の十一の四において同じ。）により検索することができる状態で管理しなければならない。",
+      "original_url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20260401_508AC0000000002?response_format=xml",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "平成二十五年法律第二十七号）第二条第五項",
+      "revision": "325AC0000000226_20260401_508AC0000000002",
+      "source_ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+        },
+        {
+          "kind": "Section",
+          "number": "14",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]"
+        },
+        {
+          "kind": "Article",
+          "number": "20_11_2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]/Paragraph[1]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        }
+      ],
+      "source_sha256": "5ac756847de8de10ef6e6fc1db4e9ed55b04b248d3095ebc7b157d5264aa2265",
+      "span": [
+        435,
+        455
+      ],
+      "status": "edition-candidates",
+      "targets": [
+        {
+          "paths": [],
+          "revision": "425AC0000000027_20260401_506AC0000000047",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [],
+          "revision": "425AC0000000027_20260401_508AC0000000012",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        }
+      ]
+    },
+    {
+      "address": [
+        "2",
+        "5",
+        ""
+      ],
+      "asof": "2026-05-21",
+      "law_candidates": [
+        "425AC0000000027"
+      ],
+      "legal_applicability": "unverified",
+      "original_archive": "api/historical-text/325AC0000000226_20260521_505AC0000000001.xml.gz",
+      "original_sentence": "金融機関等（預金保険法（昭和四十六年法律第三十四号）第二条第一項各号に掲げる者及び農水産業協同組合貯金保険法（昭和四十八年法律第五十三号）第二条第一項に規定する農水産業協同組合をいう。以下この条において同じ。）は、政令で定めるところにより、預貯金者等情報（預貯金者等（預金保険法第二条第三項に規定する預金者等及び農水産業協同組合貯金保険法第二条第三項に規定する貯金者等をいう。以下この条において同じ。）の氏名（法人にあつては、名称。次条及び第二十条の十一の四において同じ。）及び住所又は居所（法人にあつては、事務所又は事業所の所在地。次条及び第二十条の十一の四において同じ。）その他預貯金等（預金保険法第二条第二項に規定する預金等及び農水産業協同組合貯金保険法第二条第二項に規定する貯金等をいう。）の内容に関する事項であつて総務省令で定めるものをいう。）を当該金融機関等が保有する預貯金者等の個人番号（行政手続における特定の個人を識別するための番号の利用等に関する法律（平成二十五年法律第二十七号）第二条第五項に規定する個人番号をいう。次条及び第二十条の十一の四において同じ。）（法人にあつては、法人番号（同法第二条第十六項に規定する法人番号をいう。）。次条及び第二十条の十一の四において同じ。）により検索することができる状態で管理しなければならない。",
+      "original_url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20260521_505AC0000000001?response_format=xml",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "平成二十五年法律第二十七号）第二条第五項",
+      "revision": "325AC0000000226_20260521_505AC0000000001",
+      "source_ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+        },
+        {
+          "kind": "Section",
+          "number": "14",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]"
+        },
+        {
+          "kind": "Article",
+          "number": "20_11_2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]/Paragraph[1]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        }
+      ],
+      "source_sha256": "3737ebea6c88195aa022a4554d30bbd76c1eedda1af5d456d21e810040fd9212",
+      "span": [
+        435,
+        455
+      ],
+      "status": "edition-candidates",
+      "targets": [
+        {
+          "paths": [],
+          "revision": "425AC0000000027_20260401_506AC0000000047",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [],
+          "revision": "425AC0000000027_20260401_508AC0000000012",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        }
+      ]
+    },
+    {
+      "address": [
+        "2",
+        "5",
+        ""
+      ],
+      "asof": "2026-05-21",
+      "law_candidates": [
+        "425AC0000000027"
+      ],
+      "legal_applicability": "unverified",
+      "original_archive": "api/historical-text/325AC0000000226_20260521_508AC0000000002.xml.gz",
+      "original_sentence": "金融機関等（預金保険法（昭和四十六年法律第三十四号）第二条第一項各号に掲げる者及び農水産業協同組合貯金保険法（昭和四十八年法律第五十三号）第二条第一項に規定する農水産業協同組合をいう。以下この条において同じ。）は、政令で定めるところにより、預貯金者等情報（預貯金者等（預金保険法第二条第三項に規定する預金者等及び農水産業協同組合貯金保険法第二条第三項に規定する貯金者等をいう。以下この条において同じ。）の氏名（法人にあつては、名称。次条及び第二十条の十一の四において同じ。）及び住所又は居所（法人にあつては、事務所又は事業所の所在地。次条及び第二十条の十一の四において同じ。）その他預貯金等（預金保険法第二条第二項に規定する預金等及び農水産業協同組合貯金保険法第二条第二項に規定する貯金等をいう。）の内容に関する事項であつて総務省令で定めるものをいう。）を当該金融機関等が保有する預貯金者等の個人番号（行政手続における特定の個人を識別するための番号の利用等に関する法律（平成二十五年法律第二十七号）第二条第五項に規定する個人番号をいう。次条及び第二十条の十一の四において同じ。）（法人にあつては、法人番号（同法第二条第十六項に規定する法人番号をいう。）。次条及び第二十条の十一の四において同じ。）により検索することができる状態で管理しなければならない。",
+      "original_url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20260521_508AC0000000002?response_format=xml",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "平成二十五年法律第二十七号）第二条第五項",
+      "revision": "325AC0000000226_20260521_508AC0000000002",
+      "source_ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+        },
+        {
+          "kind": "Section",
+          "number": "14",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]"
+        },
+        {
+          "kind": "Article",
+          "number": "20_11_2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]/Paragraph[1]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[20]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        }
+      ],
+      "source_sha256": "c8c44ec945a4db3773a017e8d3be1497c604e4ae92bdf0bdb896fc123c6ce5b3",
+      "span": [
+        435,
+        455
+      ],
+      "status": "edition-candidates",
+      "targets": [
+        {
+          "paths": [],
+          "revision": "425AC0000000027_20260401_506AC0000000047",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        },
+        {
+          "paths": [],
+          "revision": "425AC0000000027_20260401_508AC0000000012",
+          "source_sha256": null,
+          "status": "body-unavailable"
+        }
+      ]
+    }
+  ],
+  "report_sha256": "7b76803b90367e5892e9731f09d3a9bd566adb5fc14a7cf837cee1833baf7e2b",
+  "retry": {
+    "error": "HTTP Error 404: Not Found",
+    "history_sha256": "efc409984c1d7f553995b4b0ac4ae1c7fb8718304c7ca04fab9829977ffdf928",
+    "revision": "425AC0000000027_20260401_506AC0000000047",
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000027_20260401_506AC0000000047?response_format=xml"
+  },
+  "verified_other_revision": {
+    "asof-2026-03-31": {
+      "archive": "asof-2026-03-31.raw",
+      "bytes": 653114,
+      "content_type": "application/xml",
+      "enforcement": "2026-02-14",
+      "http_status": 200,
+      "revision": "425AC0000000027_20260214_507AC0000000032",
+      "sha256": "41a8ed38c2a28336cc1c6f2f11b481b60107463602649d5ca728f509394189ea",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000027?asof=2026-03-31&response_format=xml",
+      "witness": {
+        "address": [
+          "2",
+          "5",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[5]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律において「個人番号」とは、第七条第一項又は第二項の規定により、住民票コード（住民基本台帳法（昭和四十二年法律第八十一号）第七条第十三号に規定する住民票コードをいう。以下同じ。）を変換して得られる番号であって、当該住民票コードが記載された住民票に係る者を識別するために指定されるものをいう。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[5]"
+      }
+    },
+    "asof-2026-04-01": {
+      "archive": "asof-2026-04-01.raw",
+      "bytes": 657903,
+      "content_type": "application/xml",
+      "enforcement": "2026-04-01",
+      "http_status": 200,
+      "revision": "425AC0000000027_20260401_508AC0000000012",
+      "sha256": "70b89d852caea9291886d0ce22420f4d9d60f08e9e384eb52611cb26aae75f69",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000027?asof=2026-04-01&response_format=xml",
+      "witness": {
+        "address": [
+          "2",
+          "5",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[5]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律において「個人番号」とは、第七条第一項又は第二項の規定により、住民票コード（住民基本台帳法（昭和四十二年法律第八十一号）第七条第十三号に規定する住民票コードをいう。以下同じ。）を変換して得られる番号であって、当該住民票コードが記載された住民票に係る者を識別するために指定されるものをいう。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[5]"
+      }
+    },
+    "asof-2026-05-21": {
+      "archive": "asof-2026-05-21.raw",
+      "bytes": 657903,
+      "content_type": "application/xml",
+      "enforcement": "2026-04-01",
+      "http_status": 200,
+      "revision": "425AC0000000027_20260401_508AC0000000012",
+      "sha256": "70b89d852caea9291886d0ce22420f4d9d60f08e9e384eb52611cb26aae75f69",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000027?asof=2026-05-21&response_format=xml",
+      "witness": {
+        "address": [
+          "2",
+          "5",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[5]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律において「個人番号」とは、第七条第一項又は第二項の規定により、住民票コード（住民基本台帳法（昭和四十二年法律第八十一号）第七条第十三号に規定する住民票コードをいう。以下同じ。）を変換して得られる番号であって、当該住民票コードが記載された住民票に係る者を識別するために指定されるものをいう。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[5]"
+      }
+    },
+    "exact-alternate": {
+      "archive": "exact-alternate.raw",
+      "bytes": 657903,
+      "content_type": "application/xml",
+      "enforcement": "2026-04-01",
+      "http_status": 200,
+      "revision": "425AC0000000027_20260401_508AC0000000012",
+      "sha256": "70b89d852caea9291886d0ce22420f4d9d60f08e9e384eb52611cb26aae75f69",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000027_20260401_508AC0000000012?response_format=xml",
+      "witness": {
+        "address": [
+          "2",
+          "5",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+          },
+          {
+            "kind": "Article",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[5]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律において「個人番号」とは、第七条第一項又は第二項の規定により、住民票コード（住民基本台帳法（昭和四十二年法律第八十一号）第七条第十三号に規定する住民票コードをいう。以下同じ。）を変換して得られる番号であって、当該住民票コードが記載された住民票に係る者を識別するために指定されるものをいう。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[5]"
+      }
+    }
+  }
+}

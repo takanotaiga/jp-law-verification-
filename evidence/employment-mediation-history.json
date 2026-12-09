@@ -1,0 +1,1172 @@
+{
+  "asof_responses": [
+    {
+      "archive": "api/employment-mediation/asof-2016-04-01.xml",
+      "asof": "2016-04-01",
+      "code": "400044",
+      "http_status": 400,
+      "message": "法令の時点（asof）には2017-04-01以降を指定してください。",
+      "sha256": "e5425e1395f3a362aebfff0390b1e8cb7b396b2b3090f6cbaf5b6ec6c46c377d",
+      "status": "date-outside-api-range",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/335AC0000000123?asof=2016-04-01&response_format=xml"
+    },
+    {
+      "archive": "api/employment-mediation/asof-2017-04-01.xml",
+      "article_occurrences": [
+        {
+          "deleted": false,
+          "hidden": false,
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]",
+          "quoted": false
+        }
+      ],
+      "asof": "2017-04-01",
+      "http_status": 200,
+      "metadata": {
+        "amendment_enforcement_date": "2016-04-01",
+        "amendment_law_id": "427AC0000000017",
+        "amendment_law_num": "平成二十七年法律第十七号",
+        "amendment_promulgate_date": "2015-05-07",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和三十五年法律第百二十三号",
+        "law_revision_id": "335AC0000000123_20160401_427AC0000000017",
+        "law_title": "障害者の雇用の促進等に関する法律",
+        "main_provision": {
+          "direct_children": [
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter"
+          ],
+          "present": true,
+          "structural_units": 111,
+          "xml_article_elements": 230
+        }
+      },
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+      ],
+      "principal_article_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]"
+      ],
+      "revision": "335AC0000000123_20160401_427AC0000000017",
+      "sha256": "f7c163ab436529cc0b7424f697f3891e84016d62be228416a0affec149dcf48f",
+      "status": "address-present",
+      "target_witness": {
+        "address": [
+          "74_7",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]"
+          },
+          {
+            "kind": "Section",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]"
+          },
+          {
+            "kind": "Article",
+            "number": "74_7",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "都道府県労働局長は、第七十四条の五に規定する紛争（労働者の募集及び採用についての紛争を除く。）について、当該紛争の当事者の双方又は一方から調停の申請があつた場合において当該紛争の解決のために必要があると認めるときは、個別労働関係紛争の解決の促進に関する法律第六条第一項の紛争調整委員会に調停を行わせるものとする。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+      },
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/335AC0000000123?asof=2017-04-01&response_format=xml"
+    },
+    {
+      "archive": "api/employment-mediation/asof-2017-05-31.xml",
+      "article_occurrences": [
+        {
+          "deleted": false,
+          "hidden": false,
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]",
+          "quoted": false
+        }
+      ],
+      "asof": "2017-05-31",
+      "http_status": 200,
+      "metadata": {
+        "amendment_enforcement_date": "2016-04-01",
+        "amendment_law_id": "427AC0000000017",
+        "amendment_law_num": "平成二十七年法律第十七号",
+        "amendment_promulgate_date": "2015-05-07",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和三十五年法律第百二十三号",
+        "law_revision_id": "335AC0000000123_20160401_427AC0000000017",
+        "law_title": "障害者の雇用の促進等に関する法律",
+        "main_provision": {
+          "direct_children": [
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter"
+          ],
+          "present": true,
+          "structural_units": 111,
+          "xml_article_elements": 230
+        }
+      },
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+      ],
+      "principal_article_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]"
+      ],
+      "revision": "335AC0000000123_20160401_427AC0000000017",
+      "sha256": "f7c163ab436529cc0b7424f697f3891e84016d62be228416a0affec149dcf48f",
+      "status": "address-present",
+      "target_witness": {
+        "address": [
+          "74_7",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]"
+          },
+          {
+            "kind": "Section",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]"
+          },
+          {
+            "kind": "Article",
+            "number": "74_7",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "都道府県労働局長は、第七十四条の五に規定する紛争（労働者の募集及び採用についての紛争を除く。）について、当該紛争の当事者の双方又は一方から調停の申請があつた場合において当該紛争の解決のために必要があると認めるときは、個別労働関係紛争の解決の促進に関する法律第六条第一項の紛争調整委員会に調停を行わせるものとする。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+      },
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/335AC0000000123?asof=2017-05-31&response_format=xml"
+    },
+    {
+      "archive": "api/employment-mediation/asof-2017-06-02.xml",
+      "article_occurrences": [
+        {
+          "deleted": false,
+          "hidden": false,
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]",
+          "quoted": false
+        }
+      ],
+      "asof": "2017-06-02",
+      "http_status": 200,
+      "metadata": {
+        "amendment_enforcement_date": "2017-06-02",
+        "amendment_law_id": "429AC0000000045",
+        "amendment_law_num": "平成二十九年法律第四十五号",
+        "amendment_promulgate_date": "2017-06-02",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和三十五年法律第百二十三号",
+        "law_revision_id": "335AC0000000123_20170602_429AC0000000045",
+        "law_title": "障害者の雇用の促進等に関する法律",
+        "main_provision": {
+          "direct_children": [
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter"
+          ],
+          "present": true,
+          "structural_units": 111,
+          "xml_article_elements": 230
+        }
+      },
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+      ],
+      "principal_article_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]"
+      ],
+      "revision": "335AC0000000123_20170602_429AC0000000045",
+      "sha256": "74de65624acb75143c0369e43d69ae2da11419a9ec6a58271395f42bfd784d4a",
+      "status": "address-present",
+      "target_witness": {
+        "address": [
+          "74_7",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]"
+          },
+          {
+            "kind": "Section",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]"
+          },
+          {
+            "kind": "Article",
+            "number": "74_7",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "都道府県労働局長は、第七十四条の五に規定する紛争（労働者の募集及び採用についての紛争を除く。）について、当該紛争の当事者の双方又は一方から調停の申請があつた場合において当該紛争の解決のために必要があると認めるときは、個別労働関係紛争の解決の促進に関する法律第六条第一項の紛争調整委員会に調停を行わせるものとする。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+      },
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/335AC0000000123?asof=2017-06-02&response_format=xml"
+    },
+    {
+      "archive": "api/employment-mediation/asof-2018-04-01.xml",
+      "article_occurrences": [
+        {
+          "deleted": false,
+          "hidden": false,
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]",
+          "quoted": false
+        }
+      ],
+      "asof": "2018-04-01",
+      "http_status": 200,
+      "metadata": {
+        "amendment_enforcement_date": "2018-04-01",
+        "amendment_law_id": "425AC0000000046",
+        "amendment_law_num": "平成二十五年法律第四十六号",
+        "amendment_promulgate_date": "2013-06-19",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和三十五年法律第百二十三号",
+        "law_revision_id": "335AC0000000123_20180401_425AC0000000046",
+        "law_title": "障害者の雇用の促進等に関する法律",
+        "main_provision": {
+          "direct_children": [
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter"
+          ],
+          "present": true,
+          "structural_units": 108,
+          "xml_article_elements": 228
+        }
+      },
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+      ],
+      "principal_article_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]"
+      ],
+      "revision": "335AC0000000123_20180401_425AC0000000046",
+      "sha256": "c80419073c7ac27a59b58211fa49cbccb4ba98892d976c785f05236868c30631",
+      "status": "address-present",
+      "target_witness": {
+        "address": [
+          "74_7",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]"
+          },
+          {
+            "kind": "Section",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]"
+          },
+          {
+            "kind": "Article",
+            "number": "74_7",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "都道府県労働局長は、第七十四条の五に規定する紛争（労働者の募集及び採用についての紛争を除く。）について、当該紛争の当事者の双方又は一方から調停の申請があつた場合において当該紛争の解決のために必要があると認めるときは、個別労働関係紛争の解決の促進に関する法律第六条第一項の紛争調整委員会に調停を行わせるものとする。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+      },
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/335AC0000000123?asof=2018-04-01&response_format=xml"
+    }
+  ],
+  "dated_dispositions": {
+    "2016-04-01": "date-api-unavailable-candidates-disagree",
+    "2017-05-31": "target-present-in-date-selected-body"
+  },
+  "legal_applicability": "unverified",
+  "limitations": [
+    "The cause of divergence between same-day e-Gov revision bodies is undocumented here.",
+    "A successful date-selected body establishes the text selected by the API. Date selection for 2016-04-01 is beyond the documented service boundary.",
+    "The published commencement is a textual reconstruction. Individual transitional applicability and legal effect remain unverified."
+  ],
+  "matched_candidate_statuses": {
+    "address-absent": 1,
+    "address-present": 2
+  },
+  "positive_legal_defects": 0,
+  "publications": [
+    {
+      "law_number": "平成25年法律第46号",
+      "paragraphs": {
+        "CA00056": "第三章の次に次の一章を加える。",
+        "CA00057": "第三章の二　紛争の解決",
+        "CA00066": "第二節　調停",
+        "CA00067": "（調停の委任）",
+        "CA00068": "第七十四条の七　都道府県労働局長は、第七十四条の五に規定する紛争（労働者の募集及び採用についての紛争を除く。）について、当該紛争の当事者の双方又は一方から調停の申請があつた場合において当該紛争の解決のために必要があると認めるときは、個別労働関係紛争の解決の促進に関する法律第六条第一項の紛争調整委員会に調停を行わせるものとする。",
+        "CA00069": "２　前条第二項の規定は、障害者である労働者が前項の申請をした場合について準用する。",
+        "CA00071": "第七十四条の八　雇用の分野における男女の均等な機会及び待遇の確保等に関する法律（昭和四十七年法律第百十三号）第十九条、第二十条第一項及び第二十一条から第二十六条までの規定は、前条第一項の調停の手続について準用する。この場合において、同法第十九条第一項中「前条第一項」とあるのは「障害者の雇用の促進等に関する法律第七十四条の七第一項」と、同法第二十条第一項中「関係当事者」とあるのは「関係当事者又は障害者の医療に関する専門的知識を有する者その他の参考人」と、同法第二十五条第一項中「第十八条第一項」とあるのは「障害者の雇用の促進等に関する法律第七十四条の七第一項」と読み替えるものとする。",
+        "DA00087": "第一条　この法律は、平成三十年四月一日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。",
+        "DA00089": "二　目次の改正規定（「身体障害者又は知的障害者」を「対象障害者」に、「第六十八条」を「第七十二条」に改め、「第三節　精神障害者に関する特例（第六十九条－第七十三条）」を削り、「第四節　身体障害者、知的障害者及び精神障害者」を「第三節　対象障害者」に、「（第七十四条）」を「（第七十三条・第七十四条）」に、「第五節」を「第四節」に改める部分を除く。）、第一条の改正規定（「身体障害者又は知的障害者」を「障害者」に改める部分を除く。）、第七条及び第十条の改正規定、第三十三条の次に章名を付する改正規定、第三十四条から第三十六条までの改正規定、第三章の前に見出し及び五条を加える改正規定、第四十三条第一項中「除く。」の下に「次章を除き、」を加える改正規定、第七十四条の二第三項中「次章」を「第四章」に改める改正規定、第三章の次に一章を加える改正規定、第八十五条の二を第八十五条の四とし、第四章中第八十五条の次に二条を加える改正規定並びに第八十七条第一項の改正規定並びに附則第三条、第六条及び第八条の規定　平成二十八年四月一日",
+        "DA00093": "第三条　附則第一条第二号に掲げる規定の施行の際現に個別労働関係紛争の解決の促進に関する法律（平成十三年法律第百十二号）第六条第一項の紛争調整委員会又は同法第二十一条第一項の規定により読み替えて適用する同法第五条第一項の規定により指名するあっせん員に係属している同項（同法第二十一条第一項の規定により読み替えて適用する場合を含む。）のあっせんに係る紛争については、新法第七十四条の五（新法第八十五条の二第二項の規定により読み替えて適用する場合を含む。）の規定にかかわらず、なお従前の例による。",
+        "DA00099": "第六条　社会保険労務士法（昭和四十三年法律第八十九号）の一部を次のように改正する。",
+        "DA00100": "第二条第一項第一号の四中「並びに」の下に「障害者の雇用の促進等に関する法律（昭和三十五年法律第百二十三号）第七十四条の七第一項、」を加える。",
+        "DB00092": "（紛争の解決の促進に関する特例に関する経過措置）"
+      },
+      "source": {
+        "archive": "ndl/house-enactments/2b7e290946a74e34071330c8fd573409c791b3fe54552d7d65d472ff5d648661.html",
+        "bytes": 29421,
+        "page_title": "障害者の雇用の促進等に関する法律の一部を改正する法律",
+        "sha256": "4214fa26cf6c44a5ab785d0f6f1b92b6d419787ce4a0c6bdbb47834d974a3ccf",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18320130619046.htm"
+      }
+    },
+    {
+      "law_number": "平成26年法律第67号",
+      "paragraphs": {
+        "CA01155": "第百十一条　次に掲げる法律の規定中「特定独立行政法人の労働関係に関する法律」を「行政執行法人の労働関係に関する法律」に改める。",
+        "CA01158": "三　障害者の雇用の促進等に関する法律の一部を改正する法律（平成二十五年法律第四十六号）のうち障害者の雇用の促進等に関する法律（昭和三十五年法律第百二十三号）第四章中第八十五条の次に二条を加える改正規定中第八十五条の三に係る部分"
+      },
+      "source": {
+        "archive": "ndl/house-enactments/507e15831419990fd416e24c107adf4d827d0a2db1b434486ec38e338b397a4c.html",
+        "bytes": 445879,
+        "page_title": "独立行政法人通則法の一部を改正する法律の施行に伴う関係法律の整備に関する法律",
+        "sha256": "0e014f403a9a590dff9736bb98d6b3de3361b6b249a6d7f0a80ea54ac9943e9b",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140613067.htm"
+      }
+    },
+    {
+      "law_number": "平成26年法律第69号",
+      "paragraphs": {
+        "CA01286": "第百四十七条　障害者の雇用の促進等に関する法律（昭和三十五年法律第百二十三号）の一部を次のように改正する。",
+        "CA01287": "第六十五条の見出し中「不服申立て」を「審査請求」に改め、同条中「行政不服審査法（昭和三十七年法律第百六十号）による」を削り、同条に後段として次のように加える。",
+        "CA01288": "この場合において、厚生労働大臣は、行政不服審査法（平成二十六年法律第六十八号）第二十五条第二項及び第三項、第四十六条第一項並びに第四十七条の規定の適用については、機構の上級行政庁とみなす。",
+        "CA01289": "第六十六条を次のように改める。",
+        "CA01290": "第六十六条　削除",
+        "CA01336": "第百五十二条　社会保険労務士法（昭和四十三年法律第八十九号）の一部を次のように改正する。",
+        "CA01337": "第二条第一項第一号中「、異議申立書」を削り、同項第一号の三中「、異議申立て」を削る。"
+      },
+      "source": {
+        "archive": "ndl/house-enactments/29dddbf1a5933c56c56142cb0b755a6d6645a0817cb2dd9cbfb9d7671e611087.html",
+        "bytes": 544274,
+        "page_title": "行政不服審査法の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "6b42c295f68bc1a878643df6e4936309b02920364ac357adcb99e9d99d297e93",
+        "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18620140613069.htm"
+      }
+    },
+    {
+      "law_number": "平成27年法律第17号",
+      "paragraphs": {
+        "DA00186": "第二十三条　障害者の雇用の促進等に関する法律（昭和三十五年法律第百二十三号）の一部を次のように改正する。",
+        "DA00187": "第二十一条中「独立行政法人労働者健康福祉機構法」を「独立行政法人労働者健康安全機構法」に改め、「若しくは同項第七号に掲げるリハビリテーション施設」を削る。",
+        "DA00200": "第二十七条　社会保険労務士法（昭和四十三年法律第八十九号）の一部を次のように改正する。",
+        "DA00201": "別表第一第六号を次のように改める。",
+        "DA00202": "六　削除"
+      },
+      "source": {
+        "archive": "ndl/house-enactments/62206e161ad59c3ba70fd3ba1109f1761b6c9f2e4633c32f26c2721140cc35b6.html",
+        "bytes": 65059,
+        "page_title": "独立行政法人に係る改革を推進するための厚生労働省関係法律の整備等に関する法律",
+        "sha256": "a62cd7915ba2eeeec81099bfa867fd787f97c778d43e9f7dcf110e1607f515b1",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18920150507017.htm"
+      }
+    },
+    {
+      "law_number": "平成29年法律第45号",
+      "paragraphs": {
+        "CA00881": "第百八十七条　障害者の雇用の促進等に関する法律（昭和三十五年法律第百二十三号）の一部を次のように改正する。",
+        "CA00882": "第六十三条第一項中「権利は、」の下に「これらを行使することができる時から」を加え、同条第二項中「民法（明治二十九年法律第八十九号）第百五十三条の規定にかかわらず、時効中断」を「時効の更新」に改める。",
+        "CA00884": "第百八十八条　施行日前に前条の規定による改正前の障害者の雇用の促進等に関する法律第六十三条第二項に規定する時効の中断の事由が生じた場合におけるその事由の効力については、なお従前の例による。",
+        "CB00883": "（障害者の雇用の促進等に関する法律の一部改正に伴う経過措置）"
+      },
+      "source": {
+        "archive": "ndl/house-enactments/59039a569aca3de09cd3c228833247c0ec0965808a0075452005d3092fce10fc.html",
+        "bytes": 281850,
+        "page_title": "民法の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "4895cef8bb4280d64382ce552bc651870b54037ce63b94305afe71c1b6feb5f9",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19320170602045.htm"
+      }
+    }
+  ],
+  "published_commencement": {
+    "commencement_anchor": "DA00089",
+    "source_insertion_anchor": "DA00100",
+    "stated_commencement": "2016-04-01",
+    "target_insertion_anchor": "CA00068",
+    "transition_anchor": "DA00093",
+    "transition_observation": "The cited insertion is in Supplementary Article 6. Supplementary Article 3 separately preserves existing pending conciliation cases."
+  },
+  "reviewed_references": [
+    {
+      "address": [
+        "74_7",
+        "1",
+        ""
+      ],
+      "ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+        },
+        {
+          "kind": "Article",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]"
+        },
+        {
+          "kind": "Item",
+          "number": "1_4",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[4]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]"
+        }
+      ],
+      "asof": "2016-04-01",
+      "disposition": "date-api-unavailable-candidates-disagree",
+      "legal_applicability": "unverified",
+      "missing_candidate": "335AC0000000123_20160401_425AC0000000046",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "quote": "昭和三十五年法律第百二十三号）第七十四条の七第一項",
+      "same_day_candidates": [
+        "335AC0000000123_20160401_425AC0000000046",
+        "335AC0000000123_20160401_426AC0000000069",
+        "335AC0000000123_20160401_427AC0000000017"
+      ],
+      "selected_revision": null,
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2016-04-01",
+          "amendment_law_id": "425AC0000000046",
+          "amendment_law_num": "平成二十五年法律第四十六号",
+          "amendment_promulgate_date": "2013-06-19",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和四十三年法律第八十九号",
+          "law_revision_id": "343AC1000000089_20160401_425AC0000000046",
+          "law_title": "社会保険労務士法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 130,
+            "xml_article_elements": 311
+          }
+        },
+        "revision": "343AC1000000089_20160401_425AC0000000046",
+        "sha256": "35afceb149298087c0a62e23934bf4020210ea272687064b0a16cdea40da614e",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/343AC1000000089_20160401_425AC0000000046?response_format=xml"
+      },
+      "source_text": "個別労働関係紛争の解決の促進に関する法律（平成十三年法律第百十二号）第六条第一項の紛争調整委員会における同法第五条第一項のあつせんの手続並びに障害者の雇用の促進等に関する法律（昭和三十五年法律第百二十三号）第七十四条の七第一項、雇用の分野における男女の均等な機会及び待遇の確保等に関する法律（昭和四十七年法律第百十三号）第十八条第一項、育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律（平成三年法律第七十六号）第五十二条の五第一項及び短時間労働者の雇用管理の改善等に関する法律（平成五年法律第七十六号）第二十五条第一項の調停の手続について、紛争の当事者を代理すること。",
+      "span": [
+        88,
+        113
+      ]
+    },
+    {
+      "address": [
+        "74_7",
+        "1",
+        ""
+      ],
+      "ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+        },
+        {
+          "kind": "Article",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]"
+        },
+        {
+          "kind": "Item",
+          "number": "1_4",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[4]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]"
+        }
+      ],
+      "asof": "2016-04-01",
+      "disposition": "date-api-unavailable-candidates-disagree",
+      "legal_applicability": "unverified",
+      "missing_candidate": "335AC0000000123_20160401_425AC0000000046",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "quote": "昭和三十五年法律第百二十三号）第七十四条の七第一項",
+      "same_day_candidates": [
+        "335AC0000000123_20160401_425AC0000000046",
+        "335AC0000000123_20160401_426AC0000000069",
+        "335AC0000000123_20160401_427AC0000000017"
+      ],
+      "selected_revision": null,
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2016-04-01",
+          "amendment_law_id": "426AC0000000069",
+          "amendment_law_num": "平成二十六年法律第六十九号",
+          "amendment_promulgate_date": "2014-06-13",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和四十三年法律第八十九号",
+          "law_revision_id": "343AC1000000089_20160401_426AC0000000069",
+          "law_title": "社会保険労務士法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 130,
+            "xml_article_elements": 316
+          }
+        },
+        "revision": "343AC1000000089_20160401_426AC0000000069",
+        "sha256": "97a2bbd64812e6176bc8f16b63288fdd19e57048e2edc18c6917e41199912989",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/343AC1000000089_20160401_426AC0000000069?response_format=xml"
+      },
+      "source_text": "個別労働関係紛争の解決の促進に関する法律（平成十三年法律第百十二号）第六条第一項の紛争調整委員会における同法第五条第一項のあつせんの手続並びに障害者の雇用の促進等に関する法律（昭和三十五年法律第百二十三号）第七十四条の七第一項、雇用の分野における男女の均等な機会及び待遇の確保等に関する法律（昭和四十七年法律第百十三号）第十八条第一項、育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律（平成三年法律第七十六号）第五十二条の五第一項及び短時間労働者の雇用管理の改善等に関する法律（平成五年法律第七十六号）第二十五条第一項の調停の手続について、紛争の当事者を代理すること。",
+      "span": [
+        88,
+        113
+      ]
+    },
+    {
+      "address": [
+        "74_7",
+        "1",
+        ""
+      ],
+      "ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+        },
+        {
+          "kind": "Article",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]"
+        },
+        {
+          "kind": "Item",
+          "number": "1_4",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[4]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]"
+        }
+      ],
+      "asof": "2016-04-01",
+      "disposition": "date-api-unavailable-candidates-disagree",
+      "legal_applicability": "unverified",
+      "missing_candidate": "335AC0000000123_20160401_425AC0000000046",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "quote": "昭和三十五年法律第百二十三号）第七十四条の七第一項",
+      "same_day_candidates": [
+        "335AC0000000123_20160401_425AC0000000046",
+        "335AC0000000123_20160401_426AC0000000069",
+        "335AC0000000123_20160401_427AC0000000017"
+      ],
+      "selected_revision": null,
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2016-04-01",
+          "amendment_law_id": "427AC0000000017",
+          "amendment_law_num": "平成二十七年法律第十七号",
+          "amendment_promulgate_date": "2015-05-07",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和四十三年法律第八十九号",
+          "law_revision_id": "343AC1000000089_20160401_427AC0000000017",
+          "law_title": "社会保険労務士法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 130,
+            "xml_article_elements": 317
+          }
+        },
+        "revision": "343AC1000000089_20160401_427AC0000000017",
+        "sha256": "92678a00512e128e7c8229c110e05caaf4205a8c80e0cb836466d9b05bb862b3",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/343AC1000000089_20160401_427AC0000000017?response_format=xml"
+      },
+      "source_text": "個別労働関係紛争の解決の促進に関する法律（平成十三年法律第百十二号）第六条第一項の紛争調整委員会における同法第五条第一項のあつせんの手続並びに障害者の雇用の促進等に関する法律（昭和三十五年法律第百二十三号）第七十四条の七第一項、雇用の分野における男女の均等な機会及び待遇の確保等に関する法律（昭和四十七年法律第百十三号）第十八条第一項、育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律（平成三年法律第七十六号）第五十二条の五第一項及び短時間労働者の雇用管理の改善等に関する法律（平成五年法律第七十六号）第二十五条第一項の調停の手続について、紛争の当事者を代理すること。",
+      "span": [
+        88,
+        113
+      ]
+    },
+    {
+      "address": [
+        "74_7",
+        "1",
+        ""
+      ],
+      "ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+        },
+        {
+          "kind": "Article",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]"
+        },
+        {
+          "kind": "Item",
+          "number": "1_4",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[4]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]"
+        }
+      ],
+      "asof": "2016-04-01",
+      "disposition": "date-api-unavailable-candidates-disagree",
+      "legal_applicability": "unverified",
+      "missing_candidate": "335AC0000000123_20160401_425AC0000000046",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "quote": "昭和三十五年法律第百二十三号）第七十四条の七第一項",
+      "same_day_candidates": [
+        "335AC0000000123_20160401_425AC0000000046",
+        "335AC0000000123_20160401_426AC0000000069",
+        "335AC0000000123_20160401_427AC0000000017"
+      ],
+      "selected_revision": null,
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2016-04-01",
+          "amendment_law_id": "427AC0000000064",
+          "amendment_law_num": "平成二十七年法律第六十四号",
+          "amendment_promulgate_date": "2015-09-04",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和四十三年法律第八十九号",
+          "law_revision_id": "343AC1000000089_20160401_427AC0000000064",
+          "law_title": "社会保険労務士法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 130,
+            "xml_article_elements": 318
+          }
+        },
+        "revision": "343AC1000000089_20160401_427AC0000000064",
+        "sha256": "220965d39ae805aae3107636cc35267367bdc21d380b13c0a725bb424027da6b",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/343AC1000000089_20160401_427AC0000000064?response_format=xml"
+      },
+      "source_text": "個別労働関係紛争の解決の促進に関する法律（平成十三年法律第百十二号）第六条第一項の紛争調整委員会における同法第五条第一項のあつせんの手続並びに障害者の雇用の促進等に関する法律（昭和三十五年法律第百二十三号）第七十四条の七第一項、雇用の分野における男女の均等な機会及び待遇の確保等に関する法律（昭和四十七年法律第百十三号）第十八条第一項、育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律（平成三年法律第七十六号）第五十二条の五第一項及び短時間労働者の雇用管理の改善等に関する法律（平成五年法律第七十六号）第二十五条第一項の調停の手続について、紛争の当事者を代理すること。",
+      "span": [
+        88,
+        113
+      ]
+    },
+    {
+      "address": [
+        "74_7",
+        "1",
+        ""
+      ],
+      "ancestry": [
+        {
+          "kind": "MainProvision",
+          "number": "",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+        },
+        {
+          "kind": "Chapter",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]"
+        },
+        {
+          "kind": "Article",
+          "number": "2",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]"
+        },
+        {
+          "kind": "Paragraph",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]"
+        },
+        {
+          "kind": "Item",
+          "number": "1_4",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[4]"
+        },
+        {
+          "kind": "Sentence",
+          "number": "1",
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]"
+        }
+      ],
+      "asof": "2017-05-31",
+      "disposition": "target-present-in-date-selected-body",
+      "legal_applicability": "unverified",
+      "missing_candidate": "335AC0000000123_20160401_425AC0000000046",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "quote": "昭和三十五年法律第百二十三号）第七十四条の七第一項",
+      "same_day_candidates": [
+        "335AC0000000123_20160401_425AC0000000046",
+        "335AC0000000123_20160401_426AC0000000069",
+        "335AC0000000123_20160401_427AC0000000017"
+      ],
+      "selected_revision": "335AC0000000123_20160401_427AC0000000017",
+      "source": {
+        "metadata": {
+          "amendment_enforcement_date": "2017-05-31",
+          "amendment_law_id": "429AC0000000041",
+          "amendment_law_num": "平成二十九年法律第四十一号",
+          "amendment_promulgate_date": "2017-05-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和四十三年法律第八十九号",
+          "law_revision_id": "343AC1000000089_20170531_429AC0000000041",
+          "law_title": "社会保険労務士法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 130,
+            "xml_article_elements": 320
+          }
+        },
+        "revision": "343AC1000000089_20170531_429AC0000000041",
+        "sha256": "f1e116ae13a8fca0090a97ef7b10e25a3492ee18277649ef30d4b3ae4c1ef423",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/343AC1000000089_20170531_429AC0000000041?response_format=xml"
+      },
+      "source_text": "個別労働関係紛争の解決の促進に関する法律（平成十三年法律第百十二号）第六条第一項の紛争調整委員会における同法第五条第一項のあつせんの手続並びに障害者の雇用の促進等に関する法律（昭和三十五年法律第百二十三号）第七十四条の七第一項、雇用の分野における男女の均等な機会及び待遇の確保等に関する法律（昭和四十七年法律第百十三号）第十八条第一項、育児休業、介護休業等育児又は家族介護を行う労働者の福祉に関する法律（平成三年法律第七十六号）第五十二条の五第一項及び短時間労働者の雇用管理の改善等に関する法律（平成五年法律第七十六号）第二十五条第一項の調停の手続について、紛争の当事者を代理すること。",
+      "span": [
+        88,
+        113
+      ]
+    }
+  ],
+  "same_day_bodies": [
+    {
+      "archive": "api/employment-mediation/335AC0000000123_20160401_425AC0000000046.xml",
+      "article_occurrences": [],
+      "http_status": 200,
+      "metadata": {
+        "amendment_enforcement_date": "2016-04-01",
+        "amendment_law_id": "425AC0000000046",
+        "amendment_law_num": "平成二十五年法律第四十六号",
+        "amendment_promulgate_date": "2013-06-19",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和三十五年法律第百二十三号",
+        "law_revision_id": "335AC0000000123_20160401_425AC0000000046",
+        "law_title": "障害者の雇用の促進等に関する法律",
+        "main_provision": {
+          "direct_children": [
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter"
+          ],
+          "present": true,
+          "structural_units": 97,
+          "xml_article_elements": 203
+        }
+      },
+      "paths": [],
+      "principal_article_paths": [],
+      "revision": "335AC0000000123_20160401_425AC0000000046",
+      "sha256": "230a51e6e37a730503236a796c1f7cce134bbb4f2543592447ca122fe74ede86",
+      "status": "address-absent",
+      "target_witness": null,
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/335AC0000000123_20160401_425AC0000000046?response_format=xml"
+    },
+    {
+      "archive": "api/employment-mediation/335AC0000000123_20160401_426AC0000000069.xml",
+      "article_occurrences": [
+        {
+          "deleted": false,
+          "hidden": false,
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]",
+          "quoted": false
+        }
+      ],
+      "http_status": 200,
+      "metadata": {
+        "amendment_enforcement_date": "2016-04-01",
+        "amendment_law_id": "426AC0000000069",
+        "amendment_law_num": "平成二十六年法律第六十九号",
+        "amendment_promulgate_date": "2014-06-13",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和三十五年法律第百二十三号",
+        "law_revision_id": "335AC0000000123_20160401_426AC0000000069",
+        "law_title": "障害者の雇用の促進等に関する法律",
+        "main_provision": {
+          "direct_children": [
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter"
+          ],
+          "present": true,
+          "structural_units": 111,
+          "xml_article_elements": 229
+        }
+      },
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+      ],
+      "principal_article_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]"
+      ],
+      "revision": "335AC0000000123_20160401_426AC0000000069",
+      "sha256": "580b0a3808d71e689d9552e34c48866e3eaf689ff0343adefe797240f2928bdf",
+      "status": "address-present",
+      "target_witness": {
+        "address": [
+          "74_7",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]"
+          },
+          {
+            "kind": "Section",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]"
+          },
+          {
+            "kind": "Article",
+            "number": "74_7",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "都道府県労働局長は、第七十四条の五に規定する紛争（労働者の募集及び採用についての紛争を除く。）について、当該紛争の当事者の双方又は一方から調停の申請があつた場合において当該紛争の解決のために必要があると認めるときは、個別労働関係紛争の解決の促進に関する法律第六条第一項の紛争調整委員会に調停を行わせるものとする。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+      },
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/335AC0000000123_20160401_426AC0000000069?response_format=xml"
+    },
+    {
+      "archive": "api/employment-mediation/335AC0000000123_20160401_427AC0000000017.xml",
+      "article_occurrences": [
+        {
+          "deleted": false,
+          "hidden": false,
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]",
+          "quoted": false
+        }
+      ],
+      "http_status": 200,
+      "metadata": {
+        "amendment_enforcement_date": "2016-04-01",
+        "amendment_law_id": "427AC0000000017",
+        "amendment_law_num": "平成二十七年法律第十七号",
+        "amendment_promulgate_date": "2015-05-07",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "昭和三十五年法律第百二十三号",
+        "law_revision_id": "335AC0000000123_20160401_427AC0000000017",
+        "law_title": "障害者の雇用の促進等に関する法律",
+        "main_provision": {
+          "direct_children": [
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter"
+          ],
+          "present": true,
+          "structural_units": 111,
+          "xml_article_elements": 230
+        }
+      },
+      "paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+      ],
+      "principal_article_paths": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]"
+      ],
+      "revision": "335AC0000000123_20160401_427AC0000000017",
+      "sha256": "f7c163ab436529cc0b7424f697f3891e84016d62be228416a0affec149dcf48f",
+      "status": "address-present",
+      "target_witness": {
+        "address": [
+          "74_7",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]"
+          },
+          {
+            "kind": "Section",
+            "number": "2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]"
+          },
+          {
+            "kind": "Article",
+            "number": "74_7",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "都道府県労働局長は、第七十四条の五に規定する紛争（労働者の募集及び採用についての紛争を除く。）について、当該紛争の当事者の双方又は一方から調停の申請があつた場合において当該紛争の解決のために必要があると認めるときは、個別労働関係紛争の解決の促進に関する法律第六条第一項の紛争調整委員会に調停を行わせるものとする。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[1]/Paragraph[1]"
+      },
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/335AC0000000123_20160401_427AC0000000017?response_format=xml"
+    }
+  ],
+  "target_catalogue": {
+    "law_info": {
+      "law_id": "335AC0000000123",
+      "law_num": "昭和三十五年法律第百二十三号",
+      "law_num_era": "Showa",
+      "law_num_num": "123",
+      "law_num_type": "Act",
+      "law_num_year": 35,
+      "law_type": "Act",
+      "promulgation_date": "1960-07-25"
+    },
+    "revisions": [
+      {
+        "amendment_enforcement_date": "2016-04-01",
+        "amendment_law_id": "425AC0000000046",
+        "amendment_law_num": "平成二十五年法律第四十六号",
+        "amendment_promulgate_date": "2013-06-19",
+        "current_revision_status": "PreviousEnforced",
+        "law_revision_id": "335AC0000000123_20160401_425AC0000000046",
+        "law_title": "障害者の雇用の促進等に関する法律"
+      },
+      {
+        "amendment_enforcement_date": "2016-04-01",
+        "amendment_law_id": "426AC0000000069",
+        "amendment_law_num": "平成二十六年法律第六十九号",
+        "amendment_promulgate_date": "2014-06-13",
+        "current_revision_status": "PreviousEnforced",
+        "law_revision_id": "335AC0000000123_20160401_426AC0000000069",
+        "law_title": "障害者の雇用の促進等に関する法律"
+      },
+      {
+        "amendment_enforcement_date": "2016-04-01",
+        "amendment_law_id": "427AC0000000017",
+        "amendment_law_num": "平成二十七年法律第十七号",
+        "amendment_promulgate_date": "2015-05-07",
+        "current_revision_status": "PreviousEnforced",
+        "law_revision_id": "335AC0000000123_20160401_427AC0000000017",
+        "law_title": "障害者の雇用の促進等に関する法律"
+      }
+    ],
+    "sha256": "0612fc615e63e7094ad3a3680a16ff3a1375184b3378ada446d9aeb8507a2c0c",
+    "url": "https://laws.e-gov.go.jp/api/2/law_revisions/335AC0000000123"
+  }
+}

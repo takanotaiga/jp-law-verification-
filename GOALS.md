@@ -133,7 +133,19 @@ make history-backlog-audit
 
 この809版の走査を使って未保存の参照先を優先取得した。256版に続き、512版の試行では初回502版と再試行9版を保存し、計767版の独立XML監査で差異はなかった。再試行後も1版はHTTP 404。全履歴台帳の集計時点では54,429版中41,339版が未保存だった。 [256版の監査](evidence/history-source-256-priority-xml-audit.json) · [502版の監査](evidence/history-source-512-priority-xml-audit.json) · [再試行](evidence/history-source-512-retry.json) · [残件台帳のハッシュ](evidence/history-coverage-after-source-priority.json)
 
-追加取得分と別途取得した時点指定の候補を使い、当初未保存だった9,242組を再照合した。9,234組で参照先が存在し、8組では対象条項が見つからなかった。8,856引用で初めて少なくとも1版の参照先を確認した。合計の本文未保存は4,285組。最初の256版の5,345組をLeanで一括検査するとスタック上限に達した。独立して検査できる11ファイルに分け、全件がtrust 0で公理依存ゼロとなり、同じファイルを原XMLから再生成する再検査も通過した。証明が確認するのは記録した候補版での条項の存在である。 [全体の再照合集計](evidence/history-source-priority-target-summary.json) · [対象条項が見つからなかった8組](evidence/history-source-priority-nonpresent.json) · [最初の5,345組の証明台帳](evidence/history-source-256-target-certificates.json)
+追加取得分と別途取得した時点指定の候補を使い、当初未保存だった9,242組を再照合した。9,234組で参照先が存在し、8組では対象条項が見つからなかった。8,856引用で初めて少なくとも1版の参照先を確認した。合計の本文未保存は4,285組。最初の256版の5,345組をLeanで一括検査するとスタック上限に達した。この5,345組を11ファイルに分け、続く3,889組を8ファイルに分けた。全9,234組がtrust 0で公理依存ゼロだった。証明が確認するのは記録した候補版での条項の存在である。 [全体の再照合集計](evidence/history-source-priority-target-summary.json) · [対象条項が見つからなかった8組](evidence/history-source-priority-nonpresent.json) · [最初の証明台帳](evidence/history-source-256-target-certificates.json) · [後続の証明台帳](evidence/history-source-512-target-certificates.json)
+
+`make check` は公開済みの19証明ファイルをLeanで再検査する。履歴データベースなしでも証明ファイルのハッシュ、証明識別子の重複と欠落、述語のソースハッシュ、公理依存を検査できる。 `make history-source-priority-audit` は原XMLを使って引用と対象条項を再照合し、証明ファイルを同じ内容に生成できることを検査する。 [公開証明の検査](jplaw/history_retained_proof.py) · [実行コマンド](Makefile)
+
+対象条項が見つからなかった8組のうち5組は、社会保険労務士法から障害者雇用促進法第74条の7第1項を参照する。2016年4月1日付の対象3版のうち1版に条がなく、残り2版には同文がある。公布した平成25年法律第46号は、引用の追加と対象条項の新設をともに2016年4月1日施行と定める。e-Govは2016年の時点指定照会を受け付けず、2017年5月31日の照会では対象のある版を返した。Leanの構造命題11件を公理依存ゼロで検査した。 [版選定と公布資料](evidence/employment-mediation-history.json) · [証明](evidence/employment-mediation-history-certificates.json)
+
+残る3組が指した農業経営基盤強化促進法第11条の14は、令和元年法律第12号により2020年4月1日に削除された。時点指定APIの同日版を公布文と照合すると、農業協同組合法と地方税法の本則に残って見えた参照も、同日版では削除または書換え済みだった。地方税法の附則には、旧法に基づく一定の移転を明示して扱う規定がある。改文と条項の存否をLeanの5証明で検査した。施行期日政令の原本は未取得で、日付は公布資料、農林水産省の年次報告、e-Govの境界前後の応答で確認した。 `make history-edition-corrections-audit` で公布文と施行時点の両事例を再検査する。 [同日版と経過措置](evidence/agricultural-land-consolidation.json) · [農林水産省の年次報告](https://www.maff.go.jp/j/pr/annual/attach/pdf/r01mokuzi-6.pdf#page=5)
+
+さらに優先取得した512候補のうち、初回505版と再試行6版が成功し、全511版が独立XML監査を通過した。新たに1,631組で参照先を確認し、2組は取得できたXMLに利用可能な本則がなかった。この追加結果のLean証明は未作成。未保存は2,652組となった。`make history-source-third-priority-audit` で前段の更新済み索引と照合件数を再現できる。全履歴台帳の集計時点で54,429版中40,826版が未保存だった。 [追加版の監査](evidence/history-source-third-priority-xml-audit.json) · [照合と残件](evidence/history-source-third-priority-target-summary.json) · [本則のない2組](evidence/history-source-third-priority-nonpresent.json) · [全履歴の残件台帳](evidence/history-coverage-after-third-source-priority.json)
+
+本則のなかった2組は、地方交付税法第14条第2項の同じ版を指す。2017年6月2日の時点指定APIが返した別の候補版に第14条第2項があり、版ID指定で取得した原XMLと独立解析の位置が一致した。 [日付指定の照合](evidence/history-source-third-priority-date-selection.json) · [別候補版の独立XML監査](evidence/history-source-third-priority-date-selected-xml-audit.json)
+
+この取得で再試行後も404004だった番号利用法の1版について、2026年4月1日と5月21日の時点指定APIが返した別候補には、地方税法の5引用が指す第2条第5項が存在した。別候補を版ID指定で取得し、独立構造監査で差異はなかった。404だった版の本文は未確認。 [公式応答と5引用](evidence/history-source-individual-number-availability.json) · [別候補のXML監査](evidence/individual-number-date-selected-xml-audit.json)
 
 再試行後に残った住民基本台帳法の1版について、版IDを指定したXML・JSONはともに404004だった。同じ2026年4月1日と5月21日の時点指定APIが返した別の候補版には、地方税法の5引用が指す第33条が存在した。この候補版は版ID指定でも同じ原XMLを取得でき、独立構造監査で差異はなかった。404だった版の本文は未確認。 [公式応答と5引用](evidence/history-source-resident-register-availability.json) · [別候補版の取得記録](evidence/resident-register-date-selected-body.json) · [構造監査](evidence/resident-register-date-selected-xml-audit.json)
 

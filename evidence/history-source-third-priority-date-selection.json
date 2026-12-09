@@ -1,0 +1,29 @@
+{
+  "dated_selection_in_candidates": true,
+  "dated_targets": [
+    {
+      "addresses": [
+        {
+          "article": "14",
+          "paragraph": "2",
+          "paths": [
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[16]/Paragraph[2]"
+          ]
+        }
+      ],
+      "date": "2017-06-02",
+      "legal_applicability": "unverified",
+      "main_provision": "/Law[1]/LawBody[1]/MainProvision[1]",
+      "revision": "325AC0000000211_20170401_429AC0000000003",
+      "sha256": "4339b0d04f6abc762141a016a301a037f5e88d6e4e98229dcf5bc9c80dbe3957",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000211?asof=2017-06-02&response_format=xml"
+    }
+  ],
+  "historical_catalog_sha256": "78131c15e3a11cfaaa78a966e007f91a931af4191e4496620edfd0eb0ea966cd",
+  "independent_sources": {
+    "revisions": 2,
+    "spans": 2
+  },
+  "legal_applicability": "unverified",
+  "parent_sha256": "05dfaedbe9cf7157e8118a9a8bd82476bab4784b3a329b086004c703d86bfa0c"
+}

@@ -57,6 +57,7 @@ def audit(data, database, manifests, report_path):
     recorded = manifest_checksums(manifests)
     counts, targets = scan_counts(report, recorded)
     with sqlite3.connect(database.resolve().as_uri() + "?mode=ro", uri=True) as db:
+        db.execute("BEGIN")
         indexed = dict(db.execute("SELECT id, sha256 FROM revision"))
         asof, bulk_hash = [db.execute("SELECT value FROM run_metadata WHERE key=?", (field,)).fetchone()[0]
                            for field in ("asof", "bulk_sha256")]

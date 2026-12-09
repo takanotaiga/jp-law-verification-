@@ -1,4 +1,5 @@
 import json
+from hashlib import sha256
 import os
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -6,8 +7,10 @@ import unittest
 
 from jplaw.history_crossrefs import source_witnesses, target_result
 from jplaw.history_candidate_proof import check_files, proof_files
+from jplaw.history_retained_proof import retained_files
 from jplaw.history_text import read_history_body
 from jplaw.cite import Edition
+from jplaw.source import digest
 
 
 class HistoricalCrossReferenceTests(unittest.TestCase):
@@ -29,6 +32,29 @@ class HistoricalCrossReferenceTests(unittest.TestCase):
             corrupt = (path, contents.replace(b": True := True.intro", b": False := True.intro"), ids)
             with self.assertRaisesRegex(SystemExit, "failed kernel replay"):
                 check_files([shards[0], corrupt], verify=False, workers=2)
+
+    def test_published_shard_requires_matching_hash_and_binding(self):
+        with TemporaryDirectory() as temporary:
+            directory = Path(temporary)
+            identifier = "a" * 64
+            statement = f"theorem cert_{identifier} : True := True.intro\n#print axioms cert_{identifier}"
+            path, source, ids = proof_files([statement], [identifier], None, directory, 1)[0]
+            path.write_bytes(source)
+            manifest = directory / "manifest.json"
+            record = {"predicate_sha256": digest(Path("JPVerify/HistoricalCitation.lean")),
+                      "namespace": "JPVerify.HistoricalCandidateCertificates", "certificates": 1,
+                      "certificate_shards": [{"file": path.name, "sha256": sha256(source).hexdigest(), "certificates": 1}],
+                      "bindings": {identifier: {}}}
+            manifest.write_text(json.dumps(record), encoding="utf-8")
+            self.assertEqual(retained_files(manifest, directory), [(path, source, ids)])
+            path.write_bytes(source + b"\n")
+            with self.assertRaisesRegex(ValueError, "hash differs"):
+                retained_files(manifest, directory)
+            path.write_bytes(source)
+            record["bindings"] = {"b" * 64: {}}
+            manifest.write_text(json.dumps(record), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "declared bindings"):
+                retained_files(manifest, directory)
 
     @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "requires pinned historical XML")
     def test_resume_checks_bytes_and_restores_a_damaged_receipt(self):

@@ -1,0 +1,28 @@
+{
+  "bindings": {
+    "2f70a9c381091ae038ce77e3c277a2daf41934a6a40bcc66451838562e6cbc7a": {
+      "claim": "cooperative-two-items-after-replay",
+      "report_sha256": "a7e91e35f593428306716a0d508254480ed90aef0081d2b0b8ab1d9385cc537e"
+    },
+    "33f4ec95e4a8976d90c32d73119f71c1dd73c4e3c2b068947a01d101896ea275": {
+      "claim": "tax-edition-equals-published-replay",
+      "report_sha256": "a7e91e35f593428306716a0d508254480ed90aef0081d2b0b8ab1d9385cc537e"
+    },
+    "4ff9112b714ce37da59069544678f6b784c76e09c80893c6d0d629f8bf831805": {
+      "claim": "tax-acquisition-boundaries",
+      "report_sha256": "a7e91e35f593428306716a0d508254480ed90aef0081d2b0b8ab1d9385cc537e"
+    },
+    "9c99e19c0aa374398b034e148a105d3ad9e0077e14aca06b00aec801609ab3b5": {
+      "claim": "explicit-former-law-transfer",
+      "report_sha256": "a7e91e35f593428306716a0d508254480ed90aef0081d2b0b8ab1d9385cc537e"
+    },
+    "ba29c206c4cc06b342f90dea43fdb67f14a95893d6ba732708bcb2991b6c985f": {
+      "claim": "removed-section-addresses",
+      "report_sha256": "a7e91e35f593428306716a0d508254480ed90aef0081d2b0b8ab1d9385cc537e"
+    }
+  },
+  "lean_sha256": "4c8e25d7343fc73454e93cbabb8b5520fd95fbe25d2a884b8a9b9e8d0f56708f",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "namespace": "JPVerify.AgriculturalLandConsolidation",
+  "report_sha256": "a7e91e35f593428306716a0d508254480ed90aef0081d2b0b8ab1d9385cc537e"
+}

@@ -1,0 +1,129 @@
+{
+  "acquisition_manifests": {
+    "evidence/history-source-256-priority-batch.json": "d7704a32faec28169ce5afa9561ea0b2d57ea9cb9f7d61d69c911b1c25526354",
+    "evidence/history-source-512-priority-batch.json": "66200ff19ccc05465bfe5fb50045593d28478469e240d4170314c8b208444fb9",
+    "evidence/history-source-512-retry.json": "311103b1d0a921200c1b1e7712537821d0822519417c6c25db70a9bd85403fdd",
+    "evidence/resident-register-date-selected-body.json": "f954505febff2d2fccc9328086299b719066128b3436042d0e7aadbf6c2c568a"
+  },
+  "baseline_sha256": "4b7b886353dfb2627d680f36e8707463b25bf9f537a565360eb931032c190531",
+  "legal_applicability": "unverified",
+  "references": [
+    {
+      "address": [
+        "11_14",
+        "",
+        ""
+      ],
+      "asof": "2020-04-01",
+      "law_candidates": [
+        "355AC0000000065"
+      ],
+      "legal_applicability": "unverified",
+      "new_nonpresent_targets": [
+        {
+          "paths": [],
+          "revision": "355AC0000000065_20200401_501AC0000000012",
+          "source_sha256": "de4e2151d0b099fac246ced4d5524eb6d29491b2593aaa9dce626ff5b19259eb",
+          "status": "address-absent",
+          "verification": "production and independent XML address paths agree"
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Article[53]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+      "quote": "昭和五十五年法律第六十五号）第十一条の十四",
+      "revision": "322AC0000000132_20200401_429AC0000000045",
+      "source_sha256": "8708ee8eb019a66b3b291314781bcab28ad284e693fd655538543dd1d99f582f",
+      "span": [
+        45,
+        66
+      ],
+      "status": "edition-candidates",
+      "targets": [
+        {
+          "paths": [],
+          "revision": "355AC0000000065_20200401_501AC0000000012",
+          "source_sha256": "de4e2151d0b099fac246ced4d5524eb6d29491b2593aaa9dce626ff5b19259eb",
+          "status": "address-absent",
+          "verification": "production and independent XML address paths agree"
+        }
+      ]
+    },
+    {
+      "address": [
+        "11_14",
+        "",
+        ""
+      ],
+      "asof": "2020-04-01",
+      "law_candidates": [
+        "355AC0000000065"
+      ],
+      "legal_applicability": "unverified",
+      "new_nonpresent_targets": [
+        {
+          "paths": [],
+          "revision": "355AC0000000065_20200401_501AC0000000012",
+          "source_sha256": "de4e2151d0b099fac246ced4d5524eb6d29491b2593aaa9dce626ff5b19259eb",
+          "status": "address-absent",
+          "verification": "production and independent XML address paths agree"
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[3]/Article[17]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "昭和五十五年法律第六十五号）第十一条の十四",
+      "revision": "325AC0000000226_20200401_429AC0000000045",
+      "source_sha256": "a8f15fac96a53cddf6132ff9255a91554f6f7016bc7cbda28a2359108fe3b241",
+      "span": [
+        17,
+        38
+      ],
+      "status": "edition-candidates",
+      "targets": [
+        {
+          "paths": [],
+          "revision": "355AC0000000065_20200401_501AC0000000012",
+          "source_sha256": "de4e2151d0b099fac246ced4d5524eb6d29491b2593aaa9dce626ff5b19259eb",
+          "status": "address-absent",
+          "verification": "production and independent XML address paths agree"
+        }
+      ]
+    },
+    {
+      "address": [
+        "11_14",
+        "",
+        ""
+      ],
+      "asof": "2020-04-01",
+      "law_candidates": [
+        "355AC0000000065"
+      ],
+      "legal_applicability": "unverified",
+      "new_nonpresent_targets": [
+        {
+          "paths": [],
+          "revision": "355AC0000000065_20200401_501AC0000000012",
+          "source_sha256": "de4e2151d0b099fac246ced4d5524eb6d29491b2593aaa9dce626ff5b19259eb",
+          "status": "address-absent",
+          "verification": "production and independent XML address paths agree"
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[3]/Article[17]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "昭和五十五年法律第六十五号）第十一条の十四",
+      "revision": "325AC0000000226_20200401_430AC0000000003",
+      "source_sha256": "fb37efd275ea13e878c841a30a6ee668c1861be7c96ae567c2df7867f94616cb",
+      "span": [
+        17,
+        38
+      ],
+      "status": "edition-candidates",
+      "targets": [
+        {
+          "paths": [],
+          "revision": "355AC0000000065_20200401_501AC0000000012",
+          "source_sha256": "de4e2151d0b099fac246ced4d5524eb6d29491b2593aaa9dce626ff5b19259eb",
+          "status": "address-absent",
+          "verification": "production and independent XML address paths agree"
+        }
+      ]
+    }
+  ]
+}
