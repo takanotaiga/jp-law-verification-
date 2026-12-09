@@ -1,0 +1,119 @@
+{
+  "bindings": {
+    "2feedb5f762b0be5e65afeb0d7620db2d2f7f1af5fe8d519026dcba3f6d8a06f": {
+      "citation": {
+        "address": [
+          "4_2",
+          "",
+          ""
+        ],
+        "asof": "2007-09-02",
+        "law_candidates": [
+          "140AC0000000045"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治四十年法律第四十五号）第四条の二",
+        "revision": "117DF1000000032_20070902_419AC0000000038",
+        "source_sha256": "9a5fdc8585486e172db060fb358dcd642070cae0f1fc1f3d4bc66fe3170485e4",
+        "span": [
+          14,
+          32
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "main-article-replay",
+      "law": "140AC0000000045",
+      "report_sha256": "eabf6d24ef870c9d9549a86426d2ece482f05bdea037974cc0e1577c58a8d0aa"
+    },
+    "5ecf13e0caf239006a7ba4f441640a0a688831f8daa43eed8d78af67d620cb70": {
+      "citation": {
+        "address": [
+          "4_2",
+          "",
+          ""
+        ],
+        "asof": "2007-09-02",
+        "law_candidates": [
+          "140AC0000000045"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治四十年法律第四十五号）第四条の二",
+        "revision": "117DF1000000032_20070902_419AC0000000038",
+        "source_sha256": "9a5fdc8585486e172db060fb358dcd642070cae0f1fc1f3d4bc66fe3170485e4",
+        "span": [
+          14,
+          32
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "treaty-dates-and-register-discrepancy",
+      "law": "140AC0000000045",
+      "report_sha256": "eabf6d24ef870c9d9549a86426d2ece482f05bdea037974cc0e1577c58a8d0aa"
+    },
+    "9bde25db78eaae78172b59f189a6f6d4212e4bb32c6f59c86b8bad17e0a8f97c": {
+      "citation": {
+        "address": [
+          "4_2",
+          "",
+          ""
+        ],
+        "asof": "2007-09-02",
+        "law_candidates": [
+          "140AC0000000045"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治四十年法律第四十五号）第四条の二",
+        "revision": "117DF1000000032_20070902_419AC0000000038",
+        "source_sha256": "9a5fdc8585486e172db060fb358dcd642070cae0f1fc1f3d4bc66fe3170485e4",
+        "span": [
+          14,
+          32
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "indirect-applicability-clause-replay",
+      "law": "140AC0000000045",
+      "report_sha256": "eabf6d24ef870c9d9549a86426d2ece482f05bdea037974cc0e1577c58a8d0aa"
+    },
+    "f8fa1213787a5ea9df8a92c336d12e0ea32b75d3497f0f9b52e40d6be04b91bb": {
+      "citation": {
+        "address": [
+          "4_2",
+          "",
+          ""
+        ],
+        "asof": "2007-09-02",
+        "law_candidates": [
+          "140AC0000000045"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治四十年法律第四十五号）第四条の二",
+        "revision": "117DF1000000032_20070902_419AC0000000038",
+        "source_sha256": "9a5fdc8585486e172db060fb358dcd642070cae0f1fc1f3d4bc66fe3170485e4",
+        "span": [
+          14,
+          32
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "archived-witnesses-and-alternative-treaty-input",
+      "law": "140AC0000000045",
+      "report_sha256": "eabf6d24ef870c9d9549a86426d2ece482f05bdea037974cc0e1577c58a8d0aa"
+    }
+  },
+  "kernel_inputs": {
+    "JPVerify/ArticleTextHistory.lean": "a793b6f9981cc40df365d8dc385931f2d706bd71f9c98e739a5fdd70236e6601",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "lean_sha256": "a194b7a9c663ce57d4be73df03f4ba3ed6144f06253daf67a845c4f6b5a48372",
+  "namespace": "JPVerify.PenalProvisionHistoryCertificates",
+  "report_sha256": "eabf6d24ef870c9d9549a86426d2ece482f05bdea037974cc0e1577c58a8d0aa"
+}

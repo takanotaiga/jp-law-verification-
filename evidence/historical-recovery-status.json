@@ -8,6 +8,7 @@
     "historical-company-act-replay.json": "b9274451b43614b39f8aa1b4be8f17d22007e90673730235cff4a6c079dcb22d",
     "historical-digital-procedures-replay.json": "7c585f63f3b8c744dc6f50871679014061c3c7569e0eb56bd6d43f2010090326",
     "historical-ndl-index-gaps.json": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df",
+    "historical-penal-provision-replay.json": "eabf6d24ef870c9d9549a86426d2ece482f05bdea037974cc0e1577c58a8d0aa",
     "historical-postal-replay.json": "a2136aefc21a643c220ad3ce6ebac713e233040b3dc09ee70dab9c5719c027af",
     "historical-railway-replay.json": "c4741030f54ed2beef653751bfb259582b40d6ffdc0f31c3cce7edb9c14cd95b",
     "historical-real-property-replay.json": "c6bd66995a0c6f853aab4d33cba58dff7034df20864774868d22b5ea84d31e36",
@@ -21,7 +22,7 @@
     "local-government-transition.json": "082c494df1eb27c4aa24b2912bd74e2823ef93a60475446a56059f2a954ffa65",
     "shared-legacy-commencement.json": "eb7a609cb4b8af1c621d8d52d363d4baf44325cddd2f8ee8c70781a5ab52ee25"
   },
-  "reconstructed": 27,
+  "reconstructed": 28,
   "records": [
     {
       "citation": {
@@ -192,10 +193,11 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-penal-provision-replay.json",
       "law": "140AC0000000045",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "text_status": "whole-article-reconstructed-from-treaty-linked-enactments",
       "title": "刑法"
     },
     {
@@ -1811,10 +1813,10 @@
       "title": "株式会社商工組合中央金庫法"
     }
   ],
-  "unverified": 34,
+  "unverified": 33,
   "unverified_by_law": {
     "132AC0000000048": 1,
-    "140AC0000000045": 2,
+    "140AC0000000045": 1,
     "322AC0000000067": 3,
     "322AC0000000132": 1,
     "322IO0000000165": 2,

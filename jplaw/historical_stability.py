@@ -32,6 +32,9 @@ GROUP_TAIL = re.compile(
     rf"(?:の[{LEVELS}]名を次のように改める。|の(?:次|前)に次の{NUM}[{LEVELS}条]を加える。"
     rf"|中第{NUM}条(?:の{NUM})*の次に次の{NUM}[{LEVELS}条]を加える。)"
 )
+WHOLE_REPLACEMENT_PEERS = re.compile(rf"(及び|から)第({NUM})([{LEVELS}])(まで)?を次のように改める。")
+HEADING_WITH_ARTICLES = re.compile(
+    rf"の章名及び第{NUM}条(?:から第{NUM}条まで)?を次のように改める。")
 LIST_REPLACEMENT = r"「[^」]+」を「[^」]+」に"
 LIST_INSERTION = r"「[^」]+」の下に「[^」]+」を加え"
 LIST_LEAD = re.compile(rf"第({NUM})条　次に掲げる法律の規定中"
@@ -81,7 +84,7 @@ def title_witness(root, spec, catalogue, historical_title, law_number, cutoff, *
     return {"event": event, "publication": source, "statements": [list(row) for row in lines]}
 
 
-def groups_in(block):
+def groups_in(block, *, whole_replacements=False):
     groups = []
     for anchor, text in block:
         first = DIVISION.match(text)
@@ -93,9 +96,20 @@ def groups_in(block):
             while match := DIVISION.match(text, stop):
                 path.append([LEVELS.index(match[2]), nat(match[1])])
                 stop = match.end()
-            if [item[0] for item in path] != list(range(len(path))) or not GROUP_TAIL.fullmatch(text[stop:]):
+            tail = text[stop:]
+            whole = whole_replacements and (tail == "を次のように改める。" or HEADING_WITH_ARTICLES.fullmatch(tail))
+            peers = WHOLE_REPLACEMENT_PEERS.fullmatch(tail) if whole_replacements else None
+            if [item[0] for item in path] != list(range(len(path))) or not (whole or peers or GROUP_TAIL.fullmatch(tail)):
                 raise ValueError(f"Unclassified division amendment at {anchor}: {text[:120]}")
-            groups.append({"anchor": anchor, "operation": text, "path": path})
+            group = {"anchor": anchor, "operation": text, "path": path}
+            if peers:
+                level, start = path[-1]
+                other = nat(peers[2])
+                if LEVELS.index(peers[3]) != level or other <= start or (peers[1] == "から") != bool(peers[4]):
+                    raise ValueError(f"Unclassified sibling division scope at {anchor}")
+                group["last_peer"] = [level, other]
+                group["inclusive_peer_range"] = peers[1] == "から"
+            groups.append(group)
         elif re.match(r"^(?:本則|附則|この法律|本法)(?:（[^）]+）)?[中をヲ]", text):
             raise ValueError(f"Unclassified law-wide amendment at {anchor}")
     return groups

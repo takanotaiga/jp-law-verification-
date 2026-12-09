@@ -135,16 +135,18 @@ def select_list(rows, *, previous=None):
     return entries
 
 
-def identity(root, number_, spec, offline):
+def identity(root, number_, spec, offline, *, publication_title=None):
     matches = lookup(root, number_, offline=offline)["matches"]
     if len(matches) != 1 or matches[0]["ndl_id"] != spec["ndl_id"]:
         raise ValueError(f"Amending law is absent or ambiguous in the NDL index: {number_}")
     record, = matches
     document, source = load_publication(root, spec, record["ndl_id"], offline=offline,
         indexed_links=[link["url"] for link in record["links"] if link["site"] == HOUSE_SITE])
-    if document.title.strip() != record["title"]:
-        # House title prefixes include the document type and legal number.
-        if record["title"] not in document.title:
+    expected_title = publication_title or record["title"]
+    if document.title.strip() != expected_title:
+        headings = [paragraph(document, i)["text"].removeprefix("◎")
+                    for i, (anchor, _) in enumerate(document.paragraphs) if anchor and anchor.startswith("AA")]
+        if headings != [expected_title]:
             raise ValueError(f"Expected statutory title missing in House document: {number_}")
     return document, source, record
 

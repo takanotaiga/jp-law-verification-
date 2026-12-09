@@ -104,7 +104,9 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make shared-legacy-commencement-audit` checks 28 citation–amendment pairs against enacted clauses and corroborating e-Gov revisions. `make legacy-stable-article-audit` verifies the evidence for National Government Organization Act Article 8 at the 2013-01-01 citation date. [Scope, evidence and reproduction](GOALS.md#共通改正法の条項別施行と国家行政組織法第8条)
 
-`make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 27 reconstructed and 34 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
+`make penal-provision-history-audit` reproduces the Penal Code Article 4-2 citation text on 2007-09-02 from 14 enactments, archived e-Gov displays, a later XML edition and UN deposit notices. It checks the separately amended applicability clause and retains a contradictory date from the UN online table as a separate proof input. This audit uses Poppler's `pdftotext`. [Evidence and reproduction](GOALS.md#刑法第4条の2の全文と条約連動の施行日)
+
+`make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 28 reconstructed and 33 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
 

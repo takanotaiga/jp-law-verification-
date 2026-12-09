@@ -1,0 +1,233 @@
+{
+  "amendments": [
+    {
+      "change": {
+        "instruction": "CA00006",
+        "kind": "insert",
+        "new_article": "CA00007"
+      },
+      "end": "CB00022",
+      "house": {
+        "ndl_id": "0000074010",
+        "sha256": "fdc45405c2a00cfa7d66f62123951c501f72c9490a5f5492f3458344e0f5fe07",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10819870602052.htm"
+      },
+      "kind": "direct",
+      "law_number": "昭和62年法律第52号",
+      "sha256": "20125a9e2281cb996f5b724bb11e1d99dc37b453828652279997d7ee8fa3a396",
+      "start": "CA00003"
+    },
+    {
+      "end": "CB00053",
+      "house": {
+        "ndl_id": "0000077213",
+        "sha256": "468dd7b05f7347a6c5d4d503164c2c2be485125841469eae99ceea605075799c",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12019910417031.htm"
+      },
+      "kind": "direct",
+      "law_number": "平成3年法律第31号",
+      "sha256": "ea0e4bdc910ac78dee2b412b7f432ed8bcd3ff9b099ce271a1be1b15f261e8a4",
+      "start": "CA00003"
+    },
+    {
+      "change": {
+        "boundary": "CA00109",
+        "instruction": "CA00060",
+        "kind": "chapter-replacement",
+        "new_article": "CA00098"
+      },
+      "commencement": "DA00855",
+      "end": "DA00853",
+      "house": {
+        "ndl_id": "0000081268",
+        "sha256": "33d07d2ea6587440c1a5f11c5859d92185fe818a18171327c0196f45ccf12c39",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13219950512091.htm"
+      },
+      "indirect_review": {
+        "commencement": "DA00855",
+        "end": "DB00863",
+        "law_number": "平成7年法律第91号",
+        "sha256": "448aae406eb914516db4e431efc70d21b845c3745380cdc173b035efefb912fa",
+        "start": "DA00861"
+      },
+      "kind": "direct",
+      "law_number": "平成7年法律第91号",
+      "sha256": "ac6d84283ce4203f0455e8823e2e4f7ce6a5e37692be008d6cb616b98885e6c4",
+      "start": "CA00002"
+    },
+    {
+      "end": "DA00022",
+      "house": {
+        "ndl_id": "0000090504",
+        "sha256": "f2bbb68e03412c181e7801833015b98422a7beddf3752e7fc122f3adfd6974ac",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15120010704097.htm"
+      },
+      "kind": "direct",
+      "law_number": "平成13年法律第97号",
+      "sha256": "af0249bd545f55e33883411ca67b50207cc023926bd365db59b329af3c09349c",
+      "start": "CA00002"
+    },
+    {
+      "end": "DA00010",
+      "house": {
+        "ndl_id": "0000091208",
+        "sha256": "4095d2240dad297cc1224bea9a0de087a0b9cdd69b625d5d8db56b8fa18f9c67",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15320011205138.htm"
+      },
+      "kind": "direct",
+      "law_number": "平成13年法律第138号",
+      "sha256": "8fe72fe8a28bb741b8543b6f325008660b98828ae30e26079f66a72cc3319da7",
+      "start": "CA00002"
+    },
+    {
+      "end": "DB00229",
+      "house": {
+        "ndl_id": "0000091259",
+        "sha256": "5794062a97a8437b817c64ee247d3778c4b5ed36378b7cdbb354c2ddda9fbaa5",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15320011212153.htm"
+      },
+      "kind": "list",
+      "law_number": "平成13年法律第153号",
+      "sha256": "525d10ea23c885fcc971d2098ed5eb797c83ef3cd8efeefeb23fadfdaf297c80",
+      "start": "CA00222"
+    },
+    {
+      "change": {
+        "instruction": "CA00012",
+        "kind": "substitute"
+      },
+      "commencement": "DA00015",
+      "end": "DA00013",
+      "house": {
+        "ndl_id": "0000095687",
+        "sha256": "3484990669d4baa6aed7e6d52a2c053b1e1b57951e11da7f949d2f72e5d732ce",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030718122.htm"
+      },
+      "kind": "direct",
+      "law_number": "平成15年法律第122号",
+      "sha256": "beb4a15afcbfc788adc887ecf5306bf197442ccb0190068a4e30d8b5b03260d8",
+      "start": "CA00002"
+    },
+    {
+      "end": "DB00355",
+      "house": {
+        "ndl_id": "0000095791",
+        "sha256": "45d6e524c6fe67f782a0f207a3de457845b9d79d0d602c3fd198c588bd3ba9f3",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030801138.htm"
+      },
+      "identity_citation": "CA00303",
+      "kind": "direct",
+      "law_number": "平成15年法律第138号",
+      "sha256": "768145539e9e61fde8c995d3a37c90de975a5bd95e66ba43ac3b591ff40f2a75",
+      "start": "DA00353"
+    },
+    {
+      "commencement": "DA00031",
+      "end": null,
+      "house": {
+        "ndl_id": "0000098402",
+        "sha256": "354e092b5715c164279ea7366029a6e90c0099a9da837d4d935e86f1fbbc711f",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040618115.htm"
+      },
+      "kind": "savings",
+      "law_number": "平成16年法律第115号",
+      "sha256": "9d29f67c86ffbaba04484cb1511ef0773a1acb598365778a79a3feefbff16a8c",
+      "start": "DA00035"
+    },
+    {
+      "end": "CB00025",
+      "house": {
+        "ndl_id": "0000099700",
+        "sha256": "b87fb59e2ea1c708c5779cceea3a79478f55271e21377e2724c73aeb149248f9",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041208156.htm"
+      },
+      "kind": "direct",
+      "law_number": "平成16年法律第156号",
+      "sha256": "cce061c94c6e7fcea608fd1e3f3f87e2bdbb232b80f41ae33060fac2956d65ba",
+      "start": "CA00003"
+    },
+    {
+      "end": "DB00813",
+      "house": {
+        "ndl_id": "0000102180",
+        "sha256": "d6aecee4e71cede2ddc73fee75138feea5e81dccced60d430dfa5cc0a66c2672",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050525050.htm"
+      },
+      "identity_citation": "CA00291",
+      "kind": "direct",
+      "law_number": "平成17年法律第50号",
+      "publication_title": "刑事施設及び受刑者の処遇等に関する法律",
+      "sha256": "d4d244cae09e718c8bd0ed5cb7c735365275f72e0e5888f0df2a39e2012bf4cf",
+      "start": "DA00805"
+    },
+    {
+      "end": "CB00023",
+      "house": {
+        "ndl_id": "0000102455",
+        "sha256": "1539b8b35192925b3ca56f1a0bf88cac00096caa0ce56452118a0e618cdaa031",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050622066.htm"
+      },
+      "kind": "direct",
+      "law_number": "平成17年法律第66号",
+      "sha256": "1b79fd451bf6242b8ff5b32eeeaa8330f2934e0cd14ec9c0c284b89ea40ac7dc",
+      "start": "CA00003"
+    },
+    {
+      "end": "CB00010",
+      "house": {
+        "ndl_id": "0000106558",
+        "sha256": "7d564ccb8ede8c54b2a1921edc24ce534458b18de3689429011d513617ea159d",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060508036.htm"
+      },
+      "kind": "direct",
+      "law_number": "平成18年法律第36号",
+      "sha256": "27f750cc7d0c700fa0dc8948d3a8db0ad356eb2c1d13626f7b97400ca639ebe5",
+      "start": "CA00003"
+    },
+    {
+      "end": "DA00006",
+      "house": {
+        "ndl_id": "0000110200",
+        "sha256": "cc273a8090b4015e789bcec1545de5815f408f34e1a9148735fd7b57b2171561",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16620070523054.htm"
+      },
+      "kind": "direct",
+      "law_number": "平成19年法律第54号",
+      "sha256": "07c9eaa0b2af5ff14452cb44ee648ae82db5990d8513dc2ae186d480f2fe2d05",
+      "start": "CA00002"
+    }
+  ],
+  "comparison": {
+    "revision": "140AC0000000045_20160623_428AC0000000054",
+    "sha256": "8eb3f27bc0da03583f26634234dc0b9f5941c0420e5689a4763cf872987b5149"
+  },
+  "insertion": {
+    "commencement": "DA00036",
+    "savings": "DA00038",
+    "treaties": [
+      {
+        "action": "Accession",
+        "japanese_number": "昭和62年条約第3号",
+        "ndl_id": "0000074082",
+        "pdf_sha256": "fd9b07d1763932b0a53b16bf63355094a055676a66ea4bebac9ad7474bf20937",
+        "printed_page": 341,
+        "register": "0800000280036d1a",
+        "register_title": "Convention on the Prevention and Punishment of Crimes against Internationally Protected Persons, including Diplomatic Agents",
+        "registration": 15410,
+        "volume": 1463
+      },
+      {
+        "action": "Ratification",
+        "japanese_number": "昭和62年条約第4号",
+        "ndl_id": "0000074084",
+        "pdf_sha256": "f4d9a001a4cbfd25a1ba7ecffe5f59bce9ed256b99aeada2ca9e574f7dc7ba6a",
+        "printed_page": 345,
+        "register": "0800000280056c38",
+        "register_title": "International Convention against the Taking of Hostages",
+        "registration": 21931,
+        "volume": 1463
+      }
+    ]
+  },
+  "starting_publication": "1987-06-02"
+}

@@ -1,0 +1,7651 @@
+{
+  "after": {
+    "anchor": "1000000000000000000000000000000000000000000000000400200000001000000000000000000",
+    "day": "2007-10-01",
+    "source": {
+      "archive": "api/legacy-egov/311ef7edd23ddc4c2c488615a8b436ad5055c98f7a61f343a77e977f80ef168f.html",
+      "bytes": 200294,
+      "captured_utc": "2007-09-30T22:11:13+00:00",
+      "cdx_archive": "api/legacy-egov/227f8af1beab0c113d4a44fb8e35745bf05c1cf9e98b9054209c87e959b44988.json",
+      "cdx_record": {
+        "digest": "YCELAMWU4LIDDK6XUDOBKWD6D32BIORX",
+        "length": "28619",
+        "mimetype": "text/html",
+        "original": "http://law.e-gov.go.jp/htmldata/M40/M40HO045.html",
+        "statuscode": "200",
+        "timestamp": "20070930221113",
+        "urlkey": "jp,go,e-gov,law)/htmldata/m40/m40ho045.html"
+      },
+      "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FM40%2FM40HO045.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20060901&to=20080902",
+      "sha256": "311ef7edd23ddc4c2c488615a8b436ad5055c98f7a61f343a77e977f80ef168f",
+      "timestamp": "20070930221113",
+      "url": "https://web.archive.org/web/20070930221113id_/http://law.e-gov.go.jp/htmldata/M40/M40HO045.html"
+    },
+    "text": "第二条から前条までに規定するもののほか、この法律は、日本国外において、第二編の罪であって条約により日本国外において犯したときであっても罰すべきものとされているものを犯したすべての者に適用する。"
+  },
+  "amendments": [
+    {
+      "change": {
+        "insert": "前三条ノ外本法ハ何人ヲ問ハズ日本国外ニ於テ第二編ノ罪ニシテ条約ニ依リ日本国外ニ於テ犯シタルトキト雖モ罰ス可キモノトセラレタルモノヲ犯シタル者ニ亦之ヲ適用ス",
+        "instruction": {
+          "anchor": "CA00006",
+          "paragraph": 7,
+          "text": "第四条の次に次の一条を加える。"
+        },
+        "new_article": {
+          "anchor": "CA00007",
+          "paragraph": 8,
+          "text": "第四条ノ二　前三条ノ外本法ハ何人ヲ問ハズ日本国外ニ於テ第二編ノ罪ニシテ条約ニ依リ日本国外ニ於テ犯シタルトキト雖モ罰ス可キモノトセラレタルモノヲ犯シタル者ニ亦之ヲ適用ス"
+        }
+      },
+      "commencement": {
+        "date": "1987-07-08",
+        "disagreements": 1,
+        "register_alternative": "1987-06-08",
+        "source": {
+          "anchor": "DA00036",
+          "paragraph": 37,
+          "text": "１　この法律は、公布の日から起算して二十日を経過した日から施行する。ただし、第一条中刑法第四条の次に一条を加える改正規定、第二条及び第三条の規定並びに次項の規定及び附則第四項中新東京国際空港の安全確保に関する緊急措置法（昭和五十三年法律第四十二号）第二条第一項第十一号の改正規定は、国際的に保護される者（外交官を含む。）に対する犯罪の防止及び処罰に関する条約又は人質をとる行為に関する国際条約が日本国について効力を生ずる日から施行する。"
+        },
+        "witnesses": [
+          {
+            "effect_disagrees": true,
+            "law_number": "昭和62年条約第3号",
+            "ndl": {
+              "domestic_publication_date": "1987-06-18",
+              "id": "0000074082",
+              "sources": {
+                "detail": {
+                  "archive": "api/ndl-index/f633a6a7a4754f28446afb7672e26dd2912e0058bc403b17c28ffc6324dea31a.json",
+                  "sha256": "d058fda4161f4a3be54b392b98419231e01234522124c95b8e529451cf25246d",
+                  "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000074082"
+                },
+                "history": {
+                  "archive": "api/ndl-index/96cacbdcc2574e36d8a587652919f96351d4fc34b6a86880191e7037c8ca4344.json",
+                  "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+                  "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000074082"
+                },
+                "links": {
+                  "archive": "api/ndl-index/4f07e8339db6eff50abca5fb969e6f65ed17a9d28f8fa0d45d139b5c89fc1c79.json",
+                  "sha256": "a829fc0fe3e5aaeed25349d3a30f8301d5dbb0f81867a83307a6cd24729b1c83",
+                  "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000074082"
+                }
+              }
+            },
+            "register": {
+              "archive": "un-treaty-series/c2475b4c81fdd2634cca0b26b7b839dff302e7c08488cbcf129aeefffac12c03.html",
+              "columns": [
+                "Participant",
+                "Action",
+                "Date of Notification/Deposit",
+                "Date of Effect"
+              ],
+              "deposit": "1987-06-08",
+              "effect": "1987-06-08",
+              "projection_sha256": "905fdaaa95c300558de3a67190f4209082dfbfc2e2490881fdc7f6229302b94f",
+              "row": [
+                "Japan",
+                "Accession",
+                "08/06/1987",
+                "08/06/1987"
+              ],
+              "title": "Convention on the Prevention and Punishment of Crimes against Internationally Protected Persons, including Diplomatic Agents",
+              "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280036d1a&clang=_en"
+            },
+            "series": {
+              "archive": "un-treaty-series/ae870c063de8329392ebaba85fcc45a9e91eb2edafd64e69057ece944c2d5a7d.pdf",
+              "deposit": "1987-06-08",
+              "effect": "1987-07-08",
+              "excerpt": [
+                "ACCESSION ADHÉSION",
+                "Instrument deposited on: Instrument déposé le :",
+                "8 June 1987 8 juin 1987",
+                "JAPAN JAPON",
+                "(With effect from 8 July 1987.) (Avec effet au 8 juillet 1987.)"
+              ],
+              "french_date_labels": [
+                "8 juin 1987",
+                "8 juillet 1987"
+              ],
+              "printed_page": 341,
+              "registration": 15410,
+              "sha256": "fd9b07d1763932b0a53b16bf63355094a055676a66ea4bebac9ad7474bf20937",
+              "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201463/volume-1463-A-15410-English_French.pdf",
+              "volume": 1463
+            },
+            "title": "国際的に保護される者（外交官を含む。）に対する犯罪の防止及び処罰に関する条約"
+          },
+          {
+            "effect_disagrees": false,
+            "law_number": "昭和62年条約第4号",
+            "ndl": {
+              "domestic_publication_date": "1987-06-18",
+              "id": "0000074084",
+              "sources": {
+                "detail": {
+                  "archive": "api/ndl-index/628235b737114ceba394846d17f0c320e3b7d2cfeeac2c2a6f4dde2497fad387.json",
+                  "sha256": "89ae7ba73eb4d3b428b56466c02aaa0248cad794e73740154b9be3b3d88a2ed1",
+                  "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000074084"
+                },
+                "history": {
+                  "archive": "api/ndl-index/229a6ee13aece4d2cee250436f7093211a6945c32cde99fcf9d682c0e5780d00.json",
+                  "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+                  "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000074084"
+                },
+                "links": {
+                  "archive": "api/ndl-index/83026b18abc08adf9e17f5edf3dc805ab9b54fdd953b0b9ec62a4b014302f9f7.json",
+                  "sha256": "d1d23cd82a0a1bb1849cd5a50c284f3947a68536918ad8d4203b89c2938244c8",
+                  "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000074084"
+                }
+              }
+            },
+            "register": {
+              "archive": "un-treaty-series/6406c85b8d05ce87f532ad49bdf224e0df45bd54c7e9766fb0a3107baf9cceab.html",
+              "columns": [
+                "Participant",
+                "Action",
+                "Date of Notification/Deposit",
+                "Date of Effect"
+              ],
+              "deposit": "1987-06-08",
+              "effect": "1987-07-08",
+              "projection_sha256": "53354950385c3eb16570fc32c60a30a0c4fdf8ca60b8241d708beb8417249927",
+              "row": [
+                "Japan",
+                "Ratification",
+                "08/06/1987",
+                "08/07/1987"
+              ],
+              "title": "International Convention against the Taking of Hostages",
+              "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280056c38&clang=_en"
+            },
+            "series": {
+              "archive": "un-treaty-series/a7da2e7686a487b7b76088719f98337e6c0512640cc045b739ab05f8dc75ed7b.pdf",
+              "deposit": "1987-06-08",
+              "effect": "1987-07-08",
+              "excerpt": [
+                "RATIFICATION RATIFICATION",
+                "Instrument deposited on: Instrument déposé le :",
+                "8 June 1987 8 juin 1987",
+                "JAPAN JAPON",
+                "(With effect from 8 July 1987.) (Avec effet au 8 juillet.)"
+              ],
+              "french_date_labels": [
+                "8 juin 1987",
+                "8 juillet"
+              ],
+              "printed_page": 345,
+              "registration": 21931,
+              "sha256": "f4d9a001a4cbfd25a1ba7ecffe5f59bce9ed256b99aeada2ca9e574f7dc7ba6a",
+              "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201463/volume-1463-A-21931-English_French.pdf",
+              "volume": 1463
+            },
+            "title": "人質をとる行為に関する国際条約"
+          }
+        ],
+        "xml": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して二十日を経過した日から施行する。"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+            "text": "ただし、第一条中刑法第四条の次に一条を加える改正規定、第二条及び第三条の規定並びに次項の規定及び附則第四項中新東京国際空港の安全確保に関する緊急措置法（昭和五十三年法律第四十二号）第二条第一項第十一号の改正規定は、国際的に保護される者（外交官を含む。）に対する犯罪の防止及び処罰に関する条約又は人質をとる行為に関する国際条約が日本国について効力を生ずる日から施行する。"
+          }
+        ]
+      },
+      "comparison_supplement": {
+        "dated_label": "1987-06-02",
+        "extract": true,
+        "law_number": "昭和六二年六月二日法律第五二号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して二十日を経過した日から施行する。"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+            "text": "ただし、第一条中刑法第四条の次に一条を加える改正規定、第二条及び第三条の規定並びに次項の規定及び附則第四項中新東京国際空港の安全確保に関する緊急措置法（昭和五十三年法律第四十二号）第二条第一項第十一号の改正規定は、国際的に保護される者（外交官を含む。）に対する犯罪の防止及び処罰に関する条約又は人質をとる行為に関する国際条約が日本国について効力を生ずる日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[10]"
+      },
+      "law_number": "昭和62年法律第52号",
+      "ndl_event": {
+        "announcement": "昭和62年6月2日法律第52号",
+        "note": "昭和62年6月2日号外　法律第52号〔刑法等の一部を改正する法律一条による改正〕",
+        "promulgated": "1987-06-02",
+        "related_ndl_id": "0000074010",
+        "relation": "改正"
+      },
+      "provenance": {
+        "boundary": {
+          "anchor": "CB00022",
+          "paragraph": 23,
+          "text": "（人質による強要行為等の処罰に関する法律の一部改正）"
+        },
+        "clause": [
+          "main",
+          "条",
+          1
+        ],
+        "opening": {
+          "anchor": "CA00003",
+          "paragraph": 4,
+          "text": "第一条　刑法（明治四十年法律第四十五号）の一部を次のように改正する。"
+        },
+        "sha256": "20125a9e2281cb996f5b724bb11e1d99dc37b453828652279997d7ee8fa3a396"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/0a2c2c441e9c1b116499770b32710e133884029548ec3c51ab596ebae3fdf5fb.html",
+        "bytes": 13147,
+        "ndl_link": null,
+        "page_title": "法律第五十二号（昭六二・六・二）",
+        "sha256": "fdc45405c2a00cfa7d66f62123951c501f72c9490a5f5492f3458344e0f5fe07",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10819870602052.htm"
+      },
+      "residual": {
+        "divisions": [
+          {
+            "anchor": "CA00012",
+            "operation": "第二編第十七章中第百六十一条の次に次の一条を加える。",
+            "path": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                17
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00017",
+            "operation": "第二編第三十五章中第二百三十四条の次に次の一条を加える。",
+            "path": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                35
+              ]
+            ]
+          }
+        ],
+        "operands": [
+          {
+            "anchor": "CA00004",
+            "area": "main",
+            "articles": [
+              [
+                2
+              ]
+            ],
+            "paragraph": 5,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00005",
+            "area": "main",
+            "articles": [
+              [
+                3
+              ]
+            ],
+            "paragraph": 6,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00008",
+            "area": "main",
+            "articles": [
+              [
+                7
+              ]
+            ],
+            "paragraph": 9,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00009",
+            "area": "main",
+            "articles": [
+              [
+                7,
+                2
+              ]
+            ],
+            "paragraph": 10,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00010",
+            "area": "main",
+            "articles": [
+              [
+                157
+              ]
+            ],
+            "paragraph": 11,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00011",
+            "area": "main",
+            "articles": [
+              [
+                158
+              ]
+            ],
+            "paragraph": 12,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00013",
+            "area": "main",
+            "articles": [
+              [
+                161,
+                2
+              ]
+            ],
+            "paragraph": 14,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00018",
+            "area": "main",
+            "articles": [
+              [
+                234,
+                2
+              ]
+            ],
+            "paragraph": 19,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00019",
+            "area": "main",
+            "articles": [
+              [
+                246
+              ]
+            ],
+            "paragraph": 20,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00020",
+            "area": "main",
+            "articles": [
+              [
+                246,
+                2
+              ]
+            ],
+            "paragraph": 21,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00021",
+            "area": "main",
+            "articles": [
+              [
+                258
+              ],
+              [
+                259
+              ]
+            ],
+            "paragraph": 22,
+            "ranges": []
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              2
+            ],
+            [
+              3
+            ],
+            [
+              7
+            ],
+            [
+              7,
+              2
+            ],
+            [
+              157
+            ],
+            [
+              158
+            ],
+            [
+              161
+            ],
+            [
+              161,
+              2
+            ],
+            [
+              234
+            ],
+            [
+              234,
+              2
+            ],
+            [
+              246
+            ],
+            [
+              246,
+              2
+            ],
+            [
+              258
+            ],
+            [
+              259
+            ]
+          ],
+          "ranges": []
+        },
+        "single_insertions": [
+          {
+            "article": [
+              7,
+              2
+            ],
+            "instruction": {
+              "anchor": "CA00008",
+              "paragraph": 9,
+              "text": "第七条の次に次の一条を加える。"
+            },
+            "label": "第七条ノ二"
+          },
+          {
+            "article": [
+              246,
+              2
+            ],
+            "instruction": {
+              "anchor": "CA00019",
+              "paragraph": 20,
+              "text": "第二百四十六条の次に次の一条を加える。"
+            },
+            "label": "第二百四十六条ノ二"
+          }
+        ]
+      }
+    },
+    {
+      "change": null,
+      "commencement": null,
+      "comparison_supplement": {
+        "dated_label": "1991-04-17",
+        "extract": true,
+        "law_number": "平成三年四月一七日法律第三一号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[11]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して二十日を経過した日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[11]"
+      },
+      "law_number": "平成3年法律第31号",
+      "ndl_event": {
+        "announcement": "平成3年4月17日法律第31号",
+        "note": "平成3年4月17日法律第31号〔罰金の額等の引上げのための刑法等の一部を改正する法律一条による改正〕",
+        "promulgated": "1991-04-17",
+        "related_ndl_id": "0000077213",
+        "relation": "改正"
+      },
+      "provenance": {
+        "boundary": {
+          "anchor": "CB00053",
+          "paragraph": 54,
+          "text": "（刑法施行法の一部改正）"
+        },
+        "clause": [
+          "main",
+          "条",
+          1
+        ],
+        "opening": {
+          "anchor": "CA00003",
+          "paragraph": 4,
+          "text": "第一条　刑法（明治四十年法律第四十五号）の一部を次のように改正する。"
+        },
+        "sha256": "ea0e4bdc910ac78dee2b412b7f432ed8bcd3ff9b099ce271a1be1b15f261e8a4"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/95f2c9ccf01c7978e05f51ccdff3c7fe954a92dba05df0e972c8e78e377401de.html",
+        "bytes": 19335,
+        "ndl_link": null,
+        "page_title": "法律第三十一号（平三・四・一七）",
+        "sha256": "468dd7b05f7347a6c5d4d503164c2c2be485125841469eae99ceea605075799c",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/12019910417031.htm"
+      },
+      "residual": {
+        "divisions": [],
+        "operands": [
+          {
+            "anchor": "CA00004",
+            "area": "main",
+            "articles": [
+              [
+                15
+              ]
+            ],
+            "paragraph": 5,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00005",
+            "area": "main",
+            "articles": [
+              [
+                17
+              ]
+            ],
+            "paragraph": 6,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00006",
+            "area": "main",
+            "articles": [
+              [
+                25
+              ]
+            ],
+            "paragraph": 7,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00007",
+            "area": "main",
+            "articles": [
+              [
+                70
+              ]
+            ],
+            "paragraph": 8,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00008",
+            "area": "main",
+            "articles": [
+              [
+                92
+              ]
+            ],
+            "paragraph": 9,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00009",
+            "area": "main",
+            "articles": [
+              [
+                94
+              ]
+            ],
+            "paragraph": 10,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00010",
+            "area": "main",
+            "articles": [
+              [
+                96
+              ]
+            ],
+            "paragraph": 11,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00011",
+            "area": "main",
+            "articles": [
+              [
+                96,
+                2
+              ]
+            ],
+            "paragraph": 12,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00012",
+            "area": "main",
+            "articles": [
+              [
+                96,
+                3
+              ]
+            ],
+            "paragraph": 13,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00013",
+            "area": "main",
+            "articles": [
+              [
+                103
+              ],
+              [
+                104
+              ],
+              [
+                105,
+                2
+              ]
+            ],
+            "paragraph": 14,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00014",
+            "area": "main",
+            "articles": [
+              [
+                106
+              ],
+              [
+                107
+              ]
+            ],
+            "paragraph": 15,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00015",
+            "area": "main",
+            "articles": [
+              [
+                110
+              ]
+            ],
+            "paragraph": 16,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00016",
+            "area": "main",
+            "articles": [
+              [
+                116
+              ]
+            ],
+            "paragraph": 17,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00017",
+            "area": "main",
+            "articles": [
+              [
+                117,
+                2
+              ]
+            ],
+            "paragraph": 18,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00018",
+            "area": "main",
+            "articles": [
+              [
+                118
+              ]
+            ],
+            "paragraph": 19,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00019",
+            "area": "main",
+            "articles": [
+              [
+                122
+              ]
+            ],
+            "paragraph": 20,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00020",
+            "area": "main",
+            "articles": [
+              [
+                123
+              ],
+              [
+                124
+              ]
+            ],
+            "paragraph": 21,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00021",
+            "area": "main",
+            "articles": [
+              [
+                129
+              ]
+            ],
+            "paragraph": 22,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00022",
+            "area": "main",
+            "articles": [
+              [
+                130
+              ]
+            ],
+            "paragraph": 23,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00023",
+            "area": "main",
+            "articles": [
+              [
+                133
+              ]
+            ],
+            "paragraph": 24,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00024",
+            "area": "main",
+            "articles": [
+              [
+                134
+              ]
+            ],
+            "paragraph": 25,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00025",
+            "area": "main",
+            "articles": [
+              [
+                142
+              ]
+            ],
+            "paragraph": 26,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00026",
+            "area": "main",
+            "articles": [
+              [
+                152
+              ]
+            ],
+            "paragraph": 27,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00027",
+            "area": "main",
+            "articles": [
+              [
+                155
+              ]
+            ],
+            "paragraph": 28,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00028",
+            "area": "main",
+            "articles": [
+              [
+                157
+              ]
+            ],
+            "paragraph": 29,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00029",
+            "area": "main",
+            "articles": [
+              [
+                159
+              ]
+            ],
+            "paragraph": 30,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00030",
+            "area": "main",
+            "articles": [
+              [
+                160
+              ]
+            ],
+            "paragraph": 31,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00031",
+            "area": "main",
+            "articles": [
+              [
+                161,
+                2
+              ]
+            ],
+            "paragraph": 32,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00032",
+            "area": "main",
+            "articles": [
+              [
+                174
+              ]
+            ],
+            "paragraph": 33,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00033",
+            "area": "main",
+            "articles": [
+              [
+                175
+              ]
+            ],
+            "paragraph": 34,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00034",
+            "area": "main",
+            "articles": [
+              [
+                182
+              ]
+            ],
+            "paragraph": 35,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00035",
+            "area": "main",
+            "articles": [
+              [
+                185
+              ]
+            ],
+            "paragraph": 36,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00036",
+            "area": "main",
+            "articles": [
+              [
+                187
+              ]
+            ],
+            "paragraph": 37,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00037",
+            "area": "main",
+            "articles": [
+              [
+                188
+              ]
+            ],
+            "paragraph": 38,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00038",
+            "area": "main",
+            "articles": [
+              [
+                192
+              ]
+            ],
+            "paragraph": 39,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00039",
+            "area": "main",
+            "articles": [
+              [
+                198
+              ]
+            ],
+            "paragraph": 40,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00040",
+            "area": "main",
+            "articles": [
+              [
+                204
+              ]
+            ],
+            "paragraph": 41,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00041",
+            "area": "main",
+            "articles": [
+              [
+                206
+              ]
+            ],
+            "paragraph": 42,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00042",
+            "area": "main",
+            "articles": [
+              [
+                208
+              ],
+              [
+                208,
+                2
+              ],
+              [
+                209
+              ]
+            ],
+            "paragraph": 43,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00043",
+            "area": "main",
+            "articles": [
+              [
+                210
+              ],
+              [
+                211
+              ]
+            ],
+            "paragraph": 44,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00044",
+            "area": "main",
+            "articles": [
+              [
+                222
+              ]
+            ],
+            "paragraph": 45,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00045",
+            "area": "main",
+            "articles": [
+              [
+                230
+              ],
+              [
+                233
+              ]
+            ],
+            "paragraph": 46,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00046",
+            "area": "main",
+            "articles": [
+              [
+                234,
+                2
+              ]
+            ],
+            "paragraph": 47,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00047",
+            "area": "main",
+            "articles": [
+              [
+                247
+              ]
+            ],
+            "paragraph": 48,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00048",
+            "area": "main",
+            "articles": [
+              [
+                254
+              ]
+            ],
+            "paragraph": 49,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00049",
+            "area": "main",
+            "articles": [
+              [
+                256
+              ]
+            ],
+            "paragraph": 50,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00050",
+            "area": "main",
+            "articles": [
+              [
+                261
+              ]
+            ],
+            "paragraph": 51,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00051",
+            "area": "main",
+            "articles": [
+              [
+                262,
+                2
+              ]
+            ],
+            "paragraph": 52,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00052",
+            "area": "main",
+            "articles": [
+              [
+                263
+              ]
+            ],
+            "paragraph": 53,
+            "ranges": []
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              15
+            ],
+            [
+              17
+            ],
+            [
+              25
+            ],
+            [
+              70
+            ],
+            [
+              92
+            ],
+            [
+              94
+            ],
+            [
+              96
+            ],
+            [
+              96,
+              2
+            ],
+            [
+              96,
+              3
+            ],
+            [
+              103
+            ],
+            [
+              104
+            ],
+            [
+              105,
+              2
+            ],
+            [
+              106
+            ],
+            [
+              107
+            ],
+            [
+              110
+            ],
+            [
+              116
+            ],
+            [
+              117,
+              2
+            ],
+            [
+              118
+            ],
+            [
+              122
+            ],
+            [
+              123
+            ],
+            [
+              124
+            ],
+            [
+              129
+            ],
+            [
+              130
+            ],
+            [
+              133
+            ],
+            [
+              134
+            ],
+            [
+              142
+            ],
+            [
+              152
+            ],
+            [
+              155
+            ],
+            [
+              157
+            ],
+            [
+              159
+            ],
+            [
+              160
+            ],
+            [
+              161,
+              2
+            ],
+            [
+              174
+            ],
+            [
+              175
+            ],
+            [
+              182
+            ],
+            [
+              185
+            ],
+            [
+              187
+            ],
+            [
+              188
+            ],
+            [
+              192
+            ],
+            [
+              198
+            ],
+            [
+              204
+            ],
+            [
+              206
+            ],
+            [
+              208
+            ],
+            [
+              208,
+              2
+            ],
+            [
+              209
+            ],
+            [
+              210
+            ],
+            [
+              211
+            ],
+            [
+              222
+            ],
+            [
+              230
+            ],
+            [
+              233
+            ],
+            [
+              234,
+              2
+            ],
+            [
+              247
+            ],
+            [
+              254
+            ],
+            [
+              256
+            ],
+            [
+              261
+            ],
+            [
+              262,
+              2
+            ],
+            [
+              263
+            ]
+          ],
+          "ranges": []
+        },
+        "single_insertions": []
+      }
+    },
+    {
+      "change": {
+        "instruction": {
+          "anchor": "CA00060",
+          "paragraph": 61,
+          "text": "第一編第一章を次のように改める。"
+        },
+        "left": "",
+        "new": "前三条に規定するもののほか、この法律は、日本国外において、第二編の罪であって条約により日本国外において犯したときであっても罰すべきものとされているものを犯したすべての者に適用する。",
+        "new_article": {
+          "anchor": "CA00098",
+          "paragraph": 99,
+          "text": "第四条の二　前三条に規定するもののほか、この法律は、日本国外において、第二編の罪であって条約により日本国外において犯したときであっても罰すべきものとされているものを犯したすべての者に適用する。"
+        },
+        "old": "前三条ノ外本法ハ何人ヲ問ハズ日本国外ニ於テ第二編ノ罪ニシテ条約ニ依リ日本国外ニ於テ犯シタルトキト雖モ罰ス可キモノトセラレタルモノヲ犯シタル者ニ亦之ヲ適用ス",
+        "replacement_boundary": {
+          "anchor": "CA00109",
+          "paragraph": 110,
+          "text": "第九条から第二十一条までを次のように改める。"
+        },
+        "right": ""
+      },
+      "commencement": {
+        "date": "1995-06-01",
+        "source": {
+          "anchor": "DA00855",
+          "paragraph": 856,
+          "text": "第一条　この法律は、公布の日から起算して二十日を経過した日から施行する。"
+        },
+        "xml": {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[12]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "text": "この法律は、公布の日から起算して二十日を経過した日から施行する。"
+        }
+      },
+      "comparison_supplement": {
+        "dated_label": "1995-05-12",
+        "extract": true,
+        "law_number": "平成七年五月一二日法律第九一号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[12]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して二十日を経過した日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[12]"
+      },
+      "law_number": "平成7年法律第91号",
+      "ndl_event": {
+        "announcement": "平成7年5月12日法律第91号",
+        "note": "平成7年5月12日号外　法律第91号〔第一〇次改正〕",
+        "promulgated": "1995-05-12",
+        "related_ndl_id": "0000081268",
+        "relation": "改正"
+      },
+      "provenance": {
+        "boundary": {
+          "anchor": "DA00853",
+          "paragraph": 854,
+          "text": "附　則"
+        },
+        "clause": [
+          "main",
+          "whole",
+          0
+        ],
+        "opening": {
+          "anchor": "CA00002",
+          "paragraph": 3,
+          "text": "刑法（明治四十年法律第四十五号）の一部を次のように改正する。"
+        },
+        "sha256": "ac6d84283ce4203f0455e8823e2e4f7ce6a5e37692be008d6cb616b98885e6c4"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/79d30aaa166374676712f7710fe1cc91c2916ccea52d8edb592ee333e52c695a.html",
+        "bytes": 152786,
+        "ndl_link": null,
+        "page_title": "刑法の一部を改正する法律",
+        "sha256": "33d07d2ea6587440c1a5f11c5859d92185fe818a18171327c0196f45ccf12c39",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/13219950512091.htm"
+      },
+      "residual": {
+        "divisions": [
+          {
+            "anchor": "CA00165",
+            "operation": "第一編第四章を次のように改める。",
+            "path": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                4
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00203",
+            "inclusive_peer_range": false,
+            "last_peer": [
+              1,
+              7
+            ],
+            "operation": "第一編第六章及び第七章を次のように改める。",
+            "path": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                6
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00309",
+            "operation": "第一編第十三章を次のように改める。",
+            "path": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                13
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00333",
+            "operation": "第二編第二章を次のように改める。",
+            "path": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                2
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00347",
+            "operation": "第二編第三章の章名及び第八十一条から第八十八条までを次のように改める。",
+            "path": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                3
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00358",
+            "inclusive_peer_range": true,
+            "last_peer": [
+              1,
+              11
+            ],
+            "operation": "第二編第四章から第十一章までを次のように改める。",
+            "path": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                4
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00471",
+            "operation": "第二編第十二章の章名及び第百三十条を次のように改める。",
+            "path": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                12
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00478",
+            "inclusive_peer_range": true,
+            "last_peer": [
+              1,
+              21
+            ],
+            "operation": "第二編第十三章から第二十一章までを次のように改める。",
+            "path": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                13
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00594",
+            "operation": "第二編第二十二章の章名及び第百七十四条から第百八十二条までを次のように改める。",
+            "path": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                22
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00618",
+            "inclusive_peer_range": true,
+            "last_peer": [
+              1,
+              40
+            ],
+            "operation": "第二編第二十三章から第四十章までを次のように改める。",
+            "path": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                23
+              ]
+            ]
+          }
+        ],
+        "operands": [
+          {
+            "anchor": "CA00109",
+            "area": "main",
+            "articles": [
+              [
+                9
+              ],
+              [
+                21
+              ]
+            ],
+            "paragraph": 110,
+            "ranges": [
+              [
+                [
+                  9
+                ],
+                [
+                  21
+                ]
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00111",
+            "area": "main",
+            "articles": [
+              [
+                9
+              ]
+            ],
+            "paragraph": 112,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00113",
+            "area": "main",
+            "articles": [
+              [
+                10
+              ]
+            ],
+            "paragraph": 114,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00117",
+            "area": "main",
+            "articles": [
+              [
+                11
+              ]
+            ],
+            "paragraph": 118,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00120",
+            "area": "main",
+            "articles": [
+              [
+                12
+              ]
+            ],
+            "paragraph": 121,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00123",
+            "area": "main",
+            "articles": [
+              [
+                13
+              ]
+            ],
+            "paragraph": 124,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00126",
+            "area": "main",
+            "articles": [
+              [
+                14
+              ]
+            ],
+            "paragraph": 127,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00128",
+            "area": "main",
+            "articles": [
+              [
+                15
+              ]
+            ],
+            "paragraph": 129,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00130",
+            "area": "main",
+            "articles": [
+              [
+                16
+              ]
+            ],
+            "paragraph": 131,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00132",
+            "area": "main",
+            "articles": [
+              [
+                17
+              ]
+            ],
+            "paragraph": 133,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00134",
+            "area": "main",
+            "articles": [
+              [
+                18
+              ]
+            ],
+            "paragraph": 135,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00143",
+            "area": "main",
+            "articles": [
+              [
+                19
+              ]
+            ],
+            "paragraph": 144,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00150",
+            "area": "main",
+            "articles": [
+              [
+                19,
+                2
+              ]
+            ],
+            "paragraph": 151,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00152",
+            "area": "main",
+            "articles": [
+              [
+                20
+              ]
+            ],
+            "paragraph": 153,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00155",
+            "area": "main",
+            "articles": [
+              [
+                21
+              ]
+            ],
+            "paragraph": 156,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00156",
+            "area": "main",
+            "articles": [
+              [
+                22
+              ],
+              [
+                24
+              ]
+            ],
+            "paragraph": 157,
+            "ranges": [
+              [
+                [
+                  22
+                ],
+                [
+                  24
+                ]
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00158",
+            "area": "main",
+            "articles": [
+              [
+                22
+              ]
+            ],
+            "paragraph": 159,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00160",
+            "area": "main",
+            "articles": [
+              [
+                23
+              ]
+            ],
+            "paragraph": 161,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00163",
+            "area": "main",
+            "articles": [
+              [
+                24
+              ]
+            ],
+            "paragraph": 164,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00168",
+            "area": "main",
+            "articles": [
+              [
+                25
+              ]
+            ],
+            "paragraph": 169,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00173",
+            "area": "main",
+            "articles": [
+              [
+                25,
+                2
+              ]
+            ],
+            "paragraph": 174,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00177",
+            "area": "main",
+            "articles": [
+              [
+                26
+              ]
+            ],
+            "paragraph": 178,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00182",
+            "area": "main",
+            "articles": [
+              [
+                26,
+                2
+              ]
+            ],
+            "paragraph": 183,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00187",
+            "area": "main",
+            "articles": [
+              [
+                26,
+                3
+              ]
+            ],
+            "paragraph": 188,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00189",
+            "area": "main",
+            "articles": [
+              [
+                27
+              ]
+            ],
+            "paragraph": 190,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00190",
+            "area": "main",
+            "articles": [
+              [
+                28
+              ],
+              [
+                30
+              ]
+            ],
+            "paragraph": 191,
+            "ranges": [
+              [
+                [
+                  28
+                ],
+                [
+                  30
+                ]
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00192",
+            "area": "main",
+            "articles": [
+              [
+                28
+              ]
+            ],
+            "paragraph": 193,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00194",
+            "area": "main",
+            "articles": [
+              [
+                29
+              ]
+            ],
+            "paragraph": 195,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00201",
+            "area": "main",
+            "articles": [
+              [
+                30
+              ]
+            ],
+            "paragraph": 202,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00206",
+            "area": "main",
+            "articles": [
+              [
+                31
+              ]
+            ],
+            "paragraph": 207,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00208",
+            "area": "main",
+            "articles": [
+              [
+                32
+              ]
+            ],
+            "paragraph": 209,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00217",
+            "area": "main",
+            "articles": [
+              [
+                33
+              ]
+            ],
+            "paragraph": 218,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00219",
+            "area": "main",
+            "articles": [
+              [
+                34
+              ]
+            ],
+            "paragraph": 220,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00222",
+            "area": "main",
+            "articles": [
+              [
+                34,
+                2
+              ]
+            ],
+            "paragraph": 223,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00226",
+            "area": "main",
+            "articles": [
+              [
+                35
+              ]
+            ],
+            "paragraph": 227,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00228",
+            "area": "main",
+            "articles": [
+              [
+                36
+              ]
+            ],
+            "paragraph": 229,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00231",
+            "area": "main",
+            "articles": [
+              [
+                37
+              ]
+            ],
+            "paragraph": 232,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00234",
+            "area": "main",
+            "articles": [
+              [
+                38
+              ]
+            ],
+            "paragraph": 235,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00238",
+            "area": "main",
+            "articles": [
+              [
+                39
+              ]
+            ],
+            "paragraph": 239,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00240",
+            "area": "main",
+            "articles": [
+              [
+                40
+              ]
+            ],
+            "paragraph": 241,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00242",
+            "area": "main",
+            "articles": [
+              [
+                41
+              ]
+            ],
+            "paragraph": 243,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00244",
+            "area": "main",
+            "articles": [
+              [
+                42
+              ]
+            ],
+            "paragraph": 245,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00246",
+            "area": "main",
+            "articles": [
+              [
+                43
+              ],
+              [
+                44
+              ]
+            ],
+            "paragraph": 247,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00248",
+            "area": "main",
+            "articles": [
+              [
+                43
+              ]
+            ],
+            "paragraph": 249,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00250",
+            "area": "main",
+            "articles": [
+              [
+                44
+              ]
+            ],
+            "paragraph": 251,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00251",
+            "area": "main",
+            "articles": [
+              [
+                45
+              ],
+              [
+                54
+              ]
+            ],
+            "paragraph": 252,
+            "ranges": [
+              [
+                [
+                  45
+                ],
+                [
+                  54
+                ]
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00253",
+            "area": "main",
+            "articles": [
+              [
+                45
+              ]
+            ],
+            "paragraph": 254,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00255",
+            "area": "main",
+            "articles": [
+              [
+                46
+              ]
+            ],
+            "paragraph": 256,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00258",
+            "area": "main",
+            "articles": [
+              [
+                47
+              ]
+            ],
+            "paragraph": 259,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00260",
+            "area": "main",
+            "articles": [
+              [
+                48
+              ]
+            ],
+            "paragraph": 261,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00263",
+            "area": "main",
+            "articles": [
+              [
+                49
+              ]
+            ],
+            "paragraph": 264,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00266",
+            "area": "main",
+            "articles": [
+              [
+                50
+              ]
+            ],
+            "paragraph": 267,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00268",
+            "area": "main",
+            "articles": [
+              [
+                51
+              ]
+            ],
+            "paragraph": 269,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00271",
+            "area": "main",
+            "articles": [
+              [
+                52
+              ]
+            ],
+            "paragraph": 272,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00273",
+            "area": "main",
+            "articles": [
+              [
+                53
+              ]
+            ],
+            "paragraph": 274,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00276",
+            "area": "main",
+            "articles": [
+              [
+                54
+              ]
+            ],
+            "paragraph": 277,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00278",
+            "area": "main",
+            "articles": [
+              [
+                56
+              ],
+              [
+                57
+              ]
+            ],
+            "paragraph": 279,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00280",
+            "area": "main",
+            "articles": [
+              [
+                56
+              ]
+            ],
+            "paragraph": 281,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00284",
+            "area": "main",
+            "articles": [
+              [
+                57
+              ]
+            ],
+            "paragraph": 285,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00285",
+            "area": "main",
+            "articles": [
+              [
+                59
+              ]
+            ],
+            "paragraph": 286,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00287",
+            "area": "main",
+            "articles": [
+              [
+                59
+              ]
+            ],
+            "paragraph": 288,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00288",
+            "area": "main",
+            "articles": [
+              [
+                60
+              ],
+              [
+                65
+              ]
+            ],
+            "paragraph": 289,
+            "ranges": [
+              [
+                [
+                  60
+                ],
+                [
+                  65
+                ]
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00290",
+            "area": "main",
+            "articles": [
+              [
+                60
+              ]
+            ],
+            "paragraph": 291,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00292",
+            "area": "main",
+            "articles": [
+              [
+                61
+              ]
+            ],
+            "paragraph": 293,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00295",
+            "area": "main",
+            "articles": [
+              [
+                62
+              ]
+            ],
+            "paragraph": 296,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00298",
+            "area": "main",
+            "articles": [
+              [
+                63
+              ]
+            ],
+            "paragraph": 299,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00300",
+            "area": "main",
+            "articles": [
+              [
+                64
+              ]
+            ],
+            "paragraph": 301,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00302",
+            "area": "main",
+            "articles": [
+              [
+                65
+              ]
+            ],
+            "paragraph": 303,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00304",
+            "area": "main",
+            "articles": [
+              [
+                66
+              ],
+              [
+                67
+              ]
+            ],
+            "paragraph": 305,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00306",
+            "area": "main",
+            "articles": [
+              [
+                66
+              ]
+            ],
+            "paragraph": 307,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00308",
+            "area": "main",
+            "articles": [
+              [
+                67
+              ]
+            ],
+            "paragraph": 309,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00312",
+            "area": "main",
+            "articles": [
+              [
+                68
+              ]
+            ],
+            "paragraph": 313,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00320",
+            "area": "main",
+            "articles": [
+              [
+                69
+              ]
+            ],
+            "paragraph": 321,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00322",
+            "area": "main",
+            "articles": [
+              [
+                70
+              ]
+            ],
+            "paragraph": 323,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00324",
+            "area": "main",
+            "articles": [
+              [
+                71
+              ]
+            ],
+            "paragraph": 325,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00326",
+            "area": "main",
+            "articles": [
+              [
+                72
+              ]
+            ],
+            "paragraph": 327,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00331",
+            "area": "main",
+            "articles": [
+              [
+                73
+              ],
+              [
+                76
+              ]
+            ],
+            "paragraph": 332,
+            "ranges": [
+              [
+                [
+                  73
+                ],
+                [
+                  76
+                ]
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00332",
+            "area": "main",
+            "articles": [
+              [
+                73
+              ],
+              [
+                76
+              ]
+            ],
+            "paragraph": 333,
+            "ranges": [
+              [
+                [
+                  73
+                ],
+                [
+                  76
+                ]
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00336",
+            "area": "main",
+            "articles": [
+              [
+                77
+              ]
+            ],
+            "paragraph": 337,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00342",
+            "area": "main",
+            "articles": [
+              [
+                78
+              ]
+            ],
+            "paragraph": 343,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00344",
+            "area": "main",
+            "articles": [
+              [
+                79
+              ]
+            ],
+            "paragraph": 345,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00346",
+            "area": "main",
+            "articles": [
+              [
+                80
+              ]
+            ],
+            "paragraph": 347,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00350",
+            "area": "main",
+            "articles": [
+              [
+                81
+              ]
+            ],
+            "paragraph": 351,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00352",
+            "area": "main",
+            "articles": [
+              [
+                82
+              ]
+            ],
+            "paragraph": 353,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00353",
+            "area": "main",
+            "articles": [
+              [
+                83
+              ],
+              [
+                86
+              ]
+            ],
+            "paragraph": 354,
+            "ranges": [
+              [
+                [
+                  83
+                ],
+                [
+                  86
+                ]
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00355",
+            "area": "main",
+            "articles": [
+              [
+                87
+              ]
+            ],
+            "paragraph": 356,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00357",
+            "area": "main",
+            "articles": [
+              [
+                88
+              ]
+            ],
+            "paragraph": 358,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00360",
+            "area": "main",
+            "articles": [
+              [
+                90
+              ],
+              [
+                91
+              ]
+            ],
+            "paragraph": 361,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00362",
+            "area": "main",
+            "articles": [
+              [
+                92
+              ]
+            ],
+            "paragraph": 363,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00365",
+            "area": "main",
+            "articles": [
+              [
+                93
+              ]
+            ],
+            "paragraph": 366,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00367",
+            "area": "main",
+            "articles": [
+              [
+                94
+              ]
+            ],
+            "paragraph": 368,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00370",
+            "area": "main",
+            "articles": [
+              [
+                95
+              ]
+            ],
+            "paragraph": 371,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00373",
+            "area": "main",
+            "articles": [
+              [
+                96
+              ]
+            ],
+            "paragraph": 374,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00375",
+            "area": "main",
+            "articles": [
+              [
+                96,
+                2
+              ]
+            ],
+            "paragraph": 376,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00377",
+            "area": "main",
+            "articles": [
+              [
+                96,
+                3
+              ]
+            ],
+            "paragraph": 378,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00381",
+            "area": "main",
+            "articles": [
+              [
+                97
+              ]
+            ],
+            "paragraph": 382,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00383",
+            "area": "main",
+            "articles": [
+              [
+                98
+              ]
+            ],
+            "paragraph": 384,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00385",
+            "area": "main",
+            "articles": [
+              [
+                99
+              ]
+            ],
+            "paragraph": 386,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00387",
+            "area": "main",
+            "articles": [
+              [
+                100
+              ]
+            ],
+            "paragraph": 388,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00390",
+            "area": "main",
+            "articles": [
+              [
+                101
+              ]
+            ],
+            "paragraph": 391,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00392",
+            "area": "main",
+            "articles": [
+              [
+                102
+              ]
+            ],
+            "paragraph": 393,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00395",
+            "area": "main",
+            "articles": [
+              [
+                103
+              ]
+            ],
+            "paragraph": 396,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00397",
+            "area": "main",
+            "articles": [
+              [
+                104
+              ]
+            ],
+            "paragraph": 398,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00399",
+            "area": "main",
+            "articles": [
+              [
+                105
+              ]
+            ],
+            "paragraph": 400,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00401",
+            "area": "main",
+            "articles": [
+              [
+                105,
+                2
+              ]
+            ],
+            "paragraph": 402,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00404",
+            "area": "main",
+            "articles": [
+              [
+                106
+              ]
+            ],
+            "paragraph": 405,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00409",
+            "area": "main",
+            "articles": [
+              [
+                107
+              ]
+            ],
+            "paragraph": 410,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00412",
+            "area": "main",
+            "articles": [
+              [
+                108
+              ]
+            ],
+            "paragraph": 413,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00414",
+            "area": "main",
+            "articles": [
+              [
+                109
+              ]
+            ],
+            "paragraph": 415,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00417",
+            "area": "main",
+            "articles": [
+              [
+                110
+              ]
+            ],
+            "paragraph": 418,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00420",
+            "area": "main",
+            "articles": [
+              [
+                111
+              ]
+            ],
+            "paragraph": 421,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00423",
+            "area": "main",
+            "articles": [
+              [
+                112
+              ]
+            ],
+            "paragraph": 424,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00425",
+            "area": "main",
+            "articles": [
+              [
+                113
+              ]
+            ],
+            "paragraph": 426,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00427",
+            "area": "main",
+            "articles": [
+              [
+                114
+              ]
+            ],
+            "paragraph": 428,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00429",
+            "area": "main",
+            "articles": [
+              [
+                115
+              ]
+            ],
+            "paragraph": 430,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00431",
+            "area": "main",
+            "articles": [
+              [
+                116
+              ]
+            ],
+            "paragraph": 432,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00434",
+            "area": "main",
+            "articles": [
+              [
+                117
+              ]
+            ],
+            "paragraph": 435,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00437",
+            "area": "main",
+            "articles": [
+              [
+                117,
+                2
+              ]
+            ],
+            "paragraph": 438,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00439",
+            "area": "main",
+            "articles": [
+              [
+                118
+              ]
+            ],
+            "paragraph": 440,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00443",
+            "area": "main",
+            "articles": [
+              [
+                119
+              ]
+            ],
+            "paragraph": 444,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00445",
+            "area": "main",
+            "articles": [
+              [
+                120
+              ]
+            ],
+            "paragraph": 446,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00448",
+            "area": "main",
+            "articles": [
+              [
+                121
+              ]
+            ],
+            "paragraph": 449,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00450",
+            "area": "main",
+            "articles": [
+              [
+                122
+              ]
+            ],
+            "paragraph": 451,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00452",
+            "area": "main",
+            "articles": [
+              [
+                123
+              ]
+            ],
+            "paragraph": 453,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00455",
+            "area": "main",
+            "articles": [
+              [
+                124
+              ]
+            ],
+            "paragraph": 456,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00458",
+            "area": "main",
+            "articles": [
+              [
+                125
+              ]
+            ],
+            "paragraph": 459,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00461",
+            "area": "main",
+            "articles": [
+              [
+                126
+              ]
+            ],
+            "paragraph": 462,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00465",
+            "area": "main",
+            "articles": [
+              [
+                127
+              ]
+            ],
+            "paragraph": 466,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00467",
+            "area": "main",
+            "articles": [
+              [
+                128
+              ]
+            ],
+            "paragraph": 468,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00469",
+            "area": "main",
+            "articles": [
+              [
+                129
+              ]
+            ],
+            "paragraph": 470,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00474",
+            "area": "main",
+            "articles": [
+              [
+                130
+              ]
+            ],
+            "paragraph": 475,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00475",
+            "area": "main",
+            "articles": [
+              [
+                132
+              ]
+            ],
+            "paragraph": 476,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00477",
+            "area": "main",
+            "articles": [
+              [
+                132
+              ]
+            ],
+            "paragraph": 478,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00481",
+            "area": "main",
+            "articles": [
+              [
+                133
+              ]
+            ],
+            "paragraph": 482,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00483",
+            "area": "main",
+            "articles": [
+              [
+                134
+              ]
+            ],
+            "paragraph": 484,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00486",
+            "area": "main",
+            "articles": [
+              [
+                135
+              ]
+            ],
+            "paragraph": 487,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00489",
+            "area": "main",
+            "articles": [
+              [
+                136
+              ]
+            ],
+            "paragraph": 490,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00491",
+            "area": "main",
+            "articles": [
+              [
+                137
+              ]
+            ],
+            "paragraph": 492,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00493",
+            "area": "main",
+            "articles": [
+              [
+                138
+              ]
+            ],
+            "paragraph": 494,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00495",
+            "area": "main",
+            "articles": [
+              [
+                139
+              ]
+            ],
+            "paragraph": 496,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00498",
+            "area": "main",
+            "articles": [
+              [
+                140
+              ]
+            ],
+            "paragraph": 499,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00500",
+            "area": "main",
+            "articles": [
+              [
+                141
+              ]
+            ],
+            "paragraph": 501,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00503",
+            "area": "main",
+            "articles": [
+              [
+                142
+              ]
+            ],
+            "paragraph": 504,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00505",
+            "area": "main",
+            "articles": [
+              [
+                143
+              ]
+            ],
+            "paragraph": 506,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00507",
+            "area": "main",
+            "articles": [
+              [
+                144
+              ]
+            ],
+            "paragraph": 508,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00509",
+            "area": "main",
+            "articles": [
+              [
+                145
+              ]
+            ],
+            "paragraph": 510,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00511",
+            "area": "main",
+            "articles": [
+              [
+                146
+              ]
+            ],
+            "paragraph": 512,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00513",
+            "area": "main",
+            "articles": [
+              [
+                147
+              ]
+            ],
+            "paragraph": 514,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00516",
+            "area": "main",
+            "articles": [
+              [
+                148
+              ]
+            ],
+            "paragraph": 517,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00519",
+            "area": "main",
+            "articles": [
+              [
+                149
+              ]
+            ],
+            "paragraph": 520,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00522",
+            "area": "main",
+            "articles": [
+              [
+                150
+              ]
+            ],
+            "paragraph": 523,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00524",
+            "area": "main",
+            "articles": [
+              [
+                151
+              ]
+            ],
+            "paragraph": 525,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00526",
+            "area": "main",
+            "articles": [
+              [
+                152
+              ]
+            ],
+            "paragraph": 527,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00528",
+            "area": "main",
+            "articles": [
+              [
+                153
+              ]
+            ],
+            "paragraph": 529,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00531",
+            "area": "main",
+            "articles": [
+              [
+                154
+              ]
+            ],
+            "paragraph": 532,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00534",
+            "area": "main",
+            "articles": [
+              [
+                155
+              ]
+            ],
+            "paragraph": 535,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00538",
+            "area": "main",
+            "articles": [
+              [
+                156
+              ]
+            ],
+            "paragraph": 539,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00540",
+            "area": "main",
+            "articles": [
+              [
+                157
+              ]
+            ],
+            "paragraph": 541,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00544",
+            "area": "main",
+            "articles": [
+              [
+                158
+              ]
+            ],
+            "paragraph": 545,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00547",
+            "area": "main",
+            "articles": [
+              [
+                159
+              ]
+            ],
+            "paragraph": 548,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00551",
+            "area": "main",
+            "articles": [
+              [
+                160
+              ]
+            ],
+            "paragraph": 552,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00553",
+            "area": "main",
+            "articles": [
+              [
+                161
+              ]
+            ],
+            "paragraph": 554,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00556",
+            "area": "main",
+            "articles": [
+              [
+                161,
+                2
+              ]
+            ],
+            "paragraph": 557,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00562",
+            "area": "main",
+            "articles": [
+              [
+                162
+              ]
+            ],
+            "paragraph": 563,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00565",
+            "area": "main",
+            "articles": [
+              [
+                163
+              ]
+            ],
+            "paragraph": 566,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00569",
+            "area": "main",
+            "articles": [
+              [
+                164
+              ]
+            ],
+            "paragraph": 570,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00572",
+            "area": "main",
+            "articles": [
+              [
+                165
+              ]
+            ],
+            "paragraph": 573,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00575",
+            "area": "main",
+            "articles": [
+              [
+                166
+              ]
+            ],
+            "paragraph": 576,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00578",
+            "area": "main",
+            "articles": [
+              [
+                167
+              ]
+            ],
+            "paragraph": 579,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00581",
+            "area": "main",
+            "articles": [
+              [
+                168
+              ]
+            ],
+            "paragraph": 582,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00584",
+            "area": "main",
+            "articles": [
+              [
+                169
+              ]
+            ],
+            "paragraph": 585,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00586",
+            "area": "main",
+            "articles": [
+              [
+                170
+              ]
+            ],
+            "paragraph": 587,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00588",
+            "area": "main",
+            "articles": [
+              [
+                171
+              ]
+            ],
+            "paragraph": 589,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00591",
+            "area": "main",
+            "articles": [
+              [
+                172
+              ]
+            ],
+            "paragraph": 592,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00593",
+            "area": "main",
+            "articles": [
+              [
+                173
+              ]
+            ],
+            "paragraph": 594,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00597",
+            "area": "main",
+            "articles": [
+              [
+                174
+              ]
+            ],
+            "paragraph": 598,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00599",
+            "area": "main",
+            "articles": [
+              [
+                175
+              ]
+            ],
+            "paragraph": 600,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00601",
+            "area": "main",
+            "articles": [
+              [
+                176
+              ]
+            ],
+            "paragraph": 602,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00603",
+            "area": "main",
+            "articles": [
+              [
+                177
+              ]
+            ],
+            "paragraph": 604,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00605",
+            "area": "main",
+            "articles": [
+              [
+                178
+              ]
+            ],
+            "paragraph": 606,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00607",
+            "area": "main",
+            "articles": [
+              [
+                179
+              ]
+            ],
+            "paragraph": 608,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00609",
+            "area": "main",
+            "articles": [
+              [
+                180
+              ]
+            ],
+            "paragraph": 610,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00612",
+            "area": "main",
+            "articles": [
+              [
+                181
+              ]
+            ],
+            "paragraph": 613,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00614",
+            "area": "main",
+            "articles": [
+              [
+                182
+              ]
+            ],
+            "paragraph": 615,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00615",
+            "area": "main",
+            "articles": [
+              [
+                184
+              ]
+            ],
+            "paragraph": 616,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00617",
+            "area": "main",
+            "articles": [
+              [
+                184
+              ]
+            ],
+            "paragraph": 618,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00621",
+            "area": "main",
+            "articles": [
+              [
+                185
+              ]
+            ],
+            "paragraph": 622,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00623",
+            "area": "main",
+            "articles": [
+              [
+                186
+              ]
+            ],
+            "paragraph": 624,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00626",
+            "area": "main",
+            "articles": [
+              [
+                187
+              ]
+            ],
+            "paragraph": 627,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00631",
+            "area": "main",
+            "articles": [
+              [
+                188
+              ]
+            ],
+            "paragraph": 632,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00634",
+            "area": "main",
+            "articles": [
+              [
+                189
+              ]
+            ],
+            "paragraph": 635,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00636",
+            "area": "main",
+            "articles": [
+              [
+                190
+              ]
+            ],
+            "paragraph": 637,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00638",
+            "area": "main",
+            "articles": [
+              [
+                191
+              ]
+            ],
+            "paragraph": 639,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00640",
+            "area": "main",
+            "articles": [
+              [
+                192
+              ]
+            ],
+            "paragraph": 641,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00643",
+            "area": "main",
+            "articles": [
+              [
+                193
+              ]
+            ],
+            "paragraph": 644,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00645",
+            "area": "main",
+            "articles": [
+              [
+                194
+              ]
+            ],
+            "paragraph": 646,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00647",
+            "area": "main",
+            "articles": [
+              [
+                195
+              ]
+            ],
+            "paragraph": 648,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00650",
+            "area": "main",
+            "articles": [
+              [
+                196
+              ]
+            ],
+            "paragraph": 651,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00652",
+            "area": "main",
+            "articles": [
+              [
+                197
+              ]
+            ],
+            "paragraph": 653,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00655",
+            "area": "main",
+            "articles": [
+              [
+                197,
+                2
+              ]
+            ],
+            "paragraph": 656,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00657",
+            "area": "main",
+            "articles": [
+              [
+                197,
+                3
+              ]
+            ],
+            "paragraph": 658,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00661",
+            "area": "main",
+            "articles": [
+              [
+                197,
+                4
+              ]
+            ],
+            "paragraph": 662,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00663",
+            "area": "main",
+            "articles": [
+              [
+                197,
+                5
+              ]
+            ],
+            "paragraph": 664,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00665",
+            "area": "main",
+            "articles": [
+              [
+                198
+              ]
+            ],
+            "paragraph": 666,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00668",
+            "area": "main",
+            "articles": [
+              [
+                199
+              ]
+            ],
+            "paragraph": 669,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00669",
+            "area": "main",
+            "articles": [
+              [
+                200
+              ]
+            ],
+            "paragraph": 670,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00671",
+            "area": "main",
+            "articles": [
+              [
+                201
+              ]
+            ],
+            "paragraph": 672,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00673",
+            "area": "main",
+            "articles": [
+              [
+                202
+              ]
+            ],
+            "paragraph": 674,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00675",
+            "area": "main",
+            "articles": [
+              [
+                203
+              ]
+            ],
+            "paragraph": 676,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00678",
+            "area": "main",
+            "articles": [
+              [
+                204
+              ]
+            ],
+            "paragraph": 679,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00680",
+            "area": "main",
+            "articles": [
+              [
+                205
+              ]
+            ],
+            "paragraph": 681,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00682",
+            "area": "main",
+            "articles": [
+              [
+                206
+              ]
+            ],
+            "paragraph": 683,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00684",
+            "area": "main",
+            "articles": [
+              [
+                207
+              ]
+            ],
+            "paragraph": 685,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00686",
+            "area": "main",
+            "articles": [
+              [
+                208
+              ]
+            ],
+            "paragraph": 687,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00688",
+            "area": "main",
+            "articles": [
+              [
+                208,
+                2
+              ]
+            ],
+            "paragraph": 689,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00692",
+            "area": "main",
+            "articles": [
+              [
+                209
+              ]
+            ],
+            "paragraph": 693,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00695",
+            "area": "main",
+            "articles": [
+              [
+                210
+              ]
+            ],
+            "paragraph": 696,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00697",
+            "area": "main",
+            "articles": [
+              [
+                211
+              ]
+            ],
+            "paragraph": 698,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00700",
+            "area": "main",
+            "articles": [
+              [
+                212
+              ]
+            ],
+            "paragraph": 701,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00702",
+            "area": "main",
+            "articles": [
+              [
+                213
+              ]
+            ],
+            "paragraph": 703,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00704",
+            "area": "main",
+            "articles": [
+              [
+                214
+              ]
+            ],
+            "paragraph": 705,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00706",
+            "area": "main",
+            "articles": [
+              [
+                215
+              ]
+            ],
+            "paragraph": 707,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00709",
+            "area": "main",
+            "articles": [
+              [
+                216
+              ]
+            ],
+            "paragraph": 710,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00712",
+            "area": "main",
+            "articles": [
+              [
+                217
+              ]
+            ],
+            "paragraph": 713,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00714",
+            "area": "main",
+            "articles": [
+              [
+                218
+              ]
+            ],
+            "paragraph": 715,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00716",
+            "area": "main",
+            "articles": [
+              [
+                219
+              ]
+            ],
+            "paragraph": 717,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00719",
+            "area": "main",
+            "articles": [
+              [
+                220
+              ]
+            ],
+            "paragraph": 720,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00721",
+            "area": "main",
+            "articles": [
+              [
+                221
+              ]
+            ],
+            "paragraph": 722,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00724",
+            "area": "main",
+            "articles": [
+              [
+                222
+              ]
+            ],
+            "paragraph": 725,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00727",
+            "area": "main",
+            "articles": [
+              [
+                223
+              ]
+            ],
+            "paragraph": 728,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00732",
+            "area": "main",
+            "articles": [
+              [
+                224
+              ]
+            ],
+            "paragraph": 733,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00734",
+            "area": "main",
+            "articles": [
+              [
+                225
+              ]
+            ],
+            "paragraph": 735,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00736",
+            "area": "main",
+            "articles": [
+              [
+                225,
+                2
+              ]
+            ],
+            "paragraph": 737,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00739",
+            "area": "main",
+            "articles": [
+              [
+                226
+              ]
+            ],
+            "paragraph": 740,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00742",
+            "area": "main",
+            "articles": [
+              [
+                227
+              ]
+            ],
+            "paragraph": 743,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00747",
+            "area": "main",
+            "articles": [
+              [
+                228
+              ]
+            ],
+            "paragraph": 748,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00749",
+            "area": "main",
+            "articles": [
+              [
+                228,
+                2
+              ]
+            ],
+            "paragraph": 750,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00751",
+            "area": "main",
+            "articles": [
+              [
+                228,
+                3
+              ]
+            ],
+            "paragraph": 752,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00753",
+            "area": "main",
+            "articles": [
+              [
+                229
+              ]
+            ],
+            "paragraph": 754,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00756",
+            "area": "main",
+            "articles": [
+              [
+                230
+              ]
+            ],
+            "paragraph": 757,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00759",
+            "area": "main",
+            "articles": [
+              [
+                230,
+                2
+              ]
+            ],
+            "paragraph": 760,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00763",
+            "area": "main",
+            "articles": [
+              [
+                231
+              ]
+            ],
+            "paragraph": 764,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00765",
+            "area": "main",
+            "articles": [
+              [
+                232
+              ]
+            ],
+            "paragraph": 766,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00769",
+            "area": "main",
+            "articles": [
+              [
+                233
+              ]
+            ],
+            "paragraph": 770,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00771",
+            "area": "main",
+            "articles": [
+              [
+                234
+              ]
+            ],
+            "paragraph": 772,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00773",
+            "area": "main",
+            "articles": [
+              [
+                234,
+                2
+              ]
+            ],
+            "paragraph": 774,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00776",
+            "area": "main",
+            "articles": [
+              [
+                235
+              ]
+            ],
+            "paragraph": 777,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00778",
+            "area": "main",
+            "articles": [
+              [
+                235,
+                2
+              ]
+            ],
+            "paragraph": 779,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00780",
+            "area": "main",
+            "articles": [
+              [
+                236
+              ]
+            ],
+            "paragraph": 781,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00783",
+            "area": "main",
+            "articles": [
+              [
+                237
+              ]
+            ],
+            "paragraph": 784,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00785",
+            "area": "main",
+            "articles": [
+              [
+                238
+              ]
+            ],
+            "paragraph": 786,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00787",
+            "area": "main",
+            "articles": [
+              [
+                239
+              ]
+            ],
+            "paragraph": 788,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00789",
+            "area": "main",
+            "articles": [
+              [
+                240
+              ]
+            ],
+            "paragraph": 790,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00791",
+            "area": "main",
+            "articles": [
+              [
+                241
+              ]
+            ],
+            "paragraph": 792,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00793",
+            "area": "main",
+            "articles": [
+              [
+                242
+              ]
+            ],
+            "paragraph": 794,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00795",
+            "area": "main",
+            "articles": [
+              [
+                243
+              ]
+            ],
+            "paragraph": 796,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00797",
+            "area": "main",
+            "articles": [
+              [
+                244
+              ]
+            ],
+            "paragraph": 798,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00801",
+            "area": "main",
+            "articles": [
+              [
+                245
+              ]
+            ],
+            "paragraph": 802,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00804",
+            "area": "main",
+            "articles": [
+              [
+                246
+              ]
+            ],
+            "paragraph": 805,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00807",
+            "area": "main",
+            "articles": [
+              [
+                246,
+                2
+              ]
+            ],
+            "paragraph": 808,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00809",
+            "area": "main",
+            "articles": [
+              [
+                247
+              ]
+            ],
+            "paragraph": 810,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00811",
+            "area": "main",
+            "articles": [
+              [
+                248
+              ]
+            ],
+            "paragraph": 812,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00813",
+            "area": "main",
+            "articles": [
+              [
+                249
+              ]
+            ],
+            "paragraph": 814,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00816",
+            "area": "main",
+            "articles": [
+              [
+                250
+              ]
+            ],
+            "paragraph": 817,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00818",
+            "area": "main",
+            "articles": [
+              [
+                251
+              ]
+            ],
+            "paragraph": 819,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00821",
+            "area": "main",
+            "articles": [
+              [
+                252
+              ]
+            ],
+            "paragraph": 822,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00824",
+            "area": "main",
+            "articles": [
+              [
+                253
+              ]
+            ],
+            "paragraph": 825,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00826",
+            "area": "main",
+            "articles": [
+              [
+                254
+              ]
+            ],
+            "paragraph": 827,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00828",
+            "area": "main",
+            "articles": [
+              [
+                255
+              ]
+            ],
+            "paragraph": 829,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00831",
+            "area": "main",
+            "articles": [
+              [
+                256
+              ]
+            ],
+            "paragraph": 832,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00834",
+            "area": "main",
+            "articles": [
+              [
+                257
+              ]
+            ],
+            "paragraph": 835,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00838",
+            "area": "main",
+            "articles": [
+              [
+                258
+              ]
+            ],
+            "paragraph": 839,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00840",
+            "area": "main",
+            "articles": [
+              [
+                259
+              ]
+            ],
+            "paragraph": 841,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00842",
+            "area": "main",
+            "articles": [
+              [
+                260
+              ]
+            ],
+            "paragraph": 843,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00844",
+            "area": "main",
+            "articles": [
+              [
+                261
+              ]
+            ],
+            "paragraph": 845,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00846",
+            "area": "main",
+            "articles": [
+              [
+                262
+              ]
+            ],
+            "paragraph": 847,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00848",
+            "area": "main",
+            "articles": [
+              [
+                262,
+                2
+              ]
+            ],
+            "paragraph": 849,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00850",
+            "area": "main",
+            "articles": [
+              [
+                263
+              ]
+            ],
+            "paragraph": 851,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00852",
+            "area": "main",
+            "articles": [
+              [
+                264
+              ]
+            ],
+            "paragraph": 853,
+            "ranges": []
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              9
+            ],
+            [
+              10
+            ],
+            [
+              11
+            ],
+            [
+              12
+            ],
+            [
+              13
+            ],
+            [
+              14
+            ],
+            [
+              15
+            ],
+            [
+              16
+            ],
+            [
+              17
+            ],
+            [
+              18
+            ],
+            [
+              19
+            ],
+            [
+              19,
+              2
+            ],
+            [
+              20
+            ],
+            [
+              21
+            ],
+            [
+              22
+            ],
+            [
+              23
+            ],
+            [
+              24
+            ],
+            [
+              25
+            ],
+            [
+              25,
+              2
+            ],
+            [
+              26
+            ],
+            [
+              26,
+              2
+            ],
+            [
+              26,
+              3
+            ],
+            [
+              27
+            ],
+            [
+              28
+            ],
+            [
+              29
+            ],
+            [
+              30
+            ],
+            [
+              31
+            ],
+            [
+              32
+            ],
+            [
+              33
+            ],
+            [
+              34
+            ],
+            [
+              34,
+              2
+            ],
+            [
+              35
+            ],
+            [
+              36
+            ],
+            [
+              37
+            ],
+            [
+              38
+            ],
+            [
+              39
+            ],
+            [
+              40
+            ],
+            [
+              41
+            ],
+            [
+              42
+            ],
+            [
+              43
+            ],
+            [
+              44
+            ],
+            [
+              45
+            ],
+            [
+              46
+            ],
+            [
+              47
+            ],
+            [
+              48
+            ],
+            [
+              49
+            ],
+            [
+              50
+            ],
+            [
+              51
+            ],
+            [
+              52
+            ],
+            [
+              53
+            ],
+            [
+              54
+            ],
+            [
+              56
+            ],
+            [
+              57
+            ],
+            [
+              59
+            ],
+            [
+              60
+            ],
+            [
+              61
+            ],
+            [
+              62
+            ],
+            [
+              63
+            ],
+            [
+              64
+            ],
+            [
+              65
+            ],
+            [
+              66
+            ],
+            [
+              67
+            ],
+            [
+              68
+            ],
+            [
+              69
+            ],
+            [
+              70
+            ],
+            [
+              71
+            ],
+            [
+              72
+            ],
+            [
+              73
+            ],
+            [
+              76
+            ],
+            [
+              77
+            ],
+            [
+              78
+            ],
+            [
+              79
+            ],
+            [
+              80
+            ],
+            [
+              81
+            ],
+            [
+              82
+            ],
+            [
+              83
+            ],
+            [
+              86
+            ],
+            [
+              87
+            ],
+            [
+              88
+            ],
+            [
+              90
+            ],
+            [
+              91
+            ],
+            [
+              92
+            ],
+            [
+              93
+            ],
+            [
+              94
+            ],
+            [
+              95
+            ],
+            [
+              96
+            ],
+            [
+              96,
+              2
+            ],
+            [
+              96,
+              3
+            ],
+            [
+              97
+            ],
+            [
+              98
+            ],
+            [
+              99
+            ],
+            [
+              100
+            ],
+            [
+              101
+            ],
+            [
+              102
+            ],
+            [
+              103
+            ],
+            [
+              104
+            ],
+            [
+              105
+            ],
+            [
+              105,
+              2
+            ],
+            [
+              106
+            ],
+            [
+              107
+            ],
+            [
+              108
+            ],
+            [
+              109
+            ],
+            [
+              110
+            ],
+            [
+              111
+            ],
+            [
+              112
+            ],
+            [
+              113
+            ],
+            [
+              114
+            ],
+            [
+              115
+            ],
+            [
+              116
+            ],
+            [
+              117
+            ],
+            [
+              117,
+              2
+            ],
+            [
+              118
+            ],
+            [
+              119
+            ],
+            [
+              120
+            ],
+            [
+              121
+            ],
+            [
+              122
+            ],
+            [
+              123
+            ],
+            [
+              124
+            ],
+            [
+              125
+            ],
+            [
+              126
+            ],
+            [
+              127
+            ],
+            [
+              128
+            ],
+            [
+              129
+            ],
+            [
+              130
+            ],
+            [
+              132
+            ],
+            [
+              133
+            ],
+            [
+              134
+            ],
+            [
+              135
+            ],
+            [
+              136
+            ],
+            [
+              137
+            ],
+            [
+              138
+            ],
+            [
+              139
+            ],
+            [
+              140
+            ],
+            [
+              141
+            ],
+            [
+              142
+            ],
+            [
+              143
+            ],
+            [
+              144
+            ],
+            [
+              145
+            ],
+            [
+              146
+            ],
+            [
+              147
+            ],
+            [
+              148
+            ],
+            [
+              149
+            ],
+            [
+              150
+            ],
+            [
+              151
+            ],
+            [
+              152
+            ],
+            [
+              153
+            ],
+            [
+              154
+            ],
+            [
+              155
+            ],
+            [
+              156
+            ],
+            [
+              157
+            ],
+            [
+              158
+            ],
+            [
+              159
+            ],
+            [
+              160
+            ],
+            [
+              161
+            ],
+            [
+              161,
+              2
+            ],
+            [
+              162
+            ],
+            [
+              163
+            ],
+            [
+              164
+            ],
+            [
+              165
+            ],
+            [
+              166
+            ],
+            [
+              167
+            ],
+            [
+              168
+            ],
+            [
+              169
+            ],
+            [
+              170
+            ],
+            [
+              171
+            ],
+            [
+              172
+            ],
+            [
+              173
+            ],
+            [
+              174
+            ],
+            [
+              175
+            ],
+            [
+              176
+            ],
+            [
+              177
+            ],
+            [
+              178
+            ],
+            [
+              179
+            ],
+            [
+              180
+            ],
+            [
+              181
+            ],
+            [
+              182
+            ],
+            [
+              184
+            ],
+            [
+              185
+            ],
+            [
+              186
+            ],
+            [
+              187
+            ],
+            [
+              188
+            ],
+            [
+              189
+            ],
+            [
+              190
+            ],
+            [
+              191
+            ],
+            [
+              192
+            ],
+            [
+              193
+            ],
+            [
+              194
+            ],
+            [
+              195
+            ],
+            [
+              196
+            ],
+            [
+              197
+            ],
+            [
+              197,
+              2
+            ],
+            [
+              197,
+              3
+            ],
+            [
+              197,
+              4
+            ],
+            [
+              197,
+              5
+            ],
+            [
+              198
+            ],
+            [
+              199
+            ],
+            [
+              200
+            ],
+            [
+              201
+            ],
+            [
+              202
+            ],
+            [
+              203
+            ],
+            [
+              204
+            ],
+            [
+              205
+            ],
+            [
+              206
+            ],
+            [
+              207
+            ],
+            [
+              208
+            ],
+            [
+              208,
+              2
+            ],
+            [
+              209
+            ],
+            [
+              210
+            ],
+            [
+              211
+            ],
+            [
+              212
+            ],
+            [
+              213
+            ],
+            [
+              214
+            ],
+            [
+              215
+            ],
+            [
+              216
+            ],
+            [
+              217
+            ],
+            [
+              218
+            ],
+            [
+              219
+            ],
+            [
+              220
+            ],
+            [
+              221
+            ],
+            [
+              222
+            ],
+            [
+              223
+            ],
+            [
+              224
+            ],
+            [
+              225
+            ],
+            [
+              225,
+              2
+            ],
+            [
+              226
+            ],
+            [
+              227
+            ],
+            [
+              228
+            ],
+            [
+              228,
+              2
+            ],
+            [
+              228,
+              3
+            ],
+            [
+              229
+            ],
+            [
+              230
+            ],
+            [
+              230,
+              2
+            ],
+            [
+              231
+            ],
+            [
+              232
+            ],
+            [
+              233
+            ],
+            [
+              234
+            ],
+            [
+              234,
+              2
+            ],
+            [
+              235
+            ],
+            [
+              235,
+              2
+            ],
+            [
+              236
+            ],
+            [
+              237
+            ],
+            [
+              238
+            ],
+            [
+              239
+            ],
+            [
+              240
+            ],
+            [
+              241
+            ],
+            [
+              242
+            ],
+            [
+              243
+            ],
+            [
+              244
+            ],
+            [
+              245
+            ],
+            [
+              246
+            ],
+            [
+              246,
+              2
+            ],
+            [
+              247
+            ],
+            [
+              248
+            ],
+            [
+              249
+            ],
+            [
+              250
+            ],
+            [
+              251
+            ],
+            [
+              252
+            ],
+            [
+              253
+            ],
+            [
+              254
+            ],
+            [
+              255
+            ],
+            [
+              256
+            ],
+            [
+              257
+            ],
+            [
+              258
+            ],
+            [
+              259
+            ],
+            [
+              260
+            ],
+            [
+              261
+            ],
+            [
+              262
+            ],
+            [
+              262,
+              2
+            ],
+            [
+              263
+            ],
+            [
+              264
+            ]
+          ],
+          "ranges": [
+            [
+              [
+                9
+              ],
+              [
+                21
+              ]
+            ],
+            [
+              [
+                22
+              ],
+              [
+                24
+              ]
+            ],
+            [
+              [
+                28
+              ],
+              [
+                30
+              ]
+            ],
+            [
+              [
+                45
+              ],
+              [
+                54
+              ]
+            ],
+            [
+              [
+                60
+              ],
+              [
+                65
+              ]
+            ],
+            [
+              [
+                73
+              ],
+              [
+                76
+              ]
+            ],
+            [
+              [
+                81
+              ],
+              [
+                88
+              ]
+            ],
+            [
+              [
+                83
+              ],
+              [
+                86
+              ]
+            ],
+            [
+              [
+                174
+              ],
+              [
+                182
+              ]
+            ]
+          ]
+        },
+        "single_insertions": []
+      }
+    },
+    {
+      "change": null,
+      "commencement": null,
+      "comparison_supplement": {
+        "dated_label": "2001-07-04",
+        "extract": true,
+        "law_number": "平成一三年七月四日法律第九七号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して二十日を経過した日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[13]"
+      },
+      "law_number": "平成13年法律第97号",
+      "ndl_event": {
+        "announcement": "平成13年7月4日法律第97号",
+        "note": "平成13年7月4日号外　法律第97号〔第一一次改正〕",
+        "promulgated": "2001-07-04",
+        "related_ndl_id": "0000090504",
+        "relation": "改正"
+      },
+      "provenance": {
+        "boundary": {
+          "anchor": "DA00022",
+          "paragraph": 26,
+          "text": "附　則"
+        },
+        "clause": [
+          "main",
+          "whole",
+          0
+        ],
+        "opening": {
+          "anchor": "CA00002",
+          "paragraph": 3,
+          "text": "刑法（明治四十年法律第四十五号）の一部を次のように改正する。"
+        },
+        "sha256": "af0249bd545f55e33883411ca67b50207cc023926bd365db59b329af3c09349c"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/e310d9a88a8faa4ca85fbc723845b39d6ba4e36e65d68530e93ab6b5aa899153.html",
+        "bytes": 10625,
+        "ndl_link": null,
+        "page_title": "法律第九十七号（平一三・七・四）",
+        "sha256": "f2bbb68e03412c181e7801833015b98422a7beddf3752e7fc122f3adfd6974ac",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15120010704097.htm"
+      },
+      "residual": {
+        "divisions": [
+          {
+            "anchor": "CA00008",
+            "operation": "第二編第十八章の次に次の一章を加える。",
+            "path": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                18
+              ]
+            ]
+          }
+        ],
+        "operands": [
+          {
+            "anchor": "CA00006",
+            "area": "main",
+            "articles": [
+              [
+                2
+              ]
+            ],
+            "paragraph": 10,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00011",
+            "area": "main",
+            "articles": [
+              [
+                163,
+                2
+              ]
+            ],
+            "paragraph": 15,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00015",
+            "area": "main",
+            "articles": [
+              [
+                163,
+                3
+              ]
+            ],
+            "paragraph": 19,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00017",
+            "area": "main",
+            "articles": [
+              [
+                163,
+                4
+              ]
+            ],
+            "paragraph": 21,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00021",
+            "area": "main",
+            "articles": [
+              [
+                163,
+                5
+              ]
+            ],
+            "paragraph": 25,
+            "ranges": []
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              2
+            ],
+            [
+              163,
+              2
+            ],
+            [
+              163,
+              3
+            ],
+            [
+              163,
+              4
+            ],
+            [
+              163,
+              5
+            ]
+          ],
+          "ranges": []
+        },
+        "single_insertions": []
+      }
+    },
+    {
+      "change": null,
+      "commencement": null,
+      "comparison_supplement": {
+        "dated_label": "2001-12-05",
+        "extract": true,
+        "law_number": "平成一三年一二月五日法律第一三八号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[14]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して二十日を経過した日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[14]"
+      },
+      "law_number": "平成13年法律第138号",
+      "ndl_event": {
+        "announcement": "平成13年12月5日法律第138号",
+        "note": "平成13年12月5日号外　法律第138号〔第一二次改正〕",
+        "promulgated": "2001-12-05",
+        "related_ndl_id": "0000091208",
+        "relation": "改正"
+      },
+      "provenance": {
+        "boundary": {
+          "anchor": "DA00010",
+          "paragraph": 11,
+          "text": "附　則"
+        },
+        "clause": [
+          "main",
+          "whole",
+          0
+        ],
+        "opening": {
+          "anchor": "CA00002",
+          "paragraph": 3,
+          "text": "刑法（明治四十年法律第四十五号）の一部を次のように改正する。"
+        },
+        "sha256": "8fe72fe8a28bb741b8543b6f325008660b98828ae30e26079f66a72cc3319da7"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/d56926708c477c651cc63658581acbc869e573979feab29851e64f93072bc3c7.html",
+        "bytes": 14205,
+        "ndl_link": null,
+        "page_title": "刑法の一部を改正する法律",
+        "sha256": "4095d2240dad297cc1224bea9a0de087a0b9cdd69b625d5d8db56b8fa18f9c67",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15320011205138.htm"
+      },
+      "residual": {
+        "divisions": [],
+        "operands": [
+          {
+            "anchor": "CA00004",
+            "area": "main",
+            "articles": [
+              [
+                208
+              ],
+              [
+                208,
+                2
+              ],
+              [
+                208,
+                3
+              ]
+            ],
+            "paragraph": 5,
+            "ranges": [
+              [
+                [
+                  208
+                ],
+                [
+                  210
+                ]
+              ]
+            ]
+          },
+          {
+            "anchor": "CA00006",
+            "area": "main",
+            "articles": [
+              [
+                208,
+                2
+              ]
+            ],
+            "paragraph": 7,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00008",
+            "area": "main",
+            "articles": [
+              [
+                211
+              ]
+            ],
+            "paragraph": 9,
+            "ranges": []
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              208
+            ],
+            [
+              208,
+              2
+            ],
+            [
+              208,
+              3
+            ],
+            [
+              211
+            ]
+          ],
+          "ranges": [
+            [
+              [
+                208
+              ],
+              [
+                210
+              ]
+            ]
+          ]
+        },
+        "single_insertions": []
+      }
+    },
+    {
+      "change": null,
+      "commencement": null,
+      "comparison_supplement": {
+        "dated_label": "2001-12-12",
+        "extract": true,
+        "law_number": "平成一三年一二月一二日法律第一五三号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[15]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して六月を超えない範囲内において政令で定める日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[15]"
+      },
+      "law_number": "平成13年法律第153号",
+      "ndl_event": {
+        "announcement": "平成13年12月12日法律第153号",
+        "note": "平成13年12月12日号外　法律第153号〔保健婦助産婦看護婦法の一部を改正する法律附則三八条による改正〕",
+        "promulgated": "2001-12-12",
+        "related_ndl_id": "0000091259",
+        "relation": "改正"
+      },
+      "provenance": {
+        "boundary": {
+          "anchor": "DB00229",
+          "paragraph": 234,
+          "text": "（死産の届出に関する規程等の一部改正に伴う経過措置）"
+        },
+        "opening": {
+          "anchor": "CA00222",
+          "paragraph": 227,
+          "text": "第三十八条　次に掲げる法令の規定中「助産婦」を「助産師」に改める。"
+        },
+        "selected_row": {
+          "anchor": "CA00223",
+          "paragraph": 228,
+          "selector": "第百三十四条第一項及び第二百十四条",
+          "text": "一　刑法（明治四十年法律第四十五号）第百三十四条第一項及び第二百十四条"
+        },
+        "sha256": "525d10ea23c885fcc971d2098ed5eb797c83ef3cd8efeefeb23fadfdaf297c80"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/577e5d7796b63e2a7d7588689c27b6fa5fda50f05be18383d13fa483d28ad95d.html",
+        "bytes": 44869,
+        "ndl_link": null,
+        "page_title": "保健婦助産婦看護婦法の一部を改正する法律",
+        "sha256": "5794062a97a8437b817c64ee247d3778c4b5ed36378b7cdbb354c2ddda9fbaa5",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15320011212153.htm"
+      },
+      "residual": {
+        "divisions": [],
+        "operands": [
+          {
+            "anchor": "CA00223",
+            "area": "main",
+            "articles": [
+              [
+                134
+              ],
+              [
+                214
+              ]
+            ],
+            "paragraph": 228,
+            "ranges": []
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              134
+            ],
+            [
+              214
+            ]
+          ],
+          "ranges": []
+        },
+        "single_insertions": []
+      }
+    },
+    {
+      "change": {
+        "instruction": {
+          "anchor": "CA00012",
+          "paragraph": 13,
+          "text": "第四条の二中「前三条」を「第二条から前条まで」に改める。"
+        },
+        "left": "",
+        "new": "第二条から前条まで",
+        "old": "前三条",
+        "right": "に規定するもののほか、この法律は、日本国外において、第二編の罪であって条約により日本国外において犯したときであっても罰すべきものとされているものを犯したすべての者に適用する。"
+      },
+      "commencement": {
+        "date": "2003-08-07",
+        "source": {
+          "anchor": "DA00015",
+          "paragraph": 16,
+          "text": "第一条　この法律は、公布の日から起算して二十日を経過した日から施行する。"
+        },
+        "xml": {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[16]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "text": "この法律は、公布の日から起算して二十日を経過した日から施行する。"
+        }
+      },
+      "comparison_supplement": {
+        "dated_label": "2003-07-18",
+        "extract": true,
+        "law_number": "平成一五年七月一八日法律第一二二号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[16]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して二十日を経過した日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[16]"
+      },
+      "law_number": "平成15年法律第122号",
+      "ndl_event": {
+        "announcement": "平成15年7月18日法律第122号",
+        "note": "平成15年7月18日法律第122号〔第一三次改正〕",
+        "promulgated": "2003-07-18",
+        "related_ndl_id": "0000095687",
+        "relation": "改正"
+      },
+      "provenance": {
+        "boundary": {
+          "anchor": "DA00013",
+          "paragraph": 14,
+          "text": "附　則"
+        },
+        "clause": [
+          "main",
+          "whole",
+          0
+        ],
+        "opening": {
+          "anchor": "CA00002",
+          "paragraph": 3,
+          "text": "刑法（明治四十年法律第四十五号）の一部を次のように改正する。"
+        },
+        "sha256": "beb4a15afcbfc788adc887ecf5306bf197442ccb0190068a4e30d8b5b03260d8"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/de8306b806126f3a2a634f625378823d4fb94fef31a60cfbc1e3defe7c14c581.html",
+        "bytes": 8753,
+        "ndl_link": null,
+        "page_title": "刑法の一部を改正する法律",
+        "sha256": "3484990669d4baa6aed7e6d52a2c053b1e1b57951e11da7f949d2f72e5d732ce",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030718122.htm"
+      },
+      "residual": {
+        "divisions": [],
+        "operands": [
+          {
+            "anchor": "CA00003",
+            "area": "main",
+            "articles": [
+              [
+                3
+              ]
+            ],
+            "paragraph": 4,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00005",
+            "area": "main",
+            "articles": [
+              [
+                3,
+                2
+              ]
+            ],
+            "paragraph": 6,
+            "ranges": []
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              3
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "ranges": []
+        },
+        "single_insertions": [
+          {
+            "article": [
+              3,
+              2
+            ],
+            "instruction": {
+              "anchor": "CA00003",
+              "paragraph": 4,
+              "text": "第三条の次に次の一条を加える。"
+            },
+            "label": "第三条の二"
+          }
+        ]
+      }
+    },
+    {
+      "change": null,
+      "commencement": null,
+      "comparison_supplement": {
+        "dated_label": "2003-08-01",
+        "extract": true,
+        "law_number": "平成一五年八月一日法律第一三八号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[17]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して九月を超えない範囲内において政令で定める日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[17]"
+      },
+      "law_number": "平成15年法律第138号",
+      "ndl_event": {
+        "announcement": "平成15年8月1日法律第138号",
+        "note": "平成15年8月1日号外　法律第138号〔仲裁法附則一三条による改正〕",
+        "promulgated": "2003-08-01",
+        "related_ndl_id": "0000095791",
+        "relation": "改正"
+      },
+      "provenance": {
+        "boundary": {
+          "anchor": "DB00355",
+          "paragraph": 367,
+          "text": "（罰則の適用に関する経過措置）"
+        },
+        "clause": [
+          "supplement",
+          "条",
+          13
+        ],
+        "identity_citation": {
+          "anchor": "CA00303",
+          "paragraph": 315,
+          "text": "２　前条の罪は、刑法（明治四十年法律第四十五号）第二条の例に従う。"
+        },
+        "opening": {
+          "anchor": "DA00353",
+          "paragraph": 365,
+          "text": "第十三条　刑法の一部を次のように改正する。"
+        },
+        "sha256": "768145539e9e61fde8c995d3a37c90de975a5bd95e66ba43ac3b591ff40f2a75"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/123fe2e681970073fcc41a47cbc6efe20b18494905941ad6d166b0d43ccf6138.html",
+        "bytes": 67909,
+        "ndl_link": null,
+        "page_title": "仲裁法",
+        "sha256": "45d6e524c6fe67f782a0f207a3de457845b9d79d0d602c3fd198c588bd3ba9f3",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030801138.htm"
+      },
+      "residual": {
+        "divisions": [],
+        "operands": [
+          {
+            "anchor": "DA00354",
+            "area": "main",
+            "articles": [
+              [
+                197
+              ],
+              [
+                197,
+                3
+              ]
+            ],
+            "paragraph": 366,
+            "ranges": [
+              [
+                [
+                  197
+                ],
+                [
+                  197,
+                  3
+                ]
+              ]
+            ]
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              197
+            ],
+            [
+              197,
+              3
+            ]
+          ],
+          "ranges": [
+            [
+              [
+                197
+              ],
+              [
+                197,
+                3
+              ]
+            ]
+          ]
+        },
+        "single_insertions": []
+      }
+    },
+    {
+      "change": null,
+      "commencement": null,
+      "comparison_supplement": {
+        "dated_label": "2004-06-18",
+        "extract": true,
+        "law_number": "平成一六年六月一八日法律第一一五号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[18]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、第一追加議定書が日本国について効力を生ずる日から施行する。"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[18]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+            "text": "ただし、附則第三条の規定は、公布の日から起算して二十日を経過した日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[18]"
+      },
+      "law_number": "平成16年法律第115号",
+      "ndl_event": {
+        "announcement": "平成16年6月18日法律第115号",
+        "note": "平成16年6月18日号外　法律第115号〔国際人道法の重大な違反行為の処罰に関する法律附則三条による改正〕",
+        "promulgated": "2004-06-18",
+        "related_ndl_id": "0000098402",
+        "relation": "改正附則への改正"
+      },
+      "provenance": {
+        "indirect": {
+          "boundary": null,
+          "clause": [
+            "supplement",
+            "条",
+            3
+          ],
+          "commencement": {
+            "date": "2004-07-08",
+            "source": {
+              "anchor": "DA00031",
+              "paragraph": 32,
+              "text": "第一条　この法律は、第一追加議定書が日本国について効力を生ずる日から施行する。ただし、附則第三条の規定は、公布の日から起算して二十日を経過した日から施行する。"
+            },
+            "xml": {
+              "path": "/Law[1]/LawBody[1]/SupplProvision[18]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+              "text": "ただし、附則第三条の規定は、公布の日から起算して二十日を経過した日から施行する。"
+            }
+          },
+          "edits": [
+            {
+              "left": "刑法第四条の二の規定並びに人質による強要行為等の処罰に関する法律第五条及び暴力行為等処罰に関する法律第一条ノ二第三項の規定（刑法第四条の二に係る部分に限る。）は、前項ただし書に規定する規定の施行の日以後に日本国について効力を生ずる",
+              "new": "条約並びに戦地にある軍隊の傷者及び病者の状態の改善に関する千九百四十九年八月十二日のジュネーヴ条約、海上にある軍隊の傷者、病者及び難船者の状態の改善に関する千九百四十九年八月十二日のジュネーヴ条約、捕虜の待遇に関する千九百四十九年八月十二日のジュネーヴ条約及び戦時における文民の保護に関する千九百四十九年八月十二日のジュネーヴ条約",
+              "old": "条約",
+              "right": "により日本国外において犯したときであつても罰すべきものとされる罪に限り適用する。"
+            }
+          ],
+          "instruction": {
+            "anchor": "DA00036",
+            "paragraph": 37,
+            "text": "附則第二項中「条約」の下に「並びに戦地にある軍隊の傷者及び病者の状態の改善に関する千九百四十九年八月十二日のジュネーヴ条約、海上にある軍隊の傷者、病者及び難船者の状態の改善に関する千九百四十九年八月十二日のジュネーヴ条約、捕虜の待遇に関する千九百四十九年八月十二日のジュネーヴ条約及び戦時における文民の保護に関する千九百四十九年八月十二日のジュネーヴ条約」を加える。"
+          },
+          "opening": {
+            "anchor": "DA00035",
+            "paragraph": 36,
+            "text": "第三条　刑法等の一部を改正する法律（昭和六十二年法律第五十二号）の一部を次のように改正する。"
+          },
+          "sha256": "9d29f67c86ffbaba04484cb1511ef0773a1acb598365778a79a3feefbff16a8c"
+        }
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/59ad2d2b63a285fc326fc67a5eaee675486a17851a451f970ce44d9d444991b0.html",
+        "bytes": 11661,
+        "ndl_link": null,
+        "page_title": "国際人道法の重大な違反行為の処罰に関する法律",
+        "sha256": "354e092b5715c164279ea7366029a6e90c0099a9da837d4d935e86f1fbbc711f",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040618115.htm"
+      },
+      "residual": {
+        "divisions": [],
+        "operands": [],
+        "scope": {
+          "articles": [],
+          "ranges": []
+        },
+        "single_insertions": []
+      }
+    },
+    {
+      "change": null,
+      "commencement": null,
+      "comparison_supplement": {
+        "dated_label": "2004-12-08",
+        "extract": true,
+        "law_number": "平成一六年一二月八日法律第一五六号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[19]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して三月を超えない範囲内において政令で定める日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[19]"
+      },
+      "law_number": "平成16年法律第156号",
+      "ndl_event": {
+        "announcement": "平成16年12月8日法律第156号",
+        "note": "平成16年12月8日号外　法律第156号〔刑法等の一部を改正する法律一条による改正〕",
+        "promulgated": "2004-12-08",
+        "related_ndl_id": "0000099700",
+        "relation": "改正"
+      },
+      "provenance": {
+        "boundary": {
+          "anchor": "CB00025",
+          "paragraph": 26,
+          "text": "（刑事訴訟法の一部改正）"
+        },
+        "clause": [
+          "main",
+          "条",
+          1
+        ],
+        "opening": {
+          "anchor": "CA00003",
+          "paragraph": 4,
+          "text": "第一条　刑法（明治四十年法律第四十五号）の一部を次のように改正する。"
+        },
+        "sha256": "cce061c94c6e7fcea608fd1e3f3f87e2bdbb232b80f41ae33060fac2956d65ba"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/3b12cc6dd9d4935ed1c5b9ec7b35e3a824666f80de6957a99b879663bdf19627.html",
+        "bytes": 17404,
+        "ndl_link": null,
+        "page_title": "刑法等の一部を改正する法律",
+        "sha256": "b87fb59e2ea1c708c5779cceea3a79478f55271e21377e2724c73aeb149248f9",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041208156.htm"
+      },
+      "residual": {
+        "divisions": [],
+        "operands": [
+          {
+            "anchor": "CA00004",
+            "area": "main",
+            "articles": [
+              [
+                3
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "paragraph": 5,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00005",
+            "area": "main",
+            "articles": [
+              [
+                12
+              ],
+              [
+                13
+              ]
+            ],
+            "paragraph": 6,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00006",
+            "area": "main",
+            "articles": [
+              [
+                14
+              ]
+            ],
+            "paragraph": 7,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00008",
+            "area": "main",
+            "articles": [
+              [
+                176
+              ]
+            ],
+            "paragraph": 9,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00009",
+            "area": "main",
+            "articles": [
+              [
+                177
+              ]
+            ],
+            "paragraph": 10,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00010",
+            "area": "main",
+            "articles": [
+              [
+                178
+              ]
+            ],
+            "paragraph": 11,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00012",
+            "area": "main",
+            "articles": [
+              [
+                178
+              ]
+            ],
+            "paragraph": 13,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00014",
+            "area": "main",
+            "articles": [
+              [
+                178,
+                2
+              ]
+            ],
+            "paragraph": 15,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00015",
+            "area": "main",
+            "articles": [
+              [
+                179
+              ]
+            ],
+            "paragraph": 16,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00016",
+            "area": "main",
+            "articles": [
+              [
+                180
+              ]
+            ],
+            "paragraph": 17,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00017",
+            "area": "main",
+            "articles": [
+              [
+                181
+              ]
+            ],
+            "paragraph": 18,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00020",
+            "area": "main",
+            "articles": [
+              [
+                199
+              ]
+            ],
+            "paragraph": 21,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00021",
+            "area": "main",
+            "articles": [
+              [
+                204
+              ]
+            ],
+            "paragraph": 22,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00022",
+            "area": "main",
+            "articles": [
+              [
+                205
+              ]
+            ],
+            "paragraph": 23,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00023",
+            "area": "main",
+            "articles": [
+              [
+                208,
+                2
+              ]
+            ],
+            "paragraph": 24,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00024",
+            "area": "main",
+            "articles": [
+              [
+                240
+              ]
+            ],
+            "paragraph": 25,
+            "ranges": []
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              3
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              12
+            ],
+            [
+              13
+            ],
+            [
+              14
+            ],
+            [
+              176
+            ],
+            [
+              177
+            ],
+            [
+              178
+            ],
+            [
+              178,
+              2
+            ],
+            [
+              179
+            ],
+            [
+              180
+            ],
+            [
+              181
+            ],
+            [
+              199
+            ],
+            [
+              204
+            ],
+            [
+              205
+            ],
+            [
+              208,
+              2
+            ],
+            [
+              240
+            ]
+          ],
+          "ranges": []
+        },
+        "single_insertions": [
+          {
+            "article": [
+              178,
+              2
+            ],
+            "instruction": {
+              "anchor": "CA00012",
+              "paragraph": 13,
+              "text": "第百七十八条の次に次の一条を加える。"
+            },
+            "label": "第百七十八条の二"
+          }
+        ]
+      }
+    },
+    {
+      "change": null,
+      "commencement": null,
+      "comparison_supplement": {
+        "dated_label": "2005-05-25",
+        "extract": true,
+        "law_number": "平成一七年五月二五日法律第五〇号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[20]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[20]"
+      },
+      "law_number": "平成17年法律第50号",
+      "ndl_event": {
+        "announcement": "平成17年5月25日法律第50号",
+        "note": "平成17年5月25日号外　法律第50号〔刑事施設及び受刑者の処遇等に関する法律附則一七条による改正〕",
+        "promulgated": "2005-05-25",
+        "related_ndl_id": "0000102180",
+        "relation": "改正"
+      },
+      "provenance": {
+        "boundary": {
+          "anchor": "DB00813",
+          "paragraph": 891,
+          "text": "（健康保険法等の一部改正）"
+        },
+        "clause": [
+          "supplement",
+          "条",
+          17
+        ],
+        "identity_citation": {
+          "anchor": "CA00291",
+          "paragraph": 333,
+          "text": "４　前二項の規定による武器の使用に際しては、刑法（明治四十年法律第四十五号）第三十六条若しくは第三十七条に該当する場合又は次の各号のいずれかに該当する場合を除いては、人に危害を加えてはならない。"
+        },
+        "opening": {
+          "anchor": "DA00805",
+          "paragraph": 883,
+          "text": "第十七条　刑法の一部を次のように改正する。"
+        },
+        "sha256": "d4d244cae09e718c8bd0ed5cb7c735365275f72e0e5888f0df2a39e2012bf4cf"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/72992f58bc03dc7eb0ed9be55c55fa5d7c7716e24254099521ecb4936f12767f.html",
+        "bytes": 167897,
+        "ndl_link": null,
+        "page_title": "刑事施設及び受刑者の処遇等に関する法律",
+        "sha256": "d6aecee4e71cede2ddc73fee75138feea5e81dccced60d430dfa5cc0a66c2672",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050525050.htm"
+      },
+      "residual": {
+        "divisions": [
+          {
+            "anchor": "DA00809",
+            "operation": "第一編第五章の章名を次のように改める。",
+            "path": [
+              [
+                0,
+                1
+              ],
+              [
+                1,
+                5
+              ]
+            ]
+          }
+        ],
+        "operands": [
+          {
+            "anchor": "DA00807",
+            "area": "main",
+            "articles": [
+              [
+                11
+              ],
+              [
+                12
+              ],
+              [
+                13
+              ]
+            ],
+            "paragraph": 885,
+            "ranges": []
+          },
+          {
+            "anchor": "DA00808",
+            "area": "main",
+            "articles": [
+              [
+                16
+              ]
+            ],
+            "paragraph": 886,
+            "ranges": []
+          },
+          {
+            "anchor": "DA00811",
+            "area": "main",
+            "articles": [
+              [
+                28
+              ]
+            ],
+            "paragraph": 889,
+            "ranges": []
+          },
+          {
+            "anchor": "DA00812",
+            "area": "main",
+            "articles": [
+              [
+                29
+              ]
+            ],
+            "paragraph": 890,
+            "ranges": []
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              11
+            ],
+            [
+              12
+            ],
+            [
+              13
+            ],
+            [
+              16
+            ],
+            [
+              28
+            ],
+            [
+              29
+            ]
+          ],
+          "ranges": []
+        },
+        "single_insertions": []
+      }
+    },
+    {
+      "change": null,
+      "commencement": null,
+      "comparison_supplement": {
+        "dated_label": "2005-06-22",
+        "extract": true,
+        "law_number": "平成一七年六月二二日法律第六六号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[21]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して二十日を経過した日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[21]"
+      },
+      "law_number": "平成17年法律第66号",
+      "ndl_event": {
+        "announcement": "平成17年6月22日法律第66号",
+        "note": "平成17年6月22日号外　法律第66号〔刑法等の一部を改正する法律一条による改正〕",
+        "promulgated": "2005-06-22",
+        "related_ndl_id": "0000102455",
+        "relation": "改正"
+      },
+      "provenance": {
+        "boundary": {
+          "anchor": "CB00023",
+          "paragraph": 24,
+          "text": "（刑事訴訟法の一部改正）"
+        },
+        "clause": [
+          "main",
+          "条",
+          1
+        ],
+        "opening": {
+          "anchor": "CA00003",
+          "paragraph": 4,
+          "text": "第一条　刑法（明治四十年法律第四十五号）の一部を次のように改正する。"
+        },
+        "sha256": "1b79fd451bf6242b8ff5b32eeeaa8330f2934e0cd14ec9c0c284b89ea40ac7dc"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/06753e08e00cc6c7f03aaba56c39146899c8a60cdf77c343df8834f21771eb2c.html",
+        "bytes": 30127,
+        "ndl_link": null,
+        "page_title": "刑法等の一部を改正する法律",
+        "sha256": "1539b8b35192925b3ca56f1a0bf88cac00096caa0ce56452118a0e618cdaa031",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050622066.htm"
+      },
+      "residual": {
+        "divisions": [
+          {
+            "anchor": "CA00007",
+            "operation": "第二編第三十三章の章名を次のように改める。",
+            "path": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                33
+              ]
+            ]
+          }
+        ],
+        "operands": [
+          {
+            "anchor": "CA00005",
+            "area": "main",
+            "articles": [
+              [
+                3
+              ],
+              [
+                3,
+                2
+              ]
+            ],
+            "paragraph": 6,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00006",
+            "area": "main",
+            "articles": [
+              [
+                220
+              ]
+            ],
+            "paragraph": 7,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00009",
+            "area": "main",
+            "articles": [
+              [
+                224
+              ]
+            ],
+            "paragraph": 10,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00010",
+            "area": "main",
+            "articles": [
+              [
+                225
+              ]
+            ],
+            "paragraph": 11,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00011",
+            "area": "main",
+            "articles": [
+              [
+                226
+              ]
+            ],
+            "paragraph": 12,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00013",
+            "area": "main",
+            "articles": [
+              [
+                226,
+                2
+              ]
+            ],
+            "paragraph": 14,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00019",
+            "area": "main",
+            "articles": [
+              [
+                226,
+                3
+              ]
+            ],
+            "paragraph": 20,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00020",
+            "area": "main",
+            "articles": [
+              [
+                227
+              ]
+            ],
+            "paragraph": 21,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00021",
+            "area": "main",
+            "articles": [
+              [
+                228
+              ]
+            ],
+            "paragraph": 22,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00022",
+            "area": "main",
+            "articles": [
+              [
+                229
+              ]
+            ],
+            "paragraph": 23,
+            "ranges": []
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              3
+            ],
+            [
+              3,
+              2
+            ],
+            [
+              220
+            ],
+            [
+              224
+            ],
+            [
+              225
+            ],
+            [
+              226
+            ],
+            [
+              226,
+              2
+            ],
+            [
+              226,
+              3
+            ],
+            [
+              227
+            ],
+            [
+              228
+            ],
+            [
+              229
+            ]
+          ],
+          "ranges": []
+        },
+        "single_insertions": []
+      }
+    },
+    {
+      "change": null,
+      "commencement": null,
+      "comparison_supplement": {
+        "dated_label": "2006-05-08",
+        "extract": true,
+        "law_number": "平成一八年五月八日法律第三六号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[22]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して二十日を経過した日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[22]"
+      },
+      "law_number": "平成18年法律第36号",
+      "ndl_event": {
+        "announcement": "平成18年5月8日法律第36号",
+        "note": "平成18年5月8日号外　法律第36号〔刑法及び刑事訴訟法の一部を改正する法律一条による改正〕",
+        "promulgated": "2006-05-08",
+        "related_ndl_id": "0000106558",
+        "relation": "改正"
+      },
+      "provenance": {
+        "boundary": {
+          "anchor": "CB00010",
+          "paragraph": 11,
+          "text": "（刑事訴訟法の一部改正）"
+        },
+        "clause": [
+          "main",
+          "条",
+          1
+        ],
+        "opening": {
+          "anchor": "CA00003",
+          "paragraph": 4,
+          "text": "第一条　刑法（明治四十年法律第四十五号）の一部を次のように改正する。"
+        },
+        "sha256": "27f750cc7d0c700fa0dc8948d3a8db0ad356eb2c1d13626f7b97400ca639ebe5"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/56d4e6709390fb0043d7d17cf1452daf31d414a462864cb7fb7f05a56c93fe71.html",
+        "bytes": 8561,
+        "ndl_link": null,
+        "page_title": "刑法及び刑事訴訟法の一部を改正する法律",
+        "sha256": "7d564ccb8ede8c54b2a1921edc24ce534458b18de3689429011d513617ea159d",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16420060508036.htm"
+      },
+      "residual": {
+        "divisions": [],
+        "operands": [
+          {
+            "anchor": "CA00004",
+            "area": "main",
+            "articles": [
+              [
+                18
+              ]
+            ],
+            "paragraph": 5,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00006",
+            "area": "main",
+            "articles": [
+              [
+                18
+              ]
+            ],
+            "paragraph": 7,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00007",
+            "area": "main",
+            "articles": [
+              [
+                95
+              ]
+            ],
+            "paragraph": 8,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00008",
+            "area": "main",
+            "articles": [
+              [
+                211
+              ]
+            ],
+            "paragraph": 9,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00009",
+            "area": "main",
+            "articles": [
+              [
+                235
+              ]
+            ],
+            "paragraph": 10,
+            "ranges": []
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              18
+            ],
+            [
+              95
+            ],
+            [
+              211
+            ],
+            [
+              235
+            ]
+          ],
+          "ranges": []
+        },
+        "single_insertions": []
+      }
+    },
+    {
+      "change": null,
+      "commencement": null,
+      "comparison_supplement": {
+        "dated_label": "2007-05-23",
+        "extract": true,
+        "law_number": "平成一九年五月二三日法律第五四号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[23]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して二十日を経過した日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[23]"
+      },
+      "law_number": "平成19年法律第54号",
+      "ndl_event": {
+        "announcement": "平成19年5月23日法律第54号",
+        "note": "平成19年5月23日法律第54号〔第一四次改正〕",
+        "promulgated": "2007-05-23",
+        "related_ndl_id": "0000110200",
+        "relation": "改正"
+      },
+      "provenance": {
+        "boundary": {
+          "anchor": "DA00006",
+          "paragraph": 7,
+          "text": "附　則"
+        },
+        "clause": [
+          "main",
+          "whole",
+          0
+        ],
+        "opening": {
+          "anchor": "CA00002",
+          "paragraph": 3,
+          "text": "刑法（明治四十年法律第四十五号）の一部を次のように改正する。"
+        },
+        "sha256": "07c9eaa0b2af5ff14452cb44ee648ae82db5990d8513dc2ae186d480f2fe2d05"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/b6caa9fdac803deb7422c628fab60e2e28669d9f952d59ee842b98286dd34840.html",
+        "bytes": 9254,
+        "ndl_link": null,
+        "page_title": "刑法の一部を改正する法律",
+        "sha256": "cc273a8090b4015e789bcec1545de5815f408f34e1a9148735fd7b57b2171561",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16620070523054.htm"
+      },
+      "residual": {
+        "divisions": [],
+        "operands": [
+          {
+            "anchor": "CA00003",
+            "area": "main",
+            "articles": [
+              [
+                208,
+                2
+              ]
+            ],
+            "paragraph": 4,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00004",
+            "area": "main",
+            "articles": [
+              [
+                211
+              ]
+            ],
+            "paragraph": 5,
+            "ranges": []
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              208,
+              2
+            ],
+            [
+              211
+            ]
+          ],
+          "ranges": []
+        },
+        "single_insertions": []
+      }
+    }
+  ],
+  "assumptions": [
+    "complete-within-pinned-ndl-and-egov-supplement-inventories",
+    "treaty-series-deposit-notice-controls-the-primary-encoded-date",
+    "online-register-retained-as-a-conflicting-input-scenario",
+    "no-individual-legal-applicability-determination"
+  ],
+  "before": {
+    "anchor": "1000000000000000000000000000000000000000000000000400200000001000000000000000000",
+    "day": "2007-08-27",
+    "source": {
+      "archive": "api/legacy-egov/311ef7edd23ddc4c2c488615a8b436ad5055c98f7a61f343a77e977f80ef168f.html",
+      "bytes": 200294,
+      "captured_utc": "2007-08-26T16:25:44+00:00",
+      "cdx_archive": "api/legacy-egov/227f8af1beab0c113d4a44fb8e35745bf05c1cf9e98b9054209c87e959b44988.json",
+      "cdx_record": {
+        "digest": "YCELAMWU4LIDDK6XUDOBKWD6D32BIORX",
+        "length": "28635",
+        "mimetype": "text/html",
+        "original": "http://law.e-gov.go.jp:80/htmldata/M40/M40HO045.html",
+        "statuscode": "200",
+        "timestamp": "20070826162544",
+        "urlkey": "jp,go,e-gov,law)/htmldata/m40/m40ho045.html"
+      },
+      "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FM40%2FM40HO045.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20060901&to=20080902",
+      "sha256": "311ef7edd23ddc4c2c488615a8b436ad5055c98f7a61f343a77e977f80ef168f",
+      "timestamp": "20070826162544",
+      "url": "https://web.archive.org/web/20070826162544id_/http://law.e-gov.go.jp:80/htmldata/M40/M40HO045.html"
+    },
+    "text": "第二条から前条までに規定するもののほか、この法律は、日本国外において、第二編の罪であって条約により日本国外において犯したときであっても罰すべきものとされているものを犯したすべての者に適用する。"
+  },
+  "catalogue": {
+    "history": {
+      "archive": "api/ndl-index/1154065884a0f90885880480515bbe67789f97e88dd811dad1a851fda71de565.json",
+      "sha256": "e7b67e05a4a72f0f5d206122f5a62e214c137af8039e72eac8a8a6180b9312af",
+      "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000009467"
+    },
+    "id": "0000009467",
+    "promulgated_in_bracket_or_undated": []
+  },
+  "citation": {
+    "address": [
+      "4_2",
+      "",
+      ""
+    ],
+    "asof": "2007-09-02",
+    "law_candidates": [
+      "140AC0000000045"
+    ],
+    "legal_applicability": "unverified",
+    "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+    "quote": "明治四十年法律第四十五号）第四条の二",
+    "revision": "117DF1000000032_20070902_419AC0000000038",
+    "source_sha256": "9a5fdc8585486e172db060fb358dcd642070cae0f1fc1f3d4bc66fe3170485e4",
+    "span": [
+      14,
+      32
+    ],
+    "status": "edition-unavailable",
+    "targets": []
+  },
+  "citation_audit": {
+    "revisions": 1,
+    "source": {
+      "amendment": "平成十九年法律第三十八号",
+      "archive": "api/historical-text/117DF1000000032_20070902_419AC0000000038.xml",
+      "date": "2007-09-02",
+      "law_number": "明治十七年太政官布告第三十二号",
+      "revision": "117DF1000000032_20070902_419AC0000000038",
+      "sha256": "9a5fdc8585486e172db060fb358dcd642070cae0f1fc1f3d4bc66fe3170485e4",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/117DF1000000032_20070902_419AC0000000038?response_format=xml"
+    },
+    "spans": 1
+  },
+  "comparison": {
+    "edition": {
+      "amendment": "平成二十八年法律第五十四号",
+      "archive": "api/historical-text/140AC0000000045_20160623_428AC0000000054.xml",
+      "date": "2016-06-23",
+      "law_number": "明治四十年法律第四十五号",
+      "revision": "140AC0000000045_20160623_428AC0000000054",
+      "sha256": "8eb3f27bc0da03583f26634234dc0b9f5941c0420e5689a4763cf872987b5149",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20160623_428AC0000000054?response_format=xml"
+    },
+    "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+    "text": "第二条から前条までに規定するもののほか、この法律は、日本国外において、第二編の罪であって条約により日本国外において犯したときであっても罰すべきものとされているものを犯したすべての者に適用する。"
+  },
+  "inputs": {
+    "captures": "37e8f5a849e13f85f2cbee9fe226d3c04d6f7b82db04f8277b8edb69e211c0e1",
+    "ndl_report": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df",
+    "review": "9db22c6aed1981248dbcbfb8e54f8624a8345ceddf5b102eee8953d2b1d37041"
+  },
+  "inventory": {
+    "later_xml_amendments": [
+      "平成13年法律第138号",
+      "平成13年法律第153号",
+      "平成13年法律第97号",
+      "平成15年法律第122号",
+      "平成15年法律第138号",
+      "平成16年法律第115号",
+      "平成16年法律第156号",
+      "平成17年法律第50号",
+      "平成17年法律第66号",
+      "平成18年法律第36号",
+      "平成19年法律第54号",
+      "平成3年法律第31号",
+      "平成7年法律第91号",
+      "昭和62年法律第52号"
+    ],
+    "ndl_amendments": [
+      "0000074010",
+      "0000077213",
+      "0000081268",
+      "0000090504",
+      "0000091208",
+      "0000091259",
+      "0000095687",
+      "0000095791",
+      "0000098402",
+      "0000099700",
+      "0000102180",
+      "0000102455",
+      "0000106558",
+      "0000110200"
+    ]
+  },
+  "law": "140AC0000000045",
+  "legal_applicability": "unverified",
+  "savings": {
+    "original": {
+      "anchor": "DA00038",
+      "paragraph": 39,
+      "text": "２　改正後の刑法第四条ノ二の規定並びに人質による強要行為等の処罰に関する法律第五条及び暴力行為等処罰に関する法律第一条ノ二第三項の規定（刑法第四条ノ二に係る部分に限る。）は、前項ただし書に規定する規定の施行の日以後に日本国について効力を生ずる条約により日本国外において犯したときであつても罰すべきものとされる罪に限り適用する。"
+    },
+    "rewrites": [
+      {
+        "boundary": {
+          "anchor": "DB00863",
+          "paragraph": 864,
+          "text": "（鉄道営業法の一部改正）"
+        },
+        "clause": [
+          "supplement",
+          "条",
+          3
+        ],
+        "commencement": {
+          "date": "1995-06-01",
+          "source": {
+            "anchor": "DA00855",
+            "paragraph": 856,
+            "text": "第一条　この法律は、公布の日から起算して二十日を経過した日から施行する。"
+          },
+          "xml": {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[12]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して二十日を経過した日から施行する。"
+          }
+        },
+        "edits": [
+          {
+            "left": "",
+            "new": "",
+            "old": "改正後の",
+            "right": "刑法第四条ノ二の規定並びに人質による強要行為等の処罰に関する法律第五条及び暴力行為等処罰に関する法律第一条ノ二第三項の規定（刑法第四条ノ二に係る部分に限る。）は、前項ただし書に規定する規定の施行の日以後に日本国について効力を生ずる条約により日本国外において犯したときであつても罰すべきものとされる罪に限り適用する。"
+          },
+          {
+            "left": "刑法",
+            "new": "第四条の二",
+            "old": "第四条ノ二",
+            "right": "の規定並びに人質による強要行為等の処罰に関する法律第五条及び暴力行為等処罰に関する法律第一条ノ二第三項の規定（刑法第四条ノ二に係る部分に限る。）は、前項ただし書に規定する規定の施行の日以後に日本国について効力を生ずる条約により日本国外において犯したときであつても罰すべきものとされる罪に限り適用する。"
+          },
+          {
+            "left": "刑法第四条の二の規定並びに人質による強要行為等の処罰に関する法律第五条及び暴力行為等処罰に関する法律第一条ノ二第三項の規定（刑法",
+            "new": "第四条の二",
+            "old": "第四条ノ二",
+            "right": "に係る部分に限る。）は、前項ただし書に規定する規定の施行の日以後に日本国について効力を生ずる条約により日本国外において犯したときであつても罰すべきものとされる罪に限り適用する。"
+          }
+        ],
+        "instruction": {
+          "anchor": "DA00862",
+          "paragraph": 863,
+          "text": "附則第二項中「改正後の」を削り、「第四条ノ二」を「第四条の二」に改める。"
+        },
+        "law_number": "平成7年法律第91号",
+        "opening": {
+          "anchor": "DA00861",
+          "paragraph": 862,
+          "text": "第三条　刑法等の一部を改正する法律（昭和六十二年法律第五十二号）の一部を次のように改正する。"
+        },
+        "sha256": "448aae406eb914516db4e431efc70d21b845c3745380cdc173b035efefb912fa"
+      },
+      {
+        "boundary": null,
+        "clause": [
+          "supplement",
+          "条",
+          3
+        ],
+        "commencement": {
+          "date": "2004-07-08",
+          "source": {
+            "anchor": "DA00031",
+            "paragraph": 32,
+            "text": "第一条　この法律は、第一追加議定書が日本国について効力を生ずる日から施行する。ただし、附則第三条の規定は、公布の日から起算して二十日を経過した日から施行する。"
+          },
+          "xml": {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[18]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+            "text": "ただし、附則第三条の規定は、公布の日から起算して二十日を経過した日から施行する。"
+          }
+        },
+        "edits": [
+          {
+            "left": "刑法第四条の二の規定並びに人質による強要行為等の処罰に関する法律第五条及び暴力行為等処罰に関する法律第一条ノ二第三項の規定（刑法第四条の二に係る部分に限る。）は、前項ただし書に規定する規定の施行の日以後に日本国について効力を生ずる",
+            "new": "条約並びに戦地にある軍隊の傷者及び病者の状態の改善に関する千九百四十九年八月十二日のジュネーヴ条約、海上にある軍隊の傷者、病者及び難船者の状態の改善に関する千九百四十九年八月十二日のジュネーヴ条約、捕虜の待遇に関する千九百四十九年八月十二日のジュネーヴ条約及び戦時における文民の保護に関する千九百四十九年八月十二日のジュネーヴ条約",
+            "old": "条約",
+            "right": "により日本国外において犯したときであつても罰すべきものとされる罪に限り適用する。"
+          }
+        ],
+        "instruction": {
+          "anchor": "DA00036",
+          "paragraph": 37,
+          "text": "附則第二項中「条約」の下に「並びに戦地にある軍隊の傷者及び病者の状態の改善に関する千九百四十九年八月十二日のジュネーヴ条約、海上にある軍隊の傷者、病者及び難船者の状態の改善に関する千九百四十九年八月十二日のジュネーヴ条約、捕虜の待遇に関する千九百四十九年八月十二日のジュネーヴ条約及び戦時における文民の保護に関する千九百四十九年八月十二日のジュネーヴ条約」を加える。"
+        },
+        "law_number": "平成16年法律第115号",
+        "opening": {
+          "anchor": "DA00035",
+          "paragraph": 36,
+          "text": "第三条　刑法等の一部を改正する法律（昭和六十二年法律第五十二号）の一部を次のように改正する。"
+        },
+        "sha256": "9d29f67c86ffbaba04484cb1511ef0773a1acb598365778a79a3feefbff16a8c"
+      }
+    ],
+    "text": "刑法第四条の二の規定並びに人質による強要行為等の処罰に関する法律第五条及び暴力行為等処罰に関する法律第一条ノ二第三項の規定（刑法第四条の二に係る部分に限る。）は、前項ただし書に規定する規定の施行の日以後に日本国について効力を生ずる条約並びに戦地にある軍隊の傷者及び病者の状態の改善に関する千九百四十九年八月十二日のジュネーヴ条約、海上にある軍隊の傷者、病者及び難船者の状態の改善に関する千九百四十九年八月十二日のジュネーヴ条約、捕虜の待遇に関する千九百四十九年八月十二日のジュネーヴ条約及び戦時における文民の保護に関する千九百四十九年八月十二日のジュネーヴ条約により日本国外において犯したときであつても罰すべきものとされる罪に限り適用する。",
+    "xml_path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+    "xml_text": "刑法第四条の二の規定並びに人質による強要行為等の処罰に関する法律第五条及び暴力行為等処罰に関する法律第一条ノ二第三項の規定（刑法第四条の二に係る部分に限る。）は、前項ただし書に規定する規定の施行の日以後に日本国について効力を生ずる条約並びに戦地にある軍隊の傷者及び病者の状態の改善に関する千九百四十九年八月十二日のジュネーヴ条約、海上にある軍隊の傷者、病者及び難船者の状態の改善に関する千九百四十九年八月十二日のジュネーヴ条約、捕虜の待遇に関する千九百四十九年八月十二日のジュネーヴ条約及び戦時における文民の保護に関する千九百四十九年八月十二日のジュネーヴ条約により日本国外において犯したときであつても罰すべきものとされる罪に限り適用する。"
+  },
+  "status": "whole-article-reconstructed-from-treaty-linked-enactments",
+  "text": "第二条から前条までに規定するもののほか、この法律は、日本国外において、第二編の罪であって条約により日本国外において犯したときであっても罰すべきものとされているものを犯したすべての者に適用する。",
+  "treaty_commencement": {
+    "date": "1987-07-08",
+    "disagreements": 1,
+    "register_alternative": "1987-06-08",
+    "source": {
+      "anchor": "DA00036",
+      "paragraph": 37,
+      "text": "１　この法律は、公布の日から起算して二十日を経過した日から施行する。ただし、第一条中刑法第四条の次に一条を加える改正規定、第二条及び第三条の規定並びに次項の規定及び附則第四項中新東京国際空港の安全確保に関する緊急措置法（昭和五十三年法律第四十二号）第二条第一項第十一号の改正規定は、国際的に保護される者（外交官を含む。）に対する犯罪の防止及び処罰に関する条約又は人質をとる行為に関する国際条約が日本国について効力を生ずる日から施行する。"
+    },
+    "witnesses": [
+      {
+        "effect_disagrees": true,
+        "law_number": "昭和62年条約第3号",
+        "ndl": {
+          "domestic_publication_date": "1987-06-18",
+          "id": "0000074082",
+          "sources": {
+            "detail": {
+              "archive": "api/ndl-index/f633a6a7a4754f28446afb7672e26dd2912e0058bc403b17c28ffc6324dea31a.json",
+              "sha256": "d058fda4161f4a3be54b392b98419231e01234522124c95b8e529451cf25246d",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000074082"
+            },
+            "history": {
+              "archive": "api/ndl-index/96cacbdcc2574e36d8a587652919f96351d4fc34b6a86880191e7037c8ca4344.json",
+              "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000074082"
+            },
+            "links": {
+              "archive": "api/ndl-index/4f07e8339db6eff50abca5fb969e6f65ed17a9d28f8fa0d45d139b5c89fc1c79.json",
+              "sha256": "a829fc0fe3e5aaeed25349d3a30f8301d5dbb0f81867a83307a6cd24729b1c83",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000074082"
+            }
+          }
+        },
+        "register": {
+          "archive": "un-treaty-series/c2475b4c81fdd2634cca0b26b7b839dff302e7c08488cbcf129aeefffac12c03.html",
+          "columns": [
+            "Participant",
+            "Action",
+            "Date of Notification/Deposit",
+            "Date of Effect"
+          ],
+          "deposit": "1987-06-08",
+          "effect": "1987-06-08",
+          "projection_sha256": "905fdaaa95c300558de3a67190f4209082dfbfc2e2490881fdc7f6229302b94f",
+          "row": [
+            "Japan",
+            "Accession",
+            "08/06/1987",
+            "08/06/1987"
+          ],
+          "title": "Convention on the Prevention and Punishment of Crimes against Internationally Protected Persons, including Diplomatic Agents",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280036d1a&clang=_en"
+        },
+        "series": {
+          "archive": "un-treaty-series/ae870c063de8329392ebaba85fcc45a9e91eb2edafd64e69057ece944c2d5a7d.pdf",
+          "deposit": "1987-06-08",
+          "effect": "1987-07-08",
+          "excerpt": [
+            "ACCESSION ADHÉSION",
+            "Instrument deposited on: Instrument déposé le :",
+            "8 June 1987 8 juin 1987",
+            "JAPAN JAPON",
+            "(With effect from 8 July 1987.) (Avec effet au 8 juillet 1987.)"
+          ],
+          "french_date_labels": [
+            "8 juin 1987",
+            "8 juillet 1987"
+          ],
+          "printed_page": 341,
+          "registration": 15410,
+          "sha256": "fd9b07d1763932b0a53b16bf63355094a055676a66ea4bebac9ad7474bf20937",
+          "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201463/volume-1463-A-15410-English_French.pdf",
+          "volume": 1463
+        },
+        "title": "国際的に保護される者（外交官を含む。）に対する犯罪の防止及び処罰に関する条約"
+      },
+      {
+        "effect_disagrees": false,
+        "law_number": "昭和62年条約第4号",
+        "ndl": {
+          "domestic_publication_date": "1987-06-18",
+          "id": "0000074084",
+          "sources": {
+            "detail": {
+              "archive": "api/ndl-index/628235b737114ceba394846d17f0c320e3b7d2cfeeac2c2a6f4dde2497fad387.json",
+              "sha256": "89ae7ba73eb4d3b428b56466c02aaa0248cad794e73740154b9be3b3d88a2ed1",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000074084"
+            },
+            "history": {
+              "archive": "api/ndl-index/229a6ee13aece4d2cee250436f7093211a6945c32cde99fcf9d682c0e5780d00.json",
+              "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000074084"
+            },
+            "links": {
+              "archive": "api/ndl-index/83026b18abc08adf9e17f5edf3dc805ab9b54fdd953b0b9ec62a4b014302f9f7.json",
+              "sha256": "d1d23cd82a0a1bb1849cd5a50c284f3947a68536918ad8d4203b89c2938244c8",
+              "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000074084"
+            }
+          }
+        },
+        "register": {
+          "archive": "un-treaty-series/6406c85b8d05ce87f532ad49bdf224e0df45bd54c7e9766fb0a3107baf9cceab.html",
+          "columns": [
+            "Participant",
+            "Action",
+            "Date of Notification/Deposit",
+            "Date of Effect"
+          ],
+          "deposit": "1987-06-08",
+          "effect": "1987-07-08",
+          "projection_sha256": "53354950385c3eb16570fc32c60a30a0c4fdf8ca60b8241d708beb8417249927",
+          "row": [
+            "Japan",
+            "Ratification",
+            "08/06/1987",
+            "08/07/1987"
+          ],
+          "title": "International Convention against the Taking of Hostages",
+          "url": "https://treaties.un.org/Pages/showDetails.aspx?objid=0800000280056c38&clang=_en"
+        },
+        "series": {
+          "archive": "un-treaty-series/a7da2e7686a487b7b76088719f98337e6c0512640cc045b739ab05f8dc75ed7b.pdf",
+          "deposit": "1987-06-08",
+          "effect": "1987-07-08",
+          "excerpt": [
+            "RATIFICATION RATIFICATION",
+            "Instrument deposited on: Instrument déposé le :",
+            "8 June 1987 8 juin 1987",
+            "JAPAN JAPON",
+            "(With effect from 8 July 1987.) (Avec effet au 8 juillet.)"
+          ],
+          "french_date_labels": [
+            "8 juin 1987",
+            "8 juillet"
+          ],
+          "printed_page": 345,
+          "registration": 21931,
+          "sha256": "f4d9a001a4cbfd25a1ba7ecffe5f59bce9ed256b99aeada2ca9e574f7dc7ba6a",
+          "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201463/volume-1463-A-21931-English_French.pdf",
+          "volume": 1463
+        },
+        "title": "人質をとる行為に関する国際条約"
+      }
+    ],
+    "xml": [
+      {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "text": "この法律は、公布の日から起算して二十日を経過した日から施行する。"
+      },
+      {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+        "text": "ただし、第一条中刑法第四条の次に一条を加える改正規定、第二条及び第三条の規定並びに次項の規定及び附則第四項中新東京国際空港の安全確保に関する緊急措置法（昭和五十三年法律第四十二号）第二条第一項第十一号の改正規定は、国際的に保護される者（外交官を含む。）に対する犯罪の防止及び処罰に関する条約又は人質をとる行為に関する国際条約が日本国について効力を生ずる日から施行する。"
+      }
+    ]
+  }
+}

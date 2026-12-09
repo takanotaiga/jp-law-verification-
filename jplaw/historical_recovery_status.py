@@ -22,6 +22,7 @@ RECOVERIES = {
     "civil-modernization-replay": "whole-article-reconstructed-from-reviewed-replacement",
     "civil-preservation-html-replay": "whole-article-reconstructed-from-dated-legacy-bracket",
     "administrative-organization-html-stability": "whole-article-stable-under-reviewed-legacy-bracket",
+    "penal-provision-replay": "whole-article-reconstructed-from-treaty-linked-enactments",
 }
 LOCAL_ARCHIVE = "local-government-history.json"
 LOCAL_TRANSITIONS = "local-government-transition.json"
@@ -124,7 +125,8 @@ def reconcile(directory):
             raise ValueError("Unmatched or duplicated legacy e-Gov citation comparison")
         targets[key] = record
     legacy_recoveries = {RECOVERIES[name] for name in ("civil-preservation-html-replay",
-                                                     "administrative-organization-html-stability")}
+                                                     "administrative-organization-html-stability",
+                                                     "penal-provision-replay")}
     eligible = {key for key, row in references.items() if row["law"][3:5] == "AC" and row["law"] != LOCAL_GOVERNMENT
                 and row["text_status"] in {"unverified", *legacy_recoveries}}
     if targets.keys() != eligible:
