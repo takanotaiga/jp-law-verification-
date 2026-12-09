@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter
 from hashlib import sha256
+from html import unescape
 import json
 from pathlib import Path
 import re
@@ -9,8 +10,9 @@ from tempfile import TemporaryDirectory
 import xml.etree.ElementTree as ET
 
 from .amendment_calendar import date_key
+from .amendment_inventory import LEGAL_DATE
 from .article_text_history import ARTICLE, LABEL, address, load_publication, paragraph
-from .cite import NUM, number
+from .cite import NUM, normalized_law_number, number
 from .dated_enactment import date_witness, xml_record
 from .dependency_scope import candidate_scope, qualified_opening, reaches, take_quote, text_outside
 from .early_commencement import LIST_INTRO, NUMBER, day_window, outer_text
@@ -18,7 +20,7 @@ from .enactments import HOUSE_SITE, cohort
 from .local_government_definition import note_clauses
 from .ndl_history import announcement_date, law_number_key, lookup
 from .prove import check, lean_list
-from .source import json_bytes, write_atomic
+from .source import fetch, json_bytes, write_atomic
 
 
 NAMESPACE = "JPVerify.SharedLegacyCommencementCertificates"
@@ -29,6 +31,7 @@ SELECTORS = re.compile(
 QUALIFIED = re.compile(r"^(.+?)（([^（）]+)）(.+)$")
 MAIN_OPERAND = re.compile(rf"第({NUM})条")
 HEAD = re.compile(r"（[^（）]+）")
+FSA_NOTICE = re.compile(r"https://www\.fsa\.go\.jp/news/\d{2}/syouken/\d{8}-\d+\.html")
 DIRECT = re.compile(rf"第({NUM})条　([^　]+)の一部を次のように改正する。")
 
 
@@ -160,6 +163,10 @@ def publication(root, number_, spec, *, offline):
         if baseline is not None and not baseline[0] <= observed["date"] <= baseline[1]:
             raise ValueError("XML date evidence contradicts the enacted commencement bound")
         dates[key] = {**observed, "corroborating_scope": verify_date_scope(document, calendar, witness, observed, key)}
+    for key, notice in spec.get("regulator_dates", {}).items():
+        if key in dates:
+            raise ValueError("Duplicate authorities for an already dated phase")
+        dates[key] = regulator_phase_date(root, number_, record, phases[key], notice, offline=offline)
     linked, parent = {}, {}
     if inline:
         parent = parent_commencement(root, document, inline[0], spec["parent"], offline=offline)
@@ -184,6 +191,41 @@ def publication(root, number_, spec, *, offline):
                   "house": target_source, "schedule": target_rows, "schedule_boundary": target_boundary,
                   "phase": target_phases["3"], "date_evidence": {**target_date, "corroborating_scope": target_scope}}
     return {**calendar, "date_evidence": dates, "parent": parent, "linked": linked}, document
+
+
+def regulator_phase_date(root, number_, record, phase, spec, *, offline):
+    """Read a regulator notice that gives the date and restates the statutory deadline."""
+    url = spec["url"]
+    if not FSA_NOTICE.fullmatch(url):
+        raise ValueError("Unexpected financial regulator notice URL")
+    path = root / "fsa" / (sha256(url.encode()).hexdigest() + ".html")
+    statement = re.compile(
+        rf"{re.escape(record['title'])}（([^（）]+)）の一部の施行日は、"
+        rf"「公布の日（({LEGAL_DATE})）([^「」]+)」とされており、具体的には、"
+        rf"({LEGAL_DATE})（[月火水木金土日]）です。[^<>]*"
+    )
+
+    def inspect(candidate):
+        raw = candidate.read_bytes()
+        if sha256(raw).hexdigest() != spec["sha256"]:
+            raise ValueError("Financial Services Agency notice hash differs")
+        paragraphs = [unescape(text) for text in re.findall(r"<p[^>]*>([^<>]*)</p>", raw.decode("utf-8"))]
+        matches = [(text, match) for text in paragraphs if (match := statement.fullmatch(text))]
+        (text, matched), = matches
+        date = announcement_date(matched[4])
+        bound, end = phase["window"]
+        if (law_number_key(matched[1]) != number_ or announcement_date(matched[2]) != record["promulgated"]
+                or normalized_law_number("公布の日" + matched[3]) != normalized_law_number(phase["term"])
+                or not date or not bound <= date <= end):
+            raise ValueError("Regulator notice differs from the enacted commencement selector")
+        return {"kind": "FSA-announced-phase-date", "date": date, "url": url, "sha256": spec["sha256"],
+                "archive": str(path.relative_to(root)), "source_paragraph": text, "statutory_bound": phase["window"]}
+
+    if not path.exists():
+        if offline:
+            raise ValueError("Missing pinned Financial Services Agency notice")
+        fetch(url, path, inspect)
+    return inspect(path)
 
 
 def parent_commencement(root, document, opening, spec, *, offline):

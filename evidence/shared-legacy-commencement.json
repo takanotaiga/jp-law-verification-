@@ -731,8 +731,8 @@
               "phase": "2",
               "selector_articles": null,
               "window": [
-                "2014-05-30",
-                "2014-11-30"
+                "2014-11-29",
+                "2014-11-29"
               ]
             },
             {
@@ -1996,8 +1996,8 @@
               "phase": "2",
               "selector_articles": null,
               "window": [
-                "2014-05-30",
-                "2014-11-30"
+                "2014-11-29",
+                "2014-11-29"
               ]
             },
             {
@@ -2723,15 +2723,15 @@
             {
               "article_in_selector": null,
               "capture_day_status": [
-                "unresolved",
+                "pending",
                 "commenced"
               ],
               "citation_day_status": "commenced",
               "phase": "2",
               "selector_articles": null,
               "window": [
-                "2014-05-30",
-                "2014-11-30"
+                "2014-11-29",
+                "2014-11-29"
               ]
             },
             {
@@ -4079,8 +4079,8 @@
               "phase": "2",
               "selector_articles": null,
               "window": [
-                "2014-05-30",
-                "2014-11-30"
+                "2014-11-29",
+                "2014-11-29"
               ]
             },
             {
@@ -5581,8 +5581,8 @@
               "phase": "2",
               "selector_articles": null,
               "window": [
-                "2014-05-30",
-                "2014-11-30"
+                "2014-11-29",
+                "2014-11-29"
               ]
             },
             {
@@ -6331,8 +6331,8 @@
               "phase": "2",
               "selector_articles": null,
               "window": [
-                "2014-05-30",
-                "2014-11-30"
+                "2014-11-29",
+                "2014-11-29"
               ]
             },
             {
@@ -8413,8 +8413,8 @@
               "phase": "2",
               "selector_articles": null,
               "window": [
-                "2014-05-30",
-                "2014-11-30"
+                "2014-11-29",
+                "2014-11-29"
               ]
             },
             {
@@ -9092,8 +9092,8 @@
               "phase": "2",
               "selector_articles": null,
               "window": [
-                "2014-05-30",
-                "2014-11-30"
+                "2014-11-29",
+                "2014-11-29"
               ]
             },
             {
@@ -9407,7 +9407,7 @@
   "inputs": {
     "captures": "37e8f5a849e13f85f2cbee9fe226d3c04d6f7b82db04f8277b8edb69e211c0e1",
     "ndl_report": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df",
-    "review": "7471c1832138d467af6ddd89e3e7d7bec6710274ec15f900df679e60151351a5"
+    "review": "72f4a8366b3f04d7d8bf7c246bb3491f348cc6cdd4fa6fb5add4b58460be8200"
   },
   "limitations": [
     "projected-article-scope-includes-incidental-article-addresses",
@@ -9650,6 +9650,18 @@
     },
     "平成26年法律第44号": {
       "date_evidence": {
+        "2": {
+          "archive": "fsa/63c312397d37a766295269e31d3e5abde8048471c323161a8c3719b3bf1ef6a6.html",
+          "date": "2014-11-29",
+          "kind": "FSA-announced-phase-date",
+          "sha256": "9e0cd320fc7fa2ce88e0eae85f25e3dc05f0528338d2908234bcd2d34655e118",
+          "source_paragraph": "金融商品取引法等の一部を改正する法律（平成26年法律第44号）の一部の施行日は、「公布の日（平成26年５月30日）から起算して６月を超えない範囲内において政令で定める日」とされており、具体的には、平成26年11月29日（土）です。（当該施行日を定める政令は、本日閣議決定されており、平成26年11月27日（木）に公布される予定です。）",
+          "statutory_bound": [
+            "2014-05-30",
+            "2014-11-30"
+          ],
+          "url": "https://www.fsa.go.jp/news/26/syouken/20141121-2.html"
+        },
         "general": {
           "amendment": "平成二十六年法律第四十四号",
           "archive": "api/historical-text/410AC0000000108_20150529_426AC0000000044.xml",

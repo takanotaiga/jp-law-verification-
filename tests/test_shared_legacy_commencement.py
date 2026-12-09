@@ -5,6 +5,7 @@ import os
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
+from unittest.mock import patch
 
 from jplaw.legacy_stable_article import NAMESPACE as STABLE_NAMESPACE, evaluate as stable, generate as stable_proof
 from jplaw.prove import check
@@ -55,6 +56,10 @@ class SharedLegacyCommencementTests(unittest.TestCase):
         self.assertEqual(report["counts"]["printed_after_reviewed_clauses_commenced"], 4)
         self.assertTrue(all(row["citation_date_text"] == row["legal_applicability"] == "unverified"
                             for row in report["comparisons"]))
+        financial = report["publications"]["平成26年法律第44号"]
+        self.assertEqual(financial["phases"]["2"]["window"], ["2014-05-30", "2014-11-30"])
+        self.assertEqual(financial["date_evidence"]["2"]["date"], "2014-11-29")
+        self.assertIn("平成26年法律第44号", financial["date_evidence"]["2"]["source_paragraph"])
         link = report["publications"]["平成26年法律第91号"]
         self.assertEqual(link["parent"]["law_number"], "平成26年法律第90号")
         self.assertEqual(link["linked"]["law_number"], "平成25年法律第45号")
@@ -123,6 +128,32 @@ class OfficialSharedLegacyCommencementTests(unittest.TestCase):
                 actual = evaluation(Path("data"), ndl, captures, read(RESEARCH, recipe), offline=True)
                 self.assertEqual(json_bytes(actual),
                                  json_bytes({k: v for k, v in read(EVIDENCE, report).items() if k != "inputs"}))
+
+    def test_regulator_notice_must_match_enacted_term_within_bound(self):
+        from jplaw.shared_legacy_commencement import regulator_phase_date
+
+        report = read(EVIDENCE, SHARED)["publications"]["平成26年法律第44号"]
+        recipe = read(RESEARCH, SHARED)["amendments"]["平成26年法律第44号"]["regulator_dates"]["2"]
+        source = report["date_evidence"]["2"]
+        raw = (Path("data") / source["archive"]).read_bytes()
+        record = {"title": "金融商品取引法等の一部を改正する法律", "promulgated": "2014-05-30"}
+        for old, new in (("具体的には、平成26年11月29日（土）", "具体的には、平成26年12月1日（月）"),
+                         ("６月を超えない範囲", "７月を超えない範囲")):
+            with self.subTest(old=old), TemporaryDirectory() as directory:
+                root = Path(directory)
+                altered = raw.replace(old.encode(), new.encode())
+                self.assertNotEqual(raw, altered)
+
+                def substitute(url, path, inspect):
+                    path.parent.mkdir(parents=True)
+                    path.write_bytes(altered)
+                    inspect(path)
+
+                notice = {**recipe, "sha256": sha256(altered).hexdigest()}
+                with patch("jplaw.shared_legacy_commencement.fetch", substitute):
+                    with self.assertRaisesRegex(ValueError, "differs from the enacted commencement selector"):
+                        regulator_phase_date(root, report["number"], record, report["phases"]["2"], notice,
+                                             offline=False)
 
     def test_reject_broken_house_provenance_and_a_new_printed_pendency(self):
         ndl, captures = (read(EVIDENCE, key) for key in (NDL, CAPTURES))
