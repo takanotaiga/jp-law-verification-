@@ -135,7 +135,7 @@ make history-backlog-audit
 
 追加取得分と別途取得した時点指定の候補を使い、当初未保存だった9,242組を再照合した。9,234組で参照先が存在し、8組では対象条項が見つからなかった。8,856引用で初めて少なくとも1版の参照先を確認した。合計の本文未保存は4,285組。最初の256版の5,345組をLeanで一括検査するとスタック上限に達した。この5,345組を11ファイルに分け、続く3,889組を8ファイルに分けた。全9,234組がtrust 0で公理依存ゼロだった。証明が確認するのは記録した候補版での条項の存在である。 [全体の再照合集計](evidence/history-source-priority-target-summary.json) · [対象条項が見つからなかった8組](evidence/history-source-priority-nonpresent.json) · [最初の証明台帳](evidence/history-source-256-target-certificates.json) · [後続の証明台帳](evidence/history-source-512-target-certificates.json)
 
-`make check` は履歴参照の公開証明60ファイルに収めた26,921件をLeanで再検査する。履歴データベースなしでも証明ファイルのハッシュ、各台帳内での証明識別子の重複と欠落、述語のソースハッシュ、公理依存を検査できる。 `make history-source-priority-audit` と `make history-source-third-priority-audit` は原XMLを使って引用と対象条項を再照合し、証明ファイルを同じ内容に生成できることを検査する。 [公開証明の検査](jplaw/history_retained_proof.py) · [実行コマンド](Makefile)
+`make check` は履歴参照の公開証明62ファイルに収めた27,858件をLeanで再検査する。履歴データベースなしでも証明ファイルのハッシュ、各台帳内での証明識別子の重複と欠落、述語のソースハッシュ、公理依存を検査できる。 `make history-source-priority-audit` と `make history-source-third-priority-audit` は原XMLを使って引用と対象条項を再照合し、証明ファイルを同じ内容に生成できることを検査する。 [公開証明の検査](jplaw/history_retained_proof.py) · [実行コマンド](Makefile)
 
 対象条項が見つからなかった8組のうち5組は、社会保険労務士法から障害者雇用促進法第74条の7第1項を参照する。2016年4月1日付の対象3版のうち1版に条がなく、残り2版には同文がある。公布した平成25年法律第46号は、引用の追加と対象条項の新設をともに2016年4月1日施行と定める。e-Govは2016年の時点指定照会を受け付けず、2017年5月31日の照会では対象のある版を返した。Leanの構造命題11件を公理依存ゼロで検査した。 [版選定と公布資料](evidence/employment-mediation-history.json) · [証明](evidence/employment-mediation-history-certificates.json)
 
@@ -183,9 +183,17 @@ make history-backlog-audit
 
 本則のアドレスを確認できなかった87組・17版で、附則の同番号も原XMLから再検査した。5組に生存する附則アドレスがあり、4組は国税通則法第157条第1項と同番号の平成19年改正附則だった。この4組では時点指定の別版に本則第157条第1項があることを確認済みで、附則の同番号だけを使うと誤って結び付く。残る1組は当せん金付証票法から地方財政法第32条への引用で、2017年の候補版の原始附則に条項がある。両XML解析のパスが一致した候補を提示し、同番号の改正附則や隠れた条項を使って確定しないことを変異テストで検査した。 [87組と附則候補5組](evidence/history-source-expanded-supplement-alternatives.json) · [国税通則法の時点指定](evidence/history-source-new-address-adjudication.json)
 
+当せん金付証票法第4条第1項と地方財政法第32条は、1948年公布文、2017年前後と後年の時点指定6組、委任省令2版で相互に対応した。地方財政法の現行版には改正附則にも第32条があり、原始附則の所属を確認して照合した。「緊急に推進」する公共事業などの条文上の条件を確認した。個別の市指定・事業・年度区分や発売許可への適用は未判定。 [原始附則と相互参照](evidence/lottery-finance-supplement-reference.json)
+
+続く512候補のうち511版は独立XML監査を通り、1版は再試行でもHTTP 404だった。937組で本則の参照先を確認し、公理依存ゼロのLean証明2ファイルを保存した。候補37,513組のうち対象条項ありは36,160組、本文未保存は1,264組となった。全履歴台帳で未保存は36,999版だった。 [再照合結果](evidence/history-source-new-revisions-fifth-priority-target-summary.json) · [証明台帳](evidence/history-source-new-revisions-fifth-priority-target-certificates.json) · [全履歴台帳](evidence/history-coverage-after-fifth-expanded-priority.json)
+
+新たに本則で参照先がなかった2組では、租税特別措置法第80条の3第1項が医療・介護総合確保促進法の改番後の番号を掲げていた。税改正法附則第76条第3項は、2021年5月28日から9月30日までは「第12条の2第1項」を「第11条の2第1項」に、関係する第12条の6も第11条の6に読み替える。当時のXMLと公布文で両方の読替を確認した。10月1日の改番を複数のXML版で確認し、施行期日政令の本文と個別の認定・税率への適用は未検証。拡張調査の候補で本則を確認できなかった89組を、引用元の文字範囲と候補版のハッシュで各根拠資料に結び付けた。 [公布文と時点別本文](evidence/medical-reorg-tax-temporal-addresses.json) · [89組の照合台帳](evidence/history-source-expanded-nonpresent-review.json)
+
 日本法令索引で、拡張調査の法令を特定できなかった668件と該当日までの版がなかった265件を照合した。146の法令番号に対応する933件のうち931件で書誌を特定した。e-Govで法令を特定できなかった668件は119版の原XMLから再照合した。238件には引用直後に「の規定による改正前の」などの時点を指定する表現があり、241件には書誌の題名直前に「旧」「廃止前の」があった。残る189件では認識対象の表現がなかった。書誌と文言の照合後も、引用時点の条文本文と個別の法的適用には確認が必要となる。`make history-source-expanded-ndl-context-audit` で照合を再現できる。 [933件の集計と668件の原文照合](evidence/history-source-expanded-unavailable-context.json)
 
 書誌検索で法令番号が一致しなかった2件は、船舶構造規則第41条第1項の同一引用だった。同項は「限定近海船」を定義する船舶救命設備規則第1条の2第7項を引用し、公布番号の年を「昭和三十八年」と記載する。対象の原XML、日本法令索引、満載喫水線規則の同じ条項への引用はいずれも「昭和四十年」で一致した。取得可能な2014年から2025年の船舶構造規則4版で同じ不一致があり、第42条もこの定義を引き継ぐ。引用箇所の文字列と年の不一致をLeanで検査した。官報原文での初出と法的効果は未検証。 [4版・公布番号・定義](evidence/history-ship-citation-year.json) · [Lean証明](evidence/history-ship-citation-year-certificates.json)
+
+2014年7月1日の官報号外第147号38–39頁を保存資料のダイジェストと照合した。国土交通省令第62号の附則第7条は船舶構造規則第55条だけを改めている。2014年以前の関連14日付について公開保存索引を調べ、刊行本文の該当箇所には到達できなかった。第41条の年号がいつ現在の表記になったかは未確定。 [官報の改文と保存資料](evidence/history-ship-gazette-scope.json)
 
 拡張調査の項番号省略2,453引用を、767版の原XMLで照合した。時点指定を使える1,430組すべての本文を取得し、時点指定の範囲外を含めて666版を調べた。2,422件はXMLの号、9件は表の行で確認し、対象日が既知の版一覧より前の22件を保留した。照合した2,431件すべてで原XMLから証明を生成し、Lean trust 0で公理依存ゼロを確認した。APIの時点指定範囲より前の44引用には、未保存だった候補10版の版ID指定取得が必要だった。全10版の独立XML監査で差異がなく、その時点で全履歴台帳の未保存数は39,044版だった。`make history-source-new-unqualified-audit` は原文の照合とLean証明を再生する。 [拡張2,453件の結果](evidence/history-source-new-unqualified-census-summary.json) · [証明台帳](evidence/history-source-new-unqualified-certificates.json) · [追加取得の独立XML監査](evidence/history-source-new-unqualified-pre-api-xml-audit.json) · [履歴台帳](evidence/history-coverage-after-new-unqualified-pre-api.json)
 

@@ -1,0 +1,373 @@
+{
+  "access": {
+    "archival_service": "https://search.npb.go.jp/kanpou/",
+    "observed_login": "https://search.npb.go.jp/kanpou/auth/login/LoginStartUp.form",
+    "source_law_index": "https://hourei.ndl.go.jp/simple/detail?lawId=0000084012",
+    "subscription_terms": "https://search.npb.go.jp/pdf/202503riyokiyaku.pdf",
+    "terms_sha256": "cceb151bcb9dca11b9325c41baaff2e0bc70367fe30cb1081d1c24e112eb9458"
+  },
+  "consolidated_comparison": {
+    "article_55": {
+      "address": [
+        "1"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[1]/Article[3]/Paragraph[1]",
+      "sentences": [
+        "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[1]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+      ],
+      "text": "前二条の規定にかかわらず、船内の告示で定める区域であって固定式加圧水噴霧装置（船舶消防設備規則（昭和四十年運輸省令第三十七号）第五条第五号の固定式加圧水噴霧装置をいう。第五十九条において同じ。）その他の大量の水を噴射する固定式消火装置が設けられているものには、大量の水を速やかに直接船外に排出するための排水管を設けなければならない。"
+    },
+    "source": {
+      "amendment": "平成二十六年国土交通省令第六十二号",
+      "archive": "api/historical-text/410M50000800016_20140701_426M60000800062.xml",
+      "date": "2014-07-01",
+      "law_number": "平成十年運輸省令第十六号",
+      "revision": "410M50000800016_20140701_426M60000800062",
+      "sha256": "2a39ddd72d037a88b686f56f400133285366cf011a5bdd5d3d81e83d8fe7f4ee",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/410M50000800016_20140701_426M60000800062?response_format=xml"
+    }
+  },
+  "earlier_archive_search": {
+    "2014_relation": {
+      "announcement_disp": "平成26年7月1日国土交通省令第62号",
+      "disp_uri": null,
+      "law_nm": null,
+      "law_nm_use_div_cd": null,
+      "recognize_aspect": "改正",
+      "recognize_sentence": "平成26年7月1日号外　国土交通省令第62号〔船舶消防設備規則等の一部を改正する省令附則七条による改正〕",
+      "revice_law_id": "0000133018",
+      "target_revise_div_cd": "0",
+      "target_revise_div_nm": "改正無し"
+    },
+    "earlier_dates": [
+      {
+        "archive_observation": {
+          "archive": "ship-gazette/19970917.search.json",
+          "media_types": {},
+          "rows": 0,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F19970917%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=800"
+        },
+        "candidates": [
+          {
+            "relation": "平成9年9月17日運輸省令第62号〔船舶安全法施行規則等の一部を改正する省令五条による改正・註この一部改正規定は、平成一〇年六月三〇日号外運輸省令四四号八条により一部改正された〕",
+            "source": ""
+          }
+        ],
+        "date": "1997-09-17"
+      },
+      {
+        "archive_observation": {
+          "archive": "ship-gazette/19980331.search.json",
+          "media_types": {},
+          "rows": 0,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F19980331%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=800"
+        },
+        "candidates": [
+          {
+            "relation": "promulgation",
+            "source": "0000084012"
+          }
+        ],
+        "date": "1998-03-31"
+      },
+      {
+        "archive_observation": {
+          "archive": "ship-gazette/19980630.search.json",
+          "media_types": {},
+          "rows": 0,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F19980630%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=800"
+        },
+        "candidates": [
+          {
+            "relation": "平成10年6月30日号外　運輸省令第44号〔船舶復原性規則等の一部を改正する省令九条による改正〕",
+            "source": ""
+          }
+        ],
+        "date": "1998-06-30"
+      },
+      {
+        "archive_observation": {
+          "archive": "ship-gazette/20000322.search.json",
+          "media_types": {},
+          "rows": 0,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F20000322%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=800"
+        },
+        "candidates": [
+          {
+            "relation": "平成12年3月22日号外　運輸省令第9号〔運輸省関係手数料等の改定等に関する省令二四条による改正〕",
+            "source": "0000086573"
+          }
+        ],
+        "date": "2000-03-22"
+      },
+      {
+        "archive_observation": {
+          "archive": "ship-gazette/20001129.search.json",
+          "media_types": {},
+          "rows": 0,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F20001129%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=800"
+        },
+        "candidates": [
+          {
+            "relation": "平成12年11月29日号外　運輸省令第39号〔中央省庁等改革のための国土交通省関係運輸省令等の整備に関する省令二一一条による改正〕",
+            "source": "0000088340"
+          }
+        ],
+        "date": "2000-11-29"
+      },
+      {
+        "archive_observation": {
+          "archive": "ship-gazette/20011023.search.json",
+          "media_types": {},
+          "rows": 0,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F20011023%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=800"
+        },
+        "candidates": [
+          {
+            "relation": "平成13年10月23日国土交通省令第136号〔満載喫水線規則及び船舶構造規則の一部を改正する省令二条による改正〕",
+            "source": "0000091003"
+          }
+        ],
+        "date": "2001-10-23"
+      },
+      {
+        "archive_observation": {
+          "archive": "ship-gazette/20020625.search.json",
+          "media_types": {},
+          "rows": 0,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F20020625%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=800"
+        },
+        "candidates": [
+          {
+            "relation": "平成14年6月25日号外　国土交通省令第75号〔船舶設備規程等の一部を改正する省令一二条による改正〕",
+            "source": "0000092779"
+          }
+        ],
+        "date": "2002-06-25"
+      },
+      {
+        "archive_observation": {
+          "archive": "ship-gazette/20020628.search.json",
+          "media_types": {},
+          "rows": 0,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F20020628%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=800"
+        },
+        "candidates": [
+          {
+            "relation": "平成14年6月28日号外　国土交通省令第79号〔船員法施行規則等の一部を改正する省令六三条による改正〕",
+            "source": "0000092828"
+          }
+        ],
+        "date": "2002-06-28"
+      },
+      {
+        "archive_observation": {
+          "archive": "ship-gazette/20030710.search.json",
+          "media_types": {},
+          "rows": 0,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F20030710%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=800"
+        },
+        "candidates": [
+          {
+            "relation": "平成15年7月10日号外　国土交通省令第82号〔船舶安全法施行規則等の一部を改正する省令三条による改正〕",
+            "source": "0000095633"
+          }
+        ],
+        "date": "2003-07-10"
+      },
+      {
+        "archive_observation": {
+          "archive": "ship-gazette/20040331.search.json",
+          "media_types": {},
+          "rows": 0,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F20040331%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=800"
+        },
+        "candidates": [
+          {
+            "relation": "平成16年3月31日号外　国土交通省令第34号〔国土交通省の所管する法令に係る行政手続等における情報通信の技術の利用に関する法律施行規則等の一部を改正する省令四二条による改正〕",
+            "source": "0000097724"
+          }
+        ],
+        "date": "2004-03-31"
+      },
+      {
+        "archive_observation": {
+          "archive": "ship-gazette/20041124.search.json",
+          "media_types": {},
+          "rows": 0,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F20041124%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=800"
+        },
+        "candidates": [
+          {
+            "relation": "平成16年11月24日号外　国土交通省令第95号〔満載喫水線規則等の一部を改正する省令八条による改正〕",
+            "source": "0000099536"
+          }
+        ],
+        "date": "2004-11-24"
+      },
+      {
+        "archive_observation": {
+          "archive": "ship-gazette/20050328.search.json",
+          "media_types": {
+            "text/html": 39
+          },
+          "rows": 39,
+          "sha256": "b1371e5772dc05473139f8fcb897bbb3caf5d36e3c1e2fe74f1300d6b88de454",
+          "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F20050328%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=800"
+        },
+        "candidates": [
+          {
+            "relation": "平成17年3月28日号外　国土交通省令第19号〔国土交通省関係手数料等の改定等に関する省令一五条による改正〕",
+            "source": "0000101059"
+          }
+        ],
+        "date": "2005-03-28",
+        "representative_frame": {
+          "cdx_row": {
+            "digest": "RRTF65637HYJSYZ7NCUYNHMTFJCWCQ6R",
+            "length": "524",
+            "mimetype": "text/html",
+            "original": "http://kanpou.npb.go.jp:80/20050328/20050328g00066/20050328g000660163f.html",
+            "statuscode": "200",
+            "timestamp": "20050330004955",
+            "urlkey": "jp,go,npb,kanpou)/20050328/20050328g00066/20050328g000660163f.html"
+          },
+          "linked_pdf": "./pdf/20050328g000660163.pdf",
+          "sha256": "b09a2d85cb76d4751006de388f944e77a4d2a9205a883172404529dbbafe06fb",
+          "url": "https://web.archive.org/web/20050330004955id_/http://kanpou.npb.go.jp:80/20050328/20050328g00066/20050328g000660163f.html"
+        }
+      },
+      {
+        "archive_observation": {
+          "archive": "ship-gazette/20081029.search.json",
+          "media_types": {
+            "text/html": 71
+          },
+          "rows": 71,
+          "sha256": "adbd26be77dafe9b750d0facb937475657f576518fd108398d5bbb50b2482e38",
+          "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F20081029%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=800"
+        },
+        "candidates": [
+          {
+            "relation": "平成20年10月29日号外　国土交通省令第88号〔船舶区画規程等の一部を改正する省令一〇条による改正〕",
+            "source": "0000115249"
+          }
+        ],
+        "date": "2008-10-29",
+        "representative_frame": {
+          "cdx_row": {
+            "digest": "PUYZ3JFPTZDLH4TJPW7W7BQUBPJXYNG5",
+            "length": "529",
+            "mimetype": "text/html",
+            "original": "http://kanpou.npb.go.jp:80/20081029/20081029g00236/20081029g002360024f.html",
+            "statuscode": "200",
+            "timestamp": "20081101031822",
+            "urlkey": "jp,go,npb,kanpou)/20081029/20081029g00236/20081029g002360024f.html"
+          },
+          "linked_pdf": "./pdf/20081029g002360024.pdf",
+          "sha256": "9628e2be0ac9e348b16afa045a3f48be9ec3a734c0047078b5ed1ec372120b6f",
+          "url": "https://web.archive.org/web/20081101031822id_/http://kanpou.npb.go.jp:80/20081029/20081029g00236/20081029g002360024f.html"
+        }
+      },
+      {
+        "archive_observation": {
+          "archive": "ship-gazette/20111228.search.json",
+          "media_types": {},
+          "rows": 0,
+          "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+          "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F20111228%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=800"
+        },
+        "candidates": [
+          {
+            "relation": "平成23年12月28日号外　国土交通省令第110号〔船舶設備規程等の一部を改正する省令五条による改正〕",
+            "source": "0000125070"
+          }
+        ],
+        "date": "2011-12-28"
+      }
+    ],
+    "inventory": {
+      "archive": "api/ndl-index/2646dfcf62006e0bfabdb6c3c713af134e94a0a6443a561c1793d73dbf526437.json",
+      "sha256": "92c7d9695acdc6496d6d621cea07e3f53cdf8c999a6e39bccbbe4ded33d8784b",
+      "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000084012"
+    }
+  },
+  "issues": {
+    "edition": "extra",
+    "original_cdx_index": {
+      "archive": "ship-gazette/20140701.pages.json",
+      "media_types": {
+        "application/pdf": 34,
+        "text/html": 5
+      },
+      "rows": 39,
+      "sha256": "0bbaf773da656b5bb44c0cc901f192a7d54628e5a6f4166476aac04d7d97f109",
+      "url": "https://web.archive.org/cdx/search/cdx?url=kanpou.npb.go.jp%2F20140701%2F%2A&filter=statuscode%3A200&output=json&collapse=urlkey&limit=300"
+    },
+    "pages": [
+      {
+        "archive": "ship-gazette/20140701g001470038.pdf",
+        "bytes": 29712,
+        "cdx_row": {
+          "digest": "ZBNTJK3LQ2VWXZ6BX4D3GGJ3Y2O7XIGS",
+          "length": "21479",
+          "mimetype": "application/pdf",
+          "original": "http://kanpou.npb.go.jp/20140701_old/20140701g00147/pdf/20140701g001470038.pdf",
+          "statuscode": "200",
+          "timestamp": "20140911164158",
+          "urlkey": "jp,go,npb,kanpou)/20140701_old/20140701g00147/pdf/20140701g001470038.pdf"
+        },
+        "page": 38,
+        "sha256": "e9b4502deee988b75b69bb0e9fbd968889b81f6988692d1e20ca347d329f1812",
+        "url": "https://web.archive.org/web/20140911164158id_/http://kanpou.npb.go.jp/20140701_old/20140701g00147/pdf/20140701g001470038.pdf"
+      },
+      {
+        "archive": "ship-gazette/20140701g001470039.pdf",
+        "bytes": 25535,
+        "cdx_row": {
+          "digest": "ZEO6AWO7NKKO65CXPFOHL5MCQQK2OPVL",
+          "length": "17994",
+          "mimetype": "application/pdf",
+          "original": "http://kanpou.npb.go.jp/20140701_old/20140701g00147/pdf/20140701g001470039.pdf",
+          "statuscode": "200",
+          "timestamp": "20140911175642",
+          "urlkey": "jp,go,npb,kanpou)/20140701_old/20140701g00147/pdf/20140701g001470039.pdf"
+        },
+        "page": 39,
+        "sha256": "f3ebe2b06c4051b7ff8b398f252745e842e7ed6a0f4d1178669d97c8def1a2b4",
+        "url": "https://web.archive.org/web/20140911175642id_/http://kanpou.npb.go.jp/20140701_old/20140701g00147/pdf/20140701g001470039.pdf"
+      }
+    ],
+    "print_issue": 147
+  },
+  "limits": [
+    "The authenticated two pages establish the 2014 ordinance's direct edit to Article 55.",
+    "The page does not reproduce Article 41. The earlier Gazette wording and first occurrence remain unverified.",
+    "A zero-row CDX result is an archive-search observation. The two nonempty results contain only HTML. Verified display frames reference PDFs missing from the retained CDX results.",
+    "The NDL catalogue provides amendment candidates and the historical service offers contracted access. Neither was used as a substitute for promulgated text."
+  ],
+  "publication": {
+    "amended_article": "55",
+    "commencement": "附則(施行期日)第一条この省令は、平成二十六年七月一日(以下「施行日」という。)から施行する。",
+    "directive": "第五十五条中「第十六条」を「第五条第五号」に改める。",
+    "effective": "2014-07-01",
+    "extraction": "Poppler pdftotext -raw, NFKC presentation forms, whitespace removed. Page 39 ends after the directive and the page-number glyph.",
+    "promulgated": "2014-07-01",
+    "promulgation_anchor": "〇国土交通省令第六十二号船舶安全法(昭和八年法律第十一号)第二条第一項及び第二十九条ノ八の規定に基づき、船舶消防設備規則等の一部を改正する省令を次のように定める。平成二十六年七月一日国土交通大臣太田昭宏",
+    "scope": "supplementary-article-7",
+    "scope_anchor": "(船舶構造規則の一部改正)第七条船舶構造規則(平成十年運輸省令第十六号)の一部を次のように改正する。",
+    "title": "船舶消防設備規則等の一部を改正する省令"
+  },
+  "status": "gazette-confirms-2014-edit-of-article-55-only"
+}

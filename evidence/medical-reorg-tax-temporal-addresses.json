@@ -1,0 +1,1205 @@
+{
+  "commencement_order": {
+    "coverage": "NDL verifies the order's identity and promulgation. Its original full text was unavailable from e-Gov; the October 1 date is verified with the e-Gov edition transition and amendment metadata.",
+    "e_gov_exact_order_url": "https://laws.e-gov.go.jp/api/2/law_data/503CO0000000269?response_format=xml",
+    "ndl_source": {
+      "archive": "api/ndl-index/fcb5aea736a33fe1f055747dd9accdf4bb423247fe986f103f7ecb394ae61a35.json",
+      "sha256": "805a3c8e84fe17d3ce744d84c4eb5cac99556bc2afaad3922b3275088a849bef",
+      "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000155881"
+    },
+    "number": "令和3年政令第269号",
+    "promulgated": "令和3年9月27日",
+    "title": "地域共生社会の実現のための社会福祉法等の一部を改正する法律の一部の施行期日を定める政令"
+  },
+  "historical_refresh_sha256": "c8aad70444b6a5f22b535bb6c83bd198a302602b9d6cdbcc3fcda5015a7c76f3",
+  "observations": [
+    {
+      "amending_supplement": {
+        "amendment_number": "令和三年三月三一日法律第一一号",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[458]/Article[56]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "text": "附則第一条第十七号に定める日から地域共生社会の実現のための社会福祉法等の一部を改正する法律（令和二年法律第五十二号）附則第一条第二号に定める日の前日までの間における新租税特別措置法第八十条の三の規定の適用については、同条第一項中「第十二条の二第一項」とあるのは「第十一条の二第一項」と、「第十二条の六第一項」とあるのは「第十一条の六第一項」とする。"
+      },
+      "asof": "2021-05-28",
+      "disposition": "resolved-by-express-temporary-substitution",
+      "effective_address": [
+        "11_2",
+        "1",
+        ""
+      ],
+      "effective_witness": {
+        "address": [
+          "11_2",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "2_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+          },
+          {
+            "kind": "Article",
+            "number": "11_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "医療機関の開設者は、単独で又は共同して、地域医療構想の達成に向けた病床の機能の分化及び連携を推進するための二以上の医療機関の再編の事業（以下「医療機関の再編の事業」という。）に関する計画（以下「再編計画」という。）を作成し、厚生労働省令で定めるところにより、これを厚生労働大臣に提出して、当該再編計画が適当である旨の認定を受けることができる。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]"
+      },
+      "exact_target": {
+        "metadata": {
+          "amendment_enforcement_date": "2021-05-28",
+          "amendment_law_id": "503AC0000000049",
+          "amendment_law_num": "令和三年法律第四十九号",
+          "amendment_promulgate_date": "2021-05-28",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成元年法律第六十四号",
+          "law_revision_id": "401AC0000000064_20210528_503AC0000000049",
+          "law_title": "地域における医療及び介護の総合的な確保の促進に関する法律",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 45,
+            "xml_article_elements": 88
+          }
+        },
+        "revision": "401AC0000000064_20210528_503AC0000000049",
+        "sha256": "7de4a829f4d57f84d1088b63af4c5ddc0b8664ff0e05c88445ae85860799030f",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20210528_503AC0000000049?response_format=xml"
+      },
+      "legal_applicability": "unverified",
+      "literal_address": [
+        "12_2",
+        "1",
+        ""
+      ],
+      "source_reference": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成元年法律第六十四号）第十二条の二第一項",
+        "revision": "332AC0000000026_20210528_503AC0000000011",
+        "source_sha256": "25928ecec34fecd2ef85b34bd14c1975676bd2c99f14602a7da822c9dd7aac55",
+        "source_text": "再編計画（地域における医療及び介護の総合的な確保の促進に関する法律（平成元年法律第六十四号）第十二条の二第一項に規定する再編計画をいう。以下この条において同じ。）の同項の認定（同法第十二条の六第一項の変更の認定を含む。以下この条において「再編計画の認定」という。）を受けた医療機関の開設者（良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律（令和三年法律第四十九号）附則第一条第二号に掲げる規定の施行の日から令和五年三月三十一日までの間に当該再編計画の認定を受けた者に限る。次項において同じ。）が、当該再編計画に記載された医療機関の再編の事業（地域における医療及び介護の総合的な確保の促進に関する法律第十二条の二第一項に規定する医療機関の再編の事業をいう。次項において同じ。）に必要な土地の取得をした場合には、当該土地の所有権の移転の登記に係る登録免許税の税率は、財務省令で定めるところにより当該取得後一年以内に登記を受けるものに限り、登録免許税法第九条の規定にかかわらず、千分の十とする。",
+        "source_url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20210528_503AC0000000011?response_format=xml",
+        "span": [
+          34,
+          55
+        ]
+      }
+    },
+    {
+      "amending_supplement": {
+        "amendment_number": "令和三年三月三一日法律第一一号",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[458]/Article[58]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "text": "附則第一条第十七号に定める日から地域共生社会の実現のための社会福祉法等の一部を改正する法律（令和二年法律第五十二号）附則第一条第二号に定める日の前日までの間における新租税特別措置法第八十条の三の規定の適用については、同条第一項中「第十二条の二第一項」とあるのは「第十一条の二第一項」と、「第十二条の六第一項」とあるのは「第十一条の六第一項」とする。"
+      },
+      "asof": "2021-08-20",
+      "disposition": "resolved-by-express-temporary-substitution",
+      "effective_address": [
+        "11_2",
+        "1",
+        ""
+      ],
+      "effective_witness": {
+        "address": [
+          "11_2",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "2_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+          },
+          {
+            "kind": "Article",
+            "number": "11_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "医療機関の開設者は、単独で又は共同して、地域医療構想の達成に向けた病床の機能の分化及び連携を推進するための二以上の医療機関の再編の事業（以下「医療機関の再編の事業」という。）に関する計画（以下「再編計画」という。）を作成し、厚生労働省令で定めるところにより、これを厚生労働大臣に提出して、当該再編計画が適当である旨の認定を受けることができる。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]"
+      },
+      "exact_target": {
+        "metadata": {
+          "amendment_enforcement_date": "2021-06-11",
+          "amendment_law_id": "503AC0000000066",
+          "amendment_law_num": "令和三年法律第六十六号",
+          "amendment_promulgate_date": "2021-06-11",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成元年法律第六十四号",
+          "law_revision_id": "401AC0000000064_20210611_503AC0000000066",
+          "law_title": "地域における医療及び介護の総合的な確保の促進に関する法律",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 45,
+            "xml_article_elements": 91
+          }
+        },
+        "revision": "401AC0000000064_20210611_503AC0000000066",
+        "sha256": "38f8f7833c35a0cea0b0d07b284d3191f586025cddfdf490e703ff2170362607",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20210611_503AC0000000066?response_format=xml"
+      },
+      "legal_applicability": "unverified",
+      "literal_address": [
+        "12_2",
+        "1",
+        ""
+      ],
+      "source_reference": {
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成元年法律第六十四号）第十二条の二第一項",
+        "revision": "332AC0000000026_20210820_503AC0000000011",
+        "source_sha256": "d6634591f83e1763078913f036c1b5fd8e535b9687f8db09718c35eaff294850",
+        "source_text": "再編計画（地域における医療及び介護の総合的な確保の促進に関する法律（平成元年法律第六十四号）第十二条の二第一項に規定する再編計画をいう。以下この条において同じ。）の同項の認定（同法第十二条の六第一項の変更の認定を含む。以下この条において「再編計画の認定」という。）を受けた医療機関の開設者（良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律（令和三年法律第四十九号）附則第一条第二号に掲げる規定の施行の日から令和五年三月三十一日までの間に当該再編計画の認定を受けた者に限る。次項において同じ。）が、当該再編計画に記載された医療機関の再編の事業（地域における医療及び介護の総合的な確保の促進に関する法律第十二条の二第一項に規定する医療機関の再編の事業をいう。次項において同じ。）に必要な土地の取得をした場合には、当該土地の所有権の移転の登記に係る登録免許税の税率は、財務省令で定めるところにより当該取得後一年以内に登記を受けるものに限り、登録免許税法第九条の規定にかかわらず、千分の十とする。",
+        "source_url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026_20210820_503AC0000000011?response_format=xml",
+        "span": [
+          34,
+          55
+        ]
+      }
+    }
+  ],
+  "parallel_renumbering_day_body": {
+    "addresses": [
+      {
+        "address": [
+          "12_2",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+          },
+          {
+            "kind": "Article",
+            "number": "12_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "医療機関の開設者は、単独で又は共同して、地域医療構想の達成に向けた病床の機能の分化及び連携を推進するための二以上の医療機関の再編の事業（以下「医療機関の再編の事業」という。）に関する計画（以下「再編計画」という。）を作成し、厚生労働省令で定めるところにより、これを厚生労働大臣に提出して、当該再編計画が適当である旨の認定を受けることができる。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]"
+      },
+      {
+        "address": [
+          "12_6",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "3_2",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+          },
+          {
+            "kind": "Article",
+            "number": "12_6",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[5]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[5]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "再編計画の認定を受けた医療機関の開設者は、当該再編計画の認定を受けた再編計画の変更をしようとするときは、厚生労働大臣の認定を受けなければならない。"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+            "text": "ただし、厚生労働省令で定める軽微な変更については、この限りでない。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[5]/Paragraph[1]"
+      }
+    ],
+    "source": {
+      "metadata": {
+        "amendment_enforcement_date": "2021-10-01",
+        "amendment_law_id": "502AC0000000052",
+        "amendment_law_num": "令和二年法律第五十二号",
+        "amendment_promulgate_date": "2020-06-12",
+        "current_revision_status": "PreviousEnforced",
+        "law_number": "平成元年法律第六十四号",
+        "law_revision_id": "401AC0000000064_20211001_502AC0000000052",
+        "law_title": "地域における医療及び介護の総合的な確保の促進に関する法律",
+        "main_provision": {
+          "direct_children": [
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter",
+            "Chapter"
+          ],
+          "present": true,
+          "structural_units": 52,
+          "xml_article_elements": 98
+        }
+      },
+      "revision": "401AC0000000064_20211001_502AC0000000052",
+      "sha256": "f3c8a200160125cb80b2a0a5544cfbb1aa83c68535a2c12b913f4f8ca25dc3b8",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064_20211001_502AC0000000052?response_format=xml"
+    }
+  },
+  "publications": {
+    "health-insurance-act-66": {
+      "archive": "ndl/house-enactments/9722da82f42ae616f05fbc32f93fc5992aafc95e0a17431028aeeb9e9830a40e.html",
+      "bytes": 90816,
+      "page_title": "全世代対応型の社会保障制度を構築するための健康保険法等の一部を改正する法律",
+      "passages": {
+        "CA00174": "第十条　地域における医療及び介護の総合的な確保の促進に関する法律（平成元年法律第六十四号）の一部を次のように改正する。",
+        "CA00175": "第十二条第一項中「及び高齢者の医療の確保に関する法律」を「、高齢者の医療の確保に関する法律」に、「をいう。次項」を「及び生活保護法（昭和二十五年法律第百四十四号）第八十条の二第一項に規定する受給者番号等をいう。次項」に改め、同条第二項中「又は高齢者の医療の確保に関する法律第百六十五条の二第一項」を「、高齢者の医療の確保に関する法律第百六十五条の二第一項又は生活保護法第八十条の四第一項」に、「又は高齢者の医療の確保に関する法律第六十四条第三項」を「、高齢者の医療の確保に関する法律第六十四条第三項又は生活保護法第三十四条第六項」に改める。",
+        "DA00178": "第一条　この法律は、令和四年一月一日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+      },
+      "promulgation_heading": "法律第六十六号（令三・六・一一）",
+      "sha256": "ba92e2eedb2f399649653080fe3ce531b4927506085990395dabf9ac721fe290",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210611066.htm"
+    },
+    "medical-act-49": {
+      "archive": "ndl/house-enactments/86567b4aa8601d4e36ddabfa103aafdc757589fe95e61ed2aa055999e133109e.html",
+      "bytes": 89001,
+      "page_title": "良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律",
+      "passages": {
+        "CA00242": "第十三条　地域における医療及び介護の総合的な確保の促進に関する法律（平成元年法律第六十四号）の一部を次のように改正する。",
+        "CA00249": "第二章の次に次の一章を加える。",
+        "CA00252": "第十一条の二　医療機関の開設者は、単独で又は共同して、地域医療構想の達成に向けた病床の機能の分化及び連携を推進するための二以上の医療機関の再編の事業（以下「医療機関の再編の事業」という。）に関する計画（以下「再編計画」という。）を作成し、厚生労働省令で定めるところにより、これを厚生労働大臣に提出して、当該再編計画が適当である旨の認定を受けることができる。",
+        "DA00292": "二　第十三条の規定（第四号に掲げる改正規定を除く。）及び附則第二十五条（同号に掲げる改正規定を除く。）の規定　令和三年四月一日又はこの法律の公布の日のいずれか遅い日",
+        "DA00364": "第二十五条　地域共生社会の実現のための社会福祉法等の一部を改正する法律の一部を次のように改正する。",
+        "DA00376": "第十一条の六第三項中「第十一条の二第三項」を「第十二条の二第三項」に改め、同条を第十二条の六とする。",
+        "DA00377": "第十一条の五を第十二条の五とし、第十一条の四を第十二条の四とし、第十一条の三を第十二条の三とし、第十一条の二を第十二条の二とする。"
+      },
+      "promulgation_heading": "法律第四十九号（令三・五・二八）",
+      "sha256": "ffe927009b939279ca1c05bf0bca87b0655b9650e6448b9c8ad3c5759eb6c397",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210528049.htm"
+    },
+    "social-welfare-act-52": {
+      "archive": "ndl/house-enactments/d10c51effc0fcc8616b618a2e9dc811b8ae604fb4d284a24498f13b444f8df45.html",
+      "bytes": 104140,
+      "page_title": "地域共生社会の実現のための社会福祉法等の一部を改正する法律",
+      "passages": {
+        "CA00308": "第七条　地域における医療及び介護の総合的な確保の促進に関する法律の一部を次のように改正する。",
+        "DA00375": "二　第二条及び第七条の規定　公布の日から起算して二年を超えない範囲内において政令で定める日"
+      },
+      "promulgation_heading": "法律第五十二号（令二・六・一二）",
+      "sha256": "98b4c564618420f7ed3b88199c91832e81c35e995ae9130195786f02f4a77a0f",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20120200612052.htm"
+    },
+    "tax-act-11": {
+      "archive": "ndl/house-enactments/9e33b323551f4be944278ac2027c1a50c815830df78a929936f621a00db91c3f.html",
+      "bytes": 734056,
+      "page_title": "所得税法等の一部を改正する法律",
+      "passages": {
+        "CA00774": "第八十条の二の次に次の一条を加える。",
+        "CA00776": "第八十条の三　再編計画（地域における医療及び介護の総合的な確保の促進に関する法律（平成元年法律第六十四号）第十二条の二第一項に規定する再編計画をいう。以下この条において同じ。）の同項の認定（同法第十二条の六第一項の変更の認定を含む。以下この条において「再編計画の認定」という。）を受けた医療機関の開設者（良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律（令和三年法律第四十九号）附則第一条第二号に掲げる規定の施行の日から令和五年三月三十一日までの間に当該再編計画の認定を受けた者に限る。次項において同じ。）が、当該再編計画に記載された医療機関の再編の事業（地域における医療及び介護の総合的な確保の促進に関する法律第十二条の二第一項に規定する医療機関の再編の事業をいう。次項において同じ。）に必要な土地の取得をした場合には、当該土地の所有権の移転の登記に係る登録免許税の税率は、財務省令で定めるところにより当該取得後一年以内に登記を受けるものに限り、登録免許税法第九条の規定にかかわらず、千分の十とする。",
+        "DA01378": "十七　第七条中租税特別措置法第八十条の二の次に一条を加える改正規定及び附則第七十六条第三項の規定　良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律（令和三年法律第四十九号）附則第一条第二号に掲げる規定の施行の日",
+        "DA01596": "第七十六条　附則第一条第十一号に定める日から同条第十号に定める日の前日までの間における新租税特別措置法第八十条第一項及び第二項の規定の適用については、同条第一項中「第二条第十七項」とあるのは「第二条第十二項」と、同条第二項中「第二条第三十一項」とあるのは「第二条第二十七項」とする。",
+        "DA01598": "３　附則第一条第十七号に定める日から地域共生社会の実現のための社会福祉法等の一部を改正する法律（令和二年法律第五十二号）附則第一条第二号に定める日の前日までの間における新租税特別措置法第八十条の三の規定の適用については、同条第一項中「第十二条の二第一項」とあるのは「第十一条の二第一項」と、「第十二条の六第一項」とあるのは「第十一条の六第一項」とする。"
+      },
+      "promulgation_heading": "法律第十一号（令三・三・三一）",
+      "sha256": "6ea167e3c1d243ed880bf2fc4b0fac2bf337a105fed26a968a264709ab262b31",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/20420210331011.htm"
+    }
+  },
+  "scope_limits": [
+    "The dates select the reviewed legal readings of Article 80-3(1). The application or transitional treatment of a particular certification, registration, acquisition or tax rate remains unverified.",
+    "The historical edition sets March 31, 2023 as the closing date for qualifying approvals and September 30, 2021 as the final day of the citation substitution.",
+    "The express substitutions remedy both historical candidate pairs. A printed Article 12-2 is genuinely absent in both exact candidate bodies."
+  ],
+  "snapshots": [
+    {
+      "legally_read_addresses": [],
+      "source": {
+        "asof": "2021-05-27",
+        "metadata": {
+          "amendment_enforcement_date": "2021-05-19",
+          "amendment_law_id": "503AC0000000037",
+          "amendment_law_num": "令和三年法律第三十七号",
+          "amendment_promulgate_date": "2021-05-19",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十二年法律第二十六号",
+          "law_revision_id": "332AC0000000026_20210519_503AC0000000037",
+          "law_title": "租税特別措置法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 599,
+            "xml_article_elements": 3406
+          }
+        },
+        "revision": "332AC0000000026_20210519_503AC0000000037",
+        "sha256": "b0726caa283daaaa6bfc02032e214986b7d1e413c97d88673c4bca70cf0db797",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026?asof=2021-05-27&response_format=xml"
+      },
+      "target": {
+        "asof": "2021-05-27",
+        "metadata": {
+          "amendment_enforcement_date": "2021-04-01",
+          "amendment_law_id": "502AC0000000052",
+          "amendment_law_num": "令和二年法律第五十二号",
+          "amendment_promulgate_date": "2020-06-12",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成元年法律第六十四号",
+          "law_revision_id": "401AC0000000064_20210401_502AC0000000052",
+          "law_title": "地域における医療及び介護の総合的な確保の促進に関する法律",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 36,
+            "xml_article_elements": 76
+          }
+        },
+        "revision": "401AC0000000064_20210401_502AC0000000052",
+        "sha256": "f873de18ab1579fe77cce23fb5da97b12a5f2288f71e01917aeca120fb9c2041",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064?asof=2021-05-27&response_format=xml"
+      }
+    },
+    {
+      "legal_reading_of_main_tax_paragraph": "再編計画（地域における医療及び介護の総合的な確保の促進に関する法律（平成元年法律第六十四号）第十一条の二第一項に規定する再編計画をいう。以下この条において同じ。）の同項の認定（同法第十一条の六第一項の変更の認定を含む。以下この条において「再編計画の認定」という。）を受けた医療機関の開設者（良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律（令和三年法律第四十九号）附則第一条第二号に掲げる規定の施行の日から令和五年三月三十一日までの間に当該再編計画の認定を受けた者に限る。次項において同じ。）が、当該再編計画に記載された医療機関の再編の事業（地域における医療及び介護の総合的な確保の促進に関する法律第十一条の二第一項に規定する医療機関の再編の事業をいう。次項において同じ。）に必要な土地の取得をした場合には、当該土地の所有権の移転の登記に係る登録免許税の税率は、財務省令で定めるところにより当該取得後一年以内に登記を受けるものに限り、登録免許税法第九条の規定にかかわらず、千分の十とする。",
+      "legally_read_addresses": [
+        {
+          "address": [
+            "11_2",
+            "1",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+            },
+            {
+              "kind": "Article",
+              "number": "11_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "医療機関の開設者は、単独で又は共同して、地域医療構想の達成に向けた病床の機能の分化及び連携を推進するための二以上の医療機関の再編の事業（以下「医療機関の再編の事業」という。）に関する計画（以下「再編計画」という。）を作成し、厚生労働省令で定めるところにより、これを厚生労働大臣に提出して、当該再編計画が適当である旨の認定を受けることができる。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]"
+        },
+        {
+          "address": [
+            "11_6",
+            "1",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+            },
+            {
+              "kind": "Article",
+              "number": "11_6",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[5]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[5]/Paragraph[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "再編計画の認定を受けた医療機関の開設者は、当該再編計画の認定を受けた再編計画の変更をしようとするときは、厚生労働大臣の認定を受けなければならない。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+              "text": "ただし、厚生労働省令で定める軽微な変更については、この限りでない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[5]/Paragraph[1]"
+        }
+      ],
+      "main_tax_paragraph": {
+        "address": [
+          "80_3",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]"
+          },
+          {
+            "kind": "Article",
+            "number": "80_3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "再編計画（地域における医療及び介護の総合的な確保の促進に関する法律（平成元年法律第六十四号）第十二条の二第一項に規定する再編計画をいう。以下この条において同じ。）の同項の認定（同法第十二条の六第一項の変更の認定を含む。以下この条において「再編計画の認定」という。）を受けた医療機関の開設者（良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律（令和三年法律第四十九号）附則第一条第二号に掲げる規定の施行の日から令和五年三月三十一日までの間に当該再編計画の認定を受けた者に限る。次項において同じ。）が、当該再編計画に記載された医療機関の再編の事業（地域における医療及び介護の総合的な確保の促進に関する法律第十二条の二第一項に規定する医療機関の再編の事業をいう。次項において同じ。）に必要な土地の取得をした場合には、当該土地の所有権の移転の登記に係る登録免許税の税率は、財務省令で定めるところにより当該取得後一年以内に登記を受けるものに限り、登録免許税法第九条の規定にかかわらず、千分の十とする。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]/Paragraph[1]"
+      },
+      "printed_temporary_clause": {
+        "amendment_number": "令和三年三月三一日法律第一一号",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[458]/Article[56]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+        "text": "附則第一条第十七号に定める日から地域共生社会の実現のための社会福祉法等の一部を改正する法律（令和二年法律第五十二号）附則第一条第二号に定める日の前日までの間における新租税特別措置法第八十条の三の規定の適用については、同条第一項中「第十二条の二第一項」とあるのは「第十一条の二第一項」と、「第十二条の六第一項」とあるのは「第十一条の六第一項」とする。"
+      },
+      "source": {
+        "asof": "2021-05-28",
+        "metadata": {
+          "amendment_enforcement_date": "2021-05-28",
+          "amendment_law_id": "503AC0000000011",
+          "amendment_law_num": "令和三年法律第十一号",
+          "amendment_promulgate_date": "2021-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十二年法律第二十六号",
+          "law_revision_id": "332AC0000000026_20210528_503AC0000000011",
+          "law_title": "租税特別措置法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 600,
+            "xml_article_elements": 3408
+          }
+        },
+        "revision": "332AC0000000026_20210528_503AC0000000011",
+        "sha256": "25928ecec34fecd2ef85b34bd14c1975676bd2c99f14602a7da822c9dd7aac55",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026?asof=2021-05-28&response_format=xml"
+      },
+      "target": {
+        "asof": "2021-05-28",
+        "metadata": {
+          "amendment_enforcement_date": "2021-05-28",
+          "amendment_law_id": "503AC0000000049",
+          "amendment_law_num": "令和三年法律第四十九号",
+          "amendment_promulgate_date": "2021-05-28",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成元年法律第六十四号",
+          "law_revision_id": "401AC0000000064_20210528_503AC0000000049",
+          "law_title": "地域における医療及び介護の総合的な確保の促進に関する法律",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 45,
+            "xml_article_elements": 88
+          }
+        },
+        "revision": "401AC0000000064_20210528_503AC0000000049",
+        "sha256": "7de4a829f4d57f84d1088b63af4c5ddc0b8664ff0e05c88445ae85860799030f",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064?asof=2021-05-28&response_format=xml"
+      }
+    },
+    {
+      "legal_reading_of_main_tax_paragraph": "再編計画（地域における医療及び介護の総合的な確保の促進に関する法律（平成元年法律第六十四号）第十一条の二第一項に規定する再編計画をいう。以下この条において同じ。）の同項の認定（同法第十一条の六第一項の変更の認定を含む。以下この条において「再編計画の認定」という。）を受けた医療機関の開設者（良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律（令和三年法律第四十九号）附則第一条第二号に掲げる規定の施行の日から令和五年三月三十一日までの間に当該再編計画の認定を受けた者に限る。次項において同じ。）が、当該再編計画に記載された医療機関の再編の事業（地域における医療及び介護の総合的な確保の促進に関する法律第十一条の二第一項に規定する医療機関の再編の事業をいう。次項において同じ。）に必要な土地の取得をした場合には、当該土地の所有権の移転の登記に係る登録免許税の税率は、財務省令で定めるところにより当該取得後一年以内に登記を受けるものに限り、登録免許税法第九条の規定にかかわらず、千分の十とする。",
+      "legally_read_addresses": [
+        {
+          "address": [
+            "11_2",
+            "1",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+            },
+            {
+              "kind": "Article",
+              "number": "11_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "医療機関の開設者は、単独で又は共同して、地域医療構想の達成に向けた病床の機能の分化及び連携を推進するための二以上の医療機関の再編の事業（以下「医療機関の再編の事業」という。）に関する計画（以下「再編計画」という。）を作成し、厚生労働省令で定めるところにより、これを厚生労働大臣に提出して、当該再編計画が適当である旨の認定を受けることができる。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]"
+        },
+        {
+          "address": [
+            "11_6",
+            "1",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+            },
+            {
+              "kind": "Article",
+              "number": "11_6",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[5]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[5]/Paragraph[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "再編計画の認定を受けた医療機関の開設者は、当該再編計画の認定を受けた再編計画の変更をしようとするときは、厚生労働大臣の認定を受けなければならない。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+              "text": "ただし、厚生労働省令で定める軽微な変更については、この限りでない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[5]/Paragraph[1]"
+        }
+      ],
+      "main_tax_paragraph": {
+        "address": [
+          "80_3",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]"
+          },
+          {
+            "kind": "Article",
+            "number": "80_3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "再編計画（地域における医療及び介護の総合的な確保の促進に関する法律（平成元年法律第六十四号）第十二条の二第一項に規定する再編計画をいう。以下この条において同じ。）の同項の認定（同法第十二条の六第一項の変更の認定を含む。以下この条において「再編計画の認定」という。）を受けた医療機関の開設者（良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律（令和三年法律第四十九号）附則第一条第二号に掲げる規定の施行の日から令和五年三月三十一日までの間に当該再編計画の認定を受けた者に限る。次項において同じ。）が、当該再編計画に記載された医療機関の再編の事業（地域における医療及び介護の総合的な確保の促進に関する法律第十二条の二第一項に規定する医療機関の再編の事業をいう。次項において同じ。）に必要な土地の取得をした場合には、当該土地の所有権の移転の登記に係る登録免許税の税率は、財務省令で定めるところにより当該取得後一年以内に登記を受けるものに限り、登録免許税法第九条の規定にかかわらず、千分の十とする。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]/Paragraph[1]"
+      },
+      "printed_temporary_clause": {
+        "amendment_number": "令和三年三月三一日法律第一一号",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[458]/Article[58]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "text": "附則第一条第十七号に定める日から地域共生社会の実現のための社会福祉法等の一部を改正する法律（令和二年法律第五十二号）附則第一条第二号に定める日の前日までの間における新租税特別措置法第八十条の三の規定の適用については、同条第一項中「第十二条の二第一項」とあるのは「第十一条の二第一項」と、「第十二条の六第一項」とあるのは「第十一条の六第一項」とする。"
+      },
+      "source": {
+        "asof": "2021-08-20",
+        "metadata": {
+          "amendment_enforcement_date": "2021-08-20",
+          "amendment_law_id": "503AC0000000011",
+          "amendment_law_num": "令和三年法律第十一号",
+          "amendment_promulgate_date": "2021-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十二年法律第二十六号",
+          "law_revision_id": "332AC0000000026_20210820_503AC0000000011",
+          "law_title": "租税特別措置法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 606,
+            "xml_article_elements": 3417
+          }
+        },
+        "revision": "332AC0000000026_20210820_503AC0000000011",
+        "sha256": "d6634591f83e1763078913f036c1b5fd8e535b9687f8db09718c35eaff294850",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026?asof=2021-08-20&response_format=xml"
+      },
+      "target": {
+        "asof": "2021-08-20",
+        "metadata": {
+          "amendment_enforcement_date": "2021-06-11",
+          "amendment_law_id": "503AC0000000066",
+          "amendment_law_num": "令和三年法律第六十六号",
+          "amendment_promulgate_date": "2021-06-11",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成元年法律第六十四号",
+          "law_revision_id": "401AC0000000064_20210611_503AC0000000066",
+          "law_title": "地域における医療及び介護の総合的な確保の促進に関する法律",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 45,
+            "xml_article_elements": 91
+          }
+        },
+        "revision": "401AC0000000064_20210611_503AC0000000066",
+        "sha256": "38f8f7833c35a0cea0b0d07b284d3191f586025cddfdf490e703ff2170362607",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064?asof=2021-08-20&response_format=xml"
+      }
+    },
+    {
+      "legal_reading_of_main_tax_paragraph": "再編計画（地域における医療及び介護の総合的な確保の促進に関する法律（平成元年法律第六十四号）第十一条の二第一項に規定する再編計画をいう。以下この条において同じ。）の同項の認定（同法第十一条の六第一項の変更の認定を含む。以下この条において「再編計画の認定」という。）を受けた医療機関の開設者（良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律（令和三年法律第四十九号）附則第一条第二号に掲げる規定の施行の日から令和五年三月三十一日までの間に当該再編計画の認定を受けた者に限る。次項において同じ。）が、当該再編計画に記載された医療機関の再編の事業（地域における医療及び介護の総合的な確保の促進に関する法律第十一条の二第一項に規定する医療機関の再編の事業をいう。次項において同じ。）に必要な土地の取得をした場合には、当該土地の所有権の移転の登記に係る登録免許税の税率は、財務省令で定めるところにより当該取得後一年以内に登記を受けるものに限り、登録免許税法第九条の規定にかかわらず、千分の十とする。",
+      "legally_read_addresses": [
+        {
+          "address": [
+            "11_2",
+            "1",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+            },
+            {
+              "kind": "Article",
+              "number": "11_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "医療機関の開設者は、単独で又は共同して、地域医療構想の達成に向けた病床の機能の分化及び連携を推進するための二以上の医療機関の再編の事業（以下「医療機関の再編の事業」という。）に関する計画（以下「再編計画」という。）を作成し、厚生労働省令で定めるところにより、これを厚生労働大臣に提出して、当該再編計画が適当である旨の認定を受けることができる。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[1]/Paragraph[1]"
+        },
+        {
+          "address": [
+            "11_6",
+            "1",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "2_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]"
+            },
+            {
+              "kind": "Article",
+              "number": "11_6",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[5]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[5]/Paragraph[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "再編計画の認定を受けた医療機関の開設者は、当該再編計画の認定を受けた再編計画の変更をしようとするときは、厚生労働大臣の認定を受けなければならない。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+              "text": "ただし、厚生労働省令で定める軽微な変更については、この限りでない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[5]/Paragraph[1]"
+        }
+      ],
+      "main_tax_paragraph": {
+        "address": [
+          "80_3",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]"
+          },
+          {
+            "kind": "Article",
+            "number": "80_3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "再編計画（地域における医療及び介護の総合的な確保の促進に関する法律（平成元年法律第六十四号）第十二条の二第一項に規定する再編計画をいう。以下この条において同じ。）の同項の認定（同法第十二条の六第一項の変更の認定を含む。以下この条において「再編計画の認定」という。）を受けた医療機関の開設者（良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律（令和三年法律第四十九号）附則第一条第二号に掲げる規定の施行の日から令和五年三月三十一日までの間に当該再編計画の認定を受けた者に限る。次項において同じ。）が、当該再編計画に記載された医療機関の再編の事業（地域における医療及び介護の総合的な確保の促進に関する法律第十二条の二第一項に規定する医療機関の再編の事業をいう。次項において同じ。）に必要な土地の取得をした場合には、当該土地の所有権の移転の登記に係る登録免許税の税率は、財務省令で定めるところにより当該取得後一年以内に登記を受けるものに限り、登録免許税法第九条の規定にかかわらず、千分の十とする。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]/Paragraph[1]"
+      },
+      "printed_temporary_clause": {
+        "amendment_number": "令和三年三月三一日法律第一一号",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[458]/Article[58]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "text": "附則第一条第十七号に定める日から地域共生社会の実現のための社会福祉法等の一部を改正する法律（令和二年法律第五十二号）附則第一条第二号に定める日の前日までの間における新租税特別措置法第八十条の三の規定の適用については、同条第一項中「第十二条の二第一項」とあるのは「第十一条の二第一項」と、「第十二条の六第一項」とあるのは「第十一条の六第一項」とする。"
+      },
+      "source": {
+        "asof": "2021-09-30",
+        "metadata": {
+          "amendment_enforcement_date": "2021-08-20",
+          "amendment_law_id": "503AC0000000011",
+          "amendment_law_num": "令和三年法律第十一号",
+          "amendment_promulgate_date": "2021-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十二年法律第二十六号",
+          "law_revision_id": "332AC0000000026_20210820_503AC0000000011",
+          "law_title": "租税特別措置法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 606,
+            "xml_article_elements": 3417
+          }
+        },
+        "revision": "332AC0000000026_20210820_503AC0000000011",
+        "sha256": "d6634591f83e1763078913f036c1b5fd8e535b9687f8db09718c35eaff294850",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026?asof=2021-09-30&response_format=xml"
+      },
+      "target": {
+        "asof": "2021-09-30",
+        "metadata": {
+          "amendment_enforcement_date": "2021-06-11",
+          "amendment_law_id": "503AC0000000066",
+          "amendment_law_num": "令和三年法律第六十六号",
+          "amendment_promulgate_date": "2021-06-11",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成元年法律第六十四号",
+          "law_revision_id": "401AC0000000064_20210611_503AC0000000066",
+          "law_title": "地域における医療及び介護の総合的な確保の促進に関する法律",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 45,
+            "xml_article_elements": 91
+          }
+        },
+        "revision": "401AC0000000064_20210611_503AC0000000066",
+        "sha256": "38f8f7833c35a0cea0b0d07b284d3191f586025cddfdf490e703ff2170362607",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064?asof=2021-09-30&response_format=xml"
+      }
+    },
+    {
+      "legal_reading_of_main_tax_paragraph": "再編計画（地域における医療及び介護の総合的な確保の促進に関する法律（平成元年法律第六十四号）第十二条の二第一項に規定する再編計画をいう。以下この条において同じ。）の同項の認定（同法第十二条の六第一項の変更の認定を含む。以下この条において「再編計画の認定」という。）を受けた医療機関の開設者（良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律（令和三年法律第四十九号）附則第一条第二号に掲げる規定の施行の日から令和五年三月三十一日までの間に当該再編計画の認定を受けた者に限る。次項において同じ。）が、当該再編計画に記載された医療機関の再編の事業（地域における医療及び介護の総合的な確保の促進に関する法律第十二条の二第一項に規定する医療機関の再編の事業をいう。次項において同じ。）に必要な土地の取得をした場合には、当該土地の所有権の移転の登記に係る登録免許税の税率は、財務省令で定めるところにより当該取得後一年以内に登記を受けるものに限り、登録免許税法第九条の規定にかかわらず、千分の十とする。",
+      "legally_read_addresses": [
+        {
+          "address": [
+            "12_2",
+            "1",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "3_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+            },
+            {
+              "kind": "Article",
+              "number": "12_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "医療機関の開設者は、単独で又は共同して、地域医療構想の達成に向けた病床の機能の分化及び連携を推進するための二以上の医療機関の再編の事業（以下「医療機関の再編の事業」という。）に関する計画（以下「再編計画」という。）を作成し、厚生労働省令で定めるところにより、これを厚生労働大臣に提出して、当該再編計画が適当である旨の認定を受けることができる。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]"
+        },
+        {
+          "address": [
+            "12_6",
+            "1",
+            ""
+          ],
+          "ancestry": [
+            {
+              "kind": "MainProvision",
+              "number": "",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+            },
+            {
+              "kind": "Chapter",
+              "number": "3_2",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]"
+            },
+            {
+              "kind": "Article",
+              "number": "12_6",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[5]"
+            },
+            {
+              "kind": "Paragraph",
+              "number": "1",
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[5]/Paragraph[1]"
+            }
+          ],
+          "direct_sentences": [
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+              "text": "再編計画の認定を受けた医療機関の開設者は、当該再編計画の認定を受けた再編計画の変更をしようとするときは、厚生労働大臣の認定を受けなければならない。"
+            },
+            {
+              "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+              "text": "ただし、厚生労働省令で定める軽微な変更については、この限りでない。"
+            }
+          ],
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[5]/Paragraph[1]"
+        }
+      ],
+      "main_tax_paragraph": {
+        "address": [
+          "80_3",
+          "1",
+          ""
+        ],
+        "ancestry": [
+          {
+            "kind": "MainProvision",
+            "number": "",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]"
+          },
+          {
+            "kind": "Chapter",
+            "number": "5",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]"
+          },
+          {
+            "kind": "Article",
+            "number": "80_3",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]"
+          },
+          {
+            "kind": "Paragraph",
+            "number": "1",
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]/Paragraph[1]"
+          }
+        ],
+        "direct_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "再編計画（地域における医療及び介護の総合的な確保の促進に関する法律（平成元年法律第六十四号）第十二条の二第一項に規定する再編計画をいう。以下この条において同じ。）の同項の認定（同法第十二条の六第一項の変更の認定を含む。以下この条において「再編計画の認定」という。）を受けた医療機関の開設者（良質かつ適切な医療を効率的に提供する体制の確保を推進するための医療法等の一部を改正する法律（令和三年法律第四十九号）附則第一条第二号に掲げる規定の施行の日から令和五年三月三十一日までの間に当該再編計画の認定を受けた者に限る。次項において同じ。）が、当該再編計画に記載された医療機関の再編の事業（地域における医療及び介護の総合的な確保の促進に関する法律第十二条の二第一項に規定する医療機関の再編の事業をいう。次項において同じ。）に必要な土地の取得をした場合には、当該土地の所有権の移転の登記に係る登録免許税の税率は、財務省令で定めるところにより当該取得後一年以内に登記を受けるものに限り、登録免許税法第九条の規定にかかわらず、千分の十とする。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[15]/Paragraph[1]"
+      },
+      "printed_temporary_clause": {
+        "amendment_number": "令和三年三月三一日法律第一一号",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[458]/Article[58]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "text": "附則第一条第十七号に定める日から地域共生社会の実現のための社会福祉法等の一部を改正する法律（令和二年法律第五十二号）附則第一条第二号に定める日の前日までの間における新租税特別措置法第八十条の三の規定の適用については、同条第一項中「第十二条の二第一項」とあるのは「第十一条の二第一項」と、「第十二条の六第一項」とあるのは「第十一条の六第一項」とする。"
+      },
+      "source": {
+        "asof": "2021-10-01",
+        "metadata": {
+          "amendment_enforcement_date": "2021-10-01",
+          "amendment_law_id": "503AC0000000011",
+          "amendment_law_num": "令和三年法律第十一号",
+          "amendment_promulgate_date": "2021-03-31",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "昭和三十二年法律第二十六号",
+          "law_revision_id": "332AC0000000026_20211001_503AC0000000011",
+          "law_title": "租税特別措置法",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 606,
+            "xml_article_elements": 3418
+          }
+        },
+        "revision": "332AC0000000026_20211001_503AC0000000011",
+        "sha256": "3ebe9355a7d318c9420d4c4ea8ed713eb00a3539588aa6589e89368cd3544a2d",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/332AC0000000026?asof=2021-10-01&response_format=xml"
+      },
+      "target": {
+        "asof": "2021-10-01",
+        "metadata": {
+          "amendment_enforcement_date": "2021-10-01",
+          "amendment_law_id": "503AC0000000049",
+          "amendment_law_num": "令和三年法律第四十九号",
+          "amendment_promulgate_date": "2021-05-28",
+          "current_revision_status": "PreviousEnforced",
+          "law_number": "平成元年法律第六十四号",
+          "law_revision_id": "401AC0000000064_20211001_503AC0000000049",
+          "law_title": "地域における医療及び介護の総合的な確保の促進に関する法律",
+          "main_provision": {
+            "direct_children": [
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter",
+              "Chapter"
+            ],
+            "present": true,
+            "structural_units": 52,
+            "xml_article_elements": 99
+          }
+        },
+        "revision": "401AC0000000064_20211001_503AC0000000049",
+        "sha256": "d994dd3a00f457d646779045fd92bff8d61d558f0930712fa476676e282b1d00",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/401AC0000000064?asof=2021-10-01&response_format=xml"
+      }
+    }
+  ],
+  "window": {
+    "from_inclusive": "2021-05-28",
+    "substitutions": [
+      [
+        "第十二条の二第一項",
+        "第十一条の二第一項"
+      ],
+      [
+        "第十二条の六第一項",
+        "第十一条の六第一項"
+      ]
+    ],
+    "successor_starts": "2021-10-01",
+    "through_inclusive": "2021-09-30"
+  }
+}
