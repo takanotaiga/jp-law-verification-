@@ -1,5 +1,25 @@
 {
   "asof": "2026-12-08",
+  "context_review_artifacts": [
+    {
+      "artifact": "evidence/local-tax-substitution-table.json",
+      "outcomes": [
+        {
+          "context": "read-replacement-quotation-present-in-anchored-main-text",
+          "count": 156,
+          "visible_xml": "counted-relative-source-unresolved"
+        }
+      ],
+      "publication_receipt": "data/local-tax-substitution-table.jsonl",
+      "publication_receipt_sha256": "262f40741ccaea8d8cccd90a7928304233b3d19ada0412e1b5ceaf78d13d1f1d",
+      "reviewed_references": 156,
+      "sha256": "a35a334b077ea7e30c87d9687894ea3ce54c18ea0f3c742594781695314e7527"
+    }
+  ],
+  "context_reviewed": 156,
+  "context_statuses": {
+    "read-replacement-quotation-present-in-anchored-main-text": 156
+  },
   "legal_applicability": "unverified",
   "pending_by_amendment_number": {
     "unnumbered": {
@@ -21,10 +41,6 @@
     },
     "令和1年法律第20号": {
       "address-range-resolved": 1
-    },
-    "令和1年法律第26号": {
-      "address-range-resolved": 9,
-      "counted-relative-insufficient-siblings": 24
     },
     "令和1年法律第28号": {
       "address-range-resolved": 8
@@ -259,9 +275,6 @@
     "令和5年法律第56号": {
       "address-range-resolved": 1
     },
-    "令和5年法律第58号": {
-      "counted-relative-insufficient-siblings": 35
-    },
     "令和5年法律第61号": {
       "address-range-resolved": 4
     },
@@ -384,10 +397,6 @@
     "令和7年法律第41号": {
       "address-range-resolved": 2
     },
-    "令和7年法律第43号": {
-      "address-range-resolved": 12,
-      "counted-relative-insufficient-siblings": 12
-    },
     "令和7年法律第59号": {
       "address-range-resolved": 1
     },
@@ -416,9 +425,6 @@
     "令和8年法律第12号": {
       "address-range-resolved": 13
     },
-    "令和8年法律第23号": {
-      "counted-relative-insufficient-siblings": 16
-    },
     "令和8年法律第25号": {
       "address-range-resolved": 1
     },
@@ -427,10 +433,6 @@
     },
     "令和8年法律第36号": {
       "address-range-resolved": 2
-    },
-    "令和8年法律第37号": {
-      "address-range-resolved": 5,
-      "counted-relative-insufficient-siblings": 17
     },
     "令和8年法律第39号": {
       "address-range-resolved": 1,
@@ -461,9 +463,6 @@
     "令和8年法律第65号": {
       "address-range-resolved": 3,
       "counted-relative-insufficient-siblings": 3
-    },
-    "令和8年法律第66号": {
-      "counted-relative-insufficient-siblings": 18
     },
     "令和8年法律第68号": {
       "address-range-resolved": 2
@@ -546,9 +545,6 @@
     },
     "平成11年法律第202号": {
       "address-range-resolved": 1
-    },
-    "平成11年法律第220号": {
-      "counted-relative-insufficient-siblings": 60
     },
     "平成11年法律第34号": {
       "address-range-resolved": 3
@@ -655,10 +651,6 @@
     "平成14年政令第105号": {
       "address-range-resolved": 7
     },
-    "平成14年法律第119号": {
-      "address-range-resolved": 2,
-      "counted-relative-insufficient-siblings": 9
-    },
     "平成14年法律第124号": {
       "address-range-resolved": 2
     },
@@ -710,19 +702,11 @@
     "平成15年法律第128号": {
       "address-range-resolved": 3
     },
-    "平成15年法律第21号": {
-      "address-range-resolved": 1,
-      "counted-relative-insufficient-siblings": 11
-    },
     "平成15年法律第38号": {
       "address-range-resolved": 1
     },
     "平成15年法律第50号": {
       "address-range-resolved": 1
-    },
-    "平成15年法律第61号": {
-      "address-range-resolved": 4,
-      "counted-relative-insufficient-siblings": 50
     },
     "平成15年法律第71号": {
       "address-range-resolved": 1
@@ -757,10 +741,6 @@
     },
     "平成16年法律第144号": {
       "address-range-resolved": 7
-    },
-    "平成16年法律第146号": {
-      "address-range-resolved": 3,
-      "counted-relative-insufficient-siblings": 1
     },
     "平成16年法律第155号": {
       "address-range-resolved": 1
@@ -1496,9 +1476,6 @@
     "平成27年法律第54号": {
       "address-range-resolved": 2
     },
-    "平成27年法律第55号": {
-      "counted-relative-insufficient-siblings": 10
-    },
     "平成27年法律第59号": {
       "address-range-resolved": 1
     },
@@ -1912,17 +1889,11 @@
     "昭和31年法律第63号": {
       "address-range-resolved": 2
     },
-    "昭和31年法律第81号": {
-      "counted-relative-insufficient-siblings": 26
-    },
     "昭和32年政令第21号": {
       "address-range-resolved": 5
     },
     "昭和32年政令第247号": {
       "address-range-resolved": 2
-    },
-    "昭和32年法律第60号": {
-      "counted-relative-insufficient-siblings": 26
     },
     "昭和33年法律第124号": {
       "address-range-resolved": 2
@@ -1969,27 +1940,17 @@
     "昭和36年法律第182号": {
       "address-range-resolved": 21
     },
-    "昭和36年法律第74号": {
-      "address-range-resolved": 26,
-      "counted-relative-insufficient-siblings": 26
-    },
     "昭和37年政令第246号": {
       "address-range-resolved": 2
     },
     "昭和37年法律第116号": {
       "address-range-resolved": 1
     },
-    "昭和37年法律第51号": {
-      "counted-relative-insufficient-siblings": 26
-    },
     "昭和38年法律第62号": {
       "counted-relative-source-unresolved": 20
     },
     "昭和38年法律第6号": {
       "address-range-resolved": 2
-    },
-    "昭和38年法律第80号": {
-      "counted-relative-insufficient-siblings": 26
     },
     "昭和38年農林省令第72号": {
       "address-range-resolved": 1
@@ -2009,15 +1970,8 @@
     "昭和39年法律第151号": {
       "address-range-resolved": 2
     },
-    "昭和39年法律第169号": {
-      "counted-relative-insufficient-siblings": 68
-    },
     "昭和39年法律第174号": {
       "address-range-resolved": 2
-    },
-    "昭和39年法律第29号": {
-      "address-range-resolved": 26,
-      "counted-relative-insufficient-siblings": 26
     },
     "昭和39年法律第43号": {
       "address-range-resolved": 2
@@ -2182,10 +2136,6 @@
     "昭和51年法律第53号": {
       "address-range-resolved": 14
     },
-    "昭和51年法律第54号": {
-      "address-range-resolved": 10,
-      "counted-relative-insufficient-siblings": 1
-    },
     "昭和51年運輸省令第47号": {
       "address-range-resolved": 1,
       "counted-relative-insufficient-siblings": 2
@@ -2259,10 +2209,6 @@
     "昭和55年法律第40号": {
       "address-range-resolved": 1
     },
-    "昭和55年法律第77号": {
-      "address-range-resolved": 1,
-      "counted-relative-insufficient-siblings": 14
-    },
     "昭和55年郵政省令第13号": {
       "address-range-resolved": 3
     },
@@ -2335,10 +2281,6 @@
     "昭和60年法律第41号": {
       "address-range-resolved": 4,
       "counted-relative-insufficient-siblings": 4
-    },
-    "昭和60年法律第49号": {
-      "address-range-resolved": 1,
-      "counted-relative-insufficient-siblings": 15
     },
     "昭和60年法律第68号": {
       "address-range-resolved": 5
@@ -2425,18 +2367,18 @@
     }
   },
   "pending_by_visible_xml_status": {
-    "address-range-resolved": 8926,
-    "counted-relative-insufficient-siblings": 750,
+    "address-range-resolved": 8826,
+    "counted-relative-insufficient-siblings": 233,
     "counted-relative-source-unresolved": 486
   },
-  "publication_compared": 1056,
-  "publication_pending": 10162,
+  "publication_compared": 1673,
+  "publication_pending": 9545,
   "publication_statuses": {
     "extract-omits-original-targets": 409,
     "extract-retains-all-original-target-numbers": 2,
-    "visible-shortage-omits-original-targets": 549,
-    "visible-window-agrees-with-publication": 15,
-    "visible-window-differs-from-publication": 81
+    "visible-shortage-omits-original-targets": 1066,
+    "visible-window-agrees-with-publication": 69,
+    "visible-window-differs-from-publication": 127
   },
   "references": 11218,
   "review_artifacts": [
@@ -2473,27 +2415,52 @@
       "artifact": "evidence/counted-supplement-article-publication.json",
       "outcomes": [
         {
-          "count": 15,
+          "count": 69,
           "publication": "visible-window-agrees-with-publication",
           "visible_xml": "address-range-resolved"
         },
         {
-          "count": 81,
+          "count": 114,
           "publication": "visible-window-differs-from-publication",
           "visible_xml": "address-range-resolved"
         },
         {
-          "count": 549,
+          "count": 996,
           "publication": "visible-shortage-omits-original-targets",
           "visible_xml": "counted-relative-insufficient-siblings"
         }
       ],
       "publication_receipt": "data/counted-supplement-article-publication.jsonl",
-      "publication_receipt_sha256": "6f3df85a5c946d4a5874342cd2dd809df4fca031daee59816859594134b7d818",
-      "reviewed_references": 645,
-      "sha256": "265d403a3fa5841c6fa14462a5a1c3d20274bc14e1dbee730910ba3e05b6a06e"
+      "publication_receipt_sha256": "73362fbecac544b5122d70dbb6fd1a5ae14b6b32d6d702942bb9a3f8d4901643",
+      "reviewed_references": 1179,
+      "sha256": "d64708217ee7a2117f9bf5eb96a3c6ac056283bce9269fc777466d11ab1fc443"
+    },
+    {
+      "artifact": "evidence/counted-supplement-paragraph-publication.json",
+      "outcomes": [
+        {
+          "count": 13,
+          "publication": "visible-window-differs-from-publication",
+          "visible_xml": "address-range-resolved"
+        },
+        {
+          "count": 70,
+          "publication": "visible-shortage-omits-original-targets",
+          "visible_xml": "counted-relative-insufficient-siblings"
+        }
+      ],
+      "publication_receipt": "data/counted-supplement-paragraph-publication.jsonl",
+      "publication_receipt_sha256": "35e1d1aa6c30536a2a62c0ca84e5c3c3a6dab2a4f063aa114a4ef71a12fa9b69",
+      "reviewed_references": 83,
+      "sha256": "cdcfffcd3f61c7bb0b49e9c886837245b999fbb20ea2874e6ffbf5e1fbbdca39"
     }
   ],
   "supplement_receipt_sha256": "f5bf2071acd3a101fec0d98e7603967a3f5df94b8836197ceca82ff24fb100a4",
-  "supplement_report_sha256": "afafcc8e748e619c62c85cd815cf88e7417c2acee14e3472f1aea171100051ee"
+  "supplement_report_sha256": "afafcc8e748e619c62c85cd815cf88e7417c2acee14e3472f1aea171100051ee",
+  "without_publication_or_context_review": 9389,
+  "without_publication_or_context_review_by_visible_xml_status": {
+    "address-range-resolved": 8826,
+    "counted-relative-insufficient-siblings": 233,
+    "counted-relative-source-unresolved": 330
+  }
 }

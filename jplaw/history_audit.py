@@ -56,9 +56,15 @@ def main():
     parser.add_argument("--data", type=Path, default=Path("data"))
     parser.add_argument("--manifest", type=Path, action="append", required=True)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--verify", action="store_true", help="Require the archived audit result to match")
     args = parser.parse_args()
     result = audit(args.data, args.manifest)
-    write_atomic(args.output, json_bytes(result))
+    raw = json_bytes(result)
+    if args.verify:
+        if args.output.read_bytes() != raw:
+            raise ValueError("Historical structure audit differs from replay")
+    else:
+        write_atomic(args.output, raw)
     print(f"Compared {result['expected_revisions']} archived revisions, "
           f"{len(result['mismatches'])} mismatches")
     return bool(result["mismatches"])

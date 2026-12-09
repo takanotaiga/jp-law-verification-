@@ -24,6 +24,8 @@ ASOF ?= 2026-12-08
 .PHONY: foreign-measurement-fee-audit foreign-measurement-tariff-audit april-2016-citation-audit currency-payment-basis-audit
 .PHONY: currency-rule-census citation-probability-audit counted-reference-witness-audit counted-reference-index-audit counted-source-review-audit
 .PHONY: counted-supplement-audit counted-supplement-publication-audit counted-meti-ordinances-audit numbered-appendix-audit okinawa-hotel-appendix-audit semantic-relation-audit local-citation-pilot-audit water-meter-history-audit
+.PHONY: adult-guardianship-phased-audit
+.PHONY: history-backlog-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -64,6 +66,22 @@ history-candidate-audit:
 		--manifest evidence/history-128-next-batch.json \
 		--lean-output evidence/cases/HistoricalCandidateTargets.lean \
 		--output evidence/history-128-candidate-certificates.json
+
+HISTORY_BACKLOG_MANIFESTS = --manifest evidence/history-192-priority-batch.json \
+	--manifest evidence/history-resumed-batch.json \
+	--manifest evidence/history-remaining-priority-batch.json \
+	--manifest evidence/history-priority-retry.json
+
+history-backlog-audit:
+	lake build
+	$(PYTHON) -m jplaw.history_audit --verify $(HISTORY_BACKLOG_MANIFESTS) \
+		--output evidence/history-backlog-batch-audit.json
+	$(PYTHON) -m jplaw.history_target_refresh --verify --summary-only \
+		--report evidence/historical-cross-references.json $(HISTORY_BACKLOG_MANIFESTS) \
+		--manifest evidence/history-backlog-prior-bodies.json --output evidence/history-backlog-summary.json
+	$(PYTHON) -m jplaw.history_candidate_proof --verify $(HISTORY_BACKLOG_MANIFESTS) \
+		--baseline evidence/historical-cross-references.json --report evidence/history-backlog-target-changes.json \
+		--lean-output evidence/cases/HistoricalBacklogTargets.lean --output evidence/history-backlog-certificates.json
 
 history-unqualified-item-audit:
 	lake build
@@ -205,12 +223,35 @@ counted-supplement-publication-audit:
 		--rows data/counted-supplement-article-publication.jsonl \
 		--lean-output evidence/cases/CountedSupplementArticlePublications.lean \
 		--proof-manifest evidence/counted-supplement-article-publication-certificates.json
+	$(PYTHON) -m jplaw.counted_supplement_paragraph_publication --verify \
+		--output evidence/counted-supplement-paragraph-publication.json \
+		--rows data/counted-supplement-paragraph-publication.jsonl \
+		--lean-output evidence/cases/CountedSupplementParagraphPublications.lean \
+		--proof-manifest evidence/counted-supplement-paragraph-publication-certificates.json
+	$(PYTHON) -m jplaw.local_tax_substitution_table --verify \
+		--output evidence/local-tax-substitution-table.json \
+		--rows data/local-tax-substitution-table.jsonl \
+		--lean-output evidence/cases/LocalTaxSubstitutionTableCertificates.lean \
+		--proof-manifest evidence/local-tax-substitution-table-certificates.json
 	$(PYTHON) -m jplaw.counted_supplement_coverage --verify \
 		--publication evidence/counted-supplement-publication.json \
 		--publication evidence/counted-supplement-1962.json \
 		--publication evidence/counted-supplement-article-publication.json \
+		--publication evidence/counted-supplement-paragraph-publication.json \
+		--context-review evidence/local-tax-substitution-table.json \
 		--publication-rows data/counted-supplement-article-publication.jsonl \
+		--publication-rows data/counted-supplement-paragraph-publication.jsonl \
+		--publication-rows data/local-tax-substitution-table.jsonl \
 		--output evidence/counted-supplement-publication-coverage.json
+	$(PYTHON) -m jplaw.supplement_window_crosscheck --verify --compare
+	$(PYTHON) -m jplaw.supplement_salary_amendment_replay --verify \
+		--output evidence/supplement-salary-amendment-replay.json
+
+adult-guardianship-phased-audit:
+	$(PYTHON) -m jplaw.adult_guardianship_phased --verify \
+		--report evidence/adult-guardianship-phased.json \
+		--lean-output evidence/cases/AdultGuardianshipPhasedCertificates.lean \
+		--manifest evidence/adult-guardianship-phased-certificates.json
 
 counted-meti-ordinances-audit:
 	$(PYTHON) -m jplaw.counted_meti_ordinances --verify

@@ -46,6 +46,17 @@ class CountedSupplementCoverageTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "projection receipt could not be verified"):
             evaluate(self.census, BytesIO(self.receipt), [("publication", report)], [("rows", rows + b"\n")])
 
+    def test_context_reviews_do_not_count_as_publications_and_must_be_disjoint(self):
+        report = json_bytes({**self.bound, "projections": [self.observation]})
+        result = evaluate(self.census, BytesIO(self.receipt), [], context_reviews=[("context", report)])
+        self.assertEqual(result["publication_compared"], 0)
+        self.assertEqual(result["publication_pending"], 1)
+        self.assertEqual(result["context_reviewed"], 1)
+        self.assertEqual(result["without_publication_or_context_review"], 0)
+        with self.assertRaisesRegex(ValueError, "does not bind one supplementary receipt row"):
+            evaluate(self.census, BytesIO(self.receipt), [("publication", report)],
+                     context_reviews=[("context", report)])
+
 
 if __name__ == "__main__":
     unittest.main()

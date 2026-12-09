@@ -1,0 +1,240 @@
+{
+  "asof": "2026-12-08",
+  "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "consumer_presuppositions": {
+    "consumer_supplies": "the consumer must furnish the goods, rights, services, or other subject matter",
+    "contract_clause": "a consumer-contract clause grants the business a cancellation right",
+    "day_boundary": "Japan civil dates; conclusion on the commencement date is outside the prior-contract saving",
+    "only_reason": "the supplied adjudication is the only ground for that cancellation right"
+  },
+  "consumer_trigger_model": {
+    "amended": [
+      "assistance",
+      "special-assistant"
+    ],
+    "ordinary-old": [
+      "guardianship",
+      "curatorship",
+      "assistance"
+    ],
+    "preserved-old": [
+      "guardianship",
+      "curatorship",
+      "assistance"
+    ]
+  },
+  "indexed_editions": {
+    "civil-phase-early": {
+      "catalogue_date_label": "2027-06-23",
+      "catalogue_remarks": "公布の日から起算して一年を超えない範囲内において政令で定める日",
+      "catalogue_unenforced": "○",
+      "locator": "129AC0000000089_20270623_508AC0000000045/129AC0000000089_20270623_508AC0000000045.xml",
+      "passages": {},
+      "raw_sha256": "07cbf5a04a8629552a6fc9f70951e514e8e76e0e089ff1cc7748820d5b127ba7",
+      "revision": "129AC0000000089_20270623_508AC0000000045",
+      "source": "bulk"
+    },
+    "civil-phase-general": {
+      "catalogue_date_label": "2028-12-23",
+      "catalogue_remarks": "公布の日から起算して二年六月を超えない範囲内において政令で定める日",
+      "catalogue_unenforced": "○",
+      "locator": "129AC0000000089_20281223_508AC0000000045/129AC0000000089_20281223_508AC0000000045.xml",
+      "passages": {},
+      "raw_sha256": "3707cffd1de626f307e45caca046af699faae43628d4960fb90bb86a489fd2b4",
+      "revision": "129AC0000000089_20281223_508AC0000000045",
+      "source": "bulk"
+    },
+    "civil-phase-late": {
+      "catalogue_date_label": "2029-06-23",
+      "catalogue_remarks": "公布の日から起算して三年を超えない範囲内において政令で定める日",
+      "catalogue_unenforced": "○",
+      "locator": "129AC0000000089_20290623_508AC0000000045/129AC0000000089_20290623_508AC0000000045.xml",
+      "passages": {},
+      "raw_sha256": "1ee4e61978838b6704980e0ecdb91f41c3327f0ace1e3af90489daf45c16b6ef",
+      "revision": "129AC0000000089_20290623_508AC0000000045",
+      "source": "bulk"
+    },
+    "consumer-general-projection": {
+      "catalogue_date_label": "2028-12-23",
+      "catalogue_remarks": "民法等の一部を改正する法律（令和八年法律第四十五号）の施行の日",
+      "catalogue_unenforced": "○",
+      "locator": "412AC0000000061_20281223_508AC0000000046/412AC0000000061_20281223_508AC0000000046.xml",
+      "passages": {
+        "8_3": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "printed_article_number": "8_3",
+          "text": "事業者に対し、消費者が補助開始の審判又は特定補助人を付する処分の審判を受けたことのみを理由とする解除権を付与する消費者契約（消費者が事業者に対し物品、権利、役務その他の消費者契約の目的となるものを提供することとされているものを除く。）の条項は、無効とする。"
+        }
+      },
+      "raw_sha256": "6d98438ab88f3108c17f267f1d726ba285bf5af4e962e1be194cd7fcd767cce0",
+      "revision": "412AC0000000061_20281223_508AC0000000046",
+      "source": "bulk"
+    },
+    "consumer-promulgated": {
+      "catalogue_date_label": "2026-06-24",
+      "catalogue_remarks": "",
+      "catalogue_unenforced": "",
+      "locator": "412AC0000000061_20260624_508AC0000000046/412AC0000000061_20260624_508AC0000000046.xml",
+      "passages": {
+        "8_3": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "printed_article_number": "8_3",
+          "text": "事業者に対し、消費者が後見開始、保佐開始又は補助開始の審判を受けたことのみを理由とする解除権を付与する消費者契約（消費者が事業者に対し物品、権利、役務その他の消費者契約の目的となるものを提供することとされているものを除く。）の条項は、無効とする。"
+        }
+      },
+      "raw_sha256": "e26a603462f601171c4470a4a5b50368de7022102fac513f284d419c20bc139f",
+      "revision": "412AC0000000061_20260624_508AC0000000046",
+      "source": "bulk"
+    },
+    "registry-current": {
+      "catalogue_date_label": "2026-09-03",
+      "catalogue_remarks": "",
+      "catalogue_unenforced": "",
+      "locator": "322AC0000000224_20260903_508AC0000000027/322AC0000000224_20260903_508AC0000000027.xml",
+      "passages": {
+        "article-64": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "printed_article_number": "64",
+          "text": "遺言による認知の場合には、遺言執行者は、その就職の日から十日以内に、認知に関する遺言の謄本を添附して、第六十条又は第六十一条の規定に従つて、その届出をしなければならない。"
+        },
+        "article-81-2-application": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[8]/Article[4]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "printed_article_number": "81",
+          "text": "届書には、次に掲げる事項を記載し、未成年後見人の指定に関する遺言の謄本を添付しなければならない。"
+        },
+        "article-81-2-item-1": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[8]/Article[4]/Paragraph[2]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "printed_article_number": "81",
+          "text": "後見開始の原因及び年月日"
+        }
+      },
+      "raw_sha256": "caadc816dbda89050e23d93dbfbecc9066afd76e817b27a2ccca76dd05e3a671",
+      "revision": "322AC0000000224_20260903_508AC0000000027",
+      "source": "bulk"
+    },
+    "registry-early-projection": {
+      "catalogue_date_label": "2027-06-23",
+      "catalogue_remarks": "民法等改正法附則第一条第二号に掲げる規定の施行の日",
+      "catalogue_unenforced": "○",
+      "locator": "322AC0000000224_20270623_508AC0000000046/322AC0000000224_20270623_508AC0000000046.xml",
+      "passages": {
+        "article-64": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "printed_article_number": "64",
+          "text": "遺言による認知の場合には、遺言執行者は、その就職の日から十日以内に、認知に関する遺言書等（民法第千四条第一項に規定する遺言書等をいう。以下この条及び第八十一条第二項において同じ。）の謄本又は遺言書等の内容を記載した書面を添付して、第六十条又は第六十一条の規定に従つて、その届出をしなければならない。"
+        },
+        "article-81-2-application": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[8]/Article[4]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "printed_article_number": "81",
+          "text": "届書には、次に掲げる事項を記載し、未成年後見人の指定に関する遺言書等の謄本又は遺言書等の内容を記載した書面を添付しなければならない。"
+        },
+        "article-81-2-item-1": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[8]/Article[4]/Paragraph[2]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "printed_article_number": "81",
+          "text": "後見開始の原因及び年月日"
+        }
+      },
+      "raw_sha256": "6a371b45df294f7f8990722df1f220ab59fc203b27e6db37a0623af33cf21c88",
+      "revision": "322AC0000000224_20270623_508AC0000000046",
+      "source": "bulk"
+    },
+    "registry-general-projection": {
+      "catalogue_date_label": "2028-12-23",
+      "catalogue_remarks": "民法等の一部を改正する法律（令和八年法律第四十五号）の施行の日",
+      "catalogue_unenforced": "○",
+      "locator": "322AC0000000224_20281223_508AC0000000046/322AC0000000224_20281223_508AC0000000046.xml",
+      "passages": {
+        "article-64": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[3]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "printed_article_number": "64",
+          "text": "遺言による認知の場合には、遺言執行者は、その就職の日から十日以内に、認知に関する遺言書等（民法第千四条第一項に規定する遺言書等をいう。以下この条及び第八十一条第二項において同じ。）の謄本又は遺言書等の内容を記載した書面を添付して、第六十条又は第六十一条の規定に従つて、その届出をしなければならない。"
+        },
+        "article-81-2-application": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[8]/Article[4]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+          "printed_article_number": "81",
+          "text": "届書には、次に掲げる事項を記載し、未成年後見人の指定に関する遺言書等の謄本又は遺言書等の内容を記載した書面を添付しなければならない。"
+        },
+        "article-81-2-item-1": {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[8]/Article[4]/Paragraph[2]/Item[1]/ItemSentence[1]/Sentence[1]",
+          "printed_article_number": "81",
+          "text": "未成年後見の開始の原因及び年月日"
+        }
+      },
+      "raw_sha256": "8fddaf49cd7f0137a47503d77dbaf3d5806c91b97cfa56d210bb87c96f9815a5",
+      "revision": "322AC0000000224_20281223_508AC0000000046",
+      "source": "bulk"
+    }
+  },
+  "limitations": [
+    "the primary act states that the three dates are to be designated by Cabinet Order",
+    "this run establishes no final delegated date; repository assumptions retain e-Gov dates as projected labels",
+    "no temporal ordering is assumed between separately specified dates",
+    "the consumer truth values are limited to the invalidity test supplied by Article 8-3 and the reviewed transition",
+    "the particular grounds and effective rules for actual adults, penalties and other provisions are not transcribed into this model"
+  ],
+  "phase_assignments": {
+    "2": "general",
+    "3": "general",
+    "4": "general",
+    "5": "publication",
+    "consumer-8_3": "general",
+    "registry-64": "early",
+    "registry-81-application": "early",
+    "registry-81-item-1": "general"
+  },
+  "promulgation": "2026-06-24",
+  "relative_reference": {
+    "baseline_case_sha256": "a776ccc2ef6484b724e0bb7185d8f3657f6b637d38ac55929d6d2e10008fcd5a",
+    "baseline_outcomes": {
+      "visible-shortage-omits-original-targets": 157,
+      "visible-window-agrees-with-publication": 1,
+      "visible-window-differs-from-publication": 52
+    },
+    "printed": "前三条",
+    "promulgated_targets": [
+      2,
+      3,
+      4
+    ]
+  },
+  "sources": {
+    "act45": {
+      "anchors": {
+        "DA00703": "第一条　この法律は、公布の日から起算して二年六月を超えない範囲内において政令で定める日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。",
+        "DA00704": "一　附則第九条の規定　公布の日",
+        "DA00705": "二　第一条中民法第八百九十一条第五号の改正規定、同法第九百六十八条の改正規定（次号に掲げる改正規定を除く。）、同法第九百七十条第一項及び第九百七十三条の改正規定（同条第一項の改正規定を除く。）、同法第九百七十四条の改正規定、同法第九百七十六条の見出しを削り、同条の前に見出しを付する改正規定、同条第一項の改正規定、同条の次に一条を加える改正規定、同法第九百七十九条の見出しを削り、同条の前に見出しを付する改正規定、同条第一項及び第三項の改正規定、同条の次に一条を加える改正規定並びに同法第九百八十条から第九百八十二条まで、第九百八十四条、第千四条（見出しを含む。）、第千五条及び第千二十四条（見出しを含む。）の改正規定並びに第四条中家事事件手続法第二百十一条、第二百十二条及び第二百十四条第二号の改正規定並びに同法別表第一の百二の項及び百三の項の改正規定並びに附則第五条の規定　公布の日から起算して一年を超えない範囲内において政令で定める日",
+        "DA00706": "三　第一条中民法第九百六十七条の改正規定、同法第九百六十八条第二項の改正規定（「含む」の下に「。第九百六十八条の三第二項において同じ」を加える部分に限る。）及び同条の次に二条を加える改正規定並びに第五条の規定　公布の日から起算して三年を超えない範囲内において政令で定める日",
+        "DA00708": "第二条　この法律の施行の日（以下「施行日」という。）前に第一条の規定（前条第二号及び第三号に掲げる改正規定を除く。次項において同じ。）による改正前の民法（以下「旧民法」という。）第七条の規定により後見開始の審判がされた場合（当該審判が取り消された場合を除く。）における当該審判を受けた成年被後見人（民法の一部を改正する法律（平成十一年法律第百四十九号。次条第一項において「平成十一年改正法」という。）附則第三条第一項の規定により旧民法の規定による後見開始の審判を受けた成年被後見人とみなされる者を含む。以下同じ。）並びにその成年後見人及び成年後見監督人（同項の規定によりその成年後見人及び成年後見監督人とみなされる者を含む。以下同じ。）に関する民法の規定の適用については、この附則に特別の定めがある場合を除き、なお従前の例による。",
+        "DA00717": "第三条　施行日前に旧民法第十一条の規定により保佐開始の審判がされた場合（当該審判が取り消された場合を除く。）における当該審判を受けた被保佐人（平成十一年改正法附則第三条第二項の規定により旧民法の規定による保佐開始の審判を受けた被保佐人とみなされる者を含む。以下同じ。）並びにその保佐人（同項の規定によりその保佐人とみなされる者を含む。以下同じ。）及び保佐監督人に関する民法の規定の適用については、この附則に特別の定めがある場合を除き、なお従前の例による。"
+      },
+      "source": {
+        "archive": "ndl/house-enactments/db685a11bc9695bb6fe544a898f69cc2b001273abfb4ec2650c5ddf5e41fdde1.html",
+        "bytes": 186354,
+        "page_title": "民法等の一部を改正する法律",
+        "sha256": "7b980d3ec57692e554dec36789fd93d3c67485c04a44643b48dba6c87fc11097",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260624045.htm"
+      }
+    },
+    "act46": {
+      "anchors": {
+        "CA00030": "第六十四条中「遺言の謄本を添附して」を「遺言書等（民法第千四条第一項に規定する遺言書等をいう。以下この条及び第八十一条第二項において同じ。）の謄本又は遺言書等の内容を記載した書面を添付して」に改める。",
+        "CA00032": "第八十一条第一項中「民法第八百三十八条第一号に規定する場合に開始する後見（以下「未成年者の後見」という。）」を「未成年後見」に、「同法」を「民法」に改め、同条第二項中「遺言の謄本」を「遺言書等の謄本又は遺言書等の内容を記載した書面」に改め、同項第一号中「後見開始」を「未成年後見の開始」に改める。",
+        "CA00168": "第八条の三の見出し中「後見開始の審判等」を「補助開始の審判等」に改め、同条中「後見開始、保佐開始又は」を削り、「審判」の下に「又は特定補助人を付する処分の審判」を加える。",
+        "DA00229": "第一条　この法律は、民法等の一部を改正する法律（令和八年法律第四十五号。以下「民法等改正法」という。）の施行の日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。",
+        "DA00230": "一　附則第五条の規定　公布の日",
+        "DA00231": "二　第六条中戸籍法第六十四条の改正規定及び同法第八十一条第二項の改正規定（同項第一号の改正規定を除く。）　民法等改正法附則第一条第二号に掲げる規定の施行の日",
+        "DA00233": "第二条　民法等改正法附則第二条第一項の規定によりなお従前の例によることとされる同項に規定する成年被後見人、成年後見人及び成年後見監督人並びに民法等改正法附則第三条第一項の規定によりなお従前の例によることとされる同項に規定する被保佐人、保佐人及び保佐監督人については、この法律による改正後のそれぞれの法律の規定（これらの規定を他の法律において準用する場合を含む。）にかかわらず、なお従前の例による。",
+        "DA00235": "第三条　この法律の施行前に締結された消費者契約の条項については、第二十九条の規定による改正後の消費者契約法第八条の三の規定にかかわらず、なお従前の例による。",
+        "DA00237": "第四条　この法律の施行前にした行為及び民法等改正法附則第二条第一項又は第三条第一項の規定によりなお従前の例によることとされる場合におけるこの法律の施行後にした行為に対する罰則の適用については、なお従前の例による。",
+        "DA00239": "第五条　前三条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。"
+      },
+      "source": {
+        "archive": "ndl/house-enactments/5ae59feb23398b0f16987b433e22c9b7384ba5a7fc5cfc6ef9cfa1f5568780e1.html",
+        "bytes": 47842,
+        "page_title": "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+        "sha256": "96382c8b258c38f9a1a2cb43be39732d30c6940b043aad6014e934d2e90a6fc8",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260624046.htm"
+      }
+    }
+  }
+}

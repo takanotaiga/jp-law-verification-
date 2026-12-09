@@ -22,12 +22,13 @@ from jplaw.crossref_asof_audit import address_paths, audit as audit_asof, audit_
 from jplaw.historical_repeal_refs import evaluate as evaluate_repeal_refs, repeal_date
 from jplaw.history_audit import audit as audit_history
 from jplaw.history_candidate_proof import generate as generate_candidate_proofs
+from jplaw.history_coverage import coverage as history_coverage
 from jplaw.history_crossrefs import compare_reports
 from jplaw.history_evaluation import evaluation_dates
 from jplaw.history_gap_audit import NAMESPACE as GAP_NAMESPACE, generate as generate_gap_proofs, observe as observe_gap
 from jplaw.history_lookup import date_candidates
 from jplaw.history_target_refresh import refresh, subset as select_target_citations, verify_source_spans
-from jplaw.history_text import (acquire, acquisition_order, citation_priority, manifest_checksums, read_history_body,
+from jplaw.history_text import (acquire, acquire_batch, acquisition_order, citation_priority, manifest_checksums, read_history_body,
                                 unresolved_coverage)
 from jplaw.history_unqualified_items import TABLE_NODES, inspect_address, numbered_table_rows
 from jplaw.history_unqualified_proof import NAMESPACE as ITEM_NAMESPACE, generate as generate_item_proofs
@@ -36,11 +37,95 @@ from jplaw.model_binding import verify, verify_file
 from jplaw.ndl_history import announcement_date, law_number_key
 from jplaw.prove import check
 from jplaw.semantic import signals
-from jplaw.source import api_law, digest, fetch, manifest
+from jplaw.source import api_law, digest, fetch, manifest, write_atomic
 from jplaw.transition_refs import amendment_key
 
 
 class AcquisitionTests(unittest.TestCase):
+    def test_missing_revision_ledger_lists_partition_and_binds_failure_reason(self):
+        law = "129AC0000000089"
+        revisions = [f"{law}_{day}_504AC0000000102" for day in
+                     ("20221216", "20230401", "20240401", "20250401")]
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            database = root / "index.db"
+            with sqlite3.connect(database) as db:
+                db.execute("CREATE TABLE inventory (law TEXT PRIMARY KEY)")
+                db.execute("INSERT INTO inventory VALUES (?)", (law,))
+                db.execute("CREATE TABLE revision (id TEXT PRIMARY KEY)")
+                db.execute("INSERT INTO revision VALUES (?)", (revisions[0],))
+            cache = root / "api/historical-text"
+            write_atomic(cache / f"{revisions[1]}.xml", b"<Law/>")
+            write_atomic(cache / "batch-failures.json", json.dumps({revisions[2]: {"error": "HTTP 404"}}).encode())
+            manifest = json.dumps({"law_info": {"law_id": law}, "revisions": [
+                {"law_revision_id": revision, "current_revision_status": "PreviousEnforced"}
+                for revision in revisions
+            ]}).encode()
+            write_atomic(root / "api/history" / f"{law}.json", manifest)
+            ledger = BytesIO()
+            result = history_coverage(root, database, ledger)
+        self.assertEqual(result["counts"], {"indexed": 1, "archived": 1, "acquisition-failed": 1, "not-acquired": 1})
+        self.assertEqual(result["missing_body_ledger"], {"records": 2, "sha256": sha256(ledger.getvalue()).hexdigest()})
+        failed, queued = map(json.loads, ledger.getvalue().splitlines())
+        self.assertEqual((failed["revision"], failed["last_error"]), (revisions[2], "HTTP 404"))
+        self.assertEqual((queued["revision"], queued["history_sha256"]), (revisions[3], sha256(manifest).hexdigest()))
+        self.assertNotIn("last_error", queued)
+
+    def test_batch_reuses_cached_bodies_and_resumes_a_prepared_receipt(self):
+        law = "129AC0000000089"
+        revisions = [f"{law}_{day}_504AC0000000102" for day in ("20221216", "20230401", "20240401")]
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            cache = root / "api/historical-text"
+            pending = cache / ".pending-batch.json"
+            database = root / "index.db"
+            output = root / "receipt.json"
+            with sqlite3.connect(database) as db:
+                db.execute("CREATE TABLE revision (id TEXT PRIMARY KEY)")
+                db.execute("CREATE TABLE inventory (law TEXT PRIMARY KEY)")
+                db.execute("INSERT INTO inventory VALUES (?)", (law,))
+            catalog = root / "api/history" / f"{law}.json"
+            write_atomic(catalog, json.dumps({"law_info": {"law_id": law}, "revisions": [
+                {"law_revision_id": revision} for revision in revisions
+            ]}).encode())
+            downloaded = []
+
+            def download(url, path, validate):
+                revision = url.rsplit("/", 1)[-1].split("?", 1)[0]
+                downloaded.append(revision)
+                if downloaded == revisions[:2]:
+                    raise KeyboardInterrupt
+                path.write_text(f"<response><revision_info><law_revision_id>{revision}</law_revision_id>"
+                                "</revision_info><law_full_text><Law><LawBody/></Law></law_full_text></response>")
+                validate(path)
+
+            def interrupt_publication(path, raw):
+                if path == output:
+                    raise KeyboardInterrupt
+                write_atomic(path, raw)
+
+            with patch("jplaw.history_text.fetch", side_effect=download):
+                with self.assertRaises(KeyboardInterrupt):
+                    acquire_batch(root, database, 1, 2, False, output=output)
+                self.assertTrue(read_history_body(root, revisions[0]))
+                self.assertFalse(output.exists())
+                self.assertNotIn("results", json.loads(pending.read_bytes()))
+                with self.assertRaisesRegex(ValueError, "Resume the pending batch"):
+                    acquire_batch(root, database, 1, 2, False, output=root / "other-receipt.json")
+                with patch("jplaw.history_text.write_atomic", side_effect=interrupt_publication):
+                    with self.assertRaises(KeyboardInterrupt):
+                        acquire_batch(root, database, 1, 1, False, output=output)
+                self.assertEqual(downloaded, [revisions[0], revisions[1], revisions[1]])
+
+            prepared = json.loads(pending.read_bytes())["results"]
+            with patch("jplaw.history_text.retrieve_entries", side_effect=AssertionError("Already prepared")):
+                result = acquire_batch(root, database, 1, 1, False, output=output)
+            self.assertEqual(result, prepared)
+            self.assertEqual(json.loads(output.read_bytes()), prepared)
+            self.assertEqual([row["revision"] for row in result], revisions[:2])
+            self.assertFalse(pending.exists())
+            self.assertIsNone(read_history_body(root, revisions[2]))
+
     def test_offline_asof_probe_never_fetches_a_missing_response(self):
         with tempfile.TemporaryDirectory() as folder, patch("jplaw.asof_probe.fetch") as fetch_response:
             with self.assertRaisesRegex(ValueError, "No archived response"):
@@ -229,16 +314,20 @@ class HistoricalEditionTests(unittest.TestCase):
         prior = {"references": [citation(revision)] + [citation(f"missing-{i}") for i in range(40)]
                  + [citation(revision), citation(revision, "2")]}
         original = deepcopy(prior)
+        witnesses = {}
         with patch("jplaw.history_target_refresh.read_history_body",
                    side_effect=lambda root, candidate: (path, raw) if candidate == revision else None):
             with patch("jplaw.history_target_refresh.independent", wraps=independent) as audit:
-                result = refresh(Path("data"), prior)
+                result = refresh(Path("data"), prior, witness_nodes=witnesses)
         self.assertEqual(audit.call_count, 1)
         self.assertEqual(prior, original)
         self.assertEqual(result["edition_results"],
                          {"address-present": 2, "address-absent": 1, "body-unavailable": 40})
 
         self.assertEqual(result["references"][0], result["references"][-2])
+        self.assertEqual(witnesses, {(revision, ("1", "", "")): {
+            "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]": ("Article", "1", 0, 0, 0)
+        }})
 
         with patch("jplaw.history_target_refresh.read_history_body", return_value=(path, raw)) as read:
             self.assertEqual(refresh(Path("data"), prior, {}), {
@@ -395,6 +484,7 @@ class ProofTests(unittest.TestCase):
             ("historical-crossrefs-certificates.json", "HistoricalCitationTargets.lean", None),
             ("historical-single-candidate-certificates.json", "HistoricalSingleCandidateTargets.lean", None),
             ("history-128-candidate-certificates.json", "HistoricalCandidateTargets.lean", "HistoricalCitation.lean"),
+            ("history-backlog-certificates.json", "HistoricalBacklogTargets.lean", "HistoricalCitation.lean"),
             ("history-128-asof-recovered-certificates.json", "HistoricalAsOfRecoveredTargets.lean", "HistoricalCitation.lean"),
             ("historical-unqualified-items-certificates.json", "HistoricalUnqualifiedItems.lean", "HistoricalItem.lean"),
             ("historical-egov-edition-gaps-certificates.json", "HistoricalEditionGaps.lean", "HistoricalAvailability.lean"),

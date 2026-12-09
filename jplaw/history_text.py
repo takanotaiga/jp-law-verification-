@@ -47,8 +47,7 @@ def manifest_checksums(manifests):
     return checksums
 
 
-def acquire(root, database, laws, workers, compress=False, *, exclude=(), limit=None,
-            priority=None, coverage=None, replay=None):
+def revision_catalog(root, database, laws, *, exclude=(), priority=None, replay=None):
     with sqlite3.connect(database.resolve().as_uri() + "?mode=ro", uri=True) as db:
         indexed = {row[0] for row in db.execute("SELECT id FROM revision")}
     catalog = {}
@@ -74,7 +73,10 @@ def acquire(root, database, laws, workers, compress=False, *, exclude=(), limit=
     if replay is not None and catalog.keys() != replay.keys():
         missing = ", ".join(sorted(replay.keys() - catalog.keys()))
         raise ValueError(f"Manifest revisions missing from local history metadata: {missing}")
+    return catalog
 
+
+def retrieve_entries(root, selected, workers, compress, replay=None):
     def retrieve(entry):
         revision, history_sha = entry
         url = f"{API}/law_data/{revision}?response_format=xml"
@@ -107,10 +109,16 @@ def acquire(root, database, laws, workers, compress=False, *, exclude=(), limit=
         except (OSError, ValueError, EOFError, ET.ParseError, zlib.error) as exc:
             return {**result, "error": str(exc)}
 
-    selected = [(revision, catalog[revision]) for revision in
-                acquisition_order(catalog, priority, coverage, limit)]
     with ThreadPoolExecutor(max_workers=workers) as pool:
         return list(pool.map(retrieve, selected))
+
+
+def acquire(root, database, laws, workers, compress=False, *, exclude=(), limit=None,
+            priority=None, coverage=None, replay=None):
+    catalog = revision_catalog(root, database, laws, exclude=exclude, priority=priority, replay=replay)
+    selected = [(revision, catalog[revision]) for revision in
+                acquisition_order(catalog, priority, coverage, limit)]
+    return retrieve_entries(root, selected, workers, compress, replay)
 
 
 def citation_priority(report):
@@ -153,20 +161,39 @@ def acquisition_order(catalog, priority, coverage, limit):
     return selected
 
 
-def acquire_batch(root, database, workers, limit, retry_failures, priority=None, coverage=None):
+def acquire_batch(root, database, workers, limit, retry_failures, priority=None, coverage=None, *, output):
     cache = root / "api" / "historical-text"
     cache.mkdir(parents=True, exist_ok=True)
     ledger_path = cache / "batch-failures.json"
-    with (cache / ".batch.lock").open("a") as lock:
+    pending_path = cache / ".pending-batch.json"
+    lock_path = cache / ".batch.lock"
+    destination = str(output.parent.resolve() / output.name)
+    if output.is_dir() or output.resolve() in {p.resolve() for p in (ledger_path, pending_path, lock_path, database)}:
+        raise ValueError("Historical batch output conflicts with a control file")
+    with lock_path.open("a") as lock:
         fcntl.flock(lock.fileno(), fcntl.LOCK_EX)
-        with sqlite3.connect(database.resolve().as_uri() + "?mode=ro", uri=True) as db:
-            laws = [law for (law,) in db.execute("SELECT law FROM inventory ORDER BY law")]
-        if not laws or any(not LAW_ID.fullmatch(law) for law in laws):
-            raise ValueError("Invalid or empty law inventory")
         ledger = json.loads(ledger_path.read_bytes()) if ledger_path.exists() else {}
-        complete = archived_revision_ids(cache)
-        exclude = complete if retry_failures else complete | ledger.keys()
-        results = acquire(root, database, laws, workers, True, exclude=exclude, limit=limit, priority=priority, coverage=coverage)
+        if pending_path.exists():
+            batch = json.loads(pending_path.read_bytes())
+            if batch["output"] != destination:
+                raise ValueError(f"Resume the pending batch with --output {batch['output']}")
+            print(f"Resuming historical batch of {len(batch['entries'])} revisions", flush=True)
+        else:
+            with sqlite3.connect(database.resolve().as_uri() + "?mode=ro", uri=True) as db:
+                laws = [law for (law,) in db.execute("SELECT law FROM inventory ORDER BY law")]
+            if not laws or any(not LAW_ID.fullmatch(law) for law in laws):
+                raise ValueError("Invalid or empty law inventory")
+            complete = archived_revision_ids(cache)
+            exclude = complete if retry_failures else complete | ledger.keys()
+            catalog = revision_catalog(root, database, laws, exclude=exclude, priority=priority)
+            batch = {"output": destination, "entries": [
+                (revision, catalog[revision]) for revision in acquisition_order(catalog, priority, coverage, limit)
+            ]}
+            write_atomic(pending_path, json_bytes(batch))
+        if "results" not in batch:
+            batch["results"] = retrieve_entries(root, batch["entries"], workers, True)
+            write_atomic(pending_path, json_bytes(batch))
+        results = batch["results"]
         for result in results:
             revision = result["revision"]
             if "error" in result:
@@ -174,6 +201,8 @@ def acquire_batch(root, database, workers, limit, retry_failures, priority=None,
             else:
                 ledger.pop(revision, None)
         write_atomic(ledger_path, json_bytes(ledger))
+        write_atomic(output, json_bytes(results))
+        pending_path.unlink()
         return results
 
 
@@ -207,7 +236,7 @@ def main():
         priority = citation_priority(report) if report is not None else None
         coverage = unresolved_coverage(report) if args.prioritize_unconfirmed else None
         results = acquire_batch(args.data, args.db, args.workers, args.batch_size,
-                                args.retry_failures, priority, coverage)
+                                args.retry_failures, priority, coverage, output=args.output)
     elif args.replay_manifest:
         replay = manifest_checksums(args.replay_manifest)
         if not replay:
@@ -218,7 +247,8 @@ def main():
         if any(not LAW_ID.fullmatch(law) for law in args.law):
             parser.error("Invalid law ID")
         results = acquire(args.data, args.db, args.law, args.workers, args.compress)
-    write_atomic(args.output, json_bytes(results))
+    if not args.all:
+        write_atomic(args.output, json_bytes(results))
     failures = sum("error" in row for row in results)
     print(f"Historical revision bodies: {len(results) - failures}/{len(results)} acquired")
     return bool(failures)

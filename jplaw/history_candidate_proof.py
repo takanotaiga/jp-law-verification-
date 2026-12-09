@@ -7,12 +7,11 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from .audit import independent
 from .crossref_asof_audit import address_paths
 from .crossref_proof import certificate_module, citation_key, target_certificate
 from .history_crossrefs import compare_reports
 from .history_target_refresh import refresh, subset, verify_source_spans
-from .history_text import manifest_checksums, read_history_body
+from .history_text import manifest_checksums
 from .prove import check
 from .source import digest, json_bytes, write_atomic
 
@@ -20,12 +19,12 @@ from .source import digest, json_bytes, write_atomic
 NAMESPACE = "JPVerify.HistoricalCandidateCertificates"
 
 
-def validate_report(data, report, baseline, checksums):
+def validate_report(data, report, baseline, checksums, *, witness_nodes=None):
     if report.get("partial_references") is not True:
         raise ValueError("Expected a changes-only target refresh report")
     before = date.fromisoformat(report["date_before"]) if report["date_before"] else None
     prior = subset(baseline, before)
-    refreshed = refresh(data, prior, checksums)
+    refreshed = refresh(data, prior, checksums, witness_nodes=witness_nodes)
     comparison = compare_reports(prior, refreshed)
     if (report["comparison"] != comparison
             or report["edition_results"] != refreshed["edition_results"]):
@@ -41,7 +40,8 @@ def validate_report(data, report, baseline, checksums):
 
 
 def generate(data, report, baseline, checksums):
-    prior, changes = validate_report(data, report, baseline, checksums)
+    witness_nodes = {}
+    prior, changes = validate_report(data, report, baseline, checksums, witness_nodes=witness_nodes)
     prior_status = {(citation_key(ref["revision"], ref["path"], ref["span"]), target["revision"]): target["status"]
                     for ref in prior for target in ref["targets"]}
     positives = defaultdict(list)
@@ -54,13 +54,11 @@ def generate(data, report, baseline, checksums):
 
     statements, bindings = [], {}
     for revision, observations in sorted(positives.items()):
-        body = read_history_body(data, revision)
-        if body is None or sha256(body[1]).hexdigest() != checksums[revision]:
-            raise ValueError(f"Target body differs from pinned acquisition: {revision}")
-        _, nodes, _ = independent(body[1])
         for ref, target in observations:
             path, = target["paths"]
+            nodes = witness_nodes[revision, tuple(ref["address"])]
             if (ref["law_candidates"] != [revision.split("_", 1)[0]]
+                    or target["source_sha256"] != checksums[revision]
                     or address_paths(nodes, ref["address"]) != [path]):
                 raise ValueError(f"Target witness differs from source: {revision} {path}")
             identifier, statement, binding = target_certificate(ref, revision, path, nodes, checksums[revision],

@@ -1,38 +1,511 @@
 {
-  "平成11年法律第104号": {
-    "article_anchors": ["DA00201", "DA00203", "DA00209", "DA00211"],
-    "filename": "h145104.htm",
-    "hosts": 26,
-    "references": 121,
+  "令和1年法律第26号": {
+    "article_anchors": [
+      "DA00079",
+      "DA00085",
+      "DA00088",
+      "DA00090"
+    ],
+    "hosts": 13,
+    "references": 33,
     "relative": "前二条",
-    "sha256": "f7b85b2617f7a6b51c4c0c63ddee3fb5afb96f8ffb37d269eb3a29578ba64c6d",
-    "supplement_anchor": "DA00199"
-  },
-  "平成14年法律第152号": {
-    "article_anchors": ["DA00544", "DA00557", "DA00560", "DA00563", "DA00565"],
-    "filename": "15520021213152.htm",
-    "hosts": 57,
-    "references": 168,
-    "relative": "前三条",
-    "sha256": "2af96c810cf7c83dc295eccbb4eb7718d4db6a864a57abe6a3d3159ce39a2ac7",
-    "supplement_anchor": "DA00542"
+    "sha256": "b5fc395797e91ba66d997d6f1aac95472c261960b706e10cc143fd978235810e",
+    "supplement_anchor": "DA00077",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19820190607026.htm"
   },
   "令和5年法律第47号": {
-    "article_anchors": ["DA00162", "DA00164", "DA00168", "DA00170", "DA00172"],
-    "filename": "21120230607047.htm",
+    "article_anchors": [
+      "DA00162",
+      "DA00164",
+      "DA00168",
+      "DA00170",
+      "DA00172"
+    ],
     "hosts": 23,
     "references": 146,
     "relative": "前三条",
     "sha256": "ee6292c5feb806c9f9ae55fe2c6598161bd486097c66c70e3a6687ba4a9de5c8",
-    "supplement_anchor": "DA00160"
+    "supplement_anchor": "DA00160",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21120230607047.htm"
+  },
+  "令和5年法律第58号": {
+    "article_anchors": [
+      "DA00116",
+      "DA00121",
+      "DA00123",
+      "DA00129",
+      "DA00133"
+    ],
+    "hosts": 7,
+    "references": 35,
+    "relative": "前三条",
+    "sha256": "e5ba835fd61365b74a10dcb77524a3f2be4d033d26ff90bdf9dd405c5e7b050d",
+    "supplement_anchor": "DA00114",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21120230616058.htm"
+  },
+  "令和7年法律第43号": {
+    "article_anchors": [
+      "DA00153",
+      "DA00158",
+      "DA00160",
+      "DA00162"
+    ],
+    "hosts": 14,
+    "references": 24,
+    "relative": "前二条",
+    "sha256": "055610a400752eea2436bf22047869d3d7a1ebdef728badc23217c3675d84c72",
+    "supplement_anchor": "DA00151",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21720250523043.htm"
+  },
+  "令和8年法律第23号": {
+    "article_anchors": [
+      "DA00582",
+      "DA00586",
+      "DA00590",
+      "DA00592",
+      "DA00594"
+    ],
+    "hosts": 9,
+    "references": 16,
+    "relative": "前三条",
+    "sha256": "e870612d2eddf94cc30bceae319861c7d58fae66f0069ed3a17ead85ca9b6206",
+    "supplement_anchor": "DA00580",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260527023.htm"
+  },
+  "令和8年法律第37号": {
+    "article_anchors": [
+      "DA00103",
+      "DA00105",
+      "DA00113",
+      "DA00116",
+      "DA00118"
+    ],
+    "hosts": 9,
+    "references": 22,
+    "relative": "前三条",
+    "sha256": "b569875d6065c9b431abb0782e24977dcd2a538314fcc3e395328a030a4094e1",
+    "supplement_anchor": "DA00101",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260617037.htm"
   },
   "令和8年法律第46号": {
-    "article_anchors": ["DA00229", "DA00233", "DA00235", "DA00237", "DA00239"],
-    "filename": "22120260624046.htm",
+    "article_anchors": [
+      "DA00229",
+      "DA00233",
+      "DA00235",
+      "DA00237",
+      "DA00239"
+    ],
     "hosts": 59,
     "references": 210,
     "relative": "前三条",
     "sha256": "96382c8b258c38f9a1a2cb43be39732d30c6940b043aad6014e934d2e90a6fc8",
-    "supplement_anchor": "DA00227"
+    "supplement_anchor": "DA00227",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260624046.htm"
+  },
+  "令和8年法律第66号": {
+    "article_anchors": [
+      "DA00078",
+      "DA00080",
+      "DA00082",
+      "DA00084",
+      "DA00090"
+    ],
+    "hosts": 4,
+    "references": 18,
+    "relative": "前三条",
+    "sha256": "3a04301455811db1ec9a7855be6d24ce8db2834e6770848766cd849723c95d80",
+    "supplement_anchor": "DA00076",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260724066.htm"
+  },
+  "平成11年法律第104号": {
+    "article_anchors": [
+      "DA00201",
+      "DA00203",
+      "DA00209",
+      "DA00211"
+    ],
+    "hosts": 26,
+    "references": 121,
+    "relative": "前二条",
+    "sha256": "f7b85b2617f7a6b51c4c0c63ddee3fb5afb96f8ffb37d269eb3a29578ba64c6d",
+    "supplement_anchor": "DA00199",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145104.htm"
+  },
+  "平成11年法律第220号": {
+    "article_anchors": [
+      "DA00206",
+      "DA00211",
+      "DA00213",
+      "DA00216"
+    ],
+    "hosts": 35,
+    "references": 60,
+    "relative": "前二条",
+    "sha256": "ecde4572781eb3d1f5832ae5088684aa994dbd3511f29a2699083efb2fdb0941",
+    "supplement_anchor": "DA00204",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h146220.htm"
+  },
+  "平成14年法律第119号": {
+    "article_anchors": [
+      "DA00171",
+      "DA00173",
+      "DA00178",
+      "DA00179",
+      "DA00182"
+    ],
+    "hosts": 3,
+    "references": 11,
+    "relative": "前三条",
+    "sha256": "b1a27ad0a5da2c7c1e5c100c7d684b1fb7fc7d601b425b30cc98caf9fb13644d",
+    "supplement_anchor": "DA00169",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15520021129119.htm"
+  },
+  "平成14年法律第152号": {
+    "article_anchors": [
+      "DA00544",
+      "DA00557",
+      "DA00560",
+      "DA00563",
+      "DA00565"
+    ],
+    "hosts": 57,
+    "references": 168,
+    "relative": "前三条",
+    "sha256": "2af96c810cf7c83dc295eccbb4eb7718d4db6a864a57abe6a3d3159ce39a2ac7",
+    "supplement_anchor": "DA00542",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15520021213152.htm"
+  },
+  "平成15年法律第21号": {
+    "article_anchors": [
+      "DA00163",
+      "DA00165",
+      "DA00167",
+      "DA00169"
+    ],
+    "hosts": 9,
+    "references": 12,
+    "relative": "前二条",
+    "sha256": "26367323f45f57fc1797653789c3f64c52e7ac6014b4898bf2dafcca29f974a4",
+    "supplement_anchor": "DA00161",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030331021.htm"
+  },
+  "平成15年法律第61号": {
+    "article_anchors": [
+      "DA00180",
+      "DA00182",
+      "DA00186",
+      "DA00189"
+    ],
+    "hosts": 26,
+    "references": 54,
+    "relative": "前二条",
+    "sha256": "17685ce6cb2a517b49138140455f7cb76e05b792bf31a01410dd8304f0fae962",
+    "supplement_anchor": "DA00178",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030530061.htm"
+  },
+  "平成27年法律第55号": {
+    "article_anchors": [
+      "DA00148",
+      "DA00150",
+      "DA00159",
+      "DA00170",
+      "DA00174"
+    ],
+    "hosts": 6,
+    "references": 10,
+    "relative": "前三条",
+    "sha256": "1ae19eda46d6c9cb6b90c3512bce883f18f51103b7416e35b499934cf0f9068a",
+    "supplement_anchor": "DA00146",
+    "url": "https://www.shugiin.go.jp/Internet/itdb_housei.nsf/html/housei/18920150710055.htm"
+  },
+  "昭和31年法律第81号": {
+    "article_anchors": [
+      "DA00382",
+      "DA00384",
+      "DA00386",
+      "DA00388",
+      "DA00390",
+      "DA00392",
+      "DA00394",
+      "DA00395",
+      "DA00396",
+      "DA00398",
+      "DA00400",
+      "DA00401",
+      "DA00402",
+      "DA00407",
+      "DA00409"
+    ],
+    "hosts": 1,
+    "references": 26,
+    "relative": "前十三条",
+    "sha256": "2d6709b5a9641846f072b6ef15f9ecaf311a2ab006063bbee668b5afcb7429e2",
+    "supplement_anchor": "DA00380",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02419560424081.htm"
+  },
+  "昭和32年法律第60号": {
+    "article_anchors": [
+      "DA00396",
+      "DA00398",
+      "DA00400",
+      "DA00402",
+      "DA00404",
+      "DA00405",
+      "DA00407",
+      "DA00409",
+      "DA00410",
+      "DA00411",
+      "DA00412",
+      "DA00413",
+      "DA00414",
+      "DA00415",
+      "DA00416",
+      "DA00418",
+      "DA00419",
+      "DA00421",
+      "DA00423",
+      "DA00425",
+      "DA00427",
+      "DA00429",
+      "DA00432",
+      "DA00433",
+      "DA00434",
+      "DA00440",
+      "DA00442",
+      "DA00444",
+      "DA00446"
+    ],
+    "hosts": 1,
+    "references": 26,
+    "relative": "前二十八条",
+    "sha256": "379dab26bde3bd3384b0364d14985530701b85f5444ded5d3c455c3be654f4e7",
+    "supplement_anchor": "DA00394",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/02619570410060.htm"
+  },
+  "昭和36年法律第74号": {
+    "article_anchors": [
+      "DA00452",
+      "DA00454",
+      "DA00456",
+      "DA00458",
+      "DA00459",
+      "DA00460",
+      "DA00461",
+      "DA00462",
+      "DA00463",
+      "DA00464",
+      "DA00465",
+      "DA00466",
+      "DA00468",
+      "DA00470",
+      "DA00471",
+      "DA00472",
+      "DA00473",
+      "DA00474",
+      "DA00475",
+      "DA00476",
+      "DA00477",
+      "DA00478",
+      "DA00480",
+      "DA00481",
+      "DA00482",
+      "DA00484",
+      "DA00486",
+      "DA00488",
+      "DA00489",
+      "DA00490",
+      "DA00491",
+      "DA00492",
+      "DA00493",
+      "DA00494",
+      "DA00495",
+      "DA00496",
+      "DA00497",
+      "DA00499",
+      "DA00500",
+      "DA00501",
+      "DA00502",
+      "DA00504",
+      "DA00506",
+      "DA00508",
+      "DA00510",
+      "DA00511",
+      "DA00512",
+      "DA00513",
+      "DA00514",
+      "DA00520",
+      "DA00521",
+      "DA00523",
+      "DA00530",
+      "DA00532",
+      "DA00534"
+    ],
+    "citation_articles": {
+      "前三条": 49,
+      "前五十四条": 55
+    },
+    "hosts": 1,
+    "references": 52,
+    "sha256": "aef667b06eef8f83443d58413ac7356070941fd491f448eb07c2243f51456451",
+    "supplement_anchor": "DA00450",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/03819610430074.htm"
+  },
+  "昭和37年法律第51号": {
+    "article_anchors": [
+      "DA00224",
+      "DA00226",
+      "DA00227",
+      "DA00228",
+      "DA00229",
+      "DA00230",
+      "DA00231",
+      "DA00232",
+      "DA00234",
+      "DA00235",
+      "DA00236",
+      "DA00238",
+      "DA00239",
+      "DA00240",
+      "DA00242",
+      "DA00243",
+      "DA00244",
+      "DA00245",
+      "DA00246",
+      "DA00248",
+      "DA00249",
+      "DA00251",
+      "DA00252",
+      "DA00253",
+      "DA00254",
+      "DA00256",
+      "DA00257",
+      "DA00258",
+      "DA00259",
+      "DA00261",
+      "DA00262",
+      "DA00263",
+      "DA00264",
+      "DA00265",
+      "DA00266",
+      "DA00267",
+      "DA00269",
+      "DA00270",
+      "DA00272",
+      "DA00274",
+      "DA00276",
+      "DA00278",
+      "DA00280",
+      "DA00282",
+      "DA00284",
+      "DA00286"
+    ],
+    "hosts": 1,
+    "references": 26,
+    "relative": "前四十五条",
+    "sha256": "c736924d293f6668cb93496a2845f43d5937a5660fa554d6ea922d7ceadbea0b",
+    "supplement_anchor": "DA00222",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04019620331051.htm"
+  },
+  "昭和38年法律第80号": {
+    "article_anchors": [
+      "DA00471",
+      "DA00473",
+      "DA00475",
+      "DA00477",
+      "DA00479",
+      "DA00482",
+      "DA00484",
+      "DA00487",
+      "DA00493",
+      "DA00496",
+      "DA00499",
+      "DA00500",
+      "DA00502",
+      "DA00504",
+      "DA00507",
+      "DA00509",
+      "DA00510",
+      "DA00512",
+      "DA00514",
+      "DA00516",
+      "DA00518",
+      "DA00520",
+      "DA00522",
+      "DA00524",
+      "DA00526"
+    ],
+    "hosts": 1,
+    "references": 26,
+    "relative": "前二十四条",
+    "sha256": "140d421e3b038ab757118c24476668cc5486fa2c29dc8456913df82e827f25b7",
+    "supplement_anchor": "DA00469",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04319630401080.htm"
+  },
+  "昭和39年法律第29号": {
+    "article_anchors": [
+      "DA00104",
+      "DA00106",
+      "DA00107",
+      "DA00109",
+      "DA00110",
+      "DA00111",
+      "DA00112",
+      "DA00115",
+      "DA00117",
+      "DA00118",
+      "DA00120",
+      "DA00121",
+      "DA00122",
+      "DA00123",
+      "DA00125",
+      "DA00127",
+      "DA00129",
+      "DA00130",
+      "DA00131",
+      "DA00132",
+      "DA00133",
+      "DA00139",
+      "DA00141",
+      "DA00143"
+    ],
+    "citation_articles": {
+      "前三条": 21,
+      "前二十三条": 24
+    },
+    "hosts": 1,
+    "references": 52,
+    "sha256": "ed1136e8fb5bea7e647cd9d288a3debeedea9a15dce4468f73dfa66e0566ab49",
+    "supplement_anchor": "DA00102",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04619640331029.htm"
+  },
+  "昭和55年法律第77号": {
+    "article_anchors": [
+      "DA00050",
+      "DA00053",
+      "DA00055",
+      "DA00058",
+      "DA00061"
+    ],
+    "hosts": 3,
+    "references": 15,
+    "relative": "前三条",
+    "sha256": "342a0255fe0a3a902d276317d90ba915b76acbca779ffd06535491698570dccd",
+    "supplement_anchor": "DA00048",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/09119800531077.htm"
+  },
+  "昭和60年法律第49号": {
+    "article_anchors": [
+      "DA00134",
+      "DA00137",
+      "DA00139",
+      "DA00142",
+      "DA00145"
+    ],
+    "hosts": 3,
+    "references": 16,
+    "relative": "前三条",
+    "sha256": "5c31d2f55ca643110d21a5bf289d1275d7baf5f37251907871f041b6c073caac",
+    "supplement_anchor": "DA00132",
+    "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/10219850607049.htm"
   }
 }

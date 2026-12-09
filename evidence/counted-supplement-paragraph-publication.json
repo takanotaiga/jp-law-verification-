@@ -1,0 +1,846 @@
+{
+  "audited_revisions": 83,
+  "cohorts": {
+    "平成16年法律第146号": {
+      "examples": {
+        "visible-shortage-omits-original-targets": {
+          "amendment": "平成16年法律第146号",
+          "comparison": "visible-shortage-omits-original-targets",
+          "legal_applicability": "unverified",
+          "omitted_original_target_paragraphs": [
+            2,
+            3
+          ],
+          "original_target_paragraphs": [
+            2,
+            3,
+            4
+          ],
+          "raw_supplement": {
+            "amend_law_num": "平成一六年一二月一日法律第一四六号",
+            "extract": "true",
+            "label": "附　則"
+          },
+          "reference": {
+            "owner": "/Law[1]/LawBody[1]/SupplProvision[49]/Paragraph[3]",
+            "path": "/Law[1]/LawBody[1]/SupplProvision[49]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前三項",
+            "revision": "328AC1000000182_20251001_506AC1000000080",
+            "source_sha256": "54d86ed082317714b0b0de62ea18662580316f9c76f0ccfa3afe165d429adac7",
+            "span": [
+              0,
+              3
+            ],
+            "status": "counted-relative-supplement-context",
+            "target_scope": "/Law[1]/LawBody[1]/SupplProvision[49]"
+          },
+          "visible_preceding_paragraphs": [
+            {
+              "direct_prose_agrees_with_publication": true,
+              "direct_prose_sha256": "865b0646fc986222bdd61fa96dbbf469883927473ad8b4dc9ea7547ce3b3791c",
+              "number": 1,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[49]/Paragraph[1]",
+              "position": 1
+            },
+            {
+              "direct_prose_agrees_with_publication": false,
+              "direct_prose_sha256": "38473bfba9a8eca92c27864e20a3c7d622050805b4d23902f0f8f26c7bb26c08",
+              "number": 4,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[49]/Paragraph[2]",
+              "position": 2,
+              "xml_direct_prose": "施行日の前日に在職する職員であって同日に退職したとしたならば第三条の規定による改正前の国家公務員退職手当法第四条第三項の規定の適用を受けることとなる者が、引き続いて同項に規定する職員として在職し、かつ、同項の規定に該当する退職をした場合におけるその者に対する退職手当の額は、国家公務員退職手当法第四条第一項及び第六条の四第四項第五号の規定に該当するものとして同法第二条の四、第四条、第五条の二及び第六条の四並びに附則第二十一項の規定により計算した額とする。"
+            }
+          ],
+          "visible_window_numbers": [],
+          "visible_window_observation": "counted-relative-insufficient-siblings"
+        },
+        "visible-window-differs-from-publication": {
+          "amendment": "平成16年法律第146号",
+          "comparison": "visible-window-differs-from-publication",
+          "legal_applicability": "unverified",
+          "omitted_original_target_paragraphs": [
+            4
+          ],
+          "original_target_paragraphs": [
+            2,
+            3,
+            4
+          ],
+          "raw_supplement": {
+            "amend_law_num": "平成一六年一二月一日法律第一四六号",
+            "extract": "true",
+            "label": "附　則"
+          },
+          "reference": {
+            "owner": "/Law[1]/LawBody[1]/SupplProvision[150]/Paragraph[4]",
+            "path": "/Law[1]/LawBody[1]/SupplProvision[150]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前三項",
+            "revision": "324AC0000000252_20261118_508AC0000000080",
+            "source_sha256": "87c0aec2e94ece73251fa8d3e585f27a67eb2886010ac36d9e2b10302d3d4455",
+            "span": [
+              0,
+              3
+            ],
+            "status": "counted-relative-supplement-context",
+            "target_scope": "/Law[1]/LawBody[1]/SupplProvision[150]"
+          },
+          "visible_preceding_paragraphs": [
+            {
+              "direct_prose_agrees_with_publication": true,
+              "direct_prose_sha256": "865b0646fc986222bdd61fa96dbbf469883927473ad8b4dc9ea7547ce3b3791c",
+              "number": 1,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[150]/Paragraph[1]",
+              "position": 1
+            },
+            {
+              "direct_prose_agrees_with_publication": false,
+              "direct_prose_sha256": "680fbbc3df9cbcaeb93b3b82830cf1c574283e45caa856c9aae0fe69ba07d838",
+              "number": 2,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[150]/Paragraph[2]",
+              "position": 2,
+              "xml_direct_prose": "この法律の施行の日（以下「施行日」という。）の前日において総合科学技術会議の常勤の議員、地方財政審議会会長、原子力委員会委員長、中央更生保護審査会委員長、宇宙開発委員会委員長、証券取引等監視委員会委員長、公認会計士・監査審査会会長若しくは航空・鉄道事故調査委員会委員長（以下この項において「総合科学技術会議の常勤の議員等」という。）又は社会保険審査会の委員長若しくは委員、労働保険審査会の常勤の委員、公害健康被害補償不服審査会の常勤の委員、地方財政審議会委員、食品安全委員会の常勤の委員、原子力委員会の常勤の委員、原子力安全委員会の常勤の委員、中央更生保護審査会の常勤の委員、宇宙開発委員会の常勤の委員、土地鑑定委員会の常勤の委員、証券取引等監視委員会委員、公認会計士・監査審査会の常勤の委員、国地方係争処理委員会の常勤の委員、電気通信事業紛争処理委員会の常勤の委員、航空・鉄道事故調査委員会の常勤の委員若しくは運輸審議会の常勤の委員（以下この項において「社会保険審査会委員長等」という。）である者が当該特別職の職員として受ける俸給月額は、同日を含む任期に係る期間は、特別職の職員の給与に関する法律等の一部を改正する法律（平成十七年法律第百十四号）第二条の規定による改正後の特別職の職員の給与に関する法律（次項において「新特別職給与法」という。）第三条第一項、第二項及び第四項の規定にかかわらず、総合科学技術会議の常勤の議員等である者にあっては百二十一万千円、社会保険審査会委員長等である者にあっては百六万六千円とする。"
+            },
+            {
+              "direct_prose_agrees_with_publication": false,
+              "direct_prose_sha256": "6c26170e3f938d951bface80b709e2cfea394ce3cc1f0adfde3b94f7d8a662bd",
+              "number": 3,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[150]/Paragraph[3]",
+              "position": 3,
+              "xml_direct_prose": "施行日の前日において情報公開審査会の常勤の委員である者であって行政機関の保有する個人情報の保護に関する法律等の施行に伴う関係法律の整備等に関する法律（平成十五年法律第六十一号）附則第二条第一項前段の規定により同法の施行の日に情報公開・個人情報保護審査会の常勤の委員として任命されたものとみなされる者が当該特別職の職員として受ける俸給月額は、同項後段の規定による任期に係る期間は、新特別職給与法第三条第一項、第二項及び第四項の規定にかかわらず、百六万六千円とする。"
+            }
+          ],
+          "visible_window_numbers": [
+            1,
+            2,
+            3
+          ],
+          "visible_window_observation": "address-range-resolved"
+        }
+      },
+      "hosts": 2,
+      "layouts": [
+        {
+          "comparison": "visible-window-differs-from-publication",
+          "omissions": [
+            4
+          ],
+          "references": 3,
+          "visible": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "comparison": "visible-shortage-omits-original-targets",
+          "omissions": [
+            2,
+            3
+          ],
+          "references": 1,
+          "visible": [
+            1,
+            4
+          ]
+        }
+      ],
+      "outcomes": {
+        "visible-shortage-omits-original-targets": 1,
+        "visible-window-differs-from-publication": 3
+      },
+      "publication": {
+        "contiguous_publication": [
+          [
+            "DA00078",
+            "附　則"
+          ],
+          [
+            "DB00079",
+            "（施行期日）"
+          ],
+          [
+            "DA00080",
+            "１　この法律は、平成十七年四月一日から施行する。"
+          ],
+          [
+            "DB00081",
+            "（特別職の職員の給与に関する法律の一部改正に伴う経過措置）"
+          ],
+          [
+            "DA00082",
+            "２　この法律の施行の日（以下「施行日」という。）の前日において総合科学技術会議の常勤の議員、地方財政審議会会長、原子力委員会委員長、中央更生保護審査会委員長、宇宙開発委員会委員長、証券取引等監視委員会委員長、公認会計士・監査審査会会長若しくは航空・鉄道事故調査委員会委員長（以下この項において「総合科学技術会議の常勤の議員等」という。）又は社会保険審査会の委員長若しくは委員、労働保険審査会の常勤の委員、公害健康被害補償不服審査会の常勤の委員、地方財政審議会委員、食品安全委員会の常勤の委員、原子力委員会の常勤の委員、原子力安全委員会の常勤の委員、中央更生保護審査会の常勤の委員、宇宙開発委員会の常勤の委員、土地鑑定委員会の常勤の委員、証券取引等監視委員会委員、公認会計士・監査審査会の常勤の委員、国地方係争処理委員会の常勤の委員、電気通信事業紛争処理委員会の常勤の委員、航空・鉄道事故調査委員会の常勤の委員若しくは運輸審議会の常勤の委員（以下この項において「社会保険審査会委員長等」という。）である者が当該特別職の職員として受ける俸給月額は、同日を含む任期に係る期間は、第一条の規定による改正後の特別職の職員の給与に関する法律（次項において「新特別職給与法」という。）第三条第一項、第二項及び第四項の規定にかかわらず、総合科学技術会議の常勤の議員等である者にあっては百三十万千円、社会保険審査会委員長等である者にあっては百十四万六千円とする。"
+          ],
+          [
+            "DA00083",
+            "３　施行日の前日において情報公開審査会の常勤の委員である者であって行政機関の保有する個人情報の保護に関する法律等の施行に伴う関係法律の整備等に関する法律（平成十五年法律第六十一号）附則第二条第一項前段の規定により同法の施行の日に情報公開・個人情報保護審査会の常勤の委員として任命されたものとみなされる者が当該特別職の職員として受ける俸給月額は、同項後段の規定による任期に係る期間は、新特別職給与法第三条第一項、第二項及び第四項の規定にかかわらず、百十四万六千円とする。"
+          ],
+          [
+            "DB00084",
+            "（国家公務員退職手当法の一部改正に伴う経過措置）"
+          ],
+          [
+            "DA00085",
+            "４　施行日の前日に在職する職員であって同日に退職したとしたならば第三条の規定による改正前の国家公務員退職手当法第四条第三項の規定の適用を受けることとなる者が、引き続いて同項に規定する職員として在職し、かつ、同項の規定に該当する退職をした場合におけるその者に対する退職手当については、同項の規定は、なおその効力を有する。"
+          ],
+          [
+            "DB00086",
+            "（政令への委任）"
+          ],
+          [
+            "DA00087",
+            "５　前三項に定めるもののほか、この法律の施行に関し必要な事項は、政令で定める。"
+          ]
+        ],
+        "count": 3,
+        "original_preceding_targets": [
+          {
+            "anchor": "DA00082",
+            "body": "この法律の施行の日（以下「施行日」という。）の前日において総合科学技術会議の常勤の議員、地方財政審議会会長、原子力委員会委員長、中央更生保護審査会委員長、宇宙開発委員会委員長、証券取引等監視委員会委員長、公認会計士・監査審査会会長若しくは航空・鉄道事故調査委員会委員長（以下この項において「総合科学技術会議の常勤の議員等」という。）又は社会保険審査会の委員長若しくは委員、労働保険審査会の常勤の委員、公害健康被害補償不服審査会の常勤の委員、地方財政審議会委員、食品安全委員会の常勤の委員、原子力委員会の常勤の委員、原子力安全委員会の常勤の委員、中央更生保護審査会の常勤の委員、宇宙開発委員会の常勤の委員、土地鑑定委員会の常勤の委員、証券取引等監視委員会委員、公認会計士・監査審査会の常勤の委員、国地方係争処理委員会の常勤の委員、電気通信事業紛争処理委員会の常勤の委員、航空・鉄道事故調査委員会の常勤の委員若しくは運輸審議会の常勤の委員（以下この項において「社会保険審査会委員長等」という。）である者が当該特別職の職員として受ける俸給月額は、同日を含む任期に係る期間は、第一条の規定による改正後の特別職の職員の給与に関する法律（次項において「新特別職給与法」という。）第三条第一項、第二項及び第四項の規定にかかわらず、総合科学技術会議の常勤の議員等である者にあっては百三十万千円、社会保険審査会委員長等である者にあっては百十四万六千円とする。",
+            "number": 2
+          },
+          {
+            "anchor": "DA00083",
+            "body": "施行日の前日において情報公開審査会の常勤の委員である者であって行政機関の保有する個人情報の保護に関する法律等の施行に伴う関係法律の整備等に関する法律（平成十五年法律第六十一号）附則第二条第一項前段の規定により同法の施行の日に情報公開・個人情報保護審査会の常勤の委員として任命されたものとみなされる者が当該特別職の職員として受ける俸給月額は、同項後段の規定による任期に係る期間は、新特別職給与法第三条第一項、第二項及び第四項の規定にかかわらず、百十四万六千円とする。",
+            "number": 3
+          },
+          {
+            "anchor": "DA00085",
+            "body": "施行日の前日に在職する職員であって同日に退職したとしたならば第三条の規定による改正前の国家公務員退職手当法第四条第三項の規定の適用を受けることとなる者が、引き続いて同項に規定する職員として在職し、かつ、同項の規定に該当する退職をした場合におけるその者に対する退職手当については、同項の規定は、なおその効力を有する。",
+            "number": 4
+          }
+        ],
+        "paragraphs": [
+          {
+            "anchor": "DA00080",
+            "body": "この法律は、平成十七年四月一日から施行する。",
+            "number": 1
+          },
+          {
+            "anchor": "DA00082",
+            "body": "この法律の施行の日（以下「施行日」という。）の前日において総合科学技術会議の常勤の議員、地方財政審議会会長、原子力委員会委員長、中央更生保護審査会委員長、宇宙開発委員会委員長、証券取引等監視委員会委員長、公認会計士・監査審査会会長若しくは航空・鉄道事故調査委員会委員長（以下この項において「総合科学技術会議の常勤の議員等」という。）又は社会保険審査会の委員長若しくは委員、労働保険審査会の常勤の委員、公害健康被害補償不服審査会の常勤の委員、地方財政審議会委員、食品安全委員会の常勤の委員、原子力委員会の常勤の委員、原子力安全委員会の常勤の委員、中央更生保護審査会の常勤の委員、宇宙開発委員会の常勤の委員、土地鑑定委員会の常勤の委員、証券取引等監視委員会委員、公認会計士・監査審査会の常勤の委員、国地方係争処理委員会の常勤の委員、電気通信事業紛争処理委員会の常勤の委員、航空・鉄道事故調査委員会の常勤の委員若しくは運輸審議会の常勤の委員（以下この項において「社会保険審査会委員長等」という。）である者が当該特別職の職員として受ける俸給月額は、同日を含む任期に係る期間は、第一条の規定による改正後の特別職の職員の給与に関する法律（次項において「新特別職給与法」という。）第三条第一項、第二項及び第四項の規定にかかわらず、総合科学技術会議の常勤の議員等である者にあっては百三十万千円、社会保険審査会委員長等である者にあっては百十四万六千円とする。",
+            "number": 2
+          },
+          {
+            "anchor": "DA00083",
+            "body": "施行日の前日において情報公開審査会の常勤の委員である者であって行政機関の保有する個人情報の保護に関する法律等の施行に伴う関係法律の整備等に関する法律（平成十五年法律第六十一号）附則第二条第一項前段の規定により同法の施行の日に情報公開・個人情報保護審査会の常勤の委員として任命されたものとみなされる者が当該特別職の職員として受ける俸給月額は、同項後段の規定による任期に係る期間は、新特別職給与法第三条第一項、第二項及び第四項の規定にかかわらず、百十四万六千円とする。",
+            "number": 3
+          },
+          {
+            "anchor": "DA00085",
+            "body": "施行日の前日に在職する職員であって同日に退職したとしたならば第三条の規定による改正前の国家公務員退職手当法第四条第三項の規定の適用を受けることとなる者が、引き続いて同項に規定する職員として在職し、かつ、同項の規定に該当する退職をした場合におけるその者に対する退職手当については、同項の規定は、なおその効力を有する。",
+            "number": 4
+          },
+          {
+            "anchor": "DA00087",
+            "body": "前三項に定めるもののほか、この法律の施行に関し必要な事項は、政令で定める。",
+            "number": 5
+          }
+        ],
+        "relative": "前三項",
+        "source": {
+          "archive": "ndl/house-enactments/6f931c204cc48b85825555637fe10042000cd173b37fe5232c9ba8b1eceb5391.html",
+          "bytes": 27654,
+          "page_title": "特別職の職員の給与に関する法律等の一部を改正する法律",
+          "sha256": "c9eff5e7e1fae4379e763a4def01c26bc3ee971b80983548e32f14d8feb1fd2b",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041201146.htm"
+        },
+        "source_paragraph": 5,
+        "supplement_anchor": "DA00078"
+      },
+      "visible_predecessor_prose_comparisons": {
+        "agrees": 4,
+        "differs": 7
+      },
+      "xml_prose_variants": [
+        {
+          "first_example": {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[150]/Paragraph[2]",
+            "revision": "324AC0000000252_20261118_508AC0000000080",
+            "source_sha256": "87c0aec2e94ece73251fa8d3e585f27a67eb2886010ac36d9e2b10302d3d4455"
+          },
+          "number": 2,
+          "occurrences": 3,
+          "xml_direct_prose": "この法律の施行の日（以下「施行日」という。）の前日において総合科学技術会議の常勤の議員、地方財政審議会会長、原子力委員会委員長、中央更生保護審査会委員長、宇宙開発委員会委員長、証券取引等監視委員会委員長、公認会計士・監査審査会会長若しくは航空・鉄道事故調査委員会委員長（以下この項において「総合科学技術会議の常勤の議員等」という。）又は社会保険審査会の委員長若しくは委員、労働保険審査会の常勤の委員、公害健康被害補償不服審査会の常勤の委員、地方財政審議会委員、食品安全委員会の常勤の委員、原子力委員会の常勤の委員、原子力安全委員会の常勤の委員、中央更生保護審査会の常勤の委員、宇宙開発委員会の常勤の委員、土地鑑定委員会の常勤の委員、証券取引等監視委員会委員、公認会計士・監査審査会の常勤の委員、国地方係争処理委員会の常勤の委員、電気通信事業紛争処理委員会の常勤の委員、航空・鉄道事故調査委員会の常勤の委員若しくは運輸審議会の常勤の委員（以下この項において「社会保険審査会委員長等」という。）である者が当該特別職の職員として受ける俸給月額は、同日を含む任期に係る期間は、特別職の職員の給与に関する法律等の一部を改正する法律（平成十七年法律第百十四号）第二条の規定による改正後の特別職の職員の給与に関する法律（次項において「新特別職給与法」という。）第三条第一項、第二項及び第四項の規定にかかわらず、総合科学技術会議の常勤の議員等である者にあっては百二十一万千円、社会保険審査会委員長等である者にあっては百六万六千円とする。"
+        },
+        {
+          "first_example": {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[150]/Paragraph[3]",
+            "revision": "324AC0000000252_20261118_508AC0000000080",
+            "source_sha256": "87c0aec2e94ece73251fa8d3e585f27a67eb2886010ac36d9e2b10302d3d4455"
+          },
+          "number": 3,
+          "occurrences": 3,
+          "xml_direct_prose": "施行日の前日において情報公開審査会の常勤の委員である者であって行政機関の保有する個人情報の保護に関する法律等の施行に伴う関係法律の整備等に関する法律（平成十五年法律第六十一号）附則第二条第一項前段の規定により同法の施行の日に情報公開・個人情報保護審査会の常勤の委員として任命されたものとみなされる者が当該特別職の職員として受ける俸給月額は、同項後段の規定による任期に係る期間は、新特別職給与法第三条第一項、第二項及び第四項の規定にかかわらず、百六万六千円とする。"
+        },
+        {
+          "first_example": {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[49]/Paragraph[2]",
+            "revision": "328AC1000000182_20251001_506AC1000000080",
+            "source_sha256": "54d86ed082317714b0b0de62ea18662580316f9c76f0ccfa3afe165d429adac7"
+          },
+          "number": 4,
+          "occurrences": 1,
+          "xml_direct_prose": "施行日の前日に在職する職員であって同日に退職したとしたならば第三条の規定による改正前の国家公務員退職手当法第四条第三項の規定の適用を受けることとなる者が、引き続いて同項に規定する職員として在職し、かつ、同項の規定に該当する退職をした場合におけるその者に対する退職手当の額は、国家公務員退職手当法第四条第一項及び第六条の四第四項第五号の規定に該当するものとして同法第二条の四、第四条、第五条の二及び第六条の四並びに附則第二十一項の規定により計算した額とする。"
+        }
+      ]
+    },
+    "昭和39年法律第169号": {
+      "examples": {
+        "visible-shortage-omits-original-targets": {
+          "amendment": "昭和39年法律第169号",
+          "comparison": "visible-shortage-omits-original-targets",
+          "legal_applicability": "unverified",
+          "omitted_original_target_paragraphs": [
+            3,
+            4
+          ],
+          "original_target_paragraphs": [
+            2,
+            3,
+            4
+          ],
+          "raw_supplement": {
+            "amend_law_num": "昭和三九年七月一一日法律第一六九号",
+            "extract": "true",
+            "label": "附　則"
+          },
+          "reference": {
+            "owner": "/Law[1]/LawBody[1]/SupplProvision[76]/Paragraph[3]",
+            "path": "/Law[1]/LawBody[1]/SupplProvision[76]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前三項",
+            "revision": "322AC0000000067_20261203_508AC0000000027",
+            "source_sha256": "8d6b419e7f9808c0cd78bbc54445ba5d555dbb4765db52cedae7ed8ca68ee001",
+            "span": [
+              0,
+              3
+            ],
+            "status": "counted-relative-supplement-context",
+            "target_scope": "/Law[1]/LawBody[1]/SupplProvision[76]"
+          },
+          "visible_preceding_paragraphs": [
+            {
+              "direct_prose_agrees_with_publication": true,
+              "direct_prose_sha256": "110ab9deeaab5da119be21a173ef562160403507402adb836143a583370344e2",
+              "number": 1,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[76]/Paragraph[1]",
+              "position": 1
+            },
+            {
+              "direct_prose_agrees_with_publication": true,
+              "direct_prose_sha256": "be5cf823b476d143905fc702cd325f62c12aaf2b081c628e279abaab3f388cc4",
+              "number": 2,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[76]/Paragraph[2]",
+              "position": 2
+            }
+          ],
+          "visible_window_numbers": [],
+          "visible_window_observation": "counted-relative-insufficient-siblings"
+        }
+      },
+      "hosts": 8,
+      "layouts": [
+        {
+          "comparison": "visible-shortage-omits-original-targets",
+          "omissions": [
+            2,
+            3,
+            4
+          ],
+          "references": 28,
+          "visible": [
+            1
+          ]
+        },
+        {
+          "comparison": "visible-shortage-omits-original-targets",
+          "omissions": [
+            3,
+            4
+          ],
+          "references": 14,
+          "visible": [
+            1,
+            2
+          ]
+        },
+        {
+          "comparison": "visible-shortage-omits-original-targets",
+          "omissions": [
+            2,
+            3
+          ],
+          "references": 26,
+          "visible": [
+            1,
+            4
+          ]
+        }
+      ],
+      "outcomes": {
+        "visible-shortage-omits-original-targets": 68
+      },
+      "publication": {
+        "contiguous_publication": [
+          [
+            "DA00162",
+            "附　則"
+          ],
+          [
+            "DB00163",
+            "（施行期日）"
+          ],
+          [
+            "DA00164",
+            "１　この法律は、昭和四十年四月一日から施行する。ただし、第一条のうち、地方自治法第二百四条第二項の改正規定は、公布の日から施行し昭和三十九年四月一日から適用し、同法第二百六十条の改正規定は、公布の日から施行し、同法第二百八十一条第二項第十五号の改正規定中この法律公布の際現に都が処理している事務に係る部分の規定は、別に法律で定める日から施行する。"
+          ],
+          [
+            "DB00165",
+            "（旧東京都制の効力）"
+          ],
+          [
+            "DA00166",
+            "２　地方自治法附則第二条ただし書によりなお効力を有する旧東京都制第百八十九条から第百九十一条まで及び第百九十八条の規定は、改正後の地方自治法第二百八十一条第二項第十三号から第二十号までに掲げる事務及び第二百八十一条の三第二項に規定する特別区の区長の権限に属する事務に関しては、その適用はないものとする。"
+          ],
+          [
+            "DB00167",
+            "（特別区の議会の議員定数の定限に関する経過措置）"
+          ],
+          [
+            "DA00168",
+            "３　特別区の議会の議員の定数の定限は、改正後の地方自治法第二百八十一条の二の規定にかかわらず、次の一般選挙までなお従前の例による。"
+          ],
+          [
+            "DB00169",
+            "（地方税法の規定の適用）"
+          ],
+          [
+            "DA00170",
+            "４　改正後の地方税法の規定は、特別区たばこ消費税、電気ガス税及び鉱産税に関する部分は昭和四十年四月一日以後に係る分から、その他の部分は昭和四十年度分の地方税から適用し、昭和四十年四月一日前に係る分又は昭和三十九年度分までの地方税については、なお従前の例による。"
+          ],
+          [
+            "DB00171",
+            "（経過規定）"
+          ],
+          [
+            "DA00172",
+            "５　前三項に定めるもののほか、この法律の施行のため必要な経過措置は、政令で定める。"
+          ]
+        ],
+        "count": 3,
+        "original_preceding_targets": [
+          {
+            "anchor": "DA00166",
+            "body": "地方自治法附則第二条ただし書によりなお効力を有する旧東京都制第百八十九条から第百九十一条まで及び第百九十八条の規定は、改正後の地方自治法第二百八十一条第二項第十三号から第二十号までに掲げる事務及び第二百八十一条の三第二項に規定する特別区の区長の権限に属する事務に関しては、その適用はないものとする。",
+            "number": 2
+          },
+          {
+            "anchor": "DA00168",
+            "body": "特別区の議会の議員の定数の定限は、改正後の地方自治法第二百八十一条の二の規定にかかわらず、次の一般選挙までなお従前の例による。",
+            "number": 3
+          },
+          {
+            "anchor": "DA00170",
+            "body": "改正後の地方税法の規定は、特別区たばこ消費税、電気ガス税及び鉱産税に関する部分は昭和四十年四月一日以後に係る分から、その他の部分は昭和四十年度分の地方税から適用し、昭和四十年四月一日前に係る分又は昭和三十九年度分までの地方税については、なお従前の例による。",
+            "number": 4
+          }
+        ],
+        "paragraphs": [
+          {
+            "anchor": "DA00164",
+            "body": "この法律は、昭和四十年四月一日から施行する。ただし、第一条のうち、地方自治法第二百四条第二項の改正規定は、公布の日から施行し昭和三十九年四月一日から適用し、同法第二百六十条の改正規定は、公布の日から施行し、同法第二百八十一条第二項第十五号の改正規定中この法律公布の際現に都が処理している事務に係る部分の規定は、別に法律で定める日から施行する。",
+            "number": 1
+          },
+          {
+            "anchor": "DA00166",
+            "body": "地方自治法附則第二条ただし書によりなお効力を有する旧東京都制第百八十九条から第百九十一条まで及び第百九十八条の規定は、改正後の地方自治法第二百八十一条第二項第十三号から第二十号までに掲げる事務及び第二百八十一条の三第二項に規定する特別区の区長の権限に属する事務に関しては、その適用はないものとする。",
+            "number": 2
+          },
+          {
+            "anchor": "DA00168",
+            "body": "特別区の議会の議員の定数の定限は、改正後の地方自治法第二百八十一条の二の規定にかかわらず、次の一般選挙までなお従前の例による。",
+            "number": 3
+          },
+          {
+            "anchor": "DA00170",
+            "body": "改正後の地方税法の規定は、特別区たばこ消費税、電気ガス税及び鉱産税に関する部分は昭和四十年四月一日以後に係る分から、その他の部分は昭和四十年度分の地方税から適用し、昭和四十年四月一日前に係る分又は昭和三十九年度分までの地方税については、なお従前の例による。",
+            "number": 4
+          },
+          {
+            "anchor": "DA00172",
+            "body": "前三項に定めるもののほか、この法律の施行のため必要な経過措置は、政令で定める。",
+            "number": 5
+          }
+        ],
+        "relative": "前三項",
+        "source": {
+          "archive": "ndl/house-enactments/9f48e32f02801ba17167d12e135a26524a792a6201a3fb095b8080d236b1a713.html",
+          "bytes": 34107,
+          "page_title": "法律第百六十九号（昭三九・七・一一）",
+          "sha256": "cda194e4bb84f0a008285e1af4f1d9df894689ccd1461a54d276cecc020ba309",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04619640711169.htm"
+        },
+        "source_paragraph": 5,
+        "supplement_anchor": "DA00162"
+      },
+      "visible_predecessor_prose_comparisons": {
+        "agrees": 80,
+        "differs": 28
+      },
+      "xml_prose_variants": [
+        {
+          "first_example": {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[23]/Paragraph[1]",
+            "revision": "322AC0000000164_20261001_507AC0000000087",
+            "source_sha256": "9925b6248f492d9f2e244151b68f44a3267ca29fca83bf121dd8c20efc1ef3a6"
+          },
+          "number": 1,
+          "occurrences": 28,
+          "xml_direct_prose": "この法律は、昭和四十年四月一日から施行する。"
+        }
+      ]
+    },
+    "昭和51年法律第54号": {
+      "examples": {
+        "visible-shortage-omits-original-targets": {
+          "amendment": "昭和51年法律第54号",
+          "comparison": "visible-shortage-omits-original-targets",
+          "legal_applicability": "unverified",
+          "omitted_original_target_paragraphs": [
+            4,
+            5
+          ],
+          "original_target_paragraphs": [
+            4,
+            5,
+            6
+          ],
+          "raw_supplement": {
+            "amend_law_num": "昭和五一年六月三日法律第五四号",
+            "extract": "true",
+            "label": "附　則"
+          },
+          "reference": {
+            "owner": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[3]",
+            "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前三項",
+            "revision": "344AC0000000094_20031001_414AC0000000157",
+            "source_sha256": "b64ddeb9f5b071ce8e2d33bef8018de4370dfc36647fad8bb039372ef37cb404",
+            "span": [
+              0,
+              3
+            ],
+            "status": "counted-relative-supplement-context",
+            "target_scope": "/Law[1]/LawBody[1]/SupplProvision[10]"
+          },
+          "visible_preceding_paragraphs": [
+            {
+              "direct_prose_agrees_with_publication": false,
+              "direct_prose_sha256": "8013ea8ae547274d83e85350e2867e0edecf9af8d439e9ec29c8dc9571a105d9",
+              "number": 1,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[1]",
+              "position": 1,
+              "xml_direct_prose": "この法律は、昭和五十一年七月一日から施行する。"
+            },
+            {
+              "direct_prose_agrees_with_publication": false,
+              "direct_prose_sha256": "66dcf329fc63ce5cae458156f4c325ec871aba5264c0009025db27333f67e1f0",
+              "number": 6,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[2]",
+              "position": 2,
+              "xml_direct_prose": "当分の間、この法律による改正後の昭和四十四年度以後における私立学校教職員共済組合からの年金の額の改定に関する法律第四条の六及び第五条の規定は、施行日以後に退職（死亡を含む。）をした組合員に係る年金について準用する。この場合において、同法第四条の六第一項第三号中「遺族年金」とあるのは、「遺族年金（新法第二十五条において準用する国家公務員共済組合法第九十二条の二の規定の適用を受けるものを除く。）」と読み替えるものとする。"
+            }
+          ],
+          "visible_window_numbers": [],
+          "visible_window_observation": "counted-relative-insufficient-siblings"
+        },
+        "visible-window-differs-from-publication": {
+          "amendment": "昭和51年法律第54号",
+          "comparison": "visible-window-differs-from-publication",
+          "legal_applicability": "unverified",
+          "omitted_original_target_paragraphs": [
+            6
+          ],
+          "original_target_paragraphs": [
+            4,
+            5,
+            6
+          ],
+          "raw_supplement": {
+            "amend_law_num": "昭和五一年六月三日法律第五四号",
+            "extract": "true",
+            "label": "附　則"
+          },
+          "reference": {
+            "owner": "/Law[1]/LawBody[1]/SupplProvision[37]/Paragraph[6]",
+            "path": "/Law[1]/LawBody[1]/SupplProvision[37]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前三項",
+            "revision": "328AC0000000245_20261001_507AC0000000087",
+            "source_sha256": "48a14f11cac6689ef603dbf88079a295749efbf9e1b9e1a597d4bc88d38ed1fc",
+            "span": [
+              0,
+              3
+            ],
+            "status": "counted-relative-supplement-context",
+            "target_scope": "/Law[1]/LawBody[1]/SupplProvision[37]"
+          },
+          "visible_preceding_paragraphs": [
+            {
+              "direct_prose_agrees_with_publication": true,
+              "direct_prose_sha256": "fba17628837c7837cb42dfdb15094063bf23e4fa7be2b38cd3ff3128215e0f6d",
+              "number": 1,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[37]/Paragraph[1]",
+              "position": 1
+            },
+            {
+              "direct_prose_agrees_with_publication": true,
+              "direct_prose_sha256": "18c938b941e92de73136664d5f1c84e815380f9ae1bf8669b1fd658f366d81ee",
+              "number": 2,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[37]/Paragraph[2]",
+              "position": 2
+            },
+            {
+              "direct_prose_agrees_with_publication": true,
+              "direct_prose_sha256": "953c143fab1918f6c9592a69b795d7eafe4689eab1192d93a343593d3338905e",
+              "number": 3,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[37]/Paragraph[3]",
+              "position": 3
+            },
+            {
+              "direct_prose_agrees_with_publication": false,
+              "direct_prose_sha256": "7ffbebc63ebb80686539f26ce90641aaca9a9dfcb2178ea9f58c99db7b643579",
+              "number": 4,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[37]/Paragraph[4]",
+              "position": 4,
+              "xml_direct_prose": "改正後の法第二十四条の規定は、施行日以後に生じた事由に基づいて行う退職給付、障害給付又は遺族給付の額の決定又は改定について適用し、施行日前に生じた事由に基づいて行うこれらの給付の額の決定又は改定については、なお従前の例による。"
+            },
+            {
+              "direct_prose_agrees_with_publication": true,
+              "direct_prose_sha256": "9bbc8b192de0e7f535954903c56280db72b69ec04b090de1dc42a8b83b53ebda",
+              "number": 5,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[37]/Paragraph[5]",
+              "position": 5
+            }
+          ],
+          "visible_window_numbers": [
+            3,
+            4,
+            5
+          ],
+          "visible_window_observation": "address-range-resolved"
+        }
+      },
+      "hosts": 2,
+      "layouts": [
+        {
+          "comparison": "visible-window-differs-from-publication",
+          "omissions": [
+            6
+          ],
+          "references": 10,
+          "visible": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "comparison": "visible-shortage-omits-original-targets",
+          "omissions": [
+            4,
+            5
+          ],
+          "references": 1,
+          "visible": [
+            1,
+            6
+          ]
+        }
+      ],
+      "outcomes": {
+        "visible-shortage-omits-original-targets": 1,
+        "visible-window-differs-from-publication": 10
+      },
+      "publication": {
+        "contiguous_publication": [
+          [
+            "DA00095",
+            "附　則"
+          ],
+          [
+            "DB00096",
+            "（施行期日）"
+          ],
+          [
+            "DA00097",
+            "１　この法律は、昭和五十一年七月一日から施行する。ただし、次の各号に掲げる規定は、当該各号に掲げる日から施行する。"
+          ],
+          [
+            "DA00098",
+            "一　第四条及び第六条の規定　昭和五十一年八月一日"
+          ],
+          [
+            "DA00099",
+            "二　第二条中私立学校教職員共済組合法第二十五条の表の改正規定、第三条中私立学校教職員共済組合法等の一部を改正する法律附則第十七項の改正規定及び第五条の規定　昭和四十二年度以後における国家公務員共済組合等からの年金の額の改定に関する法律等の一部を改正する法律（昭和五十一年法律第五十二号）の公布の日から起算して一年六月を超えない範囲内において政令で定める日"
+          ],
+          [
+            "DB00100",
+            "（標準給与に関する経過措置）"
+          ],
+          [
+            "DA00101",
+            "２　この法律の施行の日（以下「施行日」という。）前に組合員の資格を取得して同日まで引き続き組合員の資格を有する者（昭和五十一年七月から標準給与が改定されるべき者を除く。）のうち、同月の標準給与の月額が六万円以下である者（給与月額が五万九千円以上である者を除く。）又は三十一万円である者（給与月額が三十一万五千円未満である者を除く。）の同月から同年九月までの標準給与は、当該標準給与の月額の基礎となつた給与月額をこの法律による改正後の私立学校教職員共済組合法（以下「改正後の法」という。）第二十二条第一項の規定による標準給与の基礎となる給与月額とみなして、改定する。"
+          ],
+          [
+            "DA00102",
+            "３　施行日前にこの法律による改正前の私立学校教職員共済組合法第二十二条第五項の規定により標準給与が定められた組合員で昭和五十一年度に同条第二項の規定の適用を受けないものは、昭和五十一年十月一日に組合員の資格を取得したものとみなして、改正後の法第二十二条第五項の規定を適用する。"
+          ],
+          [
+            "DB00103",
+            "（端数処理に関する経過措置）"
+          ],
+          [
+            "DA00104",
+            "４　改正後の法第二十四条の規定は、施行日以後に生じた事由に基づいて行う退職給付、廃疾給付又は遺族給付の額の決定又は改定について適用し、施行日前に生じた事由に基づいて行うこれらの給付の額の決定又は改定については、なお従前の例による。"
+          ],
+          [
+            "DB00105",
+            "（退職年金等の額に関する経過措置）"
+          ],
+          [
+            "DA00106",
+            "５　第三条の規定による改正後の私立学校教職員共済組合法等の一部を改正する法律（昭和三十六年法律第百四十号。以下「法律第百四十号」という。）附則第八項の規定（昭和四十四年度以後における私立学校教職員共済組合からの年金の額の改定に関する法律等の一部を改正する法律（昭和四十八年法律第百四号）附則第十項において準用する場合を含む。）は、昭和五十年四月一日から施行日の前日までの間に給付事由が生じた長期給付についても、昭和五十一年七月分以後適用する。この場合において、第三条の規定による改正後の法律第百四十号附則第八項第一号中「四百八万円」とあるのは、「三百七十二万円（昭和五十年七月三十一日以前に給付事由が生じた長期給付にあつては、二百九十四万円）」と読み替えるものとする。"
+          ],
+          [
+            "DB00107",
+            "（昭和五十一年七月以後に退職をした長期在職組合員等の退職年金等の最低保障）"
+          ],
+          [
+            "DA00108",
+            "６　当分の間、この法律による改正後の昭和四十四年度以後における私立学校教職員共済組合からの年金の額の改定に関する法律第四条の六及び第五条の規定は、施行日以後に退職（死亡を含む。）をした組合員に係る年金について準用する。この場合において、同法第四条の六第一項第三号中「遺族年金」とあるのは、「遺族年金（新法第二十五条において準用する国家公務員共済組合法第九十二条の二の規定の適用を受けるものを除く。）」と、同法第五条中「第一条の八又は前条第一項第三号」とあるのは、「昭和四十四年度以後における私立学校教職員共済組合からの年金の額の改定に関する法律等の一部を改正する法律（昭和五十一年法律第五十四号）附則第六項において準用する第四条の六第一項第三号」と読み替えるものとする。"
+          ],
+          [
+            "DB00109",
+            "（政令への委任）"
+          ],
+          [
+            "DA00110",
+            "７　前三項に定めるもののほか、この法律の施行に伴う長期給付に関する措置等に関して必要な事項は、政令で定める。"
+          ]
+        ],
+        "count": 3,
+        "original_preceding_targets": [
+          {
+            "anchor": "DA00104",
+            "body": "改正後の法第二十四条の規定は、施行日以後に生じた事由に基づいて行う退職給付、廃疾給付又は遺族給付の額の決定又は改定について適用し、施行日前に生じた事由に基づいて行うこれらの給付の額の決定又は改定については、なお従前の例による。",
+            "number": 4
+          },
+          {
+            "anchor": "DA00106",
+            "body": "第三条の規定による改正後の私立学校教職員共済組合法等の一部を改正する法律（昭和三十六年法律第百四十号。以下「法律第百四十号」という。）附則第八項の規定（昭和四十四年度以後における私立学校教職員共済組合からの年金の額の改定に関する法律等の一部を改正する法律（昭和四十八年法律第百四号）附則第十項において準用する場合を含む。）は、昭和五十年四月一日から施行日の前日までの間に給付事由が生じた長期給付についても、昭和五十一年七月分以後適用する。この場合において、第三条の規定による改正後の法律第百四十号附則第八項第一号中「四百八万円」とあるのは、「三百七十二万円（昭和五十年七月三十一日以前に給付事由が生じた長期給付にあつては、二百九十四万円）」と読み替えるものとする。",
+            "number": 5
+          },
+          {
+            "anchor": "DA00108",
+            "body": "当分の間、この法律による改正後の昭和四十四年度以後における私立学校教職員共済組合からの年金の額の改定に関する法律第四条の六及び第五条の規定は、施行日以後に退職（死亡を含む。）をした組合員に係る年金について準用する。この場合において、同法第四条の六第一項第三号中「遺族年金」とあるのは、「遺族年金（新法第二十五条において準用する国家公務員共済組合法第九十二条の二の規定の適用を受けるものを除く。）」と、同法第五条中「第一条の八又は前条第一項第三号」とあるのは、「昭和四十四年度以後における私立学校教職員共済組合からの年金の額の改定に関する法律等の一部を改正する法律（昭和五十一年法律第五十四号）附則第六項において準用する第四条の六第一項第三号」と読み替えるものとする。",
+            "number": 6
+          }
+        ],
+        "paragraphs": [
+          {
+            "anchor": "DA00097",
+            "body": "この法律は、昭和五十一年七月一日から施行する。ただし、次の各号に掲げる規定は、当該各号に掲げる日から施行する。",
+            "number": 1
+          },
+          {
+            "anchor": "DA00101",
+            "body": "この法律の施行の日（以下「施行日」という。）前に組合員の資格を取得して同日まで引き続き組合員の資格を有する者（昭和五十一年七月から標準給与が改定されるべき者を除く。）のうち、同月の標準給与の月額が六万円以下である者（給与月額が五万九千円以上である者を除く。）又は三十一万円である者（給与月額が三十一万五千円未満である者を除く。）の同月から同年九月までの標準給与は、当該標準給与の月額の基礎となつた給与月額をこの法律による改正後の私立学校教職員共済組合法（以下「改正後の法」という。）第二十二条第一項の規定による標準給与の基礎となる給与月額とみなして、改定する。",
+            "number": 2
+          },
+          {
+            "anchor": "DA00102",
+            "body": "施行日前にこの法律による改正前の私立学校教職員共済組合法第二十二条第五項の規定により標準給与が定められた組合員で昭和五十一年度に同条第二項の規定の適用を受けないものは、昭和五十一年十月一日に組合員の資格を取得したものとみなして、改正後の法第二十二条第五項の規定を適用する。",
+            "number": 3
+          },
+          {
+            "anchor": "DA00104",
+            "body": "改正後の法第二十四条の規定は、施行日以後に生じた事由に基づいて行う退職給付、廃疾給付又は遺族給付の額の決定又は改定について適用し、施行日前に生じた事由に基づいて行うこれらの給付の額の決定又は改定については、なお従前の例による。",
+            "number": 4
+          },
+          {
+            "anchor": "DA00106",
+            "body": "第三条の規定による改正後の私立学校教職員共済組合法等の一部を改正する法律（昭和三十六年法律第百四十号。以下「法律第百四十号」という。）附則第八項の規定（昭和四十四年度以後における私立学校教職員共済組合からの年金の額の改定に関する法律等の一部を改正する法律（昭和四十八年法律第百四号）附則第十項において準用する場合を含む。）は、昭和五十年四月一日から施行日の前日までの間に給付事由が生じた長期給付についても、昭和五十一年七月分以後適用する。この場合において、第三条の規定による改正後の法律第百四十号附則第八項第一号中「四百八万円」とあるのは、「三百七十二万円（昭和五十年七月三十一日以前に給付事由が生じた長期給付にあつては、二百九十四万円）」と読み替えるものとする。",
+            "number": 5
+          },
+          {
+            "anchor": "DA00108",
+            "body": "当分の間、この法律による改正後の昭和四十四年度以後における私立学校教職員共済組合からの年金の額の改定に関する法律第四条の六及び第五条の規定は、施行日以後に退職（死亡を含む。）をした組合員に係る年金について準用する。この場合において、同法第四条の六第一項第三号中「遺族年金」とあるのは、「遺族年金（新法第二十五条において準用する国家公務員共済組合法第九十二条の二の規定の適用を受けるものを除く。）」と、同法第五条中「第一条の八又は前条第一項第三号」とあるのは、「昭和四十四年度以後における私立学校教職員共済組合からの年金の額の改定に関する法律等の一部を改正する法律（昭和五十一年法律第五十四号）附則第六項において準用する第四条の六第一項第三号」と読み替えるものとする。",
+            "number": 6
+          },
+          {
+            "anchor": "DA00110",
+            "body": "前三項に定めるもののほか、この法律の施行に伴う長期給付に関する措置等に関して必要な事項は、政令で定める。",
+            "number": 7
+          }
+        ],
+        "relative": "前三項",
+        "source": {
+          "archive": "ndl/house-enactments/0eb8745efa9597d98949dad73f3646f9d8746198c3e7222f6ef2faff86f216ef.html",
+          "bytes": 36175,
+          "page_title": ">法律第五十四号（昭五一・六・三）",
+          "sha256": "6b85ecbeee2c95464eaf1a74f1d0c24e5f62a69e9a507dc1ac8a2aa2924a893b",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/07719760603054.htm"
+        },
+        "source_paragraph": 7,
+        "supplement_anchor": "DA00095"
+      },
+      "visible_predecessor_prose_comparisons": {
+        "agrees": 40,
+        "differs": 12
+      },
+      "xml_prose_variants": [
+        {
+          "first_example": {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[1]",
+            "revision": "344AC0000000094_20031001_414AC0000000157",
+            "source_sha256": "b64ddeb9f5b071ce8e2d33bef8018de4370dfc36647fad8bb039372ef37cb404"
+          },
+          "number": 1,
+          "occurrences": 1,
+          "xml_direct_prose": "この法律は、昭和五十一年七月一日から施行する。"
+        },
+        {
+          "first_example": {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[37]/Paragraph[4]",
+            "revision": "328AC0000000245_20261001_507AC0000000087",
+            "source_sha256": "48a14f11cac6689ef603dbf88079a295749efbf9e1b9e1a597d4bc88d38ed1fc"
+          },
+          "number": 4,
+          "occurrences": 10,
+          "xml_direct_prose": "改正後の法第二十四条の規定は、施行日以後に生じた事由に基づいて行う退職給付、障害給付又は遺族給付の額の決定又は改定について適用し、施行日前に生じた事由に基づいて行うこれらの給付の額の決定又は改定については、なお従前の例による。"
+        },
+        {
+          "first_example": {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[2]",
+            "revision": "344AC0000000094_20031001_414AC0000000157",
+            "source_sha256": "b64ddeb9f5b071ce8e2d33bef8018de4370dfc36647fad8bb039372ef37cb404"
+          },
+          "number": 6,
+          "occurrences": 1,
+          "xml_direct_prose": "当分の間、この法律による改正後の昭和四十四年度以後における私立学校教職員共済組合からの年金の額の改定に関する法律第四条の六及び第五条の規定は、施行日以後に退職（死亡を含む。）をした組合員に係る年金について準用する。この場合において、同法第四条の六第一項第三号中「遺族年金」とあるのは、「遺族年金（新法第二十五条において準用する国家公務員共済組合法第九十二条の二の規定の適用を受けるものを除く。）」と読み替えるものとする。"
+        }
+      ]
+    }
+  },
+  "cohorts_sha256": "93dccfea162eed9ab049c92b7933a063cd5567881565e4ef7e157004539c4b48",
+  "limitations": [
+    "The compared targets are original printed paragraph numbers.",
+    "Direct prose excludes subordinate items and tables; retained text differences remain source observations.",
+    "Commencement, retroactivity, transitional applicability and legal effect remain unverified."
+  ],
+  "publication_receipt_sha256": "35e1d1aa6c30536a2a62c0ca84e5c3c3a6dab2a4f063aa114a4ef71a12fa9b69",
+  "references": 83,
+  "supplement_receipt_sha256": "f5bf2071acd3a101fec0d98e7603967a3f5df94b8836197ceca82ff24fb100a4",
+  "supplement_report_sha256": "afafcc8e748e619c62c85cd815cf88e7417c2acee14e3472f1aea171100051ee"
+}

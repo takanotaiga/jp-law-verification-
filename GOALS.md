@@ -88,7 +88,34 @@ e-Gov の民法時点指定本文では、2023年3月31日版に第918条第2項
 
 実データのバッチを2回実行し、各32版、計64版を新規取得した。2回の版IDに重複はなく、全64版で展開後のハッシュと独立 XML パーサーでの読込を確認した。追加の履歴本文は計172版になった。Lean ビルドと統合テスト15件が通過した。全履歴本文の取得と全履歴版の構造・参照検証は未了。 [第1バッチ](evidence/history-batch-001.json) · [第2バッチ](evidence/history-batch-002.json)
 
-再現は `python -m jplaw.history_text --all --batch-size 32 --output evidence/history-next-batch.json`。再実行は保存済みの版の次へ進むため、同じ取得結果を照合する場合は各バッチの版IDとハッシュを使う。
+再現は `python -m jplaw.history_text --all --batch-size 32 --output evidence/history-next-batch.json`。完了したバッチの実行後は次の版へ進むため、同じ取得結果を照合する場合は各バッチの版IDとハッシュを使う。
+
+### 取得処理の中断と再開
+
+`--all` は取得前に選んだ版IDと履歴一覧のハッシュを履歴キャッシュの `.pending-batch.json` に保存する。処理が途中で終了した場合は、同じ `--output` で再開し、一覧の先頭から順に取得記録を復元する。取得済みの本文は版IDを再検証して再利用する。結果を確定した後に出力の書き込みが中断した場合は、確定済みの記録を再発行する。
+
+e-Govの8版を選択し、1版をキャッシュした時点で取得プロセスを `SIGKILL` で終了した。再開後の記録には当初の8版が同じ順序と履歴一覧ハッシュで含まれ、独立XML監査で差異は0件だった。中断と再開は計7.27秒。空の本文キャッシュから8版を再取得したところ、3.51秒で全本文のハッシュが再現した。取得記録の出力直前に中断する回帰テストも通過した。保存済み本文を用いた構造の再検査は `python -m jplaw.history_audit --verify --manifest evidence/history-resumed-batch.json --output evidence/history-resumed-batch-audit.json` で実行できる。 [取得記録](evidence/history-resumed-batch.json) · [構造監査](evidence/history-resumed-batch-audit.json)
+
+### 履歴参照の候補版を全件照合
+
+以前の履歴参照レポートで版候補を得た2,400引用を対象に、手元になかった本文をe-Govの版ID指定で取得した。新たに86法令809版を保存した。独立XML監査で11,569,383要素、2,611,266構造ノード、2,801,042文を照合し、差異は0件だった。新規本文の照合で940引用の原文範囲を再検査し、1,161の引用・候補版の組に対象条項があることを確認した。新規1,161組の証明は Lean の trust 0 で公理依存ゼロだった。独立解析で照合した対象節点と祖先の情報を証明生成に再利用し、224.88秒で保存済み証明書の再生成と検査を終えた。 [各版の構造監査](evidence/history-backlog-batch-audit.json) · [追加分の原文照合](evidence/history-backlog-target-changes.json) · [証明書台帳](evidence/history-backlog-certificates.json)
+
+既に保存していた228候補版もハッシュで固定し、この比較対象の全2,814組を再集計した。2,811組で対象条項を確認し、残る3組は2026年4月1日の地方税法第1条第1項第14号に対する同じ1引用の候補版だった。XML検査で拒否した11応答は再取得できた。これら3版の版ID指定は再試行後もHTTP 404を返した。同日の時点指定APIが返す別の候補版には対象条項が存在する。候補版の日付と条項の存否はXMLに基づくもので、個別事案の適用法と経過措置は未検証。 [全候補の集計](evidence/history-backlog-summary.json) · [失敗と再試行](evidence/history-priority-retry.json) · [時点指定APIの照合](evidence/historical-crossrefs-asof-full.json)
+
+履歴一覧54,429版のうち、10,949版は基準索引、1,361版は追加保存の対象として集計した。残る42,119版の内訳は未保存・失敗台帳に記録なし42,116版、取得失敗3版。`python -m jplaw.history_coverage --missing-revisions data/history-missing-revisions-20261209.jsonl --output data/history-coverage-replay.json` で、履歴一覧のハッシュ、本文がない版ID、失敗理由を出力できる。件数は当時のキャッシュから集計した。 [取得率と残件台帳のハッシュ](evidence/history-coverage-after-backlog.json)
+
+再現は固定した索引と履歴一覧を使い、[履歴128版の手順](#履歴128版の追加取得と参照照合の再現)に列挙した引用元の取得記録に加えて、次の版を復元する。
+
+```sh
+python -m jplaw.history_text \
+  --replay-manifest evidence/history-backlog-prior-bodies.json \
+  --replay-manifest evidence/history-192-priority-batch.json \
+  --replay-manifest evidence/history-resumed-batch.json \
+  --replay-manifest evidence/history-remaining-priority-batch.json \
+  --replay-manifest evidence/history-priority-retry.json \
+  --output data/history-backlog-replay.json
+make history-backlog-audit
+```
 
 ## 追加履歴版の構造監査
 
@@ -1101,9 +1128,27 @@ Leanは整数商と剰余を照合してから金額を返す。切捨て後の�
 
 別の4改正法については、142法令・456版の645件を公布文と照合した。549件で公布文の対象が不足し、81件では必要な数の条が見えていても公布時の対象と異なり、15件では対象の条番号が一致した。例えば令和8年法律第46号附則第5条の「前三条」は公布文では第2・3・4条を指す。抄録52件では第3条がなく、単に直前の3条を取ると第1・2・4条になる。公布文の附則第1条第1号は第5条を公布の日から施行すると定めている。一部の抄録では表示された条にも公布文のただし書が含まれないため、条番号の比較と本文の差分を記録した。経過措置の個別適用は未検証。 [令和8年法律第46号の公布文](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260624046.htm#DA00239) · [4改正法の全件比較](evidence/counted-supplement-article-publication.json)
 
-公布文の照合結果を全11,218件の台帳に突き合わせ、1,056件の照合を確認した。内訳は先行条項を欠く958件、条項数が足りても公布時の対象が異なる81件、公布時の条項番号が全て見える17件。残る10,162件のうち、合成本で先行条項が不足する750件を改正法令番号別に残した。 [照合済み範囲と保留台帳](evidence/counted-supplement-publication-coverage.json)
+追加取得した公布文を含め、条参照の監査を23改正法・1,179件・607版に拡張した。996件で対象が不足し、114件で表示順から選んだ条が公布文の対象と異なり、69件で条番号が一致した。前回の645件は各行がバイト単位で一致した。平成11年法律第220号附則第4条「前二条」は60件すべてで対象が不足する。平成15年法律第61号の同じ条番号と語形は、54件中50件が不足、3件が異なる対象、1件が一致した。 [条参照の全件比較](evidence/counted-supplement-article-publication.json)
+
+3改正法の項参照83件も別途照合した。昭和39年法律第169号は68件すべてで第5項「前三項」が指す第2〜4項の一部を抄録が欠く。昭和51年法律第54号の10件は、公布文の第4〜6項に対し表示位置から第3〜5項が選ばれる。3法の照合全体では70件で対象が不足し、13件で項数は足りても対象が異なった。 [項参照の全件比較](evidence/counted-supplement-paragraph-publication.json)
+
+平成16年法律第146号附則第2・3項は、平成17年法律第114号第5条の2005年12月1日施行と同法第6条の2006年4月1日施行を区別して改文を再現すると、後続版の原XML計6件と全文一致した。第4項は平成17年法律第115号附則第11条と平成24年法律第96号附則第12条の改文を再現し、原XMLとの差を2つの引用番号に絞った。対応する改正文と個別事案への適用は未確認。 [施行条項と原XMLの再現](evidence/supplement-salary-amendment-replay.json)
+
+全11,218件のうち1,673件を公布文と照合した。内訳は先行条項を欠く1,475件、条項数が足りても公布時の対象が異なる127件、公布時の条項番号が全て見える71件。残る9,545件のうち、合成本で先行条項が不足する233件を改正法令番号別に記録した。7改正法の12件を別実装で原XMLと公布HTMLから再計算し、条・項の順序と分類が全件一致した。12件は各表示状態から選んだ照合標本で、母集団の誤り率は推定していない。 [照合済み範囲と保留台帳](evidence/counted-supplement-publication-coverage.json) · [独立照合](evidence/supplement-window-crosscheck.json)
 
 `make counted-supplement-audit` は先行する全件参照行を検証し、附則監査のJSON Linesと公布文との照合を再現する。附則原XMLの走査は並行実行下で390.19秒、最大RSS315,772 KiBだった。既に附則監査のJSON Linesがある場合は `make counted-supplement-publication-audit` で公布文との比較から再実行できる。 [実行コマンド](Makefile)
+
+### 地方税法附則の読替表の引用元
+
+地方税法附則第9条の5と第17条の2にある読替表について、26版の156セルを上欄が指定する本則に結び付けた。104セルは上欄に対象条項が明記され、52セルは罫線の開いた連接から上欄を特定した。指定された延べ364項の全てで、各版の本則に中欄の字句が1箇所見つかった。異なる8種類の原文上の位置を、Leanで公理依存ゼロで再検査した。読替前の字句の所在を示す照合であり、個別事案での読替の適用は未検証。 [原XMLとの対応](evidence/local-tax-substitution-table.json) · [証明書](evidence/local-tax-substitution-table-certificates.json)
+
+この156件を公布文と照合した1,673件とは別に記録した。いずれの照合も未実施の9,389件には、表示上の先行条項が不足する233件と、引用元の条項範囲を特定していない330件が含まれる。 [引用元の照合状況](evidence/counted-supplement-publication-coverage.json)
+
+### 令和8年民法改正に連動する施行日
+
+令和8年法律第46号附則第5条の政令委任は2026年6月24日の公布日に施行される。同条が参照する附則第2〜4条は、令和8年法律第45号の一般施行日に連動する。戸籍法第81条第2項では、遺言書の添付に関する改正は第45号附則第1条第2号の施行日、第1号の改正は一般施行日に連動する。e-Govの8版を照合し、未施行版の日付ラベルに政令指定を示す注記があることを記録した。政令による具体的な指定日は未確認。 [公布文と8版の照合](evidence/adult-guardianship-phased.json)
+
+消費者契約法第8条の3に関し、一般施行日前の締結には経過措置が及び、施行日当日の締結にはこの経過措置が及ばないことを、施行日を入力とするモデルで検査した。`make adult-guardianship-phased-audit` で原文との対応と公理依存ゼロのLean証明8件を再検査できる。個別契約での適用は未検証。 [Lean証明書](evidence/adult-guardianship-phased-certificates.json)
 
 ## 経済産業省組織規則の改正省令の範囲
 

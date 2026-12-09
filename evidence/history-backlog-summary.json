@@ -1,0 +1,56 @@
+{
+  "body_unavailable": [
+    {
+      "address": [
+        "1",
+        "1",
+        "14"
+      ],
+      "asof": "2026-04-01",
+      "body_unavailable": [
+        "325AC0000000226_20260401_504AC0000000001",
+        "325AC0000000226_20260401_506AC0000000004",
+        "325AC0000000226_20260401_506AC0000000047"
+      ],
+      "law_candidates": [
+        "325AC0000000226"
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[1]/Article[1]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+      "quote": "昭和二十五年法律第二百二十六号）第一条第一項第十四号",
+      "revision": "416AC0000000075_20260401_506AC0000000033",
+      "source_sha256": "c39ce1fff8848ef50e09fb919a2e47740245111de9f3151643806ce0ca84d513",
+      "span": [
+        80,
+        106
+      ]
+    }
+  ],
+  "comparison": {
+    "after": {
+      "address-present": 2811,
+      "body-unavailable": 3
+    },
+    "before": {
+      "address-present": 604,
+      "body-unavailable": 2210
+    },
+    "changed_pairs": {
+      "body-unavailable -> address-present": 2207
+    },
+    "citations": 2400,
+    "citations_newly_present_in_at_least_one_candidate": 1877
+  },
+  "date_before": null,
+  "edition_results": {
+    "address-present": 2811,
+    "body-unavailable": 3
+  },
+  "manifests": {
+    "evidence/history-192-priority-batch.json": "4757f8946f28dbebb796c68a779e4ac9d51b2b87ae752e659ead3aa949b4d4a4",
+    "evidence/history-backlog-prior-bodies.json": "68eca0a6f47a2b2226af2f81ac745f4f96d5236d1c268f44914c3bcb5cd8624a",
+    "evidence/history-priority-retry.json": "7708a1beb958823a20ced49461dda5922f7fc51a4105f540951aaf6167d38923",
+    "evidence/history-remaining-priority-batch.json": "f620f8c5322f2512c099a11e7897da12d16d64f890892528bf3f8f1b18d54af3",
+    "evidence/history-resumed-batch.json": "2ccff18d38d934849a725264d0c98f208b19981b23c1330c7f5406996324450f"
+  },
+  "source_report_sha256": "b4d2d90c84df757dffc5c0ba71bd99d65df577737222ef0c9da3fa01f39c1cd0"
+}

@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "elements": 11569383,
+    "nodes": 2611266,
+    "parsed_revisions": 809,
+    "sentences": 2801042
+  },
+  "expected_revisions": 809,
+  "manifests": {
+    "evidence/history-192-priority-batch.json": "4757f8946f28dbebb796c68a779e4ac9d51b2b87ae752e659ead3aa949b4d4a4",
+    "evidence/history-priority-retry.json": "7708a1beb958823a20ced49461dda5922f7fc51a4105f540951aaf6167d38923",
+    "evidence/history-remaining-priority-batch.json": "f620f8c5322f2512c099a11e7897da12d16d64f890892528bf3f8f1b18d54af3",
+    "evidence/history-resumed-batch.json": "2ccff18d38d934849a725264d0c98f208b19981b23c1330c7f5406996324450f"
+  },
+  "mismatches": {}
+}

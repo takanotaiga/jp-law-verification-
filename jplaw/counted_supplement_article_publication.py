@@ -20,7 +20,6 @@ from .prove import check, lean_list
 from .source import digest, json_bytes, write_atomic
 
 
-HOUSE = "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/"
 HEADING = re.compile(rf"^第({NUM})条\s+(.+)$")
 VISIBLE_SHORT = "counted-relative-insufficient-siblings"
 VISIBLE_RANGE = "address-range-resolved"
@@ -31,10 +30,20 @@ GRADES = {OMISSION: 0, AGREEMENT: 1, DIFFERENCE: 2}
 NAMESPACE = "JPVerify.CountedSupplementArticlePublications"
 
 
+def published_reference(headings, source_article, relative):
+    direction, numeral, kind = COUNTED_RELATIVE.fullmatch(relative).groups()
+    count = int(number(numeral))
+    if direction != "前" or kind != "条" or not 0 < count < source_article <= len(headings):
+        raise ValueError("The published cohort requires an ordinary preceding-article range")
+    source = headings[source_article - 1]
+    if not source["opening"].startswith(relative):
+        raise ValueError("The anchored reference does not have the printed relative phrase")
+    return {"source_article": source_article, "relative": relative, "count": count,
+            "original_preceding_targets": headings[source_article - 1 - count:source_article - 1]}
+
+
 def published(root, spec, *, offline):
-    if not re.fullmatch(r"[a-z0-9]+\.htm", spec["filename"]):
-        raise ValueError("Expected a House enactment filename")
-    document, source = house_document(root, HOUSE + spec["filename"], offline=offline,
+    document, source = house_document(root, spec["url"], offline=offline,
                                       expected=spec["sha256"], expanded_layout=True)
     start = document.at(spec["supplement_anchor"])
     last = document.at(spec["article_anchors"][-1])
@@ -53,21 +62,25 @@ def published(root, spec, *, offline):
                  "offset_from_supplement_heading": i - start, "opening": match[2]} for i, match in article_headings]
     if [row["article"] for row in headings] != list(range(1, len(headings) + 1)):
         raise ValueError("The supplementary publication does not have consecutive original article numbers")
-    direction, numeral, kind = COUNTED_RELATIVE.fullmatch(spec["relative"]).groups()
-    count = int(number(numeral))
-    if direction != "前" or kind != "条" or not 0 < count < len(headings):
-        raise ValueError("The published cohort requires an ordinary preceding-article range")
-    original = headings[-count - 1:-1]
-    if not headings[-1]["opening"].startswith(spec["relative"]):
-        raise ValueError("The anchored reference does not have the printed relative phrase")
+    if "citation_articles" in spec:
+        references = {"citations": {relative: published_reference(headings, source_article, relative)
+                                    for relative, source_article in spec["citation_articles"].items()}}
+    else:
+        references = published_reference(headings, len(headings), spec["relative"])
     return {"source": source, "supplement_anchor": spec["supplement_anchor"],
-            "contiguous_publication": document.paragraphs[start:last + 1], "article_headings": headings,
-            "source_article": headings[-1]["article"], "relative": spec["relative"], "count": count,
-            "original_preceding_targets": original}
+            "contiguous_publication": document.paragraphs[start:last + 1], "article_headings": headings, **references}
+
+
+def citation_binding(publication, relative):
+    if "citations" in publication:
+        return publication["citations"][relative]
+    return publication
 
 
 def group_rows(receipt, report, cohorts):
     selected = defaultdict(list)
+    formulas = {name: set(spec["citation_articles"]) if "citation_articles" in spec else {spec["relative"]}
+                for name, spec in cohorts.items()}
     fingerprint = sha256()
     count = 0
     keys = set()
@@ -79,13 +92,15 @@ def group_rows(receipt, report, cohorts):
         if name not in cohorts:
             continue
         locator = row["revision"], row["path"], tuple(row["span"])
-        if locator in keys or row["status"] != STATUS or row["quote"] != cohorts[name]["relative"]:
+        if locator in keys or row["status"] != STATUS or row["quote"] not in formulas[name]:
             raise ValueError(f"An occurrence is repeated or has a different formula: {locator}")
         keys.add(locator)
         selected[name].append(row)
     if fingerprint.hexdigest() != report["output_receipt_sha256"] or count != report["references"]:
         raise ValueError("The input receipt differs from the pinned supplement census")
-    if any(len(selected[name]) != spec["references"] or len({row["revision"][:15] for row in selected[name]}) != spec["hosts"]
+    if any(len(selected[name]) != spec["references"]
+           or len({row["revision"][:15] for row in selected[name]}) != spec["hosts"]
+           or {row["quote"] for row in selected[name]} != formulas[name]
            for name, spec in cohorts.items()):
         raise ValueError("All occurrences and hosts of each configured amendment number are required")
     return selected
@@ -105,26 +120,29 @@ def observe(name, ref, raw_scope, nodes, sentences, checksum, original):
     owner = article_path + "/Paragraph[1]"
     intro = owner + "/ParagraphSentence[1]/Sentence[1]"
     start, stop = ref["span"]
+    binding = citation_binding(original, ref["quote"])
+    source_article = binding["source_article"]
+    published_opening = original["article_headings"][source_article - 1]["opening"]
     if (any(any(values[2:]) for _, _, values in visible) or path != intro or ref["owner"] != owner
-            or visible[position][2][1] != str(original["source_article"])
+            or visible[position][2][1] != str(source_article)
             or not 0 <= start < stop <= len(sentences[path])
             or ref["source_sentence"] != sentences[path] or sentences[path][start:stop] != ref["quote"]
-            or sentences[path] != original["article_headings"][-1]["opening"]):
+            or sentences[path] != published_opening):
         raise ValueError("The extract and promulgated source article differ")
     preceding = []
     for offset, address, values in visible[:position]:
         printed = int(values[1])
         opening = re.compile(re.escape(address) + r"/Paragraph\[1\]/ParagraphSentence\[1\]/Sentence\[[1-9]\d*\]")
         body = "".join(text for sentence_path, text in sentences.items() if opening.fullmatch(sentence_path))
-        if not 0 < printed < original["source_article"]:
+        if not 0 < printed < source_article:
             raise ValueError("The display contains an unreviewed earlier original heading")
         preceding.append({"offset": offset, "path": address, "article": printed,
                           "opening_agrees_with_publication": body == original["article_headings"][printed - 1]["opening"]})
     preceding_numbers = [row["article"] for row in preceding]
     if preceding_numbers != sorted(set(preceding_numbers)):
         raise ValueError("Earlier displayed article numbers require a separate order review")
-    expected = [row["article"] for row in original["original_preceding_targets"]]
-    count = original["count"]
+    expected = [row["article"] for row in binding["original_preceding_targets"]]
+    count = binding["count"]
     observed = ref["xml_observation"]
     window = preceding[-count:] if len(preceding) >= count else []
     if not window:
@@ -169,7 +187,8 @@ def evaluate(root, db, config, baseline, receipt, outgoing, *, offline):
                 results[name][disposition] += 1
                 marks[name][row["raw_supplement"]["extract"] or "unmarked"] += 1
                 layout = tuple(item["article"] for item in row["visible_preceding_articles"])
-                layouts[name][(layout, disposition)] += 1
+                formula = ref["quote"] if "citations" in originals[name] else ""
+                layouts[name][(formula, layout, disposition)] += 1
                 examples[name].setdefault(disposition, row)
                 for earlier in row["visible_preceding_articles"]:
                     outcome = "agrees" if earlier["opening_agrees_with_publication"] else "differs"
@@ -183,8 +202,9 @@ def evaluate(root, db, config, baseline, receipt, outgoing, *, offline):
             "cohorts": {name: {"publication": original, "hosts": cohorts[name]["hosts"],
                                "outcomes": dict(results[name]), "extract_markings": dict(marks[name]),
                                "visible_predecessor_opening_comparisons": dict(opening_counts[name]),
-                               "layouts": [{"visible": list(layout), "comparison": grade, "references": count}
-                                           for (layout, grade), count in sorted(layouts[name].items())],
+                               "layouts": [{**({"relative": formula} if formula else {}), "visible": list(layout),
+                                            "comparison": grade, "references": count}
+                                           for (formula, layout, grade), count in sorted(layouts[name].items())],
                                "examples": examples[name]} for name, original in originals.items()},
             "limitations": ["the relative ranges refer to the original supplementary article order",
                             "the independently verified printed numbers are structural lookup evidence",
@@ -195,9 +215,10 @@ def evaluate(root, db, config, baseline, receipt, outgoing, *, offline):
 def generate(report):
     items = []
     for _, cohort in sorted(report["cohorts"].items()):
-        original = cohort["publication"]
-        targets = lean_list([row["article"] for row in original["original_preceding_targets"]], str)
+        publication = cohort["publication"]
         for shape in cohort["layouts"]:
+            original = citation_binding(publication, shape.get("relative", ""))
+            targets = lean_list([row["article"] for row in original["original_preceding_targets"]], str)
             visible = lean_list(shape["visible"], str)
             grade = GRADES[shape["comparison"]]
             items.append(f"⟨{original['source_article']}, {original['count']}, {visible}, {targets}, {grade}⟩")

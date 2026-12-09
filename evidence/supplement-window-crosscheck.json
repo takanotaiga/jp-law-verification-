@@ -1,0 +1,1009 @@
+{
+  "asof": "2026-12-08",
+  "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "counts": {
+    "same": 2,
+    "shifted": 3,
+    "short": 7
+  },
+  "limitations": [
+    "This is a targeted cross-check and does not estimate population error rates.",
+    "Prose comparisons cover only the direct introductory sentences.",
+    "Printed predecessor numbers, displayed positions, and the legal effect of the provisions are separate claims. Legal applicability is unverified."
+  ],
+  "observations": [
+    {
+      "amendment": "平成11年法律第220号",
+      "comparison": "short",
+      "kind": "Article",
+      "legal_applicability": "unverified",
+      "omitted_original_numbers": [
+        2,
+        3
+      ],
+      "preceding_xml_units": [
+        {
+          "opening_agrees_with_publication": false,
+          "opening_sha256": "b48498ab4d0f59ab35e1e0c6f440e2fe0947bbf39a01a9180366ac9a9f74a4a1",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[22]/Article[1]",
+          "printed_heading": "第一条",
+          "printed_number": 1,
+          "xml_opening": "この法律（第一条を除く。）は、平成十三年一月六日から施行する。"
+        }
+      ],
+      "publication_window": [
+        2,
+        3
+      ],
+      "reference": {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[22]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二条",
+        "revision": "308AC0000000011_20250601_504AC0000000068",
+        "source_sha256": "ec897832b209bbbfd9add439574ca00b5e70dd44f9172899d36f335c4be96987",
+        "span": [
+          0,
+          3
+        ]
+      },
+      "source_address": {
+        "printed_heading": "第四条",
+        "printed_number": 4,
+        "xml_ordinal": 2
+      },
+      "source_opening": "前二条に定めるもののほか、この法律の施行に関し必要な事項は、政令で定める。",
+      "supplement": {
+        "amend_law_num": "平成一一年一二月二二日法律第二二〇号",
+        "extract": "true",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[22]"
+      },
+      "xml_source": {
+        "locator": "308AC0000000011_20250601_504AC0000000068/308AC0000000011_20250601_504AC0000000068.xml",
+        "sha256": "ec897832b209bbbfd9add439574ca00b5e70dd44f9172899d36f335c4be96987",
+        "source": "bulk",
+        "url": "https://laws.e-gov.go.jp/law/308AC0000000011/20250601_504AC0000000068"
+      },
+      "xml_window": []
+    },
+    {
+      "amendment": "平成15年法律第61号",
+      "comparison": "same",
+      "kind": "Article",
+      "legal_applicability": "unverified",
+      "omitted_original_numbers": [],
+      "preceding_xml_units": [
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "00a3eea78817c44626477c5b7f81c8ba89c94f2deab618cf9b8c9014c6be1c34",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[6]/Article[1]",
+          "printed_heading": "第一条",
+          "printed_number": 1
+        },
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "0c5d8bf96ac030d3a9df49e4d1b53f5ed4b430baa76bd18527f1fd87ea1af4d4",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[6]/Article[2]",
+          "printed_heading": "第二条",
+          "printed_number": 2
+        },
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "6d6e225a77790b7cb26015da5d7757c01bbb8dcca33a107d1279e3f663620229",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[6]/Article[3]",
+          "printed_heading": "第三条",
+          "printed_number": 3
+        }
+      ],
+      "publication_window": [
+        2,
+        3
+      ],
+      "reference": {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[6]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二条",
+        "revision": "411AC0000000042_20261102_508AC0000000062",
+        "source_sha256": "707668d4d5aaa4935dce795d78a56a04ac33825d996727ad8297af70e97923b7",
+        "span": [
+          0,
+          3
+        ]
+      },
+      "source_address": {
+        "printed_heading": "第四条",
+        "printed_number": 4,
+        "xml_ordinal": 4
+      },
+      "source_opening": "前二条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+      "supplement": {
+        "amend_law_num": "平成一五年五月三〇日法律第六一号",
+        "extract": null,
+        "path": "/Law[1]/LawBody[1]/SupplProvision[6]"
+      },
+      "xml_source": {
+        "locator": "411AC0000000042_20261102_508AC0000000062/411AC0000000042_20261102_508AC0000000062.xml",
+        "sha256": "707668d4d5aaa4935dce795d78a56a04ac33825d996727ad8297af70e97923b7",
+        "source": "bulk",
+        "url": "https://laws.e-gov.go.jp/law/411AC0000000042/20261102_508AC0000000062"
+      },
+      "xml_window": [
+        2,
+        3
+      ]
+    },
+    {
+      "amendment": "平成15年法律第61号",
+      "comparison": "short",
+      "kind": "Article",
+      "legal_applicability": "unverified",
+      "omitted_original_numbers": [
+        2,
+        3
+      ],
+      "preceding_xml_units": [
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "00a3eea78817c44626477c5b7f81c8ba89c94f2deab618cf9b8c9014c6be1c34",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[23]/Article[1]",
+          "printed_heading": "第一条",
+          "printed_number": 1
+        }
+      ],
+      "publication_window": [
+        2,
+        3
+      ],
+      "reference": {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[23]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前二条",
+        "revision": "138AC0000000053_20260521_505AC0000000053",
+        "source_sha256": "7a4c5b7cf06f21b89299ab8978e8d087baf5aa1139b80496d9a69874e245b5a6",
+        "span": [
+          0,
+          3
+        ]
+      },
+      "source_address": {
+        "printed_heading": "第四条",
+        "printed_number": 4,
+        "xml_ordinal": 2
+      },
+      "source_opening": "前二条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+      "supplement": {
+        "amend_law_num": "平成一五年五月三〇日法律第六一号",
+        "extract": "true",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[23]"
+      },
+      "xml_source": {
+        "locator": "138AC0000000053_20260521_505AC0000000053/138AC0000000053_20260521_505AC0000000053.xml",
+        "sha256": "7a4c5b7cf06f21b89299ab8978e8d087baf5aa1139b80496d9a69874e245b5a6",
+        "source": "bulk",
+        "url": "https://laws.e-gov.go.jp/law/138AC0000000053/20260521_505AC0000000053"
+      },
+      "xml_window": []
+    },
+    {
+      "amendment": "令和5年法律第47号",
+      "comparison": "same",
+      "kind": "Article",
+      "legal_applicability": "unverified",
+      "omitted_original_numbers": [],
+      "preceding_xml_units": [
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "885fd3c94a3cd7a4a564533f55a242400c371853f0c67c8ae1f0583587956473",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[247]/Article[1]",
+          "printed_heading": "第一条",
+          "printed_number": 1
+        },
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "9e076f7b7d8b32c41c982c137ddd21c2e90dab91167cec9387f617f3a942de21",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[247]/Article[2]",
+          "printed_heading": "第二条",
+          "printed_number": 2
+        },
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "1b4e71793da1dd0bdd8349028d39cd4e5e82197cfd40c9e8ab34a12149121739",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[247]/Article[3]",
+          "printed_heading": "第三条",
+          "printed_number": 3
+        },
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "21e2c4b4eb765208d36ff916016ccf2966ad2fe84b555fe98d8af9559b8bf047",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[247]/Article[4]",
+          "printed_heading": "第四条",
+          "printed_number": 4
+        }
+      ],
+      "publication_window": [
+        2,
+        3,
+        4
+      ],
+      "reference": {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[247]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前三条",
+        "revision": "333AC0000000128_20261118_508AC0000000082",
+        "source_sha256": "29899a55e5a078377e6ae71ce9b6861d20b7a775e027cb3e5341637ba6c91006",
+        "span": [
+          0,
+          3
+        ]
+      },
+      "source_address": {
+        "printed_heading": "第五条",
+        "printed_number": 5,
+        "xml_ordinal": 5
+      },
+      "source_opening": "前三条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+      "supplement": {
+        "amend_law_num": "令和五年六月七日法律第四七号",
+        "extract": null,
+        "path": "/Law[1]/LawBody[1]/SupplProvision[247]"
+      },
+      "xml_source": {
+        "locator": "333AC0000000128_20261118_508AC0000000082/333AC0000000128_20261118_508AC0000000082.xml",
+        "sha256": "29899a55e5a078377e6ae71ce9b6861d20b7a775e027cb3e5341637ba6c91006",
+        "source": "bulk",
+        "url": "https://laws.e-gov.go.jp/law/333AC0000000128/20261118_508AC0000000082"
+      },
+      "xml_window": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "amendment": "令和5年法律第47号",
+      "comparison": "short",
+      "kind": "Article",
+      "legal_applicability": "unverified",
+      "omitted_original_numbers": [
+        2,
+        3
+      ],
+      "preceding_xml_units": [
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "885fd3c94a3cd7a4a564533f55a242400c371853f0c67c8ae1f0583587956473",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[214]/Article[1]",
+          "printed_heading": "第一条",
+          "printed_number": 1
+        },
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "21e2c4b4eb765208d36ff916016ccf2966ad2fe84b555fe98d8af9559b8bf047",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[214]/Article[2]",
+          "printed_heading": "第四条",
+          "printed_number": 4
+        }
+      ],
+      "publication_window": [
+        2,
+        3,
+        4
+      ],
+      "reference": {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[214]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前三条",
+        "revision": "314AC0000000073_20261001_507AC0000000087",
+        "source_sha256": "75a57c04695364a9195569df00e795394ff3ac1cab8ba43b0af1d613ebc1aac0",
+        "span": [
+          0,
+          3
+        ]
+      },
+      "source_address": {
+        "printed_heading": "第五条",
+        "printed_number": 5,
+        "xml_ordinal": 3
+      },
+      "source_opening": "前三条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+      "supplement": {
+        "amend_law_num": "令和五年六月七日法律第四七号",
+        "extract": "true",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[214]"
+      },
+      "xml_source": {
+        "locator": "314AC0000000073_20261001_507AC0000000087/314AC0000000073_20261001_507AC0000000087.xml",
+        "sha256": "75a57c04695364a9195569df00e795394ff3ac1cab8ba43b0af1d613ebc1aac0",
+        "source": "bulk",
+        "url": "https://laws.e-gov.go.jp/law/314AC0000000073/20261001_507AC0000000087"
+      },
+      "xml_window": []
+    },
+    {
+      "amendment": "令和8年法律第46号",
+      "comparison": "shifted",
+      "kind": "Article",
+      "legal_applicability": "unverified",
+      "omitted_original_numbers": [
+        3
+      ],
+      "preceding_xml_units": [
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "27ddbac44587a7a6eb9e975925c0801a023d334916c9ddd2700c2dce7a2e5083",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[66]/Article[1]",
+          "printed_heading": "第一条",
+          "printed_number": 1
+        },
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "32090a7be5d07f9aa4c36f8895767732612ef059541eb4168fb4ff3abfcaf6f8",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[66]/Article[2]",
+          "printed_heading": "第二条",
+          "printed_number": 2
+        },
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "2ff010650721fe4c289ae9880604c457efeeafabeea02dc1cfcff0a962b77515",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[66]/Article[3]",
+          "printed_heading": "第四条",
+          "printed_number": 4
+        }
+      ],
+      "publication_window": [
+        2,
+        3,
+        4
+      ],
+      "reference": {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[66]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前三条",
+        "revision": "132AC0000000048_20281223_508AC0000000046",
+        "source_sha256": "981562d48b07a42bee35054c2e39663455f0f668812d049cd544879ef01463fd",
+        "span": [
+          0,
+          3
+        ]
+      },
+      "source_address": {
+        "printed_heading": "第五条",
+        "printed_number": 5,
+        "xml_ordinal": 4
+      },
+      "source_opening": "前三条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+      "supplement": {
+        "amend_law_num": "令和八年六月二四日法律第四六号",
+        "extract": "true",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[66]"
+      },
+      "xml_source": {
+        "locator": "132AC0000000048_20281223_508AC0000000046/132AC0000000048_20281223_508AC0000000046.xml",
+        "sha256": "981562d48b07a42bee35054c2e39663455f0f668812d049cd544879ef01463fd",
+        "source": "bulk",
+        "url": "https://laws.e-gov.go.jp/law/132AC0000000048/20281223_508AC0000000046"
+      },
+      "xml_window": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "amendment": "令和8年法律第46号",
+      "comparison": "short",
+      "kind": "Article",
+      "legal_applicability": "unverified",
+      "omitted_original_numbers": [
+        2,
+        3,
+        4
+      ],
+      "preceding_xml_units": [
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "27ddbac44587a7a6eb9e975925c0801a023d334916c9ddd2700c2dce7a2e5083",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[66]/Article[1]",
+          "printed_heading": "第一条",
+          "printed_number": 1
+        }
+      ],
+      "publication_window": [
+        2,
+        3,
+        4
+      ],
+      "reference": {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[66]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前三条",
+        "revision": "132AC0000000048_20261202_508AC0000000090",
+        "source_sha256": "5f36437f414fd55e88981a7635fa96706350fa7ba0b35ced14776843b2f969e5",
+        "span": [
+          0,
+          3
+        ]
+      },
+      "source_address": {
+        "printed_heading": "第五条",
+        "printed_number": 5,
+        "xml_ordinal": 2
+      },
+      "source_opening": "前三条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+      "supplement": {
+        "amend_law_num": "令和八年六月二四日法律第四六号",
+        "extract": "true",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[66]"
+      },
+      "xml_source": {
+        "locator": "132AC0000000048_20261202_508AC0000000090/132AC0000000048_20261202_508AC0000000090.xml",
+        "sha256": "5f36437f414fd55e88981a7635fa96706350fa7ba0b35ced14776843b2f969e5",
+        "source": "bulk",
+        "url": "https://laws.e-gov.go.jp/law/132AC0000000048/20261202_508AC0000000090"
+      },
+      "xml_window": []
+    },
+    {
+      "amendment": "昭和39年法律第169号",
+      "comparison": "short",
+      "kind": "Paragraph",
+      "legal_applicability": "unverified",
+      "omitted_original_numbers": [
+        3,
+        4
+      ],
+      "preceding_xml_units": [
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "110ab9deeaab5da119be21a173ef562160403507402adb836143a583370344e2",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[76]/Paragraph[1]",
+          "printed_heading": "１",
+          "printed_number": 1
+        },
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "be5cf823b476d143905fc702cd325f62c12aaf2b081c628e279abaab3f388cc4",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[76]/Paragraph[2]",
+          "printed_heading": "２",
+          "printed_number": 2
+        }
+      ],
+      "publication_window": [
+        2,
+        3,
+        4
+      ],
+      "reference": {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[76]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前三項",
+        "revision": "322AC0000000067_20261203_508AC0000000027",
+        "source_sha256": "8d6b419e7f9808c0cd78bbc54445ba5d555dbb4765db52cedae7ed8ca68ee001",
+        "span": [
+          0,
+          3
+        ]
+      },
+      "source_address": {
+        "printed_heading": "５",
+        "printed_number": 5,
+        "xml_ordinal": 3
+      },
+      "source_opening": "前三項に定めるもののほか、この法律の施行のため必要な経過措置は、政令で定める。",
+      "supplement": {
+        "amend_law_num": "昭和三九年七月一一日法律第一六九号",
+        "extract": "true",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[76]"
+      },
+      "xml_source": {
+        "locator": "322AC0000000067_20261203_508AC0000000027/322AC0000000067_20261203_508AC0000000027.xml",
+        "sha256": "8d6b419e7f9808c0cd78bbc54445ba5d555dbb4765db52cedae7ed8ca68ee001",
+        "source": "bulk",
+        "url": "https://laws.e-gov.go.jp/law/322AC0000000067/20261203_508AC0000000027"
+      },
+      "xml_window": []
+    },
+    {
+      "amendment": "平成16年法律第146号",
+      "comparison": "shifted",
+      "kind": "Paragraph",
+      "legal_applicability": "unverified",
+      "omitted_original_numbers": [
+        4
+      ],
+      "preceding_xml_units": [
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "865b0646fc986222bdd61fa96dbbf469883927473ad8b4dc9ea7547ce3b3791c",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[150]/Paragraph[1]",
+          "printed_heading": "１",
+          "printed_number": 1
+        },
+        {
+          "opening_agrees_with_publication": false,
+          "opening_sha256": "680fbbc3df9cbcaeb93b3b82830cf1c574283e45caa856c9aae0fe69ba07d838",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[150]/Paragraph[2]",
+          "printed_heading": "２",
+          "printed_number": 2,
+          "xml_opening": "この法律の施行の日（以下「施行日」という。）の前日において総合科学技術会議の常勤の議員、地方財政審議会会長、原子力委員会委員長、中央更生保護審査会委員長、宇宙開発委員会委員長、証券取引等監視委員会委員長、公認会計士・監査審査会会長若しくは航空・鉄道事故調査委員会委員長（以下この項において「総合科学技術会議の常勤の議員等」という。）又は社会保険審査会の委員長若しくは委員、労働保険審査会の常勤の委員、公害健康被害補償不服審査会の常勤の委員、地方財政審議会委員、食品安全委員会の常勤の委員、原子力委員会の常勤の委員、原子力安全委員会の常勤の委員、中央更生保護審査会の常勤の委員、宇宙開発委員会の常勤の委員、土地鑑定委員会の常勤の委員、証券取引等監視委員会委員、公認会計士・監査審査会の常勤の委員、国地方係争処理委員会の常勤の委員、電気通信事業紛争処理委員会の常勤の委員、航空・鉄道事故調査委員会の常勤の委員若しくは運輸審議会の常勤の委員（以下この項において「社会保険審査会委員長等」という。）である者が当該特別職の職員として受ける俸給月額は、同日を含む任期に係る期間は、特別職の職員の給与に関する法律等の一部を改正する法律（平成十七年法律第百十四号）第二条の規定による改正後の特別職の職員の給与に関する法律（次項において「新特別職給与法」という。）第三条第一項、第二項及び第四項の規定にかかわらず、総合科学技術会議の常勤の議員等である者にあっては百二十一万千円、社会保険審査会委員長等である者にあっては百六万六千円とする。"
+        },
+        {
+          "opening_agrees_with_publication": false,
+          "opening_sha256": "6c26170e3f938d951bface80b709e2cfea394ce3cc1f0adfde3b94f7d8a662bd",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[150]/Paragraph[3]",
+          "printed_heading": "３",
+          "printed_number": 3,
+          "xml_opening": "施行日の前日において情報公開審査会の常勤の委員である者であって行政機関の保有する個人情報の保護に関する法律等の施行に伴う関係法律の整備等に関する法律（平成十五年法律第六十一号）附則第二条第一項前段の規定により同法の施行の日に情報公開・個人情報保護審査会の常勤の委員として任命されたものとみなされる者が当該特別職の職員として受ける俸給月額は、同項後段の規定による任期に係る期間は、新特別職給与法第三条第一項、第二項及び第四項の規定にかかわらず、百六万六千円とする。"
+        }
+      ],
+      "publication_window": [
+        2,
+        3,
+        4
+      ],
+      "reference": {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[150]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前三項",
+        "revision": "324AC0000000252_20261118_508AC0000000080",
+        "source_sha256": "87c0aec2e94ece73251fa8d3e585f27a67eb2886010ac36d9e2b10302d3d4455",
+        "span": [
+          0,
+          3
+        ]
+      },
+      "source_address": {
+        "printed_heading": "５",
+        "printed_number": 5,
+        "xml_ordinal": 4
+      },
+      "source_opening": "前三項に定めるもののほか、この法律の施行に関し必要な事項は、政令で定める。",
+      "supplement": {
+        "amend_law_num": "平成一六年一二月一日法律第一四六号",
+        "extract": "true",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[150]"
+      },
+      "xml_source": {
+        "locator": "324AC0000000252_20261118_508AC0000000080/324AC0000000252_20261118_508AC0000000080.xml",
+        "sha256": "87c0aec2e94ece73251fa8d3e585f27a67eb2886010ac36d9e2b10302d3d4455",
+        "source": "bulk",
+        "url": "https://laws.e-gov.go.jp/law/324AC0000000252/20261118_508AC0000000080"
+      },
+      "xml_window": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "amendment": "平成16年法律第146号",
+      "comparison": "short",
+      "kind": "Paragraph",
+      "legal_applicability": "unverified",
+      "omitted_original_numbers": [
+        2,
+        3
+      ],
+      "preceding_xml_units": [
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "865b0646fc986222bdd61fa96dbbf469883927473ad8b4dc9ea7547ce3b3791c",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[49]/Paragraph[1]",
+          "printed_heading": "１",
+          "printed_number": 1
+        },
+        {
+          "opening_agrees_with_publication": false,
+          "opening_sha256": "38473bfba9a8eca92c27864e20a3c7d622050805b4d23902f0f8f26c7bb26c08",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[49]/Paragraph[2]",
+          "printed_heading": "４",
+          "printed_number": 4,
+          "xml_opening": "施行日の前日に在職する職員であって同日に退職したとしたならば第三条の規定による改正前の国家公務員退職手当法第四条第三項の規定の適用を受けることとなる者が、引き続いて同項に規定する職員として在職し、かつ、同項の規定に該当する退職をした場合におけるその者に対する退職手当の額は、国家公務員退職手当法第四条第一項及び第六条の四第四項第五号の規定に該当するものとして同法第二条の四、第四条、第五条の二及び第六条の四並びに附則第二十一項の規定により計算した額とする。"
+        }
+      ],
+      "publication_window": [
+        2,
+        3,
+        4
+      ],
+      "reference": {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[49]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前三項",
+        "revision": "328AC1000000182_20251001_506AC1000000080",
+        "source_sha256": "54d86ed082317714b0b0de62ea18662580316f9c76f0ccfa3afe165d429adac7",
+        "span": [
+          0,
+          3
+        ]
+      },
+      "source_address": {
+        "printed_heading": "５",
+        "printed_number": 5,
+        "xml_ordinal": 3
+      },
+      "source_opening": "前三項に定めるもののほか、この法律の施行に関し必要な事項は、政令で定める。",
+      "supplement": {
+        "amend_law_num": "平成一六年一二月一日法律第一四六号",
+        "extract": "true",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[49]"
+      },
+      "xml_source": {
+        "locator": "328AC1000000182_20251001_506AC1000000080/328AC1000000182_20251001_506AC1000000080.xml",
+        "sha256": "54d86ed082317714b0b0de62ea18662580316f9c76f0ccfa3afe165d429adac7",
+        "source": "bulk",
+        "url": "https://laws.e-gov.go.jp/law/328AC1000000182/20251001_506AC1000000080"
+      },
+      "xml_window": []
+    },
+    {
+      "amendment": "昭和51年法律第54号",
+      "comparison": "shifted",
+      "kind": "Paragraph",
+      "legal_applicability": "unverified",
+      "omitted_original_numbers": [
+        6
+      ],
+      "preceding_xml_units": [
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "fba17628837c7837cb42dfdb15094063bf23e4fa7be2b38cd3ff3128215e0f6d",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[37]/Paragraph[1]",
+          "printed_heading": "１",
+          "printed_number": 1
+        },
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "18c938b941e92de73136664d5f1c84e815380f9ae1bf8669b1fd658f366d81ee",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[37]/Paragraph[2]",
+          "printed_heading": "２",
+          "printed_number": 2
+        },
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "953c143fab1918f6c9592a69b795d7eafe4689eab1192d93a343593d3338905e",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[37]/Paragraph[3]",
+          "printed_heading": "３",
+          "printed_number": 3
+        },
+        {
+          "opening_agrees_with_publication": false,
+          "opening_sha256": "7ffbebc63ebb80686539f26ce90641aaca9a9dfcb2178ea9f58c99db7b643579",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[37]/Paragraph[4]",
+          "printed_heading": "４",
+          "printed_number": 4,
+          "xml_opening": "改正後の法第二十四条の規定は、施行日以後に生じた事由に基づいて行う退職給付、障害給付又は遺族給付の額の決定又は改定について適用し、施行日前に生じた事由に基づいて行うこれらの給付の額の決定又は改定については、なお従前の例による。"
+        },
+        {
+          "opening_agrees_with_publication": true,
+          "opening_sha256": "9bbc8b192de0e7f535954903c56280db72b69ec04b090de1dc42a8b83b53ebda",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[37]/Paragraph[5]",
+          "printed_heading": "５",
+          "printed_number": 5
+        }
+      ],
+      "publication_window": [
+        4,
+        5,
+        6
+      ],
+      "reference": {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[37]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前三項",
+        "revision": "328AC0000000245_20261001_507AC0000000087",
+        "source_sha256": "48a14f11cac6689ef603dbf88079a295749efbf9e1b9e1a597d4bc88d38ed1fc",
+        "span": [
+          0,
+          3
+        ]
+      },
+      "source_address": {
+        "printed_heading": "７",
+        "printed_number": 7,
+        "xml_ordinal": 6
+      },
+      "source_opening": "前三項に定めるもののほか、この法律の施行に伴う長期給付に関する措置等に関して必要な事項は、政令で定める。",
+      "supplement": {
+        "amend_law_num": "昭和五一年六月三日法律第五四号",
+        "extract": "true",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[37]"
+      },
+      "xml_source": {
+        "locator": "328AC0000000245_20261001_507AC0000000087/328AC0000000245_20261001_507AC0000000087.xml",
+        "sha256": "48a14f11cac6689ef603dbf88079a295749efbf9e1b9e1a597d4bc88d38ed1fc",
+        "source": "bulk",
+        "url": "https://laws.e-gov.go.jp/law/328AC0000000245/20261001_507AC0000000087"
+      },
+      "xml_window": [
+        3,
+        4,
+        5
+      ]
+    },
+    {
+      "amendment": "昭和51年法律第54号",
+      "comparison": "short",
+      "kind": "Paragraph",
+      "legal_applicability": "unverified",
+      "omitted_original_numbers": [
+        4,
+        5
+      ],
+      "preceding_xml_units": [
+        {
+          "opening_agrees_with_publication": false,
+          "opening_sha256": "8013ea8ae547274d83e85350e2867e0edecf9af8d439e9ec29c8dc9571a105d9",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[1]",
+          "printed_heading": "１",
+          "printed_number": 1,
+          "xml_opening": "この法律は、昭和五十一年七月一日から施行する。"
+        },
+        {
+          "opening_agrees_with_publication": false,
+          "opening_sha256": "66dcf329fc63ce5cae458156f4c325ec871aba5264c0009025db27333f67e1f0",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[2]",
+          "printed_heading": "６",
+          "printed_number": 6,
+          "xml_opening": "当分の間、この法律による改正後の昭和四十四年度以後における私立学校教職員共済組合からの年金の額の改定に関する法律第四条の六及び第五条の規定は、施行日以後に退職（死亡を含む。）をした組合員に係る年金について準用する。この場合において、同法第四条の六第一項第三号中「遺族年金」とあるのは、「遺族年金（新法第二十五条において準用する国家公務員共済組合法第九十二条の二の規定の適用を受けるものを除く。）」と読み替えるものとする。"
+        }
+      ],
+      "publication_window": [
+        4,
+        5,
+        6
+      ],
+      "reference": {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "前三項",
+        "revision": "344AC0000000094_20031001_414AC0000000157",
+        "source_sha256": "b64ddeb9f5b071ce8e2d33bef8018de4370dfc36647fad8bb039372ef37cb404",
+        "span": [
+          0,
+          3
+        ]
+      },
+      "source_address": {
+        "printed_heading": "７",
+        "printed_number": 7,
+        "xml_ordinal": 3
+      },
+      "source_opening": "前三項に定めるもののほか、この法律の施行に伴う長期給付に関する措置等に関して必要な事項は、政令で定める。",
+      "supplement": {
+        "amend_law_num": "昭和五一年六月三日法律第五四号",
+        "extract": "true",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[10]"
+      },
+      "xml_source": {
+        "locator": "344AC0000000094_20031001_414AC0000000157/344AC0000000094_20031001_414AC0000000157.xml",
+        "sha256": "b64ddeb9f5b071ce8e2d33bef8018de4370dfc36647fad8bb039372ef37cb404",
+        "source": "bulk",
+        "url": "https://laws.e-gov.go.jp/law/344AC0000000094/20031001_414AC0000000157"
+      },
+      "xml_window": []
+    }
+  ],
+  "publications": {
+    "令和5年法律第47号": {
+      "archive": "ndl/house-enactments/633537887f33a98e7e99f470777218a8e294cba357b8af520b8fa4848bc860e3.html",
+      "heading_anchor": "DA00160",
+      "numbered_openings": [
+        {
+          "anchor": "DA00162",
+          "body": "この法律は、国立健康危機管理研究機構法（令和五年法律第四十六号）の施行の日（以下「施行日」という。）から施行する。ただし、附則第五条の規定は、公布の日から施行する。",
+          "number": 1
+        },
+        {
+          "anchor": "DA00164",
+          "body": "施行日の前日に国立研究開発法人国立国際医療研究センター（以下「国立国際医療研究センター」という。）の役員又は職員として在職する者（同日において国家公務員共済組合法第百二十四条の三の規定により読み替えて適用する同法第三条第一項の規定により厚生労働省に属する同法第二条第一項第一号に規定する職員及びその所管する独立行政法人通則法（平成十一年法律第百三号）第二条第一項に規定する独立行政法人のうち国家公務員共済組合法別表第二に掲げるものの同法第百二十四条の三の規定により同号に規定する職員とみなされる者をもって組織された国家公務員共済組合（以下この項及び第三項において「厚生労働省第二共済組合」という。）の組合員であるものに限る。）が施行日において引き続いて国立健康危機管理研究機構の役員又は職員（同条の規定により同号に規定する職員とみなされるものに相当するものに限る。以下この条において「機構の役職員」という。）となる場合であって、かつ、引き続き施行日以後において機構の役職員である場合には、同法の規定の適用については、当該機構の役職員は、施行日から起算して二十日を経過する日（正当な理由があると厚生労働省第二共済組合が認めた場合には、その認めた日）までに厚生労働省第二共済組合に申出をしたときは、施行日以後引き続く当該機構の役職員である期間厚生労働省第二共済組合を組織する同号に規定する職員に該当するものとする。",
+          "number": 2
+        },
+        {
+          "anchor": "DA00168",
+          "body": "国立国際医療研究センターの役員又は職員であった者に係るその職務上知ることのできた秘密を漏らし、又は盗用してはならない義務については、施行日以後も、なお従前の例による。",
+          "number": 3
+        },
+        {
+          "anchor": "DA00170",
+          "body": "この法律の施行前にした行為及び前条の規定によりなお従前の例によることとされる場合におけるこの法律の施行後にした行為に対する罰則の適用については、なお従前の例による。",
+          "number": 4
+        },
+        {
+          "anchor": "DA00172",
+          "body": "前三条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+          "number": 5
+        }
+      ],
+      "sha256": "ee6292c5feb806c9f9ae55fe2c6598161bd486097c66c70e3a6687ba4a9de5c8",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21120230607047.htm"
+    },
+    "令和8年法律第46号": {
+      "archive": "ndl/house-enactments/5ae59feb23398b0f16987b433e22c9b7384ba5a7fc5cfc6ef9cfa1f5568780e1.html",
+      "heading_anchor": "DA00227",
+      "numbered_openings": [
+        {
+          "anchor": "DA00229",
+          "body": "この法律は、民法等の一部を改正する法律（令和八年法律第四十五号。以下「民法等改正法」という。）の施行の日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。",
+          "number": 1
+        },
+        {
+          "anchor": "DA00233",
+          "body": "民法等改正法附則第二条第一項の規定によりなお従前の例によることとされる同項に規定する成年被後見人、成年後見人及び成年後見監督人並びに民法等改正法附則第三条第一項の規定によりなお従前の例によることとされる同項に規定する被保佐人、保佐人及び保佐監督人については、この法律による改正後のそれぞれの法律の規定（これらの規定を他の法律において準用する場合を含む。）にかかわらず、なお従前の例による。",
+          "number": 2
+        },
+        {
+          "anchor": "DA00235",
+          "body": "この法律の施行前に締結された消費者契約の条項については、第二十九条の規定による改正後の消費者契約法第八条の三の規定にかかわらず、なお従前の例による。",
+          "number": 3
+        },
+        {
+          "anchor": "DA00237",
+          "body": "この法律の施行前にした行為及び民法等改正法附則第二条第一項又は第三条第一項の規定によりなお従前の例によることとされる場合におけるこの法律の施行後にした行為に対する罰則の適用については、なお従前の例による。",
+          "number": 4
+        },
+        {
+          "anchor": "DA00239",
+          "body": "前三条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+          "number": 5
+        }
+      ],
+      "sha256": "96382c8b258c38f9a1a2cb43be39732d30c6940b043aad6014e934d2e90a6fc8",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260624046.htm"
+    },
+    "平成11年法律第220号": {
+      "archive": "ndl/house-enactments/9f7fd507c722a1077b20e30a82bec54e6aa7640017b152b2f80378f48bd8795b.html",
+      "heading_anchor": "DA00204",
+      "numbered_openings": [
+        {
+          "anchor": "DA00206",
+          "body": "この法律（第一条を除く。）は、平成十三年一月六日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。",
+          "number": 1
+        },
+        {
+          "anchor": "DA00211",
+          "body": "医薬品副作用被害救済・研究振興調査機構（次条において「機構」という。）は、その定款を第十九条の規定による改正後の医薬品副作用被害救済・研究振興調査機構法（次条において「新法」という。）第十四条第一項の規定に適合するように変更し、この法律の施行の日（次項及び次条において「施行日」という。）の前日までに厚生大臣の認可を受けなければならない。",
+          "number": 2
+        },
+        {
+          "anchor": "DA00213",
+          "body": "政府以外の出資者は、機構に対し、施行日から起算して一月を経過した日までの間に限り、その持分の払戻しを請求することができる。",
+          "number": 3
+        },
+        {
+          "anchor": "DA00216",
+          "body": "前二条に定めるもののほか、この法律の施行に関し必要な事項は、政令で定める。",
+          "number": 4
+        }
+      ],
+      "sha256": "ecde4572781eb3d1f5832ae5088684aa994dbd3511f29a2699083efb2fdb0941",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h146220.htm"
+    },
+    "平成15年法律第61号": {
+      "archive": "ndl/house-enactments/eda49dbccb5533748d0c34c8c88b6a273803f2ba3826477316e83fa5f1e643cd.html",
+      "heading_anchor": "DA00178",
+      "numbered_openings": [
+        {
+          "anchor": "DA00180",
+          "body": "この法律は、行政機関の保有する個人情報の保護に関する法律の施行の日から施行する。",
+          "number": 1
+        },
+        {
+          "anchor": "DA00182",
+          "body": "この法律の施行の際現に第八条の規定による改正前の行政機関の保有する情報の公開に関する法律（以下この条において「旧行政機関情報公開法」という。）第二十三条第一項又は第二項の規定により任命された情報公開審査会の委員である者は、それぞれ、この法律の施行の日に、情報公開・個人情報保護審査会設置法（平成十五年法律第六十号）第四条第一項又は第二項の規定により情報公開・個人情報保護審査会の委員として任命されたものとみなす。この場合において、その任命されたものとみなされる者の任期は、同条第四項の規定にかかわらず、同日における旧行政機関情報公開法第二十三条第一項又は第二項の規定により任命された情報公開審査会の委員としての任期の残任期間と同一の期間とする。",
+          "number": 2
+        },
+        {
+          "anchor": "DA00186",
+          "body": "情報公開審査会の委員であった者に係るその職務に関して知り得た秘密を漏らしてはならない義務については、第八条の規定の施行後も、なお従前の例による。",
+          "number": 3
+        },
+        {
+          "anchor": "DA00189",
+          "body": "前二条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。",
+          "number": 4
+        }
+      ],
+      "sha256": "17685ce6cb2a517b49138140455f7cb76e05b792bf31a01410dd8304f0fae962",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030530061.htm"
+    },
+    "平成16年法律第146号": {
+      "archive": "ndl/house-enactments/6f931c204cc48b85825555637fe10042000cd173b37fe5232c9ba8b1eceb5391.html",
+      "heading_anchor": "DA00078",
+      "numbered_openings": [
+        {
+          "anchor": "DA00080",
+          "body": "この法律は、平成十七年四月一日から施行する。",
+          "number": 1
+        },
+        {
+          "anchor": "DA00082",
+          "body": "この法律の施行の日（以下「施行日」という。）の前日において総合科学技術会議の常勤の議員、地方財政審議会会長、原子力委員会委員長、中央更生保護審査会委員長、宇宙開発委員会委員長、証券取引等監視委員会委員長、公認会計士・監査審査会会長若しくは航空・鉄道事故調査委員会委員長（以下この項において「総合科学技術会議の常勤の議員等」という。）又は社会保険審査会の委員長若しくは委員、労働保険審査会の常勤の委員、公害健康被害補償不服審査会の常勤の委員、地方財政審議会委員、食品安全委員会の常勤の委員、原子力委員会の常勤の委員、原子力安全委員会の常勤の委員、中央更生保護審査会の常勤の委員、宇宙開発委員会の常勤の委員、土地鑑定委員会の常勤の委員、証券取引等監視委員会委員、公認会計士・監査審査会の常勤の委員、国地方係争処理委員会の常勤の委員、電気通信事業紛争処理委員会の常勤の委員、航空・鉄道事故調査委員会の常勤の委員若しくは運輸審議会の常勤の委員（以下この項において「社会保険審査会委員長等」という。）である者が当該特別職の職員として受ける俸給月額は、同日を含む任期に係る期間は、第一条の規定による改正後の特別職の職員の給与に関する法律（次項において「新特別職給与法」という。）第三条第一項、第二項及び第四項の規定にかかわらず、総合科学技術会議の常勤の議員等である者にあっては百三十万千円、社会保険審査会委員長等である者にあっては百十四万六千円とする。",
+          "number": 2
+        },
+        {
+          "anchor": "DA00083",
+          "body": "施行日の前日において情報公開審査会の常勤の委員である者であって行政機関の保有する個人情報の保護に関する法律等の施行に伴う関係法律の整備等に関する法律（平成十五年法律第六十一号）附則第二条第一項前段の規定により同法の施行の日に情報公開・個人情報保護審査会の常勤の委員として任命されたものとみなされる者が当該特別職の職員として受ける俸給月額は、同項後段の規定による任期に係る期間は、新特別職給与法第三条第一項、第二項及び第四項の規定にかかわらず、百十四万六千円とする。",
+          "number": 3
+        },
+        {
+          "anchor": "DA00085",
+          "body": "施行日の前日に在職する職員であって同日に退職したとしたならば第三条の規定による改正前の国家公務員退職手当法第四条第三項の規定の適用を受けることとなる者が、引き続いて同項に規定する職員として在職し、かつ、同項の規定に該当する退職をした場合におけるその者に対する退職手当については、同項の規定は、なおその効力を有する。",
+          "number": 4
+        },
+        {
+          "anchor": "DA00087",
+          "body": "前三項に定めるもののほか、この法律の施行に関し必要な事項は、政令で定める。",
+          "number": 5
+        }
+      ],
+      "sha256": "c9eff5e7e1fae4379e763a4def01c26bc3ee971b80983548e32f14d8feb1fd2b",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041201146.htm"
+    },
+    "昭和39年法律第169号": {
+      "archive": "ndl/house-enactments/9f48e32f02801ba17167d12e135a26524a792a6201a3fb095b8080d236b1a713.html",
+      "heading_anchor": "DA00162",
+      "numbered_openings": [
+        {
+          "anchor": "DA00164",
+          "body": "この法律は、昭和四十年四月一日から施行する。ただし、第一条のうち、地方自治法第二百四条第二項の改正規定は、公布の日から施行し昭和三十九年四月一日から適用し、同法第二百六十条の改正規定は、公布の日から施行し、同法第二百八十一条第二項第十五号の改正規定中この法律公布の際現に都が処理している事務に係る部分の規定は、別に法律で定める日から施行する。",
+          "number": 1
+        },
+        {
+          "anchor": "DA00166",
+          "body": "地方自治法附則第二条ただし書によりなお効力を有する旧東京都制第百八十九条から第百九十一条まで及び第百九十八条の規定は、改正後の地方自治法第二百八十一条第二項第十三号から第二十号までに掲げる事務及び第二百八十一条の三第二項に規定する特別区の区長の権限に属する事務に関しては、その適用はないものとする。",
+          "number": 2
+        },
+        {
+          "anchor": "DA00168",
+          "body": "特別区の議会の議員の定数の定限は、改正後の地方自治法第二百八十一条の二の規定にかかわらず、次の一般選挙までなお従前の例による。",
+          "number": 3
+        },
+        {
+          "anchor": "DA00170",
+          "body": "改正後の地方税法の規定は、特別区たばこ消費税、電気ガス税及び鉱産税に関する部分は昭和四十年四月一日以後に係る分から、その他の部分は昭和四十年度分の地方税から適用し、昭和四十年四月一日前に係る分又は昭和三十九年度分までの地方税については、なお従前の例による。",
+          "number": 4
+        },
+        {
+          "anchor": "DA00172",
+          "body": "前三項に定めるもののほか、この法律の施行のため必要な経過措置は、政令で定める。",
+          "number": 5
+        }
+      ],
+      "sha256": "cda194e4bb84f0a008285e1af4f1d9df894689ccd1461a54d276cecc020ba309",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/04619640711169.htm"
+    },
+    "昭和51年法律第54号": {
+      "archive": "ndl/house-enactments/0eb8745efa9597d98949dad73f3646f9d8746198c3e7222f6ef2faff86f216ef.html",
+      "heading_anchor": "DA00095",
+      "numbered_openings": [
+        {
+          "anchor": "DA00097",
+          "body": "この法律は、昭和五十一年七月一日から施行する。ただし、次の各号に掲げる規定は、当該各号に掲げる日から施行する。",
+          "number": 1
+        },
+        {
+          "anchor": "DA00101",
+          "body": "この法律の施行の日（以下「施行日」という。）前に組合員の資格を取得して同日まで引き続き組合員の資格を有する者（昭和五十一年七月から標準給与が改定されるべき者を除く。）のうち、同月の標準給与の月額が六万円以下である者（給与月額が五万九千円以上である者を除く。）又は三十一万円である者（給与月額が三十一万五千円未満である者を除く。）の同月から同年九月までの標準給与は、当該標準給与の月額の基礎となつた給与月額をこの法律による改正後の私立学校教職員共済組合法（以下「改正後の法」という。）第二十二条第一項の規定による標準給与の基礎となる給与月額とみなして、改定する。",
+          "number": 2
+        },
+        {
+          "anchor": "DA00102",
+          "body": "施行日前にこの法律による改正前の私立学校教職員共済組合法第二十二条第五項の規定により標準給与が定められた組合員で昭和五十一年度に同条第二項の規定の適用を受けないものは、昭和五十一年十月一日に組合員の資格を取得したものとみなして、改正後の法第二十二条第五項の規定を適用する。",
+          "number": 3
+        },
+        {
+          "anchor": "DA00104",
+          "body": "改正後の法第二十四条の規定は、施行日以後に生じた事由に基づいて行う退職給付、廃疾給付又は遺族給付の額の決定又は改定について適用し、施行日前に生じた事由に基づいて行うこれらの給付の額の決定又は改定については、なお従前の例による。",
+          "number": 4
+        },
+        {
+          "anchor": "DA00106",
+          "body": "第三条の規定による改正後の私立学校教職員共済組合法等の一部を改正する法律（昭和三十六年法律第百四十号。以下「法律第百四十号」という。）附則第八項の規定（昭和四十四年度以後における私立学校教職員共済組合からの年金の額の改定に関する法律等の一部を改正する法律（昭和四十八年法律第百四号）附則第十項において準用する場合を含む。）は、昭和五十年四月一日から施行日の前日までの間に給付事由が生じた長期給付についても、昭和五十一年七月分以後適用する。この場合において、第三条の規定による改正後の法律第百四十号附則第八項第一号中「四百八万円」とあるのは、「三百七十二万円（昭和五十年七月三十一日以前に給付事由が生じた長期給付にあつては、二百九十四万円）」と読み替えるものとする。",
+          "number": 5
+        },
+        {
+          "anchor": "DA00108",
+          "body": "当分の間、この法律による改正後の昭和四十四年度以後における私立学校教職員共済組合からの年金の額の改定に関する法律第四条の六及び第五条の規定は、施行日以後に退職（死亡を含む。）をした組合員に係る年金について準用する。この場合において、同法第四条の六第一項第三号中「遺族年金」とあるのは、「遺族年金（新法第二十五条において準用する国家公務員共済組合法第九十二条の二の規定の適用を受けるものを除く。）」と、同法第五条中「第一条の八又は前条第一項第三号」とあるのは、「昭和四十四年度以後における私立学校教職員共済組合からの年金の額の改定に関する法律等の一部を改正する法律（昭和五十一年法律第五十四号）附則第六項において準用する第四条の六第一項第三号」と読み替えるものとする。",
+          "number": 6
+        },
+        {
+          "anchor": "DA00110",
+          "body": "前三項に定めるもののほか、この法律の施行に伴う長期給付に関する措置等に関して必要な事項は、政令で定める。",
+          "number": 7
+        }
+      ],
+      "sha256": "6b85ecbeee2c95464eaf1a74f1d0c24e5f62a69e9a507dc1ac8a2aa2924a893b",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/houritsu/07719760603054.htm"
+    }
+  },
+  "receipt_sha256": "f5bf2071acd3a101fec0d98e7603967a3f5df94b8836197ceca82ff24fb100a4",
+  "selection": "Lexically earliest revision, path and span in each observed XML status of seven prespecified amendment cohorts."
+}

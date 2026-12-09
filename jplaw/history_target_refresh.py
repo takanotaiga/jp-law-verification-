@@ -22,7 +22,7 @@ def subset(report, before):
             "edition_results": dict(Counter(t["status"] for ref in references for t in ref["targets"]))}
 
 
-def refresh(root, prior, checksums=None):
+def refresh(root, prior, checksums=None, *, witness_nodes=None):
     references = [{**ref, "targets": list(ref["targets"])} for ref in prior["references"]]
     pending = defaultdict(list)
     for ref in references:
@@ -56,6 +56,13 @@ def refresh(root, prior, checksums=None):
                           else "address-ambiguous" if len(paths) > 1
                           else "address-present" if paths
                           else "address-deleted-or-hidden" if matches else "address-absent")
+                if witness_nodes is not None and status == "address-present":
+                    node_path, = paths
+                    chain = {}
+                    for _ in filter(None, address):
+                        chain[node_path] = audit_nodes[node_path]
+                        node_path = node_path.rsplit("/", 1)[0]
+                    witness_nodes[revision, address] = chain
                 checked[address] = {"status": status, "paths": paths, "source_sha256": header[10],
                                     "verification": "production and independent XML address paths agree"}
             target = ref["targets"][position]
@@ -106,16 +113,19 @@ def main():
                       help="Write the selected baseline for history_text --citation-report")
     mode.add_argument("--changes-only", action="store_true",
                       help="Include only references with newly checked targets, plus full comparison counts")
+    mode.add_argument("--summary-only", action="store_true",
+                      help="Report comparison counts and source coordinates for targets still missing a body")
     parser.add_argument("--manifest", type=Path, action="append",
                         help="Only read new targets listed in these acquisition manifests and verify their hashes")
     parser.add_argument("--verify-source-spans", action="store_true",
                         help="Independently verify the original citation spans for newly checked targets")
+    parser.add_argument("--verify", action="store_true", help="Require the retained report to match")
     args = parser.parse_args()
     raw = args.report.read_bytes()
     prior = subset(json.loads(raw), args.before)
     if args.queue_only:
-        if args.manifest or args.verify_source_spans:
-            parser.error("--manifest and --verify-source-spans apply only when rechecking targets")
+        if args.manifest or args.verify_source_spans or args.verify:
+            parser.error("--manifest, --verify-source-spans and --verify apply only when rechecking targets")
         write_atomic(args.output, json_bytes(prior))
         return
     checksums = manifest_checksums(args.manifest) if args.manifest else None
@@ -133,7 +143,22 @@ def main():
     if args.changes_only:
         result["references"] = changes
         result["partial_references"] = True
-    write_atomic(args.output, json_bytes(result))
+    if args.summary_only:
+        unavailable = []
+        for ref in result.pop("references"):
+            missing = [target["revision"] for target in ref["targets"]
+                       if target["status"] == "body-unavailable"]
+            if missing:
+                unavailable.append({**{key: ref[key] for key in (
+                    "revision", "source_sha256", "path", "span", "quote", "asof", "address", "law_candidates"
+                )}, "body_unavailable": missing})
+        result["body_unavailable"] = unavailable
+    encoded = json_bytes(result)
+    if args.verify:
+        if args.output.read_bytes() != encoded:
+            raise ValueError("Historical target refresh differs from replay")
+    else:
+        write_atomic(args.output, encoded)
     print(result["comparison"])
 
 

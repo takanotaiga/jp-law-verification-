@@ -1,0 +1,39 @@
+{
+  "bindings": {
+    "136ae792bcd827ab9b957e7552c6100351ff74471cae01a320fd897460b33d1c": {
+      "kind": "registry-document-and-item-use-separate-dates",
+      "report_sha256": "6e190103d74013df81f8c72afce808f26f08b2a6c6b31291481ffbd177708ce5"
+    },
+    "19af88d8f9fc325d73e3ee34858e05f0c464a56982f9829845b94d0dd8d73b96": {
+      "kind": "consumer-same-day-does-not-enter-the-saving",
+      "report_sha256": "6e190103d74013df81f8c72afce808f26f08b2a6c6b31291481ffbd177708ce5"
+    },
+    "3238efe43d4162ff19a159cc253cc802ae5339cd9e746c8e9eb9992a52a1acf6": {
+      "kind": "consumer-prior-contract-survives-at-commencement",
+      "report_sha256": "6e190103d74013df81f8c72afce808f26f08b2a6c6b31291481ffbd177708ce5"
+    },
+    "3b904a148a4086886807d0073c64a0108eab5395b66929476e95675cf5ac7800": {
+      "kind": "delegation-from-publication",
+      "report_sha256": "6e190103d74013df81f8c72afce808f26f08b2a6c6b31291481ffbd177708ce5"
+    },
+    "49b50a48cae1b60015318270f70f574af449312eda6fcf10fb6b6be33dccdc18": {
+      "kind": "changed-article-scope-under-printed-condition",
+      "report_sha256": "6e190103d74013df81f8c72afce808f26f08b2a6c6b31291481ffbd177708ce5"
+    },
+    "71f5901241fc3ae12d1d8eb4442b0d100886eec5dc5925a3a7920aa802bb75eb": {
+      "kind": "no-premature-linked-transition",
+      "report_sha256": "6e190103d74013df81f8c72afce808f26f08b2a6c6b31291481ffbd177708ce5"
+    },
+    "aa8943643abeefb7f8cd71ec5b5229f9ea44543dee7d9ce6f549ee52fb5689c3": {
+      "kind": "promulgated-reference-branches",
+      "report_sha256": "6e190103d74013df81f8c72afce808f26f08b2a6c6b31291481ffbd177708ce5"
+    },
+    "ca2270af2142073d300716dab074c2c96d6b2dee06b8a7f3290f0c9347f6c9da": {
+      "kind": "different-consumer-outcomes-by-conclusion-date",
+      "report_sha256": "6e190103d74013df81f8c72afce808f26f08b2a6c6b31291481ffbd177708ce5"
+    }
+  },
+  "lean_sha256": "6881eae5696376c6a1b3fe8e2fb71d6951416848b58fa78cd06305dea31a41fc",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "report_sha256": "6e190103d74013df81f8c72afce808f26f08b2a6c6b31291481ffbd177708ce5"
+}
