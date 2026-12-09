@@ -11,6 +11,7 @@ from zipfile import ZipFile
 from .audit import independent
 from .counted_reference_index import source_bytes
 from .local_citation_triage import local_json
+from .opposition_sample import candidate_key
 from .source import digest, json_bytes, write_atomic
 
 
@@ -28,6 +29,33 @@ CONFIG = {"temperature": 0, "seed": 322421, "max_tokens": 100}
 LABELS = {"express-exception": "express", "express-precedence": "express",
           "sequential-applicability": "distinct", "distinct-objects": "distinct",
           "implicit-precedence-unresolved": "unresolved"}
+EXPRESS_CUES = {"explicit-previous-paragraph-override", "explicit-complement-of-previous-paragraph"}
+
+
+def frozen_rules(sample, screen_bytes):
+    if sha256(screen_bytes).hexdigest() != sample["screen_sha256"]:
+        raise ValueError("The unchanged rules need the original frozen screen")
+    screen = json.loads(screen_bytes)
+    by_identity = {candidate_key(candidate): candidate for candidate in screen["candidates"]}
+    if (len(by_identity) != len(screen["candidates"]) or len(by_identity) != sample["candidate_population"]
+            or len(by_identity) != screen["candidate_count"]
+            or any(screen[key] != sample[key] for key in ("asof", "bulk_sha256"))):
+        raise ValueError("The original screening frame must contain every unique candidate")
+    rules = {}
+    for row in sample["review"]:
+        candidate = by_identity.get(candidate_key(row))
+        source = screen["source_revisions"].get(row["revision"])
+        if (candidate is None or candidate["article_number"] != row["article_number"]
+                or candidate["witnesses"] != row["candidates"]
+                or source is None or source["sha256"] != row["source"]["sha256"]
+                or source["member"] != row["source"]["bulk_member"]):
+            raise ValueError(f"The frozen candidate and reviewed source spans differ: {row['sample_rank']}")
+        rank = row["sample_rank"]
+        if rank in rules:
+            raise ValueError(f"Duplicate review identifier: {rank}")
+        cue = candidate["cue"]
+        rules[rank] = {"cue": cue, "decision": "express" if cue in EXPRESS_CUES else "unresolved"}
+    return rules
 
 
 def source_cases(root, db, sample):
@@ -112,10 +140,10 @@ def validate_prediction(case, result):
             "evidence": {"line": line, "path": source["path"], "span": [start, start + len(quote)], "quote": quote}}
 
 
-def score(cases, review, responses):
-    if not cases.keys() == review.keys() == responses.keys():
-        raise ValueError("Every held-out case needs a source article, reference label and model response")
-    outcomes, status_counts, matrix = {}, Counter(), {}
+def score(cases, review, responses, rules):
+    if not cases.keys() == review.keys() == responses.keys() == rules.keys():
+        raise ValueError("Every held-out case needs a source article, reference label, model response and fixed rule")
+    outcomes, status_counts, matrix, rule_matrix = {}, Counter(), {}, {}
     overlaps = 0
     for key, case in cases.items():
         if responses[key]["user_sha256"] != sha256(message(case).encode()).hexdigest():
@@ -138,8 +166,11 @@ def score(cases, review, responses):
             overlaps += model["reference_anchor_overlap"] and actual in ("express", "distinct")
         status_counts[model["status"]] += 1
         matrix.setdefault(reference, Counter())[actual] += 1
+        rule = rules[key]
+        rule_matrix.setdefault(reference, Counter())[rule["decision"]] += 1
         outcomes[key] = {"revision": case["revision"], "article_path": case["article_path"],
-                         "source_sha256": case["source_sha256"], "reference_class": reference, **model}
+                         "source_sha256": case["source_sha256"], "reference_class": reference,
+                         "existing_rule": rule, **model}
     matched = sum(c.get(k, 0) for k, c in matrix.items())
     usable = sum(c.get("express", 0) + c.get("distinct", 0) for c in matrix.values())
     true = sum(matrix.get(k, {}).get(k, 0) for k in ("express", "distinct"))
@@ -149,11 +180,17 @@ def score(cases, review, responses):
             "status_counts": dict(status_counts), "reference_by_model": {k: dict(v) for k, v in matrix.items()},
             "agreement_including_rejections_as_misses": {"matched": matched, "total": len(cases)},
             "always_unresolved_agreement": {"matched": sum(matrix.get("unresolved", {}).values()), "total": len(cases)},
+            "existing_rule_comparison": {
+                "express_cues": sorted(EXPRESS_CUES), "default_decision": "unresolved",
+                "agreement": {"matched": sum(row.get(ref, 0) for ref, row in rule_matrix.items()), "total": len(cases)},
+                "reference_by_rule": {ref: dict(row) for ref, row in rule_matrix.items()},
+            },
             "token_counts": tokens,
             "nonabstained_grounded_hypotheses": {"matched": true, "total": usable}, "outcomes": outcomes,
             "nonabstained_quotes_overlapping_reference_anchor": {"overlaps": overlaps, "total": usable},
             "limitations": ["article-only wording and one independent annotator supply a narrow reference",
                             "exact substrings verify textual anchoring; semantic relevance of each quotation remains unreviewed",
+                            "the fixed comparison maps existing screening cues to categories without a new legal inference",
                             "classification suggests review categories and does not establish a legal conflict or an interpretation",
                             "this small frozen sample does not support corpus-wide performance estimates"]}
 
@@ -163,6 +200,7 @@ def main():
     parser.add_argument("--data", type=Path, default=Path("data"))
     parser.add_argument("--db", type=Path, default=Path("data/law.db"))
     parser.add_argument("--sample", type=Path, default=Path("evidence/opposition-probability-review.json"))
+    parser.add_argument("--screen", type=Path, default=Path("evidence/same-article-opposition.json"))
     parser.add_argument("--cache", type=Path, required=True)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--runner", type=Path)
@@ -170,9 +208,10 @@ def main():
     parser.add_argument("--port", type=int, default=18093)
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
-    if len({path.resolve() for path in (args.sample, args.cache, args.output)}) != 3:
-        parser.error("sample, cache and output must have distinct paths")
+    if len({path.resolve() for path in (args.sample, args.screen, args.cache, args.output)}) != 4:
+        parser.error("sample, screen, cache and output must have distinct paths")
     sample = json.loads(args.sample.read_bytes())
+    rules = frozen_rules(sample, args.screen.read_bytes())
     with sqlite3.connect(args.db.resolve().as_uri() + "?mode=ro", uri=True) as db:
         cases = source_cases(args.data, db, sample)
     fixed = {"sample_sha256": digest(args.sample), "source_inputs_sha256": sha256(json_bytes(cases)).hexdigest(),
@@ -199,9 +238,9 @@ def main():
                 cached["responses"][key] = completion(args.port, config["model"], case)
                 write_atomic(args.cache, json_bytes(cached))
                 print(key[:12], cached["responses"][key]["finish_reason"], flush=True)
-    result = score(cases, {row["sample_rank"]: row for row in sample["review"]}, cached["responses"])
+    result = score(cases, {row["sample_rank"]: row for row in sample["review"]}, cached["responses"], rules)
     output = json_bytes({**result, "inference_cache_sha256": digest(args.cache),
-                         "sample_sha256": fixed["sample_sha256"]})
+                         "sample_sha256": fixed["sample_sha256"], "screen_sha256": sample["screen_sha256"]})
     if args.verify:
         if args.output.read_bytes() != output:
             raise ValueError("The retained model assessment differs")

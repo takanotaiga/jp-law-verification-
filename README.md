@@ -162,7 +162,7 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make local-citation-pilot-audit` scores the recorded local model responses against the prior annotated citation sample. The offline replay checks each suggested span against its source sentence. [Pilot and local inference setup](GOALS.md#ローカルllmによる参照候補の予備評価)
 
-`make local-opposition-pilot-audit` scores the local model against a separately annotated sample of 12 obligation and prohibition pairs. It checks quoted source spans and reports the all-abstain baseline. [Results and inference setup](GOALS.md#ローカルllmによる同一条の義務禁止の予備評価)
+`make local-opposition-pilot-audit` scores the local model against a separately annotated sample of 12 obligation and prohibition pairs. It checks quoted source spans and compares the results with the existing rules and an all-abstain baseline. [Results and inference setup](GOALS.md#ローカルllmによる同一条の義務禁止の予備評価)
 
 `make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 53 reconstructed and 8 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 

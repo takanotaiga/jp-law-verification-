@@ -5,11 +5,13 @@ from pathlib import Path
 import sqlite3
 import unittest
 
-from jplaw.local_opposition_triage import message, score, source_cases, validate_prediction
+from jplaw.local_opposition_triage import frozen_rules, message, score, source_cases, validate_prediction
+from jplaw.opposition_sample import candidate_key
 from jplaw.source import digest, json_bytes
 
 
 SAMPLE = Path("evidence/opposition-probability-review.json")
+SCREEN = Path("evidence/same-article-opposition.json")
 CACHE = Path("evidence/local-opposition-pilot-attempts.json")
 RESULT = Path("evidence/local-opposition-pilot-evaluation.json")
 
@@ -40,9 +42,28 @@ class LocalOppositionTriageTests(unittest.TestCase):
         report = json.loads(RESULT.read_bytes())
         self.assertEqual(report["inference_cache_sha256"], digest(CACHE))
         self.assertEqual(report["sample_sha256"], digest(SAMPLE))
+        self.assertEqual(report["screen_sha256"], digest(SCREEN))
         self.assertEqual(set(report["outcomes"]), {row["sample_rank"] for row in sample["review"]})
         self.assertEqual(set(cache["responses"]), set(report["outcomes"]))
         self.assertEqual(sum(report["status_counts"].values()), 12)
+        self.assertEqual(report["existing_rule_comparison"]["agreement"], {"matched": 8, "total": 12})
+        self.assertEqual(report["always_unresolved_agreement"], {"matched": 7, "total": 12})
+
+    def test_frozen_rule_baseline_rejects_changed_screen_and_witness(self):
+        sample = json.loads(SAMPLE.read_bytes())
+        raw_screen = SCREEN.read_bytes()
+        rules = frozen_rules(sample, raw_screen)
+        self.assertEqual(sum(rule["decision"] == "express" for rule in rules.values()), 1)
+        with self.assertRaisesRegex(ValueError, "original frozen screen"):
+            frozen_rules(sample, raw_screen + b"\n")
+        screen = json.loads(raw_screen)
+        identity = candidate_key(sample["review"][0])
+        candidate, = [row for row in screen["candidates"] if candidate_key(row) == identity]
+        candidate["witnesses"][0]["span"][0] += 1
+        mutated_screen = json_bytes(screen)
+        sample["screen_sha256"] = sha256(mutated_screen).hexdigest()
+        with self.assertRaisesRegex(ValueError, "reviewed source spans differ"):
+            frozen_rules(sample, mutated_screen)
 
     @unittest.skipUnless(os.environ.get("JPLAW_INTEGRATION") == "1", "requires complete official corpus")
     def test_rescore_from_original_xml_without_rerunning_the_model(self):
@@ -51,6 +72,7 @@ class LocalOppositionTriageTests(unittest.TestCase):
         with sqlite3.connect("file:data/law.db?mode=ro", uri=True) as db:
             cases = source_cases(Path("data"), db, sample)
         self.assertEqual(sha256(json_bytes(cases)).hexdigest(), cached["configuration"]["source_inputs_sha256"])
-        observed = score(cases, {row["sample_rank"]: row for row in sample["review"]}, cached["responses"])
+        rules = frozen_rules(sample, SCREEN.read_bytes())
+        observed = score(cases, {row["sample_rank"]: row for row in sample["review"]}, cached["responses"], rules)
         self.assertEqual(RESULT.read_bytes(), json_bytes({**observed, "inference_cache_sha256": digest(CACHE),
-                                                        "sample_sha256": digest(SAMPLE)}))
+                                                        "sample_sha256": digest(SAMPLE), "screen_sha256": digest(SCREEN)}))

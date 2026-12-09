@@ -28,6 +28,12 @@ The 2026-12-08 bulk and as-of API acquisition, full structural scan, source audi
 
 The historical-text, population-wide reference accuracy, independent semantic review and legal-defect precision/recall gates remain open. Historical metadata enumerates 43,480 revision IDs without indexed text. Independent source and proof audits establish the covered XML properties. The small annotated sample and finite model tests cannot satisfy the missing legal review gates.
 
+## 参照解決で残る再現可能な文脈の問題
+
+家畜伝染病予防法施行規則の標本 `anchor-06` では、第1条が「法」を家畜伝染病予防法と定義する。括弧内の「第九号を除く」に先行する引用は「法第四十六条の六第二項」で、同法の対象版に第46条の6第2項第9号がある。現行の抽出はその号を施行規則内の項に割り当てている。回帰検査では、略称の宣言、括弧内の先行する引用、対象版の原XMLの三者を照合し、省略が同一法令と同一項に限られる場合を確認する。 [固定した標本文](evidence/citation-sample.json) · [対象法令](https://laws.e-gov.go.jp/law/326AC1000000166)
+
+復興財源確保法の標本 `anchor-19` は第73行第2欄にあり、罫線が開いた第1欄を第20行までたどると租税特別措置法の表示がある。同法の対象版では第40条の3の3第22項第1・2号、第23項、第25項がすべて存在する。回帰検査では、同じ表の列と罫線を再構成し、法令名とセル内の省略番号を原XMLに結び付ける。 [固定した標本文](evidence/citation-sample.json) · [対象法令](https://laws.e-gov.go.jp/law/332AC0000000026)
+
 ## 次の反復で着手した作業
 
 民法と特許法を先行対象とし、基準索引に含まれていなかった履歴本文59件を e-Gov API から取得した。取得処理は応答内の版IDを照合し、本文と対応する履歴メタデータの SHA-256 を保存する。保存済みデータのみを使う再実行と、独立した XML パーサーによる全59件の読込を確認した。
@@ -126,6 +132,10 @@ make history-backlog-audit
 全9,585法令の履歴一覧には廃止・失効等を表す `Repeal` 版が612件ある。基準日には廃止・失効版が選択される一方、履歴一覧に `CurrentEnforced` と表示された旧版を持つ4省令を抽出した。4省令とも、e-Govの時点指定APIは境界前日に直前の施行版を返し、当日と基準日には廃止・失効版を返した。12応答のメタデータは履歴一覧と一致し、廃止・失効版XMLにも3〜18条の本則条項が存在した。従来の履歴本文候補だけだと、境界当日以降の8照会でAPIが返した版を候補に含めなかった。 [時点指定の実測と原XMLパス](evidence/history-cessation-boundaries.json)
 
 明示番号による履歴参照では、本文候補と同日かそれより後の廃止日が照会日までに記録されている場合、`cessation-context-unresolved` を記録する。廃止日が不明な場合も、施行日の情報で後の事象と判別できないときは保留する。本文候補の構造上の対象位置、廃止等の種別、`remain_in_force` の値を保存する。個別事案への経過措置の適用は未検証。 [履歴参照の照合処理](jplaw/history_crossrefs.py)
+
+追加取得の8法令各1版から抽出した404引用のうち、地方税法の2引用には「廃止前の簡易生命保険法」と「廃止前の農業機械化促進法」の指定があった。法令番号の直前の法令名を対象の履歴一覧に照合し、`pre-cessation-context-unresolved` に分類した。2引用の原文と文字位置を独立XML解析で確認した。残る402引用の結果は同一だった。この2引用が指す具体的な旧版と、経過措置の個別適用は未検証。 `JPLAW_INTEGRATION=1 python -m unittest discover -s tests -p test_history_cessation.py` で再検査できる。 [固定した8版](evidence/history-source-context-cohort.json) · [分類の比較と原文](evidence/history-source-context-audit.json)
+
+8版の計測では、候補版の投影取得が60.695秒のうち50.594秒を占めた。本文が保存されている版IDを実行開始時に取得し、本文未保存の候補に対する投影キャッシュの検索を除いた。分類更新前の比較では404引用の結果が一致し、投影関数のキャッシュ未命中呼出しは416回から186回になった。並行実行下では総処理時間の改善を確認できなかった。 [呼出しの変更](jplaw/history_crossrefs.py)
 
 この4省令のうち本文が未保存だった3省令の7版を版ID指定で取得した。独立XML解析で全7版に差異はなかった。給与法の時点別再現で保存した1版と合わせ、未保存は42,111版になった。再現は `python -m jplaw.history_text --replay-manifest evidence/history-cessation-predecessors.json --output data/history-cessation-replay.json` と `make history-cessation-audit`。 [取得記録](evidence/history-cessation-predecessors.json) · [独立XML監査](evidence/history-cessation-predecessors-audit.json) · [残件台帳のハッシュ](evidence/history-coverage-after-cessation.json)
 
@@ -1229,6 +1239,8 @@ python -m jplaw.local_citation_triage --per-stratum 3 \
 独立に注釈した同一条の12組について、対象条の原XML全文と候補の行番号を同じローカルモデルに与えた。注釈を入力に含めず、明示の例外・優先、対象や手続時点の違い、保留の3分類を出力させた。原文引用は指定行の4〜40字と一意に一致する場合に採点した。保留は3件、根拠の位置または長さが不適格だったものは4件、指定行に引用がなかったものは3件。原文内の位置を確認できた非保留の仮説は2件で、そのうち独立注釈と分類が一致したのは1件だった。いずれの引用も独立注釈の根拠範囲との重なりはなかった。不適格を不一致として全体では2/12件、全件を保留とする比較基準では7/12件。CPU2スレッドで計371.45秒。引用が法的な関係を立証するかは未評価で、実運用の判断にはこの仮説を使っていない。 [応答とモデル設定](evidence/local-opposition-pilot-attempts.json) · [原文照合と採点](evidence/local-opposition-pilot-evaluation.json)
 
 `make local-opposition-pilot-audit` が保存済み応答を元の条文と照合する。推論を再実行する場合は参照候補の実験と同じモデル・実行ファイルを使い、サーバーのポートを18093、コンテキスト長を4096に設定する。
+
+既存の決定ルールも注釈済みの同じ12組で評価した。前項の明示的な優先・補集合の抽出結果を明示に割り当て、その他を保留にしたとき、明示1件と保留7件の計8/12件が一致した。明示の残り1件と対象・手続時点の違い3件は保留になった。抽出結果のハッシュと引用範囲を固定し、原XMLから再採点できる。 [既存ルール・全件保留・モデルの比較](evidence/local-opposition-pilot-evaluation.json)
 
 ```bash
 python -m jplaw.local_opposition_triage \

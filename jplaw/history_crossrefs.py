@@ -5,14 +5,26 @@ from datetime import date
 from functools import lru_cache
 import json
 from pathlib import Path
+import re
 import sqlite3
 
 from .cite import EDITION_CUE, LAW_ONLY, Edition, Titles, citations, normalized_law_number
 from .history_lookup import cessation_at, date_candidates
 from .history_refs import CONTEXT_CUE
-from .history_text import manifest_checksums, read_history_body
+from .history_text import archived_revision_ids, manifest_checksums, read_history_body
 from .index import parse
 from .source import json_bytes, write_atomic
+
+
+PRE_CESSATION = re.compile(r"(?:廃止|失効)前の(?P<title>[^。！？、（）()]{1,120})[（(]\Z")
+
+
+def explicit_pre_cessation(text, start):
+    """Bind a preceding repeal or expiration qualifier to the displayed law title."""
+    match = PRE_CESSATION.search(text, max(0, start - 126), start)
+    if match:
+        return {"law_title": match["title"], "span": list(match.span()), "quote": match[0]}
+    return None
 
 
 def evaluate(db, root, manifests):
@@ -20,6 +32,8 @@ def evaluate(db, root, manifests):
     for law, number in db.execute("SELECT DISTINCT law,number FROM revision WHERE number<>''"):
         numbers[normalized_law_number(number)].add(law)
     expected = manifest_checksums(manifests)
+    indexed = dict(db.execute("SELECT id,sha256 FROM revision"))
+    available = indexed.keys() | archived_revision_ids(root / "api/historical-text")
 
     @lru_cache(maxsize=256)
     def history(law):
@@ -39,11 +53,10 @@ def evaluate(db, root, manifests):
 
     @lru_cache(maxsize=12)
     def edition(revision):
-        indexed = db.execute("SELECT sha256 FROM revision WHERE id=?", (revision,)).fetchone()
-        if indexed:
+        if revision in indexed:
             nodes = db.execute("SELECT path,parent,scope,kind,num,title,deleted,hidden,quoted,article,paragraph "
                                "FROM node WHERE revision=?", (revision,))
-            return Edition(nodes), indexed[0]
+            return Edition(nodes), indexed[revision]
         body = read_history_body(root, revision)
         if body is None:
             return None, None
@@ -52,7 +65,8 @@ def evaluate(db, root, manifests):
         return Edition(row[1:] for row in nodes), header[10]
 
     def target(revision, address):
-        projected, checksum = edition(revision)
+        # Unavailable bodies must not evict the large cached XML projections.
+        projected, checksum = edition(revision) if revision in available else (None, None)
         state, paths = "body-unavailable", []
         if projected is not None:
             if not projected.main_available:
@@ -92,8 +106,12 @@ def evaluate(db, root, manifests):
                     continue
                 address = [citation.article, citation.paragraph, citation.item]
                 events = []
+                qualifier = explicit_pre_cessation(text, citation.start)
                 if len(law_ids) != 1:
                     choices, state = [], "law-ambiguous" if law_ids else "law-unavailable"
+                elif qualifier and any(qualifier["law_title"] == entry.get("law_title")
+                                       for entry in history(law_ids[0]).values()):
+                    choices, state = [], "pre-cessation-context-unresolved"
                 elif citation.inherited or EDITION_CUE.search(text) or CONTEXT_CUE.search(text):
                     choices, state = [], "context-unresolved"
                 elif citation.item and not citation.paragraph:
@@ -110,6 +128,8 @@ def evaluate(db, root, manifests):
                        "status": state, "legal_applicability": "unverified"}
                 if events:
                     row.update(status="cessation-context-unresolved", cessation_events=events)
+                if state == "pre-cessation-context-unresolved":
+                    row["temporal_qualifier"] = qualifier
                 rows.append(row)
     return {"revisions": len(expected), "statuses": dict(Counter(row["status"] for row in rows)),
             "edition_results": dict(Counter(target["status"] for row in rows for target in row["targets"])),
@@ -133,8 +153,9 @@ def compare_reports(before, after):
         for field in ("address", "asof", "law_candidates", "status", "legal_applicability"):
             if old[field] != new[field]:
                 raise ValueError(f"Citation context changed ({field}): {key}")
-        if old.get("cessation_events") != new.get("cessation_events"):
-            raise ValueError(f"Citation cessation context changed: {key}")
+        for field in ("cessation_events", "temporal_qualifier"):
+            if old.get(field) != new.get(field):
+                raise ValueError(f"Citation context changed ({field}): {key}")
         old_states = {target["revision"]: target["status"] for target in old["targets"]}
         new_states = {target["revision"]: target["status"] for target in new["targets"]}
         if (old_states.keys() != new_states.keys() or len(old_states) != len(old["targets"])

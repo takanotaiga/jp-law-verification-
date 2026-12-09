@@ -8,10 +8,34 @@
     "total": 12
   },
   "cases": 12,
+  "existing_rule_comparison": {
+    "agreement": {
+      "matched": 8,
+      "total": 12
+    },
+    "default_decision": "unresolved",
+    "express_cues": [
+      "explicit-complement-of-previous-paragraph",
+      "explicit-previous-paragraph-override"
+    ],
+    "reference_by_rule": {
+      "distinct": {
+        "unresolved": 3
+      },
+      "express": {
+        "express": 1,
+        "unresolved": 1
+      },
+      "unresolved": {
+        "unresolved": 7
+      }
+    }
+  },
   "inference_cache_sha256": "4dff60686ab929d0d136ae6c5ab1802e0bdfa93fd4f9bed30c5d573eb8cc2860",
   "limitations": [
     "article-only wording and one independent annotator supply a narrow reference",
     "exact substrings verify textual anchoring; semantic relevance of each quotation remains unreviewed",
+    "the fixed comparison maps existing screening cues to categories without a new legal inference",
     "classification suggests review categories and does not establish a legal conflict or an interpretation",
     "this small frozen sample does not support corpus-wide performance estimates"
   ],
@@ -26,6 +50,10 @@
   "outcomes": {
     "0715d0178c7799ef04f5df16ac850d1fd2c2f313632453b9e4428e94fb35be58": {
       "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Subsection[1]/Article[4]",
+      "existing_rule": {
+        "cue": "scope-and-priority-unreviewed",
+        "decision": "unresolved"
+      },
       "raw_decision": "distinct",
       "reference_class": "express",
       "revision": "324AC0000000195_20250601_504AC0000000068",
@@ -34,6 +62,10 @@
     },
     "0d5aeecd2d171f2d263f604733f5578347a38b40c0c6967f6e2c340c31832f14": {
       "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Article[2]",
+      "existing_rule": {
+        "cue": "scope-and-priority-unreviewed",
+        "decision": "unresolved"
+      },
       "raw_decision": "distinct",
       "reference_class": "unresolved",
       "revision": "339M50000800053_20260401_508M60000800014",
@@ -42,6 +74,10 @@
     },
     "149eb1625dad72678e57b3842bd59ea5d641ae2c1786e135cd98d248d3fd432a": {
       "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Article[17]",
+      "existing_rule": {
+        "cue": "scope-and-priority-unreviewed",
+        "decision": "unresolved"
+      },
       "raw_decision": "distinct",
       "reference_class": "unresolved",
       "revision": "324AC0000000121_20250601_504AC0000000068",
@@ -50,6 +86,10 @@
     },
     "155f56ae88306434d19c6f7572cc7939f45b0852638d2f73df4313244b7c559e": {
       "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[16]/Article[32]",
+      "existing_rule": {
+        "cue": "scope-and-priority-unreviewed",
+        "decision": "unresolved"
+      },
       "raw_decision": "distinct",
       "reference_class": "unresolved",
       "revision": "322M40000800023_20261001_508M60000800082",
@@ -59,6 +99,10 @@
     "189a5a0e74ed36caa27ad60ec91396ee1118e8833212199395ee848133be4ba3": {
       "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[9]",
       "decision": "unresolved",
+      "existing_rule": {
+        "cue": "scope-and-priority-unreviewed",
+        "decision": "unresolved"
+      },
       "reference_class": "distinct",
       "revision": "331AC0000000007_20260723_508AC0000000065",
       "source_sha256": "b382a248783c26eaf82ba26795b238d944371886e90f3022383b6c19e989d46e",
@@ -66,6 +110,10 @@
     },
     "2730c8fb1b5661f68e7162004d907a92020bfeb39440e6a234198021dbddff42": {
       "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]",
+      "existing_rule": {
+        "cue": "explicit-previous-paragraph-override",
+        "decision": "express"
+      },
       "raw_decision": "distinct",
       "reference_class": "express",
       "revision": "416M60000100062_20200901_502M60000100155",
@@ -84,6 +132,10 @@
           33
         ]
       },
+      "existing_rule": {
+        "cue": "scope-and-priority-unreviewed",
+        "decision": "unresolved"
+      },
       "reference_anchor_overlap": false,
       "reference_class": "unresolved",
       "revision": "327AC0000000231_20251201_507AC0000000055",
@@ -92,6 +144,10 @@
     },
     "3266a4d15a515efac3ab021701c3fe8cee46d21054829b03d8f5ea55de8a857e": {
       "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Section[1]/Article[2]",
+      "existing_rule": {
+        "cue": "scope-and-priority-unreviewed",
+        "decision": "unresolved"
+      },
       "raw_decision": "distinct",
       "reference_class": "unresolved",
       "revision": "322AC0000000100_20260513_507AC0000000032",
@@ -101,6 +157,10 @@
     "369377f136c66830792375edd6928c176482faaca4769f92adb4e3a5a7face7e": {
       "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[8]",
       "decision": "unresolved",
+      "existing_rule": {
+        "cue": "scope-and-priority-unreviewed",
+        "decision": "unresolved"
+      },
       "reference_class": "distinct",
       "revision": "352AC0000000084_20200401_429AC0000000045",
       "source_sha256": "fb66e3cd950995ba806045b37cb930e1e879bccfa7022796d8900888264f3eee",
@@ -118,6 +178,10 @@
           38
         ]
       },
+      "existing_rule": {
+        "cue": "scope-and-priority-unreviewed",
+        "decision": "unresolved"
+      },
       "reference_anchor_overlap": false,
       "reference_class": "distinct",
       "revision": "354AC0000000004_20260521_505AC0000000053",
@@ -127,6 +191,10 @@
     "452bdb99b337c8be0620c6da6267403a420d496fbf17427260a13b66be927280": {
       "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[51]",
       "decision": "unresolved",
+      "existing_rule": {
+        "cue": "scope-and-priority-unreviewed",
+        "decision": "unresolved"
+      },
       "reference_class": "unresolved",
       "revision": "326M50000800091_20261001_508M60000800082",
       "source_sha256": "de1860b1ef89976f7b3e60057ee1517d0979bbd8d45890bbf12541f35a765f5d",
@@ -134,6 +202,10 @@
     },
     "4a89cb426baacc9230eb6eca5ac426ee910bee25e1b5e06872e08214f5496487": {
       "article_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[2]",
+      "existing_rule": {
+        "cue": "scope-and-priority-unreviewed",
+        "decision": "unresolved"
+      },
       "raw_decision": "distinct",
       "reference_class": "unresolved",
       "revision": "326AC0000000149_20260214_507AC0000000032",
@@ -156,6 +228,7 @@
     }
   },
   "sample_sha256": "da018b56d7bc3c9da2e2171a79d9cffae677db95a482c674c10de3cd7a29ab38",
+  "screen_sha256": "530586efd88f65406a4225e55013f11990ebe92dbc4c3434da94f054880bd821",
   "status": "unverified-local-model-triage",
   "status_counts": {
     "abstained": 3,
