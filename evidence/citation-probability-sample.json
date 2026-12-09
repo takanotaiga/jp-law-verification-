@@ -1,0 +1,957 @@
+{
+  "audited_sources": {
+    "309M10001000006_20261001_508M60000800037": {
+      "locator": "309M10001000006_20261001_508M60000800037/309M10001000006_20261001_508M60000800037.xml",
+      "sha256": "783323ed0ec96fb1fadc4d1ee0cfe363237e2c7e1864a0a67b8eb2440218b3cd",
+      "source": "bulk"
+    },
+    "322AC0000000026_20260617_508AC0000000037": {
+      "locator": "322AC0000000026_20260617_508AC0000000037/322AC0000000026_20260617_508AC0000000037.xml",
+      "sha256": "1418978157d01edd36f2da015a5612093295ee37f68264cfece89a5b0bc2f01a",
+      "source": "bulk"
+    },
+    "322AC0000000185_20220401_502AC0000000008": {
+      "locator": "322AC0000000185_20220401_502AC0000000008/322AC0000000185_20220401_502AC0000000008.xml",
+      "sha256": "1ef4762052c454d7542f54d34af0d9b3faed45658f9cc8d322e1b6b552b3a5d2",
+      "source": "bulk"
+    },
+    "325AC0000000131_20260903_508AC0000000027": {
+      "locator": "325AC0000000131_20260903_508AC0000000027/325AC0000000131_20260903_508AC0000000027.xml",
+      "sha256": "a3457202e13ea345d6738bd370901263872cee098cc883ee3f21dd389386f498",
+      "source": "bulk"
+    },
+    "325AC0000000201_20261124_508AC0000000023": {
+      "locator": "325AC0000000201_20261124_508AC0000000023/325AC0000000201_20261124_508AC0000000023.xml",
+      "sha256": "8473ff881f199b82688ff8ec6d6b87d3ded977c3ef3531b252001439ecf833c1",
+      "source": "bulk"
+    },
+    "325CO0000000245_20261124_508CO0000000083": {
+      "locator": "325CO0000000245_20261124_508CO0000000083/325CO0000000245_20261124_508CO0000000083.xml",
+      "sha256": "6d2b5130fc7777486fec3d11a348d955171f1f400fd088e5f1bb5953eb0ae69c",
+      "source": "bulk"
+    },
+    "325M50080000017_20260723_508M60000008090": {
+      "locator": "325M50080000017_20260723_508M60000008090/325M50080000017_20260723_508M60000008090.xml",
+      "sha256": "1ae16d5d713abab29e5dc2d5ff486f9b99321fd12c9db697e8ade0b3075647a1",
+      "source": "bulk"
+    },
+    "326M50000040094_20210401_503M60000040039": {
+      "locator": "326M50000040094_20210401_503M60000040039/326M50000040094_20210401_503M60000040039.xml",
+      "sha256": "c4f51f6a2c44319c6292e2862bf84753ff61308f15edc78dbb40ee7c9e3e4ee7",
+      "source": "bulk"
+    },
+    "327AC0000000231_20251201_507AC0000000055": {
+      "locator": "327AC0000000231_20251201_507AC0000000055/327AC0000000231_20251201_507AC0000000055.xml",
+      "sha256": "180243f2ce2d3be5a5ae4fe70d5f86abf392043f2509fa0ad27288119fbb574e",
+      "source": "bulk"
+    },
+    "327AC1000000180_20260723_508AC0000000065": {
+      "locator": "327AC1000000180_20260723_508AC0000000065/327AC1000000180_20260723_508AC0000000065.xml",
+      "sha256": "56ea1c64c4057c6d4f46ec4ae45978a23298a2b92c7aab0bfc022e5c02c2c1fc",
+      "source": "bulk"
+    },
+    "327CO0000000429_20260507_508CO0000000158": {
+      "locator": "327CO0000000429_20260507_508CO0000000158/327CO0000000429_20260507_508CO0000000158.xml",
+      "sha256": "91ebd0153d798bab78994fc5c2e299e972e5fdb592e85142962f0ccc35fcc6b5",
+      "source": "bulk"
+    },
+    "327M50000800001_20070401_419M60000800021": {
+      "locator": "327M50000800001_20070401_419M60000800021/327M50000800001_20070401_419M60000800021.xml",
+      "sha256": "8cd649ca0590e42aa1eb3007310f2c297fe348e8da87f30ff3af93be03cf1c5c",
+      "source": "bulk"
+    },
+    "328AC0000000014_20261001_507AC0000000087": {
+      "locator": "328AC0000000014_20261001_507AC0000000087/328AC0000000014_20261001_507AC0000000087.xml",
+      "sha256": "0f15159929466996228b91d090708ff3073a002d6afa552b3660fb5952dacfba",
+      "source": "bulk"
+    },
+    "330CO0000000100_20250401_506CO0000000372": {
+      "locator": "330CO0000000100_20250401_506CO0000000372/330CO0000000100_20250401_506CO0000000372.xml",
+      "sha256": "7b41b8a1764202859d7b42d4ed2d42d70926ca867b140486f9639863295bdd2f",
+      "source": "bulk"
+    },
+    "331CO0000000346_20250401_506CO0000000394": {
+      "locator": "331CO0000000346_20250401_506CO0000000394/331CO0000000346_20250401_506CO0000000394.xml",
+      "sha256": "a5b2559ec24212b8460d46bab63c614af3011c8d4625e4156aab2b28812a8d0d",
+      "source": "bulk"
+    },
+    "332AC0000000026_20261201_508AC0000000012": {
+      "locator": "332AC0000000026_20261201_508AC0000000012/332AC0000000026_20261201_508AC0000000012.xml",
+      "sha256": "bf2aec03af0a4418e6ffc40899d896e1ecaf31b0a272a0c33f7968fa8b462366",
+      "source": "bulk"
+    },
+    "332AC0000000166_20250606_505AC0000000044": {
+      "locator": "332AC0000000166_20250606_505AC0000000044/332AC0000000166_20250606_505AC0000000044.xml",
+      "sha256": "73a1693eefe43027ff6e24babf0929b85bb4d447eb10b516ea1c7e04283bad86",
+      "source": "bulk"
+    },
+    "332M50000100015_20260601_508M60000100021": {
+      "locator": "332M50000100015_20260601_508M60000100021/332M50000100015_20260601_508M60000100021.xml",
+      "sha256": "0099ba2eb9a083d9916561f3deee876887a7acd951cbb937558c2cd62a2303bd",
+      "source": "bulk"
+    },
+    "334CO0000000329_20260525_507CO0000000244": {
+      "locator": "334CO0000000329_20260525_507CO0000000244/334CO0000000329_20260525_507CO0000000244.xml",
+      "sha256": "e5a19e41c3b2fdc50d52fcc328ddd33d9249a4abcf3e6f17426a0be47819043e",
+      "source": "bulk"
+    },
+    "335M50000400010_20260521_508M60000400043": {
+      "locator": "335M50000400010_20260521_508M60000400043/335M50000400010_20260521_508M60000400043.xml",
+      "sha256": "2a13e0d1ff6ca1ecfc3f92c9a65cd1fab25a59440cc01ffa3c5b83ae86a7c8e3",
+      "source": "bulk"
+    },
+    "337AC0000000145_20250601_504AC0000000068": {
+      "locator": "337AC0000000145_20250601_504AC0000000068/337AC0000000145_20250601_504AC0000000068.xml",
+      "sha256": "4c31c9f916a920c338bf7c778c2e013f01805d7dd1c9b240dbaca94ffd3ef06c",
+      "source": "bulk"
+    },
+    "340AC0000000033_20261201_508AC0000000012": {
+      "locator": "340AC0000000033_20261201_508AC0000000012/340AC0000000033_20261201_508AC0000000012.xml",
+      "sha256": "d681e31665b64c09e9705e051000bfa8e14449cd89e59bc0ca9bcd3272bf295f",
+      "source": "bulk"
+    },
+    "340AC0000000034_20261001_508AC0000000012": {
+      "locator": "340AC0000000034_20261001_508AC0000000012/340AC0000000034_20261001_508AC0000000012.xml",
+      "sha256": "dd38772135295531de12788d21cb6edb06db04c9cb7811ba1c499ff9e199018f",
+      "source": "bulk"
+    },
+    "340CO0000000014_20250611_507CO0000000209": {
+      "locator": "340CO0000000014_20250611_507CO0000000209/340CO0000000014_20250611_507CO0000000209.xml",
+      "sha256": "e6725c6f75de054236e1feea19222bf0e88055819fe19b52053981bc68aeab47",
+      "source": "bulk"
+    },
+    "340CO0000000321_20260812_508CO0000000238": {
+      "locator": "340CO0000000321_20260812_508CO0000000238/340CO0000000321_20260812_508CO0000000238.xml",
+      "sha256": "dbdc4e1c32f080d3e5b15a32e250ae7de8a4cc058577a0385e09d2e2192a5dab",
+      "source": "bulk"
+    },
+    "340M50000100047_20261001_508M60000100107": {
+      "locator": "340M50000100047_20261001_508M60000100107/340M50000100047_20261001_508M60000100107.xml",
+      "sha256": "b8d9845031dd06b324a3cf023a31ddcbcd71043ad8ed06b6d765c0ce63992ca7",
+      "source": "bulk"
+    },
+    "342AC0000000122_20250601_504AC0000000068": {
+      "locator": "342AC0000000122_20250601_504AC0000000068/342AC0000000122_20250601_504AC0000000068.xml",
+      "sha256": "409477633790abc28d4a34aaccdf68abe6d176c2e7abbfcc9b7446a3f412200e",
+      "source": "bulk"
+    },
+    "343AC0000000100_20261124_508AC0000000023": {
+      "locator": "343AC0000000100_20261124_508AC0000000023/343AC0000000100_20261124_508AC0000000023.xml",
+      "sha256": "3a9ead5d74dda399b3ac55cbdee55cb3c25966c3340d5790c396ce23dad93fb4",
+      "source": "bulk"
+    },
+    "344AC0000000038_20261124_508AC0000000023": {
+      "locator": "344AC0000000038_20261124_508AC0000000023/344AC0000000038_20261124_508AC0000000023.xml",
+      "sha256": "ebf5cc8f32fc802217762f5fb0878ad2eefac9897f01ecda81b200835fbaafc7",
+      "source": "bulk"
+    },
+    "345AC0000000145_20260101_507AC0000000041": {
+      "locator": "345AC0000000145_20260101_507AC0000000041/345AC0000000145_20260101_507AC0000000041.xml",
+      "sha256": "5c158e3d205126d8b60b1ca1448a468b9ea52d3319454e2d4f2695a357058935",
+      "source": "bulk"
+    },
+    "346AC0000000068_20221001_504AC0000000012": {
+      "locator": "346AC0000000068_20221001_504AC0000000012/346AC0000000068_20221001_504AC0000000012.xml",
+      "sha256": "617a4737b79ec896afb6fd4ef76b62268eef48b0866026d04ac24561d60c3f2e",
+      "source": "bulk"
+    },
+    "346AC0000000092_20220401_504AC0000000007": {
+      "locator": "346AC0000000092_20220401_504AC0000000007/346AC0000000092_20220401_504AC0000000007.xml",
+      "sha256": "022cde9dc28be8a80b3ff76cf04c1137f0c22cd655e3da5e2056e4167e183867",
+      "source": "bulk"
+    },
+    "346M50000002035_20250701_507M60001000017": {
+      "locator": "346M50000002035_20250701_507M60001000017/346M50000002035_20250701_507M60001000017.xml",
+      "sha256": "3fe639def206a4add26c7a77d47e7e0ffe73f25d66449ec6092e38af79c92e1b",
+      "source": "bulk"
+    },
+    "346M50000010013_20251001_507M60000010040": {
+      "locator": "346M50000010013_20251001_507M60000010040/346M50000010013_20251001_507M60000010040.xml",
+      "sha256": "31194d12329a7fc16fc9f4b1e958cc3d3c3f22b81393064f764798f310ca4bb0",
+      "source": "bulk"
+    },
+    "347CO0000000151_20251231_507CO0000000426": {
+      "locator": "347CO0000000151_20251231_507CO0000000426/347CO0000000151_20251231_507CO0000000426.xml",
+      "sha256": "f85e1fb432db2a1b0ca4bc6c020fc415746297d0739a25f8dd5a80e9c84092d0",
+      "source": "bulk"
+    },
+    "347M50002000008_20260521_508M60000100088": {
+      "locator": "347M50002000008_20260521_508M60000100088/347M50002000008_20260521_508M60000100088.xml",
+      "sha256": "296ce82cd24861cf73c299a8f72b9521af466e34674203bd400cf02641316f48",
+      "source": "bulk"
+    },
+    "350AC0000000067_20250601_504AC0000000068": {
+      "locator": "350AC0000000067_20250601_504AC0000000068/350AC0000000067_20250601_504AC0000000068.xml",
+      "sha256": "5ee9b48d24875619566fc4a44771566704abd09b03e3dcd6903a1f534aeffa2c",
+      "source": "bulk"
+    },
+    "351AC0000000033_20250601_504AC0000000068": {
+      "locator": "351AC0000000033_20250601_504AC0000000068/351AC0000000033_20250601_504AC0000000068.xml",
+      "sha256": "b28650ca3b4a3790921b2e1e45e9ff0d21def12706ba48dc61a2b24248128242",
+      "source": "bulk"
+    },
+    "353AC0000000073_20261102_508AC0000000062": {
+      "locator": "353AC0000000073_20261102_508AC0000000062/353AC0000000073_20261102_508AC0000000062.xml",
+      "sha256": "7bf7dacd8cb41c0552ed9369dcb1613ad2692d9cd7fa3efdb94e02c2a54abc55",
+      "source": "bulk"
+    },
+    "353CO0000000379_20210715_503CO0000000205": {
+      "locator": "353CO0000000379_20210715_503CO0000000205/353CO0000000379_20210715_503CO0000000205.xml",
+      "sha256": "25cf891edd06ad7f9864a3048107ee0147c2537502cecd4c148c823ee4e1254b",
+      "source": "bulk"
+    },
+    "354M50000010053_20230331_504M60000010024": {
+      "locator": "354M50000010053_20230331_504M60000010024/354M50000010053_20230331_504M60000010024.xml",
+      "sha256": "fbad521a595a8ab73c54c3f009325ee0815b73e3f84ec51c6fc839c5003388e7",
+      "source": "bulk"
+    },
+    "356M50000010054_20261116_508M60000010052": {
+      "locator": "356M50000010054_20261116_508M60000010052/356M50000010054_20261116_508M60000010052.xml",
+      "sha256": "9cb766e7590723df673f598e5ceb98cd073645cb8c1ab9f8b82a5385c397dbab",
+      "source": "bulk"
+    },
+    "357M50000040016_20260601_508M60000002051": {
+      "locator": "357M50000040016_20260601_508M60000002051/357M50000040016_20260601_508M60000002051.xml",
+      "sha256": "87a79375e02081eb13ce6a0fa11f7a1568674c3d893a3b0b132ca05009d14729",
+      "source": "bulk"
+    },
+    "360M50001000025_20261101_508M60000008120": {
+      "locator": "360M50001000025_20261101_508M60000008120/360M50001000025_20261101_508M60000008120.xml",
+      "sha256": "d86b46c29db10380a90db9a743c2422ebce9883ac7b29074e854e4e0a393f9be",
+      "source": "bulk"
+    },
+    "401AC0000000082_20250601_504AC0000000068": {
+      "locator": "401AC0000000082_20250601_504AC0000000068/401AC0000000082_20250601_504AC0000000068.xml",
+      "sha256": "e3514e7ece5c88c005ae49c5787cda88b1f76f9d9dfb224cebc35197ed063192",
+      "source": "bulk"
+    },
+    "403M50400000004_20260812_508M60400000017": {
+      "locator": "403M50400000004_20260812_508M60400000017/403M50400000004_20260812_508M60400000017.xml",
+      "sha256": "648113db34dd130a5e2d9ad22ef6a5dcee199c2f1a2a5947110cd8df9b1b1155",
+      "source": "bulk"
+    },
+    "404AC0000000075_20260701_508AC0000000022": {
+      "locator": "404AC0000000075_20260701_508AC0000000022/404AC0000000075_20260701_508AC0000000022.xml",
+      "sha256": "5bcb2b2a7792ead32f5a9dd911da1d439b201cbc0c47bb66bcaf28cb65879ed3",
+      "source": "bulk"
+    },
+    "405M50000240001_20260615_508M60000202006": {
+      "locator": "405M50000240001_20260615_508M60000202006/405M50000240001_20260615_508M60000202006.xml",
+      "sha256": "e1f1dbea41a8130637daf3420ac3c03a33c29653f35a5592e4be8008c3ad50a7",
+      "source": "bulk"
+    },
+    "407AC0000000105_20260812_508AC0000000064": {
+      "locator": "407AC0000000105_20260812_508AC0000000064/407AC0000000105_20260812_508AC0000000064.xml",
+      "sha256": "8804653a37a69d853b4df901e78faf94a8c4c70d9764d9bf0cf7c17700b43c3b",
+      "source": "bulk"
+    },
+    "407CO0000000425_20260601_507CO0000000429": {
+      "locator": "407CO0000000425_20260601_507CO0000000429/407CO0000000425_20260601_507CO0000000429.xml",
+      "sha256": "40c631bfedc309ad7e498c9048b317864dbd8653912ac16dc9f3a92f11575c50",
+      "source": "bulk"
+    },
+    "407M50000040012_20090401_421M60000040020": {
+      "locator": "407M50000040012_20090401_421M60000040020/407M50000040012_20090401_421M60000040020.xml",
+      "sha256": "f786bbe56f50bd2139f071a4fd638537a8a1456334c30149639649cbdf3fff56",
+      "source": "bulk"
+    },
+    "407M50004040002_20261001_508M60000802004": {
+      "locator": "407M50004040002_20261001_508M60000802004/407M50004040002_20261001_508M60000802004.xml",
+      "sha256": "003bd4db542d1aee3831933c13ad008acba1238ac151eb50ab5c6848c03e3b88",
+      "source": "bulk"
+    },
+    "409AC0000000123_20261001_507AC0000000087": {
+      "locator": "409AC0000000123_20261001_507AC0000000087/409AC0000000123_20261001_507AC0000000087.xml",
+      "sha256": "ed39e8eab659a53f71ff5115c63f8dc6cb924842f031902a9d4615f4282ed1c4",
+      "source": "bulk"
+    },
+    "410AC1000000007_20250601_504AC0000000068": {
+      "locator": "410AC1000000007_20250601_504AC0000000068/410AC1000000007_20250601_504AC0000000068.xml",
+      "sha256": "0957edc12073f61691daef2d82d36752389647c2845d1b69d16314616aac2e0b",
+      "source": "bulk"
+    },
+    "410CO0000000028_20200401_430CO0000000183": {
+      "locator": "410CO0000000028_20200401_430CO0000000183/410CO0000000028_20200401_430CO0000000183.xml",
+      "sha256": "813f770b5e5542bb48fcc19f98d6bad34de6747e984cbad1a1ab5682fb1b312d",
+      "source": "bulk"
+    },
+    "410CO0000000412_20261001_508CO0000000274": {
+      "locator": "410CO0000000412_20261001_508CO0000000274/410CO0000000412_20261001_508CO0000000274.xml",
+      "sha256": "4a90ab3e12cf3e36428fbe7aa173ee33ab3ca4e6b847f7e32ba490cf17c57974",
+      "source": "bulk"
+    },
+    "410M50000200086_20260724_508M60000200052": {
+      "locator": "410M50000200086_20260724_508M60000200052/410M50000200086_20260724_508M60000200052.xml",
+      "sha256": "b013d0a0619d004e87363f903c93962cf1237b6b50166722e1f0b84c9cd90677",
+      "source": "bulk"
+    },
+    "410M50400000003_20250601_507M60400000010": {
+      "locator": "410M50400000003_20250601_507M60400000010/410M50400000003_20250601_507M60400000010.xml",
+      "sha256": "090fb9e302b94e53230f271ab1e4441f63bfc3441c4fb49fecbdebcd46c01237",
+      "source": "bulk"
+    },
+    "412M50000002128_20241101_506M60000002091": {
+      "locator": "412M50000002128_20241101_506M60000002091/412M50000002128_20241101_506M60000002091.xml",
+      "sha256": "ad91f4245ee7ff2306aeed89d9ac5a88e357cb5020a07edb958469d98d3b0b03",
+      "source": "bulk"
+    },
+    "412M50001000064_20260401_508M60000008003": {
+      "locator": "412M50001000064_20260401_508M60000008003/412M50001000064_20260401_508M60000008003.xml",
+      "sha256": "59ec30f85f96e862f32676c995d0cc80da7e3010cecc1b20a4baf8ad64e0d5c9",
+      "source": "bulk"
+    },
+    "413AC0000000088_20261201_507AC0000000074": {
+      "locator": "413AC0000000088_20261201_507AC0000000074/413AC0000000088_20261201_507AC0000000074.xml",
+      "sha256": "5aaef290cd90123db2ec00efa24dae352ed749f4c30c5cf5d0f0dcf3decf0744",
+      "source": "bulk"
+    },
+    "413M60000800044_20260807_508M60000800071": {
+      "locator": "413M60000800044_20260807_508M60000800071/413M60000800044_20260807_508M60000800071.xml",
+      "sha256": "f8aeac688369c33a55493447daa142cdc73c7aa1fdd940af84a315f9c875385f",
+      "source": "bulk"
+    },
+    "414CO0000000045_20230401_505CO0000000130": {
+      "locator": "414CO0000000045_20230401_505CO0000000130/414CO0000000045_20230401_505CO0000000130.xml",
+      "sha256": "fac036e6e6c8ce1bc38f0fb7f8597feffad25587ab9da96cf0c0938f4a4e7279",
+      "source": "bulk"
+    },
+    "416AC0000000075_20260521_505AC0000000053": {
+      "locator": "416AC0000000075_20260521_505AC0000000053/416AC0000000075_20260521_505AC0000000053.xml",
+      "sha256": "c0f1ac3c0dcc5725d3563a88005e63fa8eb335ff235af4083f3d71ec49d9fb5e",
+      "source": "bulk"
+    },
+    "416CO0000000168_20251001_507CO0000000085": {
+      "locator": "416CO0000000168_20251001_507CO0000000085/416CO0000000168_20251001_507CO0000000085.xml",
+      "sha256": "29eb5a7a6529130831c39fcb4c67346fff6efd52ada5b241bc32641dfa9ca3e4",
+      "source": "bulk"
+    },
+    "416M60000200107_20260810_508M60000200064": {
+      "locator": "416M60000200107_20260810_508M60000200064/416M60000200107_20260810_508M60000200064.xml",
+      "sha256": "356e50b9af516757d7f5b209af730355ba80ed3a730bf9ac601831e856bfe98b",
+      "source": "bulk"
+    },
+    "416M60400000023_20261001_508M60400000021": {
+      "locator": "416M60400000023_20261001_508M60400000021/416M60400000023_20261001_508M60400000021.xml",
+      "sha256": "ba514bae4244d393367584577b85a7ce0be7169920660d66c8c2d16ebcb40240",
+      "source": "bulk"
+    },
+    "417M60000F00006_20240628_506M60000F00003": {
+      "locator": "417M60000F00006_20240628_506M60000F00003/417M60000F00006_20240628_506M60000F00003.xml",
+      "sha256": "4e2832ad417c598af70097a60810df6dc59335992a90f0c931f85ab0ac46e8f5",
+      "source": "bulk"
+    },
+    "418AC0000000108_20260624_508AC0000000046": {
+      "locator": "418AC0000000108_20260624_508AC0000000046/418AC0000000108_20260624_508AC0000000046.xml",
+      "sha256": "926bdab8a2746a326ea994212b9cb69979013904e22476d57dc9aa550c52ba5d",
+      "source": "bulk"
+    },
+    "419AC0000000074_20260812_508AC0000000064": {
+      "locator": "419AC0000000074_20260812_508AC0000000064/419AC0000000074_20260812_508AC0000000064.xml",
+      "sha256": "a187acd3fefc1a4c0e0991d70364ec6ba616706e567f3ed5dd8bfd601236ade9",
+      "source": "bulk"
+    },
+    "420M60000008145_20260401_508M60000008037": {
+      "locator": "420M60000008145_20260401_508M60000008037/420M60000008145_20260401_508M60000008037.xml",
+      "sha256": "7dece6ad8a3201cc9c19ce67a2d6fad378d0f5eec3316c1990783f0491c76261",
+      "source": "bulk"
+    },
+    "422AC0000000041_20250601_504AC0000000068": {
+      "locator": "422AC0000000041_20250601_504AC0000000068/422AC0000000041_20250601_504AC0000000068.xml",
+      "sha256": "210ef77cbbab67c79dd8801729bd2af063e11f87ecbd8bb47a8697d42f009139",
+      "source": "bulk"
+    },
+    "422M60000002004_20260601_508M60000002051": {
+      "locator": "422M60000002004_20260601_508M60000002051/422M60000002004_20260601_508M60000002051.xml",
+      "sha256": "34dabd52c3cf47983c81d799ab7e4ba41bccc48199fb792ff1b463ae9908bb19",
+      "source": "bulk"
+    },
+    "423M60000100066_20150928_427M60000100145": {
+      "locator": "423M60000100066_20150928_427M60000100145/423M60000100066_20150928_427M60000100145.xml",
+      "sha256": "d742684d794f2466eb5d65dbeb78a09ee7d8d97c413b99617157228708e1e3b5",
+      "source": "bulk"
+    },
+    "424AC0000000025_20261102_508AC0000000062": {
+      "locator": "424AC0000000025_20261102_508AC0000000062/424AC0000000025_20261102_508AC0000000062.xml",
+      "sha256": "bd8fecf96a2ff95d273cea58ef3f3b2e22fb55e9e6a20726c37c2320ea564a53",
+      "source": "bulk"
+    },
+    "424M60000400046_20261001_508M60000400073": {
+      "locator": "424M60000400046_20261001_508M60000400073/424M60000400046_20261001_508M60000400073.xml",
+      "sha256": "332de0ad78e886509d4c62149c86810ecaaa8d7d8d2d194ea4dd2af0da4447cf",
+      "source": "bulk"
+    },
+    "425AC0000000098_20261120_508AC0000000029": {
+      "locator": "425AC0000000098_20261120_508AC0000000029/425AC0000000098_20261120_508AC0000000029.xml",
+      "sha256": "63f4975f8291ec949fd454a90461956ee0f3ae3fcb7e0e822d6ee8213cdf5368",
+      "source": "bulk"
+    },
+    "425M60000202006_20240401_505M60000202007": {
+      "locator": "425M60000202006_20240401_505M60000202007/425M60000202006_20240401_505M60000202007.xml",
+      "sha256": "d4cef9bf39166385e2261bff65d62820478fb24bb47d556b1b4001cee2b6669e",
+      "source": "bulk"
+    },
+    "426AC0000000058_20260624_508AC0000000046": {
+      "locator": "426AC0000000058_20260624_508AC0000000046/426AC0000000058_20260624_508AC0000000046.xml",
+      "sha256": "a00ab7b25a92e8096696eb1e6cf461be5c72ee3cad6a37a86ffa86d315d64e1e",
+      "source": "bulk"
+    },
+    "429AC0000000065_20250601_504AC0000000068": {
+      "locator": "429AC0000000065_20250601_504AC0000000068/429AC0000000065_20250601_504AC0000000068.xml",
+      "sha256": "686e39c6e0cdf67b3de2746952e0ea77c09bab1448370896097b8b0d885fd431",
+      "source": "bulk"
+    },
+    "429CO0000000243_20251001_507CO0000000337": {
+      "locator": "429CO0000000243_20251001_507CO0000000337/429CO0000000243_20251001_507CO0000000337.xml",
+      "sha256": "135571a903a718ec9b4213b97b819d1d44fb966a057bccd12f99582d9051807f",
+      "source": "bulk"
+    }
+  },
+  "population": {
+    "absolute": 781311,
+    "legal-name-cue": 223744,
+    "other": 1070227,
+    "relative": 109463
+  },
+  "rows": {
+    "absolute:01": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "322AC0000000185_20220401_502AC0000000008",
+      "stratum": "absolute",
+      "text": "政府は、都道府県連合会が第九十七条第一項第一号から第五号までに掲げる共済事業に係る保険事業によつてその組合員に対して負う保険責任を再保険するものとする。"
+    },
+    "absolute:02": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[4]/Article[18]/Paragraph[2]/Item[1]/ItemSentence[1]/Sentence[1]",
+      "revision": "325AC0000000201_20261124_508AC0000000023",
+      "stratum": "absolute",
+      "text": "第十八条の二第四項の規定により読み替えて適用される第六条の三第四項から第六項まで若しくは第十八条第八項から第十項までの規定又は第十八条の三第三項、第七十七条の三十五の五第二項、第七十七条の三十五の六第一項、第七十七条の三十五の八第二項若しくは第三項、第七十七条の三十五の九第一項から第三項まで、第七十七条の三十五の十一、第七十七条の三十五の十三から第七十七条の三十五の十五まで若しくは前条第一項の規定に違反したとき。"
+    },
+    "absolute:03": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[108]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Column[1]/Sentence[1]",
+      "revision": "325AC0000000201_20261124_508AC0000000023",
+      "stratum": "absolute",
+      "text": "附則第三条の規定"
+    },
+    "absolute:04": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[551]/Article[4]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[3]/Sentence[1]",
+      "revision": "325CO0000000245_20261124_508CO0000000083",
+      "stratum": "absolute",
+      "text": "附則第九条の七及び地方税法等改正法附則第二条の規定によりなお従前の例によることとされた旧地方税法附則第九条の七"
+    },
+    "absolute:05": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[2]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "326M50000040094_20210401_503M60000040039",
+      "stratum": "absolute",
+      "text": "資金出納命令官が所得税法第百八十三条第一項、第百九十条、第百九十二条、第百九十九条、第二百四条第一項又は第二百十二条第一項から第三項までの規定による所得税の源泉徴収を必要とする給与、報酬、料金等又は退職手当等の支払をするため振り出す小切手は、それぞれその給与、報酬、料金等又は退職手当等の額からこれらの規定により徴収すべき所得税額を控除した残額を券面金額としなければならない。"
+    },
+    "absolute:06": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[4]/Article[20]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "327AC1000000180_20260723_508AC0000000065",
+      "stratum": "absolute",
+      "text": "国土交通大臣は、前条第三項に規定する判定をするため、あらかじめ、道路管理者（国土交通大臣である道路管理者を除く。以下この条及び次条第三項において同じ。）に協議し、その同意を得て、当該道路管理者の判定基準及び当該判定に係る道路の構造に関する情報として国土交通省令で定めるもの（以下「判定基準等」という。）の提供を受けることができる。"
+    },
+    "absolute:07": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[387]/Article[22]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[24]/TableColumn[2]/Sentence[1]",
+      "revision": "332AC0000000026_20261201_508AC0000000012",
+      "stratum": "absolute",
+      "text": "第六十八条の四十五第十一項"
+    },
+    "absolute:08": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[8]/Paragraph[2]/Item[9]/ItemSentence[1]/Sentence[1]",
+      "revision": "332AC0000000166_20250606_505AC0000000044",
+      "stratum": "absolute",
+      "text": "第十二条の六第二項の規定に違反したとき。"
+    },
+    "absolute:09": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "334CO0000000329_20260525_507CO0000000244",
+      "stratum": "absolute",
+      "text": "法第三十九条に規定する滞納者の親族その他滞納者と特殊な関係のある個人又は同族会社で政令で定めるものは、次に掲げる者とする。"
+    },
+    "absolute:10": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[29]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "340CO0000000014_20250611_507CO0000000209",
+      "stratum": "absolute",
+      "text": "この政令は、河川法の一部を改正する法律（平成三年法律第六十一号）の施行の日（平成三年十一月一日）から施行する。"
+    },
+    "absolute:11": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[22]/Article[9]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "340CO0000000321_20260812_508CO0000000238",
+      "stratum": "absolute",
+      "text": "法第百七十三条第一項の課徴金の計算に関しては、次の各号に掲げる場合には、当該各号に定める時において反対売買をしたものとみなす。"
+    },
+    "absolute:12": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[52]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "347CO0000000151_20251231_507CO0000000426",
+      "stratum": "absolute",
+      "text": "前条の規定による改正後の沖縄の復帰に伴う国税関係法令の適用の特別措置等に関する政令（次項において「沖縄復帰新令」という。）第十四条第二項並びに第二十七条第一項及び第二項の規定は、これらの規定に規定する沖縄居住者の平成六年分以後の所得税について適用し、前条の規定による改正前の沖縄の復帰に伴う国税関係法令の適用の特別措置等に関する政令（次項において「沖縄復帰旧令」という。）第十四条第二項並びに第二十七条第一項及び第二項に規定する沖縄居住者の平成五年分以前の所得税については、なお従前の例による。"
+    },
+    "absolute:13": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[25]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "357M50000040016_20260601_508M60000002051",
+      "stratum": "absolute",
+      "text": "法第二条第一項において準用する信託業法第二十九条第三項の内閣府令に定める事項は、次に掲げる事項とする。"
+    },
+    "absolute:14": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "360M50001000025_20261101_508M60000008120",
+      "stratum": "absolute",
+      "text": "法第二十八条第一項の規定による報告をしようとする者は、報告を要する事由が発生した後（通信の秘密又は特定利用者情報（次条第一項に規定する情報に限る。以下この条において同じ。）の漏えいに係るものにあつては、それを知つた後）速やかにその発生日時及び場所、概要、理由又は原因、措置模様その他参考となる事項について適当な方法により報告するとともに、その詳細について次の表の上欄に掲げる報告の事由の区分に応じ、それぞれ同表の中欄に掲げる様式により同表の下欄に掲げる報告期限までに報告書を提出しなければならない。"
+    },
+    "absolute:15": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[5]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+      "revision": "403M50400000004_20260812_508M60400000017",
+      "stratum": "absolute",
+      "text": "第一条の改正規定（同条第三十号に係る部分に限る。）"
+    },
+    "absolute:16": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Subsection[2]/Article[13]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "404AC0000000075_20260701_508AC0000000022",
+      "stratum": "absolute",
+      "text": "第一項の規定による権限は、犯罪捜査のために認められたものと解釈してはならない。"
+    },
+    "absolute:17": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "407M50000040012_20090401_421M60000040020",
+      "stratum": "absolute",
+      "text": "令第二十二条第二項第二号に規定する財務省令で定めるものは、金融システム改革のための関係法律の整備等に関する法律（平成十年法律第百七号）第一条の規定による改正前の証券取引法（昭和二十三年法律第二十五号。以下この条において「旧証券取引法」という。）第二条第十一項に規定する証券取引所が旧証券取引法第百十条第一項に規定する大蔵大臣の承認を受けるため当該承認に係る申請を行うことを明らかにした株式（令第二十二条第二項第一号に掲げる同項に規定する株式等に該当するものを除く。）及び旧証券取引法第六十七条の証券業協会が旧証券取引法第七十五条に規定する店頭売買有価証券登録原簿に登録することを明らかにした株式とする。"
+    },
+    "absolute:18": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[4]/Article[1]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "410AC1000000007_20250601_504AC0000000068",
+      "stratum": "absolute",
+      "text": "前項第三号に掲げる事由による解散は、所轄庁の認定がなければ、その効力を生じない。"
+    },
+    "absolute:19": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "410CO0000000028_20200401_430CO0000000183",
+      "stratum": "absolute",
+      "text": "預金保険機構債（以下「機構債」という。）を発行するときは、当該機構債につき社債、株式等の振替に関する法律（平成十三年法律第七十五号。第四条第一項第六号及び第二項第三号において「社債等振替法」という。）の規定の適用がある場合を除き、機構債の債券を発行しなければならない。"
+    },
+    "absolute:20": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "410CO0000000412_20261001_508CO0000000274",
+      "stratum": "absolute",
+      "text": "前条第一項の規定にかかわらず、特別の必要がある場合においては、市町村は、基準額に各年度分の保険料の賦課期日における次の各号に掲げる第一号被保険者の区分に応じ、それぞれ当該各号に定める割合を乗じて得た額を保険料率とすることができる。"
+    },
+    "absolute:21": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[12]/Paragraph[2]/TableStruct[1]/Table[1]/TableRow[3]/TableColumn[1]/Sentence[1]",
+      "revision": "410M50400000003_20250601_507M60400000010",
+      "stratum": "absolute",
+      "text": "交通安全活動推進センターに関する規則第六条第一項第二号"
+    },
+    "absolute:22": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Section[3]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "416M60000200107_20260810_508M60000200064",
+      "stratum": "absolute",
+      "text": "医薬部外品については、第百七十七条及び第百七十九条の規定を準用する。"
+    },
+    "absolute:23": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[2]/Paragraph[1]/List[2]/ListSentence[1]/Column[3]/Sentence[1]",
+      "revision": "416M60400000023_20261001_508M60400000021",
+      "stratum": "absolute",
+      "text": "信託業法（平成十六年法律第百五十四号）の施行の日（平成十六年十二月三十日）"
+    },
+    "absolute:24": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "420M60000008145_20260401_508M60000008037",
+      "stratum": "absolute",
+      "text": "この省令による改正後の統計法施行規則第十一条、第十九条、第二十七条、第三十五条、第四十一条及び第四十二条の規定の適用については、整備法附則第二条の規定による廃止前の行政機関の保有する個人情報の保護に関する法律（平成十五年法律第五十八号）若しくは独立行政法人等の保有する個人情報の保護に関する法律（平成十五年法律第五十九号）又はこれらの法律に基づく命令の規定（整備法附則第七十一条の規定によりなお従前の例によることとされる場合におけるこれらの規定を含む。）に違反し、罰金以上の刑に処せられた者は、整備法第五十条の規定による改正後の個人情報の保護に関する法律（平成十五年法律第五十七号）又は同法に基づく命令の規定に違反し、罰金以上の刑に処せられたものとみなす。"
+    },
+    "absolute:25": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "422M60000002004_20260601_508M60000002051",
+      "stratum": "absolute",
+      "text": "法第四十三条第三項に規定する内閣府令で定める債券は、次に掲げる債券とする。"
+    },
+    "absolute:26": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[19]/TableColumn[1]/Sentence[1]",
+      "revision": "423M60000100066_20150928_427M60000100145",
+      "stratum": "absolute",
+      "text": "特例省令第五条第一項の規定により読み替えられた同令第三条第一項の規定により読み替えられた同令第一条第一項の規定により読み替えられた第五十二条第二項（第五十五条第二項において準用する場合を含む。）"
+    },
+    "absolute:27": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[6]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+      "revision": "424M60000400046_20261001_508M60000400073",
+      "stratum": "absolute",
+      "text": "ただし、第八条、第十条及び様式第一から様式第六までの改正規定は、平成二十七年二月十五日から施行する。"
+    },
+    "absolute:28": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "425M60000202006_20240401_505M60000202007",
+      "stratum": "absolute",
+      "text": "法第十九条第二項の規定により農林水産大臣に協議をし、その同意を得ようとする特定被災市町村等は、協議書に漁港及び漁場の整備等に関する法律施行規則（昭和二十六年農林省令第四十七号）別記第一号様式により作成した復興計画に記載しようとする同項の漁港漁場整備事業に関する事項を記載した書類を添えて、これらを内閣総理大臣を経由して農林水産大臣に提出するものとする。"
+    },
+    "absolute:29": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[4]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "429AC0000000065_20250601_504AC0000000068",
+      "stratum": "absolute",
+      "text": "旅行業者が旅行業法第二条第一項第四号に掲げる旅行業務（同条第三項に規定する旅行業務をいう。）として第二条第八項第二号に掲げる行為を取り扱う場合における同法第十二条第一項の規定の適用については、同項中「旅行者」とあるのは、「旅行者及び住宅宿泊事業法（平成二十九年法律第六十五号）第二条第四項に規定する住宅宿泊事業者」とする。"
+    },
+    "absolute:30": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[7]/Article[2]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[8]/TableColumn[1]/Sentence[1]",
+      "revision": "429CO0000000243_20251001_507CO0000000337",
+      "stratum": "absolute",
+      "text": "新介護保険法施行令第三十五条の二"
+    },
+    "legal-name-cue:01": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[78]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+      "revision": "322AC0000000026_20260617_508AC0000000037",
+      "stratum": "legal-name-cue",
+      "text": "ただし、次の各号に掲げる規定は、この法律の公布の日又は当該各号に定める法律の公布の日のいずれか遅い日から施行する。"
+    },
+    "legal-name-cue:02": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "327CO0000000429_20260507_508CO0000000158",
+      "stratum": "legal-name-cue",
+      "text": "この政令は、公布の日から施行する。"
+    },
+    "legal-name-cue:03": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[14]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "327M50000800001_20070401_419M60000800021",
+      "stratum": "legal-name-cue",
+      "text": "この省令は、平成十三年一月六日から施行する。"
+    },
+    "legal-name-cue:04": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[36]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "328AC0000000014_20261001_507AC0000000087",
+      "stratum": "legal-name-cue",
+      "text": "この附則に規定するもののほか、この法律の施行に伴い必要な経過措置は、政令で定める。"
+    },
+    "legal-name-cue:05": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[13]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "330CO0000000100_20250401_506CO0000000372",
+      "stratum": "legal-name-cue",
+      "text": "この政令は、法の施行の日（昭和五十三年四月十八日）から施行する。"
+    },
+    "legal-name-cue:06": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[29]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "331CO0000000346_20250401_506CO0000000394",
+      "stratum": "legal-name-cue",
+      "text": "この政令は、公布の日から施行する。"
+    },
+    "legal-name-cue:07": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[357]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "332AC0000000026_20261201_508AC0000000012",
+      "stratum": "legal-name-cue",
+      "text": "この法律は、公布の日から起算して六月を超えない範囲内において政令で定める日（以下「施行日」という。）から施行する。"
+    },
+    "legal-name-cue:08": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[90]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "335M50000400010_20260521_508M60000400043",
+      "stratum": "legal-name-cue",
+      "text": "この省令は、環太平洋パートナーシップ協定の締結及び環太平洋パートナーシップに関する包括的及び先進的な協定の締結に伴う関係法律の整備に関する法律の施行の日から施行する。"
+    },
+    "legal-name-cue:09": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[9]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "337AC0000000145_20250601_504AC0000000068",
+      "stratum": "legal-name-cue",
+      "text": "この法律の施行前に法律の規定により行われた聴聞、聴問若しくは聴聞会（不利益処分に係るものを除く。）又はこれらのための手続は、この法律による改正後の関係法律の相当規定により行われたものとみなす。"
+    },
+    "legal-name-cue:10": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[94]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "340AC0000000034_20261001_508AC0000000012",
+      "stratum": "legal-name-cue",
+      "text": "この法律は、公布の日から起算して二月を超えない範囲内において政令で定める日から施行する。"
+    },
+    "legal-name-cue:11": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[25]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "340M50000100047_20261001_508M60000100107",
+      "stratum": "legal-name-cue",
+      "text": "この省令は、公布の日から施行する。"
+    },
+    "legal-name-cue:12": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[106]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "343AC0000000100_20261124_508AC0000000023",
+      "stratum": "legal-name-cue",
+      "text": "この法律は、公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。"
+    },
+    "legal-name-cue:13": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[14]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[28]/TableColumn[2]/Sentence[1]",
+      "revision": "351AC0000000033_20250601_504AC0000000068",
+      "stratum": "legal-name-cue",
+      "text": "法律の規定"
+    },
+    "legal-name-cue:14": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "353CO0000000379_20210715_503CO0000000205",
+      "stratum": "legal-name-cue",
+      "text": "この政令は、昭和六十年七月十八日から施行する。"
+    },
+    "legal-name-cue:15": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[14]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+      "revision": "401AC0000000082_20250601_504AC0000000068",
+      "stratum": "legal-name-cue",
+      "text": "この法律若しくはこの法律に基づく命令若しくはこれらに基づく処分又は許可若しくは認可に付した条件に違反したとき。"
+    },
+    "legal-name-cue:16": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[50]/Article[5]/Paragraph[2]/TableStruct[1]/Table[1]/TableRow[9]/TableColumn[1]/Sentence[1]",
+      "revision": "412M50001000064_20260401_508M60000008003",
+      "stratum": "legal-name-cue",
+      "text": "新接続料規則別表第一の一第二表"
+    },
+    "legal-name-cue:17": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[11]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "414CO0000000045_20230401_505CO0000000130",
+      "stratum": "legal-name-cue",
+      "text": "この政令は、平成二十五年四月一日から施行する。"
+    },
+    "legal-name-cue:18": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "425AC0000000098_20261120_508AC0000000029",
+      "stratum": "legal-name-cue",
+      "text": "認定新技術等実証実施者が認定新技術等実証計画に従って実施する新技術等実証又は認定新事業活動実施者が認定新事業活動計画に従って実施する新事業活動については、政令により規定された規制に係るものにあっては政令で、主務省令により規定された規制に係るものにあっては主務省令で、それぞれ定めるところにより、規制の特例措置を適用する。"
+    },
+    "other:01": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[4]/Section[4]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "309M10001000006_20261001_508M60000800037",
+      "stratum": "other",
+      "text": "遠洋区域又は近海区域を航行区域とする船舶（国際航海に従事するものに限る。）であつて船員定員が一五人以上のものには、独立した適当な診療室、病室等を設けなければならない。"
+    },
+    "other:02": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[68]/SupplProvisionAppdxTable[1]/TableStruct[3]/Table[1]/TableRow[8]/TableColumn[3]/Sentence[1]",
+      "revision": "340AC0000000033_20261201_508AC0000000012",
+      "stratum": "other",
+      "text": "１００，０００"
+    },
+    "other:03": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+      "revision": "342AC0000000122_20250601_504AC0000000068",
+      "stratum": "other",
+      "text": "「通関業」とは、業として通関業務を行うことをいう。"
+    },
+    "other:04": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[1]/Subsection[1]/Article[7]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "344AC0000000038_20261124_508AC0000000023",
+      "stratum": "other",
+      "text": "管理処分計画においては、譲受け希望の申出をした者及び特定事業参加者に対しては建築施設の部分を譲り渡すように定め、賃借り希望の申出をした者のうち、譲受け希望の申出をした者の所有する建築物について借家権を有する者（その者が更に借家権を設定しているときは、その借家権の設定を受けた者）に対してはその所有者が譲り受けることとなる施設建築物の一部を、その他の者に対しては施行者に帰属することとなる施設建築物の一部を賃借りすることができるように定めなければならない。"
+    },
+    "other:05": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[37]/SupplProvisionAppdxTable[1]/TableStruct[1]/Table[1]/TableRow[2]/TableColumn[2]/Sentence[1]",
+      "revision": "346M50000002035_20250701_507M60001000017",
+      "stratum": "other",
+      "text": "金属鉱業"
+    },
+    "other:06": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[2]/Subsection[2]/Article[2]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]",
+      "revision": "350AC0000000067_20250601_504AC0000000068",
+      "stratum": "other",
+      "text": "参加組合員に関する事項"
+    },
+    "other:07": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "403M50400000004_20260812_508M60400000017",
+      "stratum": "other",
+      "text": "定期講習はすべての責任者を対象におおむね三年ごとに一回、選任時講習は新たに選任された責任者を対象に当該選任された日からおおむね一年以内に一回、臨時講習は不当要求による被害を防止するため責任者講習を行う必要がある特別の事情がある場合に当該事情に係る責任者を対象にその必要の都度、それぞれ行うものとする。"
+    },
+    "other:08": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[29]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[10]/TableColumn[2]/Sentence[1]",
+      "revision": "407CO0000000425_20260601_507CO0000000429",
+      "stratum": "other",
+      "text": "株式会社"
+    },
+    "other:09": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[44]/Paragraph[1]/Item[27]/Subitem1[3]/Subitem1Sentence[1]/Sentence[1]",
+      "revision": "407M50004040002_20261001_508M60000802004",
+      "stratum": "other",
+      "text": "契約の解除又は組合からの脱退に係る手数料"
+    },
+    "other:10": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[7]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "409AC0000000123_20261001_507AC0000000087",
+      "stratum": "other",
+      "text": "指定地域密着型介護予防サービス事業者は、当該指定に係る事業所ごとに、市町村の条例で定める基準に従い市町村の条例で定める員数の当該指定地域密着型介護予防サービスに従事する従業者を有しなければならない。"
+    },
+    "other:11": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[4]/Paragraph[6]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "410M50000200086_20260724_508M60000200052",
+      "stratum": "other",
+      "text": "育成者権等記録部には、育成者権の設定、移転及び処分の制限に関する事項並びに育成者権を目的とする質権に関する事項を記録しなければならない。"
+    },
+    "other:12": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[36]/Article[1]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "revision": "413AC0000000088_20261201_507AC0000000074",
+      "stratum": "other",
+      "text": "略"
+    },
+    "other:13": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]",
+      "revision": "413M60000800044_20260807_508M60000800071",
+      "stratum": "other",
+      "text": "利息の支払いの方法及び期限"
+    },
+    "other:14": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]/Article[2]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "416AC0000000075_20260521_505AC0000000053",
+      "stratum": "other",
+      "text": "一般調査期間の経過後又は一般調査期日の終了後に生じた破産債権については、その権利の発生した後一月の不変期間内に、その届出をしなければならない。"
+    },
+    "other:15": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[2]/Paragraph[3]/Item[3]/ItemSentence[1]/Sentence[1]",
+      "revision": "416CO0000000168_20251001_507CO0000000085",
+      "stratum": "other",
+      "text": "河川法の規定"
+    },
+    "other:16": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[2]",
+      "revision": "422AC0000000041_20250601_504AC0000000068",
+      "stratum": "other",
+      "text": "これを廃止するときも、同様とする。"
+    },
+    "other:17": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[11]/Paragraph[3]/TableStruct[1]/Table[1]/TableRow[12]/TableColumn[1]/Sentence[1]",
+      "revision": "425AC0000000098_20261120_508AC0000000029",
+      "stratum": "other",
+      "text": "存続株式会社等に"
+    },
+    "other:18": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[9]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "426AC0000000058_20260624_508AC0000000046",
+      "stratum": "other",
+      "text": "在院者が次の各号のいずれかに該当する場合において、当該各号に定める日から起算して六月を経過する日までに、その者又はその親権を行う者等から引渡しを求める申出がなく、又は引渡しに要する費用の提供がないときは、その遺留物は、国庫に帰属する。"
+    },
+    "relative:01": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[10]/Article[1]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]",
+      "revision": "325AC0000000131_20260903_508AC0000000027",
+      "stratum": "relative",
+      "text": "無線設備及び前号の設備以外の設備であつて十キロヘルツ以上の高周波電流を利用するもののうち、総務省令で定めるもの"
+    },
+    "relative:02": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Subsection[2]/Article[16]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "325M50080000017_20260723_508M60000008090",
+      "stratum": "relative",
+      "text": "前項の応答が受信されなかつた場合には、当該船舶局は、デジタル選択呼出装置を使用して、遭難警報又は遭難警報の中継を受信した旨を送信するものとする。"
+    },
+    "relative:03": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[8]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "327AC0000000231_20251201_507AC0000000055",
+      "stratum": "relative",
+      "text": "国土交通大臣は、前項の許可の申請があつたときは、当該空港の供用の休止又は廃止によつて公衆の利便が著しく阻害されるおそれがあると認める場合を除くほか、これを許可しなければならない。"
+    },
+    "relative:04": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[1]/Article[12]/Paragraph[1]/Item[3]/ItemSentence[1]/Column[1]/Sentence[1]",
+      "revision": "332AC0000000026_20261201_508AC0000000012",
+      "stratum": "relative",
+      "text": "前二号に掲げる船舶以外の外航船舶"
+    },
+    "relative:05": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Article[21]/Paragraph[9]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "332AC0000000026_20261201_508AC0000000012",
+      "stratum": "relative",
+      "text": "前項の規定は、同項の規定の適用を受けようとする同項に規定する受贈者が、政令で定めるところにより、同項の規定の適用を受ける旨及び同項に規定する要件を満たすものである旨並びに貸付特例適用農地等に係る賃借権等の設定に関する事項その他財務省令で定める事項を記載した届出書を納税地の所轄税務署長に提出した場合に限り、適用する。"
+    },
+    "relative:06": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[16]/Paragraph[5]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "332M50000100015_20260601_508M60000100021",
+      "stratum": "relative",
+      "text": "保険医療機関は、原則として、前項の療養の内容及び費用に関する事項をウェブサイトに掲載しなければならない。"
+    },
+    "relative:07": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[4]/Chapter[6]/Article[2]/Paragraph[1]/Item[1]/Subitem1[3]/Subitem1Sentence[1]/Column[2]/Sentence[1]",
+      "revision": "340AC0000000033_20261201_508AC0000000012",
+      "stratum": "relative",
+      "text": "同号に規定する契約に基づいて支払われる年金の額から当該契約に基づいて払い込まれた保険料又は掛金の額のうちその支払われる年金の額に対応するものとして政令で定めるところにより計算した金額を控除した残額"
+    },
+    "relative:08": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[32]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "345AC0000000145_20260101_507AC0000000041",
+      "stratum": "relative",
+      "text": "法人の代表者又は法人若しくは人の代理人、使用人その他の従業者が、その法人又は人の業務に関し、前二条の違反行為をしたときは、行為者を罰するほか、その法人又は人に対して各本条の刑を科する。"
+    },
+    "relative:09": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[11]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "346AC0000000068_20221001_504AC0000000012",
+      "stratum": "relative",
+      "text": "公共事業の事業主体等は、前項の規定により雇入れを必要とする数の中高年齢失業者等を公共職業安定所の紹介により雇い入れることが困難な場合には、その困難な数の労働者を、公共職業安定所の書面による承諾を得て、直接雇い入れることができる。"
+    },
+    "relative:10": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[1]/Paragraph[2]/Item[2]/Subitem1[2]/Subitem1Sentence[1]/Sentence[1]",
+      "revision": "346AC0000000092_20220401_504AC0000000007",
+      "stratum": "relative",
+      "text": "当該契約に基づくその者に対する年金の支払は、年金支払開始日（その者が六十歳に達した日以後の日（当該契約に基づく最後の保険料又は共済掛金の払込みの日から五年以内の日に限る。）であつて、当該契約で定める日をいう。以下この号及び次号において同じ。）以後に、五年以上の期間にわたつて定期に、政令で定めるところにより行われるものであること。"
+    },
+    "relative:11": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Paragraph[2]/Item[2]/ItemSentence[1]/Sentence[1]",
+      "revision": "346M50000010013_20251001_507M60000010040",
+      "stratum": "relative",
+      "text": "日本産業規格Ｂ列四番の用紙のうち、縦書の公正証書にあつては、一行二十字詰で二十四行以上ある用紙及び末葉の用紙を一枚として計算し、前項の横書の公正証書にあつては、半面一行二十字詰で十六行の両面以上ある用紙及び末葉の用紙を一枚として計算する。"
+    },
+    "relative:12": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[58]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "347M50002000008_20260521_508M60000100088",
+      "stratum": "relative",
+      "text": "前項の規定により始動票札の交付を受けようとする者は、当該印紙保険料納付計器により表示することができる印紙保険料の額に相当する金額の総額を、あらかじめ当該印紙保険料納付計器を設置した事業場の所在地を管轄する都道府県労働局収入官吏に納付しなければならない。"
+    },
+    "relative:13": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[18]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "353AC0000000073_20261102_508AC0000000062",
+      "stratum": "relative",
+      "text": "前三項に規定するもののほか、市町村警戒本部の組織その他必要な事項は、当該市町村の条例で定める。"
+    },
+    "relative:14": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Article[6]/Paragraph[3]/ParagraphSentence[1]/Sentence[2]",
+      "revision": "354M50000010053_20230331_504M60000010024",
+      "stratum": "relative",
+      "text": "ただし、所属する調査士会の変更の登録をした場合において、前項の通知をしたときにおける当該通知に係る事項については、この限りでない。"
+    },
+    "relative:15": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[58]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "356M50000010054_20261116_508M60000010052",
+      "stratum": "relative",
+      "text": "入国審査官又は入国警備官は、前項の調書を作成したときは、当該関係人に閲覧させ、又は読み聞かせて、録取した内容に誤りがないことを確認させた上、署名をさせ、かつ、自らこれに署名しなければならない。"
+    },
+    "relative:16": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[186]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "405M50000240001_20260615_508M60000202006",
+      "stratum": "relative",
+      "text": "特定信用事業電子決済等代行業者は、やむを得ない理由により前項に規定する期間内に特定信用事業電子決済等代行業に関する報告書の提出をすることができない場合には、あらかじめ農林水産大臣及び金融庁長官等の承認を受けて、当該提出を延期することができる。"
+    },
+    "relative:17": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[12]/Section[6]/Subsection[2]/Article[6]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "407AC0000000105_20260812_508AC0000000064",
+      "stratum": "relative",
+      "text": "内閣総理大臣は、前項の承認の申請があったときは、当該申請に係る事項がその子会社である少額短期保険業者の業務の健全かつ適切な運営を損なうおそれがあると認める場合を除き、これを承認しなければならない。"
+    },
+    "relative:18": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Article[21]/Paragraph[1]/Item[2]/ItemSentence[1]/Column[1]/Sentence[1]",
+      "revision": "412M50000002128_20241101_506M60000002091",
+      "stratum": "relative",
+      "text": "前号に掲げる場合以外の場合"
+    },
+    "relative:19": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "417M60000F00006_20240628_506M60000F00003",
+      "stratum": "relative",
+      "text": "試験用の鉱工業品が日本産業規格に適合するかどうかの審査は、国際標準化機構及び国際電気標準会議が定めた試験所に関する基準のうち該当するものに適合する方法で行われた前二項の製品試験の結果に基づき行うものとする。"
+    },
+    "relative:20": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[6]/Article[2]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "418AC0000000108_20260624_508AC0000000046",
+      "stratum": "relative",
+      "text": "前三項の規定にかかわらず、信託行為に受託者の職務の分掌に関する定めがある場合には、各受託者は、その定めに従い、信託事務の処理について決し、これを執行する。"
+    },
+    "relative:21": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "419AC0000000074_20260812_508AC0000000064",
+      "stratum": "relative",
+      "text": "主務大臣は、前項の認可の申請があったときは、当該申請に係る事項が商工組合中央金庫の業務の健全かつ適切な運営を妨げるおそれがないと認める場合でなければ、これを認可してはならない。"
+    },
+    "relative:22": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[5]/Article[4]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "424AC0000000025_20261102_508AC0000000062",
+      "stratum": "relative",
+      "text": "前二項に定めるもののほか、納付金の納付の手続その他積立金の処分に関し必要な事項は、政令で定める。"
+    }
+  },
+  "sample_size": {
+    "absolute": 30,
+    "legal-name-cue": 18,
+    "other": 18,
+    "relative": 22
+  },
+  "seed": 20261209,
+  "snapshot": {
+    "analysis_sha256": "e8364a0b2bc2014f720a134c224028e78e3529010703420b474225298faee93d",
+    "asof": "2026-12-08",
+    "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15"
+  }
+}
