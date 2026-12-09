@@ -368,21 +368,34 @@ def opened_block(document, spec, clause, title, law_number, prior):
 
 
 def separate_leading_toc(rows):
-    """Exclude a complete standalone replacement of the table of contents."""
+    """Exclude a complete sequence of quoted edits at the table-of-contents address."""
     if not rows or not rows[0]["text"].startswith("目次中"):
         return [], rows
     for i, row in enumerate(rows):
-        if not row["text"].endswith("改める。"):
+        if not row["text"].endswith(("改める。", "加える。", "削る。")):
             continue
         command = "".join(p["text"] for p in rows[:i + 1]).removeprefix("目次中")
-        _, remainder = take_quote(command)
-        if not remainder.startswith("を"):
-            break
-        _, remainder = take_quote(remainder[1:])
-        if remainder == "に改める。":
-            return rows[:i + 1], rows[i + 1:]
-        break
+        try:
+            if complete_toc_edits(command):
+                return rows[:i + 1], rows[i + 1:]
+        except ValueError:
+            continue
     raise ValueError("Unresolved table-of-contents operation")
+
+
+def complete_toc_edits(command):
+    masked = []
+    while command:
+        if command.startswith("「"):
+            _, command = take_quote(command)
+            masked.append("Q")
+        else:
+            char, command = command[0], command[1:]
+            masked.append(char if char != "Q" else "\\")
+    substitute = r"QをQに(?:、QをQに)*改め(?:る。|、)"
+    insert = r"Qの(?:上|下)にQを加え(?:る。|、)"
+    remove = r"Qを削(?:る。|り、)"
+    return re.fullmatch(rf"(?:{substitute}|{insert}|{remove})+", "".join(masked)) is not None
 
 
 def direct_scope(rows, spec):

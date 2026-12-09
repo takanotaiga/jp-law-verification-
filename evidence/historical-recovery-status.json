@@ -8,6 +8,7 @@
     "historical-civil-preservation-html-replay.json": "a53881bbb0e68492c5ceddf60688de1f63aa459f8bfa254ac0549f0d251cf8df",
     "historical-civil-rehabilitation-replay.json": "e6e86b19d6e34e7b589bc5102ee6ca9c4f6a34156ea46f84cd52cc0802ee996d",
     "historical-company-act-replay.json": "b9274451b43614b39f8aa1b4be8f17d22007e90673730235cff4a6c079dcb22d",
+    "historical-december-2014-cohort.json": "74f10517c08c845a6f3edf178196f6609700e77e6b05037ed9417e9a8e062052",
     "historical-digital-procedures-replay.json": "7c585f63f3b8c744dc6f50871679014061c3c7569e0eb56bd6d43f2010090326",
     "historical-may-2015-cohort.json": "1f5c2f8664c60091e5baf57547e6844ed3c411e027239bf0a39442696459b3de",
     "historical-ndl-index-gaps.json": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df",
@@ -27,7 +28,7 @@
     "local-government-transition.json": "082c494df1eb27c4aa24b2912bd74e2823ef93a60475446a56059f2a954ffa65",
     "shared-legacy-commencement.json": "eb7a609cb4b8af1c621d8d52d363d4baf44325cddd2f8ee8c70781a5ab52ee25"
   },
-  "reconstructed": 43,
+  "reconstructed": 47,
   "records": [
     {
       "citation": {
@@ -474,11 +475,13 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "december_2014_cohort_evidence": "historical-december-2014-cohort.json",
+      "evidence": "historical-december-2014-cohort.json",
       "law": "323AC0000000205",
       "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "text_status": "numbered-text-stable-under-reviewed-december-2014-amendments",
       "title": "医療法"
     },
     {
@@ -536,6 +539,7 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "december_2014_cohort_evidence": "historical-december-2014-cohort.json",
       "law": "325AC0000000226",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
@@ -593,11 +597,13 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "december_2014_cohort_evidence": "historical-december-2014-cohort.json",
+      "evidence": "historical-december-2014-cohort.json",
       "law": "326AC0100000198",
       "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "text_status": "numbered-text-stable-under-reviewed-december-2014-amendments",
       "title": "投資信託及び投資法人に関する法律"
     },
     {
@@ -1103,10 +1109,12 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "december_2014_cohort_evidence": "historical-december-2014-cohort.json",
+      "evidence": "historical-december-2014-cohort.json",
       "law": "407AC0000000105",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "text_status": "numbered-text-stable-under-reviewed-december-2014-amendments",
       "title": "保険業法"
     },
     {
@@ -1161,11 +1169,13 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "december_2014_cohort_evidence": "historical-december-2014-cohort.json",
+      "evidence": "historical-december-2014-cohort.json",
       "law": "410AC0000000105",
       "legacy_commencement_evidence": "shared-legacy-commencement.json",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "text_status": "numbered-text-stable-under-reviewed-december-2014-amendments",
       "title": "資産の流動化に関する法律"
     },
     {
@@ -1844,20 +1854,16 @@
       "title": "株式会社商工組合中央金庫法"
     }
   ],
-  "unverified": 18,
+  "unverified": 14,
   "unverified_by_law": {
     "322AC0000000067": 3,
     "322IO0000000165": 2,
-    "323AC0000000205": 1,
     "325AC0000000226": 1,
     "325M50000040031": 1,
-    "326AC0100000198": 1,
     "338M50000800041": 2,
     "356AC0000000059": 1,
     "363AC0000000108": 1,
-    "407AC0000000105": 1,
     "408AC0000000109": 1,
-    "410AC0000000105": 1,
     "413AC0000000075": 1,
     "417AC0000000097": 1
   },

@@ -28,6 +28,7 @@ RECOVERIES = {
     "civil-execution-deposit-replay": "paragraph-reconstructed-under-reviewed-dated-deposit-amendment",
     "civil-execution-registration-stability": "whole-article-stable-under-reviewed-registration-amendments",
     "may-2015-cohort": "whole-article-stable-under-reviewed-may-2015-amendments",
+    "december-2014-cohort": "numbered-text-stable-under-reviewed-december-2014-amendments",
 }
 LOCAL_ARCHIVE = "local-government-history.json"
 LOCAL_TRANSITIONS = "local-government-transition.json"
@@ -136,6 +137,7 @@ def reconcile(directory):
                                                      "trademark-commencement-stability",
                                                      "civil-execution-deposit-replay",
                                                      "civil-execution-registration-stability",
+                                                     "december-2014-cohort",
                                                      "may-2015-cohort")}
     eligible = {key for key, row in references.items() if row["law"][3:5] == "AC" and row["law"] != LOCAL_GOVERNMENT
                 and row["text_status"] in {"unverified", *legacy_recoveries}}
@@ -173,6 +175,25 @@ def reconcile(directory):
         reference["may_2015_cohort_evidence"] = filename
     if month_keys != {key for key, target in targets.items() if target["citation"]["asof"] == may["day"]}:
         raise ValueError("The May 2015 audit does not cover the eligible historical comparisons")
+    filename = "historical-december-2014-cohort.json"
+    december = read(filename)
+    day = december["day"]
+    recovered = RECOVERIES["december-2014-cohort"]
+    cases = {citation_key(item["law"], item["citation"]): item for item in december["cases"]}
+    if len(cases) != len(december["cases"]) or any(key not in targets for key in cases):
+        raise ValueError("The December 2014 audit contains an ineligible or duplicate citation")
+    previous = {row["law"] for key, row in references.items() if row["citation"]["asof"] == day and key not in cases
+                and row["text_status"] not in {"unverified", recovered}}
+    day_keys = {key for key, row in references.items() if row["citation"]["asof"] == day and row["law"] not in previous}
+    if (day != "2014-12-01" or previous != set(december["previous_recoveries"]) or cases.keys() != day_keys):
+        raise ValueError("The December 2014 audit does not account for all historical citations on its date")
+    for key, item in cases.items():
+        record = references[key]
+        if (record["citation"] != item["citation"] or item["status"] not in {recovered, "unverified"}
+                or item["status"] != record["text_status"] or bool(item["unresolved"]) != (item["status"] == "unverified")
+                or item["legal_applicability"] != "unverified"):
+            raise ValueError("The December 2014 cohort status differs from the recovery evidence")
+        record["december_2014_cohort_evidence"] = filename
     records = [references[key] for key in sorted(references)]
     pending = [row for row in records if row["text_status"] == "unverified"]
     return {"inputs": inputs, "cohort_count": len(records), "reconstructed": len(records) - len(pending),

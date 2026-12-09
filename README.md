@@ -116,6 +116,8 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make may-2015-historical-cohort-audit historical-recovery-status` audits eleven citations dated 2015-05-01. It compares legal addresses and Japanese wording across archival captures and independent XML, replays enacted substitutions, and checks a decimal-width variant against the numbered provision it cites. [Evidence and reproduction](GOALS.md#2015年5月1日の履歴引用の一括検証)
 
+`make december-2014-historical-cohort-audit historical-recovery-status` rechecks the five remaining citations dated 2014-12-01 and the observed numerical exception for social medical corporation bonds. [Evidence and reproduction](GOALS.md#2014年12月1日の履歴引用と社会医療法人債)
+
 `make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 30 reconstructed and 31 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
