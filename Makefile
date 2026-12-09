@@ -33,7 +33,7 @@ ASOF ?= 2026-12-08
 .PHONY: history-source-exact-tail-audit history-company-electronic-notice-audit history-company-notice-delegation-audit history-company-public-company-audit
 .PHONY: retained-case-proof-check toll-road-opening-timing-audit civil-jurisdiction-table-audit appendix-row-audit ir-fee-cell-audit
 .PHONY: history-source-new-revisions-audit history-source-new-nonpresent-audit history-source-new-revisions-priority-audit addressed-opposition-pilot-audit
-.PHONY: history-source-new-unqualified-scan
+.PHONY: history-source-new-unqualified-scan history-source-new-unqualified-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -142,6 +142,13 @@ HISTORY_SOURCE_FIFTH_MANIFESTS = --manifest evidence/history-source-fifth-priori
 HISTORY_NEW_SOURCE_MANIFESTS = $(HISTORY_SOURCE_FOURTH_MANIFESTS) $(HISTORY_SOURCE_FIFTH_MANIFESTS)
 HISTORY_NEW_PRIORITY_MANIFESTS = --manifest evidence/history-source-new-revisions-priority-batch.json \
 	--manifest evidence/history-source-new-revisions-priority-retry.json
+HISTORY_NEW_ITEM_MANIFESTS = --pre-api-manifest evidence/history-backlog-source-target-bodies.json \
+	--pre-api-manifest evidence/history-source-new-revisions-target-bodies.json \
+	--pre-api-manifest evidence/history-source-new-revisions-priority-batch.json \
+	--pre-api-manifest evidence/history-source-new-revisions-priority-retry.json \
+	--pre-api-manifest evidence/history-source-fourth-priority-batch.json \
+	--pre-api-manifest evidence/history-source-fifth-priority-batch.json \
+	--pre-api-manifest evidence/history-source-new-unqualified-pre-api-bodies.json
 HISTORY_TAIL_FAILURES = --failure-manifest evidence/history-priority-retry.json \
 	--failure-manifest evidence/history-source-512-retry.json \
 	--failure-manifest evidence/history-source-third-priority-retry.json \
@@ -249,14 +256,11 @@ history-source-new-revisions-priority-audit: history-source-new-revisions-audit
 
 history-source-new-unqualified-scan:
 	$(PYTHON) -m jplaw.history_unqualified_items --baseline data/history-source-new-revisions-crossrefs.json --workers 3 \
-		--pre-api-manifest evidence/history-backlog-source-target-bodies.json \
-		--pre-api-manifest evidence/history-source-new-revisions-target-bodies.json \
-		--pre-api-manifest evidence/history-source-new-revisions-priority-batch.json \
-		--pre-api-manifest evidence/history-source-new-revisions-priority-retry.json \
-		--pre-api-manifest evidence/history-source-fourth-priority-batch.json \
-		--pre-api-manifest evidence/history-source-fifth-priority-batch.json \
-		--pre-api-manifest evidence/history-source-new-unqualified-pre-api-bodies.json \
+		$(HISTORY_NEW_ITEM_MANIFESTS) \
 		--output data/history-source-new-unqualified-census.json --summary data/history-source-new-unqualified-census-summary.json
+
+history-source-new-unqualified-audit: history-source-new-unqualified-scan
+	cmp data/history-source-new-unqualified-census-summary.json evidence/history-source-new-unqualified-census-summary.json
 
 history-cessation-audit:
 	$(PYTHON) -m jplaw.history_cessation --verify --output evidence/history-cessation-boundaries.json
