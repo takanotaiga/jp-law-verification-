@@ -51,6 +51,10 @@ ASOF ?= 2026-12-08
 .PHONY: history-architect-grammar-audit history-national-second-spread-scope-audit
 .PHONY: history-national-first-target-nonpresent-audit history-public-work-guarantee-number-audit
 .PHONY: history-resident-register-same-day-audit
+.PHONY: history-okinawa-freight-reference-audit history-national-first-target-second-priority-audit
+.PHONY: history-national-first-retained-target-audit history-national-first-exact-tail-audit
+.PHONY: history-national-third-spread-xml-audit
+.PHONY: history-national-third-spread-crossref-audit citation-lexical-neighbor-audit
 .PHONY: history-membership-definition-audit newborn-claims-timing-audit permission-prohibition-menu-pilot-audit
 .PHONY: permission-prohibition-menu-reach-audit
 HISTORY_NATIONAL_FIRST := --manifest evidence/history-national-first-unprioritized-batch.json \
@@ -62,6 +66,10 @@ HISTORY_NATIONAL_SECOND_SPREAD := --manifest evidence/history-national-second-sp
 	--manifest evidence/history-national-second-spread-final-retry.json
 HISTORY_NATIONAL_FIRST_PRIORITY := --manifest evidence/history-national-first-target-priority-batch.json \
 	--manifest evidence/history-national-first-target-priority-retry.json
+HISTORY_NATIONAL_FIRST_SECOND_PRIORITY := --manifest evidence/history-national-first-target-second-priority-batch.json \
+	--manifest evidence/history-national-first-target-second-priority-retry.json
+HISTORY_NATIONAL_THIRD_SPREAD := --manifest evidence/history-national-third-spread-batch.json \
+	--manifest evidence/history-national-third-spread-retry.json
 
 check:
 	lake build
@@ -163,6 +171,55 @@ history-national-first-target-priority-audit: history-national-first-crossref-au
 history-national-first-target-nonpresent-audit:
 	$(PYTHON) -m jplaw.history_first_target_nonpresent --fetch --verify
 
+history-national-first-target-second-priority-audit: history-national-first-target-priority-audit
+	$(PYTHON) -m jplaw.history_audit --verify --workers 3 --manifest evidence/history-national-first-target-second-priority-batch.json \
+		--output evidence/history-national-first-target-second-priority-xml-audit.json
+	$(PYTHON) -m jplaw.history_audit --verify --manifest evidence/history-national-first-target-second-priority-retry.json \
+		--output evidence/history-national-first-target-second-priority-retry-xml-audit.json
+	$(PYTHON) -m jplaw.history_target_refresh --target-workers 3 --report data/history-national-first-target-priority-review/scan.json \
+		$(HISTORY_NATIONAL_FIRST_SECOND_PRIORITY) --bundle --verify-source-spans \
+		--output data/history-national-first-target-second-priority-review
+	cmp data/history-national-first-target-second-priority-review/summary.json evidence/history-national-first-target-second-priority-summary.json
+	lake build
+	$(PYTHON) -m jplaw.history_candidate_proof --verify --target-workers 3 $(HISTORY_NATIONAL_FIRST_SECOND_PRIORITY) \
+		--report data/history-national-first-target-second-priority-review/changes.json \
+		--baseline data/history-national-first-target-priority-review/scan.json \
+		--shard-dir evidence/cases/HistoricalNationalSecondPriorityTargets \
+		--output evidence/history-national-first-target-second-priority-certificates.json
+
+history-national-first-retained-target-audit: history-national-first-target-second-priority-audit
+	$(PYTHON) -m jplaw.history_target_refresh --target-workers 3 --report data/history-national-first-target-second-priority-review/scan.json \
+		--manifest evidence/history-national-first-other-archived-target-bodies.json --bundle --verify-source-spans \
+		--output data/history-national-first-retained-target-review
+	cmp data/history-national-first-retained-target-review/summary.json evidence/history-national-first-retained-target-summary.json
+	$(PYTHON) -m jplaw.history_candidate_proof --verify --target-workers 3 --manifest evidence/history-national-first-other-archived-target-bodies.json \
+		--report data/history-national-first-retained-target-review/changes.json \
+		--baseline data/history-national-first-target-second-priority-review/scan.json \
+		--shard-dir evidence/cases/HistoricalNationalRetainedTargets --output evidence/history-national-first-retained-target-certificates.json
+
+history-national-first-exact-tail-audit: history-national-first-retained-target-audit
+	$(PYTHON) -m jplaw.history_missing_targets --verify --restore-asof --report data/history-national-first-retained-target-review/scan.json \
+		$(HISTORY_EXPANDED_TAIL_FAILURES) --failure-manifest evidence/history-national-first-unprioritized-retry.json \
+		--failure-manifest evidence/history-national-first-target-priority-retry.json \
+		--output evidence/history-national-first-exact-tail-audit.json
+	$(PYTHON) -m jplaw.history_national_exception_index --verify --scan data/history-national-first-retained-target-review/scan.json
+
+history-national-third-spread-xml-audit:
+	$(PYTHON) -m jplaw.history_audit --verify --workers 3 --manifest evidence/history-national-third-spread-batch.json \
+		--output evidence/history-national-third-spread-xml-audit.json
+	$(PYTHON) -m jplaw.history_audit --verify --manifest evidence/history-national-third-spread-retry.json \
+		--output evidence/history-national-third-spread-retry-xml-audit.json
+
+history-national-third-spread-crossref-audit:
+	$(PYTHON) -m jplaw.history_crossrefs --grammar architect-grade-boundary $(HISTORY_NATIONAL_THIRD_SPREAD) --source-workers 3 \
+		--source-cache data/history-crossref-source-cache-current --target-cache data/history-crossref-target-cache/national-third-spread \
+		--target-manifest evidence/history-national-third-spread-crossref-target-bodies.json \
+		--output data/history-national-third-spread-crossrefs.json
+	$(PYTHON) -m jplaw.history_source_audit --verify $(HISTORY_NATIONAL_THIRD_SPREAD) \
+		--report data/history-national-third-spread-crossrefs.json \
+		--target-manifest evidence/history-national-third-spread-crossref-target-bodies.json \
+		--output evidence/history-national-third-spread-crossref-audit.json
+
 history-national-spread-audit:
 	$(PYTHON) -m jplaw.history_audit --verify --manifest evidence/history-national-first-spread-batch.json \
 		--output evidence/history-national-first-spread-xml-audit.json
@@ -215,6 +272,9 @@ history-national-second-spread-scope-audit:
 	$(PYTHON) -m jplaw.history_national_second_spread_inventory --verify \
 		--report evidence/history-national-second-spread-scope-inventory.json
 
+history-okinawa-freight-reference-audit:
+	$(PYTHON) -m jplaw.history_okinawa_freight_reference --verify --report evidence/history-okinawa-freight-reference.json
+
 history-national-second-spread-crossref-audit:
 	$(PYTHON) -m jplaw.history_crossrefs --grammar legacy $(HISTORY_NATIONAL_SECOND_SPREAD) --source-workers 3 \
 		--source-cache data/history-crossref-source-cache --target-cache data/history-crossref-target-cache/national-second-spread \
@@ -240,6 +300,9 @@ history-architect-grammar-audit: history-national-second-spread-crossref-audit
 		--output data/history-architect-grade-grammar-current.json
 	$(PYTHON) -m jplaw.history_architect_grammar_replay --verify --legacy data/history-national-second-spread-crossrefs.json \
 		--current data/history-architect-grade-grammar-current.json
+
+citation-lexical-neighbor-audit:
+	$(PYTHON) -m jplaw.citation_lexical_neighbor_review --verify
 
 index:
 	$(PYTHON) -m jplaw.index --asof $(ASOF)
@@ -345,6 +408,10 @@ HISTORY_EXPANDED_TAIL_FAILURES = $(HISTORY_TAIL_FAILURES) \
 	--failure-manifest evidence/history-source-new-revisions-fifth-priority-retry.json
 
 history-retained-proof-check:
+	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-national-first-target-second-priority-certificates.json \
+		--shard-dir evidence/cases/HistoricalNationalSecondPriorityTargets
+	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-national-first-retained-target-certificates.json \
+		--shard-dir evidence/cases/HistoricalNationalRetainedTargets
 	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-national-first-target-priority-certificates.json \
 		--shard-dir evidence/cases/HistoricalNationalFirstPriorityTargets
 	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-national-first-target-certificates.json \

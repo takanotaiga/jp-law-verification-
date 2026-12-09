@@ -1,0 +1,38 @@
+{
+  "comparison": {
+    "after": {
+      "address-absent": 98,
+      "address-present": 33734,
+      "body-unavailable": 518,
+      "main-provision-unavailable": 75
+    },
+    "before": {
+      "address-absent": 97,
+      "address-present": 30916,
+      "body-unavailable": 3337,
+      "main-provision-unavailable": 75
+    },
+    "changed_pairs": {
+      "body-unavailable -> address-absent": 1,
+      "body-unavailable -> address-present": 2818
+    },
+    "citations": 25516,
+    "citations_newly_present_in_at_least_one_candidate": 480
+  },
+  "date_before": null,
+  "edition_results": {
+    "address-absent": 98,
+    "address-present": 33734,
+    "body-unavailable": 518,
+    "main-provision-unavailable": 75
+  },
+  "manifests": {
+    "evidence/history-national-first-target-second-priority-batch.json": "d933686e9dd1bfc38a8a4854761eb471d9e76532904fc834b9b23d76d97d6876",
+    "evidence/history-national-first-target-second-priority-retry.json": "e5a824f9610c2007f17cb1d490818438633beab5852e7c4196b5b0abe3f7a70a"
+  },
+  "source_report_sha256": "07229c714bc3ef25e9b811b6647bf5413253b0fcbf375e91f919fd193901cdb1",
+  "source_span_audit": {
+    "revisions": 575,
+    "spans": 1811
+  }
+}

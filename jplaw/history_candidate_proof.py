@@ -20,12 +20,12 @@ from .source import digest, json_bytes, write_atomic
 NAMESPACE = "JPVerify.HistoricalCandidateCertificates"
 
 
-def validate_report(data, report, baseline, checksums, *, witness_nodes=None):
+def validate_report(data, report, baseline, checksums, *, witness_nodes=None, target_workers=1):
     if report.get("partial_references") is not True:
         raise ValueError("Expected a changes-only target refresh report")
     before = date.fromisoformat(report["date_before"]) if report["date_before"] else None
     prior = subset(baseline, before)
-    refreshed = refresh(data, prior, checksums, witness_nodes=witness_nodes)
+    refreshed = refresh(data, prior, checksums, witness_nodes=witness_nodes, target_workers=target_workers)
     comparison = compare_reports(prior, refreshed)
     if (report["comparison"] != comparison
             or report["edition_results"] != refreshed["edition_results"]):
@@ -40,9 +40,10 @@ def validate_report(data, report, baseline, checksums, *, witness_nodes=None):
     return prior["references"], changes
 
 
-def generate_statements(data, report, baseline, checksums):
+def generate_statements(data, report, baseline, checksums, *, target_workers=1):
     witness_nodes = {}
-    prior, changes = validate_report(data, report, baseline, checksums, witness_nodes=witness_nodes)
+    prior, changes = validate_report(data, report, baseline, checksums, witness_nodes=witness_nodes,
+                                     target_workers=target_workers)
     prior_status = {(citation_key(ref["revision"], ref["path"], ref["span"]), target["revision"]): target["status"]
                     for ref in prior for target in ref["targets"]}
     positives = defaultdict(list)
@@ -122,6 +123,8 @@ def main():
     mode.add_argument("--shard-dir", type=Path, help="Store each independently checkable Lean module in this directory")
     parser.add_argument("--shard-size", type=int, default=512)
     parser.add_argument("--workers", type=int, choices=range(1, 5), default=2)
+    parser.add_argument("--target-workers", type=int, choices=range(1, 5), default=1,
+                        help="Parallel processes for independent target XML projection")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--verify", action="store_true", help="Rebind and check the existing certificate artifacts")
     args = parser.parse_args()
@@ -136,7 +139,8 @@ def main():
     manifests = sorted(digest(path) for path in args.manifest)
     if sorted(report["manifests"].values()) != manifests:
         raise ValueError("Acquisition manifest hashes differ from the recorded inputs")
-    statements, bindings = generate_statements(args.data, report, json.loads(baseline_raw), manifest_checksums(args.manifest))
+    statements, bindings = generate_statements(args.data, report, json.loads(baseline_raw), manifest_checksums(args.manifest),
+                                               target_workers=args.target_workers)
     files = proof_files(statements, list(bindings), args.lean_output, args.shard_dir, args.shard_size)
     file_hashes = ({"certificate_sha256": sha256(files[0][1]).hexdigest()} if args.lean_output else
                    {"certificate_shards": [{"file": path.name, "sha256": sha256(source).hexdigest(),

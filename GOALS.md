@@ -26,7 +26,7 @@ Acquire raw sources and reconcile inventories. Build the lossless source store a
 
 The 2026-12-08 bulk and as-of API acquisition, full structural scan, source audit, and replay of the certified subset passed. All acquired inputs and all proof modules are content-addressed. The final [run report](evidence/RUN.md) records 10,955 indexed revisions, 9,549,006 extracted citation tokens, 125 verified propositions and eight XML structure observations.
 
-The historical-text, population-wide reference accuracy, independent semantic review and legal-defect precision/recall gates remain open. The latest historical ledger records saved text for 22,899 of 54,429 catalogued revisions, with 31,530 missing. Independent source and proof audits establish the covered XML properties. The annotated samples and finite model tests do not establish population-wide semantic coverage. [Latest revision ledger](evidence/history-coverage-after-national-first-target-priority.json)
+The historical-text, population-wide reference accuracy, independent semantic review and legal-defect precision/recall gates remain open. The latest historical ledger records saved text for 25,862 of 54,429 catalogued revisions, with 28,567 missing. Independent source and proof audits establish the covered XML properties. The annotated samples and finite model tests do not establish population-wide semantic coverage. [Latest revision ledger](evidence/history-coverage-after-national-third-spread.json)
 
 ## 参照解決で残る再現可能な文脈の問題
 
@@ -158,13 +158,25 @@ e-Govの8版を選択し、1版をキャッシュした時点で取得プロセ�
 
 住民基本台帳法の版ID指定で取得できなかった1版に対する2引用は、2026年6月1日の時点指定版と取得済みの同日2版で第30条の7第4項を確認した。比較した前後の版を含め、第30条の7の全4項は一致した。引用は両規則の前日版にもあった。令和4年法律第96号の住民基本台帳法に関する改正が及ぶ範囲は別表で、附則が日程を共有する規定から、厚労省の施行通知の日付と照合した。欠けている版の全文と経過措置の個別適用は未検証。 [2引用と同日版の照合](evidence/history-resident-register-same-day.json) · [厚労省の施行通知](https://www.mhlw.go.jp/content/10900000/001706819.pdf)
 
+次の優先取得では未取得の913候補版を選び、初回のHTML応答6件を再試行して全件取得した。18,040,549要素、3,065,379構造節点、5,434,660文の独立XML監査で差異はなかった。並行した個別調査で取得した2版を含め、保存済み本文は54,429版中23,814版（43.75%）。未保存30,615版のうち取得失敗の記録は15版。 [取得台帳](evidence/history-national-first-target-second-priority-batch.json) · [再試行](evidence/history-national-first-target-second-priority-retry.json) · [XML監査](evidence/history-national-first-target-second-priority-xml-audit.json) · [再試行のXML監査](evidence/history-national-first-target-second-priority-retry-xml-audit.json) · [履歴本文台帳](evidence/history-coverage-after-national-first-target-second-priority.json)
+
+この取得で2,818組の対象条項が確認できた。別の取得・個別調査で既に保存していた54版を同じ走査に反映すると、429組で対象条項が確認できた。計3,247組の公理依存ゼロのLean証明を7モジュールで検査した。履歴参照の公開証明は計70,128件、147モジュール。XML監査を3プロセスに分けた再実行では、907版分の監査台帳が直列実行とバイト単位で一致した。再実行は104.199秒、最大子プロセスRSSは234,988 KiB。 [追加の対象条項証明](evidence/history-national-first-target-second-priority-certificates.json) · [既保存版の対象条項証明](evidence/history-national-first-retained-target-certificates.json)
+
+版ID順の固定走査34,425組では、34,163組で対象条項を確認した。残る262組すべてについて、引用元の版、文字位置、原文と候補版のハッシュを個別の監査に結び付けた。内訳は本則に対象条項がない98組、本則が空の75組、版ID指定本文がない89組。最後の89組は14版、40引用に対応し、照会した13の法令・日付グループではすべての引用に時点指定の参照先があった。2引用では時点指定APIが候補一覧にない版を返したため、欠けている候補版が再現されたとは扱わない。 [全262組と照合先](evidence/history-national-first-exception-index.json) · [14版の取得失敗と時点指定結果](evidence/history-national-first-exact-tail-audit.json)
+
+次の分散取得でも2,048版を保存した。初回にHTMLを返した66版は再試行で全件取得した。独立XML監査は1,614,330要素、314,822構造節点、429,572文で差異ゼロ。保存本文は54,429版中25,862版（47.52%）になった。この取得群の7,162引用はすべて原文範囲と一致した。候補版との組の内訳は表示上存在する4,993組、条項が本則に見つからない22組、本則が得られない81組、本文未保存777組。 [取得台帳](evidence/history-national-third-spread-batch.json) · [再試行](evidence/history-national-third-spread-retry.json) · [独立XML監査](evidence/history-national-third-spread-xml-audit.json) · [再試行の独立XML監査](evidence/history-national-third-spread-retry-xml-audit.json) · [履歴本文台帳](evidence/history-coverage-after-national-third-spread.json) · [引用原文の照合](evidence/history-national-third-spread-crossref-audit.json)
+
 ### 建築士の等級と条番号の境界
 
 本則・附則の現行2,184,745文を対象に、条番号に連続する数詞と後続の文字を監査した。確認した25箇所のうち「級」が後続する2箇所は、建築士法第8条の2を参照する「の一級建築士」「の二級建築士」で、「一」「二」は条番号に含まれない。履歴本文では「建築士法…第十二条の一級建築士試験」の1箇所で同じ誤りを確認した。4件の原文対照では、本来の枝番号や項番号を保持した。残る23箇所の後続語は候補の集計にとどめた。 [現行と履歴の原文・取得元](evidence/architect-grade-citation-boundary.json)
 
 建築士法への明示参照で「の一級建築士」「の二級建築士」と続く場合に限り、引用範囲の終端を修正した。2,048履歴版の9,656引用を両文法で再実行し、変わったのは前記の第12条への1引用だった。同一候補版のXMLで条項が見つからない結果は37組から36組に減り、修正された引用を公理依存ゼロのLean証明で再検査した。既存の記録は旧文法でバイト単位に再現した。 [全件差分と修正後の原文](evidence/history-architect-grade-grammar-replay.json) · [証明台帳](evidence/history-architect-grade-grammar-replay-certificates.json)
 
+残る23箇所も原文から全件検査し、「一部事務組合」「一部を改め」「一部支給停止」「百分の十五」「七十歳以上」の数詞を誤って末尾の枝番号に取り込むことを確認した。17箇所は現行XML、4箇所は衆議院の制定原文で参照先を確認した。残る2箇所は改正指示から対象条を特定し、施行前本文は未検証。参照先が一意に確定した本則の通常引用に限る試験用の修正規則は16箇所に該当した。本番の文法には未反映。 [23箇所の原文と範囲](evidence/citation-lexical-neighbor-review.json) · [適用条件と再現手順](research/citation-lexical-neighbor-review.md)
+
 3番目のバッチの本則で未検出だった37組は、30引用・29の法令と文字列の組に対応した。独立原文照合では、時点指定版でも字面どおりの条項がなかった12組、時点指定版で引用元の字面が変わった6組、時点指定版に参照先があった3組、日付APIの対応開始日前の15組、前記の抽出誤り1組だった。法的な参照欠陥の有無はこの分類だけでは判定していない。 [全37組の引用元と時点指定版](evidence/history-national-second-spread-scope-inventory.json)
+
+沖縄総合事務局組織規則第83条第1項第4号は、2017年4月1日から2018年1月3日までに照合した7時点で、貨物運送効率化事業の定義を中心市街地活性化法第7条第9項第4号として引用していた。対応する法律本文では同事業を第7条第11項第4号で定義し、同法第57条第5項も第11項を引用していた。平成26年法律第30号の改番指示は第9項を第11項に移し、関連する法律内の引用を更新している。2018年1月4日、法律と組織規則の改正で第7条第10項第4号に一致した。施行日を政令と府令の官報原本で確認し、旧計画に関する条項の適用範囲を記録した。不整合の発生初日と個々の認定への法的影響は未検証。 [8時点の本文と官報原本](evidence/history-okinawa-freight-reference.json) · [平成26年法律第30号の改番](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18620140425030.htm#CA00006)
 
 ### 公共工事の前払金保証の引用番号
 

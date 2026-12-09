@@ -1,9 +1,12 @@
 """Recheck previously unavailable citation targets against archived revision bodies."""
 import argparse
 from collections import Counter, defaultdict
+from concurrent.futures import ProcessPoolExecutor
 from datetime import date
+from functools import partial
 from hashlib import sha256
 import json
+from multiprocessing import get_context
 from pathlib import Path
 
 from .audit import independent
@@ -30,7 +33,54 @@ def updated_scan(baseline, rechecked):
             "edition_results": dict(Counter(target["status"] for row in references for target in row["targets"]))}
 
 
-def refresh(root, prior, checksums=None, *, witness_nodes=None):
+def project_target(root, entry, *, collect_witnesses):
+    revision, addresses, checksum = entry
+    body = read_history_body(root, revision)
+    if body is None:
+        if checksum is not None:
+            raise ValueError(f"Missing body listed in acquisition manifest: {revision}")
+        return revision, {}, {}
+    path, raw = body
+    if checksum is not None and sha256(raw).hexdigest() != checksum:
+        raise ValueError(f"Acquisition hash mismatch: {revision}")
+    header, nodes, _ = parse(raw, revision, "api", str(path), {})
+    _, audit_nodes, _ = independent(raw, collect_sentences=False)
+    edition = Edition(row[1:] for row in nodes)
+    checked, witnesses = {}, {}
+    for address in addresses:
+        matches = edition.targets.get((edition.main, *address), ())
+        paths = sorted(path for path, deleted, hidden in matches if not deleted and not hidden)
+        if paths != address_paths(audit_nodes, address):
+            raise ValueError(f"Independent target reconstruction differs: {revision} {address}")
+        status = ("main-provision-unavailable" if not edition.main_available
+                  else "address-ambiguous" if len(paths) > 1
+                  else "address-present" if paths
+                  else "address-deleted-or-hidden" if matches else "address-absent")
+        if collect_witnesses and status == "address-present":
+            node_path, = paths
+            chain = {}
+            for _ in filter(None, address):
+                chain[node_path] = audit_nodes[node_path]
+                node_path = node_path.rsplit("/", 1)[0]
+            witnesses[revision, address] = chain
+        checked[address] = {"status": status, "paths": paths, "source_sha256": header[10],
+                            "verification": "production and independent XML address paths agree"}
+    return revision, checked, witnesses
+
+
+def target_projections(root, pending, checksums, *, collect_witnesses, workers):
+    entries = [(revision, sorted({tuple(ref["address"]) for ref, _ in citations}),
+                checksums[revision] if checksums is not None else None)
+               for revision, citations in pending.items() if checksums is None or revision in checksums]
+    project = partial(project_target, root, collect_witnesses=collect_witnesses)
+    if workers == 1:
+        yield from map(project, entries)
+        return
+    with ProcessPoolExecutor(max_workers=workers, mp_context=get_context("spawn")) as pool:
+        yield from pool.map(project, entries)
+
+
+def refresh(root, prior, checksums=None, *, witness_nodes=None, target_workers=1):
     references = [{**ref, "targets": list(ref["targets"])} for ref in prior["references"]]
     pending = defaultdict(list)
     for ref in references:
@@ -38,43 +88,14 @@ def refresh(root, prior, checksums=None, *, witness_nodes=None):
             if target["status"] == "body-unavailable":
                 pending[target["revision"]].append((ref, position))
 
-    for revision, citations in pending.items():
-        if checksums is not None and revision not in checksums:
+    for revision, checked, witnesses in target_projections(
+            root, pending, checksums, collect_witnesses=witness_nodes is not None, workers=target_workers):
+        if witness_nodes is not None:
+            witness_nodes.update(witnesses)
+        if not checked:
             continue
-        body = read_history_body(root, revision)
-        if body is None:
-            if checksums is not None:
-                raise ValueError(f"Missing body listed in acquisition manifest: {revision}")
-            continue
-        path, raw = body
-        if checksums is not None and sha256(raw).hexdigest() != checksums[revision]:
-            raise ValueError(f"Acquisition hash mismatch: {revision}")
-        header, nodes, _ = parse(raw, revision, "api", str(path), {})
-        _, audit_nodes, _ = independent(raw, collect_sentences=False)
-        edition = Edition(row[1:] for row in nodes)
-        checked = {}
-        for ref, position in citations:
-            address = tuple(ref["address"])
-            if address not in checked:
-                matches = edition.targets.get((edition.main, *address), ())
-                paths = sorted(path for path, deleted, hidden in matches if not deleted and not hidden)
-                if paths != address_paths(audit_nodes, address):
-                    raise ValueError(f"Independent target reconstruction differs: {revision} {address}")
-                status = ("main-provision-unavailable" if not edition.main_available
-                          else "address-ambiguous" if len(paths) > 1
-                          else "address-present" if paths
-                          else "address-deleted-or-hidden" if matches else "address-absent")
-                if witness_nodes is not None and status == "address-present":
-                    node_path, = paths
-                    chain = {}
-                    for _ in filter(None, address):
-                        chain[node_path] = audit_nodes[node_path]
-                        node_path = node_path.rsplit("/", 1)[0]
-                    witness_nodes[revision, address] = chain
-                checked[address] = {"status": status, "paths": paths, "source_sha256": header[10],
-                                    "verification": "production and independent XML address paths agree"}
-            target = ref["targets"][position]
-            ref["targets"][position] = {**target, **checked[address]}
+        for ref, position in pending[revision]:
+            ref["targets"][position] = {**ref["targets"][position], **checked[tuple(ref["address"])]}
 
     return {"references": references,
             "edition_results": dict(Counter(t["status"] for ref in references for t in ref["targets"]))}
@@ -185,6 +206,7 @@ def main():
                         help="Only read new targets listed in these acquisition manifests and verify their hashes")
     parser.add_argument("--verify-source-spans", action="store_true",
                         help="Independently verify the original citation spans for newly checked targets")
+    parser.add_argument("--target-workers", type=int, choices=range(1, 5), default=1)
     parser.add_argument("--verify", action="store_true", help="Require the retained report to match")
     args = parser.parse_args()
     raw = args.report.read_bytes()
@@ -196,7 +218,7 @@ def main():
         write_atomic(args.output, json_bytes(prior))
         return
     checksums = manifest_checksums(args.manifest) if args.manifest else None
-    result = refresh(args.data, prior, checksums)
+    result = refresh(args.data, prior, checksums, target_workers=args.target_workers)
     comparison = compare_reports(prior, result)
     result["comparison"] = comparison
     result["source_report_sha256"] = sha256(raw).hexdigest()

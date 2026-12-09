@@ -1,0 +1,1220 @@
+{
+  "baseline_sha256": "b1206c16c195a8e9f622ab51daeed04d25dfb1f59f7064292630bca2a5d4ea35",
+  "date_query_coverage": {
+    "address_statuses": {
+      "address-present": 40
+    },
+    "by_candidate_count": {
+      "multiple": {
+        "address-present": 38,
+        "catalog_matches": 38,
+        "checked": 38
+      },
+      "single": {
+        "address-present": 2,
+        "checked": 2,
+        "outside_catalog": 2
+      }
+    },
+    "candidate_body_hash_available": 38,
+    "candidate_body_hash_matches": 38,
+    "catalog_matches": 38,
+    "checked_citations": 40,
+    "eligible_citations": 40,
+    "eligible_groups": 13,
+    "outside_catalog": 2
+  },
+  "date_selected": {
+    "address_statuses": {
+      "address-present": 40
+    },
+    "citations_before_api_date_floor": 0,
+    "citations_checked": 40,
+    "edition_count": "any",
+    "edition_in_catalog": 38,
+    "eligible_groups": 13,
+    "failed_queries": 0,
+    "groups_sampled": 13,
+    "legal_applicability": "unverified",
+    "observations": [
+      {
+        "citations": 6,
+        "date": "2026-04-01",
+        "edition": "211AC0000000070_20260401_507AC0000000087",
+        "law": "211AC0000000070",
+        "results": [
+          {
+            "address": [
+              "152_3",
+              "1",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[4]/Paragraph[1]"
+            ],
+            "quote": "大正十一年法律第七十号）第百五十二条の三第一項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[3]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[2]/Sentence[1]",
+            "source_revision": "215IO0000000243_20260401_507CO0000000421",
+            "source_sha256": "3a10db4946e50523a8497455e9d42a673bde9aad94297a5913ab09782ec7b522",
+            "span": [
+              6,
+              29
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "152_3",
+              "1",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[4]/Paragraph[1]"
+            ],
+            "quote": "大正十一年法律第七十号）第百五十二条の三第一項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[3]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[2]/Sentence[1]",
+            "source_revision": "215IO0000000243_20260401_508CO0000000011",
+            "source_sha256": "6912f8b45fcc283ce573074da41edb38792789469999c13f04b976b65f1576f6",
+            "span": [
+              6,
+              29
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "152_3",
+              "1",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[4]/Paragraph[1]"
+            ],
+            "quote": "大正十一年法律第七十号）第百五十二条の三第一項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[3]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[2]/Sentence[1]",
+            "source_revision": "215IO0000000243_20260401_508CO0000000066",
+            "source_sha256": "fb8bd82cd12285170bdbcf58335b4975ae1a6a01ca3dceacf664fb12c0bcac0d",
+            "span": [
+              6,
+              29
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "88",
+              "1",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]/Subsection[2]/Article[1]/Paragraph[1]"
+            ],
+            "quote": "大正十一年法律第七十号）第八十八条第一項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[9]/Paragraph[2]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "315M10000100005_20260401_507M60000100122",
+            "source_sha256": "0400966fc3d54ea3cb5e8894b3b7d6611525f744630358044d6f07be84408623",
+            "span": [
+              200,
+              220
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "88",
+              "1",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]/Subsection[2]/Article[1]/Paragraph[1]"
+            ],
+            "quote": "大正十一年法律第七十号）第八十八条第一項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[9]/Paragraph[2]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "315M10000100005_20260401_508M60000100049",
+            "source_sha256": "30b06cd438c6031427c1f5faff6bb6556f897db138b45d883ed6377decb18b84",
+            "span": [
+              200,
+              220
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "88",
+              "1",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]/Subsection[2]/Article[1]/Paragraph[1]"
+            ],
+            "quote": "大正十一年法律第七十号）第八十八条第一項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[9]/Paragraph[2]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "315M10000100005_20260401_508M60000100054",
+            "source_sha256": "755532538d587e443dd9ca4986b4b5c0036021b9ca279dcd061bf31254d35b2d",
+            "span": [
+              200,
+              220
+            ],
+            "status": "address-present"
+          }
+        ],
+        "sha256": "e618c5417a4c5defb1cc841b84efaeae043b4556af47557f59ec96b9486b9f53",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?asof=2026-04-01&response_format=xml"
+      },
+      {
+        "citations": 1,
+        "date": "2026-04-08",
+        "edition": "211AC0000000070_20260401_507AC0000000087",
+        "law": "211AC0000000070",
+        "results": [
+          {
+            "address": [
+              "152_3",
+              "1",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[4]/Paragraph[1]"
+            ],
+            "quote": "大正十一年法律第七十号）第百五十二条の三第一項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[3]/Paragraph[1]/TableStruct[1]/Table[1]/TableRow[11]/TableColumn[2]/Sentence[1]",
+            "source_revision": "215IO0000000243_20260408_508CO0000000133",
+            "source_sha256": "83cb8cff1e5fa2c19c261fd083a69b3f9dbb2c11b6f31cb238759c37850576a3",
+            "span": [
+              6,
+              29
+            ],
+            "status": "address-present"
+          }
+        ],
+        "sha256": "e618c5417a4c5defb1cc841b84efaeae043b4556af47557f59ec96b9486b9f53",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?asof=2026-04-08&response_format=xml"
+      },
+      {
+        "citations": 1,
+        "date": "2026-04-30",
+        "edition": "211AC0000000070_20260401_507AC0000000087",
+        "law": "211AC0000000070",
+        "results": [
+          {
+            "address": [
+              "161",
+              "1",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[22]/Paragraph[1]"
+            ],
+            "quote": "大正十一年法律第七十号）第百六十一条第一項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[5]/Article[1]/Paragraph[1]/Item[11]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322IO0000000165_20260430_508CO0000000150",
+            "source_sha256": "a600ea3eb31eef1901fd401f24ef5569ede712704b96935d35e3b7663eab4932",
+            "span": [
+              6,
+              27
+            ],
+            "status": "address-present"
+          }
+        ],
+        "sha256": "e618c5417a4c5defb1cc841b84efaeae043b4556af47557f59ec96b9486b9f53",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?asof=2026-04-30&response_format=xml"
+      },
+      {
+        "citations": 1,
+        "date": "2026-06-01",
+        "edition": "211AC0000000070_20260401_507AC0000000087",
+        "law": "211AC0000000070",
+        "results": [
+          {
+            "address": [
+              "88",
+              "1",
+              ""
+            ],
+            "catalog_match": false,
+            "local_status": null,
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]/Subsection[2]/Article[1]/Paragraph[1]"
+            ],
+            "quote": "大正十一年法律第七十号）第八十八条第一項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[3]/Article[9]/Paragraph[2]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "315M10000100005_20260601_508M60000100053",
+            "source_sha256": "0d3852927a44dc5eb162811be64cc0832c43c16cb4530c7882614554edd333d4",
+            "span": [
+              200,
+              220
+            ],
+            "status": "address-present"
+          }
+        ],
+        "sha256": "e618c5417a4c5defb1cc841b84efaeae043b4556af47557f59ec96b9486b9f53",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?response_format=xml&asof=2026-06-01"
+      },
+      {
+        "citations": 1,
+        "date": "2026-06-03",
+        "edition": "211AC0000000070_20260401_507AC0000000087",
+        "law": "211AC0000000070",
+        "results": [
+          {
+            "address": [
+              "63",
+              "2",
+              "1"
+            ],
+            "catalog_match": false,
+            "local_status": null,
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[4]/Section[2]/Subsection[1]/Article[1]/Paragraph[2]/Item[1]"
+            ],
+            "quote": "大正十一年法律第七十号）第六十三条第二項第一号",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Subsection[2]/Division[1]/Article[1]/Paragraph[2]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322AC0000000164_20260603_508AC0000000027",
+            "source_sha256": "5d30df7cda49bfcb6310ff5f5990436d7c4972258260bd96d4e4a3f0a8e35912",
+            "span": [
+              34,
+              57
+            ],
+            "status": "address-present"
+          }
+        ],
+        "sha256": "e618c5417a4c5defb1cc841b84efaeae043b4556af47557f59ec96b9486b9f53",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070?asof=2026-06-03&response_format=xml"
+      },
+      {
+        "citations": 1,
+        "date": "2026-04-30",
+        "edition": "314AC0000000073_20260401_507AC0000000080",
+        "law": "314AC0000000073",
+        "results": [
+          {
+            "address": [
+              "125",
+              "1",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[17]/Paragraph[1]"
+            ],
+            "quote": "昭和十四年法律第七十三号）第百二十五条第一項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Section[5]/Article[1]/Paragraph[1]/Item[11]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322IO0000000165_20260430_508CO0000000150",
+            "source_sha256": "a600ea3eb31eef1901fd401f24ef5569ede712704b96935d35e3b7663eab4932",
+            "span": [
+              47,
+              69
+            ],
+            "status": "address-present"
+          }
+        ],
+        "sha256": "8148ccb2b794d1ade26f7c94120fcfe3f1682ab3bebfbeb490db195b36014f19",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073?asof=2026-04-30&response_format=xml"
+      },
+      {
+        "citations": 1,
+        "date": "2026-01-22",
+        "edition": "325AC0000000226_20260101_507AC0000000041",
+        "law": "325AC0000000226",
+        "results": [
+          {
+            "address": [
+              "20_5",
+              "",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            ],
+            "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322CO0000000016_20260122_508CO0000000003",
+            "source_sha256": "74d403270a2220f1d9de46605aba3b4be2ff8a563b7932f940585a4fc1bee1d2",
+            "span": [
+              64,
+              86
+            ],
+            "status": "address-present"
+          }
+        ],
+        "sha256": "aee39b2cb1f58d388b9be85e82e2cfeaa755e20055001816968c49c50247c28a",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2026-01-22&response_format=xml"
+      },
+      {
+        "citations": 1,
+        "date": "2026-03-01",
+        "edition": "325AC0000000226_20260101_507AC0000000041",
+        "law": "325AC0000000226",
+        "results": [
+          {
+            "address": [
+              "20_5",
+              "",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            ],
+            "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322CO0000000016_20260301_507CO0000000368",
+            "source_sha256": "a50669187c2edfdd555e2b9b47e7f239894c7b9e117ddc2df2ab85723a70dbd2",
+            "span": [
+              64,
+              86
+            ],
+            "status": "address-present"
+          }
+        ],
+        "sha256": "aee39b2cb1f58d388b9be85e82e2cfeaa755e20055001816968c49c50247c28a",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2026-03-01&response_format=xml"
+      },
+      {
+        "citations": 11,
+        "date": "2026-04-01",
+        "edition": "325AC0000000226_20260401_508AC0000000002",
+        "law": "325AC0000000226",
+        "results": [
+          {
+            "address": [
+              "20_5",
+              "",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            ],
+            "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322CO0000000016_20260401_506CO0000000141",
+            "source_sha256": "6437f06057a6ac325d90db2da117f0cda9010ff3c2b0b8f49a697b390dde987f",
+            "span": [
+              64,
+              86
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "20_5",
+              "",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            ],
+            "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322CO0000000016_20260401_506CO0000000142",
+            "source_sha256": "b81541294432a68360024cf7110d918f9717a9a1413a7f9de00b86c7da26fc30",
+            "span": [
+              64,
+              86
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "20_5",
+              "",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            ],
+            "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322CO0000000016_20260401_506CO0000000151",
+            "source_sha256": "c55db8614a21b049f1a06da9a132667414102583f2aae69d9a5341cb00c174ba",
+            "span": [
+              64,
+              86
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "20_5",
+              "",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            ],
+            "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322CO0000000016_20260401_507CO0000000237",
+            "source_sha256": "3ba26eb1739ea105d782c32676e06e07cc5a0f963f2ef7f0f40070800f9937ce",
+            "span": [
+              64,
+              86
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "20_5",
+              "",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            ],
+            "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322CO0000000016_20260401_507CO0000000388",
+            "source_sha256": "c4bdddca9c819222e46684ae5276c2624c78a147167c5c7c74c269a8bb655d56",
+            "span": [
+              64,
+              86
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "20_5",
+              "",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            ],
+            "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322CO0000000016_20260401_507CO0000000446",
+            "source_sha256": "d5bdb94cd7bbb02fcb311626f5023c2fec2eefa1239e4c5c3294a010d51d314f",
+            "span": [
+              64,
+              86
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "20_5",
+              "",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            ],
+            "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322CO0000000016_20260401_508CO0000000025",
+            "source_sha256": "41c8c65d499c2bf157782eff80e1707494dd54b39f76dce8b4dc34955322acad",
+            "span": [
+              64,
+              86
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "20_5",
+              "",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            ],
+            "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322CO0000000016_20260401_508CO0000000060",
+            "source_sha256": "a84e8b389793081e1dcba724bcbb2db54824fb7f9fbd560e2c12cb06ec357cae",
+            "span": [
+              64,
+              86
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "20_5",
+              "",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            ],
+            "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322CO0000000016_20260401_508CO0000000066",
+            "source_sha256": "a8ba915cd7f2c9eb2f44018daf6bc881957fb412bd03d5f866669b0b1af0dc07",
+            "span": [
+              64,
+              86
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "20_5",
+              "",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            ],
+            "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322CO0000000016_20260401_508CO0000000084",
+            "source_sha256": "98e4af52fe68f79ca47900f76fa08d367feac56d67327278c4a595e1d8a5a997",
+            "span": [
+              64,
+              86
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "20_5",
+              "",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            ],
+            "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322CO0000000016_20260401_508CO0000000098",
+            "source_sha256": "c37dc29bb16399b2d120b23f704b70b58466e9a2dabd22388492ccf213497a05",
+            "span": [
+              64,
+              86
+            ],
+            "status": "address-present"
+          }
+        ],
+        "sha256": "5ac756847de8de10ef6e6fc1db4e9ed55b04b248d3095ebc7b157d5264aa2265",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2026-04-01&response_format=xml"
+      },
+      {
+        "citations": 1,
+        "date": "2026-05-01",
+        "edition": "325AC0000000226_20260401_508AC0000000002",
+        "law": "325AC0000000226",
+        "results": [
+          {
+            "address": [
+              "20_5",
+              "",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[14]/Article[6]"
+            ],
+            "quote": "昭和二十五年法律第二百二十六号）第二十条の五",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Part[2]/Chapter[5]/Section[1]/Article[1]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322CO0000000016_20260501_507CO0000000362",
+            "source_sha256": "2b74c31c84afb9835157d002715e90929e1bce2595f6a98c313ad3a3cbc805d3",
+            "span": [
+              64,
+              86
+            ],
+            "status": "address-present"
+          }
+        ],
+        "sha256": "5ac756847de8de10ef6e6fc1db4e9ed55b04b248d3095ebc7b157d5264aa2265",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226?asof=2026-05-01&response_format=xml"
+      },
+      {
+        "citations": 8,
+        "date": "2026-04-01",
+        "edition": "342AC0000000081_20260401_507AC0000000048",
+        "law": "342AC0000000081",
+        "results": [
+          {
+            "address": [
+              "30_7",
+              "4",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]"
+            ],
+            "quote": "昭和四十二年法律第八十一号）第三十条の七第四項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[15]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "215M10000008036_20260401_507M60000100122",
+            "source_sha256": "46d7b4890eaff05ade508a7207cf5c1bb166b959e1914fd412fdb9436ae1cbaf",
+            "span": [
+              71,
+              94
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "30_7",
+              "4",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]"
+            ],
+            "quote": "昭和四十二年法律第八十一号）第三十条の七第四項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[15]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "215M10000008036_20260401_508M60000100028",
+            "source_sha256": "b108eee050e9fd6ac6c5edf277f5afefdc40a5aa0d63055c547e61f7ac896a35",
+            "span": [
+              71,
+              94
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "30_7",
+              "4",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]"
+            ],
+            "quote": "昭和四十二年法律第八十一号）第三十条の七第四項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[15]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "215M10000008036_20260401_508M60000100050",
+            "source_sha256": "0f0158fc98e6ad3a8acdb60564fac0e6f3be920913852d4ca77455ff3e7a59a4",
+            "span": [
+              71,
+              94
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "30_7",
+              "4",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]"
+            ],
+            "quote": "昭和四十二年法律第八十一号）第三十条の七第四項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[15]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "215M10000008036_20260401_508M60000100054",
+            "source_sha256": "397e83586da69da8d346e5b8669254c2944469454310746df77e4a5b42e694b2",
+            "span": [
+              71,
+              94
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "30_7",
+              "4",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]"
+            ],
+            "quote": "昭和四十二年法律第八十一号）第三十条の七第四項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "source_revision": "315M10000100005_20260401_507M60000100122",
+            "source_sha256": "0400966fc3d54ea3cb5e8894b3b7d6611525f744630358044d6f07be84408623",
+            "span": [
+              102,
+              125
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "30_7",
+              "4",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]"
+            ],
+            "quote": "昭和四十二年法律第八十一号）第三十条の七第四項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "source_revision": "315M10000100005_20260401_508M60000100049",
+            "source_sha256": "30b06cd438c6031427c1f5faff6bb6556f897db138b45d883ed6377decb18b84",
+            "span": [
+              102,
+              125
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "30_7",
+              "4",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]"
+            ],
+            "quote": "昭和四十二年法律第八十一号）第三十条の七第四項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "source_revision": "315M10000100005_20260401_508M60000100054",
+            "source_sha256": "755532538d587e443dd9ca4986b4b5c0036021b9ca279dcd061bf31254d35b2d",
+            "span": [
+              102,
+              125
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "30_45",
+              "",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[1]"
+            ],
+            "quote": "昭和四十二年法律第八十一号）第三十条の四十五",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[31]/Paragraph[3]/Item[1]/Subitem1[3]/Subitem1Sentence[1]/Sentence[1]",
+            "source_revision": "322M40002000012_20260401_508M60000100060",
+            "source_sha256": "64dc47d4f9267f33ad8df7815a72a8a8904827e66a08451492dd0ffce1ff0d95",
+            "span": [
+              79,
+              101
+            ],
+            "status": "address-present"
+          }
+        ],
+        "sha256": "703c527e9232080b90c364931fc5428b847447a5644aba70f9e1a5a6ddbc443e",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081?asof=2026-04-01&response_format=xml"
+      },
+      {
+        "citations": 2,
+        "date": "2026-06-01",
+        "edition": "342AC0000000081_20260601_507AC0000000066",
+        "law": "342AC0000000081",
+        "results": [
+          {
+            "address": [
+              "30_7",
+              "4",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]"
+            ],
+            "quote": "昭和四十二年法律第八十一号）第三十条の七第四項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[15]/Paragraph[1]/Item[9]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "215M10000008036_20260601_508M60000100053",
+            "source_sha256": "42cb00450ddca7cf3c0fec902c61720eb8de2549c148806208b1c0d2f988176b",
+            "span": [
+              71,
+              94
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "30_7",
+              "4",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[5]/Section[2]/Article[2]/Paragraph[4]"
+            ],
+            "quote": "昭和四十二年法律第八十一号）第三十条の七第四項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[13]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "source_revision": "315M10000100005_20260601_508M60000100053",
+            "source_sha256": "0d3852927a44dc5eb162811be64cc0832c43c16cb4530c7882614554edd333d4",
+            "span": [
+              102,
+              125
+            ],
+            "status": "address-present"
+          }
+        ],
+        "sha256": "e97c158ce8459436f01e8ab01532b8bd0e196186250954bdde348a72341beb4e",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081?asof=2026-06-01&response_format=xml"
+      },
+      {
+        "citations": 5,
+        "date": "2026-04-01",
+        "edition": "425AC0000000027_20260401_508AC0000000012",
+        "law": "425AC0000000027",
+        "results": [
+          {
+            "address": [
+              "2",
+              "16",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[16]"
+            ],
+            "quote": "平成二十五年法律第二十七号）第二条第十六項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[1]/Paragraph[1]/Item[5]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]",
+            "source_revision": "315M10000100005_20260401_507M60000100122",
+            "source_sha256": "0400966fc3d54ea3cb5e8894b3b7d6611525f744630358044d6f07be84408623",
+            "span": [
+              39,
+              60
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "2",
+              "16",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[16]"
+            ],
+            "quote": "平成二十五年法律第二十七号）第二条第十六項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[1]/Paragraph[1]/Item[5]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]",
+            "source_revision": "315M10000100005_20260401_508M60000100049",
+            "source_sha256": "30b06cd438c6031427c1f5faff6bb6556f897db138b45d883ed6377decb18b84",
+            "span": [
+              39,
+              60
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "2",
+              "16",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[16]"
+            ],
+            "quote": "平成二十五年法律第二十七号）第二条第十六項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[1]/Article[1]/Paragraph[1]/Item[5]/Subitem1[1]/Subitem1Sentence[1]/Sentence[1]",
+            "source_revision": "315M10000100005_20260401_508M60000100054",
+            "source_sha256": "755532538d587e443dd9ca4986b4b5c0036021b9ca279dcd061bf31254d35b2d",
+            "span": [
+              39,
+              60
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "2",
+              "7",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[7]"
+            ],
+            "quote": "平成二十五年法律第二十七号）第二条第七項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[13]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322M40000010094_20260401_508M60000010007",
+            "source_sha256": "d5026380aae921ad2d3364caad8aea344a8830f054d605f163d85ecfcea08440",
+            "span": [
+              283,
+              303
+            ],
+            "status": "address-present"
+          },
+          {
+            "address": [
+              "2",
+              "7",
+              ""
+            ],
+            "catalog_match": true,
+            "local_status": "address-present",
+            "paths": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[7]"
+            ],
+            "quote": "平成二十五年法律第二十七号）第二条第七項",
+            "source_path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[13]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]",
+            "source_revision": "322M40000010094_20260401_508M60000010018",
+            "source_sha256": "f978d6f36cad9af4c8aca1c60ef98586f1c11987a3dd034b19e83657a561bb4a",
+            "span": [
+              283,
+              303
+            ],
+            "status": "address-present"
+          }
+        ],
+        "sha256": "70b89d852caea9291886d0ce22420f4d9d60f08e9e384eb52611cb26aae75f69",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000027?asof=2026-04-01&response_format=xml"
+      }
+    ],
+    "sample_seed": null
+  },
+  "distinct_references_with_missing_bodies": 40,
+  "exact_bodies": [
+    {
+      "citation_pairs": 8,
+      "last_failure": {
+        "observation": {
+          "error": "HTTP Error 404: Not Found",
+          "history_sha256": "ba51db98f706ec7892150f4c0a2e30b46207c68a8f12490e105733bd7dd1d90b",
+          "revision": "211AC0000000070_20260401_505AC0000000031",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070_20260401_505AC0000000031?response_format=xml"
+        },
+        "receipt": "evidence/history-source-new-revisions-priority-retry.json"
+      },
+      "revision": "211AC0000000070_20260401_505AC0000000031"
+    },
+    {
+      "citation_pairs": 8,
+      "last_failure": {
+        "observation": {
+          "error": "HTTP Error 404: Not Found",
+          "history_sha256": "ba51db98f706ec7892150f4c0a2e30b46207c68a8f12490e105733bd7dd1d90b",
+          "revision": "211AC0000000070_20260401_506AC0000000047",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070_20260401_506AC0000000047?response_format=xml"
+        },
+        "receipt": "evidence/history-source-new-revisions-second-priority-retry.json"
+      },
+      "revision": "211AC0000000070_20260401_506AC0000000047"
+    },
+    {
+      "citation_pairs": 2,
+      "last_failure": {
+        "observation": {
+          "error": "HTTP Error 404: Not Found",
+          "history_sha256": "ba51db98f706ec7892150f4c0a2e30b46207c68a8f12490e105733bd7dd1d90b",
+          "revision": "211AC0000000070_20260525_506AC0000000052",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/211AC0000000070_20260525_506AC0000000052?response_format=xml"
+        },
+        "receipt": "evidence/history-national-first-unprioritized-retry.json"
+      },
+      "revision": "211AC0000000070_20260525_506AC0000000052"
+    },
+    {
+      "citation_pairs": 1,
+      "last_failure": {
+        "observation": {
+          "error": "HTTP Error 404: Not Found",
+          "history_sha256": "f90a6bf213c6c6b2f925a3fe3a4af51b91aa3131d5a25094b4ca33e2ec1f7077",
+          "revision": "314AC0000000073_20260401_505AC0000000031",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073_20260401_505AC0000000031?response_format=xml"
+        },
+        "receipt": "evidence/history-source-new-revisions-fourth-priority-retry.json"
+      },
+      "revision": "314AC0000000073_20260401_505AC0000000031"
+    },
+    {
+      "citation_pairs": 1,
+      "last_failure": {
+        "observation": {
+          "error": "HTTP Error 404: Not Found",
+          "history_sha256": "f90a6bf213c6c6b2f925a3fe3a4af51b91aa3131d5a25094b4ca33e2ec1f7077",
+          "revision": "314AC0000000073_20260401_506AC0000000047",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/314AC0000000073_20260401_506AC0000000047?response_format=xml"
+        },
+        "receipt": "evidence/history-source-new-revisions-fifth-priority-retry.json"
+      },
+      "revision": "314AC0000000073_20260401_506AC0000000047"
+    },
+    {
+      "citation_pairs": 2,
+      "last_failure": {
+        "observation": {
+          "error": "HTTP Error 404: Not Found",
+          "history_sha256": "f041557c27e6bcfe35827ee29725573e4ae908f792f9109c7b185aca12e12726",
+          "revision": "325AC0000000226_20260101_505AC0000000001",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20260101_505AC0000000001?response_format=xml"
+        },
+        "receipt": "evidence/history-source-new-revisions-fourth-priority-retry.json"
+      },
+      "revision": "325AC0000000226_20260101_505AC0000000001"
+    },
+    {
+      "citation_pairs": 12,
+      "last_failure": {
+        "observation": {
+          "error": "HTTP Error 404: Not Found",
+          "history_sha256": "f041557c27e6bcfe35827ee29725573e4ae908f792f9109c7b185aca12e12726",
+          "revision": "325AC0000000226_20260401_504AC0000000001",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20260401_504AC0000000001?response_format=xml"
+        },
+        "receipt": "evidence/history-priority-retry.json"
+      },
+      "revision": "325AC0000000226_20260401_504AC0000000001"
+    },
+    {
+      "citation_pairs": 12,
+      "last_failure": {
+        "observation": {
+          "error": "HTTP Error 404: Not Found",
+          "history_sha256": "f041557c27e6bcfe35827ee29725573e4ae908f792f9109c7b185aca12e12726",
+          "revision": "325AC0000000226_20260401_506AC0000000004",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20260401_506AC0000000004?response_format=xml"
+        },
+        "receipt": "evidence/history-priority-retry.json"
+      },
+      "revision": "325AC0000000226_20260401_506AC0000000004"
+    },
+    {
+      "citation_pairs": 12,
+      "last_failure": {
+        "observation": {
+          "error": "HTTP Error 404: Not Found",
+          "history_sha256": "f041557c27e6bcfe35827ee29725573e4ae908f792f9109c7b185aca12e12726",
+          "revision": "325AC0000000226_20260401_506AC0000000047",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/325AC0000000226_20260401_506AC0000000047?response_format=xml"
+        },
+        "receipt": "evidence/history-priority-retry.json"
+      },
+      "revision": "325AC0000000226_20260401_506AC0000000047"
+    },
+    {
+      "citation_pairs": 8,
+      "last_failure": {
+        "observation": {
+          "error": "HTTP Error 404: Not Found",
+          "history_sha256": "3e9acffb89f33887206a365dc746e971fc52f226e299c70c16ffdfb8cc7ed268",
+          "revision": "342AC0000000081_20260401_505AC0000000031",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20260401_505AC0000000031?response_format=xml"
+        },
+        "receipt": "evidence/history-source-512-retry.json"
+      },
+      "revision": "342AC0000000081_20260401_505AC0000000031"
+    },
+    {
+      "citation_pairs": 8,
+      "last_failure": {
+        "observation": {
+          "error": "HTTP Error 404: Not Found",
+          "history_sha256": "3e9acffb89f33887206a365dc746e971fc52f226e299c70c16ffdfb8cc7ed268",
+          "revision": "342AC0000000081_20260401_506AC0000000033",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20260401_506AC0000000033?response_format=xml"
+        },
+        "receipt": "evidence/history-source-fifth-priority-retry.json"
+      },
+      "revision": "342AC0000000081_20260401_506AC0000000033"
+    },
+    {
+      "citation_pairs": 8,
+      "last_failure": {
+        "observation": {
+          "error": "HTTP Error 404: Not Found",
+          "history_sha256": "3e9acffb89f33887206a365dc746e971fc52f226e299c70c16ffdfb8cc7ed268",
+          "revision": "342AC0000000081_20260401_506AC0000000047",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20260401_506AC0000000047?response_format=xml"
+        },
+        "receipt": "evidence/history-source-fifth-priority-retry.json"
+      },
+      "revision": "342AC0000000081_20260401_506AC0000000047"
+    },
+    {
+      "citation_pairs": 2,
+      "last_failure": {
+        "observation": {
+          "error": "HTTP Error 404: Not Found",
+          "history_sha256": "3e9acffb89f33887206a365dc746e971fc52f226e299c70c16ffdfb8cc7ed268",
+          "revision": "342AC0000000081_20260601_504AC0000000096",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/342AC0000000081_20260601_504AC0000000096?response_format=xml"
+        },
+        "receipt": "evidence/history-national-first-target-priority-retry.json"
+      },
+      "revision": "342AC0000000081_20260601_504AC0000000096"
+    },
+    {
+      "citation_pairs": 5,
+      "last_failure": {
+        "observation": {
+          "error": "HTTP Error 404: Not Found",
+          "history_sha256": "efc409984c1d7f553995b4b0ac4ae1c7fb8718304c7ca04fab9829977ffdf928",
+          "revision": "425AC0000000027_20260401_506AC0000000047",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000027_20260401_506AC0000000047?response_format=xml"
+        },
+        "receipt": "evidence/history-source-third-priority-retry.json"
+      },
+      "revision": "425AC0000000027_20260401_506AC0000000047"
+    }
+  ],
+  "failure_manifest_sha256": {
+    "evidence/history-national-first-target-priority-retry.json": "813daec941a72a3ff028588d9fd687994b27053f2920e3a8b93fa35f309fc63a",
+    "evidence/history-national-first-unprioritized-retry.json": "6b453fcdf45fca59cf6d27f3976d1b326ad03fe366b6598df64ee401bca38b78",
+    "evidence/history-priority-retry.json": "7708a1beb958823a20ced49461dda5922f7fc51a4105f540951aaf6167d38923",
+    "evidence/history-source-512-retry.json": "311103b1d0a921200c1b1e7712537821d0822519417c6c25db70a9bd85403fdd",
+    "evidence/history-source-fifth-priority-retry.json": "ec4b7969e2e9ba708875a6b36b37fbbc3fd62957bd0069bbec7d3f88c1bbabcc",
+    "evidence/history-source-new-revisions-fifth-priority-retry.json": "ea85bb1e2da586aff455baf7e6d565153d6036dce3eed20e436651ba7945268b",
+    "evidence/history-source-new-revisions-fourth-priority-retry.json": "f505dcc0bfbf6a3124e32c8f2f68a0805c9369ffcbf40d293ad1cdf6392ea1d0",
+    "evidence/history-source-new-revisions-priority-retry.json": "d5d0ab23353980c6a779fca7aa61c12a5b1c092f7ed3c5fe275bc161ea6fbcc8",
+    "evidence/history-source-new-revisions-second-priority-retry.json": "86a2d88df8792cfcce14f69181c2b6ae16dff33f2a7b659487ec5f79b516e25b",
+    "evidence/history-source-new-revisions-third-priority-retry.json": "cccc3767cd294a7604014d336d84a747c4caa602cfa7357d8e5e3a593d25400e",
+    "evidence/history-source-third-priority-retry.json": "31f77757b43e6572d72d89313a1f856a1ba7ef663a825cd20b4b0c426794362b"
+  },
+  "independent_comparison": {
+    "api_bodies": 13,
+    "api_failures": 0,
+    "citation_spans": 40,
+    "target_paths": 40
+  },
+  "legal_applicability": "unverified",
+  "remaining_unavailable_editions": 14,
+  "remaining_unavailable_pairs": 89
+}

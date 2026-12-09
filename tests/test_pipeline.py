@@ -852,10 +852,12 @@ class OfficialCorpusTests(unittest.TestCase):
             verified = audit_history(Path("data"), [manifest])
             self.assertEqual(verified["counts"]["parsed_revisions"], 1)
             self.assertEqual(verified["mismatches"], {})
+            self.assertEqual(audit_history(Path("data"), [manifest], workers=2), verified)
             manifest.write_text(json.dumps([{**entry, "sha256": "0" * 64}]))
             rejected = audit_history(Path("data"), [manifest])
             self.assertEqual(rejected["mismatches"][entry["revision"]],
                              ["raw SHA-256 differs from acquisition manifest"])
+            self.assertEqual(audit_history(Path("data"), [manifest], workers=2), rejected)
 
     def test_civil_transition_binding_rejects_mutations(self):
         binding_path = Path("evidence/civil-transition-model-binding.json")

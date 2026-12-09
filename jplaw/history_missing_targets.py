@@ -37,7 +37,10 @@ def evaluate(root, source, manifests, *, offline=False):
     missing = [{"revision": revision, "citation_pairs": total, "last_failure": failures.get(revision)}
                for revision, total in sorted(counts.items())]
     subset = {"references": selected}
-    alternatives = compare_date_selected(root, subset, None, 0, edition_count="any", offline=offline)
+    edition_count = "any" if any(len(row["targets"]) == 1 for row in selected) else "multiple"
+    alternatives = compare_date_selected(root, subset, None, 0, edition_count=edition_count, offline=offline)
+    if edition_count == "any":
+        alternatives["edition_count"] = edition_count
     coverage = audit_census(alternatives, subset)
     checked = audit(root, alternatives)
     if checked["mismatches"]:

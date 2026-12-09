@@ -7,14 +7,26 @@ import unittest
 
 from jplaw.history_crossrefs import iter_source_witnesses, source_witnesses, target_observations, target_result
 from jplaw.history_candidate_proof import check_files, proof_files
+from jplaw.history_national_exception_index import REPORT as NATIONAL_EXCEPTION_INDEX, build as national_exceptions
 from jplaw.history_retained_proof import retained_files
 from jplaw.history_text import manifest_checksums, read_history_body
 from jplaw.cite import Edition
 from jplaw.retained_case_proof import replay
-from jplaw.source import digest
+from jplaw.source import digest, json_bytes
 
 
 class HistoricalCrossReferenceTests(unittest.TestCase):
+    def test_every_retained_national_exception_has_an_exact_source_review(self):
+        scan = Path("data/history-national-first-retained-target-review/scan.json")
+        if not scan.is_file():
+            self.skipTest("requires the retained chronological cohort replay")
+        raw = scan.read_bytes()
+        result = national_exceptions(raw)
+        self.assertEqual(json_bytes(result), NATIONAL_EXCEPTION_INDEX.read_bytes())
+        self.assertEqual(result["checked_nonpresent_pairs"], 262)
+        self.assertEqual(result["edition_statuses"]["body-unavailable"], 89)
+        self.assertEqual(result["legal_applicability"], "unverified")
+
     def test_targets_distinguish_unavailable_body_and_unavailable_main(self):
         revision = "revision"
         address = ["16", "1", "1"]

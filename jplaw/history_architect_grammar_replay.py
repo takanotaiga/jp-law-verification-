@@ -40,6 +40,15 @@ def compare(root, previous_raw, current_raw):
     if len(changes) != 1:
         raise ValueError("The grammar repair must change only the independently reviewed occurrence")
     (original, revised), = changes
+    changed_fields = {"address", "quote", "span", "targets"}
+    if ({key: value for key, value in original.items() if key not in changed_fields}
+            != {key: value for key, value in revised.items() if key not in changed_fields}):
+        raise ValueError("The corrected citation changed nonlexical context")
+    expected_counts = dict(old["edition_results"])
+    expected_counts["address-absent"] -= 1
+    expected_counts["address-present"] += 1
+    if old["statuses"] != new["statuses"] or expected_counts != new["edition_results"]:
+        raise ValueError("The corrected citation must account for the entire count change")
     lexical = case["historical_case"]["lexical_evidence"]
     proposed = lexical["bounded_proposal"]
     historical = case["historical_case"]["source"]
