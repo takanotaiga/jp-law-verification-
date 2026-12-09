@@ -1,5 +1,6 @@
 import JPVerify.Core
 import JPVerify.CivilTransition
+import JPVerify.CivilExecutionTransition
 import JPVerify.HistoricalCitation
 import JPVerify.HistoricalItem
 import JPVerify.HistoricalAvailability

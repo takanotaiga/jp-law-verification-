@@ -14,6 +14,7 @@ ASOF ?= 2026-12-08
 .PHONY: local-government-archived-text-audit
 .PHONY: legacy-citation-comparison-audit legacy-civil-preservation-audit
 .PHONY: shared-legacy-commencement-audit legacy-stable-article-audit penal-provision-history-audit penal-article-two-history-audit trademark-commencement-history-audit
+.PHONY: civil-execution-deposit-history-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -404,6 +405,16 @@ trademark-commencement-history-audit: legacy-citation-comparison-audit
 		--output evidence/historical-trademark-commencement-stability.json \
 		--lean-output evidence/cases/TrademarkCommencementHistoryCertificates.lean \
 		--proof-manifest evidence/historical-trademark-commencement-certificates.json
+
+civil-execution-deposit-history-audit: legacy-citation-comparison-audit
+	lake build
+	$(PYTHON) -m jplaw.civil_execution_deposit_history --verify \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--captures evidence/legacy-citation-comparison.json \
+		--review research/civil-execution-deposit-history.json \
+		--output evidence/historical-civil-execution-deposit-replay.json \
+		--lean-output evidence/cases/CivilExecutionDepositHistoryCertificates.lean \
+		--proof-manifest evidence/historical-civil-execution-deposit-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes

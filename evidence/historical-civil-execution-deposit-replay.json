@@ -1,0 +1,2390 @@
+{
+  "assumptions": [
+    "older operative amendments reflected in the March archive, subject to the checked visible pending notices",
+    "reviewed NDL catalogue window and covered clause boundaries are complete for the date reconstruction",
+    "Japanese civil calendar dates; no sub-day ordering is inferred",
+    "later 2016 XML used only to corroborate the June 2005 text and the reproduced supplementary extracts",
+    "former-law effect and the choice of a special rule are evidence supplied to the conditional model"
+  ],
+  "catalogue": {
+    "catalogue_search": {
+      "archive": "api/ndl-index/d5ca96a6d6c9f4cc7e574e8e66caf66e02fb3ea03344bf202e8e3b611225e728.json",
+      "sha256": "58f25744e3b03d5db1275f0138e4e8a5f11f3bff6de109aa89eb802e0bba7a21",
+      "url": "https://hourei.ndl.go.jp/law/api/v1/search/detail?fw=%E6%98%AD%E5%92%8C54%E5%B9%B4%E6%B3%95%E5%BE%8B%E7%AC%AC4%E5%8F%B7&fwc=0"
+    },
+    "catalogue_sources": {
+      "detail": {
+        "archive": "api/ndl-index/58b2dea7ad05cae06c3281664c652f19237a0c1c7ad0682f784a7210fcd0afa8.json",
+        "sha256": "30aea6866531943746f5464ca3fc5494ec6588a9181b7ccea19c8b9a4b116094",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000067893"
+      },
+      "history": {
+        "archive": "api/ndl-index/e401905e292199fe1a2b83f98b6e559eaa74064596fabb74abcc4a98d2f56f45.json",
+        "sha256": "1650eeea8c0db73d6c3d26b1de85644f739d7cf6205ed5ede903811341c45073",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000067893"
+      },
+      "links": {
+        "archive": "api/ndl-index/bf6e52bea50f8fbbd01acc01309490ee1fb70ff85c953189270c2241a2400f77.json",
+        "sha256": "97864f6f3ca3b310477d339dac77bbe786a0b0ffc50bbe18fbf0ba7257598c2f",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000067893"
+      }
+    },
+    "events": [
+      {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/57be65fe90441e4d41bf7e9e33e5ee5ebfcfc533324fc99d9e393d8524e6adc3.json",
+            "sha256": "5e2b637af1d8ee2ce71c5303f3207989a534f2d5971ab293be7ad61b09937733",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000092666"
+          },
+          "history": {
+            "archive": "api/ndl-index/211945be3f89b0eb93fefd20f09ca898b171e4d28ce684ca6223692b98e06992.json",
+            "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000092666"
+          },
+          "links": {
+            "archive": "api/ndl-index/47ab584043cbd0faabf1bb966d39eb03141856f6b9b5293b34ded2d7ff919560.json",
+            "sha256": "4cf855df25b41c317a8beee7494a5c0edd299ddc06ebcdbd0498448dbb0af195",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000092666"
+          }
+        },
+        "clause": [
+          "supplement",
+          "条",
+          43
+        ],
+        "direct": {
+          "block_sha256": "320a666e91be10ae44a67b4cfcb6d3beef0c5b3b5eeeb5be03b82df23e455570",
+          "boundary": {
+            "anchor": "DB01678",
+            "paragraph": 2788,
+            "text": "（銀行法の一部改正）"
+          },
+          "opening": {
+            "anchor": "DA01676",
+            "paragraph": 2786,
+            "text": "第四十三条　民事執行法（昭和五十四年法律第四号）の一部を次のように改正する。"
+          },
+          "operands": [
+            {
+              "anchor": "DA01677",
+              "area": "main",
+              "articles": [
+                [
+                  15
+                ]
+              ],
+              "paragraph": 2787,
+              "ranges": []
+            }
+          ],
+          "reviewed_exceptions": [],
+          "scope": {
+            "main": {
+              "articles": [
+                [
+                  15
+                ]
+              ],
+              "ranges": []
+            },
+            "supplement": {
+              "articles": [],
+              "ranges": []
+            }
+          },
+          "table_of_contents": []
+        },
+        "event": {
+          "announcement": "平成14年6月12日法律第65号",
+          "note": "平成14年6月12日号外　法律第65号〔証券決済制度等の改革による証券市場の整備のための関係法律の整備等に関する法律附則四三条による改正〕",
+          "promulgated": "2002-06-12",
+          "related_ndl_id": "0000092666",
+          "relation": "改正"
+        },
+        "number": "平成14年法律第65号",
+        "publication": {
+          "archive": "ndl/house-enactments/d0914e636ed7529f2885b92466b734be770dc4a89dace7c148ebfa9ef062566c.html",
+          "bytes": 494345,
+          "ndl_link": null,
+          "page_title": "証券決済制度等の改革による証券市場の整備のための関係法律の整備等に関する法律",
+          "sha256": "3b77329dfb2d4bdd8b290254596c6f7bd0000c7605930d505d9931cbde9fcacc",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020612065.htm"
+        }
+      },
+      {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/315f5664ae289816b3fd6d2673d0e113632d4a2a3de2b96c47bd59bb1197ce2d.json",
+            "sha256": "df60fdc33993ca7a451859cac08362d43bdc46389febbb77e6e9b444c5c4da17",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000093041"
+          },
+          "history": {
+            "archive": "api/ndl-index/9e6c4e9a6a0f904446162353fa668d1ccb613c04dfc97d7674dafd3e79348024.json",
+            "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000093041"
+          },
+          "links": {
+            "archive": "api/ndl-index/c88862c11295ae18df01d5c8e020fe6da06d2d829165350486959fca65793bf0.json",
+            "sha256": "96f0b4f89f369eff8a0e996beb1d847280b3b21e5b7a261bd185524b4e70b706",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000093041"
+          }
+        },
+        "clause": [
+          "main",
+          "条",
+          26
+        ],
+        "direct": {
+          "block_sha256": "5673b61d7d67e17ff72f26d47884a4349bafef3ae17e321bcd320ca39eb8a1d6",
+          "boundary": {
+            "anchor": "CB00114",
+            "paragraph": 124,
+            "text": "（電子情報処理組織による登記事務処理の円滑化のための措置等に関する法律の一部改正）"
+          },
+          "opening": {
+            "anchor": "CA00112",
+            "paragraph": 122,
+            "text": "第二十六条　民事執行法（昭和五十四年法律第四号）の一部を次のように改正する。"
+          },
+          "operands": [
+            {
+              "anchor": "CA00113",
+              "area": "main",
+              "articles": [
+                [
+                  16
+                ]
+              ],
+              "paragraph": 123,
+              "ranges": []
+            }
+          ],
+          "reviewed_exceptions": [],
+          "scope": {
+            "main": {
+              "articles": [
+                [
+                  16
+                ]
+              ],
+              "ranges": []
+            },
+            "supplement": {
+              "articles": [],
+              "ranges": []
+            }
+          },
+          "table_of_contents": []
+        },
+        "event": {
+          "announcement": "平成14年7月31日法律第100号",
+          "note": "平成14年7月31日号外　法律第100号〔民間事業者による信書の送達に関する法律の施行に伴う関係法律の整備等に関する法律二六条による改正〕",
+          "promulgated": "2002-07-31",
+          "related_ndl_id": "0000093041",
+          "relation": "改正"
+        },
+        "number": "平成14年法律第100号",
+        "publication": {
+          "archive": "ndl/house-enactments/65fbbf6adb1014b00906f6f5b61fa6e67fd1383f7b4dfa5816dfe935a87661d0.html",
+          "bytes": 48777,
+          "ndl_link": null,
+          "page_title": "民間事業者による信書の送達に関する法律の施行に伴う関係法律の整備等に関する法律",
+          "sha256": "0c1979f87b729e01523940eaadc58517e377cfb4ebd4ee266b3e583f4edfb8c3",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15420020731100.htm"
+        }
+      },
+      {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/f570ad2c4c72dd45823481bf6335bed8a5af60d649a618988c5ed2025681cfae.json",
+            "sha256": "cd1b7945229ae62abe60cce5b2a50ac3d8f57cabcf94b05f7e6ea4a9166a2df3",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000095811"
+          },
+          "history": {
+            "archive": "api/ndl-index/09f2ffc694637b4b16cc4823b6a94471a5cff9b51d07130297a12201cffc92a8.json",
+            "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000095811"
+          },
+          "links": {
+            "archive": "api/ndl-index/188558d30e9cb39453894e37bea7b01bd81410ea098880c04b40aec9246ee5da.json",
+            "sha256": "b01c12c19e184cb831312fc7c794a96eda5c5dad140e63431394bd0e7981c1d9",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000095811"
+          }
+        },
+        "clause": [
+          "main",
+          "条",
+          3
+        ],
+        "event": {
+          "announcement": "平成15年8月1日法律第134号",
+          "note": "平成15年8月1日号外　法律第134号〔担保物権及び民事執行制度の改善のための民法等の一部を改正する法律三条による改正〕",
+          "promulgated": "2003-08-01",
+          "related_ndl_id": "0000095811",
+          "relation": "改正"
+        },
+        "number": "平成15年法律第134号",
+        "prebaseline": {
+          "boundary": {
+            "anchor": "DB00332",
+            "paragraph": 339,
+            "text": "（雇用関係の先取特権に関する経過措置）"
+          },
+          "opening": {
+            "anchor": "CA00056",
+            "paragraph": 57,
+            "text": "第三条　民事執行法（昭和五十四年法律第四号）の一部を次のように改正する。"
+          },
+          "schedule": {
+            "exceptions": [],
+            "general": {
+              "earliest": "2003-08-01",
+              "kind": "statutory-deadline",
+              "latest": "2004-08-01"
+            },
+            "marker": {
+              "anchor": "DA00329",
+              "paragraph": 336,
+              "text": "附　則"
+            },
+            "separate_application": null,
+            "source": {
+              "anchor": "DA00331",
+              "paragraph": 338,
+              "text": "第一条　この法律は、公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。"
+            }
+          }
+        },
+        "publication": {
+          "archive": "ndl/house-enactments/375be70dfb31f64eb959425a599645d932009ca0c2845bc4b4a38cb860e32c05.html",
+          "bytes": 92323,
+          "ndl_link": null,
+          "page_title": "担保物権及び民事執行制度の改善のための民法等の一部を改正する法律",
+          "sha256": "7d1a4fabb76f6e639b4f2630fe58c92d855e3e0749ac4f557ae9668ced989789",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030801134.htm"
+        }
+      },
+      {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/d6bd27b4b65448ccef0f65d5033d7f4066c6be663e9f880a510d7e921c202f9b.json",
+            "sha256": "d549ad4b875a47c22f941147b558b168e8ae3cac84d41fe4f891da0daae44aa2",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000095791"
+          },
+          "history": {
+            "archive": "api/ndl-index/de7bce092eaccae692b769030c86956b3ba4fd6121e09ca27808622af483baca.json",
+            "sha256": "1d31ab0c0686bfd1b77222c186d2666ee2fbfa7081cc5f7313d2c8c8b8357460",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000095791"
+          },
+          "links": {
+            "archive": "api/ndl-index/5d3e2503c47472e80af2c470d921b1bc7d72befa3de96fb7ae04b76396093a55.json",
+            "sha256": "74316d6de7a266c83fa3fe7025a2e343211eabfe230fa66ac53fe5798d490afc",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000095791"
+          }
+        },
+        "clause": [
+          "supplement",
+          "条",
+          21
+        ],
+        "direct": {
+          "block_sha256": "5de18e8dbf884709cf4092fe4ea630be7fc0ccba80a088a23674d959c602c604",
+          "boundary": {
+            "anchor": "DB00384",
+            "paragraph": 398,
+            "text": "（組織的な犯罪の処罰及び犯罪収益の規制等に関する法律の一部改正）"
+          },
+          "opening": {
+            "anchor": "DA00380",
+            "paragraph": 394,
+            "text": "第二十一条　民事執行法（昭和五十四年法律第四号）の一部を次のように改正する。"
+          },
+          "operands": [
+            {
+              "anchor": "DA00381",
+              "area": "main",
+              "articles": [
+                [
+                  22
+                ]
+              ],
+              "paragraph": 395,
+              "ranges": []
+            },
+            {
+              "anchor": "DA00383",
+              "area": "main",
+              "articles": [
+                [
+                  33
+                ]
+              ],
+              "paragraph": 397,
+              "ranges": []
+            }
+          ],
+          "reviewed_exceptions": [],
+          "scope": {
+            "main": {
+              "articles": [
+                [
+                  22
+                ],
+                [
+                  33
+                ]
+              ],
+              "ranges": []
+            },
+            "supplement": {
+              "articles": [],
+              "ranges": []
+            }
+          },
+          "table_of_contents": []
+        },
+        "event": {
+          "announcement": "平成15年8月1日法律第138号",
+          "note": "平成15年8月1日号外　法律第138号〔仲裁法附則二一条による改正〕",
+          "promulgated": "2003-08-01",
+          "related_ndl_id": "0000095791",
+          "relation": "改正"
+        },
+        "number": "平成15年法律第138号",
+        "publication": {
+          "archive": "ndl/house-enactments/123fe2e681970073fcc41a47cbc6efe20b18494905941ad6d166b0d43ccf6138.html",
+          "bytes": 67909,
+          "ndl_link": null,
+          "page_title": "仲裁法",
+          "sha256": "45d6e524c6fe67f782a0f207a3de457845b9d79d0d602c3fd198c588bd3ba9f3",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15620030801138.htm"
+        }
+      },
+      {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/16d77cf51e6a136d6abd846f2770eb79f32acf85873e894626aabaf1993ff517.json",
+            "sha256": "6fb7aab38a8782d5a0ef1aca83ce769ee9864bd5f745b682748cafc2da6e3383",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000098193"
+          },
+          "history": {
+            "archive": "api/ndl-index/1e2144751f32c958fca1614988e79a4c0e9aac71254ce4838b8c6fd52b377705.json",
+            "sha256": "7dc53bb544c0d3b778e3234fd3c00ca449ab74d429d4e070f29180b8c24582d4",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000098193"
+          },
+          "links": {
+            "archive": "api/ndl-index/ff8f508da41103099d1d3edeb532bf0f9b6a397444cccae9e17a2d602c767bf1.json",
+            "sha256": "e5b6b8137c54f54959b81b1fc23d527e69d81b19312d1fb13660a9b12866c515",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000098193"
+          }
+        },
+        "clause": [
+          "supplement",
+          "条",
+          4
+        ],
+        "direct": {
+          "block_sha256": "193621b270e3b5fcccd987f595777813133df3b024bb60415af787e092872755",
+          "boundary": {
+            "anchor": "DB00124",
+            "paragraph": 125,
+            "text": "（民事保全法の一部改正）"
+          },
+          "opening": {
+            "anchor": "DA00120",
+            "paragraph": 121,
+            "text": "第四条　民事執行法（昭和五十四年法律第四号）の一部を次のように改正する。"
+          },
+          "operands": [
+            {
+              "anchor": "DA00121",
+              "area": "main",
+              "articles": [
+                [
+                  33
+                ]
+              ],
+              "paragraph": 122,
+              "ranges": []
+            },
+            {
+              "anchor": "DA00122",
+              "area": "main",
+              "articles": [
+                [
+                  39
+                ]
+              ],
+              "paragraph": 123,
+              "ranges": []
+            },
+            {
+              "anchor": "DA00123",
+              "area": "main",
+              "articles": [
+                [
+                  42
+                ],
+                [
+                  174
+                ]
+              ],
+              "paragraph": 124,
+              "ranges": []
+            }
+          ],
+          "reviewed_exceptions": [],
+          "scope": {
+            "main": {
+              "articles": [
+                [
+                  33
+                ],
+                [
+                  39
+                ],
+                [
+                  42
+                ],
+                [
+                  174
+                ]
+              ],
+              "ranges": []
+            },
+            "supplement": {
+              "articles": [],
+              "ranges": []
+            }
+          },
+          "table_of_contents": []
+        },
+        "event": {
+          "announcement": "平成16年5月12日法律第45号",
+          "note": "平成16年5月12日号外　法律第45号〔労働審判法附則四条による改正〕",
+          "promulgated": "2004-05-12",
+          "related_ndl_id": "0000098193",
+          "relation": "改正"
+        },
+        "number": "平成16年法律第45号",
+        "publication": {
+          "archive": "ndl/house-enactments/5fd91500e237b3b3fef537499df6cf44f8a8e8985c0dd23cba6b565385417257.html",
+          "bytes": 26151,
+          "ndl_link": null,
+          "page_title": "労働審判法",
+          "sha256": "bb269332e9374f80cd892bf32d0e50e7735c06f43e186703391d0e2fd4a9e188",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040512045.htm"
+        }
+      },
+      {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/7fbae96e2d9ee5a3ad88dabc2d779e3a9a22a8623e2a9209964a5a34d43463c9.json",
+            "sha256": "178ab6bca643dea0b935906936a694037494036cea3b1afd9fb37492b89298e3",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000098353"
+          },
+          "history": {
+            "archive": "api/ndl-index/acd069a6b794a25ed2ef24cdf8d6a311abc408d90dde317d0b4255c758dad005.json",
+            "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000098353"
+          },
+          "links": {
+            "archive": "api/ndl-index/f58fa827428032805f180b5956e8d9f0c762f7d896f69236254b55b640b84e35.json",
+            "sha256": "b58cd169864a97a68ea8a43e7e19e58c5c2a368db95264cb0adaaa979a1e9df6",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000098353"
+          }
+        },
+        "clause": [
+          "supplement",
+          "条",
+          93
+        ],
+        "direct": {
+          "block_sha256": "875a86f04f60dc368d02f975a16621f03b3a257f381b3c9d0f33893084890452",
+          "boundary": {
+            "anchor": "DB02193",
+            "paragraph": 4094,
+            "text": "（銀行法の一部改正）"
+          },
+          "opening": {
+            "anchor": "DA02191",
+            "paragraph": 4092,
+            "text": "第九十三条　民事執行法（昭和五十四年法律第四号）の一部を次のように改正する。"
+          },
+          "operands": [
+            {
+              "anchor": "DA02192",
+              "area": "main",
+              "articles": [
+                [
+                  15
+                ]
+              ],
+              "paragraph": 4093,
+              "ranges": []
+            }
+          ],
+          "reviewed_exceptions": [],
+          "scope": {
+            "main": {
+              "articles": [
+                [
+                  15
+                ]
+              ],
+              "ranges": []
+            },
+            "supplement": {
+              "articles": [],
+              "ranges": []
+            }
+          },
+          "table_of_contents": []
+        },
+        "event": {
+          "announcement": "平成16年6月9日法律第88号",
+          "note": "平成16年6月9日号外　法律第88号〔株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律附則九三条による改正・註この一部改正規定は、平成一七年七月二六日号外法律八七号二四二条により一部改正された〕",
+          "promulgated": "2004-06-09",
+          "related_ndl_id": "0000098353",
+          "relation": "改正"
+        },
+        "number": "平成16年法律第88号",
+        "publication": {
+          "archive": "ndl/house-enactments/91c9c4fd8f3afa0478dadcd8c5d0f0031613b25f9de572c3816d102018955397.html",
+          "bytes": 747831,
+          "ndl_link": null,
+          "page_title": "株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律",
+          "sha256": "73bb3f637c23362b5f98d4fd8896d65c42d4928b726a639052904ef7341812fe",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040609088.htm"
+        }
+      },
+      {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/fca16825b7b80e17133b378959ecfc4f54bb9d620c0a1186e26ac5d288dc39a9.json",
+            "sha256": "7b142e7c9b05cf9b6f78f606091118bce2daa30b8a34db9848b9a3ba3ee6e525",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000098432"
+          },
+          "history": {
+            "archive": "api/ndl-index/e56f706fda7ae2462d7a746ae87a405213efedb813b6a3b1f075a7b587ab4377.json",
+            "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000098432"
+          },
+          "links": {
+            "archive": "api/ndl-index/5446156988e9b99c5a0c4eff8e7b670b6adc2e60d81d4f883c738dcedace16f5.json",
+            "sha256": "23aa010b66fb612fda4bde2c92c2daa5941097d874f7103776bc8a3c7a5dceae",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000098432"
+          }
+        },
+        "clause": [
+          "main",
+          "条",
+          66
+        ],
+        "direct": {
+          "block_sha256": "57163dc761d9fb2c4eafaf47ab06808069be5935d8bf37079bff257a777c43e4",
+          "boundary": {
+            "anchor": "CB00513",
+            "paragraph": 521,
+            "text": "（株券等の保管及び振替に関する法律の一部改正）"
+          },
+          "opening": {
+            "anchor": "CA00506",
+            "paragraph": 514,
+            "text": "第六十六条　民事執行法（昭和五十四年法律第四号）の一部を次のように改正する。"
+          },
+          "operands": [
+            {
+              "anchor": "CA00507",
+              "area": "main",
+              "articles": [
+                [
+                  48
+                ]
+              ],
+              "paragraph": 515,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00508",
+              "area": "main",
+              "articles": [
+                [
+                  82
+                ]
+              ],
+              "paragraph": 516,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00509",
+              "area": "main",
+              "articles": [
+                [
+                  164
+                ]
+              ],
+              "paragraph": 517,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00511",
+              "area": "main",
+              "articles": [
+                [
+                  181
+                ]
+              ],
+              "paragraph": 519,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00512",
+              "area": "main",
+              "articles": [
+                [
+                  183
+                ]
+              ],
+              "paragraph": 520,
+              "ranges": []
+            }
+          ],
+          "reviewed_exceptions": [],
+          "scope": {
+            "main": {
+              "articles": [
+                [
+                  48
+                ],
+                [
+                  82
+                ],
+                [
+                  164
+                ],
+                [
+                  181
+                ],
+                [
+                  183
+                ]
+              ],
+              "ranges": []
+            },
+            "supplement": {
+              "articles": [],
+              "ranges": []
+            }
+          },
+          "table_of_contents": []
+        },
+        "event": {
+          "announcement": "平成16年6月18日法律第124号",
+          "note": "平成16年6月18日号外　法律第124号〔不動産登記法の施行に伴う関係法律の整備等に関する法律六六条による改正〕",
+          "promulgated": "2004-06-18",
+          "related_ndl_id": "0000098432",
+          "relation": "改正"
+        },
+        "number": "平成16年法律第124号",
+        "publication": {
+          "archive": "ndl/house-enactments/e20c0f51df83f9096ac0dc007634ae95d5c3100c6e1a53f4b3cd1b9566fc0f46.html",
+          "bytes": 110608,
+          "ndl_link": null,
+          "page_title": "不動産登記法の施行に伴う関係法律の整備等に関する法律",
+          "sha256": "3d877bb3e035ab6dc8ecdb0240505ee35e897cf56b3cca544dac8b2b34af9705",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15920040618124.htm"
+        }
+      },
+      {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/5997c395746355fa54af32b9c67eb58b053b1cf206355fd6341819c0aa3615bf.json",
+            "sha256": "7b58b55ced22fef8fc44bf20871f5309bf15563c3e2575d8d8285f3e973361a4",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000099640"
+          },
+          "history": {
+            "archive": "api/ndl-index/c9ce07836b4cf7708c79fb18b315b6c6bef9bed7fe96645b96db64069f86c471.json",
+            "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000099640"
+          },
+          "links": {
+            "archive": "api/ndl-index/51de6dcc6512c326eaedb137ad9f6bb9dd88ee238c233d4f19c7b2babb20e5f1.json",
+            "sha256": "5c517067828c6b819c691df763caebce8ca24b42f46432e4880b25ee79f2a0f0",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000099640"
+          }
+        },
+        "clause": [
+          "supplement",
+          "条",
+          81
+        ],
+        "direct": {
+          "block_sha256": "eab5475246d12776e443430770a571668e8d707958d3b2b7ab185f1f61cfcda8",
+          "boundary": {
+            "anchor": "DB03019",
+            "paragraph": 3020,
+            "text": "（民法及び民法施行法の一部を改正する法律の一部改正）"
+          },
+          "opening": {
+            "anchor": "DA03017",
+            "paragraph": 3018,
+            "text": "第八十一条　民事執行法（昭和五十四年法律第四号）の一部を次のように改正する。"
+          },
+          "operands": [
+            {
+              "anchor": "DA03018",
+              "area": "main",
+              "articles": [
+                [
+                  83
+                ]
+              ],
+              "paragraph": 3019,
+              "ranges": []
+            }
+          ],
+          "reviewed_exceptions": [],
+          "scope": {
+            "main": {
+              "articles": [
+                [
+                  83
+                ]
+              ],
+              "ranges": []
+            },
+            "supplement": {
+              "articles": [],
+              "ranges": []
+            }
+          },
+          "table_of_contents": []
+        },
+        "event": {
+          "announcement": "平成16年12月1日法律第147号",
+          "note": "平成16年12月1日号外　法律第147号〔民法の一部を改正する法律附則八一条による改正〕",
+          "promulgated": "2004-12-01",
+          "related_ndl_id": "0000099640",
+          "relation": "改正"
+        },
+        "number": "平成16年法律第147号",
+        "publication": {
+          "archive": "ndl/house-enactments/10275bf4a14570f3b594cc81b2c7d345157169fb9629ef612b439ea4f1856674.html",
+          "bytes": 468485,
+          "ndl_link": null,
+          "page_title": "民法の一部を改正する法律",
+          "sha256": "fa60e91959c2d90fbee4fec8b1f2188919a1bfe6dc501960bb17a83c54878e58",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041201147.htm"
+        }
+      },
+      {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/a2934b50b05bb54b9197beb63913ac2505baf3dcf43441b1bf3658e4e50c3dad.json",
+            "sha256": "1adf4e3345473f264a2b4ad4ee8f4805a7fadc7294af2907bb9e8128abc815ff",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000099675"
+          },
+          "history": {
+            "archive": "api/ndl-index/04d4bd6e10849004c74c6355fa4fbe9e77b932a003a7b59152272c5efa0e62d8.json",
+            "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000099675"
+          },
+          "links": {
+            "archive": "api/ndl-index/32183f04cd0a57384459c48784ee784ba1700cf10016dee9229d4b8bd76de437.json",
+            "sha256": "0e1013a70292383ffba0beea3a3135e39a9e02df71b1b4cb73cf297808ce0bc5",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000099675"
+          }
+        },
+        "clause": [
+          "main",
+          "条",
+          3
+        ],
+        "direct": {
+          "block_sha256": "a6bd691bedc89d6a8a0022ae81478d968f3c1f18c782728281b28a7f738195b7",
+          "boundary": {
+            "anchor": "DA00324",
+            "paragraph": 376,
+            "text": "附　則"
+          },
+          "heading_operation": [
+            {
+              "anchor": "CA00234",
+              "paragraph": 286,
+              "text": "第二章第二節第四款中第百四十三条の前に次の目名を付する。"
+            },
+            {
+              "anchor": "CA00235",
+              "paragraph": 287,
+              "text": "第一目　債権執行等"
+            }
+          ],
+          "inserted_article_numbers": [
+            [
+              167,
+              2
+            ],
+            [
+              167,
+              3
+            ],
+            [
+              167,
+              4
+            ],
+            [
+              167,
+              5
+            ],
+            [
+              167,
+              6
+            ],
+            [
+              167,
+              7
+            ],
+            [
+              167,
+              8
+            ],
+            [
+              167,
+              9
+            ],
+            [
+              167,
+              10
+            ],
+            [
+              167,
+              11
+            ],
+            [
+              167,
+              12
+            ],
+            [
+              167,
+              13
+            ],
+            [
+              167,
+              14
+            ],
+            [
+              167,
+              15
+            ],
+            [
+              167,
+              16
+            ]
+          ],
+          "insertion_openings": [
+            {
+              "anchor": "CA00240",
+              "paragraph": 292,
+              "text": "第二章第二節第四款中第百六十七条の次に次の一目を加える。"
+            },
+            {
+              "anchor": "CA00309",
+              "paragraph": 361,
+              "text": "第二章第二節に次の一款を加える。"
+            }
+          ],
+          "instruction": {
+            "anchor": "CA00239",
+            "paragraph": 291,
+            "text": "第百五十六条第一項中「金銭債権」の下に「（差押命令により差し押さえられた金銭債権に限る。次項において同じ。）」を加え、同条第二項中「発せられた差押命令」の下に「、差押処分」を加える。"
+          },
+          "opening": {
+            "anchor": "CA00174",
+            "paragraph": 221,
+            "text": "第三条　民事執行法（昭和五十四年法律第四号）の一部を次のように改正する。"
+          },
+          "operands": [
+            {
+              "anchor": "CA00178",
+              "area": "main",
+              "articles": [
+                [
+                  6
+                ]
+              ],
+              "paragraph": 230,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00179",
+              "area": "main",
+              "articles": [
+                [
+                  14
+                ]
+              ],
+              "paragraph": 231,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00182",
+              "area": "main",
+              "articles": [
+                [
+                  18
+                ]
+              ],
+              "paragraph": 234,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00183",
+              "area": "main",
+              "articles": [
+                [
+                  33
+                ]
+              ],
+              "paragraph": 235,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00184",
+              "area": "main",
+              "articles": [
+                [
+                  42
+                ]
+              ],
+              "paragraph": 236,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00185",
+              "area": "main",
+              "articles": [
+                [
+                  47
+                ]
+              ],
+              "paragraph": 237,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00188",
+              "area": "main",
+              "articles": [
+                [
+                  49
+                ]
+              ],
+              "paragraph": 240,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00191",
+              "area": "main",
+              "articles": [
+                [
+                  58
+                ]
+              ],
+              "paragraph": 243,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00193",
+              "area": "main",
+              "articles": [
+                [
+                  59
+                ]
+              ],
+              "paragraph": 245,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00194",
+              "area": "main",
+              "articles": [
+                [
+                  60
+                ]
+              ],
+              "paragraph": 246,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00196",
+              "area": "main",
+              "articles": [
+                [
+                  61
+                ]
+              ],
+              "paragraph": 248,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00197",
+              "area": "main",
+              "articles": [
+                [
+                  62
+                ]
+              ],
+              "paragraph": 249,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00200",
+              "area": "main",
+              "articles": [
+                [
+                  63
+                ]
+              ],
+              "paragraph": 252,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00204",
+              "area": "main",
+              "articles": [
+                [
+                  63
+                ]
+              ],
+              "paragraph": 256,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00205",
+              "area": "main",
+              "articles": [
+                [
+                  64
+                ]
+              ],
+              "paragraph": 257,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00207",
+              "area": "main",
+              "articles": [
+                [
+                  64
+                ]
+              ],
+              "paragraph": 259,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00210",
+              "area": "main",
+              "articles": [
+                [
+                  64,
+                  2
+                ]
+              ],
+              "paragraph": 262,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00211",
+              "area": "main",
+              "articles": [
+                [
+                  67
+                ]
+              ],
+              "paragraph": 263,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00212",
+              "area": "main",
+              "articles": [
+                [
+                  68,
+                  2
+                ]
+              ],
+              "paragraph": 264,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00213",
+              "area": "main",
+              "articles": [
+                [
+                  68,
+                  3
+                ]
+              ],
+              "paragraph": 265,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00214",
+              "area": "main",
+              "articles": [
+                [
+                  71
+                ]
+              ],
+              "paragraph": 266,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00215",
+              "area": "main",
+              "articles": [
+                [
+                  76
+                ]
+              ],
+              "paragraph": 267,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00216",
+              "area": "main",
+              "articles": [
+                [
+                  78
+                ]
+              ],
+              "paragraph": 268,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00220",
+              "area": "main",
+              "articles": [
+                [
+                  85
+                ]
+              ],
+              "paragraph": 272,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00222",
+              "area": "main",
+              "articles": [
+                [
+                  85
+                ]
+              ],
+              "paragraph": 274,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00224",
+              "area": "main",
+              "articles": [
+                [
+                  85
+                ]
+              ],
+              "paragraph": 276,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00226",
+              "area": "main",
+              "articles": [
+                [
+                  85
+                ]
+              ],
+              "paragraph": 278,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00228",
+              "area": "main",
+              "articles": [
+                [
+                  86
+                ]
+              ],
+              "paragraph": 280,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00229",
+              "area": "main",
+              "articles": [
+                [
+                  87
+                ]
+              ],
+              "paragraph": 281,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00230",
+              "area": "main",
+              "articles": [
+                [
+                  93,
+                  3
+                ]
+              ],
+              "paragraph": 282,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00231",
+              "area": "main",
+              "articles": [
+                [
+                  93,
+                  4
+                ]
+              ],
+              "paragraph": 283,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00232",
+              "area": "main",
+              "articles": [
+                [
+                  111
+                ]
+              ],
+              "paragraph": 284,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00233",
+              "area": "main",
+              "articles": [
+                [
+                  129
+                ]
+              ],
+              "paragraph": 285,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00236",
+              "area": "main",
+              "articles": [
+                [
+                  143
+                ]
+              ],
+              "paragraph": 288,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00237",
+              "area": "main",
+              "articles": [
+                [
+                  144
+                ]
+              ],
+              "paragraph": 289,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00238",
+              "area": "main",
+              "articles": [
+                [
+                  145
+                ]
+              ],
+              "paragraph": 290,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00320",
+              "area": "main",
+              "articles": [
+                [
+                  173
+                ]
+              ],
+              "paragraph": 372,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00321",
+              "area": "main",
+              "articles": [
+                [
+                  193
+                ]
+              ],
+              "paragraph": 373,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00322",
+              "area": "main",
+              "articles": [
+                [
+                  205
+                ]
+              ],
+              "paragraph": 374,
+              "ranges": []
+            },
+            {
+              "anchor": "CA00323",
+              "area": "main",
+              "articles": [
+                [
+                  207
+                ]
+              ],
+              "paragraph": 375,
+              "ranges": []
+            }
+          ],
+          "reviewed_exceptions": [],
+          "scope": {
+            "main": {
+              "articles": [
+                [
+                  6
+                ],
+                [
+                  14
+                ],
+                [
+                  18
+                ],
+                [
+                  33
+                ],
+                [
+                  42
+                ],
+                [
+                  47
+                ],
+                [
+                  49
+                ],
+                [
+                  58
+                ],
+                [
+                  59
+                ],
+                [
+                  60
+                ],
+                [
+                  61
+                ],
+                [
+                  62
+                ],
+                [
+                  63
+                ],
+                [
+                  64
+                ],
+                [
+                  64,
+                  2
+                ],
+                [
+                  67
+                ],
+                [
+                  68,
+                  2
+                ],
+                [
+                  68,
+                  3
+                ],
+                [
+                  71
+                ],
+                [
+                  76
+                ],
+                [
+                  78
+                ],
+                [
+                  85
+                ],
+                [
+                  86
+                ],
+                [
+                  87
+                ],
+                [
+                  93,
+                  3
+                ],
+                [
+                  93,
+                  4
+                ],
+                [
+                  111
+                ],
+                [
+                  129
+                ],
+                [
+                  143
+                ],
+                [
+                  144
+                ],
+                [
+                  145
+                ],
+                [
+                  173
+                ],
+                [
+                  193
+                ],
+                [
+                  205
+                ],
+                [
+                  207
+                ]
+              ],
+              "ranges": []
+            },
+            "supplement": {
+              "articles": [],
+              "ranges": []
+            }
+          },
+          "small_claims_reference": {
+            "anchor": "CA00308",
+            "paragraph": 360,
+            "text": "第百六十七条の十四　第百四十六条から第百五十二条まで、第百五十五条から第百五十八条まで、第百六十四条第五項及び第六項並びに第百六十五条（第三号及び第四号を除く。）の規定は、少額訴訟債権執行について準用する。この場合において、第百四十六条、第百五十五条第三項及び第百五十六条第三項中「執行裁判所」とあるのは「裁判所書記官」と、第百四十六条第一項中「差押命令を発する」とあるのは「差押処分をする」と、第百四十七条第一項、第百四十八条第二項、第百五十条及び第百五十五条第一項中「差押命令」とあるのは「差押処分」と、第百四十七条第一項及び第百四十八条第一項中「差押えに係る債権」とあるのは「差押えに係る金銭債権」と、第百四十九条中「差押命令が発せられたとき」とあるのは「差押処分がされたとき」と、第百六十四条第五項中「差押命令の取消決定」とあるのは「差押処分の取消決定若しくは差押処分を取り消す旨の裁判所書記官の処分」と、第百六十五条（見出しを含む。）中「配当等」とあるのは「弁済金の交付」と読み替えるものとする。"
+          },
+          "table_of_contents": [
+            {
+              "anchor": "CA00175",
+              "paragraph": 222,
+              "text": "目次中「第四款　債権及びその他の財産権に対する強制執行（第百四十三条―第百六十七条）」を"
+            },
+            {
+              "anchor": null,
+              "paragraph": 223,
+              "text": "「"
+            },
+            {
+              "anchor": null,
+              "paragraph": 224,
+              "text": "第四款　債権及びその他の財産権に対する強制執行"
+            },
+            {
+              "anchor": null,
+              "paragraph": 225,
+              "text": "第一目　債権執行等（第百四十三条―第百六十七条）"
+            },
+            {
+              "anchor": null,
+              "paragraph": 226,
+              "text": "第二目　少額訴訟債権執行（第百六十七条の二―第百六十七条の十四）"
+            },
+            {
+              "anchor": null,
+              "paragraph": 227,
+              "text": "第五款　扶養義務等に係る金銭債権についての強制執行の特例（第百六十七条の十五・第百六十七条の十六）"
+            },
+            {
+              "anchor": null,
+              "paragraph": 228,
+              "text": "」"
+            },
+            {
+              "anchor": "CA00177",
+              "paragraph": 229,
+              "text": "に改める。"
+            }
+          ]
+        },
+        "event": {
+          "announcement": "平成16年12月3日法律第152号",
+          "note": "平成16年12月3日号外　法律第152号〔民事関係手続の改善のための民事訴訟法等の一部を改正する法律三条による改正〕",
+          "promulgated": "2004-12-03",
+          "related_ndl_id": "0000099675",
+          "relation": "改正"
+        },
+        "number": "平成16年法律第152号",
+        "publication": {
+          "archive": "ndl/house-enactments/be3498c0dc5ec08f6a094d65d8a8d0b825e2c57d04e8c6f99662443d0fe55d87.html",
+          "bytes": 105000,
+          "ndl_link": null,
+          "page_title": "民事関係手続の改善のための民事訴訟法等の一部を改正する法律",
+          "sha256": "bfd057e78757f8b748982438b4e4187153a37f8baa897eb146eeda6805e5f9a6",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041203152.htm"
+        }
+      },
+      {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/af9078428d8c048fc93d2744916249b334eec580809554386b5f935424f24933.json",
+            "sha256": "988b173a7206fa19f15be014aee8e63cfab47ce7936ac4b1c7be285ae68cf6a6",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000099657"
+          },
+          "history": {
+            "archive": "api/ndl-index/da2fb77c62a6fc7d3df1e3eb85212740bd33d91135122c21ea3fb1aa6a0a776c.json",
+            "sha256": "dc5f6221ee07d460a29836ff3ffcb716108df9b2dd087b4cf41b90f7bca5a33c",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000099657"
+          },
+          "links": {
+            "archive": "api/ndl-index/3675922998ae42ac14c3cb5fdeff3cefec8c48021395311828580707b72dec34.json",
+            "sha256": "d6f11062212fe5c1f601f00aa248dc9d4a0188776031667ba5c19f4d8da1b8dd",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000099657"
+          }
+        },
+        "clause": [
+          "supplement",
+          "条",
+          72
+        ],
+        "direct": {
+          "block_sha256": "22bc01894d6bebcbb2d2ab653acf02276defebff341da9b582b8e28275d723c3",
+          "boundary": {
+            "anchor": "DB01289",
+            "paragraph": 1508,
+            "text": "（農住組合法の一部改正）"
+          },
+          "opening": {
+            "anchor": "DA01287",
+            "paragraph": 1506,
+            "text": "第七十二条　民事執行法（昭和五十四年法律第四号）の一部を次のように改正する。"
+          },
+          "operands": [
+            {
+              "anchor": "DA01288",
+              "area": "main",
+              "articles": [
+                [
+                  94
+                ]
+              ],
+              "paragraph": 1507,
+              "ranges": []
+            }
+          ],
+          "reviewed_exceptions": [],
+          "scope": {
+            "main": {
+              "articles": [
+                [
+                  94
+                ]
+              ],
+              "ranges": []
+            },
+            "supplement": {
+              "articles": [],
+              "ranges": []
+            }
+          },
+          "table_of_contents": []
+        },
+        "event": {
+          "announcement": "平成16年12月3日法律第154号",
+          "note": "平成16年12月3日号外　法律第154号〔信託業法附則七二条による改正〕",
+          "promulgated": "2004-12-03",
+          "related_ndl_id": "0000099657",
+          "relation": "改正"
+        },
+        "number": "平成16年法律第154号",
+        "publication": {
+          "archive": "ndl/house-enactments/dc8eeb54d0d073737c58060675c72c32e4147b1fa5ac95e830f455e81d6bf26e.html",
+          "bytes": 318276,
+          "ndl_link": null,
+          "page_title": "信託業法",
+          "sha256": "cf677404edeef7c6267b6778595c08bc0509df4a15d5823aaffc199609228c3a",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041203154.htm"
+        }
+      },
+      {
+        "catalogue": {
+          "detail": {
+            "archive": "api/ndl-index/81f79f245f8aa912a183e8e6e3951d7930f2a125e8f421f822c2faf4cdc0f0ed.json",
+            "sha256": "8583c59d6220ac43484ce809cacfb8a39339afdbecf0a16e592f50b32f3428c1",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000099722"
+          },
+          "history": {
+            "archive": "api/ndl-index/f4b676db14d9215cf471a5cb029a91a2573a35b1b83bb7ffa0a7f079ee12dd16.json",
+            "sha256": "401ea2e3465e227d9c3b17a9160101203743ab4d46b6b3b74aff1c6f55262aa7",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000099722"
+          },
+          "links": {
+            "archive": "api/ndl-index/3b2580e453fed9ddc384a796a9d492f66f32f270e770c53ceaa6eedcc8714c17.json",
+            "sha256": "fc8927dd9f6839502382374dc845729d4ed80c741e4168fa67ce111574b7338e",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000099722"
+          }
+        },
+        "clause": [
+          "supplement",
+          "条",
+          4
+        ],
+        "event": {
+          "announcement": "平成16年12月10日法律第165号",
+          "note": "平成16年12月10日号外　法律第165号〔日本郵政公社による証券投資信託の受益証券の募集の取扱い等のための日本郵政公社の業務の特例等に関する法律附則四条による改正〕",
+          "promulgated": "2004-12-10",
+          "related_ndl_id": "0000099722",
+          "relation": "改正附則への改正"
+        },
+        "indirect": {
+          "boundary": {
+            "anchor": "DB00057",
+            "paragraph": 99,
+            "text": "（証券取引法等の一部を改正する法律の一部改正）"
+          },
+          "insertion_after": 133,
+          "renumbering": [
+            [
+              136,
+              137
+            ],
+            [
+              135,
+              136
+            ],
+            [
+              134,
+              135
+            ]
+          ],
+          "schedule": [
+            {
+              "anchor": "DA00046",
+              "paragraph": 88,
+              "text": "第一条　この法律は、公布の日から起算して六月を超えない範囲内において政令で定める日から施行する。ただし、附則第四条及び第五条の規定は、公布の日から施行する。"
+            }
+          ],
+          "schedule_boundary": {
+            "anchor": "DB00047",
+            "paragraph": 89,
+            "text": "（罰則に関する経過措置）"
+          },
+          "source": [
+            {
+              "anchor": "DA00052",
+              "paragraph": 94,
+              "text": "第四条　株式等の取引に係る決済の合理化を図るための社債等の振替に関する法律等の一部を改正する法律（平成十六年法律第八十八号）の一部を次のように改正する。"
+            },
+            {
+              "anchor": "DA00053",
+              "paragraph": 95,
+              "text": "附則第百三十六条を附則第百三十七条とし、附則第百三十五条を附則第百三十六条とし、附則第百三十四条を附則第百三十五条とし、附則第百三十三条の次に次の一条を加える。"
+            },
+            {
+              "anchor": "DA00054",
+              "paragraph": 96,
+              "text": "（日本郵政公社による証券投資信託の受益証券の募集の取扱い等のための日本郵政公社の業務の特例等に関する法律の一部改正）"
+            },
+            {
+              "anchor": "DA00055",
+              "paragraph": 97,
+              "text": "第百三十四条　日本郵政公社による証券投資信託の受益証券の募集の取扱い等のための日本郵政公社の業務の特例等に関する法律（平成十六年法律第百六十五号）の一部を次のように改正する。"
+            },
+            {
+              "anchor": "DA00056",
+              "paragraph": 98,
+              "text": "第二条第四項第三号及び第十二条第一項第二号ロ中「社債等の振替に関する法律」を「社債、株式等の振替に関する法律」に改める。"
+            }
+          ],
+          "unaffected_intermediary_clause": 93
+        },
+        "number": "平成16年法律第165号",
+        "publication": {
+          "archive": "ndl/house-enactments/df825c6e1a6125af05f64f5b3761babb26ed6c4c862ed4f5eb448ecaad1f8461.html",
+          "bytes": 24534,
+          "ndl_link": null,
+          "page_title": "日本郵政公社による証券投資信託の受益証券の募集の取扱い等のための日本郵政公社の業務の特例等に関する法律",
+          "sha256": "c4693a49c1adbb937a70c74d124ff1a6dade4c2d9aace62d2c7fdf684573eb20",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16120041210165.htm"
+        }
+      }
+    ],
+    "from": "2002-01-01",
+    "through": "2005-06-16"
+  },
+  "changes": [
+    {
+      "article": 156,
+      "before": {
+        "anchors": [
+          "1000000000000000000000000000000000000000000000015600000000001000000000000000000"
+        ],
+        "children": [],
+        "class": "item",
+        "label": "第百五十六条",
+        "text": "第三債務者は、差押えに係る金銭債権の全額に相当する金銭を債務の履行地の供託所に供託することができる。"
+      },
+      "comparison": {
+        "number": 1,
+        "sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "第三債務者は、差押えに係る金銭債権（差押命令により差し押さえられた金銭債権に限る。次項において同じ。）の全額に相当する金銭を債務の履行地の供託所に供託することができる。"
+          }
+        ],
+        "text": "第三債務者は、差押えに係る金銭債権（差押命令により差し押さえられた金銭債権に限る。次項において同じ。）の全額に相当する金銭を債務の履行地の供託所に供託することができる。"
+      },
+      "edits": [
+        {
+          "left": "第三債務者は、差押えに係る",
+          "new": "金銭債権（差押命令により差し押さえられた金銭債権に限る。次項において同じ。）",
+          "old": "金銭債権",
+          "right": "の全額に相当する金銭を債務の履行地の供託所に供託することができる。"
+        }
+      ],
+      "later": {
+        "anchors": [
+          "1000000000000000000000000000000000000000000000015600000000001000000000000000000"
+        ],
+        "children": [],
+        "class": "item",
+        "label": "第百五十六条",
+        "text": "第三債務者は、差押えに係る金銭債権（差押命令により差し押さえられた金銭債権に限る。次項において同じ。）の全額に相当する金銭を債務の履行地の供託所に供託することができる。"
+      },
+      "paragraph": 1,
+      "reconstructed": "第三債務者は、差押えに係る金銭債権（差押命令により差し押さえられた金銭債権に限る。次項において同じ。）の全額に相当する金銭を債務の履行地の供託所に供託することができる。",
+      "stale": {
+        "anchors": [
+          "1000000000000000000000000000000000000000000000015600000000001000000000000000000"
+        ],
+        "children": [],
+        "class": "item",
+        "label": "第百五十六条",
+        "text": "第三債務者は、差押えに係る金銭債権の全額に相当する金銭を債務の履行地の供託所に供託することができる。"
+      }
+    },
+    {
+      "article": 156,
+      "before": {
+        "anchors": [
+          "1000000000000000000000000000000000000000000000015600000000002000000000000000000"
+        ],
+        "children": [],
+        "class": "item",
+        "label": "２",
+        "text": "第三債務者は、次条第一項に規定する訴えの訴状の送達を受ける時までに、差押えに係る金銭債権のうち差し押さえられていない部分を超えて発せられた差押命令又は仮差押命令の送達を受けたときはその債権の全額に相当する金銭を、配当要求があつた旨を記載した文書の送達を受けたときは差し押さえられた部分に相当する金銭を債務の履行地の供託所に供託しなければならない。"
+      },
+      "comparison": {
+        "number": 2,
+        "sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[2]/Subsection[4]/Division[1]/Article[15]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+            "text": "第三債務者は、次条第一項に規定する訴えの訴状の送達を受ける時までに、差押えに係る金銭債権のうち差し押さえられていない部分を超えて発せられた差押命令、差押処分又は仮差押命令の送達を受けたときはその債権の全額に相当する金銭を、配当要求があつた旨を記載した文書の送達を受けたときは差し押さえられた部分に相当する金銭を債務の履行地の供託所に供託しなければならない。"
+          }
+        ],
+        "text": "第三債務者は、次条第一項に規定する訴えの訴状の送達を受ける時までに、差押えに係る金銭債権のうち差し押さえられていない部分を超えて発せられた差押命令、差押処分又は仮差押命令の送達を受けたときはその債権の全額に相当する金銭を、配当要求があつた旨を記載した文書の送達を受けたときは差し押さえられた部分に相当する金銭を債務の履行地の供託所に供託しなければならない。"
+      },
+      "edits": [
+        {
+          "left": "第三債務者は、次条第一項に規定する訴えの訴状の送達を受ける時までに、差押えに係る金銭債権のうち差し押さえられていない部分を超えて",
+          "new": "発せられた差押命令、差押処分",
+          "old": "発せられた差押命令",
+          "right": "又は仮差押命令の送達を受けたときはその債権の全額に相当する金銭を、配当要求があつた旨を記載した文書の送達を受けたときは差し押さえられた部分に相当する金銭を債務の履行地の供託所に供託しなければならない。"
+        }
+      ],
+      "later": {
+        "anchors": [
+          "1000000000000000000000000000000000000000000000015600000000002000000000000000000"
+        ],
+        "children": [],
+        "class": "item",
+        "label": "２",
+        "text": "第三債務者は、次条第一項に規定する訴えの訴状の送達を受ける時までに、差押えに係る金銭債権のうち差し押さえられていない部分を超えて発せられた差押命令、差押処分又は仮差押命令の送達を受けたときはその債権の全額に相当する金銭を、配当要求があつた旨を記載した文書の送達を受けたときは差し押さえられた部分に相当する金銭を債務の履行地の供託所に供託しなければならない。"
+      },
+      "paragraph": 2,
+      "reconstructed": "第三債務者は、次条第一項に規定する訴えの訴状の送達を受ける時までに、差押えに係る金銭債権のうち差し押さえられていない部分を超えて発せられた差押命令、差押処分又は仮差押命令の送達を受けたときはその債権の全額に相当する金銭を、配当要求があつた旨を記載した文書の送達を受けたときは差し押さえられた部分に相当する金銭を債務の履行地の供託所に供託しなければならない。",
+      "stale": {
+        "anchors": [
+          "1000000000000000000000000000000000000000000000015600000000002000000000000000000"
+        ],
+        "children": [],
+        "class": "item",
+        "label": "２",
+        "text": "第三債務者は、次条第一項に規定する訴えの訴状の送達を受ける時までに、差押えに係る金銭債権のうち差し押さえられていない部分を超えて発せられた差押命令又は仮差押命令の送達を受けたときはその債権の全額に相当する金銭を、配当要求があつた旨を記載した文書の送達を受けたときは差し押さえられた部分に相当する金銭を債務の履行地の供託所に供託しなければならない。"
+      }
+    }
+  ],
+  "citation": {
+    "address": [
+      "156",
+      "1",
+      ""
+    ],
+    "asof": "2005-04-01",
+    "law_candidates": [
+      "354AC0000000004"
+    ],
+    "legal_applicability": "unverified",
+    "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+    "quote": "昭和五十四年法律第四号）第百五十六条第一項",
+    "revision": "126IO0000000261_20050401_416CO0000000419",
+    "source_sha256": "d5334a1879d566aed020eb18c3a1f1c114d04dc94c47215b64af30f6ab1bbf81",
+    "span": [
+      6,
+      27
+    ],
+    "status": "edition-unavailable",
+    "targets": []
+  },
+  "citation_audit": {
+    "revisions": 1,
+    "spans": 1
+  },
+  "commencement": {
+    "date": "2005-04-01",
+    "path": "/Law[1]/LawBody[1]/SupplProvision[7]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+    "setting_order": {
+      "catalogue": {
+        "detail": {
+          "archive": "api/ndl-index/30274bb6c6b78d455f58500b05181311f99402c0c009d077ee65142cfd2b0a51.json",
+          "sha256": "e3e729633563c17a897df79652f231bd506aee0eebcdfc1b3ce5bba9f6d66ff0",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000100002"
+        },
+        "history": {
+          "archive": "api/ndl-index/40795395e6cdc25e808aedd03299fad9399c40cd4ae68fb092638e0fb1f7d70c.json",
+          "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000100002"
+        },
+        "links": {
+          "archive": "api/ndl-index/be16b0d054cdbce60669ce22c605011c2de608650b9c01ff7988d8056b543a78.json",
+          "sha256": "373a557a06d4f3e58df5512baa8a8bc7820227d0514ed891b7e6c3fc6ded129a",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000100002"
+        }
+      },
+      "ndl_id": "0000100002",
+      "number": "平成16年政令第418号",
+      "search": {
+        "archive": "api/ndl-index/d16504c187f91f2a8c12be8ddd7f5c2f336d278fdb65fec9cd142dfc411afa39.json",
+        "sha256": "958e726664d5e4f0e0fcec86889b3792b959b2f0ac295af0248ff4bb0efb0713",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/search/detail?fw=%E5%B9%B3%E6%88%9016%E5%B9%B4%E6%94%BF%E4%BB%A4%E7%AC%AC418%E5%8F%B7&fwc=0"
+      },
+      "title": "民事関係手続の改善のための民事訴訟法等の一部を改正する法律の施行期日を定める政令"
+    },
+    "source_revision": {
+      "amendment": "平成十六年政令第四百十九号",
+      "archive": "api/historical-text/126IO0000000261_20050401_416CO0000000419.xml",
+      "date": "2005-04-01",
+      "law_number": "明治二十六年勅令第二百六十一号",
+      "revision": "126IO0000000261_20050401_416CO0000000419",
+      "sha256": "d5334a1879d566aed020eb18c3a1f1c114d04dc94c47215b64af30f6ab1bbf81",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/126IO0000000261_20050401_416CO0000000419?response_format=xml"
+    },
+    "text": "この政令は、民事関係手続の改善のための民事訴訟法等の一部を改正する法律（以下「改正法」という。）の施行の日（平成十七年四月一日）から施行する。"
+  },
+  "comparison": {
+    "amendment": "平成二十五年法律第九十六号",
+    "archive": "api/historical-text/354AC0000000004_20161001_425AC0000000096.xml",
+    "date": "2016-10-01",
+    "law_number": "昭和五十四年法律第四号",
+    "revision": "354AC0000000004_20161001_425AC0000000096",
+    "sha256": "eaf6d693915e04004cf7256c5a6e59a776dce2864c2a962a72c0a50cf4860cae",
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/354AC0000000004_20161001_425AC0000000096?response_format=xml"
+  },
+  "display_discrepancy": {
+    "change_day": "2005-04-01",
+    "day": "2005-04-10",
+    "paragraphs": [
+      1,
+      2
+    ]
+  },
+  "displays": {
+    "after": {
+      "day": "2005-04-10",
+      "latest_amendment": "平成一六年一二月三日法律第一五四号",
+      "paragraphs": [
+        {
+          "anchors": [
+            "1000000000000000000000000000000000000000000000015600000000001000000000000000000"
+          ],
+          "children": [],
+          "class": "item",
+          "label": "第百五十六条",
+          "text": "第三債務者は、差押えに係る金銭債権の全額に相当する金銭を債務の履行地の供託所に供託することができる。"
+        },
+        {
+          "anchors": [
+            "1000000000000000000000000000000000000000000000015600000000002000000000000000000"
+          ],
+          "children": [],
+          "class": "item",
+          "label": "２",
+          "text": "第三債務者は、次条第一項に規定する訴えの訴状の送達を受ける時までに、差押えに係る金銭債権のうち差し押さえられていない部分を超えて発せられた差押命令又は仮差押命令の送達を受けたときはその債権の全額に相当する金銭を、配当要求があつた旨を記載した文書の送達を受けたときは差し押さえられた部分に相当する金銭を債務の履行地の供託所に供託しなければならない。"
+        }
+      ],
+      "printed_uncommenced": [
+        {
+          "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%8e%6c%96%40%8e%6c&H_NO=%95%bd%90%ac%8f%5c%98%5a%94%4e%8c%dc%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%8e%6c%8f%5c%8c%dc%8d%86&H_PATH=/miseko/S54HO004/H16HO045.html",
+          "law_number": "平成16年法律第45号",
+          "printed": "平成十六年五月十二日法律第四十五号"
+        },
+        {
+          "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%8e%6c%96%40%8e%6c&H_NO=%95%bd%90%ac%8f%5c%98%5a%94%4e%98%5a%8c%8e%8b%e3%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%94%aa%8d%86&H_PATH=/miseko/S54HO004/H16HO088.html",
+          "law_number": "平成16年法律第88号",
+          "printed": "平成十六年六月九日法律第八十八号"
+        },
+        {
+          "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%8e%6c%96%40%8e%6c&H_NO=%95%bd%90%ac%8f%5c%98%5a%94%4e%98%5a%8c%8e%8f%5c%94%aa%93%fa%96%40%97%a5%91%e6%95%53%93%f1%8f%5c%8e%6c%8d%86&H_PATH=/miseko/S54HO004/H16HO124.html",
+          "law_number": "平成16年法律第124号",
+          "printed": "平成十六年六月十八日法律第百二十四号"
+        },
+        {
+          "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%8e%6c%96%40%8e%6c&H_NO=%95%bd%90%ac%8f%5c%98%5a%94%4e%8f%5c%93%f1%8c%8e%88%ea%93%fa%96%40%97%a5%91%e6%95%53%8e%6c%8f%5c%8e%b5%8d%86&H_PATH=/miseko/S54HO004/H16HO147.html",
+          "law_number": "平成16年法律第147号",
+          "printed": "平成十六年十二月一日法律第百四十七号"
+        },
+        {
+          "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%8e%6c%96%40%8e%6c&H_NO=%95%bd%90%ac%8f%5c%98%5a%94%4e%8f%5c%93%f1%8c%8e%8e%4f%93%fa%96%40%97%a5%91%e6%95%53%8c%dc%8f%5c%93%f1%8d%86&H_PATH=/miseko/S54HO004/H16HO152.html",
+          "law_number": "平成16年法律第152号",
+          "printed": "平成十六年十二月三日法律第百五十二号"
+        }
+      ],
+      "source": {
+        "archive": "api/legacy-egov/6260a66e49705af07e4569215c7dd56625c6c0f9a02f1d44741937d3d8732071.html",
+        "bytes": 295017,
+        "captured_utc": "2005-04-10T06:16:02+00:00",
+        "cdx_archive": "api/legacy-egov/eadf801e7ee1ffc389f8d5324c680e4ad981f54d18aae7e6b1e7d531943bcb47.json",
+        "cdx_record": {
+          "digest": "F4O3EB3I23CNQJ5F6ICT5ZLLYJ7L4DFT",
+          "length": "46132",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S54/S54HO004.html",
+          "statuscode": "200",
+          "timestamp": "20050410061602",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s54/s54ho004.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS54%2FS54HO004.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20040331&to=20060402",
+        "sha256": "6260a66e49705af07e4569215c7dd56625c6c0f9a02f1d44741937d3d8732071",
+        "timestamp": "20050410061602",
+        "url": "https://web.archive.org/web/20050410061602id_/http://law.e-gov.go.jp:80/htmldata/S54/S54HO004.html"
+      }
+    },
+    "before": {
+      "day": "2005-03-01",
+      "latest_amendment": "平成一六年一二月三日法律第一五四号",
+      "paragraphs": [
+        {
+          "anchors": [
+            "1000000000000000000000000000000000000000000000015600000000001000000000000000000"
+          ],
+          "children": [],
+          "class": "item",
+          "label": "第百五十六条",
+          "text": "第三債務者は、差押えに係る金銭債権の全額に相当する金銭を債務の履行地の供託所に供託することができる。"
+        },
+        {
+          "anchors": [
+            "1000000000000000000000000000000000000000000000015600000000002000000000000000000"
+          ],
+          "children": [],
+          "class": "item",
+          "label": "２",
+          "text": "第三債務者は、次条第一項に規定する訴えの訴状の送達を受ける時までに、差押えに係る金銭債権のうち差し押さえられていない部分を超えて発せられた差押命令又は仮差押命令の送達を受けたときはその債権の全額に相当する金銭を、配当要求があつた旨を記載した文書の送達を受けたときは差し押さえられた部分に相当する金銭を債務の履行地の供託所に供託しなければならない。"
+        }
+      ],
+      "printed_uncommenced": [
+        {
+          "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%8e%6c%96%40%8e%6c&H_NO=%95%bd%90%ac%8f%5c%98%5a%94%4e%8c%dc%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%8e%6c%8f%5c%8c%dc%8d%86&H_PATH=/miseko/S54HO004/H16HO045.html",
+          "law_number": "平成16年法律第45号",
+          "printed": "平成十六年五月十二日法律第四十五号"
+        },
+        {
+          "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%8e%6c%96%40%8e%6c&H_NO=%95%bd%90%ac%8f%5c%98%5a%94%4e%98%5a%8c%8e%8b%e3%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%94%aa%8d%86&H_PATH=/miseko/S54HO004/H16HO088.html",
+          "law_number": "平成16年法律第88号",
+          "printed": "平成十六年六月九日法律第八十八号"
+        },
+        {
+          "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%8e%6c%96%40%8e%6c&H_NO=%95%bd%90%ac%8f%5c%98%5a%94%4e%98%5a%8c%8e%8f%5c%94%aa%93%fa%96%40%97%a5%91%e6%95%53%93%f1%8f%5c%8e%6c%8d%86&H_PATH=/miseko/S54HO004/H16HO124.html",
+          "law_number": "平成16年法律第124号",
+          "printed": "平成十六年六月十八日法律第百二十四号"
+        },
+        {
+          "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%8e%6c%96%40%8e%6c&H_NO=%95%bd%90%ac%8f%5c%98%5a%94%4e%8f%5c%93%f1%8c%8e%88%ea%93%fa%96%40%97%a5%91%e6%95%53%8e%6c%8f%5c%8e%b5%8d%86&H_PATH=/miseko/S54HO004/H16HO147.html",
+          "law_number": "平成16年法律第147号",
+          "printed": "平成十六年十二月一日法律第百四十七号"
+        },
+        {
+          "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%8e%6c%96%40%8e%6c&H_NO=%95%bd%90%ac%8f%5c%98%5a%94%4e%8f%5c%93%f1%8c%8e%8e%4f%93%fa%96%40%97%a5%91%e6%95%53%8c%dc%8f%5c%93%f1%8d%86&H_PATH=/miseko/S54HO004/H16HO152.html",
+          "law_number": "平成16年法律第152号",
+          "printed": "平成十六年十二月三日法律第百五十二号"
+        }
+      ],
+      "source": {
+        "archive": "api/legacy-egov/6260a66e49705af07e4569215c7dd56625c6c0f9a02f1d44741937d3d8732071.html",
+        "bytes": 295017,
+        "captured_utc": "2005-03-01T06:52:56+00:00",
+        "cdx_archive": "api/legacy-egov/eadf801e7ee1ffc389f8d5324c680e4ad981f54d18aae7e6b1e7d531943bcb47.json",
+        "cdx_record": {
+          "digest": "F4O3EB3I23CNQJ5F6ICT5ZLLYJ7L4DFT",
+          "length": "46059",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S54/S54HO004.html",
+          "statuscode": "200",
+          "timestamp": "20050301065256",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s54/s54ho004.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS54%2FS54HO004.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20040331&to=20060402",
+        "sha256": "6260a66e49705af07e4569215c7dd56625c6c0f9a02f1d44741937d3d8732071",
+        "timestamp": "20050301065256",
+        "url": "https://web.archive.org/web/20050301065256id_/http://law.e-gov.go.jp:80/htmldata/S54/S54HO004.html"
+      }
+    },
+    "later": {
+      "day": "2005-06-16",
+      "latest_amendment": "平成一六年一二月三日法律第一五四号",
+      "paragraphs": [
+        {
+          "anchors": [
+            "1000000000000000000000000000000000000000000000015600000000001000000000000000000"
+          ],
+          "children": [],
+          "class": "item",
+          "label": "第百五十六条",
+          "text": "第三債務者は、差押えに係る金銭債権（差押命令により差し押さえられた金銭債権に限る。次項において同じ。）の全額に相当する金銭を債務の履行地の供託所に供託することができる。"
+        },
+        {
+          "anchors": [
+            "1000000000000000000000000000000000000000000000015600000000002000000000000000000"
+          ],
+          "children": [],
+          "class": "item",
+          "label": "２",
+          "text": "第三債務者は、次条第一項に規定する訴えの訴状の送達を受ける時までに、差押えに係る金銭債権のうち差し押さえられていない部分を超えて発せられた差押命令、差押処分又は仮差押命令の送達を受けたときはその債権の全額に相当する金銭を、配当要求があつた旨を記載した文書の送達を受けたときは差し押さえられた部分に相当する金銭を債務の履行地の供託所に供託しなければならない。"
+        }
+      ],
+      "printed_uncommenced": [
+        {
+          "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%8e%6c%96%40%8e%6c&H_NO=%95%bd%90%ac%8f%5c%98%5a%94%4e%8c%dc%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%8e%6c%8f%5c%8c%dc%8d%86&H_PATH=/miseko/S54HO004/H16HO045.html",
+          "law_number": "平成16年法律第45号",
+          "printed": "平成十六年五月十二日法律第四十五号"
+        },
+        {
+          "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%8e%6c%96%40%8e%6c&H_NO=%95%bd%90%ac%8f%5c%98%5a%94%4e%98%5a%8c%8e%8b%e3%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%94%aa%8d%86&H_PATH=/miseko/S54HO004/H16HO088.html",
+          "law_number": "平成16年法律第88号",
+          "printed": "平成十六年六月九日法律第八十八号"
+        }
+      ],
+      "source": {
+        "archive": "api/legacy-egov/ab628abe6d128efcca6177b6c4a26f4e03fba33cfe28c3d3610ea34443a2414a.html",
+        "bytes": 326605,
+        "captured_utc": "2005-06-16T01:26:38+00:00",
+        "cdx_archive": "api/legacy-egov/eadf801e7ee1ffc389f8d5324c680e4ad981f54d18aae7e6b1e7d531943bcb47.json",
+        "cdx_record": {
+          "digest": "TGB2ATYBXQLP23TWJ4TRYZZOULPV4GDV",
+          "length": "50559",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/S54/S54HO004.html",
+          "statuscode": "200",
+          "timestamp": "20050616012638",
+          "urlkey": "jp,go,e-gov,law)/htmldata/s54/s54ho004.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS54%2FS54HO004.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20040331&to=20060402",
+        "sha256": "ab628abe6d128efcca6177b6c4a26f4e03fba33cfe28c3d3610ea34443a2414a",
+        "timestamp": "20050616012638",
+        "url": "https://web.archive.org/web/20050616012638id_/http://law.e-gov.go.jp:80/htmldata/S54/S54HO004.html"
+      }
+    }
+  },
+  "inputs": {
+    "captures": "37e8f5a849e13f85f2cbee9fe226d3c04d6f7b82db04f8277b8edb69e211c0e1",
+    "ndl_report": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df",
+    "review": "b7113c1c0bde1cc2c39073000e1a419a761e6b9816337b77be515bb6d89afc61"
+  },
+  "law": "354AC0000000004",
+  "legal_applicability": "unverified",
+  "observed_notices": {
+    "after": [
+      "平成16年法律第45号",
+      "平成16年法律第88号",
+      "平成16年法律第124号",
+      "平成16年法律第147号",
+      "平成16年法律第152号"
+    ],
+    "before": [
+      "平成16年法律第45号",
+      "平成16年法律第88号",
+      "平成16年法律第124号",
+      "平成16年法律第147号",
+      "平成16年法律第152号"
+    ],
+    "later": [
+      "平成16年法律第45号",
+      "平成16年法律第88号"
+    ]
+  },
+  "schedule": {
+    "boundary": {
+      "anchor": "DB00329",
+      "paragraph": 381,
+      "text": "（公示催告手続ニ関スル法律の廃止）"
+    },
+    "exception_articles": [
+      28,
+      37
+    ],
+    "published": {
+      "exceptions": [
+        {
+          "date_clause": "労働審判法（平成十六年法律第四十五号）の施行の日又はこの法律の施行の日のいずれか遅い日",
+          "number": 1,
+          "selector": "附則第二十八条の規定中民事訴訟費用等に関する法律（昭和四十六年法律第四十号）第三条第二項第一号の改正規定",
+          "source": {
+            "anchor": "DA00327",
+            "paragraph": 379,
+            "text": "一　附則第二十八条の規定中民事訴訟費用等に関する法律（昭和四十六年法律第四十号）第三条第二項第一号の改正規定　労働審判法（平成十六年法律第四十五号）の施行の日又はこの法律の施行の日のいずれか遅い日"
+          },
+          "window": null
+        },
+        {
+          "date_clause": "不動産登記法（平成十六年法律第百二十三号）の施行の日又はこの法律の施行の日のいずれか遅い日",
+          "number": 2,
+          "selector": "附則第三十七条の規定",
+          "source": {
+            "anchor": "DA00328",
+            "paragraph": 380,
+            "text": "二　附則第三十七条の規定　不動産登記法（平成十六年法律第百二十三号）の施行の日又はこの法律の施行の日のいずれか遅い日"
+          },
+          "window": null
+        }
+      ],
+      "general": {
+        "earliest": "2004-12-03",
+        "kind": "statutory-deadline",
+        "latest": "2005-12-03"
+      },
+      "marker": {
+        "anchor": "DA00324",
+        "paragraph": 376,
+        "text": "附　則"
+      },
+      "separate_application": null,
+      "source": {
+        "anchor": "DA00326",
+        "paragraph": 378,
+        "text": "第一条　この法律は、公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+      }
+    },
+    "window": [
+      "2004-12-03",
+      "2005-12-03"
+    ],
+    "xml_extract": {
+      "dated_label": "2004-12-03",
+      "extract": true,
+      "law_number": "平成一六年一二月三日法律第一五二号",
+      "opening_sentences": [
+        {
+          "path": "/Law[1]/LawBody[1]/SupplProvision[16]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "text": "この法律は、公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。"
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/SupplProvision[16]"
+    }
+  },
+  "status": "paragraph-reconstructed-under-reviewed-dated-deposit-amendment",
+  "transition": {
+    "boundary": {
+      "anchor": "DB00354",
+      "paragraph": 406,
+      "text": "（民法施行法の一部改正）"
+    },
+    "modeled": "conditional-general-rule-and-separate-former-effect-preservation",
+    "rules": {
+      "10": {
+        "comparison": [
+          {
+            "number": 1,
+            "sentences": [
+              {
+                "path": "/Law[1]/LawBody[1]/SupplProvision[16]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+                "text": "新民事執行法第二章第二節第四款第二目の規定は、この法律の施行前に成立した新民事執行法第百六十七条の二第一項各号に掲げる少額訴訟に係る債務名義による金銭債権に対する強制執行については、適用しない。"
+              }
+            ],
+            "text": "新民事執行法第二章第二節第四款第二目の規定は、この法律の施行前に成立した新民事執行法第百六十七条の二第一項各号に掲げる少額訴訟に係る債務名義による金銭債権に対する強制執行については、適用しない。"
+          },
+          {
+            "number": 2,
+            "sentences": [
+              {
+                "path": "/Law[1]/LawBody[1]/SupplProvision[16]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+                "text": "この法律の施行の日が不動産登記法の施行に伴う関係法律の整備等に関する法律（平成十六年法律第百二十四号）の施行の日前である場合には、同法の施行の日の前日までの間における新民事執行法第百六十七条の十四の規定の適用については、同条中「第百六十四条第五項及び第六項」とあるのは「第百六十四条第四項及び第五項」と、「第百六十四条第五項中」とあるのは「第百六十四条第四項中」とする。"
+              }
+            ],
+            "text": "この法律の施行の日が不動産登記法の施行に伴う関係法律の整備等に関する法律（平成十六年法律第百二十四号）の施行の日前である場合には、同法の施行の日の前日までの間における新民事執行法第百六十七条の十四の規定の適用については、同条中「第百六十四条第五項及び第六項」とあるのは「第百六十四条第四項及び第五項」と、「第百六十四条第五項中」とあるのは「第百六十四条第四項中」とする。"
+          }
+        ],
+        "original": [
+          {
+            "anchor": "DA00352",
+            "paragraph": 404,
+            "text": "第十条　新民事執行法第二章第二節第四款第二目の規定は、この法律の施行前に成立した新民事執行法第百六十七条の二第一項各号に掲げる少額訴訟に係る債務名義による金銭債権に対する強制執行については、適用しない。"
+          },
+          {
+            "anchor": "DA00353",
+            "paragraph": 405,
+            "text": "２　この法律の施行の日が不動産登記法の施行に伴う関係法律の整備等に関する法律（平成十六年法律第百二十四号）の施行の日前である場合には、同法の施行の日の前日までの間における新民事執行法第百六十七条の十四の規定の適用については、同条中「第百六十四条第五項及び第六項」とあるのは「第百六十四条第四項及び第五項」と、「第百六十四条第五項中」とあるのは「第百六十四条第四項中」とする。"
+          }
+        ]
+      },
+      "3": {
+        "comparison": [
+          {
+            "number": 1,
+            "sentences": [
+              {
+                "path": "/Law[1]/LawBody[1]/SupplProvision[16]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+                "text": "この法律による改正後の民事訴訟法、非訟事件手続法及び民事執行法の規定（罰則を除く。）は、この附則に特別の定めがある場合を除き、この法律の施行前に生じた事項にも適用する。"
+              },
+              {
+                "path": "/Law[1]/LawBody[1]/SupplProvision[16]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+                "text": "ただし、この法律による改正前のこれらの法律の規定により生じた効力を妨げない。"
+              }
+            ],
+            "text": "この法律による改正後の民事訴訟法、非訟事件手続法及び民事執行法の規定（罰則を除く。）は、この附則に特別の定めがある場合を除き、この法律の施行前に生じた事項にも適用する。ただし、この法律による改正前のこれらの法律の規定により生じた効力を妨げない。"
+          }
+        ],
+        "original": [
+          {
+            "anchor": "DA00332",
+            "paragraph": 384,
+            "text": "第三条　この法律による改正後の民事訴訟法、非訟事件手続法及び民事執行法の規定（罰則を除く。）は、この附則に特別の定めがある場合を除き、この法律の施行前に生じた事項にも適用する。ただし、この法律による改正前のこれらの法律の規定により生じた効力を妨げない。"
+          }
+        ]
+      },
+      "8": {
+        "comparison": [
+          {
+            "number": 1,
+            "sentences": [
+              {
+                "path": "/Law[1]/LawBody[1]/SupplProvision[16]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+                "text": "この法律の施行前に申し立てられた民事執行の事件について、その施行前にした第三条の規定による改正前の民事執行法（以下「旧民事執行法」という。）の規定による執行裁判所の執行処分その他の行為であって同条の規定による改正後の民事執行法（以下「新民事執行法」という。）の規定によれば裁判所書記官がすべきこととされるものに関する新民事執行法の規定の適用については、新民事執行法の相当規定によってした裁判所書記官の処分その他の行為とみなす。"
+              }
+            ],
+            "text": "この法律の施行前に申し立てられた民事執行の事件について、その施行前にした第三条の規定による改正前の民事執行法（以下「旧民事執行法」という。）の規定による執行裁判所の執行処分その他の行為であって同条の規定による改正後の民事執行法（以下「新民事執行法」という。）の規定によれば裁判所書記官がすべきこととされるものに関する新民事執行法の規定の適用については、新民事執行法の相当規定によってした裁判所書記官の処分その他の行為とみなす。"
+          },
+          {
+            "number": 2,
+            "sentences": [
+              {
+                "path": "/Law[1]/LawBody[1]/SupplProvision[16]/Article[3]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+                "text": "前項の執行裁判所の執行処分その他の行為に対する不服申立てについては、当該執行処分その他の行為につき同項の規定を適用せず、なお従前の例による。"
+              }
+            ],
+            "text": "前項の執行裁判所の執行処分その他の行為に対する不服申立てについては、当該執行処分その他の行為につき同項の規定を適用せず、なお従前の例による。"
+          },
+          {
+            "number": 3,
+            "sentences": [
+              {
+                "path": "/Law[1]/LawBody[1]/SupplProvision[16]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+                "text": "この法律の施行前に旧民事執行法第六十八条の三第二項（これを準用し、又はその例による場合を含む。）の規定による執行裁判所が売却を実施させるべき旨の申出があった場合において、この法律の施行の日までに執行裁判所が当該申出に係る売却を実施させる旨の命令を発しなかったときは、当該申出は、新民事執行法第六十八条の三第二項（これを準用し、又はその例による場合を含む。）の規定による裁判所書記官が売却を実施させるべき旨の申出とみなす。"
+              }
+            ],
+            "text": "この法律の施行前に旧民事執行法第六十八条の三第二項（これを準用し、又はその例による場合を含む。）の規定による執行裁判所が売却を実施させるべき旨の申出があった場合において、この法律の施行の日までに執行裁判所が当該申出に係る売却を実施させる旨の命令を発しなかったときは、当該申出は、新民事執行法第六十八条の三第二項（これを準用し、又はその例による場合を含む。）の規定による裁判所書記官が売却を実施させるべき旨の申出とみなす。"
+          }
+        ],
+        "original": [
+          {
+            "anchor": "DA00344",
+            "paragraph": 396,
+            "text": "第八条　この法律の施行前に申し立てられた民事執行の事件について、その施行前にした第三条の規定による改正前の民事執行法（以下「旧民事執行法」という。）の規定による執行裁判所の執行処分その他の行為であって同条の規定による改正後の民事執行法（以下「新民事執行法」という。）の規定によれば裁判所書記官がすべきこととされるものに関する新民事執行法の規定の適用については、新民事執行法の相当規定によってした裁判所書記官の処分その他の行為とみなす。"
+          },
+          {
+            "anchor": "DA00345",
+            "paragraph": 397,
+            "text": "２　前項の執行裁判所の執行処分その他の行為に対する不服申立てについては、当該執行処分その他の行為につき同項の規定を適用せず、なお従前の例による。"
+          },
+          {
+            "anchor": "DA00346",
+            "paragraph": 398,
+            "text": "３　この法律の施行前に旧民事執行法第六十八条の三第二項（これを準用し、又はその例による場合を含む。）の規定による執行裁判所が売却を実施させるべき旨の申出があった場合において、この法律の施行の日までに執行裁判所が当該申出に係る売却を実施させる旨の命令を発しなかったときは、当該申出は、新民事執行法第六十八条の三第二項（これを準用し、又はその例による場合を含む。）の規定による裁判所書記官が売却を実施させるべき旨の申出とみなす。"
+          }
+        ]
+      },
+      "9": {
+        "comparison": [
+          {
+            "number": 1,
+            "sentences": [
+              {
+                "path": "/Law[1]/LawBody[1]/SupplProvision[16]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+                "text": "この法律の施行前に旧民事執行法第六十三条第一項（これを準用し、又はその例による場合を含む。）の規定による通知がされた民事執行の事件については、同条第二項ただし書（これを準用し、又はその例による場合を含む。）の場合を除き、なお従前の例による。"
+              }
+            ],
+            "text": "この法律の施行前に旧民事執行法第六十三条第一項（これを準用し、又はその例による場合を含む。）の規定による通知がされた民事執行の事件については、同条第二項ただし書（これを準用し、又はその例による場合を含む。）の場合を除き、なお従前の例による。"
+          },
+          {
+            "number": 2,
+            "sentences": [
+              {
+                "path": "/Law[1]/LawBody[1]/SupplProvision[16]/Article[4]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+                "text": "この法律の施行前に執行裁判所が売却を実施させる旨の命令を発した場合における当該命令に係る売却の手続及び売却の許可又は不許可の決定に係る手続については、新民事執行法第六十条（これを準用し、又はその例による場合を含む。）の規定にかかわらず、なお従前の例による。"
+              }
+            ],
+            "text": "この法律の施行前に執行裁判所が売却を実施させる旨の命令を発した場合における当該命令に係る売却の手続及び売却の許可又は不許可の決定に係る手続については、新民事執行法第六十条（これを準用し、又はその例による場合を含む。）の規定にかかわらず、なお従前の例による。"
+          },
+          {
+            "number": 3,
+            "sentences": [
+              {
+                "path": "/Law[1]/LawBody[1]/SupplProvision[16]/Article[4]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+                "text": "前二項の規定によりなお従前の例によることとされる場合を除き、この法律の施行前に旧民事執行法第六十条（これを準用し、又はその例による場合を含む。）の規定により執行裁判所が定めた最低売却価額は、新民事執行法第六十条（これを準用し、又はその例による場合を含む。）の規定により執行裁判所が定めた売却基準価額とみなす。"
+              }
+            ],
+            "text": "前二項の規定によりなお従前の例によることとされる場合を除き、この法律の施行前に旧民事執行法第六十条（これを準用し、又はその例による場合を含む。）の規定により執行裁判所が定めた最低売却価額は、新民事執行法第六十条（これを準用し、又はその例による場合を含む。）の規定により執行裁判所が定めた売却基準価額とみなす。"
+          }
+        ],
+        "original": [
+          {
+            "anchor": "DA00348",
+            "paragraph": 400,
+            "text": "第九条　この法律の施行前に旧民事執行法第六十三条第一項（これを準用し、又はその例による場合を含む。）の規定による通知がされた民事執行の事件については、同条第二項ただし書（これを準用し、又はその例による場合を含む。）の場合を除き、なお従前の例による。"
+          },
+          {
+            "anchor": "DA00349",
+            "paragraph": 401,
+            "text": "２　この法律の施行前に執行裁判所が売却を実施させる旨の命令を発した場合における当該命令に係る売却の手続及び売却の許可又は不許可の決定に係る手続については、新民事執行法第六十条（これを準用し、又はその例による場合を含む。）の規定にかかわらず、なお従前の例による。"
+          },
+          {
+            "anchor": "DA00350",
+            "paragraph": 402,
+            "text": "３　前二項の規定によりなお従前の例によることとされる場合を除き、この法律の施行前に旧民事執行法第六十条（これを準用し、又はその例による場合を含む。）の規定により執行裁判所が定めた最低売却価額は、新民事執行法第六十条（これを準用し、又はその例による場合を含む。）の規定により執行裁判所が定めた売却基準価額とみなす。"
+          }
+        ]
+      }
+    },
+    "supplementary_article": 3,
+    "unsupported": [
+      "selection-of-special-transitional-rule",
+      "establishment-of-former-effect",
+      "characterization-as-penalty",
+      "case-facts-and-legal-applicability"
+    ]
+  }
+}

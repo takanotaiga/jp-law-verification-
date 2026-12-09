@@ -110,6 +110,8 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make trademark-commencement-history-audit` verifies Trademark Act Article 29 on 2016-12-16, replays the early and general commencement phases in nearby trademark provisions, and records the post-commencement archive display discrepancy. This audit uses Poppler's `pdftotext`. [Evidence and reproduction](GOALS.md#商標法第29条の復元と条約に連動する段階施行)
 
+`make civil-execution-deposit-history-audit historical-recovery-status` reconstructs Article 156(1) of the Civil Execution Act on 2005-04-01. It also replays the Article 156(2) amendment, compares the two changed paragraphs with contemporaneous and later displays, and checks the conditional treatment of earlier matters under the supplementary provisions. [Evidence and reproduction](GOALS.md#民事執行法第156条第1項の復元と供託手続の経過措置)
+
 `make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 30 reconstructed and 31 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.

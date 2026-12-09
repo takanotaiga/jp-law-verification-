@@ -2,6 +2,7 @@
   "cohort_count": 61,
   "inputs": {
     "historical-administrative-organization-html-stability.json": "da150e5596517aef2d15ffe20710e3f20af7fe09d81787d9e795c454f70709bb",
+    "historical-civil-execution-deposit-replay.json": "19e53ee8131b9a8d6daf638a2401f474c080d35e3427db6e8d650fa2a285d572",
     "historical-civil-modernization-replay.json": "fadfc06cfb34203de40eb506d4161410f795f0002670ba6938af346086eeb49d",
     "historical-civil-preservation-html-replay.json": "a53881bbb0e68492c5ceddf60688de1f63aa459f8bfa254ac0549f0d251cf8df",
     "historical-civil-rehabilitation-replay.json": "e6e86b19d6e34e7b589bc5102ee6ca9c4f6a34156ea46f84cd52cc0802ee996d",
@@ -24,7 +25,7 @@
     "local-government-transition.json": "082c494df1eb27c4aa24b2912bd74e2823ef93a60475446a56059f2a954ffa65",
     "shared-legacy-commencement.json": "eb7a609cb4b8af1c621d8d52d363d4baf44325cddd2f8ee8c70781a5ab52ee25"
   },
-  "reconstructed": 30,
+  "reconstructed": 31,
   "records": [
     {
       "citation": {
@@ -788,10 +789,11 @@
         "status": "edition-unavailable",
         "targets": []
       },
+      "evidence": "historical-civil-execution-deposit-replay.json",
       "law": "354AC0000000004",
       "legacy_egov_evidence": "legacy-citation-comparison.json",
       "legal_applicability": "unverified",
-      "text_status": "unverified",
+      "text_status": "paragraph-reconstructed-under-reviewed-dated-deposit-amendment",
       "title": "民事執行法"
     },
     {
@@ -1817,7 +1819,7 @@
       "title": "株式会社商工組合中央金庫法"
     }
   ],
-  "unverified": 31,
+  "unverified": 30,
   "unverified_by_law": {
     "132AC0000000048": 1,
     "322AC0000000067": 3,
@@ -1832,7 +1834,7 @@
     "327AC0000000187": 1,
     "328AC0100000227": 1,
     "338M50000800041": 2,
-    "354AC0000000004": 2,
+    "354AC0000000004": 1,
     "356AC0000000059": 2,
     "363AC0000000108": 1,
     "407AC0000000105": 2,
