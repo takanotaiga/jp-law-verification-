@@ -171,6 +171,8 @@ history-retained-proof-check:
 		--shard-dir evidence/cases/HistoricalSourceUnqualifiedItems
 	$(PYTHON) -m jplaw.history_retained_proof --manifest evidence/history-source-new-revisions-priority-target-certificates.json \
 		--shard-dir evidence/cases/HistoricalExpandedPriorityTargets
+	$(PYTHON) -m jplaw.history_retained_proof --items --manifest evidence/history-source-new-unqualified-certificates.json \
+		--shard-dir evidence/cases/HistoricalExpandedUnqualifiedItems
 
 history-source-priority-audit: history-backlog-source-audit
 	lake build
@@ -261,6 +263,10 @@ history-source-new-unqualified-scan:
 
 history-source-new-unqualified-audit: history-source-new-unqualified-scan
 	cmp data/history-source-new-unqualified-census-summary.json evidence/history-source-new-unqualified-census-summary.json
+	lake build
+	$(PYTHON) -m jplaw.history_unqualified_proof --verify --baseline data/history-source-new-revisions-crossrefs.json \
+		$(HISTORY_NEW_ITEM_MANIFESTS) --report data/history-source-new-unqualified-census.json \
+		--shard-dir evidence/cases/HistoricalExpandedUnqualifiedItems --output evidence/history-source-new-unqualified-certificates.json
 
 history-cessation-audit:
 	$(PYTHON) -m jplaw.history_cessation --verify --output evidence/history-cessation-boundaries.json
