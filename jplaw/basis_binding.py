@@ -6,7 +6,7 @@ import json
 from pathlib import Path
 from urllib.parse import urlencode
 
-from .asof_probe import inspect_response
+from .asof_probe import asof_write_lock, has_asof_archive, inspect_response, read_asof_archive
 from .audit import independent
 from .crossref_asof_audit import address_paths
 from .source import API, LAW_ID, digest, fetch
@@ -20,11 +20,14 @@ def verify(binding, data):
     if not LAW_ID.fullmatch(law) or date.fromisoformat(day).isoformat() != day:
         raise ValueError("Invalid source law or date")
     path = data / "api/asof-text" / law / f"{day}.xml"
-    if not path.is_file():
-        query = urlencode({"asof": day, "response_format": "xml"})
-        url = f"{API}/law_data/{law}?{query}"
-        fetch(url, path, lambda path: verify_raw(path.read_bytes(), source))
-    raw = path.read_bytes()
+    if not has_asof_archive(path):
+        with asof_write_lock(path):
+            if not has_asof_archive(path):
+                query = urlencode({"asof": day, "response_format": "xml"})
+                url = f"{API}/law_data/{law}?{query}"
+                path.with_suffix(".origin.json").unlink(missing_ok=True)
+                fetch(url, path, lambda path: verify_raw(path.read_bytes(), source))
+    raw = read_asof_archive(path)
     verify_raw(raw, source)
     _, nodes, sentences = independent(raw)
     for entry in binding["clauses"]:

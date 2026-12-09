@@ -9,7 +9,7 @@ import sqlite3
 from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
-from .asof_probe import archive_asof, asof_urls, inspect_response, read_asof_body
+from .asof_probe import archive_asof, asof_urls, has_asof_archive, inspect_response, read_asof_archive, read_asof_body
 from .audit import independent
 from .counted_reference_index import source_bytes
 from .crossref_asof_audit import address_paths
@@ -82,12 +82,12 @@ def selected_source(root, law, day, *, offline):
         # The equivalent order of these documented parameters returned XML after the normal URL returned HTML.
         canonical, url = asof_urls(law, day)
         path = root / "api" / "asof-text" / law / f"{day}.xml"
-        if not path.exists() and not offline:
+        if not has_asof_archive(path) and not offline:
             with TemporaryDirectory() as directory:
                 response = Path(directory) / path.name
                 fetch(url, response, lambda candidate: inspect_response(candidate.read_bytes(), law))
                 archive_asof(path, response.read_bytes(), url, canonical)
-        raw = path.read_bytes()
+        raw = read_asof_archive(path)
         revision = inspect_response(raw, law)
     else:
         raw, revision, url = read_asof_body(root, law, date.fromisoformat(day), offline=offline)

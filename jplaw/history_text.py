@@ -1,10 +1,11 @@
 """Acquire exact revision bodies without changing the baseline index."""
 import argparse
-from collections import Counter, defaultdict
+from collections import Counter, defaultdict, deque
 from concurrent.futures import ThreadPoolExecutor
 import fcntl
 import gzip
 from hashlib import sha256
+import heapq
 import json
 from pathlib import Path
 import re
@@ -177,8 +178,25 @@ def acquisition_order(catalog, priority, coverage, limit):
     return selected
 
 
+def law_coverage_order(catalog, previously_attempted, limit):
+    """Give a turn to laws with the fewest saved, indexed or attempted editions."""
+    attempted = Counter(revision.split("_", 1)[0] for revision in previously_attempted)
+    remaining = defaultdict(deque)
+    for revision in sorted(catalog):
+        remaining[revision.split("_", 1)[0]].append(revision)
+    laws = [(attempted[law], law) for law in remaining]
+    heapq.heapify(laws)
+    selected = []
+    while laws and len(selected) < limit:
+        count, law = heapq.heappop(laws)
+        selected.append(remaining[law].popleft())
+        if remaining[law]:
+            heapq.heappush(laws, (count + 1, law))
+    return selected
+
+
 def acquire_batch(root, database, workers, limit, retry_failures, priority=None, coverage=None, *, output,
-                  required_revisions=()):
+                  required_revisions=(), spread_laws=False):
     cache = root / "api" / "historical-text"
     cache.mkdir(parents=True, exist_ok=True)
     ledger_path = cache / "batch-failures.json"
@@ -198,6 +216,7 @@ def acquire_batch(root, database, workers, limit, retry_failures, priority=None,
         else:
             with sqlite3.connect(database.resolve().as_uri() + "?mode=ro", uri=True) as db:
                 laws = [law for (law,) in db.execute("SELECT law FROM inventory ORDER BY law")]
+                indexed = {revision for (revision,) in db.execute("SELECT id FROM revision")} if spread_laws else set()
             if not laws or any(not LAW_ID.fullmatch(law) for law in laws):
                 raise ValueError("Invalid or empty law inventory")
             complete = archived_revision_ids(cache)
@@ -206,8 +225,12 @@ def acquire_batch(root, database, workers, limit, retry_failures, priority=None,
             missing = set(required_revisions) - complete - catalog.keys()
             if missing:
                 raise ValueError(f"Failed revisions no longer available in the local inventory: {sorted(missing)}")
+            if spread_laws:
+                order = law_coverage_order(catalog, complete | indexed | ledger.keys(), limit)
+            else:
+                order = acquisition_order(catalog, priority, coverage, limit)
             batch = {"output": destination, "entries": [
-                (revision, catalog[revision]) for revision in acquisition_order(catalog, priority, coverage, limit)
+                (revision, catalog[revision]) for revision in order
             ]}
             write_atomic(pending_path, json_bytes(batch))
         if "results" not in batch:
@@ -242,15 +265,18 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--workers", type=int, choices=range(1, 5), default=3)
     parser.add_argument("--compress", action="store_true", help="Store byte-exact responses in gzip")
-    parser.add_argument("--citation-report", type=Path,
-                        help="With --all, prioritize missing editions in a cross-reference report")
+    order = parser.add_mutually_exclusive_group()
+    order.add_argument("--citation-report", type=Path,
+                       help="With --all, prioritize missing editions in a cross-reference report")
+    order.add_argument("--spread-laws", action="store_true",
+                       help="With --all, prefer laws with fewer saved, indexed or previously attempted editions")
     parser.add_argument("--prioritize-unconfirmed", action="store_true",
                         help="Favor unique citations that lack a confirmed address")
     args = parser.parse_args()
     if args.prioritize_unconfirmed and not args.citation_report:
         parser.error("--prioritize-unconfirmed requires --citation-report")
-    if args.citation_report and not args.all:
-        parser.error("--citation-report requires --all")
+    if (args.citation_report or args.spread_laws) and not args.all:
+        parser.error("--citation-report and --spread-laws require --all")
     if args.batch_size < 1:
         parser.error("Batch size must be positive")
     if args.all:
@@ -258,7 +284,7 @@ def main():
         priority = citation_priority(report) if report is not None else None
         coverage = unresolved_coverage(report) if args.prioritize_unconfirmed else None
         results = acquire_batch(args.data, args.db, args.workers, args.batch_size,
-                                args.retry_failures, priority, coverage, output=args.output)
+                                args.retry_failures, priority, coverage, output=args.output, spread_laws=args.spread_laws)
     elif args.retry_manifest:
         failed = manifest_failures(args.retry_manifest)
         if not failed:

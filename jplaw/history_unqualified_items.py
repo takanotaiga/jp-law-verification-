@@ -9,7 +9,7 @@ from pathlib import Path
 import re
 import xml.etree.ElementTree as ET
 
-from .asof_probe import inspect_response, read_asof_body
+from .asof_probe import has_asof_archive, inspect_response, read_asof_body
 from .audit import independent
 from .cite import NUM, Edition, number, xml_order
 from .crossref_asof import ASOF_MINIMUM
@@ -140,7 +140,7 @@ def inspect_address(edition, law, audit_nodes, sentences, article, item):
 
 def prefetch_dates(root, groups, workers):
     requested = [(law, day) for law, day in sorted(groups) if day >= ASOF_MINIMUM
-                 and not (root / "api/asof-text" / law / f"{day}.xml").is_file()]
+                 and not has_asof_archive(root / "api/asof-text" / law / f"{day}.xml")]
 
     def retrieve(group):
         try:

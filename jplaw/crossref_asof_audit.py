@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 import re
 
-from .asof_probe import archived_asof_url, asof_urls, inspect_response
+from .asof_probe import archived_asof_url, asof_urls, inspect_response, read_asof_archive
 from .audit import independent
 from .crossref_asof import group_references
 from .history_lookup import date_candidates
@@ -57,7 +57,7 @@ def audit(root, report):
         if not LAW_ID.fullmatch(law) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", day):
             raise ValueError("Malformed law or date")
         path = root / "api/asof-text" / law / f"{day}.xml"
-        raw = path.read_bytes()
+        raw = read_asof_archive(path)
         checksum = sha256(raw).hexdigest()
         if checksum != group["sha256"]:
             mismatches.append({"law": law, "date": day, "reason": "target response hash differs"})

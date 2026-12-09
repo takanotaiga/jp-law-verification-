@@ -42,6 +42,7 @@ ASOF ?= 2026-12-08
 .PHONY: history-source-new-unqualified-scan history-source-new-unqualified-audit civil-jurisdiction-table-expansion-audit
 .PHONY: history-source-expanded-ndl-context-audit history-jfc-trust-method-audit privacy-existence-notice-audit
 .PHONY: appendix-column-audit permission-prohibition-diagnostic-audit
+.PHONY: asof-archive-audit history-national-first-xml-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -80,6 +81,15 @@ retained-case-proof-check:
 
 acquire:
 	$(PYTHON) -m jplaw.source --asof $(ASOF)
+
+asof-archive-audit:
+	$(PYTHON) -m jplaw.asof_compaction --verify --output evidence/asof-archive-compaction.json
+
+history-national-first-xml-audit:
+	$(PYTHON) -m jplaw.history_audit --verify --manifest evidence/history-national-first-unprioritized-batch.json \
+		--output evidence/history-national-first-unprioritized-xml-audit.json
+	$(PYTHON) -m jplaw.history_audit --verify --manifest evidence/history-national-first-unprioritized-retry.json \
+		--output evidence/history-national-first-unprioritized-retry-xml-audit.json
 
 index:
 	$(PYTHON) -m jplaw.index --asof $(ASOF)

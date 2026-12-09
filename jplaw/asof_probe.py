@@ -1,6 +1,9 @@
 """Compare local historical candidates with the e-Gov date-specific endpoint."""
 import argparse
+from contextlib import contextmanager
 from datetime import date
+import fcntl
+import gzip
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -30,6 +33,34 @@ def asof_urls(law, day):
     return (f"{endpoint}?asof={day}&response_format=xml", f"{endpoint}?response_format=xml&asof={day}")
 
 
+def compressed_asof_path(path):
+    return path.with_suffix(".xml.gz")
+
+
+def has_asof_archive(path):
+    return path.is_file() or compressed_asof_path(path).is_file()
+
+
+def read_asof_archive(path):
+    compressed = compressed_asof_path(path)
+    try:
+        raw = path.read_bytes()
+    except FileNotFoundError:
+        # Compaction publishes the validated gzip before removing the plain copy.
+        return gzip.decompress(compressed.read_bytes())
+    if compressed.is_file() and gzip.decompress(compressed.read_bytes()) != raw:
+        raise ValueError(f"Plain and compressed date responses differ: {path}")
+    return raw
+
+
+@contextmanager
+def asof_write_lock(path):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.with_suffix(".lock").open("a") as lock:
+        fcntl.flock(lock.fileno(), fcntl.LOCK_EX)
+        yield
+
+
 def download_asof(url, path, law, rejected, *, receipt=None):
     try:
         fetch(url, path, lambda downloaded: inspect_response(downloaded.read_bytes(), law), on_invalid=rejected.append)
@@ -38,13 +69,22 @@ def download_asof(url, path, law, rejected, *, receipt=None):
             write_atomic(receipt or path.with_suffix(".rejected.json"), json_bytes({"url": url, "attempts": rejected}))
 
 
-def archive_asof(path, raw, url, canonical):
+def _publish_asof(path, raw, url, canonical):
     origin = path.with_suffix(".origin.json")
     if url == canonical:
         origin.unlink(missing_ok=True)
     else:
         write_atomic(origin, json_bytes({"url": url, "sha256": sha256(raw).hexdigest()}))
     write_atomic(path, raw)
+
+
+def archive_asof(path, raw, url, canonical):
+    with asof_write_lock(path):
+        if has_asof_archive(path):
+            if read_asof_archive(path) != raw:
+                raise ValueError(f"A different date response is already archived: {path}")
+        else:
+            _publish_asof(path, raw, url, canonical)
 
 
 def archived_asof_url(path, raw, canonical, alternate):
@@ -61,23 +101,23 @@ def read_asof_body(root, law, day, *, offline=False):
     date_label = day.isoformat()
     path = root / "api/asof-text" / law / f"{date_label}.xml"
     canonical, alternate = asof_urls(law, date_label)
-    origin = path.with_suffix(".origin.json")
-    if not path.exists():
+    if not has_asof_archive(path):
         if offline:
             raise ValueError(f"No archived response for {law} on {date_label}")
-        rejected = []
-        try:
-            download_asof(canonical, path, law, rejected)
-        except (ValueError, ET.ParseError):
-            if not rejected or any(row["shape"] not in {"html", "html-doctype"} for row in rejected):
-                raise
-            with TemporaryDirectory(dir=path.parent) as directory:
-                candidate = Path(directory) / path.name
-                download_asof(alternate, candidate, law, [], receipt=path.with_suffix(".alternate.rejected.json"))
-                archive_asof(path, candidate.read_bytes(), alternate, canonical)
-        else:
-            origin.unlink(missing_ok=True)
-    raw = path.read_bytes()
+        with asof_write_lock(path):
+            if not has_asof_archive(path):
+                path.with_suffix(".origin.json").unlink(missing_ok=True)
+                rejected = []
+                try:
+                    download_asof(canonical, path, law, rejected)
+                except (ValueError, ET.ParseError):
+                    if not rejected or any(row["shape"] not in {"html", "html-doctype"} for row in rejected):
+                        raise
+                    with TemporaryDirectory(dir=path.parent) as directory:
+                        candidate = Path(directory) / path.name
+                        download_asof(alternate, candidate, law, [], receipt=path.with_suffix(".alternate.rejected.json"))
+                        _publish_asof(path, candidate.read_bytes(), alternate, canonical)
+    raw = read_asof_archive(path)
     return raw, inspect_response(raw, law), archived_asof_url(path, raw, canonical, alternate)
 
 

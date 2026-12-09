@@ -7,9 +7,9 @@ from pathlib import Path
 from urllib.error import HTTPError
 import xml.etree.ElementTree as ET
 
-from .asof_probe import inspect_response
+from .asof_probe import asof_urls, read_asof_body
 from .history_lookup import date_candidates
-from .source import API, LAW_ID, fetch, json_bytes, write_atomic
+from .source import LAW_ID, json_bytes, write_atomic
 
 
 def evaluation_dates(history, count, through):
@@ -38,16 +38,12 @@ def evaluate(root, law, count, through):
     rows = []
     for date_value in evaluation_dates(history, count, through):
         day = date_value.isoformat()
-        url = f"{API}/law_data/{law}?asof={day}&response_format=xml"
-        path = root / "api/asof-text" / law / f"{day}.xml"
+        url, _ = asof_urls(law, day)
         prediction = date_candidates(history, date_value)["latest_dated_candidates"]
         result = {"law": law, "date": day, "url": url, "local_candidates": prediction}
         try:
-            if not path.exists():
-                fetch(url, path, lambda p: inspect_response(p.read_bytes(), law))
-            raw = path.read_bytes()
-            official = inspect_response(raw, law)
-            result.update(official_revision=official, response_sha256=sha256(raw).hexdigest(),
+            raw, official, resolved_url = read_asof_body(root, law, date_value)
+            result.update(url=resolved_url, official_revision=official, response_sha256=sha256(raw).hexdigest(),
                           outcome=("outside-candidates" if official not in prediction
                                    else "exact" if len(prediction) == 1 else "among-candidates"))
         except HTTPError as exc:

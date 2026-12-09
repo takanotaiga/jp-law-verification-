@@ -90,6 +90,12 @@ e-Gov の民法時点指定本文では、2023年3月31日版に第918条第2項
 
 新規取得の再現は `python -m jplaw.history_text --compress --law 417AC0000000086 --law 416AC0000000075 --output evidence/history-compressed-expansion.json`。全法令の履歴本文取得、全バッチの再開管理、歴史本文に対する構造監査は今後の検証項目。
 
+### 保存済みの時点指定XMLを可逆圧縮
+
+時点指定APIの保存済み応答4,152件を可逆圧縮し、本文格納量を3,010,881,314バイトから300,568,989バイトへ減らした。圧縮は105.415秒。各ファイルを展開して原文バイト列と照合した後、重複する非圧縮ファイルを削除した。別の読み取り実行で全件の本文ハッシュ、取得元URL、応答版ID、照会日が一致した。代替URLから取得した7件の実URLも再現した。圧縮済みデータだけを使い、版ID指定で404だった12版に対応する24引用の時点指定結果も再検査し、全24件で対象条項を確認した。 [圧縮前後の台帳](evidence/asof-archive-compaction.json) · [取得不能版と代替応答](evidence/history-source-expanded-exact-tail-audit.json)
+
+保存済み応答の再照合は `make asof-archive-audit` で実行する。追加応答を圧縮する場合は `python -m jplaw.asof_compaction --apply --output data/asof-archive-compaction-next.json` を使う。
+
 ## 全法令の履歴本文を小分けに取得して再開
 
 `history_text --all --batch-size 32` は基準索引の法令一覧を対象とし、既に索引化した版、保存済みXML、前回までに失敗した版を通常バッチから除いて、未取得の版を版ID順で取得する。失敗は理由付きの台帳に保持し、`--retry-failures` で再試行対象に含められる。全法令バッチ同士はファイルロックで排他する。保存済みファイルの検証と再取得は法令ID指定の取得処理でも実施できる。
@@ -103,6 +109,12 @@ e-Gov の民法時点指定本文では、2023年3月31日版に第918条第2項
 `--all` は取得前に選んだ版IDと履歴一覧のハッシュを履歴キャッシュの `.pending-batch.json` に保存する。処理が途中で終了した場合は、同じ `--output` で再開し、一覧の先頭から順に取得記録を復元する。取得済みの本文は版IDを再検証して再利用する。結果を確定した後に出力の書き込みが中断した場合は、確定済みの記録を再発行する。
 
 e-Govの8版を選択し、1版をキャッシュした時点で取得プロセスを `SIGKILL` で終了した。再開後の記録には当初の8版が同じ順序と履歴一覧ハッシュで含まれ、独立XML監査で差異は0件だった。中断と再開は計7.27秒。空の本文キャッシュから8版を再取得したところ、3.51秒で全本文のハッシュが再現した。取得記録の出力直前に中断する回帰テストも通過した。保存済み本文を用いた構造の再検査は `python -m jplaw.history_audit --verify --manifest evidence/history-resumed-batch.json --output evidence/history-resumed-batch-audit.json` で実行できる。 [取得記録](evidence/history-resumed-batch.json) · [構造監査](evidence/history-resumed-batch-audit.json)
+
+### 引用先の優先順位を使わない履歴本文の取得
+
+引用先としての頻度によらず版ID順で124法令の1,024版を要求し、再試行を含めて1,022版を保存した。残る2版は再試行でもHTTP 404だった。独立XML監査で9,057,723要素、1,868,582の構造節点、2,320,172文を照合し、差異は0件。履歴一覧54,429版のうち本文保存済みは18,796版。本文がない35,633版の内訳は、失敗記録あり14版、記録なし35,619版。取得順の偏りを減らすため、次の通常バッチでは `--spread-laws` で保存・索引化・取得試行した版が少ない法令を優先する。 [初回取得記録](evidence/history-national-first-unprioritized-batch.json) · [再試行記録](evidence/history-national-first-unprioritized-retry.json) · [構造監査](evidence/history-national-first-unprioritized-xml-audit.json) · [再試行の構造監査](evidence/history-national-first-unprioritized-retry-xml-audit.json) · [履歴本文台帳](evidence/history-coverage-after-national-first.json)
+
+基準索引と履歴一覧を取得した環境で `python -m jplaw.history_text --replay-manifest evidence/history-national-first-unprioritized-batch.json --replay-manifest evidence/history-national-first-unprioritized-retry.json --output data/history-national-first-unprioritized-replay.json` を実行し、成功応答を再取得してハッシュを照合する。続けて `make history-national-first-xml-audit` で独立XML監査を再生する。
 
 ### 履歴参照の候補版を全件照合
 

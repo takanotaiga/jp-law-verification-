@@ -16,7 +16,7 @@ import xml.etree.ElementTree as ET
 import zipfile
 
 from jplaw.audit import independent
-from jplaw.asof_probe import asof_urls, probe, read_asof_body
+from jplaw.asof_probe import asof_urls, has_asof_archive, probe, read_asof_archive, read_asof_body
 from jplaw.cite import Edition, Titles, citations, key, legal_address_node, number
 from jplaw.crossref_asof import evaluate as evaluate_asof
 from jplaw.crossref_asof_audit import address_paths, audit as audit_asof, audit_catalog_dates, audit_census
@@ -29,7 +29,7 @@ from jplaw.history_evaluation import evaluation_dates
 from jplaw.history_gap_audit import NAMESPACE as GAP_NAMESPACE, generate as generate_gap_proofs, observe as observe_gap
 from jplaw.history_lookup import date_candidates
 from jplaw.history_target_refresh import refresh, subset as select_target_citations, verify_source_spans
-from jplaw.history_text import (acquire, acquire_batch, acquisition_order, citation_priority, manifest_checksums, read_history_body,
+from jplaw.history_text import (acquire, acquire_batch, acquisition_order, citation_priority, law_coverage_order, manifest_checksums, read_history_body,
                                 retrieve_entries, unresolved_coverage)
 from jplaw.history_unqualified_items import TABLE_NODES, inspect_address, numbered_table_rows, prefetch_dates
 from jplaw.history_unqualified_proof import NAMESPACE as ITEM_NAMESPACE, generate as generate_item_proofs
@@ -281,6 +281,14 @@ class HistoricalEditionTests(unittest.TestCase):
         coverage = unresolved_coverage(report)
         self.assertEqual(acquisition_order(frequencies, frequencies, None, 2), ["a", "b"])
         self.assertEqual(acquisition_order(frequencies, frequencies, coverage, 2), ["a", "c"])
+
+    def test_law_coverage_order_does_not_begin_at_the_same_law_each_batch(self):
+        pending = ["A_20180101_X", "A_20190101_X", "B_20200101_X", "B_20210101_X", "C_20190101_X"]
+        attempted = {"A_20170101_X", "B_20170101_X", "C_20170101_X"}
+        first = law_coverage_order(pending, attempted, 2)
+        self.assertEqual(first, ["A_20180101_X", "B_20200101_X"])
+        replay = law_coverage_order(set(pending) - set(first), attempted | set(first), 3)
+        self.assertEqual(replay, ["C_20190101_X", "A_20190101_X", "B_20210101_X"])
 
     def test_target_refresh_subset_uses_exclusive_date_floor(self):
         targets = [{"status": "body-unavailable"}]
@@ -704,9 +712,9 @@ class OfficialCorpusTests(unittest.TestCase):
 
     def test_unqualified_item_does_not_accept_hidden_misnumbered_or_multiply_scoped_table(self):
         path = Path("data/api/asof-text/408AC0000000109/2024-04-01.xml")
-        if not path.exists():
+        if not has_asof_archive(path):
             self.skipTest("Requires the saved Civil Procedure Code response")
-        raw = path.read_bytes()
+        raw = read_asof_archive(path)
         revision = ET.fromstring(raw).findtext("revision_info/law_revision_id")
 
         def project(data):
@@ -755,7 +763,7 @@ class OfficialCorpusTests(unittest.TestCase):
         report = json.loads(Path("evidence/history-128-asof-census.json").read_bytes())
         observed = report["observations"][0]
         body = data / "api/asof-text" / observed["law"] / f"{observed['date']}.xml"
-        if not body.exists() or any(read_history_body(data, row["source_revision"]) is None
+        if not has_asof_archive(body) or any(read_history_body(data, row["source_revision"]) is None
                                     for row in observed["results"]):
             self.skipTest("Requires the archived as-of response and historical citation sources")
         self.assertEqual(audit_asof(data, {"observations": [observed]})["mismatches"], [])

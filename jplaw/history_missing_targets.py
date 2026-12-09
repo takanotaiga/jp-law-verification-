@@ -7,7 +7,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 
-from .asof_probe import archive_asof, asof_urls, inspect_response
+from .asof_probe import archive_asof, asof_urls, has_asof_archive, inspect_response
 from .crossref_asof import evaluate as compare_date_selected
 from .crossref_asof_audit import audit, audit_census
 from .history_text import read_history_body
@@ -61,7 +61,7 @@ def restore_date_responses(root, observations):
                 or group["url"] not in urls):
             raise ValueError("The retained date-response identity is invalid")
         path = root / "api/asof-text" / law / f"{day}.xml"
-        if path.exists():
+        if has_asof_archive(path):
             continue
         archive = read_history_body(root, revision)
         if archive and sha256(archive[1]).hexdigest() == group["sha256"] and inspect_response(archive[1], law) == revision:

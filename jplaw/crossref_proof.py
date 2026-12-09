@@ -5,7 +5,7 @@ import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from .asof_probe import inspect_response
+from .asof_probe import inspect_response, read_asof_archive
 from .audit import independent
 from .crossref_asof_audit import audit, audit_census
 from .prove import check, lean_list, lean_string
@@ -82,7 +82,7 @@ def generate(data, report, baseline, *, recovered_only=False):
                    and (not recovered_only or (row["local_status"] == "body-unavailable" and row["catalog_match"]))]
         if not entries:
             continue
-        raw = (data / "api/asof-text" / group["law"] / f"{group['date']}.xml").read_bytes()
+        raw = read_asof_archive(data / "api/asof-text" / group["law"] / f"{group['date']}.xml")
         if sha256(raw).hexdigest() != group["sha256"]:
             raise ValueError("Target response hash differs after source audit")
         revision = inspect_response(raw, group["law"])
