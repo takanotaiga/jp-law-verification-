@@ -1,0 +1,126 @@
+{
+  "amendments": [
+    {
+      "house": {
+        "ndl_id": "0000120356",
+        "sha256": "d69acd6b384fe0c2ad66e64b4ce293c114d55e5f23a72293d55741503ac77051",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17420100427026.htm"
+      },
+      "law_number": "平成22年法律第26号",
+      "main": {
+        "end": "CB00007",
+        "sha256": "dfc5516c72d3ece5ebdc2bdb21ed25c43b62dcd7b2b975ff75af645eb3b91b8c",
+        "start": "CA00003"
+      }
+    },
+    {
+      "compound_insertions": [
+        {
+          "end": "CA00022",
+          "start": "CA00014"
+        }
+      ],
+      "house": {
+        "ndl_id": "0000123257",
+        "sha256": "6692ff6a611fe98cf0ecea59c7cedb07687df083569bd5a7fa1d3a79376e318d",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110624074.htm"
+      },
+      "law_number": "平成23年法律第74号",
+      "main": {
+        "end": "CB00038",
+        "sha256": "766407121036e7a38219e2c4713274a21e02cb71b5a3124ab3b5e3494b292f88",
+        "start": "CA00003"
+      }
+    },
+    {
+      "compound_insertions": [
+        {
+          "end": "CA00035",
+          "start": "CA00010"
+        }
+      ],
+      "date": {
+        "kind": "dependent-original",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "xml": {
+          "revision": "425AC0000000050_20160601_000000000000000",
+          "sha256": "e978c2a22314deb010e5ea66e73747d72b6a5640e395b5277fe399c484c56dfa"
+        }
+      },
+      "house": {
+        "ndl_id": "0000129751",
+        "sha256": "f4c0f6158670ed943e191ec19258ff4c1161b2ec5c97e9a14da20e89e631ac79",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18320130619049.htm"
+      },
+      "law_number": "平成25年法律第49号",
+      "main": {
+        "end": "CB00037",
+        "sha256": "0eaa1039f44e0abc2abaf742311752920d60710244d71af75db87bcbe3ebbdeb",
+        "start": "CA00003"
+      }
+    },
+    {
+      "date": {
+        "kind": "own-original",
+        "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "xml": {
+          "revision": "425AC0000000086_20140520_000000000000000",
+          "sha256": "083559912f86655f6d66fe37dad431394ad5830b068439c5134967318a8faab1"
+        }
+      },
+      "house": {
+        "ndl_id": "0000130736",
+        "sha256": "1f26013d12f493e926c9f842402a2cb92c0284a5920ea0477be3157cc28df14e",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18520131127086.htm"
+      },
+      "indirect": {
+        "end": "DB00054",
+        "sha256": "6185008e114571db319ffeb4cfc7abfdef41bffde45b4284bf0bbe63e6b45d1c",
+        "start": "DA00052"
+      },
+      "law_number": "平成25年法律第86号",
+      "main": {
+        "end": "DB00032",
+        "sha256": "e93b3b92eaf80104202e055382a0af49f81a6eae444ad2f1c007c2257215e655",
+        "start": "DA00028"
+      }
+    },
+    {
+      "date": {
+        "kind": "consolidated-amendment"
+      },
+      "house": {
+        "ndl_id": "0000139699",
+        "sha256": "0c7bd2861547a1dc2e24aba3954d59d6526aedca2b3a769054e728ad73d586b0",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19020160603054.htm"
+      },
+      "law_number": "平成28年法律第54号",
+      "main": {
+        "end": "CB00224",
+        "sha256": "d97b7f6c3fb56a6acbd7d42532678e514f7c90bec4c816a36ef2bc60de409f86",
+        "start": "CA00221"
+      }
+    }
+  ],
+  "comparison": {
+    "revision": "140AC0000000045_20160623_428AC0000000054",
+    "sha256": "8eb3f27bc0da03583f26634234dc0b9f5941c0420e5689a4763cf872987b5149"
+  },
+  "earlier_act": {
+    "house": {
+      "ndl_id": "0000110200",
+      "sha256": "cc273a8090b4015e789bcec1545de5815f408f34e1a9148735fd7b57b2171561",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16620070523054.htm"
+    },
+    "main": {
+      "end": "DA00006",
+      "sha256": "07c9eaa0b2af5ff14452cb44ee648ae82db5990d8513dc2ae186d480f2fe2d05",
+      "start": "CA00002"
+    },
+    "supplement": {
+      "end": null,
+      "sha256": "ddcc3c257cfbec50a37cf043b9c3212510856bd4e8e013bfc7d8f40d72770a8f",
+      "start": "DA00018"
+    }
+  }
+}

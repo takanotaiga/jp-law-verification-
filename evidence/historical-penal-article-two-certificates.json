@@ -1,0 +1,122 @@
+{
+  "bindings": {
+    "26912fa952b070dffd2ec7cfd8aa209a3292b09a610c8c4e33e857b6f2c302d5": {
+      "citation": {
+        "address": [
+          "2",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "140AC0000000045"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治四十年法律第四十五号）第二条",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          46,
+          62
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "chronology-and-pending-display",
+      "law": "140AC0000000045",
+      "report_sha256": "a75fea89d79e5df97123f80decc92badf1b922ce86b1ac5323a1cd2756392b03"
+    },
+    "2b42113e0c098d9aa989db5d7578d423c79d02afa8d386bc677c9bce007cf689": {
+      "citation": {
+        "address": [
+          "2",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "140AC0000000045"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治四十年法律第四十五号）第二条",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          46,
+          62
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "complete-article-numbering-and-edition-agreement",
+      "law": "140AC0000000045",
+      "report_sha256": "a75fea89d79e5df97123f80decc92badf1b922ce86b1ac5323a1cd2756392b03"
+    },
+    "77cb783b3f3e064ab7eb5aa81b90a5202daaa19199b2a75dae318580f508726f": {
+      "citation": {
+        "address": [
+          "2",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "140AC0000000045"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治四十年法律第四十五号）第二条",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          46,
+          62
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "complete-inventory-and-direct-scopes",
+      "law": "140AC0000000045",
+      "report_sha256": "a75fea89d79e5df97123f80decc92badf1b922ce86b1ac5323a1cd2756392b03"
+    },
+    "edf18762ee4c37be4297a74978ea45f600645e19ff56164ff0a480cea1d988b1": {
+      "citation": {
+        "address": [
+          "2",
+          "",
+          ""
+        ],
+        "asof": "2014-12-01",
+        "law_candidates": [
+          "140AC0000000045"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "明治四十年法律第四十五号）第二条",
+        "revision": "416AC0000000075_20141201_425AC0000000045",
+        "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+        "span": [
+          46,
+          62
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "kind": "indirect-amendment-hits-only-supplementary-article",
+      "law": "140AC0000000045",
+      "report_sha256": "a75fea89d79e5df97123f80decc92badf1b922ce86b1ac5323a1cd2756392b03"
+    }
+  },
+  "kernel_inputs": {
+    "JPVerify/AmendmentScope.lean": "5add4488898047362ce364eb62767d4a1ecec83b0529ba87268261c7fa027a6a",
+    "JPVerify/ArticleTextHistory.lean": "a793b6f9981cc40df365d8dc385931f2d706bd71f9c98e739a5fdd70236e6601",
+    "JPVerify/CommencementSchedule.lean": "715f2dc6c5ad103c4b3614483a4cff679b1516712a182a875d70005fee7a59d1",
+    "JPVerify/HistoricalStability.lean": "579e4555f628610f435202a82bcfa7ec789b479abe468375266b26964d004358",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "lean_sha256": "907fd8866646eb44f001cb9ce0d62bbc567d38c9e132b75381d8027ca94cfe3e",
+  "namespace": "JPVerify.PenalArticleTwoHistoryCertificates",
+  "report_sha256": "a75fea89d79e5df97123f80decc92badf1b922ce86b1ac5323a1cd2756392b03"
+}

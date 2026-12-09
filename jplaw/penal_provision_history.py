@@ -104,7 +104,7 @@ def source_list(document, spec, event):
     return {**source, "selected_row": entry}, [{**entry, "text": entry["selector"]}]
 
 
-def direct_residue(rows):
+def direct_residue(rows, *, target=TARGET):
     groups = groups_in([(row["anchor"], row["text"]) for row in rows], whole_replacements=True)
     for group in groups:
         divisions = [index for _, index in group["path"]]
@@ -137,8 +137,8 @@ def direct_residue(rows):
         intervals = {(address(match[1]), address(match[2])) for match in RANGE.finditer(operation)}
         scope["main"]["articles"] = sorted(set(scope["main"]["articles"]) | mentions)
         scope["main"]["ranges"] = sorted(set(scope["main"]["ranges"]) | intervals)
-    if reaches(scope, "main", TARGET):
-        raise ValueError("Residual direct amendment may reach Penal Code Article 4-2")
+    if reaches(scope, "main", target):
+        raise ValueError(f"Residual direct amendment may reach Penal Code Article {target}")
     return {"scope": scope["main"], "divisions": groups, "operands": operands, "single_insertions": single_insertions}
 
 

@@ -13,7 +13,7 @@ ASOF ?= 2026-12-08
 .PHONY: local-government-facility-text-audit
 .PHONY: local-government-archived-text-audit
 .PHONY: legacy-citation-comparison-audit legacy-civil-preservation-audit
-.PHONY: shared-legacy-commencement-audit legacy-stable-article-audit penal-provision-history-audit
+.PHONY: shared-legacy-commencement-audit legacy-stable-article-audit penal-provision-history-audit penal-article-two-history-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -384,6 +384,16 @@ penal-provision-history-audit: legacy-citation-comparison-audit
 		--output evidence/historical-penal-provision-replay.json \
 		--lean-output evidence/cases/PenalProvisionHistoryCertificates.lean \
 		--proof-manifest evidence/historical-penal-provision-certificates.json
+
+penal-article-two-history-audit: legacy-citation-comparison-audit
+	lake build
+	$(PYTHON) -m jplaw.penal_article_two_history --verify \
+		--ndl-report evidence/historical-ndl-index-gaps.json \
+		--captures evidence/legacy-citation-comparison.json \
+		--review research/penal-article-two-history.json \
+		--output evidence/historical-penal-article-two-stability.json \
+		--lean-output evidence/cases/PenalArticleTwoHistoryCertificates.lean \
+		--proof-manifest evidence/historical-penal-article-two-certificates.json
 
 report:
 	$(PYTHON) -m jplaw.changes

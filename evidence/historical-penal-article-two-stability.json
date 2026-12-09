@@ -1,0 +1,2129 @@
+{
+  "amendments": [
+    {
+      "archive_statuses": [
+        {
+          "status": "pending",
+          "timestamp": "20070826162544"
+        },
+        {
+          "status": "pending",
+          "timestamp": "20070930221113"
+        },
+        {
+          "status": "commenced",
+          "timestamp": "20140812031725"
+        },
+        {
+          "status": "commenced",
+          "timestamp": "20141207223108"
+        }
+      ],
+      "asof_status": "commenced",
+      "calendar": {
+        "corroboration": null,
+        "exceptions": [
+          {
+            "date_clause": "公布の日から起算して六月を超えない範囲内において政令で定める日",
+            "main_operands": [
+              2,
+              499
+            ],
+            "number": 1,
+            "selector": "第二条中刑事訴訟法第四百九十九条の改正規定並びに附則第四条及び第五条の規定",
+            "source": {
+              "anchor": "DA00018",
+              "paragraph": 19,
+              "text": "第一条　この法律は、公布の日から施行する。ただし、第二条中刑事訴訟法第四百九十九条の改正規定並びに附則第四条及び第五条の規定は、公布の日から起算して六月を超えない範囲内において政令で定める日から施行する。"
+            },
+            "window": {
+              "earliest": "2010-04-27",
+              "kind": "statutory-deadline",
+              "latest": "2010-10-27"
+            }
+          }
+        ],
+        "fixed_window": [
+          "2010-04-27",
+          "2010-04-27"
+        ],
+        "general": {
+          "earliest": "2010-04-27",
+          "kind": "on-publication",
+          "latest": "2010-04-27"
+        },
+        "marker": {
+          "anchor": "DA00016",
+          "paragraph": 17,
+          "text": "附　則"
+        },
+        "phase": null,
+        "selected_window": [
+          "2010-04-27",
+          "2010-04-27"
+        ],
+        "separate_application": null,
+        "source": {
+          "anchor": "DA00018",
+          "paragraph": 19,
+          "text": "第一条　この法律は、公布の日から施行する。ただし、第二条中刑事訴訟法第四百九十九条の改正規定並びに附則第四条及び第五条の規定は、公布の日から起算して六月を超えない範囲内において政令で定める日から施行する。"
+        }
+      },
+      "comparison_supplement": {
+        "dated_label": "2010-04-27",
+        "extract": true,
+        "law_number": "平成二二年四月二七日法律第二六号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[24]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[24]"
+      },
+      "indirect": null,
+      "law_number": "平成22年法律第26号",
+      "main": {
+        "boundary": {
+          "anchor": "CB00007",
+          "paragraph": 8,
+          "text": "（刑事訴訟法の一部改正）"
+        },
+        "compound_insertions": [],
+        "coordinate": [
+          "main",
+          "条",
+          1
+        ],
+        "divisions": [],
+        "opening": {
+          "anchor": "CA00003",
+          "paragraph": 4,
+          "text": "第一条　刑法（明治四十年法律第四十五号）の一部を次のように改正する。"
+        },
+        "operands": [
+          {
+            "anchor": "CA00004",
+            "area": "main",
+            "articles": [
+              [
+                31
+              ]
+            ],
+            "paragraph": 5,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00005",
+            "area": "main",
+            "articles": [
+              [
+                32
+              ]
+            ],
+            "paragraph": 6,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00006",
+            "area": "main",
+            "articles": [
+              [
+                34
+              ]
+            ],
+            "paragraph": 7,
+            "ranges": []
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              31
+            ],
+            [
+              32
+            ],
+            [
+              34
+            ]
+          ],
+          "ranges": []
+        },
+        "sha256": "dfc5516c72d3ece5ebdc2bdb21ed25c43b62dcd7b2b975ff75af645eb3b91b8c",
+        "single_insertions": []
+      },
+      "ndl_event": {
+        "announcement": "平成22年4月27日法律第26号",
+        "note": "平成22年4月27日号外　法律第26号〔刑法及び刑事訴訟法の一部を改正する法律一条による改正〕",
+        "promulgated": "2010-04-27",
+        "related_ndl_id": "0000120356",
+        "relation": "改正"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/11274e18e65d189350f91c7358d47489dbc949cb609ea25816ca39d392dc9a7b.html",
+        "bytes": 9915,
+        "ndl_link": null,
+        "page_title": "刑法及び刑事訴訟法の一部を改正する法律",
+        "sha256": "d69acd6b384fe0c2ad66e64b4ce293c114d55e5f23a72293d55741503ac77051",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17420100427026.htm"
+      }
+    },
+    {
+      "archive_statuses": [
+        {
+          "status": "pending",
+          "timestamp": "20070826162544"
+        },
+        {
+          "status": "pending",
+          "timestamp": "20070930221113"
+        },
+        {
+          "status": "commenced",
+          "timestamp": "20140812031725"
+        },
+        {
+          "status": "commenced",
+          "timestamp": "20141207223108"
+        }
+      ],
+      "asof_status": "commenced",
+      "calendar": {
+        "corroboration": null,
+        "exceptions": [
+          {
+            "date_clause": "公布の日から起算して一年を超えない範囲内において政令で定める日",
+            "main_operands": [
+              2,
+              3,
+              4,
+              5,
+              71
+            ],
+            "number": 1,
+            "selector": "第二条の規定、第三条中組織的な犯罪の処罰及び犯罪収益の規制等に関する法律（以下「組織的犯罪処罰法」という。）第七十一条第一項の改正規定、第四条及び第五条の規定並びに附則第十条から第十二条まで及び第十六条の規定",
+            "source": {
+              "anchor": "DA00239",
+              "paragraph": 243,
+              "text": "一　第二条の規定、第三条中組織的な犯罪の処罰及び犯罪収益の規制等に関する法律（以下「組織的犯罪処罰法」という。）第七十一条第一項の改正規定、第四条及び第五条の規定並びに附則第十条から第十二条まで及び第十六条の規定　公布の日から起算して一年を超えない範囲内において政令で定める日"
+            },
+            "window": {
+              "earliest": "2011-06-24",
+              "kind": "statutory-deadline",
+              "latest": "2012-06-24"
+            }
+          },
+          {
+            "date_clause": "サイバー犯罪に関する条約が日本国について効力を生ずる日",
+            "main_operands": [
+              6
+            ],
+            "number": 2,
+            "selector": "第六条の規定",
+            "source": {
+              "anchor": "DA00240",
+              "paragraph": 244,
+              "text": "二　第六条の規定　サイバー犯罪に関する条約が日本国について効力を生ずる日"
+            },
+            "window": null
+          },
+          {
+            "date_clause": "児童買春、児童ポルノに係る行為等の処罰及び児童の保護等に関する法律の一部を改正する法律（平成二十三年法律第▼▼▼号。同条及び附則第五十九条において「児童買春等処罰法一部改正法」という。）の公布の日又はこの法律の施行の日（以下「施行日」という。）のいずれか遅い日",
+            "main_operands": [],
+            "number": 3,
+            "selector": "附則第五十八条の規定",
+            "source": {
+              "anchor": "DA00241",
+              "paragraph": 245,
+              "text": "三　附則第五十八条の規定　児童買春、児童ポルノに係る行為等の処罰及び児童の保護等に関する法律の一部を改正する法律（平成二十三年法律第▼▼▼号。同条及び附則第五十九条において「児童買春等処罰法一部改正法」という。）の公布の日又はこの法律の施行の日（以下「施行日」という。）のいずれか遅い日"
+            },
+            "window": null
+          },
+          {
+            "date_clause": "労働者派遣事業の適正な運営の確保及び派遣労働者の就業条件の整備等に関する法律等の一部を改正する法律（平成二十三年法律第▼▼▼号。同条及び附則第六十一条において「労働者派遣法等一部改正法」という。）の公布の日又は施行日のいずれか遅い日",
+            "main_operands": [],
+            "number": 4,
+            "selector": "附則第六十条の規定",
+            "source": {
+              "anchor": "DA00242",
+              "paragraph": 246,
+              "text": "四　附則第六十条の規定　労働者派遣事業の適正な運営の確保及び派遣労働者の就業条件の整備等に関する法律等の一部を改正する法律（平成二十三年法律第▼▼▼号。同条及び附則第六十一条において「労働者派遣法等一部改正法」という。）の公布の日又は施行日のいずれか遅い日"
+            },
+            "window": null
+          },
+          {
+            "date_clause": "不正競争防止法の一部を改正する法律（平成二十三年法律第六十二号。同条及び附則第六十三条において「不正競争防止法一部改正法」という。）の公布の日又は施行日のいずれか遅い日",
+            "main_operands": [],
+            "number": 5,
+            "selector": "附則第六十二条の規定",
+            "source": {
+              "anchor": "DA00243",
+              "paragraph": 247,
+              "text": "五　附則第六十二条の規定　不正競争防止法の一部を改正する法律（平成二十三年法律第六十二号。同条及び附則第六十三条において「不正競争防止法一部改正法」という。）の公布の日又は施行日のいずれか遅い日"
+            },
+            "window": null
+          }
+        ],
+        "fixed_window": [
+          "2011-07-14",
+          "2011-07-14"
+        ],
+        "general": {
+          "earliest": "2011-07-14",
+          "kind": "fixed-elapsed-calendar-time",
+          "latest": "2011-07-14"
+        },
+        "marker": {
+          "anchor": "DA00236",
+          "paragraph": 240,
+          "text": "附　則"
+        },
+        "phase": null,
+        "selected_window": [
+          "2011-07-14",
+          "2011-07-14"
+        ],
+        "separate_application": null,
+        "source": {
+          "anchor": "DA00238",
+          "paragraph": 242,
+          "text": "第一条　この法律は、公布の日から起算して二十日を経過した日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+        }
+      },
+      "comparison_supplement": {
+        "dated_label": "2011-06-24",
+        "extract": true,
+        "law_number": "平成二三年六月二四日法律第七四号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[25]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して二十日を経過した日から施行する。"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[25]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+            "text": "ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[25]"
+      },
+      "indirect": null,
+      "law_number": "平成23年法律第74号",
+      "main": {
+        "boundary": {
+          "anchor": "CB00038",
+          "paragraph": 42,
+          "text": "（刑事訴訟法の一部改正）"
+        },
+        "compound_insertions": [
+          {
+            "command": {
+              "anchor": "CA00014",
+              "paragraph": 18,
+              "text": "第九十六条の三の見出しを「（公契約関係競売等妨害）」に改め、同条第一項中「入札」の下に「で契約を締結するためのもの」を加え、「二年以下の懲役又は二百五十万円以下の罰金に処する」を「三年以下の懲役若しくは二百五十万円以下の罰金に処し、又はこれを併科する」に改め、第二編第五章中同条を第九十六条の六とし、第九十六条の二の次に次の三条を加える。"
+            },
+            "containing_divisions": [
+              2,
+              5
+            ],
+            "inserted_articles": [
+              [
+                96,
+                3
+              ],
+              [
+                96,
+                4
+              ],
+              [
+                96,
+                5
+              ]
+            ],
+            "payload_boundary": {
+              "anchor": "CA00022",
+              "paragraph": 26,
+              "text": "第二編第十九章の次に次の一章を加える。"
+            },
+            "predecessor": [
+              96,
+              2
+            ],
+            "renumbered_to": [
+              96,
+              6
+            ]
+          }
+        ],
+        "coordinate": [
+          "main",
+          "条",
+          1
+        ],
+        "divisions": [
+          {
+            "anchor": "CA00022",
+            "operation": "第二編第十九章の次に次の一章を加える。",
+            "path": [
+              [
+                0,
+                2
+              ],
+              [
+                1,
+                19
+              ]
+            ]
+          }
+        ],
+        "opening": {
+          "anchor": "CA00003",
+          "paragraph": 4,
+          "text": "第一条　刑法（明治四十年法律第四十五号）の一部を次のように改正する。"
+        },
+        "operands": [
+          {
+            "anchor": "CA00007",
+            "area": "main",
+            "articles": [
+              [
+                96
+              ]
+            ],
+            "paragraph": 11,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00008",
+            "area": "main",
+            "articles": [
+              [
+                96,
+                2
+              ]
+            ],
+            "paragraph": 12,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00010",
+            "area": "main",
+            "articles": [
+              [
+                96,
+                2
+              ]
+            ],
+            "paragraph": 14,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00014",
+            "area": "main",
+            "articles": [
+              [
+                96,
+                2
+              ],
+              [
+                96,
+                3
+              ],
+              [
+                96,
+                6
+              ]
+            ],
+            "paragraph": 18,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00016",
+            "area": "main",
+            "articles": [
+              [
+                96,
+                3
+              ]
+            ],
+            "paragraph": 20,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00019",
+            "area": "main",
+            "articles": [
+              [
+                96,
+                4
+              ]
+            ],
+            "paragraph": 23,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00021",
+            "area": "main",
+            "articles": [
+              [
+                96,
+                5
+              ]
+            ],
+            "paragraph": 25,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00025",
+            "area": "main",
+            "articles": [
+              [
+                168,
+                2
+              ]
+            ],
+            "paragraph": 29,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00031",
+            "area": "main",
+            "articles": [
+              [
+                168,
+                3
+              ]
+            ],
+            "paragraph": 35,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00032",
+            "area": "main",
+            "articles": [
+              [
+                175
+              ]
+            ],
+            "paragraph": 36,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00034",
+            "area": "main",
+            "articles": [
+              [
+                175
+              ]
+            ],
+            "paragraph": 38,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00036",
+            "area": "main",
+            "articles": [
+              [
+                234,
+                2
+              ]
+            ],
+            "paragraph": 40,
+            "ranges": []
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              96
+            ],
+            [
+              96,
+              2
+            ],
+            [
+              96,
+              3
+            ],
+            [
+              96,
+              4
+            ],
+            [
+              96,
+              5
+            ],
+            [
+              96,
+              6
+            ],
+            [
+              168,
+              2
+            ],
+            [
+              168,
+              3
+            ],
+            [
+              175
+            ],
+            [
+              234,
+              2
+            ]
+          ],
+          "ranges": []
+        },
+        "sha256": "766407121036e7a38219e2c4713274a21e02cb71b5a3124ab3b5e3494b292f88",
+        "single_insertions": []
+      },
+      "ndl_event": {
+        "announcement": "平成23年6月24日法律第74号",
+        "note": "平成23年6月24日号外　法律第74号〔情報処理の高度化等に対処するための刑法等の一部を改正する法律一条による改正〕",
+        "promulgated": "2011-06-24",
+        "related_ndl_id": "0000123257",
+        "relation": "改正"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/ee312146ddcf1dcb0cc78428716260b54dd2c7ad1e27e9885ca4af909ffe0761.html",
+        "bytes": 94156,
+        "ndl_link": null,
+        "page_title": "情報処理の高度化等に対処するための刑法等の一部を改正する法律",
+        "sha256": "6692ff6a611fe98cf0ecea59c7cedb07687df083569bd5a7fa1d3a79376e318d",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110624074.htm"
+      }
+    },
+    {
+      "archive_statuses": [
+        {
+          "status": "pending",
+          "timestamp": "20070826162544"
+        },
+        {
+          "status": "pending",
+          "timestamp": "20070930221113"
+        },
+        {
+          "status": "pending",
+          "timestamp": "20140812031725"
+        },
+        {
+          "status": "pending",
+          "timestamp": "20141207223108"
+        }
+      ],
+      "asof_status": "pending",
+      "calendar": {
+        "corroboration": {
+          "date": "2016-06-01",
+          "edition": {
+            "amendment": "",
+            "archive": "api/historical-text/425AC0000000050_20160601_000000000000000.xml",
+            "date": "2016-06-01",
+            "law_number": "平成二十五年法律第五十号",
+            "revision": "425AC0000000050_20160601_000000000000000",
+            "sha256": "e978c2a22314deb010e5ea66e73747d72b6a5640e395b5277fe399c484c56dfa",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000050_20160601_000000000000000?response_format=xml"
+          },
+          "kind": "dependent-original",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "text": "この法律は、刑法等の一部を改正する法律（平成二十五年法律第四十九号）の施行の日から施行する。"
+        },
+        "exceptions": [
+          {
+            "date_clause": "公布の日から起算して二年を超えない範囲内において政令で定める日",
+            "main_operands": [
+              3,
+              51,
+              53
+            ],
+            "number": 1,
+            "selector": "第三条中更生保護法第五十一条第二項第六号を同項第七号とし、同項第五号の次に一号を加える改正規定及び同法第五十三条第一項の改正規定並びに次条第二項の規定",
+            "source": {
+              "anchor": "DA00105",
+              "paragraph": 109,
+              "text": "第一条　この法律は、公布の日から起算して三年を超えない範囲内において政令で定める日から施行する。ただし、第三条中更生保護法第五十一条第二項第六号を同項第七号とし、同項第五号の次に一号を加える改正規定及び同法第五十三条第一項の改正規定並びに次条第二項の規定は、公布の日から起算して二年を超えない範囲内において政令で定める日から施行する。"
+            },
+            "window": {
+              "earliest": "2013-06-19",
+              "kind": "statutory-deadline",
+              "latest": "2015-06-19"
+            }
+          }
+        ],
+        "fixed_window": [
+          "2016-06-01",
+          "2016-06-01"
+        ],
+        "general": {
+          "earliest": "2013-06-19",
+          "kind": "statutory-deadline",
+          "latest": "2016-06-19"
+        },
+        "marker": {
+          "anchor": "DA00103",
+          "paragraph": 107,
+          "text": "附　則"
+        },
+        "phase": null,
+        "selected_window": [
+          "2013-06-19",
+          "2016-06-19"
+        ],
+        "separate_application": null,
+        "source": {
+          "anchor": "DA00105",
+          "paragraph": 109,
+          "text": "第一条　この法律は、公布の日から起算して三年を超えない範囲内において政令で定める日から施行する。ただし、第三条中更生保護法第五十一条第二項第六号を同項第七号とし、同項第五号の次に一号を加える改正規定及び同法第五十三条第一項の改正規定並びに次条第二項の規定は、公布の日から起算して二年を超えない範囲内において政令で定める日から施行する。"
+        }
+      },
+      "comparison_supplement": {
+        "dated_label": "2013-06-19",
+        "extract": true,
+        "law_number": "平成二五年六月一九日法律第四九号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[26]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して三年を超えない範囲内において政令で定める日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[26]"
+      },
+      "indirect": null,
+      "law_number": "平成25年法律第49号",
+      "main": {
+        "boundary": {
+          "anchor": "CB00037",
+          "paragraph": 38,
+          "text": "（恩赦法の一部改正）"
+        },
+        "compound_insertions": [
+          {
+            "command": {
+              "anchor": "CA00010",
+              "paragraph": 11,
+              "text": "第二十七条の見出し中「猶予期間」を「刑の全部の執行猶予の猶予期間」に改め、同条中「執行猶予」を「全部の執行猶予」に、「猶予の期間」を「その猶予の期間」に改め、第一編第四章中同条の次に次の六条を加える。"
+            },
+            "containing_divisions": [
+              1,
+              4
+            ],
+            "inserted_articles": [
+              [
+                27,
+                2
+              ],
+              [
+                27,
+                3
+              ],
+              [
+                27,
+                4
+              ],
+              [
+                27,
+                5
+              ],
+              [
+                27,
+                6
+              ],
+              [
+                27,
+                7
+              ]
+            ],
+            "payload_boundary": {
+              "anchor": "CA00035",
+              "paragraph": 36,
+              "text": "第二十九条の見出し中「取消し」を「取消し等」に改め、同条第二項中「とき」の下に「、又は前項の規定により仮釈放の処分が効力を失ったとき」を加え、同項を同条第三項とし、同条第一項の次に次の一項を加える。"
+            },
+            "predecessor": [
+              27
+            ],
+            "renumbered_to": null
+          }
+        ],
+        "coordinate": [
+          "main",
+          "条",
+          1
+        ],
+        "divisions": [],
+        "opening": {
+          "anchor": "CA00003",
+          "paragraph": 4,
+          "text": "第一条　刑法（明治四十年法律第四十五号）の一部を次のように改正する。"
+        },
+        "operands": [
+          {
+            "anchor": "CA00005",
+            "area": "main",
+            "articles": [
+              [
+                25
+              ]
+            ],
+            "paragraph": 6,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00006",
+            "area": "main",
+            "articles": [
+              [
+                25,
+                2
+              ]
+            ],
+            "paragraph": 7,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00007",
+            "area": "main",
+            "articles": [
+              [
+                26
+              ]
+            ],
+            "paragraph": 8,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00008",
+            "area": "main",
+            "articles": [
+              [
+                26,
+                2
+              ]
+            ],
+            "paragraph": 9,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00009",
+            "area": "main",
+            "articles": [
+              [
+                26,
+                3
+              ]
+            ],
+            "paragraph": 10,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00010",
+            "area": "main",
+            "articles": [
+              [
+                27
+              ]
+            ],
+            "paragraph": 11,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00012",
+            "area": "main",
+            "articles": [
+              [
+                27,
+                2
+              ]
+            ],
+            "paragraph": 13,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00019",
+            "area": "main",
+            "articles": [
+              [
+                27,
+                3
+              ]
+            ],
+            "paragraph": 20,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00023",
+            "area": "main",
+            "articles": [
+              [
+                27,
+                4
+              ]
+            ],
+            "paragraph": 24,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00028",
+            "area": "main",
+            "articles": [
+              [
+                27,
+                5
+              ]
+            ],
+            "paragraph": 29,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00032",
+            "area": "main",
+            "articles": [
+              [
+                27,
+                6
+              ]
+            ],
+            "paragraph": 33,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00034",
+            "area": "main",
+            "articles": [
+              [
+                27,
+                7
+              ]
+            ],
+            "paragraph": 35,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00035",
+            "area": "main",
+            "articles": [
+              [
+                29
+              ]
+            ],
+            "paragraph": 36,
+            "ranges": []
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              25
+            ],
+            [
+              25,
+              2
+            ],
+            [
+              26
+            ],
+            [
+              26,
+              2
+            ],
+            [
+              26,
+              3
+            ],
+            [
+              27
+            ],
+            [
+              27,
+              2
+            ],
+            [
+              27,
+              3
+            ],
+            [
+              27,
+              4
+            ],
+            [
+              27,
+              5
+            ],
+            [
+              27,
+              6
+            ],
+            [
+              27,
+              7
+            ],
+            [
+              29
+            ]
+          ],
+          "ranges": []
+        },
+        "sha256": "0eaa1039f44e0abc2abaf742311752920d60710244d71af75db87bcbe3ebbdeb",
+        "single_insertions": []
+      },
+      "ndl_event": {
+        "announcement": "平成25年6月19日法律第49号",
+        "note": "平成25年6月19日号外　法律第49号〔刑法等の一部を改正する法律一条による改正〕",
+        "promulgated": "2013-06-19",
+        "related_ndl_id": "0000129751",
+        "relation": "改正"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/27513bebb02bae6dffe3056753310f1b44efe1c6ff293f4fedb0f4b1bde95334.html",
+        "bytes": 47900,
+        "ndl_link": null,
+        "page_title": "刑法等の一部を改正する法律",
+        "sha256": "f4c0f6158670ed943e191ec19258ff4c1161b2ec5c97e9a14da20e89e631ac79",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18320130619049.htm"
+      }
+    },
+    {
+      "archive_statuses": [
+        {
+          "status": "pending",
+          "timestamp": "20070826162544"
+        },
+        {
+          "status": "pending",
+          "timestamp": "20070930221113"
+        },
+        {
+          "status": "commenced",
+          "timestamp": "20140812031725"
+        },
+        {
+          "status": "commenced",
+          "timestamp": "20141207223108"
+        }
+      ],
+      "asof_status": "commenced",
+      "calendar": {
+        "corroboration": {
+          "date": "2014-05-20",
+          "edition": {
+            "amendment": "",
+            "archive": "api/historical-text/425AC0000000086_20140520_000000000000000.xml",
+            "date": "2014-05-20",
+            "law_number": "平成二十五年法律第八十六号",
+            "revision": "425AC0000000086_20140520_000000000000000",
+            "sha256": "083559912f86655f6d66fe37dad431394ad5830b068439c5134967318a8faab1",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/425AC0000000086_20140520_000000000000000?response_format=xml"
+          },
+          "kind": "own-original",
+          "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+          "text": "この法律は、公布の日から起算して六月を超えない範囲内において政令で定める日から施行する。"
+        },
+        "exceptions": [],
+        "fixed_window": [
+          "2014-05-20",
+          "2014-05-20"
+        ],
+        "general": {
+          "earliest": "2013-11-27",
+          "kind": "statutory-deadline",
+          "latest": "2014-05-27"
+        },
+        "marker": {
+          "anchor": "DA00024",
+          "paragraph": 25,
+          "text": "附　則"
+        },
+        "phase": null,
+        "selected_window": [
+          "2013-11-27",
+          "2014-05-27"
+        ],
+        "separate_application": null,
+        "source": {
+          "anchor": "DA00026",
+          "paragraph": 27,
+          "text": "第一条　この法律は、公布の日から起算して六月を超えない範囲内において政令で定める日から施行する。"
+        }
+      },
+      "comparison_supplement": {
+        "dated_label": "2013-11-27",
+        "extract": true,
+        "law_number": "平成二五年一一月二七日法律第八六号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[27]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して六月を超えない範囲内において政令で定める日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[27]"
+      },
+      "indirect": {
+        "boundary": {
+          "anchor": "DB00054",
+          "paragraph": 55,
+          "text": "（職業安定法等の一部改正）"
+        },
+        "coordinate": [
+          "supplement",
+          "条",
+          7
+        ],
+        "directive": {
+          "anchor": "DA00053",
+          "paragraph": 54,
+          "text": "附則第五条中「前条」を「自動車の運転により人を死傷させる行為等の処罰に関する法律（平成二十五年法律第▼▼▼号）附則第六条」に、「第二百十一条第二項」」を「第六条まで」」に、「第二百十一条第二項の」を「第六条までの罪、同法附則第二条の規定による改正前の刑法第二百八条の二若しくは第二百十一条第二項（自動車の運転により人を死傷させる行為等の処罰に関する法律附則第十四条の規定によりなお従前の例によることとされる場合におけるこれらの規定を含む。）の」に改める。"
+        },
+        "older_supplement": {
+          "boundary": null,
+          "opening": {
+            "anchor": "DA00018",
+            "paragraph": 19,
+            "text": "第五条　この法律の施行前に道路交通法第八十四条第一項に規定する自動車等の運転に関しこの法律による改正前の刑法第二百十一条第一項（附則第二条の規定によりなお従前の例によることとされる場合における当該規定を含む。）の罪を犯した者に対する前条の規定による改正後の道路交通法第九十九条の二第四項第二号ニ及び第百八条の四第三項第三号の規定の適用については、これらの規定中「第二百十一条第二項」とあるのは、「第二百十一条第二項の罪、刑法の一部を改正する法律（平成十九年法律第五十四号）による改正前の刑法第二百十一条第一項（刑法の一部を改正する法律附則第二条の規定によりなお従前の例によることとされる場合における当該規定を含む。）」とする。"
+          },
+          "sha256": "ddcc3c257cfbec50a37cf043b9c3212510856bd4e8e013bfc7d8f40d72770a8f"
+        },
+        "opening": {
+          "anchor": "DA00052",
+          "paragraph": 53,
+          "text": "第七条　刑法の一部を改正する法律（平成十九年法律第五十四号）の一部を次のように改正する。"
+        },
+        "retained_publisher_placeholder": true,
+        "scope": {
+          "main": {
+            "articles": [],
+            "ranges": []
+          },
+          "supplement": {
+            "articles": [
+              [
+                5
+              ]
+            ],
+            "ranges": []
+          }
+        },
+        "sha256": "6185008e114571db319ffeb4cfc7abfdef41bffde45b4284bf0bbe63e6b45d1c"
+      },
+      "law_number": "平成25年法律第86号",
+      "main": {
+        "boundary": {
+          "anchor": "DB00032",
+          "paragraph": 33,
+          "text": "（刑事訴訟法の一部改正）"
+        },
+        "compound_insertions": [],
+        "coordinate": [
+          "supplement",
+          "条",
+          2
+        ],
+        "divisions": [],
+        "opening": {
+          "anchor": "DA00028",
+          "paragraph": 29,
+          "text": "第二条　刑法（明治四十年法律第四十五号）の一部を次のように改正する。"
+        },
+        "operands": [
+          {
+            "anchor": "DA00030",
+            "area": "main",
+            "articles": [
+              [
+                208,
+                2
+              ],
+              [
+                208,
+                3
+              ]
+            ],
+            "paragraph": 31,
+            "ranges": []
+          },
+          {
+            "anchor": "DA00031",
+            "area": "main",
+            "articles": [
+              [
+                211
+              ]
+            ],
+            "paragraph": 32,
+            "ranges": []
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              208,
+              2
+            ],
+            [
+              208,
+              3
+            ],
+            [
+              211
+            ]
+          ],
+          "ranges": []
+        },
+        "sha256": "e93b3b92eaf80104202e055382a0af49f81a6eae444ad2f1c007c2257215e655",
+        "single_insertions": []
+      },
+      "ndl_event": {
+        "announcement": "平成25年11月27日法律第86号",
+        "note": "平成25年11月27日号外　法律第86号〔自動車の運転により人を死傷させる行為等の処罰に関する法律附則二・七条による改正〕",
+        "promulgated": "2013-11-27",
+        "related_ndl_id": "0000130736",
+        "relation": "改正"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/9e9319cc2605a7bc8ea08d607a2357490a1fcfa6cc2633cc953e77926a35b714.html",
+        "bytes": 24437,
+        "ndl_link": null,
+        "page_title": "自動車の運転により人を死傷させる行為等の処罰に関する法律",
+        "sha256": "1f26013d12f493e926c9f842402a2cb92c0284a5920ea0477be3157cc28df14e",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18520131127086.htm"
+      }
+    },
+    {
+      "archive_statuses": [
+        {
+          "status": "pending",
+          "timestamp": "20070826162544"
+        },
+        {
+          "status": "pending",
+          "timestamp": "20070930221113"
+        },
+        {
+          "status": "pending",
+          "timestamp": "20140812031725"
+        },
+        {
+          "status": "pending",
+          "timestamp": "20141207223108"
+        }
+      ],
+      "asof_status": "pending",
+      "calendar": {
+        "corroboration": {
+          "date": "2016-06-23",
+          "edition": {
+            "amendment": "平成二十八年法律第五十四号",
+            "archive": "api/historical-text/140AC0000000045_20160623_428AC0000000054.xml",
+            "date": "2016-06-23",
+            "law_number": "明治四十年法律第四十五号",
+            "revision": "140AC0000000045_20160623_428AC0000000054",
+            "sha256": "8eb3f27bc0da03583f26634234dc0b9f5941c0420e5689a4763cf872987b5149",
+            "url": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20160623_428AC0000000054?response_format=xml"
+          },
+          "kind": "consolidated-amendment"
+        },
+        "exceptions": [
+          {
+            "date_clause": "公布の日",
+            "main_operands": [],
+            "number": 1,
+            "selector": "附則第九条第三項の規定",
+            "source": {
+              "anchor": "DA00383",
+              "paragraph": 390,
+              "text": "一　附則第九条第三項の規定　公布の日"
+            },
+            "window": {
+              "earliest": "2016-06-03",
+              "kind": "on-publication",
+              "latest": "2016-06-03"
+            }
+          },
+          {
+            "date_clause": "公布の日から起算して二十日を経過した日",
+            "main_operands": [
+              1,
+              3,
+              5,
+              8
+            ],
+            "number": 2,
+            "selector": "第一条（刑事訴訟法第九十条、第百五十一条及び第百六十一条の改正規定に限る。）、第三条、第五条及び第八条の規定並びに附則第三条及び第五条の規定",
+            "source": {
+              "anchor": null,
+              "paragraph": 391,
+              "text": "二　第一条（刑事訴訟法第九十条、第百五十一条及び第百六十一条の改正規定に限る。）、第三条、第五条及び第八条の規定並びに附則第三条及び第五条の規定　公布の日から起算して二十日を経過した日"
+            },
+            "window": {
+              "earliest": "2016-06-23",
+              "kind": "fixed-elapsed-calendar-time",
+              "latest": "2016-06-23"
+            }
+          },
+          {
+            "date_clause": "公布の日から起算して六月を超えない範囲内において政令で定める日",
+            "main_operands": [
+              1,
+              6
+            ],
+            "number": 3,
+            "selector": "第一条（前号に掲げる改正規定を除く。）及び第六条の規定並びに次条並びに附則第四条、第六条、第八条、第十条、第十一条（裁判員の参加する刑事裁判に関する法律（平成十六年法律第六十三号）第六十四条第一項の表第四十三条第四項、第六十九条、第七十六条第二項、第八十五条、第百八条第三項、第百二十五条第一項、第百六十三条第一項、第百六十九条、第二百七十八条の二第二項、第二百九十七条第二項、第三百十六条の十一の項及び第六十五条第四項の改正規定に限る。）及び第十二条から第十五条までの規定",
+            "source": {
+              "anchor": "DA00384",
+              "paragraph": 392,
+              "text": "三　第一条（前号に掲げる改正規定を除く。）及び第六条の規定並びに次条並びに附則第四条、第六条、第八条、第十条、第十一条（裁判員の参加する刑事裁判に関する法律（平成十六年法律第六十三号）第六十四条第一項の表第四十三条第四項、第六十九条、第七十六条第二項、第八十五条、第百八条第三項、第百二十五条第一項、第百六十三条第一項、第百六十九条、第二百七十八条の二第二項、第二百九十七条第二項、第三百十六条の十一の項及び第六十五条第四項の改正規定に限る。）及び第十二条から第十五条までの規定　公布の日から起算して六月を超えない範囲内において政令で定める日"
+            },
+            "window": {
+              "earliest": "2016-06-03",
+              "kind": "statutory-deadline",
+              "latest": "2016-12-03"
+            }
+          },
+          {
+            "date_clause": "公布の日から起算して二年を超えない範囲内において政令で定める日",
+            "main_operands": [
+              2,
+              4
+            ],
+            "number": 4,
+            "selector": "第二条（刑事訴訟法第三百一条の次に一条を加える改正規定を除く。）及び第四条の規定並びに附則第七条及び第十一条（前号に掲げる改正規定を除く。）の規定",
+            "source": {
+              "anchor": "DA00385",
+              "paragraph": 393,
+              "text": "四　第二条（刑事訴訟法第三百一条の次に一条を加える改正規定を除く。）及び第四条の規定並びに附則第七条及び第十一条（前号に掲げる改正規定を除く。）の規定　公布の日から起算して二年を超えない範囲内において政令で定める日"
+            },
+            "window": {
+              "earliest": "2016-06-03",
+              "kind": "statutory-deadline",
+              "latest": "2018-06-03"
+            }
+          }
+        ],
+        "fixed_window": [
+          "2016-06-23",
+          "2016-06-23"
+        ],
+        "general": {
+          "earliest": "2016-06-03",
+          "kind": "statutory-deadline",
+          "latest": "2019-06-03"
+        },
+        "marker": {
+          "anchor": "DA00379",
+          "paragraph": 387,
+          "text": "附　則"
+        },
+        "phase": 2,
+        "selected_window": [
+          "2016-06-23",
+          "2016-06-23"
+        ],
+        "separate_application": null,
+        "source": {
+          "anchor": "DA00381",
+          "paragraph": 389,
+          "text": "第一条　この法律は、公布の日から起算して三年を超えない範囲内において政令で定める日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+        }
+      },
+      "comparison_supplement": {
+        "dated_label": "2016-06-03",
+        "extract": true,
+        "law_number": "平成二八年六月三日法律第五四号",
+        "opening_sentences": [
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[28]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "text": "この法律は、公布の日から起算して三年を超えない範囲内において政令で定める日から施行する。"
+          },
+          {
+            "path": "/Law[1]/LawBody[1]/SupplProvision[28]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+            "text": "ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+          }
+        ],
+        "path": "/Law[1]/LawBody[1]/SupplProvision[28]"
+      },
+      "indirect": null,
+      "law_number": "平成28年法律第54号",
+      "main": {
+        "boundary": {
+          "anchor": "CB00224",
+          "paragraph": 232,
+          "text": "（検察審査会法の一部改正）"
+        },
+        "compound_insertions": [],
+        "coordinate": [
+          "main",
+          "条",
+          3
+        ],
+        "divisions": [],
+        "opening": {
+          "anchor": "CA00221",
+          "paragraph": 229,
+          "text": "第三条　刑法（明治四十年法律第四十五号）の一部を次のように改正する。"
+        },
+        "operands": [
+          {
+            "anchor": "CA00222",
+            "area": "main",
+            "articles": [
+              [
+                103
+              ],
+              [
+                104
+              ]
+            ],
+            "paragraph": 230,
+            "ranges": []
+          },
+          {
+            "anchor": "CA00223",
+            "area": "main",
+            "articles": [
+              [
+                105,
+                2
+              ]
+            ],
+            "paragraph": 231,
+            "ranges": []
+          }
+        ],
+        "scope": {
+          "articles": [
+            [
+              103
+            ],
+            [
+              104
+            ],
+            [
+              105,
+              2
+            ]
+          ],
+          "ranges": []
+        },
+        "sha256": "d97b7f6c3fb56a6acbd7d42532678e514f7c90bec4c816a36ef2bc60de409f86",
+        "single_insertions": []
+      },
+      "ndl_event": {
+        "announcement": "平成28年6月3日法律第54号",
+        "note": "平成28年6月3日号外　法律第54号〔刑事訴訟法等の一部を改正する法律三条による改正〕",
+        "promulgated": "2016-06-03",
+        "related_ndl_id": "0000139699",
+        "relation": "改正"
+      },
+      "publication": {
+        "archive": "ndl/house-enactments/bc47a3f3739f4f3af73e83f87cdf5b03434130ca95bd68e3e5ac9b0dffe12c0e.html",
+        "bytes": 113801,
+        "ndl_link": null,
+        "page_title": "刑事訴訟法等の一部を改正する法律",
+        "sha256": "0c7bd2861547a1dc2e24aba3954d59d6526aedca2b3a769054e728ad73d586b0",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/19020160603054.htm"
+      }
+    }
+  ],
+  "assumptions": [
+    "complete-within-pinned-ndl-and-comparator-supplementary-inventories",
+    "capture-day-is-not-a-statutory-enforcement-day",
+    "printed-placeholder-retained-and-not-classified-as-a-statutory-defect",
+    "article-2-wording-does-not-adjudicate-amendment-of-referenced-offenses",
+    "no-individual-legal-applicability-determination"
+  ],
+  "citation": {
+    "address": [
+      "2",
+      "",
+      ""
+    ],
+    "asof": "2014-12-01",
+    "law_candidates": [
+      "140AC0000000045"
+    ],
+    "legal_applicability": "unverified",
+    "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+    "quote": "明治四十年法律第四十五号）第二条",
+    "revision": "416AC0000000075_20141201_425AC0000000045",
+    "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+    "span": [
+      46,
+      62
+    ],
+    "status": "edition-unavailable",
+    "targets": []
+  },
+  "citation_audit": {
+    "revisions": 1,
+    "source": {
+      "amendment": "平成二十五年法律第四十五号",
+      "archive": "api/historical-text/416AC0000000075_20141201_425AC0000000045.xml",
+      "date": "2014-12-01",
+      "law_number": "平成十六年法律第七十五号",
+      "revision": "416AC0000000075_20141201_425AC0000000045",
+      "sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/416AC0000000075_20141201_425AC0000000045?response_format=xml"
+    },
+    "spans": 1
+  },
+  "citation_bracket": {
+    "after": {
+      "day": "2014-12-08",
+      "latest_amendment": "平成二五年一一月二七日法律第八六号",
+      "printed_uncommenced": [
+        {
+          "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%96%be%8e%6c%81%5a%96%40%8e%6c%8c%dc&H_NO=%95%bd%90%ac%93%f1%8f%5c%8c%dc%94%4e%98%5a%8c%8e%8f%5c%8b%e3%93%fa%96%40%97%a5%91%e6%8e%6c%8f%5c%8b%e3%8d%86&H_PATH=/miseko/M40HO045/H25HO049.html",
+          "law_number": "平成25年法律第49号",
+          "printed": "平成二十五年六月十九日法律第四十九号"
+        }
+      ],
+      "source": {
+        "archive": "api/legacy-egov/c4c76560a0f0008428dbb48c92c7bbf8b74e52df5f40314e2b3df30831b5b694.html",
+        "bytes": 208560,
+        "captured_utc": "2014-12-07T22:31:08+00:00",
+        "cdx_archive": "api/legacy-egov/b4249d9e43b2fde904b4264dac40cf5d682312b577a2fd4bec097169a72ea452.json",
+        "cdx_record": {
+          "digest": "VII7AW4LFGBWHRNTCOUPSVOYOFA2WQS4",
+          "length": "30352",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/M40/M40HO045.html",
+          "statuscode": "200",
+          "timestamp": "20141207223108",
+          "urlkey": "jp,go,e-gov,law)/htmldata/m40/m40ho045.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FM40%2FM40HO045.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+        "sha256": "c4c76560a0f0008428dbb48c92c7bbf8b74e52df5f40314e2b3df30831b5b694",
+        "timestamp": "20141207223108",
+        "url": "https://web.archive.org/web/20141207223108id_/http://law.e-gov.go.jp/htmldata/M40/M40HO045.html"
+      },
+      "units": [
+        {
+          "address": [
+            1,
+            0
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000000000000000",
+          "text": "この法律は、日本国外において次に掲げる罪を犯したすべての者に適用する。"
+        },
+        {
+          "address": [
+            1,
+            1
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000001000000000",
+          "text": "削除"
+        },
+        {
+          "address": [
+            1,
+            2
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000002000000000",
+          "text": "第七十七条から第七十九条まで（内乱、予備及び陰謀、内乱等幇助）の罪"
+        },
+        {
+          "address": [
+            1,
+            3
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000003000000000",
+          "text": "第八十一条（外患誘致）、第八十二条（外患援助）、第八十七条（未遂罪）及び第八十八条（予備及び陰謀）の罪"
+        },
+        {
+          "address": [
+            1,
+            4
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000004000000000",
+          "text": "第百四十八条（通貨偽造及び行使等）の罪及びその未遂罪"
+        },
+        {
+          "address": [
+            1,
+            5
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000005000000000",
+          "text": "第百五十四条（詔書偽造等）、第百五十五条（公文書偽造等）、第百五十七条（公正証書原本不実記載等）、第百五十八条（偽造公文書行使等）及び公務所又は公務員によって作られるべき電磁的記録に係る第百六十一条の二（電磁的記録不正作出及び供用）の罪"
+        },
+        {
+          "address": [
+            1,
+            6
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000006000000000",
+          "text": "第百六十二条（有価証券偽造等）及び第百六十三条（偽造有価証券行使等）の罪"
+        },
+        {
+          "address": [
+            1,
+            7
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000007000000000",
+          "text": "第百六十三条の二から第百六十三条の五まで（支払用カード電磁的記録不正作出等、不正電磁的記録カード所持、支払用カード電磁的記録不正作出準備、未遂罪）の罪"
+        },
+        {
+          "address": [
+            1,
+            8
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000008000000000",
+          "text": "第百六十四条から第百六十六条まで（御璽偽造及び不正使用等、公印偽造及び不正使用等、公記号偽造及び不正使用等）の罪並びに第百六十四条第二項、第百六十五条第二項及び第百六十六条第二項の罪の未遂罪"
+        }
+      ]
+    },
+    "before": {
+      "day": "2014-08-12",
+      "latest_amendment": "平成二五年一一月二七日法律第八六号",
+      "printed_uncommenced": [
+        {
+          "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%96%be%8e%6c%81%5a%96%40%8e%6c%8c%dc&H_NO=%95%bd%90%ac%93%f1%8f%5c%8c%dc%94%4e%98%5a%8c%8e%8f%5c%8b%e3%93%fa%96%40%97%a5%91%e6%8e%6c%8f%5c%8b%e3%8d%86&H_PATH=/miseko/M40HO045/H25HO049.html",
+          "law_number": "平成25年法律第49号",
+          "printed": "平成二十五年六月十九日法律第四十九号"
+        }
+      ],
+      "source": {
+        "archive": "api/legacy-egov/e1eb657be9d6f41610fb12c92f6bb9c93d247d201576306f649616489ff9538a.html",
+        "bytes": 208554,
+        "captured_utc": "2014-08-12T03:17:25+00:00",
+        "cdx_archive": "api/legacy-egov/b4249d9e43b2fde904b4264dac40cf5d682312b577a2fd4bec097169a72ea452.json",
+        "cdx_record": {
+          "digest": "GQKX3WBF6HMW2SL7N3K3RZHON4Z2MWSD",
+          "length": "30444",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/M40/M40HO045.html",
+          "statuscode": "200",
+          "timestamp": "20140812031725",
+          "urlkey": "jp,go,e-gov,law)/htmldata/m40/m40ho045.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FM40%2FM40HO045.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20131130&to=20151202",
+        "sha256": "e1eb657be9d6f41610fb12c92f6bb9c93d247d201576306f649616489ff9538a",
+        "timestamp": "20140812031725",
+        "url": "https://web.archive.org/web/20140812031725id_/http://law.e-gov.go.jp/htmldata/M40/M40HO045.html"
+      },
+      "units": [
+        {
+          "address": [
+            1,
+            0
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000000000000000",
+          "text": "この法律は、日本国外において次に掲げる罪を犯したすべての者に適用する。"
+        },
+        {
+          "address": [
+            1,
+            1
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000001000000000",
+          "text": "削除"
+        },
+        {
+          "address": [
+            1,
+            2
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000002000000000",
+          "text": "第七十七条から第七十九条まで（内乱、予備及び陰謀、内乱等幇助）の罪"
+        },
+        {
+          "address": [
+            1,
+            3
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000003000000000",
+          "text": "第八十一条（外患誘致）、第八十二条（外患援助）、第八十七条（未遂罪）及び第八十八条（予備及び陰謀）の罪"
+        },
+        {
+          "address": [
+            1,
+            4
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000004000000000",
+          "text": "第百四十八条（通貨偽造及び行使等）の罪及びその未遂罪"
+        },
+        {
+          "address": [
+            1,
+            5
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000005000000000",
+          "text": "第百五十四条（詔書偽造等）、第百五十五条（公文書偽造等）、第百五十七条（公正証書原本不実記載等）、第百五十八条（偽造公文書行使等）及び公務所又は公務員によって作られるべき電磁的記録に係る第百六十一条の二（電磁的記録不正作出及び供用）の罪"
+        },
+        {
+          "address": [
+            1,
+            6
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000006000000000",
+          "text": "第百六十二条（有価証券偽造等）及び第百六十三条（偽造有価証券行使等）の罪"
+        },
+        {
+          "address": [
+            1,
+            7
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000007000000000",
+          "text": "第百六十三条の二から第百六十三条の五まで（支払用カード電磁的記録不正作出等、不正電磁的記録カード所持、支払用カード電磁的記録不正作出準備、未遂罪）の罪"
+        },
+        {
+          "address": [
+            1,
+            8
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000008000000000",
+          "text": "第百六十四条から第百六十六条まで（御璽偽造及び不正使用等、公印偽造及び不正使用等、公記号偽造及び不正使用等）の罪並びに第百六十四条第二項、第百六十五条第二項及び第百六十六条第二項の罪の未遂罪"
+        }
+      ]
+    },
+    "catalogue": {
+      "history": {
+        "archive": "api/ndl-index/1154065884a0f90885880480515bbe67789f97e88dd811dad1a851fda71de565.json",
+        "sha256": "e7b67e05a4a72f0f5d206122f5a62e214c137af8039e72eac8a8a6180b9312af",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000009467"
+      },
+      "id": "0000009467",
+      "promulgated_in_bracket_or_undated": []
+    },
+    "citation": {
+      "address": [
+        "2",
+        "",
+        ""
+      ],
+      "asof": "2014-12-01",
+      "law_candidates": [
+        "140AC0000000045"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[15]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "明治四十年法律第四十五号）第二条",
+      "revision": "416AC0000000075_20141201_425AC0000000045",
+      "source_sha256": "20d74df87f5c9c5763783afbace1796b0dcb63feca337c2af07669411df8c2e2",
+      "span": [
+        46,
+        62
+      ],
+      "status": "edition-unavailable",
+      "targets": []
+    }
+  },
+  "comparison": {
+    "edition": {
+      "amendment": "平成二十八年法律第五十四号",
+      "archive": "api/historical-text/140AC0000000045_20160623_428AC0000000054.xml",
+      "date": "2016-06-23",
+      "law_number": "明治四十年法律第四十五号",
+      "revision": "140AC0000000045_20160623_428AC0000000054",
+      "sha256": "8eb3f27bc0da03583f26634234dc0b9f5941c0420e5689a4763cf872987b5149",
+      "url": "https://laws.e-gov.go.jp/api/2/law_data/140AC0000000045_20160623_428AC0000000054?response_format=xml"
+    },
+    "supplementary_amendments": [
+      "平成22年法律第26号",
+      "平成23年法律第74号",
+      "平成25年法律第49号",
+      "平成25年法律第86号",
+      "平成28年法律第54号"
+    ],
+    "units": [
+      {
+        "address": [
+          1,
+          0
+        ],
+        "paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+        ],
+        "text": "この法律は、日本国外において次に掲げる罪を犯したすべての者に適用する。"
+      },
+      {
+        "address": [
+          1,
+          1
+        ],
+        "paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[1]/ItemSentence[1]/Sentence[1]"
+        ],
+        "text": "削除"
+      },
+      {
+        "address": [
+          1,
+          2
+        ],
+        "paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[2]/ItemSentence[1]/Sentence[1]"
+        ],
+        "text": "第七十七条から第七十九条まで（内乱、予備及び陰謀、内乱等幇助）の罪"
+      },
+      {
+        "address": [
+          1,
+          3
+        ],
+        "paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[3]/ItemSentence[1]/Sentence[1]"
+        ],
+        "text": "第八十一条（外患誘致）、第八十二条（外患援助）、第八十七条（未遂罪）及び第八十八条（予備及び陰謀）の罪"
+      },
+      {
+        "address": [
+          1,
+          4
+        ],
+        "paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]"
+        ],
+        "text": "第百四十八条（通貨偽造及び行使等）の罪及びその未遂罪"
+      },
+      {
+        "address": [
+          1,
+          5
+        ],
+        "paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[5]/ItemSentence[1]/Sentence[1]"
+        ],
+        "text": "第百五十四条（詔書偽造等）、第百五十五条（公文書偽造等）、第百五十七条（公正証書原本不実記載等）、第百五十八条（偽造公文書行使等）及び公務所又は公務員によって作られるべき電磁的記録に係る第百六十一条の二（電磁的記録不正作出及び供用）の罪"
+      },
+      {
+        "address": [
+          1,
+          6
+        ],
+        "paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[6]/ItemSentence[1]/Sentence[1]"
+        ],
+        "text": "第百六十二条（有価証券偽造等）及び第百六十三条（偽造有価証券行使等）の罪"
+      },
+      {
+        "address": [
+          1,
+          7
+        ],
+        "paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[7]/ItemSentence[1]/Sentence[1]"
+        ],
+        "text": "第百六十三条の二から第百六十三条の五まで（支払用カード電磁的記録不正作出等、不正電磁的記録カード所持、支払用カード電磁的記録不正作出準備、未遂罪）の罪"
+      },
+      {
+        "address": [
+          1,
+          8
+        ],
+        "paths": [
+          "/Law[1]/LawBody[1]/MainProvision[1]/Part[1]/Chapter[1]/Article[2]/Paragraph[1]/Item[8]/ItemSentence[1]/Sentence[1]"
+        ],
+        "text": "第百六十四条から第百六十六条まで（御璽偽造及び不正使用等、公印偽造及び不正使用等、公記号偽造及び不正使用等）の罪並びに第百六十四条第二項、第百六十五条第二項及び第百六十六条第二項の罪の未遂罪"
+      }
+    ]
+  },
+  "counts": {
+    "amendment_enactments": 5,
+    "captures": 4,
+    "direct_clauses": 5,
+    "distinct_payloads": 3,
+    "indirect_clauses": 1,
+    "units": 9
+  },
+  "earlier_act": {
+    "publication": {
+      "archive": "ndl/house-enactments/b6caa9fdac803deb7422c628fab60e2e28669d9f952d59ee842b98286dd34840.html",
+      "bytes": 9254,
+      "ndl_link": null,
+      "page_title": "刑法の一部を改正する法律",
+      "sha256": "cc273a8090b4015e789bcec1545de5815f408f34e1a9148735fd7b57b2171561",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16620070523054.htm"
+    },
+    "scope": {
+      "divisions": [],
+      "operands": [
+        {
+          "anchor": "CA00003",
+          "area": "main",
+          "articles": [
+            [
+              208,
+              2
+            ]
+          ],
+          "paragraph": 4,
+          "ranges": []
+        },
+        {
+          "anchor": "CA00004",
+          "area": "main",
+          "articles": [
+            [
+              211
+            ]
+          ],
+          "paragraph": 5,
+          "ranges": []
+        }
+      ],
+      "scope": {
+        "articles": [
+          [
+            208,
+            2
+          ],
+          [
+            211
+          ]
+        ],
+        "ranges": []
+      },
+      "single_insertions": []
+    },
+    "source_block": {
+      "boundary": {
+        "anchor": "DA00006",
+        "paragraph": 7,
+        "text": "附　則"
+      },
+      "opening": {
+        "anchor": "CA00002",
+        "paragraph": 3,
+        "text": "刑法（明治四十年法律第四十五号）の一部を次のように改正する。"
+      },
+      "sha256": "07c9eaa0b2af5ff14452cb44ee648ae82db5990d8513dc2ae186d480f2fe2d05"
+    }
+  },
+  "early_bracket": {
+    "after": {
+      "day": "2007-10-01",
+      "latest_amendment": "平成一九年五月二三日法律第五四号",
+      "printed_uncommenced": [],
+      "source": {
+        "archive": "api/legacy-egov/311ef7edd23ddc4c2c488615a8b436ad5055c98f7a61f343a77e977f80ef168f.html",
+        "bytes": 200294,
+        "captured_utc": "2007-09-30T22:11:13+00:00",
+        "cdx_archive": "api/legacy-egov/227f8af1beab0c113d4a44fb8e35745bf05c1cf9e98b9054209c87e959b44988.json",
+        "cdx_record": {
+          "digest": "YCELAMWU4LIDDK6XUDOBKWD6D32BIORX",
+          "length": "28619",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp/htmldata/M40/M40HO045.html",
+          "statuscode": "200",
+          "timestamp": "20070930221113",
+          "urlkey": "jp,go,e-gov,law)/htmldata/m40/m40ho045.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FM40%2FM40HO045.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20060901&to=20080902",
+        "sha256": "311ef7edd23ddc4c2c488615a8b436ad5055c98f7a61f343a77e977f80ef168f",
+        "timestamp": "20070930221113",
+        "url": "https://web.archive.org/web/20070930221113id_/http://law.e-gov.go.jp/htmldata/M40/M40HO045.html"
+      },
+      "units": [
+        {
+          "address": [
+            1,
+            0
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000000000000000",
+          "text": "この法律は、日本国外において次に掲げる罪を犯したすべての者に適用する。"
+        },
+        {
+          "address": [
+            1,
+            1
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000001000000000",
+          "text": "削除"
+        },
+        {
+          "address": [
+            1,
+            2
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000002000000000",
+          "text": "第七十七条から第七十九条まで（内乱、予備及び陰謀、内乱等幇助）の罪"
+        },
+        {
+          "address": [
+            1,
+            3
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000003000000000",
+          "text": "第八十一条（外患誘致）、第八十二条（外患援助）、第八十七条（未遂罪）及び第八十八条（予備及び陰謀）の罪"
+        },
+        {
+          "address": [
+            1,
+            4
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000004000000000",
+          "text": "第百四十八条（通貨偽造及び行使等）の罪及びその未遂罪"
+        },
+        {
+          "address": [
+            1,
+            5
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000005000000000",
+          "text": "第百五十四条（詔書偽造等）、第百五十五条（公文書偽造等）、第百五十七条（公正証書原本不実記載等）、第百五十八条（偽造公文書行使等）及び公務所又は公務員によって作られるべき電磁的記録に係る第百六十一条の二（電磁的記録不正作出及び供用）の罪"
+        },
+        {
+          "address": [
+            1,
+            6
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000006000000000",
+          "text": "第百六十二条（有価証券偽造等）及び第百六十三条（偽造有価証券行使等）の罪"
+        },
+        {
+          "address": [
+            1,
+            7
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000007000000000",
+          "text": "第百六十三条の二から第百六十三条の五まで（支払用カード電磁的記録不正作出等、不正電磁的記録カード所持、支払用カード電磁的記録不正作出準備、未遂罪）の罪"
+        },
+        {
+          "address": [
+            1,
+            8
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000008000000000",
+          "text": "第百六十四条から第百六十六条まで（御璽偽造及び不正使用等、公印偽造及び不正使用等、公記号偽造及び不正使用等）の罪並びに第百六十四条第二項、第百六十五条第二項及び第百六十六条第二項の罪の未遂罪"
+        }
+      ]
+    },
+    "before": {
+      "day": "2007-08-27",
+      "latest_amendment": "平成一九年五月二三日法律第五四号",
+      "printed_uncommenced": [],
+      "source": {
+        "archive": "api/legacy-egov/311ef7edd23ddc4c2c488615a8b436ad5055c98f7a61f343a77e977f80ef168f.html",
+        "bytes": 200294,
+        "captured_utc": "2007-08-26T16:25:44+00:00",
+        "cdx_archive": "api/legacy-egov/227f8af1beab0c113d4a44fb8e35745bf05c1cf9e98b9054209c87e959b44988.json",
+        "cdx_record": {
+          "digest": "YCELAMWU4LIDDK6XUDOBKWD6D32BIORX",
+          "length": "28635",
+          "mimetype": "text/html",
+          "original": "http://law.e-gov.go.jp:80/htmldata/M40/M40HO045.html",
+          "statuscode": "200",
+          "timestamp": "20070826162544",
+          "urlkey": "jp,go,e-gov,law)/htmldata/m40/m40ho045.html"
+        },
+        "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FM40%2FM40HO045.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20060901&to=20080902",
+        "sha256": "311ef7edd23ddc4c2c488615a8b436ad5055c98f7a61f343a77e977f80ef168f",
+        "timestamp": "20070826162544",
+        "url": "https://web.archive.org/web/20070826162544id_/http://law.e-gov.go.jp:80/htmldata/M40/M40HO045.html"
+      },
+      "units": [
+        {
+          "address": [
+            1,
+            0
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000000000000000",
+          "text": "この法律は、日本国外において次に掲げる罪を犯したすべての者に適用する。"
+        },
+        {
+          "address": [
+            1,
+            1
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000001000000000",
+          "text": "削除"
+        },
+        {
+          "address": [
+            1,
+            2
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000002000000000",
+          "text": "第七十七条から第七十九条まで（内乱、予備及び陰謀、内乱等幇助）の罪"
+        },
+        {
+          "address": [
+            1,
+            3
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000003000000000",
+          "text": "第八十一条（外患誘致）、第八十二条（外患援助）、第八十七条（未遂罪）及び第八十八条（予備及び陰謀）の罪"
+        },
+        {
+          "address": [
+            1,
+            4
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000004000000000",
+          "text": "第百四十八条（通貨偽造及び行使等）の罪及びその未遂罪"
+        },
+        {
+          "address": [
+            1,
+            5
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000005000000000",
+          "text": "第百五十四条（詔書偽造等）、第百五十五条（公文書偽造等）、第百五十七条（公正証書原本不実記載等）、第百五十八条（偽造公文書行使等）及び公務所又は公務員によって作られるべき電磁的記録に係る第百六十一条の二（電磁的記録不正作出及び供用）の罪"
+        },
+        {
+          "address": [
+            1,
+            6
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000006000000000",
+          "text": "第百六十二条（有価証券偽造等）及び第百六十三条（偽造有価証券行使等）の罪"
+        },
+        {
+          "address": [
+            1,
+            7
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000007000000000",
+          "text": "第百六十三条の二から第百六十三条の五まで（支払用カード電磁的記録不正作出等、不正電磁的記録カード所持、支払用カード電磁的記録不正作出準備、未遂罪）の罪"
+        },
+        {
+          "address": [
+            1,
+            8
+          ],
+          "anchor": "1000000000000000000000000000000000000000000000000200000000001000000008000000000",
+          "text": "第百六十四条から第百六十六条まで（御璽偽造及び不正使用等、公印偽造及び不正使用等、公記号偽造及び不正使用等）の罪並びに第百六十四条第二項、第百六十五条第二項及び第百六十六条第二項の罪の未遂罪"
+        }
+      ]
+    },
+    "catalogue": {
+      "history": {
+        "archive": "api/ndl-index/1154065884a0f90885880480515bbe67789f97e88dd811dad1a851fda71de565.json",
+        "sha256": "e7b67e05a4a72f0f5d206122f5a62e214c137af8039e72eac8a8a6180b9312af",
+        "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000009467"
+      },
+      "id": "0000009467",
+      "promulgated_in_bracket_or_undated": []
+    },
+    "citation": {
+      "address": [
+        "4_2",
+        "",
+        ""
+      ],
+      "asof": "2007-09-02",
+      "law_candidates": [
+        "140AC0000000045"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "明治四十年法律第四十五号）第四条の二",
+      "revision": "117DF1000000032_20070902_419AC0000000038",
+      "source_sha256": "9a5fdc8585486e172db060fb358dcd642070cae0f1fc1f3d4bc66fe3170485e4",
+      "span": [
+        14,
+        32
+      ],
+      "status": "edition-unavailable",
+      "targets": []
+    }
+  },
+  "inputs": {
+    "captures": "37e8f5a849e13f85f2cbee9fe226d3c04d6f7b82db04f8277b8edb69e211c0e1",
+    "ndl_report": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df",
+    "review": "99a54f34500b9b135df9db0bdc8a79cd305515316ec72e7680adc2e9334578d4"
+  },
+  "law": "140AC0000000045",
+  "legal_applicability": "unverified",
+  "status": "whole-article-stable-under-reviewed-numbered-amendments"
+}

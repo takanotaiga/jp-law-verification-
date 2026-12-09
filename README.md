@@ -106,7 +106,9 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make penal-provision-history-audit` reproduces the Penal Code Article 4-2 citation text on 2007-09-02 from 14 enactments, archived e-Gov displays, a later XML edition and UN deposit notices. It checks the separately amended applicability clause and retains a contradictory date from the UN online table as a separate proof input. This audit uses Poppler's `pdftotext`. [Evidence and reproduction](GOALS.md#刑法第4条の2の全文と条約連動の施行日)
 
-`make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 28 reconstructed and 33 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
+`make penal-article-two-history-audit` verifies the paragraph and eight numbered items of Penal Code Article 2 on 2014-12-01. It checks five enacted amendments, the source of the deferred 2016 commencement and four archived displays against the independently parsed comparator XML. [Evidence and reproduction](GOALS.md#刑法第2条の本文と8号の復元)
+
+`make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 29 reconstructed and 32 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.
 
