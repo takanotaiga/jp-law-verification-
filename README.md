@@ -136,6 +136,8 @@ After `python -m pip install --require-hashes -r requirements-census.txt`, `make
 
 `make citation-probability-audit` regenerates the full-length citation sample from the pinned corpus, checks the selected sentences against the raw XML, and scores the frozen annotations against the stored extraction run. [Protocol](research/citation-probability-protocol.md) · [Results](evidence/citation-probability-evaluation.json)
 
+`make counted-reference-witness-audit` screens compound references to preceding paragraphs across the in-force main and supplementary provisions. It replays two local predecessor shortages from the official XML and compares one against the original House enactment and amendments. [Evidence and reproduction](GOALS.md#前二項の参照不足と改正による繰上げ)
+
 `make historical-recovery-status` reconciles the recovery reports against the pinned cohort using revision IDs, XML paths and citation spans. It identifies 53 reconstructed and 8 unresolved citations and preserves the unresolved status of case-level applicability. [Recovery ledger](evidence/historical-recovery-status.json)
 
 The adversarial suite tests injection of duplicate or missing addresses, reversed ordering, decimal suffix false positives, DTD rejection, unresolved Japanese antecedents, date boundaries, differing actors, exceptions and priority. The finite model and its tests establish executable behavior on the supplied domain. The corpus run has no independently reviewed semantic interpretations, so it reports no legally established conflicts, unreachable provisions or precedence violations.

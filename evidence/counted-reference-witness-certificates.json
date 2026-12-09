@@ -1,0 +1,31 @@
+{
+  "bindings": {
+    "8bc78a425471cab84a7f8dc1cd70ee4400af9cd8f4b6d2e2b37518e4a8b7be88": {
+      "kind": "verbatim-reference-retained-after-deletion-and-renumbering",
+      "report_sha256": "79b532e03455ea0156865722a417f4d09cb62da9eedce6daa82f7a4a1ffd330d",
+      "revision": "356AC0000000093_19860515_361AC0000000048"
+    },
+    "d4a5e4825ca0dbbdadd1aeb2dc86a82c9135dca111e9c9cf7b5bb73989b96115": {
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[1]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "report_sha256": "79b532e03455ea0156865722a417f4d09cb62da9eedce6daa82f7a4a1ffd330d",
+      "revision": "356AC0000000093_19860515_361AC0000000048",
+      "span": [
+        610,
+        613
+      ]
+    },
+    "d794079f8918ce34c197b7040a86d64c4710fcff5012837651ff046760d105a6": {
+      "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Chapter[7]/Article[4]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "report_sha256": "79b532e03455ea0156865722a417f4d09cb62da9eedce6daa82f7a4a1ffd330d",
+      "revision": "405M50000400070_20260324_508M60000400018",
+      "span": [
+        103,
+        106
+      ]
+    }
+  },
+  "lean_sha256": "fa3b209ec38dcd4bb5f7bf96449798a022aa6fa75bf6a2e294d2b3403dc5f511",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "namespace": "JPVerify.CountedReferenceWitnessCertificates",
+  "report_sha256": "79b532e03455ea0156865722a417f4d09cb62da9eedce6daa82f7a4a1ffd330d"
+}

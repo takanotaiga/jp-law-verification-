@@ -22,7 +22,7 @@ ASOF ?= 2026-12-08
 .PHONY: consumption-customs-history-audit
 .PHONY: bond-transfer-history-audit
 .PHONY: foreign-measurement-fee-audit foreign-measurement-tariff-audit april-2016-citation-audit currency-payment-basis-audit
-.PHONY: currency-rule-census citation-probability-audit
+.PHONY: currency-rule-census citation-probability-audit counted-reference-witness-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -161,6 +161,13 @@ citation-probability-audit:
 		--sample evidence/citation-probability-sample.json \
 		--annotations evidence/citation-probability-annotations.json \
 		--output evidence/citation-probability-evaluation.json
+
+counted-reference-witness-audit:
+	$(PYTHON) -m jplaw.counted_reference_witness --verify \
+		--baseline-metrics evidence/metrics.json \
+		--output evidence/counted-reference-witnesses.json \
+		--lean-output evidence/cases/CountedReferenceWitnessCertificates.lean \
+		--proof-manifest evidence/counted-reference-witness-certificates.json
 
 real-property-audit:
 	lake build
