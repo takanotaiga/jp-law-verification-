@@ -22,7 +22,7 @@ def citation_location(citation):
     return source["revision"], citation["path"], tuple(span)
 
 
-def evaluate(scan, evidence, *, temporal_review=None):
+def evaluate(scan, evidence, *, address_reviews=()):
     observed = {}
     for source in scan["references"]:
         for target in source["targets"]:
@@ -75,13 +75,15 @@ def evaluate(scan, evidence, *, temporal_review=None):
     pair = report["reviewed_pair"]
     bind(pair["citation"], pair["target_from_scan"], "address-absent", report["disposition"], filename)
 
-    if temporal_review is not None:
-        raw = temporal_review.read_bytes()
-        receipts[temporal_review.name] = sha256(raw).hexdigest()
+    for review in address_reviews:
+        raw = review.read_bytes()
+        if review.name in receipts:
+            raise ValueError(f"A review receipt name is repeated: {review.name}")
+        receipts[review.name] = sha256(raw).hexdigest()
         for observation in json.loads(raw)["observations"]:
             source = observation["source_reference"]
             citation = {**source, "source": {"revision": source["revision"], "sha256": source["source_sha256"]}}
-            bind(citation, observation["exact_target"], "address-absent", observation["disposition"], temporal_review.name)
+            bind(citation, observation["exact_target"], "address-absent", observation["disposition"], review.name)
 
     pending = sorted(observed.keys() - reviews.keys())
     return {"scope": sorted(MAIN_STATUSES), "pair_count": len(observed), "reviewed_pairs": len(reviews),
@@ -96,12 +98,12 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--scan", type=Path, required=True)
     parser.add_argument("--evidence", type=Path, default=Path("evidence"))
-    parser.add_argument("--temporal-review", type=Path)
+    parser.add_argument("--address-review", "--temporal-review", type=Path, action="append", default=[])
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
     raw = args.scan.read_bytes()
-    result = evaluate(json.loads(raw), args.evidence, temporal_review=args.temporal_review)
+    result = evaluate(json.loads(raw), args.evidence, address_reviews=args.address_review)
     contents = json_bytes({"scan_sha256": sha256(raw).hexdigest(), **result})
     if args.verify:
         if args.output.read_bytes() != contents:

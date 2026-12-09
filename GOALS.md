@@ -135,7 +135,7 @@ make history-backlog-audit
 
 追加取得分と別途取得した時点指定の候補を使い、当初未保存だった9,242組を再照合した。9,234組で参照先が存在し、8組では対象条項が見つからなかった。8,856引用で初めて少なくとも1版の参照先を確認した。合計の本文未保存は4,285組。最初の256版の5,345組をLeanで一括検査するとスタック上限に達した。この5,345組を11ファイルに分け、続く3,889組を8ファイルに分けた。全9,234組がtrust 0で公理依存ゼロだった。証明が確認するのは記録した候補版での条項の存在である。 [全体の再照合集計](evidence/history-source-priority-target-summary.json) · [対象条項が見つからなかった8組](evidence/history-source-priority-nonpresent.json) · [最初の証明台帳](evidence/history-source-256-target-certificates.json) · [後続の証明台帳](evidence/history-source-512-target-certificates.json)
 
-`make check` は履歴参照の公開証明62ファイルに収めた27,858件をLeanで再検査する。履歴データベースなしでも証明ファイルのハッシュ、各台帳内での証明識別子の重複と欠落、述語のソースハッシュ、公理依存を検査できる。 `make history-source-priority-audit` と `make history-source-third-priority-audit` は原XMLを使って引用と対象条項を再照合し、証明ファイルを同じ内容に生成できることを検査する。 [公開証明の検査](jplaw/history_retained_proof.py) · [実行コマンド](Makefile)
+`make check` は履歴参照の公開証明65ファイルに収めた29,077件をLeanで再検査する。履歴データベースなしでも証明ファイルのハッシュ、各台帳内での証明識別子の重複と欠落、述語のソースハッシュ、公理依存を検査できる。 `make history-source-priority-audit` と `make history-source-third-priority-audit` は原XMLを使って引用と対象条項を再照合し、証明ファイルを同じ内容に生成できることを検査する。 [公開証明の検査](jplaw/history_retained_proof.py) · [実行コマンド](Makefile)
 
 対象条項が見つからなかった8組のうち5組は、社会保険労務士法から障害者雇用促進法第74条の7第1項を参照する。2016年4月1日付の対象3版のうち1版に条がなく、残り2版には同文がある。公布した平成25年法律第46号は、引用の追加と対象条項の新設をともに2016年4月1日施行と定める。e-Govは2016年の時点指定照会を受け付けず、2017年5月31日の照会では対象のある版を返した。Leanの構造命題11件を公理依存ゼロで検査した。 [版選定と公布資料](evidence/employment-mediation-history.json) · [証明](evidence/employment-mediation-history-certificates.json)
 
@@ -188,6 +188,10 @@ make history-backlog-audit
 続く512候補のうち511版は独立XML監査を通り、1版は再試行でもHTTP 404だった。937組で本則の参照先を確認し、公理依存ゼロのLean証明2ファイルを保存した。候補37,513組のうち対象条項ありは36,160組、本文未保存は1,264組となった。全履歴台帳で未保存は36,999版だった。 [再照合結果](evidence/history-source-new-revisions-fifth-priority-target-summary.json) · [証明台帳](evidence/history-source-new-revisions-fifth-priority-target-certificates.json) · [全履歴台帳](evidence/history-coverage-after-fifth-expanded-priority.json)
 
 新たに本則で参照先がなかった2組では、租税特別措置法第80条の3第1項が医療・介護総合確保促進法の改番後の番号を掲げていた。税改正法附則第76条第3項は、2021年5月28日から9月30日までは「第12条の2第1項」を「第11条の2第1項」に、関係する第12条の6も第11条の6に読み替える。当時のXMLと公布文で両方の読替を確認した。10月1日の改番を複数のXML版で確認し、施行期日政令の本文と個別の認定・税率への適用は未検証。拡張調査の候補で本則を確認できなかった89組を、引用元の文字範囲と候補版のハッシュで各根拠資料に結び付けた。 [公布文と時点別本文](evidence/medical-reorg-tax-temporal-addresses.json) · [89組の照合台帳](evidence/history-source-expanded-nonpresent-review.json)
+
+拡張調査で取得できる残りの344版を保存し、別の調査で取得済みだった8版と併せて独立XML監査を通した。1,219組で本則の参照先を新たに確認し、Lean trust 0で公理依存ゼロの証明3ファイルを保存した。候補37,513組は、本則の対象条項あり37,379組、本則の該当アドレスなし22組、利用可能な本則なし68組、厳密な候補版がHTTP 404を返した44組だった。44組は12版への24引用で、日付指定が返す別版で全24引用の参照先を確認した。`make history-source-new-revisions-final-priority-audit` で原文・証明・代替版を再検査する。この時点の全履歴台帳で未保存は36,655版だった。 [352版の再照合](evidence/history-source-new-revisions-final-priority-target-summary.json) · [Lean証明台帳](evidence/history-source-new-revisions-final-priority-target-certificates.json) · [44組の代替版](evidence/history-source-expanded-exact-tail-audit.json) · [全履歴台帳](evidence/history-coverage-after-final-expanded-priority.json)
+
+最後の取得で増えた本則不在1組は、著作権法第34条第1項の電波法への参照だった。2025年10月1日付の別改正を反映したXML同士を組み合わせると、改番前の「第14条第3項第2号」が改番後の電波法から見つからない。日付指定版と令和7年法律第27号の公布文で、両法が同日に「第14条第2項第2号」に揃うことを確認した。拡張調査で本則の対象条項を確認できなかった90組は、すべて根拠資料と候補版のハッシュを結び付けた。施行期日政令本文と個別配信への適用は未検証。 [同日改正の原文](evidence/copyright-broadcast-area-renumbering.json) · [90組の照合台帳](evidence/history-source-expanded-final-nonpresent-review.json)
 
 日本法令索引で、拡張調査の法令を特定できなかった668件と該当日までの版がなかった265件を照合した。146の法令番号に対応する933件のうち931件で書誌を特定した。e-Govで法令を特定できなかった668件は119版の原XMLから再照合した。238件には引用直後に「の規定による改正前の」などの時点を指定する表現があり、241件には書誌の題名直前に「旧」「廃止前の」があった。残る189件では認識対象の表現がなかった。書誌と文言の照合後も、引用時点の条文本文と個別の法的適用には確認が必要となる。`make history-source-expanded-ndl-context-audit` で照合を再現できる。 [933件の集計と668件の原文照合](evidence/history-source-expanded-unavailable-context.json)
 

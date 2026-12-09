@@ -2,6 +2,8 @@
 
 The archive/API structural pipeline completed for the acquired snapshot. The production-grade legal verification mission remains incomplete. In particular, this run did not validate interpretations of all normative provisions or resolve conflicts between legal instruments.
 
+The expanded historical study checked 37,513 candidate pairs. A displayed main-provision address is present in 37,379. The other available bodies supplied 90 main-provision observations linked to separate source reviews. Twelve exact edition requests returned HTTP 404 for 44 pairs. Each of the 24 affected citations has a structural match in the official date-selected alternative. The retained history certificates now cover 29,077 statements in 65 modules. The broader corpus ledger still lists 36,655 revisions without saved text. [Expanded results](history-source-new-revisions-final-priority-target-summary.json) · [Source review index](history-source-expanded-final-nonpresent-review.json) · [Exact-edition failures](history-source-expanded-exact-tail-audit.json) · [Corpus ledger](history-coverage-after-final-expanded-priority.json)
+
 ## Follow-up audits on the same snapshot
 
 | Audit | Observed result | Evidence |
