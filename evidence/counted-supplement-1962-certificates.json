@@ -1,0 +1,92 @@
+{
+  "bindings": {
+    "0c807ea23f0abcd5e200f2a7381726e5bfd6217d78696224832337f1a86cd0e9": {
+      "omitted_preceding_numbers": [
+        7
+      ],
+      "projections": 367,
+      "references_sha256": "f5c74ff1ae813639a31c98596f8e32c00c962d4bbd25e761c20c569c1dcdc4ee",
+      "report_sha256": "b97077fb64d76cda50b37b2b3079ca2f73c4814d518ab8de1d6881afb39cdd0f",
+      "visible_preceding_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ]
+    },
+    "114bd7cf917462333e43a13371d5b02f1cf911811bfd86b195eb9a05dd88a55b": {
+      "omitted_preceding_numbers": [
+        6,
+        7
+      ],
+      "projections": 4,
+      "references_sha256": "60d8609e9d703fbdda402ed69f0c106d93ba76c64894cf04bd493d288dcb912c",
+      "report_sha256": "b97077fb64d76cda50b37b2b3079ca2f73c4814d518ab8de1d6881afb39cdd0f",
+      "visible_preceding_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        8
+      ]
+    },
+    "a1f8a15666897654f64c201b019f6a950d8a0aad69f64286305fb718cae2ca94": {
+      "omitted_preceding_numbers": [
+        4,
+        7,
+        8
+      ],
+      "projections": 1,
+      "references_sha256": "e8ff39bfc006b37f7ddfcc90be749e61672597d5c61cf9dbffc280c04c21b52a",
+      "report_sha256": "b97077fb64d76cda50b37b2b3079ca2f73c4814d518ab8de1d6881afb39cdd0f",
+      "visible_preceding_numbers": [
+        1,
+        2,
+        3,
+        5,
+        6
+      ]
+    },
+    "aa848a04a0f7b93023674a651a50fd96f5339da89e9a7ffb00eed9141e997f3b": {
+      "omitted_preceding_numbers": [],
+      "projections": 2,
+      "references_sha256": "92aa007e5962b9b2176b46c72107f0c088c2047c505da752335280cca5f0fd7e",
+      "report_sha256": "b97077fb64d76cda50b37b2b3079ca2f73c4814d518ab8de1d6881afb39cdd0f",
+      "visible_preceding_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "b789fb3e36f2c23fc5ac9f8aeff01ad07e17b543fc8270eb48b3e7946831c4ad": {
+      "omitted_preceding_numbers": [
+        7,
+        8
+      ],
+      "projections": 10,
+      "references_sha256": "10131606a0dca42ce4c2e5bd2804ca475c8f3d911d4486bfddfe543dfd409c61",
+      "report_sha256": "b97077fb64d76cda50b37b2b3079ca2f73c4814d518ab8de1d6881afb39cdd0f",
+      "visible_preceding_numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  },
+  "lean_sha256": "ef15af96d95e930e60c4a0db1d1225180f50663b6929a623acb0b83040f6a63b",
+  "lean_toolchain_sha256": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea",
+  "namespace": "JPVerify.CountedSupplement1962Certificates",
+  "report_sha256": "b97077fb64d76cda50b37b2b3079ca2f73c4814d518ab8de1d6881afb39cdd0f"
+}

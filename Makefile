@@ -23,7 +23,7 @@ ASOF ?= 2026-12-08
 .PHONY: bond-transfer-history-audit
 .PHONY: foreign-measurement-fee-audit foreign-measurement-tariff-audit april-2016-citation-audit currency-payment-basis-audit
 .PHONY: currency-rule-census citation-probability-audit counted-reference-witness-audit counted-reference-index-audit counted-source-review-audit
-.PHONY: counted-supplement-audit counted-meti-ordinances-audit numbered-appendix-audit okinawa-hotel-appendix-audit semantic-relation-audit local-citation-pilot-audit water-meter-history-audit
+.PHONY: counted-supplement-audit counted-supplement-publication-audit counted-meti-ordinances-audit numbered-appendix-audit okinawa-hotel-appendix-audit semantic-relation-audit local-citation-pilot-audit water-meter-history-audit
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -191,8 +191,26 @@ counted-source-review-audit:
 counted-supplement-audit:
 	$(PYTHON) -m jplaw.counted_supplement --verify \
 		--output evidence/counted-supplement.json --rows data/counted-supplement.jsonl
+	$(MAKE) counted-supplement-publication-audit
+
+counted-supplement-publication-audit:
 	$(PYTHON) -m jplaw.counted_supplement_publication --verify \
 		--output evidence/counted-supplement-publication.json
+	$(PYTHON) -m jplaw.counted_supplement_1962 --verify \
+		--output evidence/counted-supplement-1962.json \
+		--lean-output evidence/cases/CountedSupplement1962Certificates.lean \
+		--proof-manifest evidence/counted-supplement-1962-certificates.json
+	$(PYTHON) -m jplaw.counted_supplement_article_publication --verify \
+		--output evidence/counted-supplement-article-publication.json \
+		--rows data/counted-supplement-article-publication.jsonl \
+		--lean-output evidence/cases/CountedSupplementArticlePublications.lean \
+		--proof-manifest evidence/counted-supplement-article-publication-certificates.json
+	$(PYTHON) -m jplaw.counted_supplement_coverage --verify \
+		--publication evidence/counted-supplement-publication.json \
+		--publication evidence/counted-supplement-1962.json \
+		--publication evidence/counted-supplement-article-publication.json \
+		--publication-rows data/counted-supplement-article-publication.jsonl \
+		--output evidence/counted-supplement-publication-coverage.json
 
 counted-meti-ordinances-audit:
 	$(PYTHON) -m jplaw.counted_meti_ordinances --verify

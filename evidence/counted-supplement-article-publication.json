@@ -1,0 +1,1162 @@
+{
+  "audited_revisions": 456,
+  "cohorts": {
+    "令和5年法律第47号": {
+      "examples": {
+        "visible-shortage-omits-original-targets": {
+          "amendment": "令和5年法律第47号",
+          "comparison": "visible-shortage-omits-original-targets",
+          "legal_applicability": "unverified",
+          "omitted_original_target_articles": [
+            2,
+            3
+          ],
+          "original_target_articles": [
+            2,
+            3,
+            4
+          ],
+          "raw_supplement": {
+            "amend_law_num": "令和五年六月七日法律第四七号",
+            "extract": "true",
+            "label": "附　則"
+          },
+          "reference": {
+            "owner": "/Law[1]/LawBody[1]/SupplProvision[214]/Article[3]/Paragraph[1]",
+            "path": "/Law[1]/LawBody[1]/SupplProvision[214]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前三条",
+            "revision": "314AC0000000073_20261001_507AC0000000087",
+            "source_sha256": "75a57c04695364a9195569df00e795394ff3ac1cab8ba43b0af1d613ebc1aac0",
+            "span": [
+              0,
+              3
+            ],
+            "status": "counted-relative-supplement-context",
+            "target_scope": "/Law[1]/LawBody[1]/SupplProvision[214]"
+          },
+          "visible_preceding_articles": [
+            {
+              "article": 1,
+              "offset": 1,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[214]/Article[1]"
+            },
+            {
+              "article": 4,
+              "offset": 2,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[214]/Article[2]"
+            }
+          ],
+          "visible_window_numbers": [],
+          "visible_window_observation": "counted-relative-insufficient-siblings"
+        },
+        "visible-window-agrees-with-publication": {
+          "amendment": "令和5年法律第47号",
+          "comparison": "visible-window-agrees-with-publication",
+          "legal_applicability": "unverified",
+          "omitted_original_target_articles": [],
+          "original_target_articles": [
+            2,
+            3,
+            4
+          ],
+          "raw_supplement": {
+            "amend_law_num": "令和五年六月七日法律第四七号",
+            "extract": null,
+            "label": "附　則"
+          },
+          "reference": {
+            "owner": "/Law[1]/LawBody[1]/SupplProvision[247]/Article[5]/Paragraph[1]",
+            "path": "/Law[1]/LawBody[1]/SupplProvision[247]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前三条",
+            "revision": "333AC0000000128_20261118_508AC0000000082",
+            "source_sha256": "29899a55e5a078377e6ae71ce9b6861d20b7a775e027cb3e5341637ba6c91006",
+            "span": [
+              0,
+              3
+            ],
+            "status": "counted-relative-supplement-context",
+            "target_scope": "/Law[1]/LawBody[1]/SupplProvision[247]"
+          },
+          "visible_preceding_articles": [
+            {
+              "article": 1,
+              "offset": 1,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[247]/Article[1]"
+            },
+            {
+              "article": 2,
+              "offset": 2,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[247]/Article[2]"
+            },
+            {
+              "article": 3,
+              "offset": 3,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[247]/Article[3]"
+            },
+            {
+              "article": 4,
+              "offset": 4,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[247]/Article[4]"
+            }
+          ],
+          "visible_window_numbers": [
+            2,
+            3,
+            4
+          ],
+          "visible_window_observation": "address-range-resolved"
+        }
+      },
+      "extract_markings": {
+        "true": 132,
+        "unmarked": 14
+      },
+      "hosts": 23,
+      "layouts": [
+        {
+          "comparison": "visible-shortage-omits-original-targets",
+          "references": 27,
+          "visible": [
+            1
+          ]
+        },
+        {
+          "comparison": "visible-window-agrees-with-publication",
+          "references": 14,
+          "visible": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "comparison": "visible-shortage-omits-original-targets",
+          "references": 105,
+          "visible": [
+            1,
+            4
+          ]
+        }
+      ],
+      "outcomes": {
+        "visible-shortage-omits-original-targets": 132,
+        "visible-window-agrees-with-publication": 14
+      },
+      "publication": {
+        "article_headings": [
+          {
+            "anchor": "DA00162",
+            "article": 1,
+            "offset_from_supplement_heading": 2,
+            "opening": "この法律は、国立健康危機管理研究機構法（令和五年法律第四十六号）の施行の日（以下「施行日」という。）から施行する。ただし、附則第五条の規定は、公布の日から施行する。"
+          },
+          {
+            "anchor": "DA00164",
+            "article": 2,
+            "offset_from_supplement_heading": 4,
+            "opening": "施行日の前日に国立研究開発法人国立国際医療研究センター（以下「国立国際医療研究センター」という。）の役員又は職員として在職する者（同日において国家公務員共済組合法第百二十四条の三の規定により読み替えて適用する同法第三条第一項の規定により厚生労働省に属する同法第二条第一項第一号に規定する職員及びその所管する独立行政法人通則法（平成十一年法律第百三号）第二条第一項に規定する独立行政法人のうち国家公務員共済組合法別表第二に掲げるものの同法第百二十四条の三の規定により同号に規定する職員とみなされる者をもって組織された国家公務員共済組合（以下この項及び第三項において「厚生労働省第二共済組合」という。）の組合員であるものに限る。）が施行日において引き続いて国立健康危機管理研究機構の役員又は職員（同条の規定により同号に規定する職員とみなされるものに相当するものに限る。以下この条において「機構の役職員」という。）となる場合であって、かつ、引き続き施行日以後において機構の役職員である場合には、同法の規定の適用については、当該機構の役職員は、施行日から起算して二十日を経過する日（正当な理由があると厚生労働省第二共済組合が認めた場合には、その認めた日）までに厚生労働省第二共済組合に申出をしたときは、施行日以後引き続く当該機構の役職員である期間厚生労働省第二共済組合を組織する同号に規定する職員に該当するものとする。"
+          },
+          {
+            "anchor": "DA00168",
+            "article": 3,
+            "offset_from_supplement_heading": 8,
+            "opening": "国立国際医療研究センターの役員又は職員であった者に係るその職務上知ることのできた秘密を漏らし、又は盗用してはならない義務については、施行日以後も、なお従前の例による。"
+          },
+          {
+            "anchor": "DA00170",
+            "article": 4,
+            "offset_from_supplement_heading": 10,
+            "opening": "この法律の施行前にした行為及び前条の規定によりなお従前の例によることとされる場合におけるこの法律の施行後にした行為に対する罰則の適用については、なお従前の例による。"
+          },
+          {
+            "anchor": "DA00172",
+            "article": 5,
+            "offset_from_supplement_heading": 12,
+            "opening": "前三条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。"
+          }
+        ],
+        "contiguous_publication": [
+          [
+            "DA00160",
+            "附　則"
+          ],
+          [
+            "DB00161",
+            "（施行期日）"
+          ],
+          [
+            "DA00162",
+            "第一条　この法律は、国立健康危機管理研究機構法（令和五年法律第四十六号）の施行の日（以下「施行日」という。）から施行する。ただし、附則第五条の規定は、公布の日から施行する。"
+          ],
+          [
+            "DB00163",
+            "（国立国際医療研究センターの役職員から引き続き国立健康危機管理研究機構の役職員となった者についての国家公務員共済組合法の適用に関する経過措置）"
+          ],
+          [
+            "DA00164",
+            "第二条　施行日の前日に国立研究開発法人国立国際医療研究センター（以下「国立国際医療研究センター」という。）の役員又は職員として在職する者（同日において国家公務員共済組合法第百二十四条の三の規定により読み替えて適用する同法第三条第一項の規定により厚生労働省に属する同法第二条第一項第一号に規定する職員及びその所管する独立行政法人通則法（平成十一年法律第百三号）第二条第一項に規定する独立行政法人のうち国家公務員共済組合法別表第二に掲げるものの同法第百二十四条の三の規定により同号に規定する職員とみなされる者をもって組織された国家公務員共済組合（以下この項及び第三項において「厚生労働省第二共済組合」という。）の組合員であるものに限る。）が施行日において引き続いて国立健康危機管理研究機構の役員又は職員（同条の規定により同号に規定する職員とみなされるものに相当するものに限る。以下この条において「機構の役職員」という。）となる場合であって、かつ、引き続き施行日以後において機構の役職員である場合には、同法の規定の適用については、当該機構の役職員は、施行日から起算して二十日を経過する日（正当な理由があると厚生労働省第二共済組合が認めた場合には、その認めた日）までに厚生労働省第二共済組合に申出をしたときは、施行日以後引き続く当該機構の役職員である期間厚生労働省第二共済組合を組織する同号に規定する職員に該当するものとする。"
+          ],
+          [
+            "DA00165",
+            "２　前項に規定する機構の役職員が同項に規定する期限内に同項の申出を行うことなく死亡した場合には、その申出は、当該期限内に当該機構の役職員の遺族（国家公務員共済組合法第二条第一項第三号に規定する遺族に相当する者に限る。次項において同じ。）がすることができる。"
+          ],
+          [
+            "DA00166",
+            "３　施行日の前日において国立国際医療研究センターの役員又は職員として在職する者（同日において厚生労働省第二共済組合の組合員であるものに限る。）が施行日において引き続いて機構の役職員となる場合であって、かつ、当該機構の役職員又はその遺族が第一項に規定する期限内に同項の申出を行わなかった場合には、当該機構の役職員は、国家公務員共済組合法の適用については、施行日の前日に同法第二条第一項第四号に規定する退職をしたものとみなす。"
+          ],
+          [
+            "DB00167",
+            "（国立国際医療研究センターの役員又は職員であった者に係る秘密保持義務に関する経過措置）"
+          ],
+          [
+            "DA00168",
+            "第三条　国立国際医療研究センターの役員又は職員であった者に係るその職務上知ることのできた秘密を漏らし、又は盗用してはならない義務については、施行日以後も、なお従前の例による。"
+          ],
+          [
+            "DB00169",
+            "（罰則に関する経過措置）"
+          ],
+          [
+            "DA00170",
+            "第四条　この法律の施行前にした行為及び前条の規定によりなお従前の例によることとされる場合におけるこの法律の施行後にした行為に対する罰則の適用については、なお従前の例による。"
+          ],
+          [
+            "DB00171",
+            "（政令への委任）"
+          ],
+          [
+            "DA00172",
+            "第五条　前三条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。"
+          ]
+        ],
+        "count": 3,
+        "original_preceding_targets": [
+          {
+            "anchor": "DA00164",
+            "article": 2,
+            "offset_from_supplement_heading": 4,
+            "opening": "施行日の前日に国立研究開発法人国立国際医療研究センター（以下「国立国際医療研究センター」という。）の役員又は職員として在職する者（同日において国家公務員共済組合法第百二十四条の三の規定により読み替えて適用する同法第三条第一項の規定により厚生労働省に属する同法第二条第一項第一号に規定する職員及びその所管する独立行政法人通則法（平成十一年法律第百三号）第二条第一項に規定する独立行政法人のうち国家公務員共済組合法別表第二に掲げるものの同法第百二十四条の三の規定により同号に規定する職員とみなされる者をもって組織された国家公務員共済組合（以下この項及び第三項において「厚生労働省第二共済組合」という。）の組合員であるものに限る。）が施行日において引き続いて国立健康危機管理研究機構の役員又は職員（同条の規定により同号に規定する職員とみなされるものに相当するものに限る。以下この条において「機構の役職員」という。）となる場合であって、かつ、引き続き施行日以後において機構の役職員である場合には、同法の規定の適用については、当該機構の役職員は、施行日から起算して二十日を経過する日（正当な理由があると厚生労働省第二共済組合が認めた場合には、その認めた日）までに厚生労働省第二共済組合に申出をしたときは、施行日以後引き続く当該機構の役職員である期間厚生労働省第二共済組合を組織する同号に規定する職員に該当するものとする。"
+          },
+          {
+            "anchor": "DA00168",
+            "article": 3,
+            "offset_from_supplement_heading": 8,
+            "opening": "国立国際医療研究センターの役員又は職員であった者に係るその職務上知ることのできた秘密を漏らし、又は盗用してはならない義務については、施行日以後も、なお従前の例による。"
+          },
+          {
+            "anchor": "DA00170",
+            "article": 4,
+            "offset_from_supplement_heading": 10,
+            "opening": "この法律の施行前にした行為及び前条の規定によりなお従前の例によることとされる場合におけるこの法律の施行後にした行為に対する罰則の適用については、なお従前の例による。"
+          }
+        ],
+        "relative": "前三条",
+        "source": {
+          "archive": "ndl/house-enactments/633537887f33a98e7e99f470777218a8e294cba357b8af520b8fa4848bc860e3.html",
+          "bytes": 42842,
+          "page_title": "国立健康危機管理研究機構法の施行に伴う関係法律の整備に関する法律",
+          "sha256": "ee6292c5feb806c9f9ae55fe2c6598161bd486097c66c70e3a6687ba4a9de5c8",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/21120230607047.htm"
+        },
+        "source_article": 5,
+        "supplement_anchor": "DA00160"
+      },
+      "visible_predecessor_opening_comparisons": {
+        "agrees": 293
+      }
+    },
+    "令和8年法律第46号": {
+      "examples": {
+        "visible-shortage-omits-original-targets": {
+          "amendment": "令和8年法律第46号",
+          "comparison": "visible-shortage-omits-original-targets",
+          "legal_applicability": "unverified",
+          "omitted_original_target_articles": [
+            2,
+            3,
+            4
+          ],
+          "original_target_articles": [
+            2,
+            3,
+            4
+          ],
+          "raw_supplement": {
+            "amend_law_num": "令和八年六月二四日法律第四六号",
+            "extract": "true",
+            "label": "附　則"
+          },
+          "reference": {
+            "owner": "/Law[1]/LawBody[1]/SupplProvision[66]/Article[2]/Paragraph[1]",
+            "path": "/Law[1]/LawBody[1]/SupplProvision[66]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前三条",
+            "revision": "132AC0000000048_20261202_508AC0000000090",
+            "source_sha256": "5f36437f414fd55e88981a7635fa96706350fa7ba0b35ced14776843b2f969e5",
+            "span": [
+              0,
+              3
+            ],
+            "status": "counted-relative-supplement-context",
+            "target_scope": "/Law[1]/LawBody[1]/SupplProvision[66]"
+          },
+          "visible_preceding_articles": [
+            {
+              "article": 1,
+              "offset": 1,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[66]/Article[1]"
+            }
+          ],
+          "visible_window_numbers": [],
+          "visible_window_observation": "counted-relative-insufficient-siblings"
+        },
+        "visible-window-agrees-with-publication": {
+          "amendment": "令和8年法律第46号",
+          "comparison": "visible-window-agrees-with-publication",
+          "legal_applicability": "unverified",
+          "omitted_original_target_articles": [],
+          "original_target_articles": [
+            2,
+            3,
+            4
+          ],
+          "raw_supplement": {
+            "amend_law_num": "令和八年六月二四日法律第四六号",
+            "extract": "true",
+            "label": "附　則"
+          },
+          "reference": {
+            "owner": "/Law[1]/LawBody[1]/SupplProvision[23]/Article[5]/Paragraph[1]",
+            "path": "/Law[1]/LawBody[1]/SupplProvision[23]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前三条",
+            "revision": "412AC0000000061_20281223_508AC0000000046",
+            "source_sha256": "6d98438ab88f3108c17f267f1d726ba285bf5af4e962e1be194cd7fcd767cce0",
+            "span": [
+              0,
+              3
+            ],
+            "status": "counted-relative-supplement-context",
+            "target_scope": "/Law[1]/LawBody[1]/SupplProvision[23]"
+          },
+          "visible_preceding_articles": [
+            {
+              "article": 1,
+              "offset": 1,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[23]/Article[1]"
+            },
+            {
+              "article": 2,
+              "offset": 2,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[23]/Article[2]"
+            },
+            {
+              "article": 3,
+              "offset": 3,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[23]/Article[3]"
+            },
+            {
+              "article": 4,
+              "offset": 4,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[23]/Article[4]"
+            }
+          ],
+          "visible_window_numbers": [
+            2,
+            3,
+            4
+          ],
+          "visible_window_observation": "address-range-resolved"
+        },
+        "visible-window-differs-from-publication": {
+          "amendment": "令和8年法律第46号",
+          "comparison": "visible-window-differs-from-publication",
+          "legal_applicability": "unverified",
+          "omitted_original_target_articles": [
+            3
+          ],
+          "original_target_articles": [
+            2,
+            3,
+            4
+          ],
+          "raw_supplement": {
+            "amend_law_num": "令和八年六月二四日法律第四六号",
+            "extract": "true",
+            "label": "附　則"
+          },
+          "reference": {
+            "owner": "/Law[1]/LawBody[1]/SupplProvision[66]/Article[4]/Paragraph[1]",
+            "path": "/Law[1]/LawBody[1]/SupplProvision[66]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前三条",
+            "revision": "132AC0000000048_20281223_508AC0000000046",
+            "source_sha256": "981562d48b07a42bee35054c2e39663455f0f668812d049cd544879ef01463fd",
+            "span": [
+              0,
+              3
+            ],
+            "status": "counted-relative-supplement-context",
+            "target_scope": "/Law[1]/LawBody[1]/SupplProvision[66]"
+          },
+          "visible_preceding_articles": [
+            {
+              "article": 1,
+              "offset": 1,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[66]/Article[1]"
+            },
+            {
+              "article": 2,
+              "offset": 2,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[66]/Article[2]"
+            },
+            {
+              "article": 4,
+              "offset": 3,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[66]/Article[3]"
+            }
+          ],
+          "visible_window_numbers": [
+            1,
+            2,
+            4
+          ],
+          "visible_window_observation": "address-range-resolved"
+        }
+      },
+      "extract_markings": {
+        "true": 210
+      },
+      "hosts": 59,
+      "layouts": [
+        {
+          "comparison": "visible-shortage-omits-original-targets",
+          "references": 143,
+          "visible": [
+            1
+          ]
+        },
+        {
+          "comparison": "visible-shortage-omits-original-targets",
+          "references": 14,
+          "visible": [
+            1,
+            2
+          ]
+        },
+        {
+          "comparison": "visible-window-agrees-with-publication",
+          "references": 1,
+          "visible": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "comparison": "visible-window-differs-from-publication",
+          "references": 52,
+          "visible": [
+            1,
+            2,
+            4
+          ]
+        }
+      ],
+      "outcomes": {
+        "visible-shortage-omits-original-targets": 157,
+        "visible-window-agrees-with-publication": 1,
+        "visible-window-differs-from-publication": 52
+      },
+      "publication": {
+        "article_headings": [
+          {
+            "anchor": "DA00229",
+            "article": 1,
+            "offset_from_supplement_heading": 2,
+            "opening": "この法律は、民法等の一部を改正する法律（令和八年法律第四十五号。以下「民法等改正法」という。）の施行の日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+          },
+          {
+            "anchor": "DA00233",
+            "article": 2,
+            "offset_from_supplement_heading": 6,
+            "opening": "民法等改正法附則第二条第一項の規定によりなお従前の例によることとされる同項に規定する成年被後見人、成年後見人及び成年後見監督人並びに民法等改正法附則第三条第一項の規定によりなお従前の例によることとされる同項に規定する被保佐人、保佐人及び保佐監督人については、この法律による改正後のそれぞれの法律の規定（これらの規定を他の法律において準用する場合を含む。）にかかわらず、なお従前の例による。"
+          },
+          {
+            "anchor": "DA00235",
+            "article": 3,
+            "offset_from_supplement_heading": 8,
+            "opening": "この法律の施行前に締結された消費者契約の条項については、第二十九条の規定による改正後の消費者契約法第八条の三の規定にかかわらず、なお従前の例による。"
+          },
+          {
+            "anchor": "DA00237",
+            "article": 4,
+            "offset_from_supplement_heading": 10,
+            "opening": "この法律の施行前にした行為及び民法等改正法附則第二条第一項又は第三条第一項の規定によりなお従前の例によることとされる場合におけるこの法律の施行後にした行為に対する罰則の適用については、なお従前の例による。"
+          },
+          {
+            "anchor": "DA00239",
+            "article": 5,
+            "offset_from_supplement_heading": 12,
+            "opening": "前三条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。"
+          }
+        ],
+        "contiguous_publication": [
+          [
+            "DA00227",
+            "附　則"
+          ],
+          [
+            "DB00228",
+            "（施行期日）"
+          ],
+          [
+            "DA00229",
+            "第一条　この法律は、民法等の一部を改正する法律（令和八年法律第四十五号。以下「民法等改正法」という。）の施行の日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+          ],
+          [
+            "DA00230",
+            "一　附則第五条の規定　公布の日"
+          ],
+          [
+            "DA00231",
+            "二　第六条中戸籍法第六十四条の改正規定及び同法第八十一条第二項の改正規定（同項第一号の改正規定を除く。）　民法等改正法附則第一条第二号に掲げる規定の施行の日"
+          ],
+          [
+            "DB00232",
+            "（成年被後見人等に関する経過措置）"
+          ],
+          [
+            "DA00233",
+            "第二条　民法等改正法附則第二条第一項の規定によりなお従前の例によることとされる同項に規定する成年被後見人、成年後見人及び成年後見監督人並びに民法等改正法附則第三条第一項の規定によりなお従前の例によることとされる同項に規定する被保佐人、保佐人及び保佐監督人については、この法律による改正後のそれぞれの法律の規定（これらの規定を他の法律において準用する場合を含む。）にかかわらず、なお従前の例による。"
+          ],
+          [
+            "DB00234",
+            "（消費者契約法の一部改正に伴う経過措置）"
+          ],
+          [
+            "DA00235",
+            "第三条　この法律の施行前に締結された消費者契約の条項については、第二十九条の規定による改正後の消費者契約法第八条の三の規定にかかわらず、なお従前の例による。"
+          ],
+          [
+            "DB00236",
+            "（罰則に関する経過措置）"
+          ],
+          [
+            "DA00237",
+            "第四条　この法律の施行前にした行為及び民法等改正法附則第二条第一項又は第三条第一項の規定によりなお従前の例によることとされる場合におけるこの法律の施行後にした行為に対する罰則の適用については、なお従前の例による。"
+          ],
+          [
+            "DB00238",
+            "（政令への委任）"
+          ],
+          [
+            "DA00239",
+            "第五条　前三条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。"
+          ]
+        ],
+        "count": 3,
+        "original_preceding_targets": [
+          {
+            "anchor": "DA00233",
+            "article": 2,
+            "offset_from_supplement_heading": 6,
+            "opening": "民法等改正法附則第二条第一項の規定によりなお従前の例によることとされる同項に規定する成年被後見人、成年後見人及び成年後見監督人並びに民法等改正法附則第三条第一項の規定によりなお従前の例によることとされる同項に規定する被保佐人、保佐人及び保佐監督人については、この法律による改正後のそれぞれの法律の規定（これらの規定を他の法律において準用する場合を含む。）にかかわらず、なお従前の例による。"
+          },
+          {
+            "anchor": "DA00235",
+            "article": 3,
+            "offset_from_supplement_heading": 8,
+            "opening": "この法律の施行前に締結された消費者契約の条項については、第二十九条の規定による改正後の消費者契約法第八条の三の規定にかかわらず、なお従前の例による。"
+          },
+          {
+            "anchor": "DA00237",
+            "article": 4,
+            "offset_from_supplement_heading": 10,
+            "opening": "この法律の施行前にした行為及び民法等改正法附則第二条第一項又は第三条第一項の規定によりなお従前の例によることとされる場合におけるこの法律の施行後にした行為に対する罰則の適用については、なお従前の例による。"
+          }
+        ],
+        "relative": "前三条",
+        "source": {
+          "archive": "ndl/house-enactments/5ae59feb23398b0f16987b433e22c9b7384ba5a7fc5cfc6ef9cfa1f5568780e1.html",
+          "bytes": 47842,
+          "page_title": "民法等の一部を改正する法律の施行に伴う関係法律の整備等に関する法律",
+          "sha256": "96382c8b258c38f9a1a2cb43be39732d30c6940b043aad6014e934d2e90a6fc8",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/22120260624046.htm"
+        },
+        "source_article": 5,
+        "supplement_anchor": "DA00227"
+      },
+      "visible_predecessor_opening_comparisons": {
+        "agrees": 331
+      }
+    },
+    "平成11年法律第104号": {
+      "examples": {
+        "visible-shortage-omits-original-targets": {
+          "amendment": "平成11年法律第104号",
+          "comparison": "visible-shortage-omits-original-targets",
+          "legal_applicability": "unverified",
+          "omitted_original_target_articles": [
+            2,
+            3
+          ],
+          "original_target_articles": [
+            2,
+            3
+          ],
+          "raw_supplement": {
+            "amend_law_num": "平成一一年七月一六日法律第一〇四号",
+            "extract": "true",
+            "label": "附　則"
+          },
+          "reference": {
+            "owner": "/Law[1]/LawBody[1]/SupplProvision[10]/Article[2]/Paragraph[1]",
+            "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前二条",
+            "revision": "321AC0000000025_20160401_426AC0000000069",
+            "source_sha256": "58664dbbab2eead0727ef7badbb19562f2d8937b6bed80912a44accdfbc45a6e",
+            "span": [
+              0,
+              3
+            ],
+            "status": "counted-relative-supplement-context",
+            "target_scope": "/Law[1]/LawBody[1]/SupplProvision[10]"
+          },
+          "visible_preceding_articles": [
+            {
+              "article": 1,
+              "offset": 1,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[10]/Article[1]"
+            }
+          ],
+          "visible_window_numbers": [],
+          "visible_window_observation": "counted-relative-insufficient-siblings"
+        },
+        "visible-window-differs-from-publication": {
+          "amendment": "平成11年法律第104号",
+          "comparison": "visible-window-differs-from-publication",
+          "legal_applicability": "unverified",
+          "omitted_original_target_articles": [
+            3
+          ],
+          "original_target_articles": [
+            2,
+            3
+          ],
+          "raw_supplement": {
+            "amend_law_num": "平成一一年七月一六日法律第一〇四号",
+            "extract": "true",
+            "label": "附　則"
+          },
+          "reference": {
+            "owner": "/Law[1]/LawBody[1]/SupplProvision[22]/Article[3]/Paragraph[1]",
+            "path": "/Law[1]/LawBody[1]/SupplProvision[22]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前二条",
+            "revision": "324AC0000000174_20260624_508AC0000000046",
+            "source_sha256": "e95803bc6a0b442594eab35217bc118d1cfdc36ac3054107a909df751bd189ce",
+            "span": [
+              0,
+              3
+            ],
+            "status": "counted-relative-supplement-context",
+            "target_scope": "/Law[1]/LawBody[1]/SupplProvision[22]"
+          },
+          "visible_preceding_articles": [
+            {
+              "article": 1,
+              "offset": 1,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[22]/Article[1]"
+            },
+            {
+              "article": 2,
+              "offset": 2,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[22]/Article[2]"
+            }
+          ],
+          "visible_window_numbers": [
+            1,
+            2
+          ],
+          "visible_window_observation": "address-range-resolved"
+        }
+      },
+      "extract_markings": {
+        "true": 121
+      },
+      "hosts": 26,
+      "layouts": [
+        {
+          "comparison": "visible-shortage-omits-original-targets",
+          "references": 118,
+          "visible": [
+            1
+          ]
+        },
+        {
+          "comparison": "visible-window-differs-from-publication",
+          "references": 3,
+          "visible": [
+            1,
+            2
+          ]
+        }
+      ],
+      "outcomes": {
+        "visible-shortage-omits-original-targets": 118,
+        "visible-window-differs-from-publication": 3
+      },
+      "publication": {
+        "article_headings": [
+          {
+            "anchor": "DA00201",
+            "article": 1,
+            "offset_from_supplement_heading": 2,
+            "opening": "この法律は、内閣法の一部を改正する法律（平成十一年法律第八十八号）の施行の日から施行する。ただし、第二十三条中労働関係調整法第八条の二第四項の改正規定（「国営企業労働関係法」を「国営企業及び特定独立行政法人の労働関係に関する法律」に改める部分を除く。）及び第八条の三の改正規定、第二十四条中国営企業労働関係法第三条第二項、第二十五条、第二十六条第二項、第二十九条第二項及び第三十四条第二項の改正規定、第二十五条中労働組合法第十九条の三、第十九条の七及び第十九条の十二第四項の改正規定並びに第十九条の十三第四項の改正規定（「六人」を「七人」に改める部分に限る。）並びに次条第一項、第二項、第四項及び第五項の規定は、別に法律で定める日から施行する。"
+          },
+          {
+            "anchor": "DA00203",
+            "article": 2,
+            "offset_from_supplement_heading": 4,
+            "opening": "第二十四条の規定による改正後の国営企業及び特定独立行政法人の労働関係に関する法律（以下「新国労法」という。）第三条第二項の規定の適用については、中央労働委員会の委員の数が第二十五条の規定による改正後の労働組合法第十九条の三第一項に規定する数に達する日（以下この条において「任命日」という。）の前日までは、新国労法第三条第二項中「六人」とあるのは、「四人」とする。"
+          },
+          {
+            "anchor": "DA00209",
+            "article": 3,
+            "offset_from_supplement_heading": 10,
+            "opening": "この法律の施行前に従前の厚生省又は労働省の所掌事務に属する行政事務に従事した公務員に対する第二十六条の規定による改正後の社会保険労務士法別表第二第八号の適用については、当分の間、同号の免除資格者の欄の２中「厚生労働省」とあるのは、「厚生労働省又は従前の厚生省若しくは労働省」とする。"
+          },
+          {
+            "anchor": "DA00211",
+            "article": 4,
+            "offset_from_supplement_heading": 12,
+            "opening": "前二条に定めるもののほか、この法律の施行に関し必要な事項は、政令で定める。"
+          }
+        ],
+        "contiguous_publication": [
+          [
+            "DA00199",
+            "附　則"
+          ],
+          [
+            "DB00200",
+            "（施行期日）"
+          ],
+          [
+            "DA00201",
+            "第一条　この法律は、内閣法の一部を改正する法律（平成十一年法律第八十八号）の施行の日から施行する。ただし、第二十三条中労働関係調整法第八条の二第四項の改正規定（「国営企業労働関係法」を「国営企業及び特定独立行政法人の労働関係に関する法律」に改める部分を除く。）及び第八条の三の改正規定、第二十四条中国営企業労働関係法第三条第二項、第二十五条、第二十六条第二項、第二十九条第二項及び第三十四条第二項の改正規定、第二十五条中労働組合法第十九条の三、第十九条の七及び第十九条の十二第四項の改正規定並びに第十九条の十三第四項の改正規定（「六人」を「七人」に改める部分に限る。）並びに次条第一項、第二項、第四項及び第五項の規定は、別に法律で定める日から施行する。"
+          ],
+          [
+            "DB00202",
+            "（労働組合法の一部改正に伴う経過措置）"
+          ],
+          [
+            "DA00203",
+            "第二条　第二十四条の規定による改正後の国営企業及び特定独立行政法人の労働関係に関する法律（以下「新国労法」という。）第三条第二項の規定の適用については、中央労働委員会の委員の数が第二十五条の規定による改正後の労働組合法第十九条の三第一項に規定する数に達する日（以下この条において「任命日」という。）の前日までは、新国労法第三条第二項中「六人」とあるのは、「四人」とする。"
+          ],
+          [
+            "DA00204",
+            "２　新国労法第二十五条の規定の適用については、任命日の前日までは、同条中「六人」とあるのは、「四人」とする。"
+          ],
+          [
+            "DA00205",
+            "３　中央労働委員会の委員の定数のうち第二十五条の規定による労働組合法第十九条の三第一項の規定の改正に伴い増加した数を充当するために新たに行われる委員の任命のために必要な行為は、第二十五条の規定による改正後の労働組合法第十九条の三第二項の規定の例により、前条ただし書の法律で定める日以前においても行うことができる。この場合において、労働組合法第十九条第一項に規定する使用者委員の推薦は国営企業（新国労法第二条第一号に規定する国営企業をいう。以下同じ。）又は独立行政法人通則法（平成十一年法律第百三号）の施行の際に同法第一条第一項に規定する個別法が成立している同法第二条第二項に規定する特定独立行政法人（以下「個別法が成立している特定独立行政法人」という。）を所管する大臣が、労働組合法第十九条第一項に規定する労働者委員の推薦は国営企業の新国労法第二条第四号に規定する職員が結成し、若しくは加入する労働組合又は個別法が成立している特定独立行政法人の職員となる者が結成し、若しくは加入する国家公務員法第百八条の三の規定により登録された職員団体が行うものとする。"
+          ],
+          [
+            "DA00206",
+            "４　労働組合法第十九条の三第三項及び第四項の規定は、中央労働委員会の公益委員の定数のうち同条第一項の規定の改正に伴い増加した数を充当するための公益委員の任命について準用する。"
+          ],
+          [
+            "DA00207",
+            "５　中央労働委員会の委員の定数のうち第二十五条の規定による労働組合法第十九条の三第一項の規定の改正に伴い増加した数を充当するため新たに任命された委員の任期は、同法第十九条の五第一項の規定にかかわらず、任命日から、その任命の際現に中央労働委員会の委員である者の任期満了の日までとする。"
+          ],
+          [
+            "DB00208",
+            "（社会保険労務士法の一部改正に伴う経過措置）"
+          ],
+          [
+            "DA00209",
+            "第三条　この法律の施行前に従前の厚生省又は労働省の所掌事務に属する行政事務に従事した公務員に対する第二十六条の規定による改正後の社会保険労務士法別表第二第八号の適用については、当分の間、同号の免除資格者の欄の２中「厚生労働省」とあるのは、「厚生労働省又は従前の厚生省若しくは労働省」とする。"
+          ],
+          [
+            "DB00210",
+            "（政令への委任）"
+          ],
+          [
+            "DA00211",
+            "第四条　前二条に定めるもののほか、この法律の施行に関し必要な事項は、政令で定める。"
+          ]
+        ],
+        "count": 2,
+        "original_preceding_targets": [
+          {
+            "anchor": "DA00203",
+            "article": 2,
+            "offset_from_supplement_heading": 4,
+            "opening": "第二十四条の規定による改正後の国営企業及び特定独立行政法人の労働関係に関する法律（以下「新国労法」という。）第三条第二項の規定の適用については、中央労働委員会の委員の数が第二十五条の規定による改正後の労働組合法第十九条の三第一項に規定する数に達する日（以下この条において「任命日」という。）の前日までは、新国労法第三条第二項中「六人」とあるのは、「四人」とする。"
+          },
+          {
+            "anchor": "DA00209",
+            "article": 3,
+            "offset_from_supplement_heading": 10,
+            "opening": "この法律の施行前に従前の厚生省又は労働省の所掌事務に属する行政事務に従事した公務員に対する第二十六条の規定による改正後の社会保険労務士法別表第二第八号の適用については、当分の間、同号の免除資格者の欄の２中「厚生労働省」とあるのは、「厚生労働省又は従前の厚生省若しくは労働省」とする。"
+          }
+        ],
+        "relative": "前二条",
+        "source": {
+          "archive": "ndl/house-enactments/39cca72a48bf5b8f86b2210092217557744a6dadad85748f4baddc62793a79af.html",
+          "bytes": 54285,
+          "page_title": "独立行政法人通則法の施行に伴う関係法律の整備に関する法律",
+          "sha256": "f7b85b2617f7a6b51c4c0c63ddee3fb5afb96f8ffb37d269eb3a29578ba64c6d",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/h145104.htm"
+        },
+        "source_article": 4,
+        "supplement_anchor": "DA00199"
+      },
+      "visible_predecessor_opening_comparisons": {
+        "agrees": 8,
+        "differs": 116
+      }
+    },
+    "平成14年法律第152号": {
+      "examples": {
+        "visible-shortage-omits-original-targets": {
+          "amendment": "平成14年法律第152号",
+          "comparison": "visible-shortage-omits-original-targets",
+          "legal_applicability": "unverified",
+          "omitted_original_target_articles": [
+            2,
+            3,
+            4
+          ],
+          "original_target_articles": [
+            2,
+            3,
+            4
+          ],
+          "raw_supplement": {
+            "amend_law_num": "平成一四年一二月一三日法律第一五二号",
+            "extract": "true",
+            "label": "附　則"
+          },
+          "reference": {
+            "owner": "/Law[1]/LawBody[1]/SupplProvision[17]/Article[2]/Paragraph[1]",
+            "path": "/Law[1]/LawBody[1]/SupplProvision[17]/Article[2]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前三条",
+            "revision": "322AC0000000034_20261102_508AC0000000062",
+            "source_sha256": "6a9229099995364ceb6be7556b57a0ddfec2fe419d3ee15048c5f7f0daf01146",
+            "span": [
+              0,
+              3
+            ],
+            "status": "counted-relative-supplement-context",
+            "target_scope": "/Law[1]/LawBody[1]/SupplProvision[17]"
+          },
+          "visible_preceding_articles": [
+            {
+              "article": 1,
+              "offset": 1,
+              "opening_agrees_with_publication": false,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[17]/Article[1]"
+            }
+          ],
+          "visible_window_numbers": [],
+          "visible_window_observation": "counted-relative-insufficient-siblings"
+        },
+        "visible-window-differs-from-publication": {
+          "amendment": "平成14年法律第152号",
+          "comparison": "visible-window-differs-from-publication",
+          "legal_applicability": "unverified",
+          "omitted_original_target_articles": [
+            3
+          ],
+          "original_target_articles": [
+            2,
+            3,
+            4
+          ],
+          "raw_supplement": {
+            "amend_law_num": "平成一四年一二月一三日法律第一五二号",
+            "extract": "true",
+            "label": "附　則"
+          },
+          "reference": {
+            "owner": "/Law[1]/LawBody[1]/SupplProvision[726]/Article[4]/Paragraph[1]",
+            "path": "/Law[1]/LawBody[1]/SupplProvision[726]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+            "quote": "前三条",
+            "revision": "325AC0000000226_20261124_508AC0000000002",
+            "source_sha256": "c50c4f834dab12d92941a0e6742175dea1d55fbc80d84cc6ae6dc69ccff24faa",
+            "span": [
+              0,
+              3
+            ],
+            "status": "counted-relative-supplement-context",
+            "target_scope": "/Law[1]/LawBody[1]/SupplProvision[726]"
+          },
+          "visible_preceding_articles": [
+            {
+              "article": 1,
+              "offset": 1,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[726]/Article[1]"
+            },
+            {
+              "article": 2,
+              "offset": 2,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[726]/Article[2]"
+            },
+            {
+              "article": 4,
+              "offset": 3,
+              "opening_agrees_with_publication": true,
+              "path": "/Law[1]/LawBody[1]/SupplProvision[726]/Article[3]"
+            }
+          ],
+          "visible_window_numbers": [
+            1,
+            2,
+            4
+          ],
+          "visible_window_observation": "address-range-resolved"
+        }
+      },
+      "extract_markings": {
+        "true": 168
+      },
+      "hosts": 57,
+      "layouts": [
+        {
+          "comparison": "visible-shortage-omits-original-targets",
+          "references": 57,
+          "visible": [
+            1
+          ]
+        },
+        {
+          "comparison": "visible-window-differs-from-publication",
+          "references": 26,
+          "visible": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "comparison": "visible-shortage-omits-original-targets",
+          "references": 17,
+          "visible": [
+            1,
+            3
+          ]
+        },
+        {
+          "comparison": "visible-shortage-omits-original-targets",
+          "references": 68,
+          "visible": [
+            1,
+            4
+          ]
+        }
+      ],
+      "outcomes": {
+        "visible-shortage-omits-original-targets": 142,
+        "visible-window-differs-from-publication": 26
+      },
+      "publication": {
+        "article_headings": [
+          {
+            "anchor": "DA00544",
+            "article": 1,
+            "offset_from_supplement_heading": 2,
+            "opening": "この法律は、行政手続等における情報通信の技術の利用に関する法律（平成十四年法律第百五十一号）の施行の日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+          },
+          {
+            "anchor": "DA00557",
+            "article": 2,
+            "offset_from_supplement_heading": 15,
+            "opening": "この法律の施行の日から平成十四年十二月三十一日までの間における第十一条の規定による改正後の地方税法（次項において「新地方税法」という。）第三百五十八条の二の規定の適用については、同条中「第三百八十二条の二第一項の規定による閲覧、第三百八十七条第一項の規定による備付け、同条第三項の規定による閲覧、第四百十五条第一項の規定による作成、第四百十六条第一項の規定による縦覧、第四百十九条第四項の規定による作成及び同条第六項」とあるのは「第三百八十七条第一項の規定による備付け並びに第四百十五条第一項及び第四百十九条第三項」と、「第四条、第五条」とあるのは「第五条」とする。"
+          },
+          {
+            "anchor": "DA00560",
+            "article": 3,
+            "offset_from_supplement_heading": 18,
+            "opening": "公布の日から起算して二年を超えない範囲内において政令で定める日までの間における納付すべき登録免許税についての第四十六条の規定による改正後の登録免許税法（以下この条において「新登録免許税法」という。）第二十四条の二の規定の適用については、同条第一項中「第二十一条から前条までに定める方法によるほか、財務省令で定める方法により国に納付することができる」とあるのは、「第二十一条から前条までに定める方法により国に納付しなければならない」とし、新登録免許税法第二十六条第四項並びに第三十一条第六項及び第七項の規定は、適用しない。"
+          },
+          {
+            "anchor": "DA00563",
+            "article": 4,
+            "offset_from_supplement_heading": 21,
+            "opening": "この法律の施行前にした行為に対する罰則の適用については、なお従前の例による。"
+          },
+          {
+            "anchor": "DA00565",
+            "article": 5,
+            "offset_from_supplement_heading": 23,
+            "opening": "前三条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。"
+          }
+        ],
+        "contiguous_publication": [
+          [
+            "DA00542",
+            "附　則"
+          ],
+          [
+            "DB00543",
+            "（施行期日）"
+          ],
+          [
+            "DA00544",
+            "第一条　この法律は、行政手続等における情報通信の技術の利用に関する法律（平成十四年法律第百五十一号）の施行の日から施行する。ただし、次の各号に掲げる規定は、当該各号に定める日から施行する。"
+          ],
+          [
+            "DA00545",
+            "一　第六条の規定　古物営業法の一部を改正する法律（平成十四年法律第百十五号）の公布の日又はこの法律の公布の日のいずれか遅い日"
+          ],
+          [
+            "DA00546",
+            "二　第七条の規定　私的独占の禁止及び公正取引の確保に関する法律の一部を改正する法律（平成十四年法律第四十七号）附則第一条ただし書に定める日又はこの法律の施行の日のいずれか遅い日"
+          ],
+          [
+            "DA00547",
+            "三　第十一条（地方税法第百五十一条の改正規定、同条の次に一条を加える改正規定及び同法第百六十三条の改正規定に限る。）、第十九条（不動産登記法第二十一条第四項及び同法第百五十一条ノ三第七項にただし書を加える改正規定に限る。）、第二十一条（商業登記法第十三条第二項及び同法第百十三条の五第二項にただし書を加える改正規定に限る。）、第二十二条から第二十四条まで、第三十七条（関税法第九条の四の改正規定に限る。）、第三十八条、第四十四条（国税通則法第三十四条第一項の改正規定に限る。）、第四十五条、第四十八条（自動車重量税法第十条の次に一条を加える改正規定に限る。）、第五十二条、第六十九条及び第七十条の規定　この法律の公布の日から起算して二年を超えない範囲内において政令で定める日"
+          ],
+          [
+            "DA00548",
+            "四　第十五条の規定　住民基本台帳法の一部を改正する法律（平成十一年法律第百三十三号）の施行の日又はこの法律の施行の日のいずれか遅い日"
+          ],
+          [
+            "DA00549",
+            "五　第十八条の規定　この法律の公布の日"
+          ],
+          [
+            "DA00550",
+            "六　第二十五条の規定　人権擁護法の施行の日又はこの法律の施行の日のいずれか遅い日"
+          ],
+          [
+            "DA00551",
+            "七　第五十七条の規定　貨幣回収準備資金に関する法律の施行の日又はこの法律の施行の日のいずれか遅い日"
+          ],
+          [
+            "DA00552",
+            "八　第六十六条中工業所有権に関する手続等の特例に関する法律第二条第一項、第三条から第八条まで、第十一条、第十二条及び第十四条の改正規定　この法律の公布の日から起算して一年を超えない範囲内において政令で定める日"
+          ],
+          [
+            "DA00553",
+            "九　附則第十条の規定　健康保険法等の一部を改正する法律（平成十四年法律第百二号）の公布の日又はこの法律の公布の日のいずれか遅い日"
+          ],
+          [
+            "DA00554",
+            "十　附則第十一条の規定　証券決済制度等の改革による証券市場の整備のための関係法律の整備等に関する法律（平成十四年法律第六十五号）の公布の日又はこの法律の公布の日のいずれか遅い日"
+          ],
+          [
+            "DA00555",
+            "十一　附則第十二条の規定　行政機関の保有する個人情報の保護に関する法律等の施行に伴う関係法律の整備等に関する法律（平成十四年法律第　　　号）の公布の日又はこの法律の公布の日のいずれか遅い日"
+          ],
+          [
+            "DB00556",
+            "（地方税法の一部改正に伴う経過措置）"
+          ],
+          [
+            "DA00557",
+            "第二条　この法律の施行の日から平成十四年十二月三十一日までの間における第十一条の規定による改正後の地方税法（次項において「新地方税法」という。）第三百五十八条の二の規定の適用については、同条中「第三百八十二条の二第一項の規定による閲覧、第三百八十七条第一項の規定による備付け、同条第三項の規定による閲覧、第四百十五条第一項の規定による作成、第四百十六条第一項の規定による縦覧、第四百十九条第四項の規定による作成及び同条第六項」とあるのは「第三百八十七条第一項の規定による備付け並びに第四百十五条第一項及び第四百十九条第三項」と、「第四条、第五条」とあるのは「第五条」とする。"
+          ],
+          [
+            "DA00558",
+            "２　平成十五年一月一日から同年三月三十一日までの間における新地方税法第三百五十八条の二の規定の適用については、同条中「第三百八十二条の二第一項の規定による閲覧、第三百八十七条第一項の規定による備付け、同条第三項の規定による閲覧」とあるのは「第三百八十七条第一項の規定による備付け」と、「第四条、第五条」とあるのは「第五条」とする。"
+          ],
+          [
+            "DB00559",
+            "（登録免許税に関する経過措置）"
+          ],
+          [
+            "DA00560",
+            "第三条　公布の日から起算して二年を超えない範囲内において政令で定める日までの間における納付すべき登録免許税についての第四十六条の規定による改正後の登録免許税法（以下この条において「新登録免許税法」という。）第二十四条の二の規定の適用については、同条第一項中「第二十一条から前条までに定める方法によるほか、財務省令で定める方法により国に納付することができる」とあるのは、「第二十一条から前条までに定める方法により国に納付しなければならない」とし、新登録免許税法第二十六条第四項並びに第三十一条第六項及び第七項の規定は、適用しない。"
+          ],
+          [
+            "DA00561",
+            "２　財務大臣が指定する登記等（登録免許税法第二条に規定する登記等をいう。以下この項において同じ。）を受ける者又は官庁若しくは公署が当該登記等の申請又は嘱託を前項の政令で定める日から財務大臣が指定する日までの間に行う場合における新登録免許税法第二十四条の二の規定の適用については、同条第一項中「第二十一条から前条までに定める方法によるほか、財務省令で定める方法により国に納付することができる」とあるのは、「第二十一条から前条までに定める方法により国に納付しなければならない」とし、新登録免許税法第二十六条第四項並びに第三十一条第六項及び第七項の規定は、適用しない。"
+          ],
+          [
+            "DB00562",
+            "（罰則に関する経過措置）"
+          ],
+          [
+            "DA00563",
+            "第四条　この法律の施行前にした行為に対する罰則の適用については、なお従前の例による。"
+          ],
+          [
+            "DB00564",
+            "（その他の経過措置の政令への委任）"
+          ],
+          [
+            "DA00565",
+            "第五条　前三条に定めるもののほか、この法律の施行に関し必要な経過措置は、政令で定める。"
+          ]
+        ],
+        "count": 3,
+        "original_preceding_targets": [
+          {
+            "anchor": "DA00557",
+            "article": 2,
+            "offset_from_supplement_heading": 15,
+            "opening": "この法律の施行の日から平成十四年十二月三十一日までの間における第十一条の規定による改正後の地方税法（次項において「新地方税法」という。）第三百五十八条の二の規定の適用については、同条中「第三百八十二条の二第一項の規定による閲覧、第三百八十七条第一項の規定による備付け、同条第三項の規定による閲覧、第四百十五条第一項の規定による作成、第四百十六条第一項の規定による縦覧、第四百十九条第四項の規定による作成及び同条第六項」とあるのは「第三百八十七条第一項の規定による備付け並びに第四百十五条第一項及び第四百十九条第三項」と、「第四条、第五条」とあるのは「第五条」とする。"
+          },
+          {
+            "anchor": "DA00560",
+            "article": 3,
+            "offset_from_supplement_heading": 18,
+            "opening": "公布の日から起算して二年を超えない範囲内において政令で定める日までの間における納付すべき登録免許税についての第四十六条の規定による改正後の登録免許税法（以下この条において「新登録免許税法」という。）第二十四条の二の規定の適用については、同条第一項中「第二十一条から前条までに定める方法によるほか、財務省令で定める方法により国に納付することができる」とあるのは、「第二十一条から前条までに定める方法により国に納付しなければならない」とし、新登録免許税法第二十六条第四項並びに第三十一条第六項及び第七項の規定は、適用しない。"
+          },
+          {
+            "anchor": "DA00563",
+            "article": 4,
+            "offset_from_supplement_heading": 21,
+            "opening": "この法律の施行前にした行為に対する罰則の適用については、なお従前の例による。"
+          }
+        ],
+        "relative": "前三条",
+        "source": {
+          "archive": "ndl/house-enactments/7a1a7028c0be45904d84c11e7fc90c4a6b8b079ede0e064722d729c06f5586d9.html",
+          "bytes": 177962,
+          "page_title": "行政手続等における情報通信の技術の利用に関する法律の施行に伴う関係法律の整備等に関する法律",
+          "sha256": "2af96c810cf7c83dc295eccbb4eb7718d4db6a864a57abe6a3d3159ce39a2ac7",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/15520021213152.htm"
+        },
+        "source_article": 5,
+        "supplement_anchor": "DA00542"
+      },
+      "visible_predecessor_opening_comparisons": {
+        "agrees": 211,
+        "differs": 94
+      }
+    }
+  },
+  "cohorts_sha256": "a9e63f2416bb3dc535de7b6414caf3294985e1e05f141d5c3fa1d21c581412f1",
+  "limitations": [
+    "the relative ranges refer to the original supplementary article order",
+    "the independently verified printed numbers are structural lookup evidence",
+    "opening-text agreement is recorded separately and is not full article equivalence",
+    "commencement wording is retained without evaluating operative dates or legal applicability"
+  ],
+  "publication_receipt_sha256": "6f3df85a5c946d4a5874342cd2dd809df4fca031daee59816859594134b7d818",
+  "references": 645,
+  "supplement_receipt_sha256": "f5bf2071acd3a101fec0d98e7603967a3f5df94b8836197ceca82ff24fb100a4",
+  "supplement_report_sha256": "afafcc8e748e619c62c85cd815cf88e7417c2acee14e3472f1aea171100051ee"
+}
