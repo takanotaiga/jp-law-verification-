@@ -1,0 +1,239 @@
+{
+  "amendments": {
+    "平成21年法律第59号": {
+      "blocks": {
+        "417AC0000000097/supplement/30": {
+          "end": "DB00723",
+          "kind": "direct",
+          "sha256": "9f79ad47d59c5376b5beb76c3d92b5ea7cf46466e8b370264219ebe4797148d7",
+          "start": "DA00721"
+        }
+      },
+      "house": {
+        "ndl_id": "0000117809",
+        "sha256": "263c4590c5f8109d6c1ff6728cb50e92e3158274d33da60d006514d35b649d41",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17120090624059.htm"
+      }
+    },
+    "平成23年法律第53号": {
+      "blocks": {
+        "356AC0000000059/main/113": {
+          "end": "CB00613",
+          "kind": "direct",
+          "sha256": "ee8e99adb77390fa04ebb400b778ac6e714a225b19a0014865738eba557a71fd",
+          "start": "CA00611"
+        },
+        "417AC0000000097/main/156": {
+          "end": "CB00931",
+          "kind": "direct",
+          "sha256": "e218e7d7618f3f18c2f26dbc54145c4b7d61c62c23a90619dcb9de63009c1696",
+          "start": "CA00929"
+        }
+      },
+      "house": {
+        "ndl_id": "0000123044",
+        "sha256": "7903480bc6680a90fddc68f4b89194190e958d40f665a2ef8d74aa4d018cd06e",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110525053.htm"
+      }
+    },
+    "平成24年法律第23号": {
+      "blocks": {
+        "417AC0000000097/supplement/11": {
+          "end": "DB00137",
+          "kind": "unknown",
+          "sha256": "d2ca026dc44d1f8941ac4ab9dab9f7f5097f5c399b6797b0f77c94f48aa76961",
+          "start": "DA00135"
+        }
+      },
+      "house": {
+        "ndl_id": "0000126316",
+        "sha256": "2766bd777b9e79e95a974507e9d3fb85c6274198abd0cce3a20fd19593e24840",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120331023.htm"
+      }
+    },
+    "平成24年法律第30号": {
+      "blocks": {
+        "417AC0000000097/main/1": {
+          "end": "CA00105",
+          "kind": "direct",
+          "reviewed": {
+            "CA00034": {
+              "main_articles": [],
+              "reason": "Deletes Chapter 6 only. Same command identifies Articles 70–78 in the following explicit range.",
+              "sha256": "3b0b89aeab25efec9ec6add4dbb16fd0a18ccb668207e7e8179443663deacbec"
+            },
+            "CA00035": {
+              "main_articles": [],
+              "reason": "Label of the deleted Chapter 6. The following printed range is retained.",
+              "sha256": "38fd0dd7b762553c1dd009b2cd315625dfcee916ce74f3fb8d8e47411448157a"
+            },
+            "CA00040": {
+              "main_articles": [],
+              "reason": "Only renames an existing section within Chapter 7.",
+              "sha256": "1967d7f0b118f224bdcc7811921151d7ae4b3316001b02d91fab473a1a4dd6dd"
+            },
+            "CA00041": {
+              "main_articles": [],
+              "reason": "New heading of the same section.",
+              "sha256": "eca57e55d8c3c8ca6b4fbf1f1f79980ef0355987cb79d9efdf59f1446f229492"
+            },
+            "CA00042": {
+              "main_articles": [
+                [
+                  89,
+                  2
+                ],
+                [
+                  89,
+                  3
+                ],
+                [
+                  89,
+                  4
+                ],
+                [
+                  89,
+                  5
+                ],
+                [
+                  89,
+                  6
+                ],
+                [
+                  90
+                ]
+              ],
+              "reason": "Inserts Articles 89-2 to 89-6 immediately before 90; all five labels occur in the contiguous body.",
+              "sha256": "b2f6926dff5d66d0e43f4b612bc20403be4322c89ca3fa89830fb086ab76ef81"
+            },
+            "CA00054": {
+              "main_articles": [
+                [
+                  90
+                ]
+              ],
+              "reason": "Heading of the fourth section immediately before Article 90.",
+              "sha256": "e0d8d3bed12e52997737e99926f5bea3322e638c5bb0655b9b0c6e8c62747be1"
+            },
+            "CA00069": {
+              "main_articles": [],
+              "reason": "Appends a section to Chapter 11. Its added article labels remain in the projection.",
+              "sha256": "5ecd701de51081309116cf501731bf17bbeeb66cc478dbc43325697eca9a3ec7"
+            },
+            "CA00070": {
+              "main_articles": [],
+              "reason": "Heading of the new Section 3 in Chapter 11.",
+              "sha256": "8ea24421fe7be2a1ee487558f42634cc143c52f692d4c9dda18a680e604489c2"
+            }
+          },
+          "sha256": "dfec062580df97feb2931fd83aae5ec42e7e5e409e12b7cc964ca83bf8a4e687",
+          "start": "CA00003"
+        },
+        "417AC0000000097/supplement/40": {
+          "end": "DB00430",
+          "kind": "unknown",
+          "sha256": "013e564040a3aed8eb01c3d2ab9c0c11022fec69ef9185791e014ff91a348551",
+          "start": "DA00426"
+        }
+      },
+      "house": {
+        "ndl_id": "0000126614",
+        "sha256": "a87662ed97bba6f18601bcf0b72d10c6ff90c5fa29746803d0cf1f72e1ffaca0",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120508030.htm"
+      }
+    },
+    "平成24年法律第42号": {
+      "blocks": {
+        "417AC0000000097/supplement/28": {
+          "end": "DB00261",
+          "kind": "list",
+          "sha256": "5909019c0d32365854386e8ebf4b17a982b7b0fad9664a2e1ae57c2d02b374f7",
+          "start": "DA00256"
+        }
+      },
+      "house": {
+        "ndl_id": "0000126916",
+        "sha256": "8844facb66d26e0ce3384554bc8060752ea9f0258ba445c01dc72b9fd34828bb",
+        "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120627042.htm"
+      }
+    }
+  },
+  "comparisons": {
+    "356AC0000000059": {
+      "revision": "356AC0000000059_20170401_428AC0000000062",
+      "sha256": "e5b47e68fd797164150ee7accbca5d698a8819263a3478e422f19240c6cf4fbc"
+    },
+    "417AC0000000097": {
+      "revision": "417AC0000000097_20170401_428AC0000000062",
+      "sha256": "9110b1412ba0377224d874c3fa5ec22f3f5cf76a469923ee240ad9eb23949c1a"
+    }
+  },
+  "earlier": {
+    "417AC0000000097": {
+      "capture": {
+        "sha256": "811db2a3988a8cfac7791628538a0c1e37c723fc4384916b04fe6855e74e718d",
+        "timestamp": "20090215183106"
+      },
+      "window": {
+        "from": "20060101",
+        "through": "20120930"
+      }
+    }
+  },
+  "noncontentious_calendar": {
+    "end": null,
+    "sha256": "18ea39da80f28fecd4ebeb0c8835fe682f155ea0781eb0b03678beb2577c3070",
+    "start": "DA00999"
+  },
+  "noncontentious_parent": {
+    "house": {
+      "ndl_id": "0000123034",
+      "sha256": "d5219fc88d2fe27f6d980e03a2db5d79836a6be6923d31fc2a907ec3dfe07fe5",
+      "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110525051.htm"
+    },
+    "xml": {
+      "act_number": "平成23年法律第51号",
+      "mode": "original",
+      "xml": {
+        "revision": "423AC0000000051_20130101_000000000000000",
+        "sha256": "9f7d6ed0e4de30fbed227b193c1183326004ff923dc152ff75e65efd1459745f"
+      }
+    }
+  },
+  "postal_original": {
+    "ndl_id": "0000103820",
+    "sha256": "07a5f2fda0ce37917195334684b66d1d8f03526081653a71daacd6ff25a72fc2",
+    "url": "http://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16320051021097.htm"
+  },
+  "postal_relays": {
+    "平成23年法律第53号": {
+      "end": "DB00430",
+      "sha256": "013e564040a3aed8eb01c3d2ab9c0c11022fec69ef9185791e014ff91a348551",
+      "start": "DA00426"
+    },
+    "平成24年法律第23号": {
+      "end": "DB00440",
+      "sha256": "f77731d6d2843478326251be1e40904945210cd2135da777f9ddbf6c004482f8",
+      "start": "DA00435"
+    },
+    "平成24年法律第42号": {
+      "end": "DB00449",
+      "sha256": "c42edfb777000f8df97a045d02403899f6cb0e12246a55086bd9fe3dc01e30e9",
+      "start": "DA00446"
+    }
+  },
+  "prior_source": {
+    "revision": "132AC0000000095_20121001_424AC0000000030",
+    "sha256": "85483b427c16616278464d03fde017fa35d0206b010e2d5775b28578224c8239"
+  },
+  "reform_calendar": {
+    "end": "DB00239",
+    "sha256": "cfa410a5d8daef8bd1d4efe357f44685b8700caea41a2578559276e0a09a4dbc",
+    "start": "DA00233"
+  },
+  "reform_order_ndl_id": "0000127210",
+  "source": {
+    "revision": "205M10000040032_20121001_424M60000040056",
+    "sha256": "c544daf0984e6456b850362444e6881278793c57f9314ef1ee510f0c27336cb8"
+  }
+}

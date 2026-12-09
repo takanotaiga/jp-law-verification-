@@ -18,6 +18,7 @@ import JPVerify.HistoricalStability
 import JPVerify.BondAdministration
 import JPVerify.BondDelegation
 import JPVerify.SocialMedicalBond
+import JPVerify.PostalBankRevenue
 import JPVerify.ElectronicFilingFees
 import JPVerify.ArticleTextHistory
 import JPVerify.RailwayPermissionTransition

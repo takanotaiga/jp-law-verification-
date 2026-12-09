@@ -1,0 +1,2696 @@
+{
+  "assumptions": [
+    "the left displayed edition supplies the scoped text at the beginning of the bracket",
+    "NDL bracket publications and printed pending notices supply the bounded inventory",
+    "certificates recheck the numbered scopes and the entered model of the cited scope"
+  ],
+  "calendar": {
+    "noncontentious": {
+      "boundary": null,
+      "date": "2013-01-01",
+      "parent_edition": {
+        "amendment": "",
+        "archive": "api/historical-text/423AC0000000051_20130101_000000000000000.xml",
+        "date": "2013-01-01",
+        "law_number": "平成二十三年法律第五十一号",
+        "mode": "original",
+        "revision": "423AC0000000051_20130101_000000000000000",
+        "sha256": "9f7d6ed0e4de30fbed227b193c1183326004ff923dc152ff75e65efd1459745f",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/423AC0000000051_20130101_000000000000000?response_format=xml"
+      },
+      "parent_publication": {
+        "archive": "ndl/house-enactments/3227c9805719050b643a59c653aa69528fe95d8bb49072f52c0587e08870452b.html",
+        "bytes": 94305,
+        "ndl_link": null,
+        "page_title": "非訟事件手続法",
+        "sha256": "d5219fc88d2fe27f6d980e03a2db5d79836a6be6923d31fc2a907ec3dfe07fe5",
+        "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110525051.htm"
+      },
+      "parent_schedule": {
+        "anchor": "DA00519",
+        "paragraph": 556,
+        "text": "１　この法律は、公布の日から起算して二年を超えない範囲内において政令で定める日から施行する。"
+      },
+      "rows": [
+        {
+          "anchor": "DA00999",
+          "paragraph": 1009,
+          "text": "この法律は、新非訟事件手続法の施行の日から施行する。"
+        },
+        {
+          "anchor": null,
+          "paragraph": 1010,
+          "text": "（内閣総理臨時代理・総務・法務・財務・文部科学・厚生労働・農林水産・経済産業・国土交通・環境大臣署名）"
+        }
+      ]
+    },
+    "reform": {
+      "boundary": {
+        "anchor": "DB00239",
+        "paragraph": 281,
+        "text": "（郵政民営化法の一部改正に伴う経過措置）"
+      },
+      "date": "2012-10-01",
+      "date_attestation": {
+        "path": "/Law[1]/LawBody[1]/SupplProvision[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+        "text": "この省令は、郵政民営化法等の一部を改正する等の法律の施行の日（平成二十四年十月一日）から施行する。"
+      },
+      "dated_supplement": "平成二四年九月二一日財務省令第五六号",
+      "intermediary_promulgation": "2012-05-08",
+      "order_index": {
+        "announcement": "平成24年7月25日政令第201号",
+        "effect_status": "効力なし",
+        "events": [],
+        "links": [],
+        "ndl_id": "0000127210",
+        "promulgated": "2012-07-25",
+        "sources": {
+          "detail": {
+            "archive": "api/ndl-index/472befcb75e5f2ef88814eb1073b76b860cc9379d652f06c4fd274d0696c6133.json",
+            "sha256": "dac4d210fd253a89ba5cc87d324d36a259d9f3049cbacd57ae18e18622fc4112",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000127210"
+          },
+          "history": {
+            "archive": "api/ndl-index/93d75fe2f77c6dd54ce4fc23fdcc0e10cea463e903a09f1e5a5a971f3e94f9d2.json",
+            "sha256": "49ea261abda73a4d2517c9b6b723c60a92d5b021cffead5aaf66ba5f9bb06c83",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000127210"
+          },
+          "links": {
+            "archive": "api/ndl-index/cdbdb08a09ee1d17dd2293a87016ea25360ce5dbbcbd979a18de723ffda7daa2.json",
+            "sha256": "373a557a06d4f3e58df5512baa8a8bc7820227d0514ed891b7e6c3fc6ded129a",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000127210"
+          }
+        },
+        "title": "郵政民営化法等の一部を改正する等の法律の施行期日を定める政令"
+      },
+      "rows": [
+        {
+          "anchor": "DA00233",
+          "paragraph": 266,
+          "text": "第一条　この法律は、公布の日から起算して一年を超えない範囲内において政令で定める日から施行する。"
+        },
+        {
+          "anchor": "DA00234",
+          "paragraph": 267,
+          "text": "ただし、第一条の規定（郵政民営化法目次中"
+        },
+        {
+          "anchor": null,
+          "paragraph": 268,
+          "text": "「"
+        },
+        {
+          "anchor": null,
+          "paragraph": 269,
+          "text": "第六章　郵便事業株式会社"
+        },
+        {
+          "anchor": null,
+          "paragraph": 270,
+          "text": "第一節　設立等（第七十条－第七十二条）"
+        },
+        {
+          "anchor": null,
+          "paragraph": 271,
+          "text": "第二節　設立に関する郵便事業株式会社法等の特例（第七十三条・第七十四条）"
+        },
+        {
+          "anchor": null,
+          "paragraph": 272,
+          "text": "第三節　移行期間中の業務に関する特例等（第七十五条－第七十八条）"
+        },
+        {
+          "anchor": null,
+          "paragraph": 273,
+          "text": "第七章　郵便局株式会社"
+        },
+        {
+          "anchor": null,
+          "paragraph": 274,
+          "text": "」"
+        },
+        {
+          "anchor": "DA00236",
+          "paragraph": 275,
+          "text": "を"
+        },
+        {
+          "anchor": "DA00237",
+          "paragraph": 276,
+          "text": "「"
+        },
+        {
+          "anchor": null,
+          "paragraph": 277,
+          "text": "第六章　削除"
+        },
+        {
+          "anchor": null,
+          "paragraph": 278,
+          "text": "第七章　日本郵便株式会社"
+        },
+        {
+          "anchor": null,
+          "paragraph": 279,
+          "text": "」"
+        },
+        {
+          "anchor": "DA00238",
+          "paragraph": 280,
+          "text": "に改める改正規定、同法第十九条第一項第一号及び第二号、第二十六条、第六十一条第一号並びに第六章の改正規定、同法中「第七章　郵便局株式会社」を「第七章　日本郵便株式会社」に改める改正規定、同法第七十九条第三項第二号及び第八十三条第一項の改正規定、同法第九十条から第九十三条までの改正規定、同法第百五条第一項、同項第二号及び第百十条第一項第二号ホの改正規定、同法第百十条の次に一条を加える改正規定、同法第百三十五条第一項、同項第二号及び第百三十八条第二項第四号の改正規定、同法第百三十八条の次に一条を加える改正規定、同法第十一章に一節を加える改正規定（第百七十六条の五に係る部分に限る。）、同法第百八十条第一項第一号及び第二号並びに第百九十六条の改正規定（第十二号を削る部分を除く。）並びに同法附則第二条第二号の改正規定を除く。）、第二条のうち日本郵政株式会社法附則第二条及び第三条の改正規定、第五条（第二号に係る部分に限る。）の規定、次条の規定、附則第四条、第六条、第十条、第十四条及び第十八条の規定、附則第三十八条の規定（郵政民営化法等の施行に伴う関係法律の整備等に関する法律（平成十七年法律第百二号）附則第二条第一項、第四十九条、第五十五条及び第七十九条第二項の改正規定、附則第九十条の前の見出しを削り、同条に見出しを付する改正規定並びに附則第九十一条及び第九十五条の改正規定を除く。）、附則第四十条から第四十四条までの規定、附則第四十五条中総務省設置法（平成十一年法律第九十一号）第三条及び第四条第七十九号の改正規定並びに附則第四十六条及び第四十七条の規定は、公布の日から施行する。"
+        }
+      ],
+      "window": [
+        "2012-05-08",
+        "2013-05-08"
+      ]
+    }
+  },
+  "cases": [
+    {
+      "citation": {
+        "address": [
+          "2",
+          "14",
+          ""
+        ],
+        "asof": "2012-10-01",
+        "law_candidates": [
+          "356AC0000000059"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和五十六年法律第五十九号）第二条第十四項",
+        "revision": "205M10000040032_20121001_424M60000040056",
+        "source_sha256": "c544daf0984e6456b850362444e6881278793c57f9314ef1ee510f0c27336cb8",
+        "span": [
+          158,
+          179
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "differences": {
+        "archive": [],
+        "xml": []
+      },
+      "displays": {
+        "after": {
+          "day": "2013-01-20",
+          "notices": [
+            {
+              "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%98%5a%96%40%8c%dc%8b%e3&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%4f%94%4e%8c%dc%8c%8e%93%f1%8f%5c%8c%dc%93%fa%96%40%97%a5%91%e6%8c%dc%8f%5c%8e%4f%8d%86&H_PATH=/miseko/S56HO059/H23HO053.html",
+              "law_number": "平成23年法律第53号",
+              "printed": "平成二十三年五月二十五日法律第五十三号"
+            },
+            {
+              "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%98%5a%96%40%8c%dc%8b%e3&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%6c%94%4e%8b%e3%8c%8e%8f%5c%93%f1%93%fa%96%40%97%a5%91%e6%94%aa%8f%5c%98%5a%8d%86&H_PATH=/miseko/S56HO059/H24HO086.html",
+              "law_number": "平成24年法律第86号",
+              "printed": "平成二十四年九月十二日法律第八十六号"
+            }
+          ],
+          "source": {
+            "archive": "api/legacy-egov/82f2bbd15d5f8a2932737467d605cfb165bf7293b042e5ffdbe889f5788d9f0e.html",
+            "bytes": 562044,
+            "captured_utc": "2013-01-20T06:51:46+00:00",
+            "cdx_archive": "api/legacy-egov/9c1c2d5a3fbf38316a2891bb8e6fbf14fa28755c6c677c13cd6dd10c5b71b6d7.json",
+            "cdx_record": {
+              "digest": "DUKOZZRRQMBKWBIQQHH34B6X7CC3VVMT",
+              "length": "84052",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/S56/S56HO059.html",
+              "statuscode": "200",
+              "timestamp": "20130120065146",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s56/s56ho059.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS56%2FS56HO059.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20111001&to=20131002",
+            "sha256": "82f2bbd15d5f8a2932737467d605cfb165bf7293b042e5ffdbe889f5788d9f0e",
+            "timestamp": "20130120065146",
+            "url": "https://web.archive.org/web/20130120065146id_/http://law.e-gov.go.jp/htmldata/S56/S56HO059.html"
+          },
+          "units": [
+            {
+              "address": [
+                "14"
+              ],
+              "anchors": [
+                "1000000000000000000000000000000000000000000000000200000000014000000000000000000"
+              ],
+              "label": "１４",
+              "original": "この法律において「銀行代理業」とは、銀行のために次に掲げる行為のいずれかを行う営業をいう。",
+              "text": "この法律において「銀行代理業」とは、銀行のために次に掲げる行為のいずれかを行う営業をいう。"
+            },
+            {
+              "address": [
+                "14",
+                "1"
+              ],
+              "anchors": [
+                "1000000000000000000000000000000000000000000000000200000000014000000001000000000"
+              ],
+              "label": "一",
+              "original": "預金又は定期積金等の受入れを内容とする契約の締結の代理又は媒介",
+              "text": "預金又は定期積金等の受入れを内容とする契約の締結の代理又は媒介"
+            },
+            {
+              "address": [
+                "14",
+                "2"
+              ],
+              "anchors": [
+                "1000000000000000000000000000000000000000000000000200000000014000000002000000000"
+              ],
+              "label": "二",
+              "original": "資金の貸付け又は手形の割引を内容とする契約の締結の代理又は媒介",
+              "text": "資金の貸付け又は手形の割引を内容とする契約の締結の代理又は媒介"
+            },
+            {
+              "address": [
+                "14",
+                "3"
+              ],
+              "anchors": [
+                "1000000000000000000000000000000000000000000000000200000000014000000003000000000"
+              ],
+              "label": "三",
+              "original": "為替取引を内容とする契約の締結の代理又は媒介",
+              "text": "為替取引を内容とする契約の締結の代理又は媒介"
+            }
+          ]
+        },
+        "before": {
+          "day": "2012-08-26",
+          "notices": [
+            {
+              "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%8f%ba%8c%dc%98%5a%96%40%8c%dc%8b%e3&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%4f%94%4e%8c%dc%8c%8e%93%f1%8f%5c%8c%dc%93%fa%96%40%97%a5%91%e6%8c%dc%8f%5c%8e%4f%8d%86&H_PATH=/miseko/S56HO059/H23HO053.html",
+              "law_number": "平成23年法律第53号",
+              "printed": "平成二十三年五月二十五日法律第五十三号"
+            }
+          ],
+          "source": {
+            "archive": "api/legacy-egov/84dd48249ef1ea945ae9c21575116edd5526e7efa60b42328eed61560ace5955.html",
+            "bytes": 558997,
+            "captured_utc": "2012-08-25T21:17:04+00:00",
+            "cdx_archive": "api/legacy-egov/9c1c2d5a3fbf38316a2891bb8e6fbf14fa28755c6c677c13cd6dd10c5b71b6d7.json",
+            "cdx_record": {
+              "digest": "ADMQGHY5ASO5UD35BTGRDNUNLJPXGR6M",
+              "length": "83353",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/S56/S56HO059.html",
+              "statuscode": "200",
+              "timestamp": "20120825211704",
+              "urlkey": "jp,go,e-gov,law)/htmldata/s56/s56ho059.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FS56%2FS56HO059.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20111001&to=20131002",
+            "sha256": "84dd48249ef1ea945ae9c21575116edd5526e7efa60b42328eed61560ace5955",
+            "timestamp": "20120825211704",
+            "url": "https://web.archive.org/web/20120825211704id_/http://law.e-gov.go.jp:80/htmldata/S56/S56HO059.html"
+          },
+          "units": [
+            {
+              "address": [
+                "14"
+              ],
+              "anchors": [
+                "1000000000000000000000000000000000000000000000000200000000014000000000000000000"
+              ],
+              "label": "１４",
+              "original": "この法律において「銀行代理業」とは、銀行のために次に掲げる行為のいずれかを行う営業をいう。",
+              "text": "この法律において「銀行代理業」とは、銀行のために次に掲げる行為のいずれかを行う営業をいう。"
+            },
+            {
+              "address": [
+                "14",
+                "1"
+              ],
+              "anchors": [
+                "1000000000000000000000000000000000000000000000000200000000014000000001000000000"
+              ],
+              "label": "一",
+              "original": "預金又は定期積金等の受入れを内容とする契約の締結の代理又は媒介",
+              "text": "預金又は定期積金等の受入れを内容とする契約の締結の代理又は媒介"
+            },
+            {
+              "address": [
+                "14",
+                "2"
+              ],
+              "anchors": [
+                "1000000000000000000000000000000000000000000000000200000000014000000002000000000"
+              ],
+              "label": "二",
+              "original": "資金の貸付け又は手形の割引を内容とする契約の締結の代理又は媒介",
+              "text": "資金の貸付け又は手形の割引を内容とする契約の締結の代理又は媒介"
+            },
+            {
+              "address": [
+                "14",
+                "3"
+              ],
+              "anchors": [
+                "1000000000000000000000000000000000000000000000000200000000014000000003000000000"
+              ],
+              "label": "三",
+              "original": "為替取引を内容とする契約の締結の代理又は媒介",
+              "text": "為替取引を内容とする契約の締結の代理又は媒介"
+            }
+          ]
+        }
+      },
+      "independent": {
+        "edition": {
+          "amendment": "平成二十八年法律第六十二号",
+          "archive": "api/historical-text/356AC0000000059_20170401_428AC0000000062.xml",
+          "date": "2017-04-01",
+          "law_number": "昭和五十六年法律第五十九号",
+          "revision": "356AC0000000059_20170401_428AC0000000062",
+          "sha256": "e5b47e68fd797164150ee7accbca5d698a8819263a3478e422f19240c6cf4fbc",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/356AC0000000059_20170401_428AC0000000062?response_format=xml"
+        },
+        "units": [
+          {
+            "address": [
+              "14"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[14]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[14]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "この法律において「銀行代理業」とは、銀行のために次に掲げる行為のいずれかを行う営業をいう。"
+          },
+          {
+            "address": [
+              "14",
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[14]/Item[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[14]/Item[1]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "預金又は定期積金等の受入れを内容とする契約の締結の代理又は媒介"
+          },
+          {
+            "address": [
+              "14",
+              "2"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[14]/Item[2]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[14]/Item[2]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "資金の貸付け又は手形の割引を内容とする契約の締結の代理又は媒介"
+          },
+          {
+            "address": [
+              "14",
+              "3"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[14]/Item[3]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[2]/Paragraph[14]/Item[3]/ItemSentence[1]/Sentence[1]"
+            ],
+            "text": "為替取引を内容とする契約の締結の代理又は媒介"
+          }
+        ]
+      },
+      "index": {
+        "detail": {
+          "archive": "api/ndl-index/5703e31ed0f7b48db443759ef98265252ab5661f7f1cd3355de253abf6f72129.json",
+          "sha256": "624adce580ac450d6adc2414aa1a82cd12e30aac20fc3b7b2bb0d5dbe0491046",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000069621"
+        },
+        "history": {
+          "archive": "api/ndl-index/36094bc83a64ac9994cd663e50166ddb4b16db36fe07590e46c1fed623685bc3.json",
+          "sha256": "682843746c88365f9a6c0402a98020e73ebcc530fa4810f1e7622350a90d6091",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000069621"
+        },
+        "links": {
+          "archive": "api/ndl-index/2f017ba57e66ad422362f83f22b1f2d6c435cf799d6689b8359931aa6d6c80e8.json",
+          "sha256": "10768c70606b2fb46a5093cbde8832da8cb3e8a7df03eda7654145988f90fa69",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000069621"
+        }
+      },
+      "inventory": {
+        "平成23年法律第53号": {
+          "announcement": "平成23年5月25日法律第53号",
+          "note": "平成23年5月25日号外　法律第53号〔非訟事件手続法及び家事事件手続法の施行に伴う関係法律の整備等に関する法律一一三条による改正〕",
+          "promulgated": "2011-05-25",
+          "related_ndl_id": "0000123044",
+          "relation": "改正"
+        },
+        "平成24年法律第86号": {
+          "announcement": "平成24年9月12日法律第86号",
+          "note": "平成24年9月12日号外　法律第86号〔金融商品取引法等の一部を改正する法律附則八・九条による改正〕",
+          "promulgated": "2012-09-12",
+          "related_ndl_id": "0000127509",
+          "relation": "改正"
+        }
+      },
+      "law": "356AC0000000059",
+      "legal_applicability": "unverified",
+      "original_postal_enactment": null,
+      "reviews": [
+        {
+          "amendment": "平成23年法律第53号",
+          "clause": [
+            "main",
+            "条",
+            113
+          ],
+          "commencement": [
+            {
+              "status": "pending",
+              "window": [
+                "2013-01-01",
+                "2013-01-01"
+              ]
+            }
+          ],
+          "scope": {
+            "boundary": {
+              "anchor": "CB00613",
+              "paragraph": 623,
+              "text": "（広域臨海環境整備センター法の一部改正）"
+            },
+            "opening": {
+              "anchor": "CA00611",
+              "paragraph": 621,
+              "text": "第百十三条　銀行法（昭和五十六年法律第五十九号）の一部を次のように改正する。"
+            },
+            "operands": [
+              {
+                "anchor": "CA00612",
+                "area": "main",
+                "articles": [
+                  [
+                    45
+                  ]
+                ],
+                "paragraph": 622,
+                "ranges": []
+              }
+            ],
+            "reviewed_exceptions": [],
+            "scope": {
+              "main": {
+                "articles": [
+                  [
+                    45
+                  ]
+                ],
+                "ranges": []
+              },
+              "supplement": {
+                "articles": [],
+                "ranges": []
+              }
+            },
+            "sha256": "ee8e99adb77390fa04ebb400b778ac6e714a225b19a0014865738eba557a71fd",
+            "table_of_contents": []
+          }
+        },
+        {
+          "amendment": "平成24年法律第86号",
+          "clause": [
+            "supplement",
+            "条",
+            8
+          ],
+          "commencement": [
+            {
+              "status": "pending",
+              "window": [
+                "2014-03-11",
+                "2014-03-11"
+              ]
+            }
+          ],
+          "scope": {
+            "boundary": {
+              "anchor": "DA00273",
+              "paragraph": 286,
+              "text": "第九条　次に掲げる法律の規定中「第四十条の六」を「第四十条の七」に改め、「のみ行為の禁止」の下に「、店頭デリバティブ取引に関する電子情報処理組織の使用義務等」を加える。"
+            },
+            "opening": {
+              "anchor": "DA00265",
+              "paragraph": 278,
+              "text": "第八条　次に掲げる法律の規定中「第四十条の五」を「第四十条の六」に改め、「告知義務」の下に「、のみ行為の禁止」を加える。"
+            },
+            "operands": [
+              {
+                "anchor": "DA00270",
+                "area": "main",
+                "articles": [
+                  [
+                    13,
+                    4
+                  ],
+                  [
+                    52,
+                    2,
+                    5
+                  ],
+                  [
+                    52,
+                    45,
+                    2
+                  ]
+                ],
+                "paragraph": 283,
+                "ranges": []
+              }
+            ],
+            "scope": {
+              "main": {
+                "articles": [
+                  [
+                    13,
+                    4
+                  ],
+                  [
+                    52,
+                    2,
+                    5
+                  ],
+                  [
+                    52,
+                    45,
+                    2
+                  ]
+                ],
+                "ranges": []
+              },
+              "supplement": {
+                "articles": [],
+                "ranges": []
+              }
+            },
+            "selected_row": {
+              "anchor": "DA00270",
+              "paragraph": 283,
+              "text": "五　銀行法（昭和五十六年法律第五十九号）第十三条の四、第五十二条の二の五及び第五十二条の四十五の二"
+            },
+            "sha256": "83d0afe22981c76929b95f7f90419e3ec6fd627ffae2e78033361ca5ead72510"
+          }
+        },
+        {
+          "amendment": "平成24年法律第86号",
+          "clause": [
+            "supplement",
+            "条",
+            9
+          ],
+          "commencement": [
+            {
+              "status": "pending",
+              "window": [
+                "2015-09-01",
+                "2015-09-01"
+              ]
+            }
+          ],
+          "scope": {
+            "boundary": {
+              "anchor": "DB00281",
+              "paragraph": 294,
+              "text": "（登録免許税法の一部改正）"
+            },
+            "opening": {
+              "anchor": "DA00273",
+              "paragraph": 286,
+              "text": "第九条　次に掲げる法律の規定中「第四十条の六」を「第四十条の七」に改め、「のみ行為の禁止」の下に「、店頭デリバティブ取引に関する電子情報処理組織の使用義務等」を加える。"
+            },
+            "operands": [
+              {
+                "anchor": "DA00278",
+                "area": "main",
+                "articles": [
+                  [
+                    13,
+                    4
+                  ],
+                  [
+                    52,
+                    2,
+                    5
+                  ],
+                  [
+                    52,
+                    45,
+                    2
+                  ]
+                ],
+                "paragraph": 291,
+                "ranges": []
+              }
+            ],
+            "scope": {
+              "main": {
+                "articles": [
+                  [
+                    13,
+                    4
+                  ],
+                  [
+                    52,
+                    2,
+                    5
+                  ],
+                  [
+                    52,
+                    45,
+                    2
+                  ]
+                ],
+                "ranges": []
+              },
+              "supplement": {
+                "articles": [],
+                "ranges": []
+              }
+            },
+            "selected_row": {
+              "anchor": "DA00278",
+              "paragraph": 291,
+              "text": "五　銀行法第十三条の四、第五十二条の二の五及び第五十二条の四十五の二"
+            },
+            "sha256": "f559fb9440ebb66f06dabdc3aa9149b37a535e19e442d9c36f92eb03f40929aa"
+          }
+        }
+      ],
+      "status": "numbered-text-stable-under-reviewed-october-2012-amendments",
+      "title": "銀行法",
+      "unresolved": []
+    },
+    {
+      "citation": {
+        "address": [
+          "94",
+          "",
+          ""
+        ],
+        "asof": "2012-10-01",
+        "law_candidates": [
+          "417AC0000000097"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十七年法律第九十七号）第九十四条",
+        "revision": "205M10000040032_20121001_424M60000040056",
+        "source_sha256": "c544daf0984e6456b850362444e6881278793c57f9314ef1ee510f0c27336cb8",
+        "span": [
+          36,
+          54
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "differences": {
+        "archive": [],
+        "xml": []
+      },
+      "displays": {
+        "after": {
+          "day": "2012-11-14",
+          "notices": [
+            {
+              "href": "/cgi-bin/idxmiseko.cgi?H_RYAKU=%95%bd%88%ea%8e%b5%96%40%8b%e3%8e%b5&H_NO=%95%bd%90%ac%93%f1%8f%5c%8e%4f%94%4e%8c%dc%8c%8e%93%f1%8f%5c%8c%dc%93%fa%96%40%97%a5%91%e6%8c%dc%8f%5c%8e%4f%8d%86&H_PATH=/miseko/H17HO097/H23HO053.html",
+              "law_number": "平成23年法律第53号",
+              "printed": "平成二十三年五月二十五日法律第五十三号"
+            }
+          ],
+          "source": {
+            "archive": "api/legacy-egov/92e2e5de3fc53e979346231df74f2188ebecc174e4eb73194f606ecf59a40a8e.html",
+            "bytes": 516938,
+            "captured_utc": "2012-11-14T08:56:24+00:00",
+            "cdx_archive": "api/legacy-egov/f4ac6f47df54a4f4505a7a8ff1484bb947a5ea9c13e9f7da36e27049a6bf72c7.json",
+            "cdx_record": {
+              "digest": "HD7XH4SWIAK7PNGJFFK33HJJNU7UG5X6",
+              "length": "66419",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp/htmldata/H17/H17HO097.html",
+              "statuscode": "200",
+              "timestamp": "20121114085624",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h17/h17ho097.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH17%2FH17HO097.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20111001&to=20131002",
+            "sha256": "92e2e5de3fc53e979346231df74f2188ebecc174e4eb73194f606ecf59a40a8e",
+            "timestamp": "20121114085624",
+            "url": "https://web.archive.org/web/20121114085624id_/http://law.e-gov.go.jp/htmldata/H17/H17HO097.html"
+          },
+          "units": [
+            {
+              "address": [
+                "1"
+              ],
+              "anchors": [
+                "1000000000000000000000000000000000000000000000009400000000001000000000000000000"
+              ],
+              "label": "第九十四条",
+              "original": "この章において「郵便貯金銀行」とは、銀行業を営ませるために次条の定めるところに従い日本郵政株式会社が設立する株式会社をいう。",
+              "text": "この章において「郵便貯金銀行」とは、銀行業を営ませるために次条の定めるところに従い日本郵政株式会社が設立する株式会社をいう。"
+            }
+          ]
+        },
+        "before": {
+          "day": "2009-02-16",
+          "notices": [],
+          "source": {
+            "archive": "api/legacy-egov/811db2a3988a8cfac7791628538a0c1e37c723fc4384916b04fe6855e74e718d.html",
+            "bytes": 494468,
+            "captured_utc": "2009-02-15T18:31:06+00:00",
+            "cdx_archive": "api/legacy-egov/c742b6a8656fa15c3e627d17b399cd93547f429d983fd637f229f306cfb616f7.json",
+            "cdx_record": {
+              "digest": "O3F7MAYCEZIMPHNGZ7WNMHSSGOGE6OON",
+              "length": "62222",
+              "mimetype": "text/html",
+              "original": "http://law.e-gov.go.jp:80/htmldata/H17/H17HO097.html",
+              "statuscode": "200",
+              "timestamp": "20090215183106",
+              "urlkey": "jp,go,e-gov,law)/htmldata/h17/h17ho097.html"
+            },
+            "cdx_url": "https://web.archive.org/cdx/search/cdx?url=law.e-gov.go.jp%2Fhtmldata%2FH17%2FH17HO097.html&output=json&filter=statuscode%3A200&filter=mimetype%3Atext%2Fhtml&collapse=timestamp%3A8&from=20060101&to=20120930",
+            "sha256": "811db2a3988a8cfac7791628538a0c1e37c723fc4384916b04fe6855e74e718d",
+            "timestamp": "20090215183106",
+            "url": "https://web.archive.org/web/20090215183106id_/http://law.e-gov.go.jp:80/htmldata/H17/H17HO097.html"
+          },
+          "units": [
+            {
+              "address": [
+                "1"
+              ],
+              "anchors": [
+                "1000000000000000000000000000000000000000000000009400000000001000000000000000000"
+              ],
+              "label": "第九十四条",
+              "original": "この章において「郵便貯金銀行」とは、銀行業を営ませるために次条の定めるところに従い日本郵政株式会社が設立する株式会社をいう。",
+              "text": "この章において「郵便貯金銀行」とは、銀行業を営ませるために次条の定めるところに従い日本郵政株式会社が設立する株式会社をいう。"
+            }
+          ]
+        }
+      },
+      "independent": {
+        "edition": {
+          "amendment": "平成二十八年法律第六十二号",
+          "archive": "api/historical-text/417AC0000000097_20170401_428AC0000000062.xml",
+          "date": "2017-04-01",
+          "law_number": "平成十七年法律第九十七号",
+          "revision": "417AC0000000097_20170401_428AC0000000062",
+          "sha256": "9110b1412ba0377224d874c3fa5ec22f3f5cf76a469923ee240ad9eb23949c1a",
+          "url": "https://laws.e-gov.go.jp/api/2/law_data/417AC0000000097_20170401_428AC0000000062?response_format=xml"
+        },
+        "units": [
+          {
+            "address": [
+              "1"
+            ],
+            "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[1]/Paragraph[1]",
+            "sentences": [
+              "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[8]/Section[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]"
+            ],
+            "text": "この章において「郵便貯金銀行」とは、銀行業を営ませるために次条の定めるところに従い日本郵政株式会社が設立する株式会社をいう。"
+          }
+        ]
+      },
+      "index": {
+        "detail": {
+          "archive": "api/ndl-index/c2db49ca7a93c0cc13837c142c7113d397624f569c15edf952e88ba3034d0f8a.json",
+          "sha256": "ba18fbab6bed2c461776f29161a2a501a0cb02d6327f4fbf47326c05a6b75d33",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000103820"
+        },
+        "history": {
+          "archive": "api/ndl-index/8267aec387bdc489246e460ded0534c5555394f94c2ee7ed687c09cefb353d2c.json",
+          "sha256": "8554fef65e7ac54abab6bd9b77a9172c7f0443bc00663bcc620e089102c21cd3",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000103820"
+        },
+        "links": {
+          "archive": "api/ndl-index/e40f5bccb6adc992de0ccf0254ef275efd8d4c06232edb7bd6cd348ae58fae7b.json",
+          "sha256": "1ff0394d462a3981b6e0afe1bb885b77ad42c9c4bb667f13ab9c25b166d06f87",
+          "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000103820"
+        }
+      },
+      "inventory": {
+        "平成21年法律第59号": {
+          "announcement": "平成21年6月24日法律第59号",
+          "note": "平成21年6月24日号外　法律第59号〔資金決済に関する法律附則三〇条による改正〕",
+          "promulgated": "2009-06-24",
+          "related_ndl_id": "0000117809",
+          "relation": "改正"
+        },
+        "平成23年法律第53号": {
+          "announcement": "平成23年5月25日法律第53号",
+          "note": "平成23年5月25日号外　法律第53号〔非訟事件手続法及び家事事件手続法の施行に伴う関係法律の整備等に関する法律一五六条による改正・註この一部改正規定は、平成二四年五月八日号外法律三〇号附則四〇条により一部改正された〕",
+          "promulgated": "2011-05-25",
+          "related_ndl_id": "0000123044",
+          "relation": "改正"
+        },
+        "平成24年法律第23号": {
+          "announcement": "平成24年3月31日法律第23号",
+          "note": "平成24年3月31日号外　法律第23号〔保険業法等の一部を改正する法律附則一一条による改正・註この一部改正規定は、平成二四年五月八日号外法律三〇号附則四二条により全部改正された〕",
+          "promulgated": "2012-03-31",
+          "related_ndl_id": "0000126316",
+          "relation": "改正"
+        },
+        "平成24年法律第30号": {
+          "announcement": "平成24年5月8日法律第30号",
+          "note": "平成24年5月8日号外　法律第30号〔郵政民営化法等の一部を改正する等の法律一条・附則四〇条による改正〕",
+          "promulgated": "2012-05-08",
+          "related_ndl_id": "0000126614",
+          "relation": "改正"
+        },
+        "平成24年法律第42号": {
+          "announcement": "平成24年6月27日法律第42号",
+          "note": "平成24年6月27日号外　法律第42号〔国有林野の有する公益的機能の維持増進を図るための国有林野の管理経営に関する法律等の一部を改正する等の法律附則二八条による改正・註この一部改正規定は、平成二四年五月八日号外法律三〇号附則四四条により追加された〕",
+          "promulgated": "2012-06-27",
+          "related_ndl_id": "0000126916",
+          "relation": "改正"
+        }
+      },
+      "law": "417AC0000000097",
+      "legal_applicability": "unverified",
+      "original_postal_enactment": {
+        "article": {
+          "anchor": "CA00356",
+          "paragraph": 454,
+          "text": "第九十四条　この章において「郵便貯金銀行」とは、銀行業を営ませるために次条の定めるところに従い日本郵政株式会社が設立する株式会社をいう。"
+        },
+        "chapter": {
+          "anchor": "CA00353",
+          "paragraph": 451,
+          "text": "第八章　郵便貯金銀行"
+        },
+        "index": {
+          "detail": {
+            "archive": "api/ndl-index/c2db49ca7a93c0cc13837c142c7113d397624f569c15edf952e88ba3034d0f8a.json",
+            "sha256": "ba18fbab6bed2c461776f29161a2a501a0cb02d6327f4fbf47326c05a6b75d33",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000103820"
+          },
+          "history": {
+            "archive": "api/ndl-index/8267aec387bdc489246e460ded0534c5555394f94c2ee7ed687c09cefb353d2c.json",
+            "sha256": "8554fef65e7ac54abab6bd9b77a9172c7f0443bc00663bcc620e089102c21cd3",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/history?lawId=0000103820"
+          },
+          "links": {
+            "archive": "api/ndl-index/e40f5bccb6adc992de0ccf0254ef275efd8d4c06232edb7bd6cd348ae58fae7b.json",
+            "sha256": "1ff0394d462a3981b6e0afe1bb885b77ad42c9c4bb667f13ab9c25b166d06f87",
+            "url": "https://hourei.ndl.go.jp/law/api/v1/detail/relationUrl?lawId=0000103820"
+          }
+        },
+        "source": {
+          "archive": "ndl/house-enactments/64132d1222a42c20bb96eecc945604499b0fde381e6931cab1c2ce1bc25f388b.html",
+          "bytes": 230732,
+          "ndl_link": null,
+          "page_title": "郵政民営化法",
+          "sha256": "07a5f2fda0ce37917195334684b66d1d8f03526081653a71daacd6ff25a72fc2",
+          "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16320051021097.htm"
+        }
+      },
+      "reviews": [
+        {
+          "amendment": "平成21年法律第59号",
+          "clause": [
+            "supplement",
+            "条",
+            30
+          ],
+          "commencement": [],
+          "scope": {
+            "boundary": {
+              "anchor": "DB00723",
+              "paragraph": 762,
+              "text": "（犯罪による収益の移転防止に関する法律の一部改正）"
+            },
+            "opening": {
+              "anchor": "DA00721",
+              "paragraph": 760,
+              "text": "第三十条　郵政民営化法（平成十七年法律第九十七号）の一部を次のように改正する。"
+            },
+            "operands": [
+              {
+                "anchor": "DA00722",
+                "area": "main",
+                "articles": [
+                  [
+                    111
+                  ]
+                ],
+                "paragraph": 761,
+                "ranges": []
+              }
+            ],
+            "reviewed_exceptions": [],
+            "scope": {
+              "main": {
+                "articles": [
+                  [
+                    111
+                  ]
+                ],
+                "ranges": []
+              },
+              "supplement": {
+                "articles": [],
+                "ranges": []
+              }
+            },
+            "sha256": "9f79ad47d59c5376b5beb76c3d92b5ea7cf46466e8b370264219ebe4797148d7",
+            "table_of_contents": []
+          }
+        },
+        {
+          "amendment": "平成23年法律第53号",
+          "clause": [
+            "main",
+            "条",
+            156
+          ],
+          "commencement": [
+            {
+              "status": "pending",
+              "window": [
+                "2013-01-01",
+                "2013-01-01"
+              ]
+            }
+          ],
+          "scope": {
+            "operands": [
+              {
+                "anchor": "CA00930",
+                "area": "main",
+                "articles": [
+                  [
+                    45
+                  ]
+                ],
+                "paragraph": 940,
+                "ranges": []
+              }
+            ],
+            "original": [
+              {
+                "anchor": "CA00929",
+                "paragraph": 939,
+                "text": "第百五十六条　郵政改革法（平成二十三年法律第▼▼▼号）第五十三条第三項の規定によりなおその効力を有するものとされる郵政改革法及び日本郵政株式会社法の施行に伴う関係法律の整備等に関する法律（平成二十三年法律第▼▼▼号）第一条の規定による廃止前の郵政民営化法（平成十七年法律第九十七号）の一部を次のように改正する。"
+              },
+              {
+                "anchor": "CA00930",
+                "paragraph": 940,
+                "text": "第四十五条第五項中「第八百七十条（第一号に係る部分に限る。）」を「第八百七十条第二項（第一号に係る部分に限る。）、第八百七十条の二」に、「第四号に係る部分に限る。）」を「第五号に係る部分に限る。）、第八百七十二条の二」に改める。"
+              }
+            ],
+            "original_boundary": {
+              "anchor": "CB00931",
+              "paragraph": 941,
+              "text": "（旧郵政民営化法の一部改正に伴う調整規定）"
+            },
+            "relay": [
+              {
+                "anchor": "DA00426",
+                "paragraph": 468,
+                "text": "第四十条　非訟事件手続法及び家事事件手続法の施行に伴う関係法律の整備等に関する法律（平成二十三年法律第五十三号）の一部を次のように改正する。"
+              },
+              {
+                "anchor": "DA00427",
+                "paragraph": 469,
+                "text": "第百五十六条の見出しを「（郵政民営化法の一部改正）」に改め、同条中「郵政改革法（平成二十三年法律第▼▼▼号）第五十三条第三項の規定によりなおその効力を有するものとされる郵政改革法及び日本郵政株式会社法の施行に伴う関係法律の整備等に関する法律（平成二十三年法律第▼▼▼号）第一条の規定による廃止前の」を削る。"
+              },
+              {
+                "anchor": "DA00428",
+                "paragraph": 470,
+                "text": "第百五十七条を次のように改める。"
+              },
+              {
+                "anchor": "DA00429",
+                "paragraph": 471,
+                "text": "第百五十七条　削除"
+              }
+            ],
+            "relay_boundary": {
+              "anchor": "DB00430",
+              "paragraph": 472,
+              "text": "（東日本大震災からの復興のための施策を実施するために必要な財源の確保に関する特別措置法の一部改正）"
+            },
+            "relay_details": {},
+            "scope": {
+              "main": {
+                "articles": [
+                  [
+                    45
+                  ]
+                ],
+                "ranges": []
+              },
+              "supplement": {
+                "articles": [],
+                "ranges": []
+              }
+            }
+          }
+        },
+        {
+          "amendment": "平成24年法律第23号",
+          "clause": [
+            "supplement",
+            "条",
+            11
+          ],
+          "commencement": [],
+          "scope": {
+            "operands": [
+              {
+                "anchor": "DA00439",
+                "area": "main",
+                "articles": [
+                  [
+                    139
+                  ]
+                ],
+                "paragraph": 481,
+                "ranges": []
+              }
+            ],
+            "original": [
+              {
+                "anchor": "DA00135",
+                "paragraph": 149,
+                "text": "第十一条　郵政改革法（平成二十四年法律第▼▼▼号）の一部を次のように改正する。"
+              },
+              {
+                "anchor": "DA00136",
+                "paragraph": 150,
+                "text": "第六十六条第二項第二号中「第十四号」を「第十五号」に改める。"
+              }
+            ],
+            "original_boundary": {
+              "anchor": "DB00137",
+              "paragraph": 151,
+              "text": "（罰則の適用に関する経過措置）"
+            },
+            "relay": [
+              {
+                "anchor": "DA00435",
+                "paragraph": 477,
+                "text": "第四十二条　保険業法等の一部を改正する法律（平成二十四年法律第二十三号）の一部を次のように改正する。"
+              },
+              {
+                "anchor": "DA00436",
+                "paragraph": 478,
+                "text": "附則第十一条を次のように改める。"
+              },
+              {
+                "anchor": "DA00437",
+                "paragraph": 479,
+                "text": "（郵政民営化法の一部改正）"
+              },
+              {
+                "anchor": "DA00438",
+                "paragraph": 480,
+                "text": "第十一条　郵政民営化法（平成十七年法律第九十七号）の一部を次のように改正する。"
+              },
+              {
+                "anchor": "DA00439",
+                "paragraph": 481,
+                "text": "第百三十九条第二項中「第百六条第五項」を「第百六条第八項」に改め、同条第八項中「第十四号」を「第十五号」に、「同条第四項」を「同条第七項」に改める。"
+              }
+            ],
+            "relay_boundary": {
+              "anchor": "DB00440",
+              "paragraph": 482,
+              "text": "（租税特別措置法等の一部を改正する法律の一部改正）"
+            },
+            "relay_details": {},
+            "scope": {
+              "main": {
+                "articles": [
+                  [
+                    139
+                  ]
+                ],
+                "ranges": []
+              },
+              "supplement": {
+                "articles": [],
+                "ranges": []
+              }
+            }
+          }
+        },
+        {
+          "amendment": "平成24年法律第30号",
+          "clause": [
+            "main",
+            "条",
+            1
+          ],
+          "commencement": [
+            {
+              "status": "commenced",
+              "window": [
+                "2012-05-08",
+                "2012-05-08"
+              ]
+            },
+            {
+              "status": "commenced",
+              "window": [
+                "2012-10-01",
+                "2012-10-01"
+              ]
+            }
+          ],
+          "scope": {
+            "boundary": {
+              "anchor": "CA00105",
+              "paragraph": 121,
+              "text": "第二条　日本郵政株式会社法（平成十七年法律第九十八号）の一部を次のように改正する。"
+            },
+            "opening": {
+              "anchor": "CA00003",
+              "paragraph": 4,
+              "text": "第一条　郵政民営化法（平成十七年法律第九十七号）の一部を次のように改正する。"
+            },
+            "operands": [
+              {
+                "anchor": "CA00013",
+                "area": "main",
+                "articles": [
+                  [
+                    1
+                  ]
+                ],
+                "paragraph": 29,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00014",
+                "area": "main",
+                "articles": [
+                  [
+                    6
+                  ]
+                ],
+                "paragraph": 30,
+                "ranges": [
+                  [
+                    [
+                      6
+                    ],
+                    [
+                      8
+                    ]
+                  ]
+                ]
+              },
+              {
+                "anchor": "CA00016",
+                "area": "main",
+                "articles": [
+                  [
+                    6,
+                    2
+                  ]
+                ],
+                "paragraph": 32,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00018",
+                "area": "main",
+                "articles": [
+                  [
+                    7
+                  ]
+                ],
+                "paragraph": 34,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00020",
+                "area": "main",
+                "articles": [
+                  [
+                    7,
+                    2
+                  ]
+                ],
+                "paragraph": 36,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00022",
+                "area": "main",
+                "articles": [
+                  [
+                    7,
+                    3
+                  ]
+                ],
+                "paragraph": 38,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00024",
+                "area": "main",
+                "articles": [
+                  [
+                    7,
+                    4
+                  ]
+                ],
+                "paragraph": 40,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00025",
+                "area": "main",
+                "articles": [
+                  [
+                    8
+                  ]
+                ],
+                "paragraph": 41,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00027",
+                "area": "main",
+                "articles": [
+                  [
+                    8,
+                    2
+                  ]
+                ],
+                "paragraph": 43,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00028",
+                "area": "main",
+                "articles": [
+                  [
+                    19
+                  ]
+                ],
+                "paragraph": 44,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00029",
+                "area": "main",
+                "articles": [
+                  [
+                    26
+                  ]
+                ],
+                "paragraph": 45,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00030",
+                "area": "main",
+                "articles": [
+                  [
+                    61
+                  ]
+                ],
+                "paragraph": 46,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00031",
+                "area": "main",
+                "articles": [
+                  [
+                    62
+                  ]
+                ],
+                "paragraph": 47,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00033",
+                "area": "main",
+                "articles": [
+                  [
+                    2
+                  ],
+                  [
+                    4
+                  ],
+                  [
+                    13
+                  ],
+                  [
+                    14
+                  ],
+                  [
+                    15
+                  ],
+                  [
+                    61
+                  ],
+                  [
+                    63
+                  ]
+                ],
+                "paragraph": 49,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00036",
+                "area": "main",
+                "articles": [
+                  [
+                    70
+                  ],
+                  [
+                    78
+                  ]
+                ],
+                "paragraph": 52,
+                "ranges": [
+                  [
+                    [
+                      70
+                    ],
+                    [
+                      78
+                    ]
+                  ]
+                ]
+              },
+              {
+                "anchor": "CA00038",
+                "area": "main",
+                "articles": [
+                  [
+                    79
+                  ]
+                ],
+                "paragraph": 54,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00039",
+                "area": "main",
+                "articles": [
+                  [
+                    83
+                  ]
+                ],
+                "paragraph": 55,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00044",
+                "area": "main",
+                "articles": [
+                  [
+                    4
+                  ],
+                  [
+                    89,
+                    2
+                  ],
+                  [
+                    176,
+                    4
+                  ]
+                ],
+                "paragraph": 60,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00046",
+                "area": "main",
+                "articles": [
+                  [
+                    6
+                  ],
+                  [
+                    89,
+                    3
+                  ],
+                  [
+                    176,
+                    4
+                  ]
+                ],
+                "paragraph": 62,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00048",
+                "area": "main",
+                "articles": [
+                  [
+                    7
+                  ],
+                  [
+                    89,
+                    4
+                  ],
+                  [
+                    176,
+                    4
+                  ]
+                ],
+                "paragraph": 64,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00050",
+                "area": "main",
+                "articles": [
+                  [
+                    10
+                  ],
+                  [
+                    89,
+                    5
+                  ],
+                  [
+                    176,
+                    4
+                  ]
+                ],
+                "paragraph": 66,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00052",
+                "area": "main",
+                "articles": [
+                  [
+                    4
+                  ],
+                  [
+                    17
+                  ],
+                  [
+                    52,
+                    39
+                  ],
+                  [
+                    52,
+                    58
+                  ],
+                  [
+                    89,
+                    6
+                  ],
+                  [
+                    176,
+                    2
+                  ],
+                  [
+                    176,
+                    3
+                  ]
+                ],
+                "paragraph": 68,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00053",
+                "area": "main",
+                "articles": [
+                  [
+                    90
+                  ]
+                ],
+                "paragraph": 69,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00055",
+                "area": "main",
+                "articles": [
+                  [
+                    90
+                  ]
+                ],
+                "paragraph": 71,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00056",
+                "area": "main",
+                "articles": [
+                  [
+                    91
+                  ]
+                ],
+                "paragraph": 72,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00057",
+                "area": "main",
+                "articles": [
+                  [
+                    92
+                  ]
+                ],
+                "paragraph": 73,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00058",
+                "area": "main",
+                "articles": [
+                  [
+                    93
+                  ]
+                ],
+                "paragraph": 74,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00059",
+                "area": "main",
+                "articles": [
+                  [
+                    105
+                  ]
+                ],
+                "paragraph": 75,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00060",
+                "area": "main",
+                "articles": [
+                  [
+                    110
+                  ]
+                ],
+                "paragraph": 76,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00061",
+                "area": "main",
+                "articles": [
+                  [
+                    62
+                  ],
+                  [
+                    110,
+                    2
+                  ]
+                ],
+                "paragraph": 77,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00064",
+                "area": "main",
+                "articles": [
+                  [
+                    135
+                  ]
+                ],
+                "paragraph": 80,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00065",
+                "area": "main",
+                "articles": [
+                  [
+                    138
+                  ]
+                ],
+                "paragraph": 81,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00066",
+                "area": "main",
+                "articles": [
+                  [
+                    62
+                  ],
+                  [
+                    138,
+                    2
+                  ]
+                ],
+                "paragraph": 82,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00072",
+                "area": "main",
+                "articles": [
+                  [
+                    176,
+                    2
+                  ]
+                ],
+                "paragraph": 88,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00077",
+                "area": "main",
+                "articles": [
+                  [
+                    176,
+                    3
+                  ]
+                ],
+                "paragraph": 93,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00081",
+                "area": "main",
+                "articles": [
+                  [
+                    4
+                  ],
+                  [
+                    176,
+                    4
+                  ]
+                ],
+                "paragraph": 97,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00090",
+                "area": "main",
+                "articles": [
+                  [
+                    2
+                  ],
+                  [
+                    167
+                  ],
+                  [
+                    176,
+                    5
+                  ]
+                ],
+                "paragraph": 106,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00092",
+                "area": "main",
+                "articles": [
+                  [
+                    177
+                  ]
+                ],
+                "paragraph": 108,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00094",
+                "area": "main",
+                "articles": [
+                  [
+                    177
+                  ]
+                ],
+                "paragraph": 110,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00095",
+                "area": "main",
+                "articles": [
+                  [
+                    180
+                  ]
+                ],
+                "paragraph": 111,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00096",
+                "area": "main",
+                "articles": [
+                  [
+                    184
+                  ]
+                ],
+                "paragraph": 112,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00097",
+                "area": "main",
+                "articles": [
+                  [
+                    189
+                  ]
+                ],
+                "paragraph": 113,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00098",
+                "area": "main",
+                "articles": [
+                  [
+                    195
+                  ]
+                ],
+                "paragraph": 114,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00099",
+                "area": "main",
+                "articles": [
+                  [
+                    196
+                  ]
+                ],
+                "paragraph": 115,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00101",
+                "area": "main",
+                "articles": [
+                  [
+                    196
+                  ]
+                ],
+                "paragraph": 117,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00102",
+                "area": "main",
+                "articles": [
+                  [
+                    197
+                  ]
+                ],
+                "paragraph": 118,
+                "ranges": []
+              },
+              {
+                "anchor": "CA00103",
+                "area": "supplement",
+                "articles": [
+                  [
+                    2
+                  ]
+                ],
+                "paragraph": 119,
+                "ranges": []
+              }
+            ],
+            "reviewed_exceptions": [
+              {
+                "anchor": "CA00034",
+                "main_articles": [],
+                "paragraph": 50,
+                "reason": "Deletes Chapter 6 only. Same command identifies Articles 70–78 in the following explicit range.",
+                "sha256": "3b0b89aeab25efec9ec6add4dbb16fd0a18ccb668207e7e8179443663deacbec",
+                "text": "第六章を次のように改める。"
+              },
+              {
+                "anchor": "CA00035",
+                "main_articles": [],
+                "paragraph": 51,
+                "reason": "Label of the deleted Chapter 6. The following printed range is retained.",
+                "sha256": "38fd0dd7b762553c1dd009b2cd315625dfcee916ce74f3fb8d8e47411448157a",
+                "text": "第六章　削除"
+              },
+              {
+                "anchor": "CA00040",
+                "main_articles": [],
+                "paragraph": 56,
+                "reason": "Only renames an existing section within Chapter 7.",
+                "sha256": "1967d7f0b118f224bdcc7811921151d7ae4b3316001b02d91fab473a1a4dd6dd",
+                "text": "第七章第三節の節名を次のように改める。"
+              },
+              {
+                "anchor": "CA00041",
+                "main_articles": [],
+                "paragraph": 57,
+                "reason": "New heading of the same section.",
+                "sha256": "eca57e55d8c3c8ca6b4fbf1f1f79980ef0355987cb79d9efdf59f1446f229492",
+                "text": "第三節　承継会社の再編成に関する日本郵便株式会社法等の特例"
+              },
+              {
+                "anchor": "CA00042",
+                "main_articles": [
+                  [
+                    89,
+                    2
+                  ],
+                  [
+                    89,
+                    3
+                  ],
+                  [
+                    89,
+                    4
+                  ],
+                  [
+                    89,
+                    5
+                  ],
+                  [
+                    89,
+                    6
+                  ],
+                  [
+                    90
+                  ]
+                ],
+                "paragraph": 58,
+                "reason": "Inserts Articles 89-2 to 89-6 immediately before 90; all five labels occur in the contiguous body.",
+                "sha256": "b2f6926dff5d66d0e43f4b612bc20403be4322c89ca3fa89830fb086ab76ef81",
+                "text": "第七章第三節中第九十条の前に次の五条を加える。"
+              },
+              {
+                "anchor": "CA00054",
+                "main_articles": [
+                  [
+                    90
+                  ]
+                ],
+                "paragraph": 70,
+                "reason": "Heading of the fourth section immediately before Article 90.",
+                "sha256": "e0d8d3bed12e52997737e99926f5bea3322e638c5bb0655b9b0c6e8c62747be1",
+                "text": "第四節　移行期間中の業務に関する特例等"
+              },
+              {
+                "anchor": "CA00069",
+                "main_articles": [],
+                "paragraph": 85,
+                "reason": "Appends a section to Chapter 11. Its added article labels remain in the projection.",
+                "sha256": "5ecd701de51081309116cf501731bf17bbeeb66cc478dbc43325697eca9a3ec7",
+                "text": "第十一章に次の一節を加える。"
+              },
+              {
+                "anchor": "CA00070",
+                "main_articles": [],
+                "paragraph": 86,
+                "reason": "Heading of the new Section 3 in Chapter 11.",
+                "sha256": "8ea24421fe7be2a1ee487558f42634cc143c52f692d4c9dda18a680e604489c2",
+                "text": "第三節　承継会社の再編成"
+              }
+            ],
+            "scope": {
+              "main": {
+                "articles": [
+                  [
+                    1
+                  ],
+                  [
+                    2
+                  ],
+                  [
+                    4
+                  ],
+                  [
+                    6
+                  ],
+                  [
+                    6,
+                    2
+                  ],
+                  [
+                    7
+                  ],
+                  [
+                    7,
+                    2
+                  ],
+                  [
+                    7,
+                    3
+                  ],
+                  [
+                    7,
+                    4
+                  ],
+                  [
+                    8
+                  ],
+                  [
+                    8,
+                    2
+                  ],
+                  [
+                    10
+                  ],
+                  [
+                    13
+                  ],
+                  [
+                    14
+                  ],
+                  [
+                    15
+                  ],
+                  [
+                    17
+                  ],
+                  [
+                    19
+                  ],
+                  [
+                    26
+                  ],
+                  [
+                    52,
+                    39
+                  ],
+                  [
+                    52,
+                    58
+                  ],
+                  [
+                    61
+                  ],
+                  [
+                    62
+                  ],
+                  [
+                    63
+                  ],
+                  [
+                    70
+                  ],
+                  [
+                    78
+                  ],
+                  [
+                    79
+                  ],
+                  [
+                    83
+                  ],
+                  [
+                    89,
+                    2
+                  ],
+                  [
+                    89,
+                    3
+                  ],
+                  [
+                    89,
+                    4
+                  ],
+                  [
+                    89,
+                    5
+                  ],
+                  [
+                    89,
+                    6
+                  ],
+                  [
+                    90
+                  ],
+                  [
+                    91
+                  ],
+                  [
+                    92
+                  ],
+                  [
+                    93
+                  ],
+                  [
+                    105
+                  ],
+                  [
+                    110
+                  ],
+                  [
+                    110,
+                    2
+                  ],
+                  [
+                    135
+                  ],
+                  [
+                    138
+                  ],
+                  [
+                    138,
+                    2
+                  ],
+                  [
+                    167
+                  ],
+                  [
+                    176,
+                    2
+                  ],
+                  [
+                    176,
+                    3
+                  ],
+                  [
+                    176,
+                    4
+                  ],
+                  [
+                    176,
+                    5
+                  ],
+                  [
+                    177
+                  ],
+                  [
+                    180
+                  ],
+                  [
+                    184
+                  ],
+                  [
+                    189
+                  ],
+                  [
+                    195
+                  ],
+                  [
+                    196
+                  ],
+                  [
+                    197
+                  ]
+                ],
+                "ranges": [
+                  [
+                    [
+                      6
+                    ],
+                    [
+                      8
+                    ]
+                  ],
+                  [
+                    [
+                      70
+                    ],
+                    [
+                      78
+                    ]
+                  ]
+                ]
+              },
+              "supplement": {
+                "articles": [
+                  [
+                    2
+                  ]
+                ],
+                "ranges": []
+              }
+            },
+            "sha256": "dfec062580df97feb2931fd83aae5ec42e7e5e409e12b7cc964ca83bf8a4e687",
+            "table_of_contents": [
+              {
+                "anchor": "CA00004",
+                "paragraph": 5,
+                "text": "目次中"
+              },
+              {
+                "anchor": null,
+                "paragraph": 6,
+                "text": "「"
+              },
+              {
+                "anchor": null,
+                "paragraph": 7,
+                "text": "第六章　郵便事業株式会社"
+              },
+              {
+                "anchor": null,
+                "paragraph": 8,
+                "text": "第一節　設立等（第七十条－第七十二条）"
+              },
+              {
+                "anchor": null,
+                "paragraph": 9,
+                "text": "第二節　設立に関する郵便事業株式会社法等の特例（第七十三条・第七十四条）"
+              },
+              {
+                "anchor": null,
+                "paragraph": 10,
+                "text": "第三節　移行期間中の業務に関する特例等（第七十五条－第七十八条）"
+              },
+              {
+                "anchor": null,
+                "paragraph": 11,
+                "text": "第七章　郵便局株式会社"
+              },
+              {
+                "anchor": null,
+                "paragraph": 12,
+                "text": "」"
+              },
+              {
+                "anchor": "CA00006",
+                "paragraph": 13,
+                "text": "を"
+              },
+              {
+                "anchor": "CA00007",
+                "paragraph": 14,
+                "text": "「"
+              },
+              {
+                "anchor": null,
+                "paragraph": 15,
+                "text": "第六章　削除"
+              },
+              {
+                "anchor": null,
+                "paragraph": 16,
+                "text": "第七章　日本郵便株式会社"
+              },
+              {
+                "anchor": null,
+                "paragraph": 17,
+                "text": "」"
+              },
+              {
+                "anchor": "CA00008",
+                "paragraph": 18,
+                "text": "に、「第三節　移行期間中の業務に関する特例等（第九十条－第九十三条）」を"
+              },
+              {
+                "anchor": null,
+                "paragraph": 19,
+                "text": "「"
+              },
+              {
+                "anchor": null,
+                "paragraph": 20,
+                "text": "第三節　承継会社の再編成に関する日本郵便株式会社法等の特例（第八十九条の二－第八十九条の六）"
+              },
+              {
+                "anchor": null,
+                "paragraph": 21,
+                "text": "第四節　移行期間中の業務に関する特例等（第九十条－第九十三条）"
+              },
+              {
+                "anchor": null,
+                "paragraph": 22,
+                "text": "」"
+              },
+              {
+                "anchor": "CA00010",
+                "paragraph": 23,
+                "text": "に、「第二節　業務等の承継等（第百六十六条－第百七十六条）」を"
+              },
+              {
+                "anchor": "CA00011",
+                "paragraph": 24,
+                "text": "「"
+              },
+              {
+                "anchor": null,
+                "paragraph": 25,
+                "text": "第二節　業務等の承継等（第百六十六条－第百七十六条）"
+              },
+              {
+                "anchor": null,
+                "paragraph": 26,
+                "text": "第三節　承継会社の再編成（第百七十六条の二－第百七十六条の五）"
+              },
+              {
+                "anchor": null,
+                "paragraph": 27,
+                "text": "」"
+              },
+              {
+                "anchor": "CA00012",
+                "paragraph": 28,
+                "text": "に、「第百九十七条」を「第百九十六条」に改める。"
+              }
+            ]
+          }
+        },
+        {
+          "amendment": "平成24年法律第30号",
+          "clause": [
+            "supplement",
+            "条",
+            40
+          ],
+          "commencement": [
+            {
+              "status": "commenced",
+              "window": [
+                "2012-05-08",
+                "2012-05-08"
+              ]
+            }
+          ],
+          "scope": {
+            "operands": [
+              {
+                "anchor": "CA00930",
+                "area": "main",
+                "articles": [
+                  [
+                    45
+                  ]
+                ],
+                "paragraph": 940,
+                "ranges": []
+              }
+            ],
+            "original": [
+              {
+                "anchor": "CA00929",
+                "paragraph": 939,
+                "text": "第百五十六条　郵政改革法（平成二十三年法律第▼▼▼号）第五十三条第三項の規定によりなおその効力を有するものとされる郵政改革法及び日本郵政株式会社法の施行に伴う関係法律の整備等に関する法律（平成二十三年法律第▼▼▼号）第一条の規定による廃止前の郵政民営化法（平成十七年法律第九十七号）の一部を次のように改正する。"
+              },
+              {
+                "anchor": "CA00930",
+                "paragraph": 940,
+                "text": "第四十五条第五項中「第八百七十条（第一号に係る部分に限る。）」を「第八百七十条第二項（第一号に係る部分に限る。）、第八百七十条の二」に、「第四号に係る部分に限る。）」を「第五号に係る部分に限る。）、第八百七十二条の二」に改める。"
+              }
+            ],
+            "original_boundary": {
+              "anchor": "CB00931",
+              "paragraph": 941,
+              "text": "（旧郵政民営化法の一部改正に伴う調整規定）"
+            },
+            "relay": [
+              {
+                "anchor": "DA00426",
+                "paragraph": 468,
+                "text": "第四十条　非訟事件手続法及び家事事件手続法の施行に伴う関係法律の整備等に関する法律（平成二十三年法律第五十三号）の一部を次のように改正する。"
+              },
+              {
+                "anchor": "DA00427",
+                "paragraph": 469,
+                "text": "第百五十六条の見出しを「（郵政民営化法の一部改正）」に改め、同条中「郵政改革法（平成二十三年法律第▼▼▼号）第五十三条第三項の規定によりなおその効力を有するものとされる郵政改革法及び日本郵政株式会社法の施行に伴う関係法律の整備等に関する法律（平成二十三年法律第▼▼▼号）第一条の規定による廃止前の」を削る。"
+              },
+              {
+                "anchor": "DA00428",
+                "paragraph": 470,
+                "text": "第百五十七条を次のように改める。"
+              },
+              {
+                "anchor": "DA00429",
+                "paragraph": 471,
+                "text": "第百五十七条　削除"
+              }
+            ],
+            "relay_boundary": {
+              "anchor": "DB00430",
+              "paragraph": 472,
+              "text": "（東日本大震災からの復興のための施策を実施するために必要な財源の確保に関する特別措置法の一部改正）"
+            },
+            "relay_details": {},
+            "scope": {
+              "main": {
+                "articles": [
+                  [
+                    45
+                  ]
+                ],
+                "ranges": []
+              },
+              "supplement": {
+                "articles": [],
+                "ranges": []
+              }
+            }
+          }
+        },
+        {
+          "amendment": "平成24年法律第42号",
+          "clause": [
+            "supplement",
+            "条",
+            28
+          ],
+          "commencement": [],
+          "scope": {
+            "operands": [
+              {
+                "anchor": "DA00448",
+                "area": "main",
+                "articles": [
+                  [
+                    172
+                  ]
+                ],
+                "paragraph": 490,
+                "ranges": []
+              }
+            ],
+            "original": [
+              {
+                "anchor": "DA00256",
+                "paragraph": 260,
+                "text": "第二十八条　次に掲げる法律の規定中「特定独立行政法人等の労働関係に関する法律」を「特定独立行政法人の労働関係に関する法律」に改める。"
+              },
+              {
+                "anchor": "DA00257",
+                "paragraph": 261,
+                "text": "一　防衛省の職員の給与等に関する法律（昭和二十七年法律第二百六十六号）第二十八条の二第五項"
+              },
+              {
+                "anchor": "DA00258",
+                "paragraph": 262,
+                "text": "二　国家公務員共済組合法（昭和三十三年法律第百二十八号）第九十九条第五項"
+              },
+              {
+                "anchor": "DA00259",
+                "paragraph": 263,
+                "text": "三　社会保険労務士法（昭和四十三年法律第八十九号）第二条第一項第一号の五"
+              },
+              {
+                "anchor": "DA00260",
+                "paragraph": 264,
+                "text": "四　国家公務員の自己啓発等休業に関する法律（平成十九年法律第四十五号）第八条第二項"
+              }
+            ],
+            "original_boundary": {
+              "anchor": "DB00261",
+              "paragraph": 265,
+              "text": "（国家公務員退職手当法の一部改正）"
+            },
+            "relay": [
+              {
+                "anchor": "DA00446",
+                "paragraph": 488,
+                "text": "第四十四条　国有林野の有する公益的機能の維持増進を図るための国有林野の管理経営に関する法律等の一部を改正する等の法律（平成二十四年法律第▼▼▼号）の一部を次のように改正する。"
+              },
+              {
+                "anchor": "DA00447",
+                "paragraph": 489,
+                "text": "附則第二十八条第四号を同条第五号とし、同条第三号の次に次の一号を加える。"
+              },
+              {
+                "anchor": "DA00448",
+                "paragraph": 490,
+                "text": "四　郵政民営化法（平成十七年法律第九十七号）第百七十二条"
+              }
+            ],
+            "relay_boundary": {
+              "anchor": "DB00449",
+              "paragraph": 491,
+              "text": "（総務省設置法の一部改正）"
+            },
+            "relay_details": {
+              "insertion": {
+                "former_fourth_moved_to": 5,
+                "old_items": 4,
+                "position": 4,
+                "source_item": {
+                  "anchor": "DA00448",
+                  "paragraph": 490,
+                  "text": "四　郵政民営化法（平成十七年法律第九十七号）第百七十二条"
+                }
+              }
+            },
+            "scope": {
+              "main": {
+                "articles": [
+                  [
+                    172
+                  ]
+                ],
+                "ranges": []
+              },
+              "supplement": {
+                "articles": [],
+                "ranges": []
+              }
+            }
+          }
+        }
+      ],
+      "status": "numbered-text-stable-under-reviewed-october-2012-amendments",
+      "title": "郵政民営化法",
+      "unresolved": []
+    }
+  ],
+  "counts": {
+    "clauses": 9,
+    "events": 7,
+    "reconstructed": 2,
+    "targets": 2,
+    "units": 5
+  },
+  "day": "2012-10-01",
+  "inputs": {
+    "captures": "37e8f5a849e13f85f2cbee9fe226d3c04d6f7b82db04f8277b8edb69e211c0e1",
+    "ndl_report": "02178f493c21b48b6b70bc8305c5ddd21535f230ad8f41b2bf5258e68fdc34df",
+    "review": "7dff4f8be4b52ceda8b38c164e3ebda8a2cd30551c5759a3f9ec1e031378d42a",
+    "shared_review": "72f4a8366b3f04d7d8bf7c246bb3491f348cc6cdd4fa6fb5add4b58460be8200"
+  },
+  "laws": [
+    {
+      "citation": {
+        "address": [
+          "2",
+          "14",
+          ""
+        ],
+        "asof": "2012-10-01",
+        "law_candidates": [
+          "356AC0000000059"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "昭和五十六年法律第五十九号）第二条第十四項",
+        "revision": "205M10000040032_20121001_424M60000040056",
+        "source_sha256": "c544daf0984e6456b850362444e6881278793c57f9314ef1ee510f0c27336cb8",
+        "span": [
+          158,
+          179
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "356AC0000000059",
+      "status": "numbered-text-stable-under-reviewed-october-2012-amendments"
+    },
+    {
+      "citation": {
+        "address": [
+          "94",
+          "",
+          ""
+        ],
+        "asof": "2012-10-01",
+        "law_candidates": [
+          "417AC0000000097"
+        ],
+        "legal_applicability": "unverified",
+        "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+        "quote": "平成十七年法律第九十七号）第九十四条",
+        "revision": "205M10000040032_20121001_424M60000040056",
+        "source_sha256": "c544daf0984e6456b850362444e6881278793c57f9314ef1ee510f0c27336cb8",
+        "span": [
+          36,
+          54
+        ],
+        "status": "edition-unavailable",
+        "targets": []
+      },
+      "law": "417AC0000000097",
+      "status": "numbered-text-stable-under-reviewed-october-2012-amendments"
+    }
+  ],
+  "legal_applicability": "unverified",
+  "previous_citations": [
+    {
+      "address": [
+        "2",
+        "3",
+        ""
+      ],
+      "asof": "2012-10-01",
+      "law_candidates": [
+        "414AC0000000099"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[9]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "平成十四年法律第九十九号）第二条第三項",
+      "revision": "132AC0000000095_20121001_424AC0000000030",
+      "source_sha256": "85483b427c16616278464d03fde017fa35d0206b010e2d5775b28578224c8239",
+      "span": [
+        32,
+        51
+      ],
+      "status": "edition-unavailable",
+      "targets": []
+    },
+    {
+      "address": [
+        "2",
+        "6",
+        ""
+      ],
+      "asof": "2012-10-01",
+      "law_candidates": [
+        "414AC0000000099"
+      ],
+      "legal_applicability": "unverified",
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "quote": "平成十四年法律第九十九号）第二条第六項",
+      "revision": "205M10000040032_20121001_424M60000040056",
+      "source_sha256": "c544daf0984e6456b850362444e6881278793c57f9314ef1ee510f0c27336cb8",
+      "span": [
+        24,
+        43
+      ],
+      "status": "edition-unavailable",
+      "targets": []
+    }
+  ],
+  "prior_source": {
+    "amendment": "平成二十四年法律第三十号",
+    "archive": "api/historical-text/132AC0000000095_20121001_424AC0000000030.xml",
+    "date": "2012-10-01",
+    "law_number": "明治三十二年法律第九十五号",
+    "revision": "132AC0000000095_20121001_424AC0000000030",
+    "sha256": "85483b427c16616278464d03fde017fa35d0206b010e2d5775b28578224c8239",
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/132AC0000000095_20121001_424AC0000000030?response_format=xml"
+  },
+  "publications": {
+    "平成21年法律第59号": {
+      "archive": "ndl/house-enactments/878cc5aaf829e73153cdd085ab329db3f94ad16cc5a02568b1297171f08a4529.html",
+      "bytes": 136688,
+      "ndl_link": null,
+      "page_title": "資金決済に関する法律",
+      "sha256": "263c4590c5f8109d6c1ff6728cb50e92e3158274d33da60d006514d35b649d41",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17120090624059.htm"
+    },
+    "平成23年法律第53号": {
+      "archive": "ndl/house-enactments/29aa69d24916d8cfa50d91514cbeb2624b982173395e3ed5cc52141209672b3b.html",
+      "bytes": 163734,
+      "ndl_link": null,
+      "page_title": "非訟事件手続法及び家事事件手続法の施行に伴う関係法律の整備等に関する法律",
+      "sha256": "7903480bc6680a90fddc68f4b89194190e958d40f665a2ef8d74aa4d018cd06e",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/17720110525053.htm"
+    },
+    "平成24年法律第23号": {
+      "archive": "ndl/house-enactments/76643b6c8abc36397a3af02a5edd73785ae72caeec50f428d8b45f0ea52bfff4.html",
+      "bytes": 55556,
+      "ndl_link": null,
+      "page_title": "保険業法等の一部を改正する法律",
+      "sha256": "2766bd777b9e79e95a974507e9d3fb85c6274198abd0cce3a20fd19593e24840",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120331023.htm"
+    },
+    "平成24年法律第30号": {
+      "archive": "ndl/house-enactments/3a07f4e20e48098cfffa3b4d65af3a7125a7700b422977c9cb3b823d1ba4df89.html",
+      "bytes": 97075,
+      "ndl_link": null,
+      "page_title": "郵政民営化法等の一部を改正する等の法律",
+      "sha256": "a87662ed97bba6f18601bcf0b72d10c6ff90c5fa29746803d0cf1f72e1ffaca0",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120508030.htm"
+    },
+    "平成24年法律第42号": {
+      "archive": "ndl/house-enactments/0677c7ef86887ae956c70b3e0f970f58550b288e85de1c05e379e8f59fc1a960.html",
+      "bytes": 79797,
+      "ndl_link": null,
+      "page_title": "国有林野の有する公益的機能の維持増進を図るための国有林野の管理経営に関する法律等の一部を改正する等の法律",
+      "sha256": "8844facb66d26e0ce3384554bc8060752ea9f0258ba445c01dc72b9fd34828bb",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120627042.htm"
+    },
+    "平成24年法律第86号": {
+      "archive": "ndl/house-enactments/ffbf34f7f99f796e7c57401d296ee8132725fee75edccb56fff765770328ef9a.html",
+      "bytes": 89657,
+      "ndl_link": null,
+      "page_title": "金融商品取引法等の一部を改正する法律",
+      "sha256": "6cfebe11cffbec304b766f444d68c4e58b6d3855a2ebc22da05d1af383b57036",
+      "url": "https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/18020120912086.htm"
+    }
+  },
+  "receipt_model": {
+    "activities": [
+      "預金又は定期積金等の受入れを内容とする契約の締結の代理又は媒介",
+      "資金の貸付け又は手形の割引を内容とする契約の締結の代理又は媒介",
+      "為替取引を内容とする契約の締結の代理又は媒介"
+    ],
+    "coverage": "receipt mark in this paragraph for accepted securities and qualifying form; official notification alternatives retained as text",
+    "inputs": [
+      "scope of the edition",
+      "business and principal classifications",
+      "postal office type",
+      "affiliation with the postal savings bank",
+      "qualifying accompanying form and accepted securities"
+    ],
+    "legal_applicability": "unverified",
+    "oracle_worlds": {
+      "definition": 243,
+      "office": 729,
+      "postal_definition": 81,
+      "receipt": 108
+    },
+    "source_operands": {
+      "mark": {
+        "span": [
+          623,
+          662
+        ],
+        "text": "ニ納付スベキ金額ノ全部又ハ一部ヲ証券ヲ以テ受領シタル旨ノ記載又ハ記録ヲ為スベシ"
+      },
+      "offices": {
+        "span": [
+          0,
+          296
+        ],
+        "text": "日本銀行（本店、支店、代理店又ハ歳入代理店（郵便貯金銀行（郵政民営化法（平成十七年法律第九十七号）第九十四条ニ規定スル郵便貯金銀行ヲ謂フ以下同ジ）ノ営業所、郵便局（簡易郵便局法（昭和二十四年法律第二百十三号）第二条ニ規定スル郵便窓口業務ヲ行フ日本郵便株式会社ノ営業所デ郵便貯金銀行ヲ所属銀行トスル銀行代理業（銀行法（昭和五十六年法律第五十九号）第二条第十四項ニ規定スル銀行代理業ヲ謂フ以下此ノ項ニ於テ同ジ）ノ業務ヲ行フモノヲ謂フ以下同ジ）及ビ簡易郵便局（簡易郵便局法第七条第一項ニ規定スル施設デ郵便貯金銀行ヲ所属銀行トスル銀行代理業ノ業務ヲ行フモノヲ謂フ第四項及ビ第五項ニ於テ同ジ）ヲ除ク））"
+      },
+      "official_notice": {
+        "span": [
+          432,
+          623
+        ],
+        "text": "及ビ日本銀行国庫金取扱規程（昭和二十二年大蔵省令第九十三号以下「国庫金規程」ト称ス）第十四条の二第一項本文若ハ日本銀行の歳入金等の受入に関する特別取扱手続（昭和二十四年大蔵省令第百号以下「特別手続」ト称ス）第三条第二項本文ノ規定ニ依リ日本銀行統轄店ニ送付スベキ領収済通知書又ハ国庫金規程第十四条の二第一項但書若ハ特別手続第三条第二項但書ノ規定ニ依リ代行機関ニ送信スベキ領収済通知情報"
+      },
+      "payment": {
+        "span": [
+          296,
+          420
+        ],
+        "text": "ニ於テ納人ヨリ歳入徴収官事務規程（昭和二十七年大蔵省令第百四十一号以下「歳入規程」ト称ス）第二十一条の六第一項第一号乃至第六号及ビ第九号ニ掲グル納入告知書又ハ納付書並ニ同条第二項第二号及ビ第三号ニ掲グル納付書ヲ添ヘ証券ヲ以テ納付ヲ受ケタル場合ニ於テ"
+      },
+      "receipt": {
+        "span": [
+          420,
+          432
+        ],
+        "text": "納人ニ交付スベキ領収証書"
+      }
+    },
+    "status": "reviewed-encoded-sentence",
+    "written_exclusions": [
+      "郵便貯金銀行（郵政民営化法（平成十七年法律第九十七号）第九十四条ニ規定スル郵便貯金銀行ヲ謂フ以下同ジ）ノ営業所",
+      "郵便局（簡易郵便局法（昭和二十四年法律第二百十三号）第二条ニ規定スル郵便窓口業務ヲ行フ日本郵便株式会社ノ営業所デ郵便貯金銀行ヲ所属銀行トスル銀行代理業（銀行法（昭和五十六年法律第五十九号）第二条第十四項ニ規定スル銀行代理業ヲ謂フ以下此ノ項ニ於テ同ジ）ノ業務ヲ行フモノヲ謂フ以下同ジ）",
+      "簡易郵便局（簡易郵便局法第七条第一項ニ規定スル施設デ郵便貯金銀行ヲ所属銀行トスル銀行代理業ノ業務ヲ行フモノヲ謂フ第四項及ビ第五項ニ於テ同ジ）"
+    ]
+  },
+  "source": {
+    "amendment": "平成二十四年財務省令第五十六号",
+    "archive": "api/historical-text/205M10000040032_20121001_424M60000040056.xml",
+    "date": "2012-10-01",
+    "law_number": "大正五年大蔵省令第三十二号",
+    "revision": "205M10000040032_20121001_424M60000040056",
+    "sha256": "c544daf0984e6456b850362444e6881278793c57f9314ef1ee510f0c27336cb8",
+    "url": "https://laws.e-gov.go.jp/api/2/law_data/205M10000040032_20121001_424M60000040056?response_format=xml"
+  },
+  "source_spans": {
+    "revisions": 2,
+    "spans": 4
+  }
+}

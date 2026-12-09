@@ -29,6 +29,7 @@ RECOVERIES = {
     "civil-execution-registration-stability": "whole-article-stable-under-reviewed-registration-amendments",
     "may-2015-cohort": "whole-article-stable-under-reviewed-may-2015-amendments",
     "december-2014-cohort": "numbered-text-stable-under-reviewed-december-2014-amendments",
+    "october-2012-cohort": "numbered-text-stable-under-reviewed-october-2012-amendments",
 }
 LOCAL_ARCHIVE = "local-government-history.json"
 LOCAL_TRANSITIONS = "local-government-transition.json"
@@ -138,6 +139,7 @@ def reconcile(directory):
                                                      "civil-execution-deposit-replay",
                                                      "civil-execution-registration-stability",
                                                      "december-2014-cohort",
+                                                     "october-2012-cohort",
                                                      "may-2015-cohort")}
     eligible = {key for key, row in references.items() if row["law"][3:5] == "AC" and row["law"] != LOCAL_GOVERNMENT
                 and row["text_status"] in {"unverified", *legacy_recoveries}}
@@ -194,6 +196,24 @@ def reconcile(directory):
                 or item["legal_applicability"] != "unverified"):
             raise ValueError("The December 2014 cohort status differs from the recovery evidence")
         record["december_2014_cohort_evidence"] = filename
+    filename = "historical-october-2012-cohort.json"
+    october = read(filename)
+    day = october["day"]
+    recovered = RECOVERIES["october-2012-cohort"]
+    came_before = {citation_key(citation["law_candidates"][0], citation) for citation in october["previous_citations"]}
+    current = {citation_key(item["law"], item["citation"]): item for item in october["cases"]}
+    expected = {key for key, row in references.items() if row["citation"]["asof"] == day}
+    if (day != "2012-10-01" or len(current) != len(october["cases"]) or len(came_before) != len(october["previous_citations"])
+            or came_before & current.keys() or came_before | current.keys() != expected or current.keys() - targets.keys()
+            or any(references[key]["text_status"] in {"unverified", recovered} for key in came_before)):
+        raise ValueError("The October 2012 audit does not account for all its source citations")
+    for key, item in current.items():
+        record = references[key]
+        if (record["citation"] != item["citation"] or item["status"] not in {recovered, "unverified"}
+                or item["status"] != record["text_status"] or bool(item["unresolved"]) != (item["status"] == "unverified")
+                or item["legal_applicability"] != "unverified"):
+            raise ValueError("The October 2012 cohort status differs from the recovery evidence")
+        record["october_2012_cohort_evidence"] = filename
     records = [references[key] for key in sorted(references)]
     pending = [row for row in records if row["text_status"] == "unverified"]
     return {"inputs": inputs, "cohort_count": len(records), "reconstructed": len(records) - len(pending),

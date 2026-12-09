@@ -1,0 +1,83 @@
+{
+  "bindings": {
+    "36f22176608b66a65c4a9b1d97dec61997b671283e913c35878fa914c3cbf147": {
+      "asof": "2012-10-01",
+      "kind": "oracle-definition",
+      "law": "356AC0000000059",
+      "report_sha256": "53e95da3d65772e5ac39c539a4b6d9ca3b3c6a3f78e1d5d39869f987346dd1e7",
+      "source_revision": "205M10000040032_20121001_424M60000040056"
+    },
+    "385e9ca57706277da6a287129bc3cdd972fb43b644dcfcd011f119f99e784728": {
+      "asof": "2012-10-01",
+      "kind": "pending-statutory-amendments",
+      "law": "356AC0000000059",
+      "report_sha256": "53e95da3d65772e5ac39c539a4b6d9ca3b3c6a3f78e1d5d39869f987346dd1e7",
+      "source_revision": "205M10000040032_20121001_424M60000040056"
+    },
+    "3e1694452d349d5c18554e258ea04f6ce6fc58795b8a5f41b557588b65bb6bc8": {
+      "asof": "2012-10-01",
+      "kind": "oracle-receipt",
+      "law": "417AC0000000097",
+      "report_sha256": "53e95da3d65772e5ac39c539a4b6d9ca3b3c6a3f78e1d5d39869f987346dd1e7",
+      "source_revision": "205M10000040032_20121001_424M60000040056"
+    },
+    "40c57c061c8f7afb167e341664dde8b3e8144a1137156ab6b0e146dad6bce4d3": {
+      "asof": "2012-10-01",
+      "kind": "reviewed-reference-text",
+      "law": "417AC0000000097",
+      "report_sha256": "53e95da3d65772e5ac39c539a4b6d9ca3b3c6a3f78e1d5d39869f987346dd1e7",
+      "source_revision": "205M10000040032_20121001_424M60000040056"
+    },
+    "54d4ce44be45491044d0ec419f6f98accd3f57acfc953b81b5d2f60327797acd": {
+      "asof": "2012-10-01",
+      "kind": "oracle-postal_definition",
+      "law": "417AC0000000097",
+      "report_sha256": "53e95da3d65772e5ac39c539a4b6d9ca3b3c6a3f78e1d5d39869f987346dd1e7",
+      "source_revision": "205M10000040032_20121001_424M60000040056"
+    },
+    "5b6cfd9b6c2337dcf6f294c5c0c0d46269aae60c44ea654a282e2ee603826c08": {
+      "asof": "2012-10-01",
+      "kind": "reviewed-reference-text",
+      "law": "356AC0000000059",
+      "report_sha256": "53e95da3d65772e5ac39c539a4b6d9ca3b3c6a3f78e1d5d39869f987346dd1e7",
+      "source_revision": "205M10000040032_20121001_424M60000040056"
+    },
+    "838bef0d90736d4604d04a7e1aca9158abea7f98b4fbf7c338e3a1defc8d2506": {
+      "asof": "2012-10-01",
+      "kind": "limited-receipt-obligation-outside-exclusion",
+      "law": "417AC0000000097",
+      "report_sha256": "53e95da3d65772e5ac39c539a4b6d9ca3b3c6a3f78e1d5d39869f987346dd1e7",
+      "source_revision": "205M10000040032_20121001_424M60000040056"
+    },
+    "93f505bb8c9605bd2ad0539e9e1a8b1894020a34bac3dae63074bb72b30d1b1c": {
+      "asof": "2012-10-01",
+      "kind": "oracle-office",
+      "law": "417AC0000000097",
+      "report_sha256": "53e95da3d65772e5ac39c539a4b6d9ca3b3c6a3f78e1d5d39869f987346dd1e7",
+      "source_revision": "205M10000040032_20121001_424M60000040056"
+    },
+    "96cd9c97ed13697d185295b5475a3de6d8653aeb2ec66ca64efe25685b173d88": {
+      "asof": "2012-10-01",
+      "kind": "qualified-forestry-insertion",
+      "law": "417AC0000000097",
+      "report_sha256": "53e95da3d65772e5ac39c539a4b6d9ca3b3c6a3f78e1d5d39869f987346dd1e7",
+      "source_revision": "205M10000040032_20121001_424M60000040056"
+    },
+    "f5e52eca833456ec18685dbf43c2880f7a8e4858f6a11783206f4169b3f17514": {
+      "asof": "2012-10-01",
+      "kind": "reform-commencement-bounds",
+      "law": "417AC0000000097",
+      "report_sha256": "53e95da3d65772e5ac39c539a4b6d9ca3b3c6a3f78e1d5d39869f987346dd1e7",
+      "source_revision": "205M10000040032_20121001_424M60000040056"
+    }
+  },
+  "kernel_inputs": {
+    "JPVerify/ArticleTextHistory.lean": "a793b6f9981cc40df365d8dc385931f2d706bd71f9c98e739a5fdd70236e6601",
+    "JPVerify/BondAdministration.lean": "c5a95d3da0ce5e278b1d70cbc33e65eb2c23626e048730dc1cad947824e30eca",
+    "JPVerify/PostalBankRevenue.lean": "9e9bfefe57180ab2a5620db47e528a5868f1885e86a4ee83678bd36c18a2e3f1",
+    "lean-toolchain": "55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea"
+  },
+  "lean_sha256": "a6dd49ac9b8dc7126afcc36afb5aa45ee97fe81eea69888ad97751f739082896",
+  "namespace": "JPVerify.October2012HistoricalCohortCertificates",
+  "report_sha256": "53e95da3d65772e5ac39c539a4b6d9ca3b3c6a3f78e1d5d39869f987346dd1e7"
+}

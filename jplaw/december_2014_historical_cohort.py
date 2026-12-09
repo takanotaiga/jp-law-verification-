@@ -45,6 +45,7 @@ def select_units(units, cite):
 
 def capture_pair(root, authority, reference, earlier, *, offline):
     law, cite = reference["law"], reference["citation"]
+    asof = cite["asof"]
     records = {row["source"]["timestamp"]: row for row in reference["observations"]}
     result = {}
     for side in ("before", "after"):
@@ -52,7 +53,7 @@ def capture_pair(root, authority, reference, earlier, *, offline):
         if ts is None and side == "before" and earlier:
             selected, window = earlier["capture"], earlier["window"]
         elif ts in records:
-            selected, window = records[ts]["source"], capture_window(DAY)
+            selected, window = records[ts]["source"], capture_window(asof)
         else:
             raise ValueError("The cohort citation is missing a required archive witness")
         pin = {key: selected[key] for key in ("timestamp", "sha256")}
@@ -65,7 +66,7 @@ def capture_pair(root, authority, reference, earlier, *, offline):
         article = archive_article(project(raw, authority, [cite["address"][0], "", ""]), cite["address"][0])
         result[side] = {"source": source, "day": day, "notices": located["printed_uncommenced"],
                         "units": select_units(article, cite)}
-    if not result["before"]["day"] < DAY <= result["after"]["day"]:
+    if not result["before"]["day"] < asof <= result["after"]["day"]:
         raise ValueError("The verified archive dates do not bracket the citation")
     return result
 
