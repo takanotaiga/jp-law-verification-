@@ -6,6 +6,8 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 
+from jplaw.legacy_citation_comparison import capture_window
+from jplaw.legacy_egov import CDX_FIELDS, captures
 from jplaw.october_2012_historical_cohort import BANK, NAMESPACE, POSTAL, RECOVERED, evaluate, generate
 from jplaw.postal_bank_revenue_model import audit, consensus, office_oracle
 from jplaw.prove import check
@@ -57,6 +59,25 @@ class October2012Tests(unittest.TestCase):
         changed[-1]["text"] = changed[-1]["text"].replace("為替取引", "外国為替取引")
         with self.assertRaisesRegex(ValueError, "semantic premises"):
             audit(text, changed, postal)
+
+    def test_retained_banking_capture_restores_the_exact_indexed_payload(self):
+        after = self.cases[BANK]["displays"]["after"]["source"]
+        self.assertEqual(after["timestamp"], "20130120065146")
+        window = {**capture_window(self.report["day"]),
+                  "captures": [{"timestamp": after["timestamp"], "sha256": after["sha256"]}]}
+        with TemporaryDirectory() as directory:
+            root = Path(directory)
+            index = root / after["cdx_archive"]
+            index.parent.mkdir(parents=True)
+            index.write_bytes(json_bytes([CDX_FIELDS, [after["cdx_record"][key] for key in CDX_FIELDS]]))
+            (payload, provenance), = captures(root, "/htmldata/S56/S56HO059.html", window, offline=True)
+            self.assertEqual(provenance, after)
+            self.assertEqual(sha256(payload).hexdigest(), after["sha256"])
+            self.assertEqual((root / after["archive"]).read_bytes(), payload)
+            index.write_bytes(json_bytes([CDX_FIELDS, [after["cdx_record"][key] if key != "digest" else "A" * 32
+                                                      for key in CDX_FIELDS]]))
+            with self.assertRaisesRegex(ValueError, "capture digest differs"):
+                list(captures(root, "/htmldata/S56/S56HO059.html", window, offline=True))
 
     def test_kernel_binds_review_and_rejects_mutated_scope(self):
         src, bindings = generate(self.report)

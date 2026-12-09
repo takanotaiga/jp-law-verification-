@@ -1,9 +1,11 @@
 """Acquire content-addressed captures from the retired e-Gov HTML service."""
 from base64 import b32encode
 from datetime import datetime, timezone
+import gzip
 from hashlib import sha1, sha256
 from html.parser import HTMLParser
 import json
+from pathlib import Path
 import re
 from urllib.parse import urlencode, urlsplit
 
@@ -12,6 +14,7 @@ from .source import fetch, write_atomic
 
 ARCHIVE = "https://web.archive.org"
 CDX_FIELDS = ["urlkey", "timestamp", "original", "mimetype", "statuscode", "digest", "length"]
+RETAINED_CAPTURES = Path(__file__).resolve().parent.parent / "evidence" / "archive" / "legacy-egov"
 
 
 def capture_time(value):
@@ -79,9 +82,13 @@ def captures(root, source_path, window, *, offline):
             if not path.exists():
                 write_atomic(path, restored)
         elif not path.exists():
-            if offline:
+            backup = RETAINED_CAPTURES / f"{spec['sha256']}.html.gz"
+            if backup.exists():
+                write_atomic(path, verified(gzip.decompress(backup.read_bytes())))
+            elif offline:
                 raise ValueError(f"Missing legacy e-Gov capture at {timestamp}")
-            fetch(replay, path, lambda candidate: verified(candidate.read_bytes()))
+            else:
+                fetch(replay, path, lambda candidate: verified(candidate.read_bytes()))
         raw = verified(path.read_bytes())
         origin = {"timestamp": timestamp, "captured_utc": instant.isoformat(), "sha256": spec["sha256"],
                   "cdx_url": url, "cdx_record": row, "cdx_archive": str(index.relative_to(root)),

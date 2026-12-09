@@ -963,3 +963,5 @@ Lean 4で、指定と個別事務の移譲が必要であること、および�
 引用元の「証券ヲ以テスル歳入納付ニ関スル法律施行細則」第3条第3項では、郵便貯金銀行の営業所、要件を満たす郵便局・簡易郵便局に関する除外は、入れ子になった「歳入代理店」の括弧に掛かる。Leanで銀行代理業の定義、郵便貯金銀行の成立条件、営業所の区分、証券による納付を所定の書式付きで受けた場合の領収証書への記載を検査した。独立に列挙した1,161通りと評価が一致した。公的通知書の送付・送信に関する分岐は原文を保持し、モデル化は未検証。個別事案への適用には、所属銀行や営業所の実態、書式の適格性などの確認が残る。 [引用元条文のXML](https://laws.e-gov.go.jp/api/2/law_data/205M10000040032_20121001_424M60000040056?response_format=xml) · [Leanモデル](JPVerify/PostalBankRevenue.lean)
 
 `make october-2012-historical-cohort-audit historical-recovery-status` で出典・台帳と公理依存ゼロの証明10件を再検査する。元の括弧を移動する入力、定義の為替取引を外国為替取引に狭める入力、改正が直接または間接に対象条へ及ぶよう変更した入力、および施行日の改変を検査に含めた。 [証明台帳](evidence/historical-october-2012-cohort-certificates.json) · [監査コマンド](Makefile)
+
+銀行法の2013年1月20日のWayback取得先は、空の保存先からの再実行時に2013年2月8日版へ転送された。取得済みの1月20日版の原バイトを圧縮して保存し、旧e-GovのCDXの日時・URL・ダイジェストとSHA-256の一致を条件に復元する。同じCDX行のダイジェストを変えた入力は拒否する。 [保存した原バイト](evidence/archive/legacy-egov/82f2bbd15d5f8a2932737467d605cfb165bf7293b042e5ffdbe889f5788d9f0e.html.gz) · [復元の検査](tests/test_october_2012_historical_cohort.py)
