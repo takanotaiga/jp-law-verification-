@@ -989,3 +989,11 @@ Lean 4で、指定と個別事務の移譲が必要であること、および�
 旧国税犯則取締法施行規則第1条第1項第1号が引用する、賦課課税方式による課税貨物の申告書提出規定を復元した。前後の保存版と後年XMLで第2項の番号・本文が一致した。日本法令索引7件と公布原文9条項のうち6条項は別表のみを対象とし、別表の枝項の置換と表の二列のセルを文書構造で分離した。ほかの直接改正は第2条、第7条または第17条に及ぶ。平成21年法律第13号第7条が改める平成20年法律第23号の指示は附則に限られ、消費税法本文の書換え指示の第6条から区別した。個別の貨物への適用、免除の有無と犯則手続は未検証。 [出典と検証結果](evidence/historical-consumption-customs-stability.json)
 
 二つの復元により、履歴台帳は61件中52件復元、9件未検証となった。`make factory-jurisdiction-history-audit consumption-customs-history-audit historical-recovery-status` で、前者9件、後者2件の公理依存ゼロの証明を再検査する。枝条と項の混同、附則への改正が本文に及ぶ変更、別表のセル欠落、参照先の改変を検査した。 [再現コマンド](Makefile) · [復元台帳](evidence/historical-recovery-status.json)
+
+空の保存先から工場抵当法の監査は36ファイル（7,218,566バイト）を29.13秒、最大RSS 301,416 KiBで処理した。消費税法の監査は44ファイル（3,987,257バイト）を36.93秒、最大RSS 278,564 KiBで処理した。取得済み資料からの再計算を含むPythonテストは38モジュール230件が通過した（4並列、238.96秒）。GitHub CIの `make check` も通過した。 [監査コマンド](Makefile) · [工場抵当法テスト](tests/test_factory_jurisdiction_history.py) · [消費税法テスト](tests/test_consumption_customs_history.py) · [GitHub CI](https://github.com/takanotaiga/jp-law-verification-/actions/runs/48221064183)
+
+## 振替債の供託を定める第278条の復元調査
+
+金融庁の公布後公表は、平成20年11月19日公布の政令第350号が平成16年法律第88号の施行日を2009年1月5日と定めたことを明記する。日本法令索引で一致する政令名、番号、公布日を確認した。金融庁の公布後公表のSHA-256は `f1c7bee3d61037b3cc8f36d7601fa576896727806d94fae8c4640c58472cac23`。政令の官報本文の取得は未了。 [金融庁の公布後公表](https://www.fsa.go.jp/access/20/200811a.html#toku01) · [日本法令索引](https://hourei.ndl.go.jp/law/api/v1/detail/lawDetail?lawId=0000115414)
+
+会社法整備法第235条は現行だった第129条第1項に供託所の定義を加え、準用条文の列挙を「第百二十条から第百二十二条まで」に変更した。同法第242条は後から施行する平成16年法律第88号の改正指示に、同じ範囲を「第百二十条、第百二十一条、第百二十二条」へ展開する指示を加え、第300条への移設先を第278条に変更した。平成18年法律第109号第60条も旧第129条で同じ範囲を展開し、2007年12月28日保存版では展開済みだった。復元では条文と将来の改正指示を別々に追跡し、適用順によって旧文が既に変わっている場合は先行改正の原文と照合する。2016年版XMLとの間に残る第2条第1項の号の表記差、および政令原文は調査中。 [現に効力をもつ本文への指示](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm#CA12759) · [将来の改正への指示](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16220050726087.htm#CA13040) · [先行した信託法整備改正](https://www.shugiin.go.jp/internet/itdb_housei.nsf/html/housei/16520061215109.htm#CA00924)
