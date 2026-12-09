@@ -22,6 +22,7 @@ ASOF ?= 2026-12-08
 .PHONY: consumption-customs-history-audit
 .PHONY: bond-transfer-history-audit
 .PHONY: foreign-measurement-fee-audit
+.PHONY: currency-rule-census
 check:
 	lake build
 	lake env lean -t 0 tests/Model.lean
@@ -128,6 +129,9 @@ foreign-measurement-fee-audit:
 		--output evidence/historical-foreign-measurement-fee.json \
 		--lean-output evidence/cases/ForeignMeasurementFeeCertificates.lean \
 		--proof-manifest evidence/historical-foreign-measurement-fee-certificates.json
+
+currency-rule-census:
+	$(PYTHON) -m jplaw.currency_rule_scan --verify --output evidence/currency-rule-census.json
 
 real-property-audit:
 	lake build

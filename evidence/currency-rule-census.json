@@ -1,0 +1,885 @@
+{
+  "active_unquoted_sentences": 7687721,
+  "analysis_sha256": "e8364a0b2bc2014f720a134c224028e78e3529010703420b474225298faee93d",
+  "asof": "2026-12-08",
+  "bulk_sha256": "4f8bcec405f4fe9611eeefcc91a6884d4f442a0172f6d435fdb4aae603c28d15",
+  "candidate_sentences": 45,
+  "candidates": [
+    {
+      "address": [
+        "50_2",
+        "2"
+      ],
+      "law": "132M10001000024",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "132M10001000024_20250602_507M60000800062",
+      "rounding_cue": "required-fee-truncation",
+      "text": "外国ニ於テ測度又ハ改測ヲ受ケタル場合ニ於ケル前条ノ測度手数料ハ外国貨幣換算率（予算決算及び会計令（昭和二十二年勅令第百六十五号）第百十四条ノ規定ニ基キ財務大臣ガ定ムル外国貨幣換算率ヲ謂フ以下同ジ）ニ依リ換算シタル邦貨額ガ当該手数料ノ額ニ相当スル額ノ当該領事館所在国ノ通貨ヲ測度手数料納付書ニ添ヘテ納付スベシ此場合ニ於テ当該領事館所在国ノ通貨ノ最低単位ニ満タザル端数アルトキハ当該端数ヲ切捨テテ当該手数料ヲ納付スルモノトス",
+      "title": "船舶法施行細則",
+      "wording_cues": [
+        "exchange-rate-mention",
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "51",
+        "3"
+      ],
+      "law": "132M10001000024",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[6]/Article[6]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "132M10001000024_20250602_507M60000800062",
+      "rounding_cue": "required-fee-truncation",
+      "text": "外国ニ於テ仮船舶国籍証書ノ交付、再交付又ハ書換ヲ受ケントスル場合ニ於ケル手数料ハ前二項ノ規定ニ拘ラズ外国貨幣換算率ニ依リ換算シタル邦貨額ガ左ノ各号ノ手数料ノ額ニ相当スル額ノ当該領事館所在国ノ通貨ヲ手数料納付書ニ添ヘテ之ヲ納付スベシ此場合ニ於テ当該領事館所在国ノ通貨ノ最低単位ニ満タザル端数アルトキハ当該端数ヲ切捨テテ当該手数料ヲ納付スルモノトス",
+      "title": "船舶法施行細則",
+      "wording_cues": [
+        "exchange-rate-mention",
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "12",
+        "1"
+      ],
+      "law": "211M10000040007",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "211M10000040007_20210101_502M60000040076",
+      "rounding_cue": "unclassified",
+      "text": "各官庁本省令ニ規定スル書式ノ記載ニ付其ノ記載ニ係ル政府所有有価証券ガ外貨表示ノモノナルトキハ支出官事務規程（昭和二十二年大蔵省令第九十四号）第十一条第二項第四号ノ規定ニ基キ定メラレタル外国貨幣換算率ニ依リ換算シタル邦貨額及当該換算率ヲ附記スベシ",
+      "title": "政府所有有価証券取扱規程",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "24_2",
+        "1"
+      ],
+      "law": "211M10000040008",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "211M10000040008_20210101_502M60000040076",
+      "rounding_cue": "unclassified",
+      "text": "取扱官庁ハ本省令ニ規定スル書式（次項ノ書式ハ除ク）ノ記載ニ付其ノ記載ニ係ル政府保管有価証券ガ外貨表示ノモノナルトキハ支出官事務規程（昭和二十二年大蔵省令第九十四号）第十一条第二項第四号ノ規定ニ基キ定メラレタル外国貨幣換算率ニ依リ換算シタル邦貨額及当該換算率ヲ附記スベシ",
+      "title": "政府保管有価証券取扱規程",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "46",
+        "1"
+      ],
+      "law": "211M10000040011",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "211M10000040011_20210101_502M60000040076",
+      "rounding_cue": "unclassified",
+      "text": "日本銀行外貨表示ノ政府所有有価証券、政府保管有価証券又ハ供託有価証券ノ寄託ヲ受ケタルトキハ支出官事務規程（昭和二十二年大蔵省令第九十四号）第十一条第二項第四号ノ規定ニ基キ定メラレタル外国貨幣換算率ニ従ヒ財務大臣ノ定ムル所ニ依リ其ノ取扱ヲ為スベシ",
+      "title": "日本銀行政府有価証券取扱規程",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "11",
+        "2"
+      ],
+      "law": "322M40000040094",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Article[7]/Paragraph[2]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "revision": "322M40000040094_20250401_507M60000040004",
+      "rounding_cue": "unclassified",
+      "text": "支出の決定の金額（外国送金の場合において、当該金額が外国貨幣を基礎とするものであるときは、別に定める外国貨幣換算率により換算した邦貨額とする。）並びに当該金額に係る歳出年度、所管、会計名、部局等（勘定区分のある特別会計にあつては勘定。以下同じ。）があるときは部局等、項及び目",
+      "title": "支出官事務規程",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "6",
+        "1"
+      ],
+      "law": "322M40000040094",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/SupplProvision[90]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "322M40000040094_20250401_507M60000040004",
+      "rounding_cue": "unclassified",
+      "text": "この省令の施行前に第七条の規定による改正前の支出官事務規程第二十一条の規定により財務大臣が定めた外国貨幣換算率は、第七条の規定による改正後の同令第十一条第二項第四号の規定により財務大臣が定めたものとみなす。",
+      "title": "支出官事務規程",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "14",
+        "1"
+      ],
+      "law": "322M40000040095",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "322M40000040095_20250501_507M60000040048",
+      "rounding_cue": "unclassified",
+      "text": "収入官吏は、外国において納入者から邦貨を基礎とする収入金を外国貨幣で収納しようとするときは、別に定める外国貨幣換算率により換算した金額に相当する外国貨幣を収納しなければならない。",
+      "title": "出納官吏事務規程",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "14",
+        "2"
+      ],
+      "law": "322M40000040095",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[4]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "322M40000040095_20250501_507M60000040048",
+      "rounding_cue": "unclassified",
+      "text": "前項の場合においては、歳入徴収官に送付する報告書に記載する邦貨額の傍に外国貨幣額及び外国貨幣換算率を附記しなければならない。",
+      "title": "出納官吏事務規程",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "15",
+        "1"
+      ],
+      "law": "322M40000040095",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "322M40000040095_20250501_507M60000040048",
+      "rounding_cue": "unclassified",
+      "text": "収入官吏は、外国において納入者から外国貨幣を基礎とする収入金を邦貨で収納しようとするときは、別に定める外国貨幣換算率により換算した金額に相当する邦貨を収納しなければならない。",
+      "title": "出納官吏事務規程",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "15",
+        "2"
+      ],
+      "law": "322M40000040095",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "322M40000040095_20250501_507M60000040048",
+      "rounding_cue": "unclassified",
+      "text": "前項の場合においては、歳入徴収官に送付する報告書に記載する邦貨額の傍に外国貨幣額及び外国貨幣換算率を附記しなければならない。",
+      "title": "出納官吏事務規程",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "16",
+        "1"
+      ],
+      "law": "322M40000040095",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[2]/Section[1]/Article[6]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "322M40000040095_20250501_507M60000040048",
+      "rounding_cue": "unclassified",
+      "text": "収入官吏は、外国において納入者から外国貨幣を基礎とする収入金を外国貨幣で収納したときは、歳入徴収官に送付する報告書に別に定める外国貨幣換算率により換算した邦貨額を記載し、その傍にその収納した外国貨幣額を附記しなければならない。",
+      "title": "出納官吏事務規程",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "52_3",
+        "1"
+      ],
+      "law": "322M40000040095",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Section[4]/Article[26]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "322M40000040095_20250501_507M60000040048",
+      "rounding_cue": "unclassified",
+      "text": "資金前渡官吏は、令第五十一条の規定により前渡を受けた同条第十三号に掲げる経費に充てるための資金について、外国にいる債権者に対し外国貨幣を基礎とする金額の支払をしようとするときは、支出官事務規程第十一条第二項第四号の規定により定められた外国貨幣換算率により換算した邦貨額を券面金額とする小切手を振り出し、前条の規定に準じ、外国送金請求書を添え、これを預託先日本銀行に交付し、債権者に通知の手続をしなければならない。",
+      "title": "出納官吏事務規程",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "36",
+        "1"
+      ],
+      "law": "327AC0000000093",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[36]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "327AC0000000093_20260401_508AC0000000001",
+      "rounding_cue": "permitted-salary-truncation",
+      "text": "外国通貨をもつて定められた在外職員の給与の支給額に当該外国通貨の最低単位に満たない端数を生じたときは、当該端数を切り捨てて当該給与を支給することができる。",
+      "title": "在外公館の名称及び位置並びに在外公館に勤務する外務公務員の給与に関する法律",
+      "wording_cues": [
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "36",
+        "2"
+      ],
+      "law": "327AC0000000093",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[36]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "327AC0000000093_20260401_508AC0000000001",
+      "rounding_cue": "permitted-salary-truncation",
+      "text": "外国通貨をもつて定められた在外職員の給与を当該外国通貨とは異なる通貨で支給する必要がある場合において、当該外国通貨から当該異なる通貨に換算する際に当該異なる通貨の最低単位に満たない端数を生じたときは、当該端数を切り捨てて当該給与を支給することができる。",
+      "title": "在外公館の名称及び位置並びに在外公館に勤務する外務公務員の給与に関する法律",
+      "wording_cues": [
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "1",
+        "1"
+      ],
+      "law": "327CO0000000074",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+      "revision": "327CO0000000074_20260701_508CO0000000204",
+      "rounding_cue": "unclassified",
+      "text": "ただし、それらの額を外国貨幣換算率（予算決算及び会計令（昭和二十二年勅令第百六十五号）第百十四条の規定に基づいて財務大臣が定める外国貨幣換算率をいう。以下同じ。）によつて換算した邦貨額は、当該各号に定める金額の範囲内でなければならない。",
+      "title": "領事官の徴収する手数料に関する政令",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "1",
+        "2"
+      ],
+      "law": "327CO0000000074",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "327CO0000000074_20260701_508CO0000000204",
+      "rounding_cue": "unclassified",
+      "text": "前項第一号に掲げる事務の処理に関しては、遺産の額を外国貨幣換算率によつて換算した邦貨額が十二万円に満たない場合には、手数料は、徴収しない。",
+      "title": "領事官の徴収する手数料に関する政令",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "4",
+        "1"
+      ],
+      "law": "327M50000020024",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[4]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "327M50000020024_20260525_508M60000020017",
+      "rounding_cue": "unclassified",
+      "text": "在外公館の名称及び位置並びに在外公館に勤務する外務公務員の給与に関する法律（昭和二十七年法律第九十三号）第三十二条第一項に規定する外務省令で定める換算率は、支出官事務規程（昭和二十二年大蔵省令第九十四号）第十一条第二項第四号の規定により定められた外国貨幣換算率によるものとする。",
+      "title": "在外公館に勤務する外務公務員の特殊語学手当に関する政令施行規則",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "6",
+        "1"
+      ],
+      "law": "327R00000001003",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Section[3]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[2]",
+      "revision": "327R00000001003_20260522_508R00000001003",
+      "rounding_cue": "unclassified",
+      "text": "ただし、支出官事務規程（昭和二十二年大蔵省令第九十四号）第十一条第二項第四号又は出納官吏事務規程（昭和二十二年大蔵省令第九十五号）第十四条から第十六条までに規定する外国貨幣換算率によって収支をしたものは、証拠書類にその換算価格を付記して、換算に関する書類の添付を省略することができる。",
+      "title": "計算証明規則",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "5",
+        "1"
+      ],
+      "law": "328CO0000000408",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "328CO0000000408_19531224_000000000000000",
+      "rounding_cue": "unclassified",
+      "text": "小額通貨の整理及び支払金の端数計算に関する法律（昭和二十八年法律第六十号）は、第二条第三項の規定により特例が設けられた交換期間がある場合において、その期間の末日が昭和二十九年一月一日以後となるときは、その特例が設けられた地域には、当該期間の末日まで適用しない。",
+      "title": "奄美群島の復帰に伴う通貨及び債権等の措置に関する政令",
+      "wording_cues": [
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "3",
+        "3"
+      ],
+      "law": "328M50000800046",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "328M50000800046_20210101_502M60000800098",
+      "rounding_cue": "unclassified",
+      "text": "第一項の手数料は、小型漁船総トン数測度手数料納付書に外国貨幣換算率（予算決算及び会計令（昭和二十二年勅令第百六十五号）第百十四条の規定に基づき財務大臣が定める外国貨幣換算率をいう。）により換算した邦貨額が当該手数料の額に相当する額の当該領事館所在国の通貨を添えて納めなければならない。",
+      "title": "小型漁船の総トン数の測度に関する省令",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "3",
+        "3"
+      ],
+      "law": "328M50000800046",
+      "paragraph_context": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+          "text": "第一項の手数料は、小型漁船総トン数測度手数料納付書に外国貨幣換算率（予算決算及び会計令（昭和二十二年勅令第百六十五号）第百十四条の規定に基づき財務大臣が定める外国貨幣換算率をいう。）により換算した邦貨額が当該手数料の額に相当する額の当該領事館所在国の通貨を添えて納めなければならない。"
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[3]/ParagraphSentence[1]/Sentence[2]",
+      "revision": "328M50000800046_20210101_502M60000800098",
+      "rounding_cue": "required-fee-truncation",
+      "text": "この場合において、当該領事館所在国の通貨の最低単位に満たない端数があるときは、当該端数を切り捨てて当該手数料を納めるものとする。",
+      "title": "小型漁船の総トン数の測度に関する省令",
+      "wording_cues": [
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "12",
+        "3"
+      ],
+      "law": "332CO0000000135",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[12]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "332CO0000000135_20070930_419CO0000000208",
+      "rounding_cue": "unclassified",
+      "text": "日本銀行が第九条第一項に規定する指定金融機関に対し同項に規定する外国通貨により同項の預け金を保有すべき旨を指示した場合における法定準備預金額の計算上の端数計算その他法第七条及び法第八条の規定の適用に関し必要な細目は、日本銀行が定める。",
+      "title": "準備預金制度に関する法律施行令",
+      "wording_cues": [
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "11",
+        "1"
+      ],
+      "law": "344M50000020007",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[15]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "344M50000020007_20260401_508M60000020005",
+      "rounding_cue": "unclassified",
+      "text": "家賃の額を政令別表第二の在外住居手当の月額の限度額の表示通貨に換算する必要がある場合、及び在外住居手当の月額の限度額を在外住居手当の支給通貨に換算する必要がある場合には、当該家賃の額又は当該在外住居手当の月額の限度額を出納官吏事務規程（昭和二十二年大蔵省令第九十五号）第十四条及び第十六条に規定する外国貨幣換算率により、本邦通貨に換算し（当該家賃の額が本邦通貨により定められた場合を除く。）、更に当該表示通貨又は当該支給通貨（本邦通貨を除く。）に換算するものとする。",
+      "title": "在外住居手当の支給に関する規則",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "1",
+        "15"
+      ],
+      "law": "347CO0000000112",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]/Paragraph[15]/ParagraphSentence[1]/Sentence[2]",
+      "revision": "347CO0000000112_20090401_420CO0000000364",
+      "rounding_cue": "unclassified",
+      "text": "この場合において、その額は、その航路が本邦の港と本邦以外の地域の港との間又は本邦以外の地域の各港間である船舶運航事業に係る運賃及び料金を除き、法第四十九条第一項の規定による交換比率により日本円に換算し、運輸省令で定めるところにより一円未満の端数（その該当する事業が本土法の一般旅客定期航路事業である場合において、当該事業の運賃及び料金のうち運輸省令で定めるものにあつては、通常の運賃及び料金として定められる額に満たない端数）を処理した額（法の施行の日から同項の政令で定める日までの間においてアメリカ合衆国通貨により支払う場合は、従前定められていた額）とする。",
+      "title": "沖縄の復帰に伴う運輸省関係法令の適用の特別措置等に関する政令",
+      "wording_cues": [
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "1",
+        "8"
+      ],
+      "law": "347CO0000000112",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[1]/Paragraph[8]/ParagraphSentence[1]/Sentence[2]",
+      "revision": "347CO0000000112_20090401_420CO0000000364",
+      "rounding_cue": "unclassified",
+      "text": "この場合において、その額は、当該運賃及び料金が日本円及び合衆国ドルにより定められている航路については日本円による額とし、当該運賃及び料金が合衆国ドルのみにより定められている航路については法第四十九条第一項の規定による交換比率により日本円に換算し、運輸省令で定めるところにより一円未満の端数を処理した額（法の施行の日から同項の政令で定める日までの間においてアメリカ合衆国通貨により支払う場合は、従前定められていた額）とする。",
+      "title": "沖縄の復帰に伴う運輸省関係法令の適用の特別措置等に関する政令",
+      "wording_cues": [
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "3",
+        "4"
+      ],
+      "law": "347CO0000000112",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[1]/Article[3]/Paragraph[4]/ParagraphSentence[1]/Sentence[2]",
+      "revision": "347CO0000000112_20090401_420CO0000000364",
+      "rounding_cue": "unclassified",
+      "text": "この場合において、その額は、法第四十九条第一項の規定による交換比率により日本円に換算し、運輸省令で定めるところにより一円未満の端数を処理した額（法の施行の日から同項の政令で定める日までの間においてアメリカ合衆国通貨により支払う場合は、従前定められていた額）とする。",
+      "title": "沖縄の復帰に伴う運輸省関係法令の適用の特別措置等に関する政令",
+      "wording_cues": [
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "18",
+        "3"
+      ],
+      "law": "347CO0000000112",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[1]/Paragraph[3]/ParagraphSentence[1]/Sentence[2]",
+      "revision": "347CO0000000112_20090401_420CO0000000364",
+      "rounding_cue": "unclassified",
+      "text": "この場合において、その額は、法第四十九条第一項の規定による交換比率により日本円に換算し、運輸省令で定めるところにより一円未満の端数（一般乗合旅客自動車運送事業及び一般乗用旅客自動車運送事業の運賃及び料金のうち運輸省令で定めるものにあつては、通常の運賃及び料金として定められる額に満たない端数）を処理した額（法の施行の日から同項の政令で定める日までの間においてアメリカ合衆国通貨により支払う場合は、従前定められていた額）とする。",
+      "title": "沖縄の復帰に伴う運輸省関係法令の適用の特別措置等に関する政令",
+      "wording_cues": [
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "18",
+        "4"
+      ],
+      "law": "347CO0000000112",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[7]/Article[1]/Paragraph[4]/ParagraphSentence[1]/Sentence[2]",
+      "revision": "347CO0000000112_20090401_420CO0000000364",
+      "rounding_cue": "unclassified",
+      "text": "この場合において、その額は、法第四十九条第一項の規定による交換比率により日本円に換算し、運輸省令で定めるところにより一円未満の端数を処理した額（法の施行の日から同項の政令で定める日までの間においてアメリカ合衆国通貨により支払う場合は、従前定められていた額）とする。",
+      "title": "沖縄の復帰に伴う運輸省関係法令の適用の特別措置等に関する政令",
+      "wording_cues": [
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "11",
+        "1"
+      ],
+      "law": "348M50000020006",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[16]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "348M50000020006_20260401_508M60000020006",
+      "rounding_cue": "unclassified",
+      "text": "法第二十四条各項に規定する外務省令で定める換算率は、支出官事務規程（昭和二十二年大蔵省令第九十四号）第十一条第二項第四号の規定により定められた外国貨幣換算率によるものとする。",
+      "title": "子女教育手当の支給に関する規則",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "71",
+        "3"
+      ],
+      "law": "356M50000800047",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "356M50000800047_20240401_506M60000800026",
+      "rounding_cue": "unclassified",
+      "text": "外国において日本の領事官に対し国際トン数証書又は国際トン数確認書の交付、書換え又は再交付を申請しようとする際の手数料は、前二項の規定にかかわらず、手数料納付書に外国貨幣換算率（予算決算及び会計令（昭和二十二年勅令第百六十五号）第百十四条の規定に基づき財務大臣が定める外国貨幣換算率をいう。）により換算した邦貨額が別表第八に定める額に相当する額の当該領事館所在国の通貨を添えて納付しなければならない。",
+      "title": "船舶のトン数の測度に関する法律施行規則",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "71",
+        "3"
+      ],
+      "law": "356M50000800047",
+      "paragraph_context": [
+        {
+          "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+          "text": "外国において日本の領事官に対し国際トン数証書又は国際トン数確認書の交付、書換え又は再交付を申請しようとする際の手数料は、前二項の規定にかかわらず、手数料納付書に外国貨幣換算率（予算決算及び会計令（昭和二十二年勅令第百六十五号）第百十四条の規定に基づき財務大臣が定める外国貨幣換算率をいう。）により換算した邦貨額が別表第八に定める額に相当する額の当該領事館所在国の通貨を添えて納付しなければならない。"
+        }
+      ],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Chapter[3]/Article[15]/Paragraph[3]/ParagraphSentence[1]/Sentence[2]",
+      "revision": "356M50000800047_20240401_506M60000800026",
+      "rounding_cue": "required-fee-truncation",
+      "text": "この場合において、当該領事館所在国の通貨の最低単位に満たない端数があるときは、当該端数は切り捨てるものとする。",
+      "title": "船舶のトン数の測度に関する法律施行規則",
+      "wording_cues": [
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "11",
+        "1"
+      ],
+      "law": "362AC0000000042",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[11]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "362AC0000000042_20030401_414AC0000000040",
+      "rounding_cue": "unclassified",
+      "text": "旧小額通貨整理法附則第五項に規定する昭和二十一年九月三十日以前に効力が発生した簡易生命保険契約の保険料の払込方法及び旧小額通貨整理法附則第六項に規定する当該保険料の払込金額の端数計算については、なお従前の例による。",
+      "title": "通貨の単位及び貨幣の発行等に関する法律",
+      "wording_cues": [
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "2",
+        "1"
+      ],
+      "law": "362AC0000000042",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[2]/Paragraph[1]/Item[4]/ItemSentence[1]/Sentence[1]",
+      "revision": "362AC0000000042_20030401_414AC0000000040",
+      "rounding_cue": "unclassified",
+      "text": "小額通貨の整理及び支払金の端数計算に関する法律（昭和二十八年法律第六十号）",
+      "title": "通貨の単位及び貨幣の発行等に関する法律",
+      "wording_cues": [
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "8",
+        "1"
+      ],
+      "law": "362AC0000000042",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[8]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "362AC0000000042_20030401_414AC0000000040",
+      "rounding_cue": "unclassified",
+      "text": "附則第二条第三号の規定による廃止前の臨時通貨法（以下「旧臨時通貨法」という。）の規定により政府が発行した臨時補助貨幣のうち同条第四号の規定による廃止前の小額通貨の整理及び支払金の端数計算に関する法律（以下「旧小額通貨整理法」という。）の規定により通用を禁止された当該臨時補助貨幣以外のもの、同条第五号の規定による廃止前のオリンピック東京大会記念のための千円の臨時補助貨幣の発行に関する法律の規定により政府が発行した臨時補助貨幣及び同条第六号の規定による廃止前の天皇陛下御在位六十年記念のための十万円及び一万円の臨時補助貨幣の発行に関する法律の規定により政府が発行した臨時補助貨幣は、この法律の規定により政府が発行した貨幣とみなす。",
+      "title": "通貨の単位及び貨幣の発行等に関する法律",
+      "wording_cues": [
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "2",
+        "1"
+      ],
+      "law": "363CO0000000050",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/SupplProvision[1]/Article[2]/Paragraph[1]/Item[17]/ItemSentence[1]/Sentence[1]",
+      "revision": "363CO0000000050_20260916_508CO0000000285",
+      "rounding_cue": "unclassified",
+      "text": "小額通貨の整理及び支払金の端数計算に関する法律の施行に関する政令（昭和二十八年政令第三百九十四号）",
+      "title": "通貨の単位及び貨幣の発行等に関する法律施行令",
+      "wording_cues": [
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "5",
+        "1"
+      ],
+      "law": "401CO0000000122",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "401CO0000000122_20260701_508CO0000000177",
+      "rounding_cue": "unclassified",
+      "text": "法第二十条の二第一項の政令で定める手数料の額は、外国貨幣換算率（予算決算及び会計令（昭和二十二年勅令第百六十五号）第百十四条の規定に基づいて財務大臣が定める外国貨幣換算率をいう。以下この条において同じ。）により邦貨に換算した場合の額が次の各号に掲げる手数料の種類に応じそれぞれ当該各号に定める金額の範囲内の額となるよう、領事官の所在国ごとに当該国の通貨（当該国において広く一般に流通している通貨として外務省令で定めるものを含む。次項から第四項までにおいて同じ。）をもって外務省令で定める額とする。",
+      "title": "旅券法施行令",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "5",
+        "2"
+      ],
+      "law": "401CO0000000122",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "401CO0000000122_20260701_508CO0000000177",
+      "rounding_cue": "unclassified",
+      "text": "前項（第一号から第三号までに係る部分に限る。）の規定にかかわらず、国外において法第二十条第一項第一号から第三号までの処分の申請をする者が、電子情報処理組織を使用する方法により当該処分の申請をする場合における手数料の額は、外国貨幣換算率により邦貨に換算した場合の額が次の各号に掲げる手数料の種類に応じそれぞれ当該各号に定める金額の範囲内の額となるよう、領事官の所在国ごとに当該国の通貨をもって外務省令で定める額とする。",
+      "title": "旅券法施行令",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "5",
+        "3"
+      ],
+      "law": "401CO0000000122",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[3]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "401CO0000000122_20260701_508CO0000000177",
+      "rounding_cue": "unclassified",
+      "text": "法第二十条の二第二項において読み替えて準用する法第二十条第二項の政令で定める手数料の額は、外国貨幣換算率により邦貨に換算した場合の額が次の各号に掲げる手数料の種類に応じそれぞれ当該各号に定める金額の範囲内の額となるよう、領事官の所在国ごとに当該国の通貨をもって外務省令で定める額とする。",
+      "title": "旅券法施行令",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "5",
+        "4"
+      ],
+      "law": "401CO0000000122",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[5]/Paragraph[4]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "401CO0000000122_20260701_508CO0000000177",
+      "rounding_cue": "unclassified",
+      "text": "前項の規定にかかわらず、国外において法第二十条第一項第一号から第三号までの処分の申請をする者（同条第二項の規定の適用を受ける者に限る。）が、電子情報処理組織を使用する方法により当該処分の申請をする場合における手数料の額は、外国貨幣換算率により邦貨に換算した場合の額が次の各号に掲げる手数料の種類に応じそれぞれ当該各号に定める金額の範囲内の額となるよう、領事官の所在国ごとに当該国の通貨をもって外務省令で定める額とする。",
+      "title": "旅券法施行令",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "10",
+        "2"
+      ],
+      "law": "423M60000080023",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[10]/Paragraph[2]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "423M60000080023_20160329_428M60000080007",
+      "rounding_cue": "unclassified",
+      "text": "前項の場合における法第四条及び第五条の規定の適用に係る当該外国通貨と本邦通貨との間の換算は、補償契約締結時の外国貨幣換算率（支出官事務規程（昭和二十二年大蔵省令第九十四号）第十一条第二項第四号の規定により定められた外国貨幣換算率をいう。）を用いて行うものとする。",
+      "title": "展覧会における美術品損害の補償に関する法律施行規則",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "3",
+        "1"
+      ],
+      "law": "424M60000800061",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[3]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "424M60000800061_20201001_502M60000800010",
+      "rounding_cue": "nearest-yen-rounding-of-rate-average",
+      "text": "特定損害保険契約の保険金額が外国通貨で定められた場合における法第二条第十号イ及び第十一号ロの規定の適用に係る当該外国通貨と本邦通貨との間の換算は、特定保険者交付金交付契約の締結の日の属する年度の前々年度の十一月一日から前年度の十月三十一日までの間の実勢外国為替相場の平均値（当該平均値に一円未満の端数があるときは、その端数を四捨五入して得た値）を用いて行うものとする。",
+      "title": "特定タンカーに係る特定賠償義務履行担保契約等に関する特別措置法施行規則",
+      "wording_cues": [
+        "currency-and-fraction"
+      ]
+    },
+    {
+      "address": [
+        "1",
+        "1"
+      ],
+      "law": "506M60000020005",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "506M60000020005_20260401_508M60000020009",
+      "rounding_cue": "unclassified",
+      "text": "在外公館の名称及び位置並びに在外公館に勤務する外務公務員の給与に関する法律（昭和二十七年法律第九十三号）第十一条に規定する外務省令で定める換算率は、支出官事務規程（昭和二十二年大蔵省令第九十四号）第十一条第二項第四号の規定により定められた外国貨幣換算率によるものとする。",
+      "title": "在勤基本手当の支給に関する規則",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "1",
+        "1"
+      ],
+      "law": "506M60000020009",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[1]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "506M60000020009_20260401_508M60000020012",
+      "rounding_cue": "unclassified",
+      "text": "在外公館の名称及び位置並びに在外公館に勤務する外務公務員の給与に関する法律（昭和二十七年法律第九十三号）第三十三条に規定する外務省令で定める換算率は、支出官事務規程（昭和二十二年大蔵省令第九十四号）第十一条第二項第四号の規定により定められた外国貨幣換算率によるものとする。",
+      "title": "研修員手当の支給に関する規則",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    },
+    {
+      "address": [
+        "7",
+        "1"
+      ],
+      "law": "508M60000020015",
+      "paragraph_context": [],
+      "path": "/Law[1]/LawBody[1]/MainProvision[1]/Article[7]/Paragraph[1]/ParagraphSentence[1]/Sentence[1]",
+      "revision": "508M60000020015_20260401_000000000000000",
+      "rounding_cue": "unclassified",
+      "text": "法第二十七条に規定する外務省令で定める換算率は、支出官事務規程（昭和二十二年大蔵省令第九十四号）第十一条第二項第四号の規定により定められた外国貨幣換算率によるものとする。",
+      "title": "在外単身赴任手当の支給に関する規則",
+      "wording_cues": [
+        "exchange-rate-mention"
+      ]
+    }
+  ],
+  "indexed_revisions": 10955,
+  "limitations": [
+    "lexical screening does not establish exhaustive semantic coverage or legal applicability",
+    "required fee truncation and permitted salary truncation have different modalities",
+    "intermediate exchange-rate rounding has a different operand from final payment rounding",
+    "the amount of any real payment and its ruling legal edition are unverified"
+  ],
+  "rounding_counts": {
+    "nearest-yen-rounding-of-rate-average": 1,
+    "permitted-salary-truncation": 2,
+    "required-fee-truncation": 4,
+    "unclassified": 38
+  },
+  "source_revisions": {
+    "132M10001000024_20250602_507M60000800062": {
+      "locator": "132M10001000024_20250602_507M60000800062/132M10001000024_20250602_507M60000800062.xml",
+      "raw_sha256": "a3c69fa7799989a7bf503c8040f4e4fe0366f88285a01491a79f8e06814d355a",
+      "source": "bulk"
+    },
+    "211M10000040007_20210101_502M60000040076": {
+      "locator": "211M10000040007_20210101_502M60000040076/211M10000040007_20210101_502M60000040076.xml",
+      "raw_sha256": "750474d3b3f5868e48b2725d9a418b04bd218d6c926f658d0843cab4680b7616",
+      "source": "bulk"
+    },
+    "211M10000040008_20210101_502M60000040076": {
+      "locator": "211M10000040008_20210101_502M60000040076/211M10000040008_20210101_502M60000040076.xml",
+      "raw_sha256": "b25094d940e7efbb077a852ba981f41b262b5656651586ce85f0ae5fb4d8812b",
+      "source": "bulk"
+    },
+    "211M10000040011_20210101_502M60000040076": {
+      "locator": "211M10000040011_20210101_502M60000040076/211M10000040011_20210101_502M60000040076.xml",
+      "raw_sha256": "5a0f603a8a3b59045c973b920852aa5029717f53d7bedca5fc7f952192a370ab",
+      "source": "bulk"
+    },
+    "322M40000040094_20250401_507M60000040004": {
+      "locator": "322M40000040094_20250401_507M60000040004/322M40000040094_20250401_507M60000040004.xml",
+      "raw_sha256": "abad25a209ca73c97d6054444bb2b6a3ce9d6ced943c783c407a7082a56ff367",
+      "source": "bulk"
+    },
+    "322M40000040095_20250501_507M60000040048": {
+      "locator": "322M40000040095_20250501_507M60000040048/322M40000040095_20250501_507M60000040048.xml",
+      "raw_sha256": "6af60f984bebe1780752123c673353064f0cb8ee75e41f8e9043fe6904310e6f",
+      "source": "bulk"
+    },
+    "327AC0000000093_20260401_508AC0000000001": {
+      "locator": "327AC0000000093_20260401_508AC0000000001/327AC0000000093_20260401_508AC0000000001.xml",
+      "raw_sha256": "f8c6a4413db0acfca0bf586951c044df1de8fe1663df50ef2cf5cb899306cfbd",
+      "source": "bulk"
+    },
+    "327CO0000000074_20260701_508CO0000000204": {
+      "locator": "327CO0000000074_20260701_508CO0000000204/327CO0000000074_20260701_508CO0000000204.xml",
+      "raw_sha256": "8bd385de2cd901ad5c6c781390cfd9839fa988cc484caf05cb40cf3612730f1b",
+      "source": "bulk"
+    },
+    "327M50000020024_20260525_508M60000020017": {
+      "locator": "327M50000020024_20260525_508M60000020017/327M50000020024_20260525_508M60000020017.xml",
+      "raw_sha256": "7521f043ed744aa4fdaa99cd2c8ff09aa23943d979b861e1cbfcdcd85824619a",
+      "source": "bulk"
+    },
+    "327R00000001003_20260522_508R00000001003": {
+      "locator": "327R00000001003_20260522_508R00000001003/327R00000001003_20260522_508R00000001003.xml",
+      "raw_sha256": "06fba3f3b2565d045ba08d3f9fc3fecabd4b90502eccc917ea23f68ade8f66fd",
+      "source": "bulk"
+    },
+    "328CO0000000408_19531224_000000000000000": {
+      "locator": "328CO0000000408_19531224_000000000000000/328CO0000000408_19531224_000000000000000.xml",
+      "raw_sha256": "a7850b3209936329ac7da5020216387d0d064976e12c5a9ff835c83a2b493eba",
+      "source": "bulk"
+    },
+    "328M50000800046_20210101_502M60000800098": {
+      "locator": "328M50000800046_20210101_502M60000800098/328M50000800046_20210101_502M60000800098.xml",
+      "raw_sha256": "3e91a759bcdd3cdf93dba6b1f0e996ab798540b8bd39f6e55b5279affb9e16a7",
+      "source": "bulk"
+    },
+    "332CO0000000135_20070930_419CO0000000208": {
+      "locator": "332CO0000000135_20070930_419CO0000000208/332CO0000000135_20070930_419CO0000000208.xml",
+      "raw_sha256": "730002601d3fdfbbeb084e572e807e654743ed822ec4e631cec922c270510ee6",
+      "source": "bulk"
+    },
+    "344M50000020007_20260401_508M60000020005": {
+      "locator": "344M50000020007_20260401_508M60000020005/344M50000020007_20260401_508M60000020005.xml",
+      "raw_sha256": "bbba4c5db3a798c3b613a30ccd93b004636d474c1574f97cd7f744d668937af8",
+      "source": "bulk"
+    },
+    "347CO0000000112_20090401_420CO0000000364": {
+      "locator": "347CO0000000112_20090401_420CO0000000364/347CO0000000112_20090401_420CO0000000364.xml",
+      "raw_sha256": "67c05a85432fd7b5c1db251bf54b19ae3d572cc56f21c628b14474b1be2b0b9f",
+      "source": "bulk"
+    },
+    "348M50000020006_20260401_508M60000020006": {
+      "locator": "348M50000020006_20260401_508M60000020006/348M50000020006_20260401_508M60000020006.xml",
+      "raw_sha256": "17e9e5f4d80125c392353891659ee23f611fe698dd0c42a6fe18a891c04e4359",
+      "source": "bulk"
+    },
+    "356M50000800047_20240401_506M60000800026": {
+      "locator": "356M50000800047_20240401_506M60000800026/356M50000800047_20240401_506M60000800026.xml",
+      "raw_sha256": "efca0149ea33cfb0f8a8a7eeaca09a6ca6dc78d3c169b2ad957505db386adbbe",
+      "source": "bulk"
+    },
+    "362AC0000000042_20030401_414AC0000000040": {
+      "locator": "362AC0000000042_20030401_414AC0000000040/362AC0000000042_20030401_414AC0000000040.xml",
+      "raw_sha256": "e48b7e5fad820af91728547e12b0d45f8f2fdb4cf8141293e491eada7c5bb96c",
+      "source": "bulk"
+    },
+    "363CO0000000050_20260916_508CO0000000285": {
+      "locator": "363CO0000000050_20260916_508CO0000000285/363CO0000000050_20260916_508CO0000000285.xml",
+      "raw_sha256": "9bc74aee74a3c48d1c9afbde02cbee4e4cc7b130be77415c66e722fbd636fd70",
+      "source": "bulk"
+    },
+    "401CO0000000122_20260701_508CO0000000177": {
+      "locator": "401CO0000000122_20260701_508CO0000000177/401CO0000000122_20260701_508CO0000000177.xml",
+      "raw_sha256": "0ec355fc11f31e81cf7dc3fd3144e8057ecfb1f448df7e88cf04c2f055722810",
+      "source": "bulk"
+    },
+    "423M60000080023_20160329_428M60000080007": {
+      "locator": "423M60000080023_20160329_428M60000080007/423M60000080023_20160329_428M60000080007.xml",
+      "raw_sha256": "8b3a6b531b2df9c55e16fb3c61224dbae8cd9904ce876966f5d6d43379518f38",
+      "source": "bulk"
+    },
+    "424M60000800061_20201001_502M60000800010": {
+      "locator": "424M60000800061_20201001_502M60000800010/424M60000800061_20201001_502M60000800010.xml",
+      "raw_sha256": "12e5440f835ce594cf6885b31857bdceabde3def512fc3a4fa514e3198dab80f",
+      "source": "bulk"
+    },
+    "506M60000020005_20260401_508M60000020009": {
+      "locator": "506M60000020005_20260401_508M60000020009/506M60000020005_20260401_508M60000020009.xml",
+      "raw_sha256": "cadcf41e77b5283b53989df2dbb2a57cdf66f41fc0f7aa8379b475ed090c9d42",
+      "source": "bulk"
+    },
+    "506M60000020009_20260401_508M60000020012": {
+      "locator": "506M60000020009_20260401_508M60000020012/506M60000020009_20260401_508M60000020012.xml",
+      "raw_sha256": "829953528492ce1a9f4071a442d7130f001b4675479a6b3b0d83f03c483abd86",
+      "source": "bulk"
+    },
+    "508M60000020015_20260401_000000000000000": {
+      "locator": "508M60000020015_20260401_000000000000000/508M60000020015_20260401_000000000000000.xml",
+      "raw_sha256": "1c5696ba1ee2ac3ab625e55cb78e6e6406309b464d14a960e79fff4156d4e915",
+      "source": "bulk"
+    }
+  },
+  "wording_counts": {
+    "currency-and-fraction": 18,
+    "exchange-rate-mention": 29
+  }
+}
